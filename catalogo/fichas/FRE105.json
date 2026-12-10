@@ -1,0 +1,43 @@
+{
+  "codigo": "FRE105",
+  "nombre": "Jabón Arroz, Leche de Cabra y Almendras Freshly 90 g",
+  "presentacion": "Barra de 90 g",
+  "tipo": "cosmetico",
+  "registro": "NSOC65229-15CO",
+  "descripcion": "Jabón corporal en barra de arroz con leche de cabra y almendras, de la marca Natural Freshly.\nPresentación: barra de 90 g.\nComposición destacada: extractos de arroz, leche de cabra y almendras.\nCaracterísticas cosméticas: limpia, humecta y suaviza la piel, con fragancia floral. Pensado para el uso diario en piel seca. No testeado en animales.\nModo de uso: durante el baño, humedezca la piel, frote el jabón hasta formar espuma, aplíquelo con movimientos circulares y enjuague bien.\nAdvertencias: si presenta irritación o alergia, suspenda su uso y consulte a un dermatólogo.\n\nNotificación sanitario INVIMA: NSOC65229-15CO",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/145431659/JABON-DE-ARROZ-CON-LECHE-DE-CABRA-Y-ALMEND-X-90G",
+    "https://www.hebevital.com.co/product/jabon-arroz-leche-cabra-almendras-natural-freshly/",
+    "https://molinatural.com/producto/jabon-de-arroz-con-leche-de-cabra-y-almendras-90-gr-natural-freshly/",
+    "https://ecofarma.co/producto/jabon-arroz-con-leche-de-cabra-y-almendras-x90gnatural-freshly/",
+    "https://misnaturales.com/tienda/jabon-barra-arroz-leche-cabra-almendras-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/145431660_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/145431659/JABON-DE-ARROZ-CON-LECHE-DE-CABRA-Y-ALMEND-X-90G"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://molinatural.com/wp-content/uploads/2024/07/Agregar-un-titulo-20.png",
+      "pagina": "https://molinatural.com/producto/jabon-de-arroz-con-leche-de-cabra-y-almendras-90-gr-natural-freshly/"
+    },
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/145431660_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/145431659/JABON-DE-ARROZ-CON-LECHE-DE-CABRA-Y-ALMEND-X-90G"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0652-jabon-en-barra-arroz-1-jabon-natural-freshly-1-jabon-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/jabon-barra-arroz-leche-cabra-almendras-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 10,
+  "ancho_cm": 8,
+  "alto_cm": 3,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow) | fotos: La foto 3 lleva el sello de otro vendedor (MiraVitaminas); es el mismo render que 4."
+}

@@ -1,0 +1,30 @@
+{
+  "codigo": "FRE224",
+  "nombre": "Valeriana en Gotas Natural Freshly 50 ml",
+  "presentacion": "Frasco x 50 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Gotas de Valeriana es un producto en gotas con valeriana de la marca Natural Freshly.\nPresentación: 50 ml.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/149501066/suplemento-gotas-de-valeriana-x-50-ml-natural-freshly"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/149501070_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/149501066/suplemento-gotas-de-valeriana-x-50-ml-natural-freshly"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/149501070_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/149501066/suplemento-gotas-de-valeriana-x-50-ml-natural-freshly"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

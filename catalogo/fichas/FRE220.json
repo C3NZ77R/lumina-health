@@ -1,0 +1,29 @@
+{
+  "codigo": "FRE220",
+  "nombre": "Milivit Multivitamínico Natural Freshly x50 gomas",
+  "presentacion": "Empaque x 50 gomas",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Milivit Multivitamínico en gomitas, un producto de la marca Natural Freshly para complementar la alimentación, pensado como alternativa a las cápsulas tradicionales.\nPresentación: empaque con 50 gomitas.\nComposición: fórmula multivitamínica con vitaminas y minerales.\nModo de uso: 2 gomitas al día. Siguiendo esta indicación, el empaque alcanza para 25 días.\nAdvertencias: apto para personas mayores de 12 años.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/150391324/suplemento-multivitaminico-x-50-gomas-milivit"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/150391325_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/150391324/suplemento-multivitaminico-x-50-gomas-milivit"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/150391325_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/150391324/suplemento-multivitaminico-x-50-gomas-milivit"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

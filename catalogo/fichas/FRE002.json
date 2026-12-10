@@ -1,0 +1,37 @@
+{
+  "codigo": "FRE002",
+  "nombre": "Aceite de Almendras con Vitamina E Natural Freshly 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "cosmetico",
+  "registro": "NSOC34529-24CO",
+  "descripcion": "Aceite para masajes de almendras con vitamina E, de la marca Natural Freshly. Hidrata la piel, le aporta suavidad y flexibilidad y se usa como desmaquillante.\nPresentación: frasco de 240 ml.\nComposición: aceite de almendras y vitamina E.\nModo de uso: uso tópico en brazos, abdomen, glúteos y piernas. Aplicar después de la ducha, con la piel ligeramente húmeda, masajeando con movimientos circulares hasta que se absorba. No mancha.\nAdvertencias: tenga precaución si es alérgico a los frutos secos, evite el contacto con los ojos y mantenga fuera del alcance de los niños.\n\nNotificación sanitario INVIMA: NSOC34529-24CO",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7707232091235-aceite-para-masajes-natural-freshly-almendras-x-240ml-1/p",
+    "https://misnaturales.com/tienda/aceite-almendras-vit-e-240-ml-natural-freshly/",
+    "https://tiendaonline.puntoscolombia.com/aceite-para-masajes-natural-freshly-almendras-x-240ml-498383/p",
+    "https://www.drogueriascolsubsidio.com/aceite-de-almendras-7707232091235/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/230296/7707232091235_1_ACEITE-PARA-MASAJES-NATURAL-FRESHLY-ALMENDRAS-X-240ML.jpg",
+      "pagina": "https://www.locatelcolombia.com/7707232091235-aceite-para-masajes-natural-freshly-almendras-x-240ml-1/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/205661/7707232091235-1.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/aceite-de-almendras-7707232091235/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0937-Aceite-de-Almendras-con-Vit-E-240-ml-NATURAL-FRESHLY-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/aceite-almendras-vit-e-240-ml-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow) | fotos: Fotos 1-2 con atomizador y foto 3 con tapa (240 ml): confirmar envase real."
+}

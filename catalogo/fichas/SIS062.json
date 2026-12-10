@@ -1,0 +1,40 @@
+{
+  "codigo": "SIS062",
+  "nombre": "Vitamina E 400 UI + Zinc Natural Systems x 100 Softgels",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Vitamina E 400 UI + Zinc es un suplemento dietario en cápsulas blandas de la marca Natural Systems.\nPresentación: frasco por 100 softgels.\nComposición: vitamina E 400 UI y zinc.\nModo de uso: adultos, tomar una (1) cápsula blanda al día como suplemento dietario.\nAdvertencias: No consumir en estado de embarazo y lactancia. Mantener fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-vitamin-e-400-ui-zinc-100-softgels-mns/",
+    "https://www.falabella.com.co/falabella-co/product/157984716/vitamina-e-400-ui-zinc-x-100-softgels"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Vitamin-E-400-UI-Zinc-x-100-Softgels-vista-frontal.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-vitamin-e-400-ui-zinc-100-softgels-mns/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Vitamin-E-400-UI-Zinc-x-100-Softgels-vista-posterior.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-vitamin-e-400-ui-zinc-100-softgels-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/157984717_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/157984716/vitamina-e-400-ui-zinc-x-100-softgels"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://media.falabella.com/falabellaCO/157984717_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/157984716/vitamina-e-400-ui-zinc-x-100-softgels"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,24 @@
+{
+  "codigo": "NLB009",
+  "nombre": "Fibra Linaza, Ciruela, Piña y Papaya NT Labs 450 g",
+  "presentacion": "Bolsa doy pack x 450 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Linaza con ciruela, piña y papaya de NT Labs, mezcla en polvo con fibra.\nPresentación: bolsa doy pack de 450 g.\nComposición: linaza, ciruela, piña y papaya.\nModo de uso: tomar 2 cucharadas en agua, jugo o batido, una vez al día, como parte de una alimentación equilibrada.\nCaracterísticas: producto en polvo, en empaque práctico para consumo continuo.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/linaza-ciruela-pina-papaya-nt-labs-450g/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/linaza-ciruela-pina-y-papaya-ntlabs-.jpg",
+      "pagina": "https://www.hebevital.com.co/product/linaza-ciruela-pina-papaya-nt-labs-450g/"
+    }
+  ],
+  "peso_kg": 0.55,
+  "largo_cm": 13,
+  "ancho_cm": 8,
+  "alto_cm": 22,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

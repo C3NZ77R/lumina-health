@@ -1,0 +1,438 @@
+[
+ {
+  "codigo": "LIS117",
+  "bodega": "TINTE 5 MINUTOS NEGRO *20GR",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-5-minutos-chocolate/",
+   "https://lissia.com.co/producto/tinte-5-minutos-negro/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-chocolate-malva-5-7/"
+  ]
+ },
+ {
+  "codigo": "LIS118",
+  "bodega": "TINTE 5 MINUTOS CASTAÑO OSCURO *20GR",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-5-minutos-castano-oscuro/",
+   "https://lissia.com.co/producto/tinte-5-minutos-negro/",
+   "https://lissia.com.co/producto/tinte-en-crema-castano-oscuro-violeta-rojizo-gris-3-64/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-castano-claro-natural-esencia-5-0/"
+  ]
+ },
+ {
+  "codigo": "LIS119",
+  "bodega": "SHAMPO AJO BIOTINA LISSIA *425ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "NSOC22777-23CO",
+   "tipo": "cosmetico",
+   "vence": "2030-06-02",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20256215",
+   "nota": "dos registros idénticos de shampoo ajo y biotina (NSOC22777-23CO y NSOC71062-16CO); falta ver la etiqueta"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/ampolleta-capilar-ajo-y-biotina/",
+   "https://lissia.com.co/producto/crema-para-peinar-ajo-y-biotina/",
+   "https://lissia.com.co/producto/kit-ajo-y-biotina/",
+   "https://lissia.com.co/producto/mascarilla-ajo-y-biotina/",
+   "https://lissia.com.co/producto/shampoo-ajo-y-biotina/",
+   "https://lissia.com.co/producto/shampoo-romero-keratina-y-biotina/"
+  ]
+ },
+ {
+  "codigo": "LIS120",
+  "bodega": "COLONIA BABY PUCHINI *250ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/colonia-para-ninos-baby-puchini-250-ml/"
+  ]
+ },
+ {
+  "codigo": "LIS121",
+  "bodega": "CREMA BABY PUCHINI *750ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/crema-corporal-baby-puchini-750-ml/",
+   "https://lissia.com.co/producto/shampoo-para-ninos-baby-puchini-750-ml/"
+  ]
+ },
+ {
+  "codigo": "LIS122",
+  "bodega": "SHAMPO BABY PUCHINI *750ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/crema-corporal-baby-puchini-750-ml/",
+   "https://lissia.com.co/producto/shampoo-para-ninos-baby-puchini-750-ml/"
+  ]
+ },
+ {
+  "codigo": "LIS123",
+  "bodega": "CREMA ACIDO HIALURONICO *850GR",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/ampolla-revitalizante-con-acido-hialuronico-y-keratina/",
+   "https://lissia.com.co/producto/crema-con-acido-hialuronico/",
+   "https://lissia.com.co/producto/crema-para-peinar-acido-hialuronico/",
+   "https://lissia.com.co/producto/kid-acido-hialuronico-y-keratina/",
+   "https://lissia.com.co/producto/shampoo-con-acido-hialuronico-y-keratina/",
+   "https://lissia.com.co/producto/tratamiento-con-acido-hialuronico-y-keratina/"
+  ]
+ },
+ {
+  "codigo": "LIS124",
+  "bodega": "CREMA ACIDO HIALURONICO *410GR",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/ampolla-revitalizante-con-acido-hialuronico-y-keratina/",
+   "https://lissia.com.co/producto/crema-con-acido-hialuronico/",
+   "https://lissia.com.co/producto/crema-para-peinar-acido-hialuronico/",
+   "https://lissia.com.co/producto/kid-acido-hialuronico-y-keratina/",
+   "https://lissia.com.co/producto/shampoo-con-acido-hialuronico-y-keratina/",
+   "https://lissia.com.co/producto/tratamiento-con-acido-hialuronico-y-keratina/"
+  ]
+ },
+ {
+  "codigo": "LIS125",
+  "bodega": "TRATAMIENTO AJO BIOTINA LISSIA *260GR",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "NSOC71059-16CO",
+   "tipo": "cosmetico",
+   "vence": "2029-11-28",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20106725",
+   "nota": "candidato «mascarilla capilar ajo y biotina» (¿es el tratamiento?); falta ver la etiqueta"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/ampolleta-capilar-ajo-y-biotina/",
+   "https://lissia.com.co/producto/crema-para-peinar-ajo-y-biotina/",
+   "https://lissia.com.co/producto/kit-ajo-y-biotina/",
+   "https://lissia.com.co/producto/mascarilla-ajo-y-biotina/",
+   "https://secure.carulla.com/shampoo-biotina-beauty-line-lissia-950-ml-493221/p"
+  ]
+ },
+ {
+  "codigo": "LIS126",
+  "bodega": "TINTE SIN AMON 9-0",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-onix-1-0/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-claro-natural-esencia-8-0/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-medio-natural-7-0/"
+  ]
+ },
+ {
+  "codigo": "LIS127",
+  "bodega": "CREMA PANTENOL LISSIA *410gr",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/crema-perfumada-pantenol/",
+   "https://lissia.com.co/producto/desodorante-roll-on-hombre-lissia/",
+   "https://secure.carulla.com/acondicionador-biotina-beaty-l-lissia-950-ml-493222/p",
+   "https://secure.carulla.com/shampoo-biotina-beauty-line-lissia-950-ml-493221/p"
+  ]
+ },
+ {
+  "codigo": "LIS129",
+  "bodega": "SHAMPO ROMERO Y QUINA *425ml",
+  "invima": {
+   "estado": "con",
+   "registro": "NSOC41723-25CO",
+   "tipo": "cosmetico",
+   "vence": "2032-07-21",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20311483",
+   "nota": "NSO: nombre y variante coinciden con el dato abierto (único candidato); tamaño por confirmar en la foto de la etiqueta (Tarea 7)"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/ampolleta-de-romero-y-quina/",
+   "https://lissia.com.co/producto/mascarilla-romero-y-quina/",
+   "https://lissia.com.co/producto/shampoo-romero-keratina-y-biotina/",
+   "https://lissia.com.co/producto/shampoo-romero-y-cebolla/",
+   "https://lissia.com.co/producto/shampoo-romero-y-miel/",
+   "https://lissia.com.co/producto/shampoo-romero-y-quina/"
+  ]
+ },
+ {
+  "codigo": "LIS131",
+  "bodega": "TINTE 5 MINUTOS CHOCOLATE*20GR",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-5-minutos-chocolate/",
+   "https://lissia.com.co/producto/tinte-5-minutos-negro/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-chocolate-malva-5-7/"
+  ]
+ },
+ {
+  "codigo": "LIS132",
+  "bodega": "SOBRE MASCARILLA CAPILAR ROMERO QUINA *90GR",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/mascarilla-romero-y-quina/"
+  ]
+ },
+ {
+  "codigo": "PRO001",
+  "bodega": "BI PRO X2 LB VAINILLA",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular Nutramerican Pharma (Bi Pro) pero sin registro que coincida en nombre y variante en datos.gov.co (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://molinatural.com/producto/bi-pro-proteina-chocolate-2-lb-upn-copia/",
+   "https://molinatural.com/producto/bi-pro-vainilla-2-lb-upn/",
+   "https://secure.carulla.com/bipro-classic-vainilla-3-lb-proteina-103506008-mp/p",
+   "https://secure.carulla.com/proteina-bipro-sin-azucar-sin-grasa-vainilla-907g-100023040-mp/p",
+   "https://www.locatelcolombia.com/7707394716458-bipro-classic-nutramerican-sabor-vanilla-x-2lb/p"
+  ]
+ },
+ {
+  "codigo": "PRO007",
+  "bodega": "CREA STACK X 600GR",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "no es Bi Pro: el titular Nutramerican Pharma no está confirmado para esta marca; los candidatos son alimentos genéricos de varias variedades; preguntar a la bodega"
+  },
+  "paginas": [
+   "https://secure.carulla.com/bipro-cookies-and-cream-3-lb-proteina-103497386-mp/p"
+  ]
+ },
+ {
+  "codigo": "PRO008",
+  "bodega": "BI PRO X 2 LB NATURAL",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular Nutramerican Pharma (Bi Pro) pero sin registro que coincida en nombre y variante en datos.gov.co (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://molinatural.com/producto/bi-pro-proteina-chocolate-2-lb-upn-copia/",
+   "https://molinatural.com/producto/bi-pro-vainilla-2-lb-upn/",
+   "https://secure.carulla.com/bipro-classic-natural-2-lb-proteina-103506006-mp/p",
+   "https://secure.carulla.com/proteina-bipro-sin-azucar-sin-grasa-vainilla-907g-100023040-mp/p"
+  ]
+ },
+ {
+  "codigo": "PRO009",
+  "bodega": "BI PRO X 3 LB PIÑA COLADA",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular Nutramerican Pharma (Bi Pro) pero sin registro que coincida en nombre y variante en datos.gov.co (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://molinatural.com/producto/bi-pro-proteina-chocolate-2-lb-upn-copia/",
+   "https://molinatural.com/producto/bi-pro-vainilla-2-lb-upn/",
+   "https://secure.carulla.com/bipro-pina-colada-3-lb-proteina-103497379-mp/p"
+  ]
+ },
+ {
+  "codigo": "PRO013",
+  "bodega": "BI PRO *2 LB CHOCOLATE",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular Nutramerican Pharma (Bi Pro) pero sin registro que coincida en nombre y variante en datos.gov.co (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://molinatural.com/producto/bi-pro-proteina-chocolate-2-lb-upn-copia/",
+   "https://molinatural.com/producto/bi-pro-vainilla-2-lb-upn/",
+   "https://secure.carulla.com/bipro-classic-chocolate-2-lb-proteina-103497411-mp/p",
+   "https://secure.carulla.com/proteina-bipro-sin-azucar-sin-grasa-vainilla-907g-100023040-mp/p"
+  ]
+ },
+ {
+  "codigo": "PRO014",
+  "bodega": "BI PRO *3 LB BOLSA COOKIES CREM",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular Nutramerican Pharma (Bi Pro) pero sin registro que coincida en nombre y variante en datos.gov.co (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://molinatural.com/producto/bi-pro-proteina-chocolate-2-lb-upn-copia/",
+   "https://secure.carulla.com/bipro-cookies-and-cream-3-lb-proteina-103497386-mp/p",
+   "https://secure.carulla.com/bipro-cookies-and-cream-3-lb-proteina-103505997-mp/p"
+  ]
+ },
+ {
+  "codigo": "PRO015",
+  "bodega": "BI PRO *3 LB BOLSA VAINILLA",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular Nutramerican Pharma (Bi Pro) pero sin registro que coincida en nombre y variante en datos.gov.co (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://molinatural.com/producto/bi-pro-proteina-chocolate-2-lb-upn-copia/",
+   "https://molinatural.com/producto/bi-pro-vainilla-2-lb-upn/",
+   "https://secure.carulla.com/proteina-bipro-sin-azucar-sin-grasa-vainilla-907g-100023040-mp/p"
+  ]
+ },
+ {
+  "codigo": "PRO016",
+  "bodega": "BI PRO CAJA *18 SACHETS",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular Nutramerican Pharma (Bi Pro) pero sin registro que coincida en nombre y variante en datos.gov.co (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://molinatural.com/producto/bi-pro-proteina-chocolate-2-lb-upn-copia/",
+   "https://molinatural.com/producto/bi-pro-vainilla-2-lb-upn/",
+   "https://secure.carulla.com/proteina-bipro-sin-azucar-sin-grasa-vainilla-907g-100023040-mp/p",
+   "https://www.drogueriascafam.com.co/bi-profenid--962888/p"
+  ]
+ },
+ {
+  "codigo": "PRO017",
+  "bodega": "BI PRO SACHET UNIDAD * 26GR",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular Nutramerican Pharma (Bi Pro) pero sin registro que coincida en nombre y variante en datos.gov.co (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://molinatural.com/producto/bi-pro-proteina-chocolate-2-lb-upn-copia/",
+   "https://molinatural.com/producto/bi-pro-vainilla-2-lb-upn/"
+  ]
+ },
+ {
+  "codigo": "PRO019",
+  "bodega": "PROTEIN PANCAKE TRADICIONAL 1.65 LB",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "no es Bi Pro: el titular Nutramerican Pharma no está confirmado para esta marca; los candidatos son alimentos genéricos de varias variedades; preguntar a la bodega"
+  },
+  "paginas": [
+   "https://secure.carulla.com/bipro-classic-vainilla-1-lb-proteina-103497381-mp/p"
+  ]
+ },
+ {
+  "codigo": "PRO020",
+  "bodega": "BI PRO MASS VAINILLA *3 lb",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular Nutramerican Pharma (Bi Pro) pero sin registro que coincida en nombre y variante en datos.gov.co (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://molinatural.com/producto/bi-pro-proteina-chocolate-2-lb-upn-copia/",
+   "https://molinatural.com/producto/bi-pro-vainilla-2-lb-upn/",
+   "https://secure.carulla.com/proteina-bipro-sin-azucar-sin-grasa-vainilla-907g-100023040-mp/p",
+   "https://www.locatelcolombia.com/7707394713945-bipro-mass-nutramerican-sabor-vainilla-x-3lb/p"
+  ]
+ }
+]

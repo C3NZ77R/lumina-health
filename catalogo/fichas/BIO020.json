@@ -1,0 +1,40 @@
+{
+  "codigo": "BIO020",
+  "nombre": "Maxtor Biopronat vitaminas en polvo 600 g",
+  "presentacion": "Polvo, 600 g",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Maxtor de Biopronat, suplemento alimenticio en polvo con vitaminas, formulado con ingredientes de origen natural.\nPresentación: 600 g.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/max-tor-vitaminas/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2024/04/MAXTOR.png",
+      "pagina": "https://jardinencantadopasto.com/producto/max-tor-vitaminas/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/05/image-34-scaled-5.jpg",
+      "pagina": "https://jardinencantadopasto.com/producto/max-tor-vitaminas/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/05/image-35-scaled-5.jpg",
+      "pagina": "https://jardinencantadopasto.com/producto/max-tor-vitaminas/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/05/image-36-scaled-5.jpg",
+      "pagina": "https://jardinencantadopasto.com/producto/max-tor-vitaminas/"
+    }
+  ],
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

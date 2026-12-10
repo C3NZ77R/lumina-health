@@ -1,0 +1,18 @@
+{
+  "codigo": "LIS006",
+  "nombre": "Bálsamo Equino Lissia 425 ml",
+  "presentacion": "425 ml",
+  "tipo": "cosmético",
+  "registro": "NSOC10799-03CO",
+  "descripcion": "Bálsamo acondicionador equino de Lissia, producto cosmético para el cabello.\nPresentación: 425 ml.\nSegún el fabricante, combina humectantes y extractos naturales que brindan vitalidad y brillo al cabello, especialmente si está fuertemente maltratado, y lo deja manejable.\nModo de uso: colocar en la mano, aplicar sobre el cabello, reforzar en las puntas, masajear suavemente y luego enjuagar con abundante agua.\nNotificación sanitaria INVIMA: NSOC10799-03CO",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/acondicionador-equino/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.5,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 18,
+  "estado": "ficha_lista",
+  "nota": "omitida la frase 'evitando la caída' de la página (promesa); nombre de producto sin palabras prohibidas"
+}

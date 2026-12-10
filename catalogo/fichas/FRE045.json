@@ -1,0 +1,29 @@
+{
+  "codigo": "FRE045",
+  "nombre": "Cre-C Malteada Vainilla Natural Freshly x 400 g",
+  "presentacion": "Empaque x 400 g en polvo",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Cre-C Malteada Vainilla de Natural Freshly: alimento en polvo con proteína de soya, vitaminas y minerales, como complemento de la alimentación de niños a partir de 4 años.\nPresentación: 400 g en polvo, sabor vainilla.\nComposición destacada: proteína de soya, vitaminas y minerales, entre ellos hierro, zinc, magnesio y ácido fólico. Libre de gluten y lactosa, 0% colesterol.\nModo de uso: mezclar el polvo con agua o leche para preparar un batido, 1 al día.\nAdvertencias: indicado a partir de los 4 años, como complemento de una dieta balanceada.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/148124468/ALIMENTO-CON-PROTEINA-DE-SOYA+-VITAMINAS-+-MINERALES-X400G-CRE-C"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/148124469_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/148124468/ALIMENTO-CON-PROTEINA-DE-SOYA+-VITAMINAS-+-MINERALES-X400G-CRE-C"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/148124469_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/148124468/ALIMENTO-CON-PROTEINA-DE-SOYA+-VITAMINAS-+-MINERALES-X400G-CRE-C"
+    }
+  ],
+  "peso_kg": 0.55,
+  "largo_cm": 11,
+  "ancho_cm": 11,
+  "alto_cm": 16,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

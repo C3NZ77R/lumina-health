@@ -1,0 +1,41 @@
+{
+  "codigo": "FRE023",
+  "nombre": "BHSN Complex con Biotina Natural Freshly x50",
+  "presentacion": "50 unidades en cápsula",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "BHSN Complex con biotina, de la marca Natural Freshly, en cápsulas. Hecho en Estados Unidos.\nPresentación: 50 unidades.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/156959185/suplemento-con-colageno-y-biotin-vitaminas-x-50-unidades-bhsn-complex",
+    "https://secure.carulla.com/bhsn-biotina-complex-406754/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/156959186_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/156959185/suplemento-con-colageno-y-biotin-vitaminas-x-50-unidades-bhsn-complex"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/156959186_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/156959185/suplemento-con-colageno-y-biotin-vitaminas-x-50-unidades-bhsn-complex"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/156959186_03/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/156959185/suplemento-con-colageno-y-biotin-vitaminas-x-50-unidades-bhsn-complex"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/26746256/BHSN-BIOTINA-COMPLEX-160144_a.jpg",
+      "pagina": "https://secure.carulla.com/bhsn-biotina-complex-406754/p"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

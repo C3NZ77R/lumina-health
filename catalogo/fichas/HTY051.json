@@ -1,0 +1,40 @@
+{
+  "codigo": "HTY051",
+  "nombre": "L-Tryptophan Plus Healthy America x 60 cápsulas",
+  "presentacion": "60 cápsulas duras",
+  "tipo": "suplemento",
+  "registro": "SD2026-0002947-R1",
+  "descripcion": "Suplemento dietario en cápsulas duras L-Tryptophan Plus de la marca Healthy America.\nPresentación: 60 cápsulas duras.\nComposición por cápsula: L-triptófano 100 mg; niacinamida 6 mg; vitamina B6 (clorhidrato de piridoxina) 6 mg; óxido de magnesio 49,74 mg (equivalente a 30 mg de magnesio).\nModo de uso: solo adultos. Tomar 1 cápsula al día con las comidas. No tomar dentro de la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\nAdvertencias: No consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2026-0002947-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/751273778416-l-l-tryptophan-plus-healthy-america-x-60-capsulas/p",
+    "https://healthy-america.com.co/products/l-tryptophan-plus-100mg-60-capsules"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/409604/751273778416_1_L-Tryptophan-Plus-Healthy-America-X-60-Capsulas.jpg",
+      "pagina": "https://www.locatelcolombia.com/751273778416-l-l-tryptophan-plus-healthy-america-x-60-capsulas/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1697-1_L_TRYPTOPHAN_PLUS_100_MG_60_CAPSULAS_8c450acd-231c-4ab0-bafc-3d2887aac374.jpg",
+      "pagina": "https://healthy-america.com.co/products/l-tryptophan-plus-100mg-60-capsules"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1697-2_L_TRYPTOPHAN_PLUS_100_MG_60_CAPSULAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/l-tryptophan-plus-100mg-60-capsules"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1697-3_L_TRYPTOPHAN_PLUS_100_MG_60_CAPSULAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/l-tryptophan-plus-100mg-60-capsules"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

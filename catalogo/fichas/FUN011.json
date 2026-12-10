@@ -1,0 +1,53 @@
+{
+  "codigo": "FUN011",
+  "nombre": "Bqnat Jarabe Propóleo y Marañón Funat 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Bqnat de Funat, jarabe a base de propóleo en miel de abejas, ajo, marañón, polen y menta.\nPresentación: frasco de jarabe por 240 ml.\nComposición: propóleo en miel de abejas, marañón, ajo, polen y menta, con vitamina C.\nModo de uso: adultos, tomar 1 cucharada 3 veces al día.\nEs un producto de venta libre que reúne el propóleo, la miel y el polen en una sola bebida.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/bqnat-x-240-ml-funat/",
+    "https://www.hebevital.com.co/product/bqnat-jarabe-funat-240ml/",
+    "https://molinatural.com/producto/bqnat-jarabe-240-ml-funat/",
+    "https://funat.co/producto/bqnat-jarabe-240-ml/",
+    "https://misnaturales.com/tienda/bqnat-jarabe-240-ml-funat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/Bqnat-X-240-ml-Funat.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/bqnat-x-240-ml-funat/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/bqnat-jarabe-240-ml-funat.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/bqnat-jarabe-funat-240ml/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/bqnat-jarabe-240-ml-funat.jpg-2.jpg",
+      "pagina": "https://www.hebevital.com.co/product/bqnat-jarabe-funat-240ml/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/Diseno-sin-titulo-2022-12-30T120608.588.png",
+      "pagina": "https://molinatural.com/producto/bqnat-jarabe-240-ml-funat/"
+    },
+    {
+      "archivo": "5.png",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/Agregar-un-titulo-24.png",
+      "pagina": "https://molinatural.com/producto/bqnat-jarabe-240-ml-funat/"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/bqnatjarabe240ml_7706849115549_1_1200x1200_ALIMENTACIONSALUDABLE_funat_col-2.jpg",
+      "pagina": "https://funat.co/producto/bqnat-jarabe-240-ml/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

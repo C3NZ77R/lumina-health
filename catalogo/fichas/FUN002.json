@@ -1,0 +1,48 @@
+{
+  "codigo": "FUN002",
+  "nombre": "Alcachofa Gotas Funat 60 ml",
+  "presentacion": "Frasco gotero x 60 ml",
+  "tipo": "fitoterapeutico",
+  "registro": "PFM2021-000187-R2",
+  "descripcion": "Alcachofa en gotas de Funat, extracto líquido de alcachofa (Cynara scolymus L.), producto de venta libre.\nPresentación: frasco de gotas por 60 ml.\nComposición: cada ml contiene hojas de alcachofa (Cynara scolymus L.) 1000 mg.\nModo de uso: diluir las gotas en agua y consumir según la recomendación del envase o del profesional de la salud.\nForma: solución líquida en gotas para consumo oral.\n\nRegistro sanitario INVIMA: PFM2021-000187-R2\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/alcachofa-60-ml-funat/",
+    "https://www.hebevital.com.co/product/alcachofa-en-gotas-funat-60ml/",
+    "https://molinatural.com/producto/alcachofa-gotas-60-ml-funat/",
+    "https://miproductonatural.com/product/alcachofa-extracto-funat-60-ml/",
+    "https://naturistavirtual.com/producto/alcachofa-extracto-funat-60-ml/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/ALCACHOFA-EXTRACTO-60mL-1200x1200-2.jpg",
+      "pagina": "https://funat.co/producto/alcachofa-extracto-60-ml/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/alcachofa-en-gotas-funat-60ml-1.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/alcachofa-en-gotas-funat-60ml/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/alcachofa-en-gotas-funat-60ml-2.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/alcachofa-en-gotas-funat-60ml/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://molinatural.com/wp-content/uploads/2025/01/alcachofa.png",
+      "pagina": "https://molinatural.com/producto/alcachofa-gotas-60-ml-funat/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://miproductonatural.com/wp-content/uploads/2026/06/Extracto-Alcachofa-510x510-compressor.jpg",
+      "pagina": "https://miproductonatural.com/product/alcachofa-extracto-funat-60-ml/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,35 @@
+{
+  "codigo": "HTY100",
+  "nombre": "Vitamina E 400 UI con Selenio Healthy America x 60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "SD2024-0002048-R1",
+  "descripcion": "Suplemento dietario en cápsulas blandas (softgels) de vitamina E con selenio, de la marca Healthy America (Vitamin E 400 IU With Selenium).\n\nPresentación: frasco por 60 cápsulas blandas.\n\nCada cápsula blanda contiene: vitamina E (como D-alfa tocoferol acetato) 400 UI; selenio (como levadura de selenio al 1%) 50 mcg. Otros ingredientes: gelatina, glicerina, aceite de soya.\n\nModo de uso según la etiqueta: adultos solamente. Tomar tres (3) cápsulas blandas al día con las comidas principales. No tome este suplemento dentro de la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\n\nAdvertencias de la etiqueta: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños. Contiene aceite de soya.\n\nRegistro sanitario INVIMA: SD2024-0002048-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/vitamin-e-400-iu-with-selenium-60-softgels",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20032491"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1156-1_VITAMIN_E_400_IU_W_SELEN_60_CAPSULAS_BLANDAS-VITAMINA_E.jpg?v=1783113745",
+      "pagina": "https://healthy-america.com.co/products/vitamin-e-400-iu-with-selenium-60-softgels"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1156-2_VITAMIN_E_400_IU_W_SELEN_60_CAPSULAS_BLANDAS-VITAMINA_E2.jpg?v=1783113745",
+      "pagina": "https://healthy-america.com.co/products/vitamin-e-400-iu-with-selenium-60-softgels"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://exitocol.vteximg.com.br/arquivos/ids/34452654/Vitamin-E-400-IU-w-Selenium-60-Soft-1325019_a.jpg",
+      "pagina": "https://www.exito.com/vitamin-e-400-iu-w-selenium-60-soft-942842/p"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "La 3.ª imagen (Éxito) muestra el frasco x60 con el diseño de etiqueta anterior; el título de esa página dice 50 und pero el envase fotografiado dice 60 softgels."
+}

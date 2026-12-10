@@ -1,0 +1,49 @@
+{
+  "codigo": "SIS005",
+  "nombre": "Balanced B Super Complex Natural Systems x100 Softgels",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Balanced B Super Complex de Millenium Natural Systems, suplemento con vitaminas del complejo B.\nPresentación: frasco por 100 softgels (cápsulas blandas).\nComposición: vitamina B1 (tiamina), vitamina B2 (riboflavina), vitamina B5 (ácido pantoténico), vitamina B6, vitamina B12, ácido fólico y biotina.\nModo de uso: adultos, tomar un (1) softgel al día, preferiblemente con las comidas.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-balanced-b-super-complex-100-softgels-mns/",
+    "https://drogueriaverdeynatural.com/tienda/balanced-b-super-complex-systems/",
+    "https://www.hebevital.com.co/product/balanced-b-super-complex-natural-systems-100-softgels-energia-sistema-nervioso-y-metabolismo/",
+    "https://misnaturales.com/tienda/balanced-b-super-complex/",
+    "https://estarbienonline.com/producto/balanced-b-super-complex-x-100-soft/",
+    "https://drogueriaverdeynatural.com/tienda/balance-b-super-complex-systems/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Balanced-B-Super-Complex-x-100-Softgels-Vista-Frontal.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-balanced-b-super-complex-100-softgels-mns/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Balanced-B-Super-Complex-x-100-Softgels-Vista-Posterior.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-balanced-b-super-complex-100-softgels-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/12/balanced-B-super-complex-natural-systems-100-softgels.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/balanced-b-super-complex-natural-systems-100-softgels-energia-sistema-nervioso-y-metabolismo/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0097-Balanced-B-Super-Complex-millenium-natural-systems-100-cap-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/balanced-b-super-complex/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://estarbienonline.com/wp-content/uploads/2023/07/Balances-B-Super-Complex-x-100-softgels-producto-natural-MNS.jpg",
+      "pagina": "https://estarbienonline.com/producto/balanced-b-super-complex-x-100-soft/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

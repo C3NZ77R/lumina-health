@@ -1,0 +1,24 @@
+{
+  "codigo": "JQN091",
+  "nombre": "GelynaQuin ADV Colágeno Hidrolizado Jaquin 200 g",
+  "presentacion": "Tarro x 200 g",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "GelynaQuin ADV de Jaquin de Francia, producto en polvo con colágeno hidrolizado, sabor a cereza.\nPresentación: tarro de 200 g, aproximadamente 13 porciones.\nComposición destacada: colágeno hidrolizado, extracto de cereza acerola, uva, semillas de uva, cúrcuma y pimienta negra.\nModo de uso: disolver una porción (1 medida o 2 cucharadas) en un vaso de agua o jugo natural. Consumir una o dos veces al día, preferiblemente en ayunas o antes de dormir.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/gelynaquin-adv-jaquin-de-francia-200g/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/GELYNAQUINADVANCEX200GR-jaquin-de-francia.webp",
+      "pagina": "https://www.hebevital.com.co/product/gelynaquin-adv-jaquin-de-francia-200g/"
+    }
+  ],
+  "peso_kg": 0.3,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 14,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

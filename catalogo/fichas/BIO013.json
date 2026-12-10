@@ -1,0 +1,31 @@
+{
+  "codigo": "BIO013",
+  "nombre": "Moringa Líquida Biopronat 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Moringa Líquida de Biopronat: suplemento alimenticio líquido elaborado con extracto de moringa.\nPresentación: frasco de 500 ml.\nIngredientes declarados: moringa, hierro y zinc.\nModo de uso: agitar bien antes de usar. Tomar una copa dosificadora (aprox. 30 ml) una o dos veces al día, sola o disuelta en agua o jugo. También se puede agregar a bebidas o comidas.",
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/moringa-500-ml-%f0%9f%92%9a/",
+    "https://www.hebevital.com.co/product/moringa-liquida-biopronat-500ml/",
+    "https://armonianaturaldietshop.com/product/moringa-biopronat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/03/WhatsApp-Image-2026-08-29-at-11.30.50-AM.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/moringa-500-ml-%f0%9f%92%9a/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/03/WhatsApp-Image-2026-08-29-at-11.30.50-AM-1.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/moringa-500-ml-%f0%9f%92%9a/"
+    }
+  ],
+  "peso_kg": 0.65,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 22,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow) | fotos: Foto 3 dice contenido 1000 ml; foto 4 es banner/infografía."
+}

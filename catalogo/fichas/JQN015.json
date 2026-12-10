@@ -1,0 +1,25 @@
+{
+  "codigo": "JQN015",
+  "nombre": "Cranbiotic Cranberry + Probióticos Jaquin x20 sobres",
+  "presentacion": "20 sobres",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Cranbiotic (Cranberry + Probióticos) de Jaquin de Francia.\nPresentación: 20 sobres.\nComposición: mango, arándano, acaí, mora, fresas, uva, cereza acerola, probióticos y semillas de calabaza.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://molinatural.com/producto/cranbiotic-cranberry-probioticos-20-sobres-jaquin-de-francia/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://molinatural.com/wp-content/uploads/2025/09/1.png",
+      "pagina": "https://molinatural.com/producto/cranbiotic-cranberry-probioticos-20-sobres-jaquin-de-francia/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 8,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,31 @@
+{
+  "codigo": "FRE084",
+  "nombre": "Finacid Reflu Jarabe Natural Freshly 180 ml",
+  "presentacion": "Frasco x 180 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Finacid Reflu es un producto en jarabe de la marca Natural Freshly.\nPresentación: frasco por 180 ml.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/finacid-reflu-jarabe-180-ml-natural-freshly/",
+    "https://naturlinecolombia.com.co/inicio/769-finacid-reflu-natural-envios-a-colombia-fco180ml-freshly.html"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0802-Finacid-Reflu-Jarabe-180-ml-Natural-Freshly-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/finacid-reflu-jarabe-180-ml-natural-freshly/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://naturlinecolombia.com.co/1302-large_default/finacid-reflu-natural-envios-a-colombia-fco180ml-freshly.jpg",
+      "pagina": "https://naturlinecolombia.com.co/inicio/769-finacid-reflu-natural-envios-a-colombia-fco180ml-freshly.html"
+    }
+  ],
+  "peso_kg": 0.35,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 15,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

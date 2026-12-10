@@ -1,0 +1,35 @@
+{
+  "codigo": "FUN007",
+  "nombre": "Antax Suspensión de Caléndula Funat x 360 mL",
+  "presentacion": "Frasco x 360 mL",
+  "tipo": "medicamento",
+  "registro": "PFT2022-0002845",
+  "descripcion": "Antax es un producto fitoterapéutico de Funat en suspensión oral a base de caléndula.\n\nPresentación: frasco por 360 mL.\n\nComposición: cada 100 mL contiene extracto fluido de flores de caléndula (Calendula officinalis L.) 1:1 en etanol de 20° G.L., 20 mL.\n\nDosis recomendada: 1 cucharadita (5 mL) 3 veces al día o según indicación médica. Agítese antes de usar. Uso aprobado: producto fitoterapéutico de uso tradicional como antiinflamatorio de uso interno.\n\nAdvertencias de la etiqueta: hipersensibilidad a alguno de sus componentes. Embarazo y lactancia. Manténgase fuera del alcance de los niños. No consumir dosis superiores a las indicadas.\n\nRegistro sanitario INVIMA: PFT2022-0002845\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://funat.co/producto/antax-360-ml/",
+    "https://funat.co/wp-content/uploads/2021/07/antax-360ml-2.jpg"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/ANTAX-360ML-1200X1200.jpg",
+      "pagina": "https://funat.co/producto/antax-360-ml/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/antax-360ml-2.jpg",
+      "pagina": "https://funat.co/producto/antax-360-ml/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/25278820/Antax-Suspension-Calendula-85461_a.jpg?v=639166189305700000",
+      "pagina": "https://secure.carulla.com/antax-suspension-calendula-51342/p"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "La 3.ª foto (Carulla) es Antax 360 mL con el diseño anterior del frasco (azul)."
+}

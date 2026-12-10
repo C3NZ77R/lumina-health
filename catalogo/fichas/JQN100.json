@@ -1,0 +1,19 @@
+{
+  "codigo": "JQN100",
+  "nombre": "Inmorquin en Polvo Jaquin de Francia 200 g",
+  "presentacion": "Pote 200 g (20 porciones)",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Inmorquin es un alimento en polvo a base de fruta, del laboratorio Jaquin de Francia.\nPresentación: pote con 200 g de polvo (20 porciones).\nComposición: fruta micropulverizada de mango, fruta micropulverizada de fresa, betaglucanos de Ganoderma lucidum, calostro bovino, shiitake, maitake, melena de león, sabor idéntico a vainilla (saborizante) y dióxido de silicio (anticompactante).\nModo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/inmorquin-jaquin-de-francia/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.4,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 14,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

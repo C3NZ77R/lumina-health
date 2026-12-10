@@ -1,0 +1,34 @@
+{
+  "codigo": "HTY119",
+  "nombre": "Chromium Picolinate 200 mcg Healthy America x 100 Softgels",
+  "presentacion": "Envase x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Chromium Picolinate 200 mcg es un suplemento dietario de picolinato de cromo en cápsulas blandas, marca Healthy America.\nPresentación: 100 cápsulas blandas.\nComposición por cápsula: cromo (como picolinato de cromo) 200 mcg; vitamina C 30 mg.\nModo de uso: solo adultos. Tomar una cápsula blanda al día, preferiblemente con la comida. Tomar este suplemento una hora después de tomar medicamentos. No exceder la porción recomendada.\nAdvertencias: personas con diabetes o que usen hipoglucemiantes deben consumirlo solo bajo supervisión de un profesional de la salud, porque puede afectar los niveles de glucosa en sangre; si produce alguna reacción adversa, suspender su uso y consultar. No consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/chromium-picolinate-200mcg-100-softgels"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1791-1_CHROMIUM_PICOLINATE_200_MCG_100_CAPSULAS_BLANDAS_PICOLINATO_DE_CROMO.jpg",
+      "pagina": "https://healthy-america.com.co/products/chromium-picolinate-200mcg-100-softgels"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1791-2_CHROMIUM_PICOLINATE_200_MCG_100_CAPSULAS_BLANDAS_PICOLINATO_DE_CROMO.jpg",
+      "pagina": "https://healthy-america.com.co/products/chromium-picolinate-200mcg-100-softgels"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1791-3_CHROMIUM_PICOLINATE_200_MCG_100_CAPSULAS_BLANDAS_PICOLINATO_DE_CROMO.jpg",
+      "pagina": "https://healthy-america.com.co/products/chromium-picolinate-200mcg-100-softgels"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,35 @@
+{%- comment -%} Galería horizontal: productos elegidos en bloques; si no hay, los primeros del catálogo. {%- endcomment -%}
+{%- assign n = 0 -%}
+{%- capture tarjetas -%}
+  {%- for block in section.blocks -%}
+    {%- assign p = block.settings.producto -%}
+    {%- if p == blank or p.title == blank -%}{%- continue -%}{%- endif -%}
+    {%- render 'product-card', product: p -%}
+    {%- assign n = n | plus: 1 -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- if n == 0 -%}
+  {%- capture tarjetas -%}
+    {%- for p in collections.all.products limit: 8 -%}{%- render 'product-card', product: p -%}{%- assign n = n | plus: 1 -%}{%- endfor -%}
+  {%- endcapture -%}
+{%- endif -%}
+{%- if n > 0 -%}
+<section class="galeria" data-section="galeria" aria-label="Productos destacados">
+  <div class="gal-pista">
+    <div class="gal-intro">
+      <h2>{{ section.settings.titulo }}</h2>
+    </div>
+    {{ tarjetas }}
+    <a class="gal-fin" href="{{ routes.all_products_collection_url }}">Ver los {{ collections.all.products_count }} productos</a>
+  </div>
+</section>
+{%- endif -%}
+{% schema %}
+{
+  "name": "Galería",
+  "settings": [ { "type": "text", "id": "titulo", "label": "Título", "default": "Productos de cada laboratorio" } ],
+  "blocks": [ { "type": "producto", "name": "Producto", "settings": [ { "type": "product", "id": "producto", "label": "Producto" } ] } ],
+  "max_blocks": 16,
+  "presets": [ { "name": "Galería" } ]
+}
+{% endschema %}

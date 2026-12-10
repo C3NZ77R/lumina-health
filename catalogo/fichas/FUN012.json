@@ -1,0 +1,52 @@
+{
+  "codigo": "FUN012",
+  "nombre": "Bronquinat Totumo Sin Azúcar Funat 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Bronquinat Totumo sin azúcar de Funat, jarabe a base de totumo y propóleo, producto de venta libre.\nPresentación: frasco por 240 ml.\nComposición: cada 100 ml contiene extracto de totumo (1:1) (alcohol-agua), pulpa de fruto fresco (Crescentia cujete L.) 20 g, y extracto de propóleo 4 g.\nModo de uso: adultos, 1 a 2 cucharadas (15 ml), 2 a 3 veces al día. Niños mayores de 6 años, 1 cucharadita (5 ml), 2 a 3 veces al día.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/bronquinat-totumo-funat/",
+    "https://www.hebevital.com.co/product/bronquinat-totumo-funat-sin-azucar-240ml/",
+    "https://funat.co/producto/bronquinat-totumo-sin-azucar-240-ml/",
+    "https://naturistaacosta.com/producto/bronquinat-totumo-sin-azucar-240-ml-funat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/Bronquinat-Totumo-sin-Azucar-240-ml-Funat.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/bronquinat-totumo-funat/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/bronquinat-totumo-sin-azucar-240-ml-funat-240-ml.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/bronquinat-totumo-funat-sin-azucar-240ml/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/bronquinat-totumo-sin-azucar-240-ml-funat-240-ml.jpg-2.jpg",
+      "pagina": "https://www.hebevital.com.co/product/bronquinat-totumo-funat-sin-azucar-240ml/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/bronquinattotumosinazucar240ml_7706849113866_1_1200x1200_MEDICINANATURAL_funat_col-1.jpg",
+      "pagina": "https://funat.co/producto/bronquinat-totumo-sin-azucar-240-ml/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/bronquinattotumosinazucar240ml_7706849113866_2_1200x1200_MEDICINANATURAL_funat_col-1.jpg",
+      "pagina": "https://funat.co/producto/bronquinat-totumo-sin-azucar-240-ml/"
+    },
+    {
+      "archivo": "6.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/08/Bronquinat-totumo-sin-azucar-240-mL-Funat.png",
+      "pagina": "https://naturistaacosta.com/producto/bronquinat-totumo-sin-azucar-240-ml-funat/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

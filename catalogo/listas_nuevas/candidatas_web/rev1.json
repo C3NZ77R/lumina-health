@@ -1,0 +1,364 @@
+{
+ "LED031": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "collage con textos y sin contenido legible"
+   ]
+  ]
+ },
+ "LIS062": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "solo muestra de color, no es el envase"
+   ]
+  ]
+ },
+ "LIS063": {
+  "ok": [
+   3
+  ],
+  "fuera": [
+   [
+    1,
+    "solo muestra de color, no es el envase"
+   ],
+   [
+    2,
+    "caja sin amoniaco, otra linea"
+   ]
+  ]
+ },
+ "LIS074": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "envase de 490 g, no 260"
+   ],
+   [
+    3,
+    "envase de 490 g, no 260"
+   ]
+  ]
+ },
+ "LIS075": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "envase de 490 g, no 260"
+   ]
+  ]
+ },
+ "LIS077": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "envase dice acondicionador, no balsamo"
+   ]
+  ]
+ },
+ "LIS079": {
+  "ok": [
+   1
+  ],
+  "fuera": []
+ },
+ "LIS080": {
+  "ok": [
+   1
+  ],
+  "fuera": []
+ },
+ "LIS081": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "envase de 490 g, no 260"
+   ]
+  ]
+ },
+ "LIS084": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "envase Argan y Sabila, no coincide con Sabila"
+   ]
+  ]
+ },
+ "LIS087": {
+  "ok": [
+   1
+  ],
+  "fuera": []
+ },
+ "LIS092": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "solo muestra de color, no es el envase"
+   ]
+  ]
+ },
+ "LIS098": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "envase de 55 ml, no 115"
+   ]
+  ]
+ },
+ "LIS101": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "envase dice acondicionador, no balsamo"
+   ]
+  ]
+ },
+ "LIS103": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "envase de 750 ml, no 410"
+   ]
+  ]
+ },
+ "LIS104": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "Q10 de 750 ml, la lista dice antiedad 60 gr"
+   ]
+  ]
+ },
+ "LIS106": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "no se lee contenido"
+   ]
+  ]
+ },
+ "LIS112": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "envase dice acondicionador, no balsamo"
+   ]
+  ]
+ },
+ "LIS113": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "envase dice acondicionador, no balsamo"
+   ]
+  ]
+ },
+ "LIS115": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "envase de 150 ml, no 160"
+   ]
+  ]
+ },
+ "LIS116": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "envase dice acondicionador, no balsamo"
+   ]
+  ]
+ },
+ "LIS123": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "envase de 750 ml, no 850"
+   ]
+  ]
+ },
+ "LIS124": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "envase de 750 ml, no 410"
+   ]
+  ]
+ },
+ "LIS125": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "envase de 490 g, no 260"
+   ]
+  ]
+ },
+ "LIS127": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "envase de 750 ml, no 410"
+   ]
+  ]
+ },
+ "LIS132": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "frasco de 260 g, no sobre de 90"
+   ],
+   [
+    2,
+    "frasco de 490 g, no sobre de 90"
+   ]
+  ]
+ },
+ "PRO006": {
+  "ok": [
+   1
+  ],
+  "fuera": [
+   [
+    2,
+    "tabla nutricional"
+   ],
+   [
+    3,
+    "grafico informativo"
+   ],
+   [
+    4,
+    "tabla nutricional"
+   ]
+  ]
+ },
+ "PRO007": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "contenido neto borroso, no se lee"
+   ],
+   [
+    2,
+    "tabla nutricional"
+   ],
+   [
+    3,
+    "grafico informativo"
+   ],
+   [
+    4,
+    "grafico informativo"
+   ],
+   [
+    5,
+    "grafico informativo"
+   ]
+  ]
+ },
+ "PRO014": {
+  "ok": [
+   1
+  ],
+  "fuera": [
+   [
+    2,
+    "tabla nutricional"
+   ],
+   [
+    3,
+    "grafico informativo"
+   ],
+   [
+    4,
+    "grafico informativo"
+   ],
+   [
+    5,
+    "grafico informativo"
+   ]
+  ]
+ },
+ "PRO015": {
+  "ok": [
+   1
+  ],
+  "fuera": [
+   [
+    2,
+    "tabla nutricional"
+   ],
+   [
+    3,
+    "grafico informativo"
+   ],
+   [
+    4,
+    "grafico informativo"
+   ],
+   [
+    5,
+    "grafico informativo"
+   ]
+  ]
+ },
+ "PRO019": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "contenido neto no se lee"
+   ],
+   [
+    2,
+    "tabla nutricional"
+   ],
+   [
+    3,
+    "grafico informativo"
+   ],
+   [
+    4,
+    "grafico informativo"
+   ],
+   [
+    5,
+    "grafico informativo"
+   ],
+   [
+    6,
+    "contenido neto no se lee"
+   ]
+  ]
+ }
+}

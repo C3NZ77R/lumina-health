@@ -1,0 +1,37 @@
+{
+  "codigo": "FRE028",
+  "nombre": "Calci Soya Light Vainilla Natural Freshly 400 g",
+  "presentacion": "Tarro x 400 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Calci Soya Light sabor vainilla, de la marca Natural Freshly: alimento a base de leche de soya con omega 3-6-9, enriquecido con vitaminas.\nPresentación: tarro de 400 g.\nComposición: mezcla en polvo a base de soya, avena y proteína de suero lácteo; declara calcio, vitamina D, hierro y fibra.\nModo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/calci-soya-light-vainilla-400-gr-natural-freshly/",
+    "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/suplementos-dietarios/calci-soya-light-vainilla-400gr-freslhy/",
+    "https://naturistaacosta.com/producto/calci-soya-light-vainilla-400-g-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0770-Calci-Soya-Light-Vainilla-400-gr–Natural-Freshly-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/calci-soya-light-vainilla-400-gr-natural-freshly/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/2024/04/CALCI-SOYA-LIGHT-VAINILLA-400-GR-FRESLHY.jpg",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/suplementos-dietarios/calci-soya-light-vainilla-400gr-freslhy/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/10/Calci-Soya-Light-Vainilla-400-g-Freshly.png",
+      "pagina": "https://naturistaacosta.com/producto/calci-soya-light-vainilla-400-g-freshly/"
+    }
+  ],
+  "peso_kg": 0.55,
+  "largo_cm": 11,
+  "ancho_cm": 11,
+  "alto_cm": 15,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

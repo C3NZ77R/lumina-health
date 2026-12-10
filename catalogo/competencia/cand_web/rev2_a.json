@@ -1,0 +1,242 @@
+{
+ "FRE021": {
+  "frente": [
+   2
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "FRE081": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "FRE098": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "FRE104": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "contenido 90 g no aparece en el envase, solo en el titulo de la pagina"
+   ]
+  ]
+ },
+ "FRE121": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "contenido 90 g no aparece en el envase, solo en el titulo de la pagina"
+   ]
+  ]
+ },
+ "FRE151": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no muestra 200 g; nombre Fybofort distinto de Psyllium"
+   ]
+  ]
+ },
+ "FRE162": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "envase Vinagre Manzana y Cidra, bodega dice Vinagre Plus"
+   ]
+  ]
+ },
+ "FRE177": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "fondo con artefactos de retoque, duda"
+   ]
+  ]
+ },
+ "FRE186": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [],
+  "fuera": []
+ },
+ "FRE204": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [],
+  "fuera": []
+ },
+ "FRE238": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [],
+  "fuera": []
+ },
+ "FUN005": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "FUN037": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [],
+  "fuera": []
+ },
+ "FUN050": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [],
+  "fuera": []
+ },
+ "FUN073": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [],
+  "fuera": []
+ },
+ "HTY079": {
+  "frente": [
+   1,
+   2
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "JQN003": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "JQN004": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "JQN028": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "JQN029": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "JQN035": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "JQN041": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "LED005": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    2,
+    "solo caja, sin contenido neto legible"
+   ]
+  ]
+ },
+ "LED010": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "contenido neto no legible"
+   ],
+   [
+    2,
+    "sin contenido neto"
+   ]
+  ]
+ },
+ "LED030": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ }
+}

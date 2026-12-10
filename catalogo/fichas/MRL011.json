@@ -1,0 +1,33 @@
+{
+  "codigo": "MRL011",
+  "nombre": "Drosera Rossolis Mineralin gotas x 30 ml",
+  "presentacion": "Gotas x 30 ml",
+  "tipo": "medicamento",
+  "registro": "",
+  "descripcion": "Drosera (Drosera Rossolis Rotundifolia) en gotas de la marca Mineralin.\nPresentación: gotas en frasco por 30 ml.\nComposición: Rossolis Rotundifolia 3D.\nModo de uso: dosis sugerida por la marca, tomar 10 gotas 3 veces al día, media hora antes de las comidas.\nCondición de venta: venta bajo fórmula médica.\nAdvertencias: para más información consulte a su médico o especialista.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://tu.mineralin.com.co/producto/drosera-30-ml-rossolis/",
+    "https://misnaturales.com/tienda/drosera-drosera-rossolis-30-ml-mineralin-2/",
+    "https://misnaturales.com/tienda/drosera-drosera-rossolis-30-ml-mineralin/",
+    "https://drogueriaverdeynatural.com/tienda/drosera-rossolis-mineralin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://tu.mineralin.com.co/wp-content/uploads/2024/03/DROSERA.png",
+      "pagina": "https://tu.mineralin.com.co/producto/drosera-30-ml-rossolis/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0324-drosera-drosera-rossolis-30-mineralin-1-gotas-misnaturales-tienda-naturista-medellin-colombia-1.png",
+      "pagina": "https://misnaturales.com/tienda/drosera-drosera-rossolis-30-ml-mineralin-2/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "venta_bajo_formula",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,30 @@
+{
+  "codigo": "SIS006",
+  "nombre": "Biotina 10.000 mcg Natural Systems x 100 softgels",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Biotina 10.000 mcg de Millenium Natural Systems, producto en cápsulas blandas formulado con biotina, también conocida como vitamina B7.\nPresentación: frasco con 100 cápsulas blandas (softgels).\nComposición: cada cápsula blanda aporta 10.000 mcg de biotina.\nModo de uso: adultos, tomar 1 cápsula blanda al día con una de las comidas, o según la recomendación de un profesional de la salud.\nAdvertencias: no exceder la porción diaria recomendada.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.misvitaminas.com.co/biotina-10000-mcg-natural-systems",
+    "https://www.hebevital.com.co/product/biotina-10-000-mcg-natural-systems-100-softgels-cabello-piel-y-unas-fuertes/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://cdnx.jumpseller.com/mis-vitaminas/image/80415721/_Biotina_2010000_20mcg_20Natural_20Systems_20100_20Softgels.webp",
+      "pagina": "https://www.misvitaminas.com.co/biotina-10000-mcg-natural-systems"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2026/01/biotin-10000-mcg-natural-systems-100-softgels.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/biotina-10-000-mcg-natural-systems-100-softgels-cabello-piel-y-unas-fuertes/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

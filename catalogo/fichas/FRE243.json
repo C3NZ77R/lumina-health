@@ -1,0 +1,30 @@
+{
+  "codigo": "FRE243",
+  "nombre": "Cúrcuma en Polvo Natural Freshly 50 g",
+  "presentacion": "Frasco x 50 g en polvo",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Cúrcuma en polvo de la marca Natural Freshly, la especia conocida como raíz dorada, para consumo en bebidas y preparaciones.\nPresentación: frasco con contenido neto de 50 g.\nComposición: cúrcuma en polvo, sin colorantes, sin preservantes y sin azúcar.\nModo de uso: consumir 1/2 cucharadita (1 a 2 g) al día. Puede mezclarse en jugos, batidos, leche o bebidas vegetales, infusiones con jengibre y miel, sopas y comidas.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/curcuma-en-polvo-50g-natural-freshly/",
+    "https://naturistaacosta.com/producto/curcuma-polvo-x-50-g-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/CURCUMA_POLVO_X_50_GR_natural-freshly-turmeric.webp",
+      "pagina": "https://www.hebevital.com.co/product/curcuma-en-polvo-50g-natural-freshly/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/11/Curcuma-Polvo-x-50-g-Natural-Freshly.png",
+      "pagina": "https://naturistaacosta.com/producto/curcuma-polvo-x-50-g-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.1,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 10,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

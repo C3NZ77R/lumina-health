@@ -1,0 +1,53 @@
+{
+  "codigo": "BOT015",
+  "nombre": "Omega 3 + Vitamina E Botanitas x 100 cápsulas blandas",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Omega 3 + Vitamina E en cápsulas blandas de la marca Botanitas.\nPresentación: frasco por 100 cápsulas blandas.\nComposición por cápsula: aceite de pescado 1000 mg de la especie marina Engraulis ringens (equivalente a EPA 180 mg y DHA 120 mg) y vitamina E 1 mg.\nAdvertencias: no consumir en estado de embarazo y lactancia. Consultar al médico antes de usar este producto y evitar automedicarse.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/omega-3-y-vitamina-e-botanitas/",
+    "https://www.locatelcolombia.com/7703286109506-omega-3-botanitas-vitamina-e-x-100-capsulas/p",
+    "https://www.hebevital.com.co/product/omega-3-vitamina-e-botanitas-100-capsulas/",
+    "https://molinatural.com/producto/omega-3-vitamina-e-100-cap-botanitas/",
+    "https://farmawell.co/producto/omega-3-vitamina-e-x-100-capsulas-blandas-botanitas/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/399845/7703286109506_1_Omega-3-Botanitas-Vitamina-E-X-100-Capsulas.jpg",
+      "pagina": "https://www.locatelcolombia.com/7703286109506-omega-3-botanitas-vitamina-e-x-100-capsulas/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/17_00372a9a-187a-4093-84c0-fa1a7cc68df2.jpg",
+      "pagina": "https://botanitas.com/products/omega-3-vitamina-e-100-capsulas-blandas"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/OMEGA-3-VITAMINA-E-100-cap-BOTANITAS-e1738879681607.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/omega-3-y-vitamina-e-botanitas/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/Omega-3-vitamina-e-botanitas.jpg",
+      "pagina": "https://www.hebevital.com.co/product/omega-3-vitamina-e-botanitas-100-capsulas/"
+    },
+    {
+      "archivo": "5.png",
+      "url": "https://molinatural.com/wp-content/uploads/2021/04/Diseno-sin-titulo-41.png",
+      "pagina": "https://molinatural.com/producto/omega-3-vitamina-e-100-cap-botanitas/"
+    },
+    {
+      "archivo": "6.webp",
+      "url": "https://farmawell.co/wp-content/uploads/2025/05/OMEGA-3-CON-VITAMINA-E-BOTANITAS.webp",
+      "pagina": "https://farmawell.co/producto/omega-3-vitamina-e-x-100-capsulas-blandas-botanitas/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

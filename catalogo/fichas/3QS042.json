@@ -1,0 +1,30 @@
+{
+  "codigo": "3QS042",
+  "nombre": "Spirulina con Té Verde y Alcachofa Regenew 3Q 1000 ml",
+  "presentacion": "Líquido de 1000 ml, sabor sandía",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Spirulina de 3Q, línea Regenew: mezcla concentrada para preparar bebida, fortificada con vitaminas y calcio.\nPresentación: 1000 ml, 50 porciones, sabor artificial a sandía. Sin azúcar añadida.\nComposición declarada: hojas de té verde (Camellia sinensis) 3 ml, raíz de glucomanano (konjac) 3000 mg, hojas de alcachofa 2 ml, fruto de pepino 2 ml y spirulina 2 ml.\nModo de empleo: disolver 20 ml (0,67 oz) del producto en un vaso de 200 ml de agua.",
+  "fuentes_descripcion": [
+    "https://www.misvitaminas.com.co/spirulina-1000-ml-regenew-3q",
+    "https://alimenticios3q.com/producto/spirulina-te-verde-hojas-de-alcachofa/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://cdnx.jumpseller.com/mis-vitaminas/image/73280923/Spirulina_201000_20ml_20para_2050_20porciones_203q_20mis_20vitaminas.webp",
+      "pagina": "https://www.misvitaminas.com.co/spirulina-1000-ml-regenew-3q"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://alimenticios3q.com/wp-content/uploads/2025/08/DSC1999.jpg",
+      "pagina": "https://alimenticios3q.com/producto/spirulina-te-verde-hojas-de-alcachofa/"
+    }
+  ],
+  "peso_kg": 1.15,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 27,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

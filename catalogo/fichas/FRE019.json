@@ -1,0 +1,32 @@
+{
+  "codigo": "FRE019",
+  "nombre": "Apetifort Jalea Natural Freshly 300 g",
+  "presentacion": "Frasco de jalea x 300 g",
+  "tipo": "alimento",
+  "registro": "NSA-000527-2016",
+  "descripcion": "Apetifort Jalea de la marca Natural Freshly: alimento en jalea a base de miel, polen, jalea real y mangostino.\nPresentación: frasco de 300 g.\nComposición declarada: miel, polen de abejas, jalea real y mangostino.\nModo de uso: consumir una cucharada diaria, preferiblemente en ayunas o entre comidas. Siga las indicaciones del envase o consulte con un profesional de salud antes de iniciar su uso.\nAdvertencias: puede causar reacciones alérgicas en personas sensibles al polen u otros ingredientes. No se recomienda para personas alérgicas al polen o a la miel.\n\nNotificación sanitario INVIMA: NSA-000527-2016",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/apetifor-jalea-300g-natural-freshly/",
+    "https://misnaturales.com/tienda/apetifort-jalea-300-gr-natural-freshly/",
+    "https://ecofarma.co/producto/apetifort-jalea-fx300gr-mielpolenjalea-realmangostinonatural-freshly/",
+    "https://www.locatelcolombia.com/7707232094038-apetifort-jalea-frasco-x-300-grm/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/APETIFOR-300GRAMOS-NATURAL-FRESHLY-JALEA4.webp",
+      "pagina": "https://www.hebevital.com.co/product/apetifor-jalea-300g-natural-freshly/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0763-Apetifort-Jalea-300-gr-Natural-Freshly-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/apetifort-jalea-300-gr-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.45,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 12,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow) | fotos: Foto 3 muestra 320 g en vez de 300 g."
+}

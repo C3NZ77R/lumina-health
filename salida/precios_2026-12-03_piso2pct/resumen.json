@@ -1,0 +1,38 @@
+{
+ "en_dropi": 1370,
+ "con_costo": 1368,
+ "sin_costo": [
+  "Melatonina 3 mg Healthy America",
+  "Creatina Monohidratada Micronizad 3000mg"
+ ],
+ "filas_en_tandas": 1353,
+ "embalaje_cobrado_hoy": {
+  "3800": 597,
+  "1700": 771
+ },
+ "bajan_menos_por_piso": 661,
+ "ganancia": {
+  "min": 200,
+  "mediana": 600,
+  "max": 49200,
+  "bajo_5pct": 1117,
+  "pierden_hoy": 0
+ },
+ "mercado": {
+  "sin dato": 694,
+  "debajo del más barato": 41,
+  "encima del mercado": 589,
+  "en el rango": 44
+ },
+ "motivo": {
+  "solo embalaje": 687,
+  "ya en el piso": 299,
+  "al piso de 2%": 370,
+  "bajo el mercado": 12
+ },
+ "dropshipper_bajo_tienda": 53,
+ "mas_caros_que_bodega_dropi": 138,
+ "encima_alcanzable": 3,
+ "encima_no_alcanzable": 586,
+ "mas_caro_que_otro_proveedor_dropi": 133
+}

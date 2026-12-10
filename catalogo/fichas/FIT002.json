@@ -1,0 +1,36 @@
+{
+  "codigo": "FIT002",
+  "nombre": "V10 Bebida de Chontaduro y Borojó Fitocol 360 ml",
+  "presentacion": "Frasco x 360 ml",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "V10 de Fitocol, jarabe a base de jugo de chontaduro y borojó con vitaminas, para niños mayores de 4 años.\nPresentación: frasco de 360 ml.\nComposición: jugo de chontaduro, jugo de borojó, proteína hidrolizada, miel de abejas, glicerina, gluconato de calcio, carboximetilcelulosa sódica, gluconato de hierro, sabor a naranja, color caramelo, benzoato de sodio, vitamina C, niacina y vitaminas B6, B2 y B1.\nModo de uso: niños mayores de 4 años, preparar 30 ml en 200 ml de agua o bebida favorita y tomar después del desayuno.\nContraindicaciones: hipersensibilidad a alguno de sus componentes.",
+  "fuentes_descripcion": [
+    "https://nutricioncali.com/product/v10bebida-de-chontaduro-y-borojo-para-ninos-360-ml-fitocol/",
+    "https://drogueriaverdeynatural.com/tienda/v10-jarabe-360-ml-fitocol/",
+    "https://molinatural.com/producto/v10-bebida-de-chontaduro-y-borojo-para-ninos-jr-360-ml-fitocol/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://nutricioncali.com/wp-content/uploads/2026/03/V-10-x-360-ml-.webp",
+      "pagina": "https://nutricioncali.com/product/v10bebida-de-chontaduro-y-borojo-para-ninos-360-ml-fitocol/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/03/V10-FITOCOL.webp",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/v10-jarabe-360-ml-fitocol/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://molinatural.com/wp-content/uploads/2025/05/2.png",
+      "pagina": "https://molinatural.com/producto/v10-bebida-de-chontaduro-y-borojo-para-ninos-jr-360-ml-fitocol/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

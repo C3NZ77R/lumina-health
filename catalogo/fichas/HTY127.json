@@ -1,0 +1,34 @@
+{
+  "codigo": "HTY127",
+  "nombre": "Bioxin Healthy America x 60 Softgels",
+  "presentacion": "Envase x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Bioxin es un suplemento dietario en cápsulas blandas con vitaminas y minerales, marca Healthy America.\nPresentación: 60 cápsulas blandas.\nComposición por cápsula: vitamina A (como betacaroteno) 10.000 UI; vitamina C 500 mg; vitamina E 200 UI; zinc 7,5 mg; cobre 1 mg; manganeso 2,5 mg; astaxantina al 10% 200 mcg; selenio 50 mcg; fosfato dicálcico 149,25 mg (aporta fósforo 34 mg y calcio 43,96 mg).\nModo de uso: solo adultos. Tomar una cápsula blanda al día, preferiblemente con una comida. No tomar dentro de la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\nAdvertencias: no consumir en estado de embarazo y lactancia. No deben consumir suplementos con betacaroteno las personas fumadoras, con alta ingesta de alcohol o en contacto con asbesto. Nivel de ingesta máximo para personas con dieta alta en retinol, con problemas de metabolismo del calcio o enfermedades de los huesos. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/bioxin®-60-softgels"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1886-1_BIOXIN_60_CAPSULAS_BLANDAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/bioxin®-60-softgels"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1886-2_BIOXIN_60_CAPSULAS_BLANDAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/bioxin®-60-softgels"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1886-3_BIOXIN_60_CAPSULAS_BLANDAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/bioxin®-60-softgels"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

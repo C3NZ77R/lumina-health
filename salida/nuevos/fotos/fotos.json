@@ -1,0 +1,634 @@
+{
+ "EDV004": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/EDV004_1.jpg",
+   "salida/nuevos/fotos/EDV004_2.jpg",
+   "salida/nuevos/fotos/EDV004_3.jpg"
+  ]
+ },
+ "EDV016": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/EDV016_1.jpg",
+   "salida/nuevos/fotos/EDV016_2.jpg",
+   "salida/nuevos/fotos/EDV016_3.jpg"
+  ]
+ },
+ "EDV022": {
+  "reales": 2,
+  "archivos": [
+   "salida/nuevos/fotos/EDV022_1.jpg",
+   "salida/nuevos/fotos/EDV022_2.jpg",
+   "salida/nuevos/fotos/EDV022_3.jpg"
+  ]
+ },
+ "EDV027": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/EDV027_1.jpg",
+   "salida/nuevos/fotos/EDV027_2.jpg",
+   "salida/nuevos/fotos/EDV027_3.jpg"
+  ]
+ },
+ "LED019": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LED019_1.jpg",
+   "salida/nuevos/fotos/LED019_2.jpg",
+   "salida/nuevos/fotos/LED019_3.jpg"
+  ]
+ },
+ "LED024": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LED024_1.jpg",
+   "salida/nuevos/fotos/LED024_2.jpg",
+   "salida/nuevos/fotos/LED024_3.jpg"
+  ]
+ },
+ "LED025": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LED025_1.jpg",
+   "salida/nuevos/fotos/LED025_2.jpg",
+   "salida/nuevos/fotos/LED025_3.jpg"
+  ]
+ },
+ "LED026": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LED026_1.jpg",
+   "salida/nuevos/fotos/LED026_2.jpg",
+   "salida/nuevos/fotos/LED026_3.jpg"
+  ]
+ },
+ "LIS002": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS002_1.jpg",
+   "salida/nuevos/fotos/LIS002_2.jpg",
+   "salida/nuevos/fotos/LIS002_3.jpg"
+  ]
+ },
+ "LIS005": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS005_1.jpg",
+   "salida/nuevos/fotos/LIS005_2.jpg",
+   "salida/nuevos/fotos/LIS005_3.jpg"
+  ]
+ },
+ "LIS006": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS006_1.jpg",
+   "salida/nuevos/fotos/LIS006_2.jpg",
+   "salida/nuevos/fotos/LIS006_3.jpg"
+  ]
+ },
+ "LIS007": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS007_1.jpg",
+   "salida/nuevos/fotos/LIS007_2.jpg",
+   "salida/nuevos/fotos/LIS007_3.jpg"
+  ]
+ },
+ "LIS008": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS008_1.jpg",
+   "salida/nuevos/fotos/LIS008_2.jpg",
+   "salida/nuevos/fotos/LIS008_3.jpg"
+  ]
+ },
+ "LIS011": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS011_1.jpg",
+   "salida/nuevos/fotos/LIS011_2.jpg",
+   "salida/nuevos/fotos/LIS011_3.jpg"
+  ]
+ },
+ "LIS013": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS013_1.jpg",
+   "salida/nuevos/fotos/LIS013_2.jpg",
+   "salida/nuevos/fotos/LIS013_3.jpg"
+  ]
+ },
+ "LIS017": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS017_1.jpg",
+   "salida/nuevos/fotos/LIS017_2.jpg",
+   "salida/nuevos/fotos/LIS017_3.jpg"
+  ]
+ },
+ "LIS018": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS018_1.jpg",
+   "salida/nuevos/fotos/LIS018_2.jpg",
+   "salida/nuevos/fotos/LIS018_3.jpg"
+  ]
+ },
+ "LIS024": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS024_1.jpg",
+   "salida/nuevos/fotos/LIS024_2.jpg",
+   "salida/nuevos/fotos/LIS024_3.jpg"
+  ]
+ },
+ "LIS026": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS026_1.jpg",
+   "salida/nuevos/fotos/LIS026_2.jpg",
+   "salida/nuevos/fotos/LIS026_3.jpg"
+  ]
+ },
+ "LIS027": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS027_1.jpg",
+   "salida/nuevos/fotos/LIS027_2.jpg",
+   "salida/nuevos/fotos/LIS027_3.jpg"
+  ]
+ },
+ "LIS028": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS028_1.jpg",
+   "salida/nuevos/fotos/LIS028_2.jpg",
+   "salida/nuevos/fotos/LIS028_3.jpg"
+  ]
+ },
+ "LIS029": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS029_1.jpg",
+   "salida/nuevos/fotos/LIS029_2.jpg",
+   "salida/nuevos/fotos/LIS029_3.jpg"
+  ]
+ },
+ "LIS030": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS030_1.jpg",
+   "salida/nuevos/fotos/LIS030_2.jpg",
+   "salida/nuevos/fotos/LIS030_3.jpg"
+  ]
+ },
+ "LIS032": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS032_1.jpg",
+   "salida/nuevos/fotos/LIS032_2.jpg",
+   "salida/nuevos/fotos/LIS032_3.jpg"
+  ]
+ },
+ "LIS033": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS033_1.jpg",
+   "salida/nuevos/fotos/LIS033_2.jpg",
+   "salida/nuevos/fotos/LIS033_3.jpg"
+  ]
+ },
+ "LIS035": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS035_1.jpg",
+   "salida/nuevos/fotos/LIS035_2.jpg",
+   "salida/nuevos/fotos/LIS035_3.jpg"
+  ]
+ },
+ "LIS037": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS037_1.jpg",
+   "salida/nuevos/fotos/LIS037_2.jpg",
+   "salida/nuevos/fotos/LIS037_3.jpg"
+  ]
+ },
+ "LIS040": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS040_1.jpg",
+   "salida/nuevos/fotos/LIS040_2.jpg",
+   "salida/nuevos/fotos/LIS040_3.jpg"
+  ]
+ },
+ "LIS042": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS042_1.jpg",
+   "salida/nuevos/fotos/LIS042_2.jpg",
+   "salida/nuevos/fotos/LIS042_3.jpg"
+  ]
+ },
+ "LIS044": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS044_1.jpg",
+   "salida/nuevos/fotos/LIS044_2.jpg",
+   "salida/nuevos/fotos/LIS044_3.jpg"
+  ]
+ },
+ "LIS045": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS045_1.jpg",
+   "salida/nuevos/fotos/LIS045_2.jpg",
+   "salida/nuevos/fotos/LIS045_3.jpg"
+  ]
+ },
+ "LIS048": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS048_1.jpg",
+   "salida/nuevos/fotos/LIS048_2.jpg",
+   "salida/nuevos/fotos/LIS048_3.jpg"
+  ]
+ },
+ "LIS049": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS049_1.jpg",
+   "salida/nuevos/fotos/LIS049_2.jpg",
+   "salida/nuevos/fotos/LIS049_3.jpg"
+  ]
+ },
+ "LIS050": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS050_1.jpg",
+   "salida/nuevos/fotos/LIS050_2.jpg",
+   "salida/nuevos/fotos/LIS050_3.jpg"
+  ]
+ },
+ "LIS051": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS051_1.jpg",
+   "salida/nuevos/fotos/LIS051_2.jpg",
+   "salida/nuevos/fotos/LIS051_3.jpg"
+  ]
+ },
+ "LIS052": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS052_1.jpg",
+   "salida/nuevos/fotos/LIS052_2.jpg",
+   "salida/nuevos/fotos/LIS052_3.jpg"
+  ]
+ },
+ "LIS054": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS054_1.jpg",
+   "salida/nuevos/fotos/LIS054_2.jpg",
+   "salida/nuevos/fotos/LIS054_3.jpg"
+  ]
+ },
+ "LIS055": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS055_1.jpg",
+   "salida/nuevos/fotos/LIS055_2.jpg",
+   "salida/nuevos/fotos/LIS055_3.jpg"
+  ]
+ },
+ "LIS056": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS056_1.jpg",
+   "salida/nuevos/fotos/LIS056_2.jpg",
+   "salida/nuevos/fotos/LIS056_3.jpg"
+  ]
+ },
+ "LIS059": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS059_1.jpg",
+   "salida/nuevos/fotos/LIS059_2.jpg",
+   "salida/nuevos/fotos/LIS059_3.jpg"
+  ]
+ },
+ "LIS060": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS060_1.jpg",
+   "salida/nuevos/fotos/LIS060_2.jpg",
+   "salida/nuevos/fotos/LIS060_3.jpg"
+  ]
+ },
+ "LIS064": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS064_1.jpg",
+   "salida/nuevos/fotos/LIS064_2.jpg",
+   "salida/nuevos/fotos/LIS064_3.jpg"
+  ]
+ },
+ "LIS065": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS065_1.jpg",
+   "salida/nuevos/fotos/LIS065_2.jpg",
+   "salida/nuevos/fotos/LIS065_3.jpg"
+  ]
+ },
+ "LIS066": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS066_1.jpg",
+   "salida/nuevos/fotos/LIS066_2.jpg",
+   "salida/nuevos/fotos/LIS066_3.jpg"
+  ]
+ },
+ "LIS067": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS067_1.jpg",
+   "salida/nuevos/fotos/LIS067_2.jpg",
+   "salida/nuevos/fotos/LIS067_3.jpg"
+  ]
+ },
+ "LIS068": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS068_1.jpg",
+   "salida/nuevos/fotos/LIS068_2.jpg",
+   "salida/nuevos/fotos/LIS068_3.jpg"
+  ]
+ },
+ "LIS069": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS069_1.jpg",
+   "salida/nuevos/fotos/LIS069_2.jpg",
+   "salida/nuevos/fotos/LIS069_3.jpg"
+  ]
+ },
+ "LIS070": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS070_1.jpg",
+   "salida/nuevos/fotos/LIS070_2.jpg",
+   "salida/nuevos/fotos/LIS070_3.jpg"
+  ]
+ },
+ "LIS071": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS071_1.jpg",
+   "salida/nuevos/fotos/LIS071_2.jpg",
+   "salida/nuevos/fotos/LIS071_3.jpg"
+  ]
+ },
+ "LIS076": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS076_1.jpg",
+   "salida/nuevos/fotos/LIS076_2.jpg",
+   "salida/nuevos/fotos/LIS076_3.jpg"
+  ]
+ },
+ "LIS085": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS085_1.jpg",
+   "salida/nuevos/fotos/LIS085_2.jpg",
+   "salida/nuevos/fotos/LIS085_3.jpg"
+  ]
+ },
+ "LIS086": {
+  "reales": 2,
+  "archivos": [
+   "salida/nuevos/fotos/LIS086_1.jpg",
+   "salida/nuevos/fotos/LIS086_2.jpg",
+   "salida/nuevos/fotos/LIS086_3.jpg"
+  ]
+ },
+ "LIS088": {
+  "reales": 2,
+  "archivos": [
+   "salida/nuevos/fotos/LIS088_1.jpg",
+   "salida/nuevos/fotos/LIS088_2.jpg",
+   "salida/nuevos/fotos/LIS088_3.jpg"
+  ]
+ },
+ "LIS089": {
+  "reales": 2,
+  "archivos": [
+   "salida/nuevos/fotos/LIS089_1.jpg",
+   "salida/nuevos/fotos/LIS089_2.jpg",
+   "salida/nuevos/fotos/LIS089_3.jpg"
+  ]
+ },
+ "LIS090": {
+  "reales": 2,
+  "archivos": [
+   "salida/nuevos/fotos/LIS090_1.jpg",
+   "salida/nuevos/fotos/LIS090_2.jpg",
+   "salida/nuevos/fotos/LIS090_3.jpg"
+  ]
+ },
+ "LIS091": {
+  "reales": 2,
+  "archivos": [
+   "salida/nuevos/fotos/LIS091_1.jpg",
+   "salida/nuevos/fotos/LIS091_2.jpg",
+   "salida/nuevos/fotos/LIS091_3.jpg"
+  ]
+ },
+ "LIS093": {
+  "reales": 2,
+  "archivos": [
+   "salida/nuevos/fotos/LIS093_1.jpg",
+   "salida/nuevos/fotos/LIS093_2.jpg",
+   "salida/nuevos/fotos/LIS093_3.jpg"
+  ]
+ },
+ "LIS094": {
+  "reales": 2,
+  "archivos": [
+   "salida/nuevos/fotos/LIS094_1.jpg",
+   "salida/nuevos/fotos/LIS094_2.jpg",
+   "salida/nuevos/fotos/LIS094_3.jpg"
+  ]
+ },
+ "LIS095": {
+  "reales": 2,
+  "archivos": [
+   "salida/nuevos/fotos/LIS095_1.jpg",
+   "salida/nuevos/fotos/LIS095_2.jpg",
+   "salida/nuevos/fotos/LIS095_3.jpg"
+  ]
+ },
+ "LIS096": {
+  "reales": 2,
+  "archivos": [
+   "salida/nuevos/fotos/LIS096_1.jpg",
+   "salida/nuevos/fotos/LIS096_2.jpg",
+   "salida/nuevos/fotos/LIS096_3.jpg"
+  ]
+ },
+ "LIS099": {
+  "reales": 2,
+  "archivos": [
+   "salida/nuevos/fotos/LIS099_1.jpg",
+   "salida/nuevos/fotos/LIS099_2.jpg",
+   "salida/nuevos/fotos/LIS099_3.jpg"
+  ]
+ },
+ "LIS100": {
+  "reales": 2,
+  "archivos": [
+   "salida/nuevos/fotos/LIS100_1.jpg",
+   "salida/nuevos/fotos/LIS100_2.jpg",
+   "salida/nuevos/fotos/LIS100_3.jpg"
+  ]
+ },
+ "LIS109": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS109_1.jpg",
+   "salida/nuevos/fotos/LIS109_2.jpg",
+   "salida/nuevos/fotos/LIS109_3.jpg"
+  ]
+ },
+ "LIS110": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS110_1.jpg",
+   "salida/nuevos/fotos/LIS110_2.jpg",
+   "salida/nuevos/fotos/LIS110_3.jpg"
+  ]
+ },
+ "LIS111": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS111_1.jpg",
+   "salida/nuevos/fotos/LIS111_2.jpg",
+   "salida/nuevos/fotos/LIS111_3.jpg"
+  ]
+ },
+ "LIS114": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS114_1.jpg",
+   "salida/nuevos/fotos/LIS114_2.jpg",
+   "salida/nuevos/fotos/LIS114_3.jpg"
+  ]
+ },
+ "LIS117": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS117_1.jpg",
+   "salida/nuevos/fotos/LIS117_2.jpg",
+   "salida/nuevos/fotos/LIS117_3.jpg"
+  ]
+ },
+ "LIS118": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS118_1.jpg",
+   "salida/nuevos/fotos/LIS118_2.jpg",
+   "salida/nuevos/fotos/LIS118_3.jpg"
+  ]
+ },
+ "LIS119": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS119_1.jpg",
+   "salida/nuevos/fotos/LIS119_2.jpg",
+   "salida/nuevos/fotos/LIS119_3.jpg"
+  ]
+ },
+ "LIS120": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS120_1.jpg",
+   "salida/nuevos/fotos/LIS120_2.jpg",
+   "salida/nuevos/fotos/LIS120_3.jpg"
+  ]
+ },
+ "LIS121": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS121_1.jpg",
+   "salida/nuevos/fotos/LIS121_2.jpg",
+   "salida/nuevos/fotos/LIS121_3.jpg"
+  ]
+ },
+ "LIS122": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS122_1.jpg",
+   "salida/nuevos/fotos/LIS122_2.jpg",
+   "salida/nuevos/fotos/LIS122_3.jpg"
+  ]
+ },
+ "LIS129": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS129_1.jpg",
+   "salida/nuevos/fotos/LIS129_2.jpg",
+   "salida/nuevos/fotos/LIS129_3.jpg"
+  ]
+ },
+ "LIS131": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/LIS131_1.jpg",
+   "salida/nuevos/fotos/LIS131_2.jpg",
+   "salida/nuevos/fotos/LIS131_3.jpg"
+  ]
+ },
+ "PRO001": {
+  "reales": 2,
+  "archivos": [
+   "salida/nuevos/fotos/PRO001_1.jpg",
+   "salida/nuevos/fotos/PRO001_2.jpg",
+   "salida/nuevos/fotos/PRO001_3.jpg"
+  ]
+ },
+ "PRO008": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/PRO008_1.jpg",
+   "salida/nuevos/fotos/PRO008_2.jpg",
+   "salida/nuevos/fotos/PRO008_3.jpg"
+  ]
+ },
+ "PRO009": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/PRO009_1.jpg",
+   "salida/nuevos/fotos/PRO009_2.jpg",
+   "salida/nuevos/fotos/PRO009_3.jpg"
+  ]
+ },
+ "PRO013": {
+  "reales": 2,
+  "archivos": [
+   "salida/nuevos/fotos/PRO013_1.jpg",
+   "salida/nuevos/fotos/PRO013_2.jpg",
+   "salida/nuevos/fotos/PRO013_3.jpg"
+  ]
+ },
+ "PRO020": {
+  "reales": 1,
+  "archivos": [
+   "salida/nuevos/fotos/PRO020_1.jpg",
+   "salida/nuevos/fotos/PRO020_2.jpg",
+   "salida/nuevos/fotos/PRO020_3.jpg"
+  ]
+ }
+}

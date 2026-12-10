@@ -1,0 +1,25 @@
+{
+  "codigo": "3QS036",
+  "nombre": "Citrato de Potasio líquido 3Q 1000 ml",
+  "presentacion": "Líquido, 1000 ml",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Citrato de potasio de 3Q en presentación líquida, con vitamina B12 y vitamina D.\nPresentación: 1000 ml.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://alimenticios3q.com/producto/citrato-de-potasio-liquido-1000ml/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://alimenticios3q.com/wp-content/uploads/2025/08/DSC1995-scaled.jpg",
+      "pagina": "https://alimenticios3q.com/producto/citrato-de-potasio-liquido-1000ml/"
+    }
+  ],
+  "peso_kg": 1.2,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 27,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

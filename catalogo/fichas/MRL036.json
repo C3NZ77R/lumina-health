@@ -1,0 +1,37 @@
+{
+  "codigo": "MRL036",
+  "nombre": "Esencia Floral Rescate Mineralin Gotas 30 ml",
+  "presentacion": "Frasco con gotero de 30 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Esencia Floral Rescate de la marca Mineralin, preparación líquida de esencias florales en gotas orales.\nPresentación: frasco de 30 ml con gotero.\nComposición: combinación de cinco esencias florales: clemátide, impaciencia, heliantemo, cerasífera y estrella de Belén.\nVía de administración: oral.\nAdvertencias: para más información consulte a su médico o especialista.",
+  "fuentes_descripcion": [
+    "https://tu.mineralin.com.co/producto/rescate-emergencia-30-ml-2/",
+    "https://molinatural.com/producto/rescate-gotas-30-ml-mineralin/",
+    "https://vidanut.com/producto/rescate-gotas-30ml-mineralin/",
+    "https://drogueriaverdeynatural.com/tienda/rescate-gotas-esencia-mineralin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://tu.mineralin.com.co/wp-content/uploads/2020/08/rescateNUEVAIMAGEN2-1.png",
+      "pagina": "https://tu.mineralin.com.co/producto/rescate-emergencia-30-ml-2/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/rescate-NUEVA-IMAGEN.jpg",
+      "pagina": "https://molinatural.com/producto/rescate-gotas-30-ml-mineralin/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-03-at-2.14.07-PM.jpeg",
+      "pagina": "https://vidanut.com/producto/rescate-gotas-30ml-mineralin/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

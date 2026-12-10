@@ -1,0 +1,37 @@
+{
+  "codigo": "JQN012",
+  "nombre": "Cardomarin Jaquin de Francia x 30 Cápsulas",
+  "presentacion": "Caja blíster x 30 cápsulas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Cardomarin es un producto fitoterapéutico en cápsulas del laboratorio Jaquin de Francia, elaborado con extracto de cardo mariano.\nPresentación: caja blíster por 30 cápsulas.\nComposición por cápsula: extracto seco estandarizado de cardo mariano (Silybum marianum L.) 300 mg, equivalente a 80 % de silimarina (240 mg), y excipientes c.s.\nModo de uso: tomar 1 cápsula 2 veces al día, preferiblemente antes de las comidas principales, o según indicación médica.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/cardomarin-jaquin-de-francia-30-capsulas/",
+    "https://misnaturales.com/tienda/7745/",
+    "https://www.variedadesel47.co/cardomarin-x-30-caps-jaquin/",
+    "https://drogueriaverdeynatural.com/tienda/cardomarin-jaquin-de-francia/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/cardomarin-300mg-jaquin-de-francia.jpg",
+      "pagina": "https://www.hebevital.com.co/product/cardomarin-jaquin-de-francia-30-capsulas/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0842-Cardomarin-30-caps-Jaquin-misnaturales-tienda-naturista-medellin-colombia-2.jpg",
+      "pagina": "https://misnaturales.com/tienda/7745/"
+    },
+    {
+      "archivo": "3.webp",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/09/Cardomarin-Jaquin-de-Francia.webp",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/cardomarin-jaquin-de-francia/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

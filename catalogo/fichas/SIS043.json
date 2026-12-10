@@ -1,0 +1,47 @@
+{
+  "codigo": "SIS043",
+  "nombre": "Papayenz Enzimas de Papaya Natural Systems x 100 Softgels",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Papayenz es un suplemento a base de enzimas de papaya en cápsulas blandas, de la marca Millenium Natural Systems.\nPresentación: frasco por 100 softgels.\nComposición: papaya (Carica papaya, fruto en polvo), papaína, bromelia e inulina (Cichorium intybus, raíz en polvo).\nModo de uso: tomar una cápsula diaria antes de las comidas.\nAdvertencias: puede causar hipersensibilidad. No consumir en estado de embarazo y lactancia. Mantener fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/159074486/papayenz-enzimas-de-papaya-x-100-softgels-natural-system",
+    "https://drogueriaverdeynatural.com/tienda/papayenz-enzimas-de-papaya/",
+    "https://misnaturales.com/tienda/papayenz-enzimas-papaya-100-softgels/",
+    "https://molinatural.com/producto/papayenz-100-sg-natural-systems/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/159074487_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/159074486/papayenz-enzimas-de-papaya-x-100-softgels-natural-system"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/159074487_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/159074486/papayenz-enzimas-de-papaya-x-100-softgels-natural-system"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/159074487_03/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/159074486/papayenz-enzimas-de-papaya-x-100-softgels-natural-system"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://media.falabella.com/falabellaCO/159074487_04/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/159074486/papayenz-enzimas-de-papaya-x-100-softgels-natural-system"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0146-Papayenz-millenium-natural-systems-100-cap-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/papayenz-enzimas-papaya-100-softgels/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

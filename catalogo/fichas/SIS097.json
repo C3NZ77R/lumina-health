@@ -1,0 +1,35 @@
+{
+  "codigo": "SIS097",
+  "nombre": "Selenium 250 mcg Natural Systems x 100 Softgels",
+  "presentacion": "x 100 cápsulas blandas (softgels)",
+  "tipo": "suplemento",
+  "registro": "SD2026-0003037-R1",
+  "descripcion": "Suplemento dietario de selenio en cápsulas blandas, marca Natural Systems.\nPresentación: 100 cápsulas blandas.\nComposición por cápsula blanda: selenio 250 mcg y aceite de cártamo 50 mg.\nModo de uso: adultos, tomar 1 cápsula blanda al día, preferiblemente con una comida. No consumir dentro de la hora siguiente a la ingesta de medicamentos. No exceda la dosis recomendada.\nAdvertencias: no consumir en embarazo ni lactancia. Contraindicado en personas con hipersensibilidad a alguno de sus componentes. Si tiene una condición de salud o recibe atención médica, consulte a su médico antes de usarlo. Conservar en su envase original, lejos de la luz y el calor, a menos de 30 °C. No lo use si el sello externo falta, está roto o dañado. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2026-0003037-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-selenium-250-mcg-100-capsulas-mns/",
+    "https://secure.carulla.com/selenium-250-mcg-natutal-systems-100-capsulas-105582845-mp/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/01/Selenium-250-mcg-x-100-Softgels-producto-natural-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-selenium-250-mcg-100-capsulas-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/07/Selenium-250-mcg-x-100-Softgels-etiqueta-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-selenium-250-mcg-100-capsulas-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/27837011/selenium-250-mcg-natutal-systems-100-capsulas.jpg",
+      "pagina": "https://secure.carulla.com/selenium-250-mcg-natutal-systems-100-capsulas-105582845-mp/p"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

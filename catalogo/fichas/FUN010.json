@@ -1,0 +1,43 @@
+{
+  "codigo": "FUN010",
+  "nombre": "Biotina 900 mcg + D-Pantenol Funat x 60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Biotina 900 mcg + D-Pantenol de Funat, suplemento dietario en cápsulas blandas con magnesio, vitamina E y selenio.\nPresentación: frasco con 60 softgels (cápsulas blandas).\nComposición: biotina (900 mcg por cápsula), D-pantenol, magnesio, vitamina E y selenio.\nModo de uso: tomar 1 cápsula blanda al día, preferiblemente con una comida principal. Cada frasco de la marca Funat trae 60 unidades.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://funat.co/producto/biotina-900-mcg-d-pantenol-60-softgels/",
+    "https://www.hebevital.com.co/product/biotina-d-pantenol-funat-60-softgels/",
+    "https://misnaturales.com/tienda/biotina-900-mcg-d-pantenol-60-soft-funat/",
+    "https://naturistaacosta.com/producto/biotina-900-mcg-pantenol-magnesio-vitamina-e-selenio-x60-funat/",
+    "https://molinatural.com/producto/biotina-900-mcg-d-pantenol-60-sg-funat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://funat.co/wp-content/uploads/2023/03/Biotina-900mcg-d-pantenol-cerrada.jpg",
+      "pagina": "https://funat.co/producto/biotina-900-mcg-d-pantenol-60-softgels/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://funat.co/wp-content/uploads/2023/03/Biotina-900mcg-d-pantenol-abierta.jpg",
+      "pagina": "https://funat.co/producto/biotina-900-mcg-d-pantenol-60-softgels/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/Biotina-900-mcg-D-Pantenol-funat-60-softgels.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/biotina-d-pantenol-funat-60-softgels/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/08/Biotina-900-mcg-Pantenol-Magnesio-Vitamina-E-Selenio-x60-Funat.png",
+      "pagina": "https://naturistaacosta.com/producto/biotina-900-mcg-pantenol-magnesio-vitamina-e-selenio-x60-funat/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

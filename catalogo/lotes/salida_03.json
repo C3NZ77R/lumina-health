@@ -1,0 +1,387 @@
+[
+ {
+  "codigo": "NMD033",
+  "incluir": false,
+  "motivo": "el único candidato no declara los 800 g en título, texto ni imágenes"
+ },
+ {
+  "codigo": "NMD040",
+  "incluir": false,
+  "motivo": "el único candidato no declara los 120 ml"
+ },
+ {
+  "codigo": "NMD041",
+  "incluir": false,
+  "motivo": "el único candidato no declara los 360 ml"
+ },
+ {
+  "codigo": "NMD042",
+  "incluir": false,
+  "motivo": "el candidato es «Vitacerbin-A» y la bodega dice «Vitalcerbina Vitcerby»; no se puede confirmar que sea el mismo producto"
+ },
+ {
+  "codigo": "NMD043",
+  "incluir": false,
+  "motivo": "el candidato es «Vitacerbin-A» y la bodega dice «Vitalcerbina Vitcer»; no se puede confirmar que sea el mismo producto"
+ },
+ {
+  "codigo": "NMD049",
+  "incluir": false,
+  "motivo": "se pide x12 ampolletas; los candidatos son jarabe y polvo"
+ },
+ {
+  "codigo": "BOT031",
+  "incluir": false,
+  "motivo": "el candidato es un protector labial, no el protector solar SPF61 x50 g"
+ },
+ {
+  "codigo": "BOT035",
+  "incluir": false,
+  "motivo": "el candidato es un jabón, no la aplicación vitamina E + aloe x15"
+ },
+ {
+  "codigo": "BOT044",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Whey Protein Botanitas 250 g",
+  "nombre_corto": "Whey Protein Botanitas 250 g",
+  "presentacion": "Envase x 250 g",
+  "tipo": "desconocido",
+  "descripcion": "Whey Protein (proteína) de la marca Botanitas.\nPresentación: contenido de 250 g.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.35,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 14,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "BOT046",
+  "incluir": false,
+  "motivo": "el candidato es un protector labial, no el protector solar SPF40 spray x100 g"
+ },
+ {
+  "codigo": "BOT049",
+  "incluir": false,
+  "motivo": "la fuente escribe «Disidrol» y atribuye la loción a la marca Kosmaderm, no Botanitas; marca dudosa"
+ },
+ {
+  "codigo": "BOT056",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Caléndula Botanitas x 100 cápsulas",
+  "nombre_corto": "Caléndula Botanitas x 100 cápsulas",
+  "presentacion": "Frasco x 100 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Caléndula en cápsulas de la marca Botanitas, elaborada a base de la planta Calendula officinalis.\nPresentación por 100 cápsulas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": "PFM2020-0002716",
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "BOT070",
+  "incluir": false,
+  "motivo": "los candidatos son de otros productos (combo de magnesio y crema dental)"
+ },
+ {
+  "codigo": "BOT071",
+  "incluir": false,
+  "motivo": "los candidatos son de otros productos (labiales y omega)"
+ },
+ {
+  "codigo": "BOT072",
+  "incluir": false,
+  "motivo": "los candidatos son desodorante de 60 g sin aluminio, no antitranspirante de 60 ml"
+ },
+ {
+  "codigo": "BOT074",
+  "incluir": false,
+  "motivo": "el único candidato es un clon de obsequio de la tienda y no declara los 30 ml"
+ },
+ {
+  "codigo": "FIT001",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "Fitocol-Logo.png"
+  ],
+  "nombre": "Borochón Fitocol borojó y chontaduro 500 ml",
+  "nombre_corto": "Borochón Fitocol 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "descripcion": "Borochón de la marca Fitocol, producto con jugo de borojó y jugo de chontaduro.\nPresentación: frasco por 500 ml.\nIngredientes: agua purificada, jugo de chontaduro, jugo de borojó, glicerina, miel de abejas, color caramelo, proteína hidrolizada de soya, benzoato de sodio, vitamina C, vitamina E, nicotinamida, vitamina B6, sabor idéntico al natural a guaraná, vitamina B1 y vitamina A.\nModo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "FIT004",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Dretox Vitta Fitocol x 3 frascos de 30 ml",
+  "nombre_corto": "Dretox Vitta Fitocol 3 x 30 ml",
+  "presentacion": "3 frascos x 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Dretox Vitta de la marca Fitocol, conjunto de tres productos en gotas: Gastrovitta, Colagovitta y Renavitta.\nPresentación: Gastrovitta 30 ml, Colagovitta 30 ml y Renavitta 30 ml.\nModo de uso: mezclar 15 gotas de cada producto en una botella con 500 ml de agua y consumir durante el transcurso del día. Antes de usar, agitar el envase golpeando contra la palma de la mano.\nAdvertencias: conservar en un ambiente fresco y seco. No exponer a temperaturas superiores a 30 °C. Mantener alejado de equipos electrónicos y eléctricos. Mantener fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.3,
+  "largo_cm": 12,
+  "ancho_cm": 5,
+  "alto_cm": 12
+ },
+ {
+  "codigo": "FIT005",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "Fitocol-Logo.png"
+  ],
+  "nombre": "Rescate Fitocol esencia floral gotas 20 ml",
+  "nombre_corto": "Rescate Fitocol gotas 20 ml",
+  "presentacion": "Frasco gotero x 20 ml",
+  "tipo": "desconocido",
+  "descripcion": "Rescate de la marca Fitocol, esencia floral en gotas.\nPresentación: frasco por 20 ml.\nComposición: Cerasifera, Clematide, Estrella de Belén, Heliantemo e Impaciencia.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FIT006",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "Fitocol-Logo.png"
+  ],
+  "nombre": "Nerviux Panicuss Fitocol gotas 30 ml",
+  "nombre_corto": "Nerviux Panicuss Fitocol gotas 30 ml",
+  "presentacion": "Frasco gotero x 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Nerviux Panicuss de la marca Fitocol, esencia floral en gotas.\nPresentación: frasco por 30 ml.\nComponentes: Chamomilla, Coffea arabica, Hypericum perforatum y Valeriana officinalis.\nModo de uso: tomar de 10 a 15 gotas en un vaso de agua o directamente bajo la lengua, 2 a 3 veces al día o según la recomendación de un profesional de la salud.\nAdvertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FIT008",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "Fitocol-Logo.png"
+  ],
+  "nombre": "Equinácea purpurea Fitocol gotas 60 ml",
+  "nombre_corto": "Equinácea Fitocol gotas 60 ml",
+  "presentacion": "Frasco gotero x 60 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Equinacea purpurea (Echinacea) de la marca Fitocol, en gotas.\nPresentación: frasco por 60 ml.\nComposición: tintura de raíz de Echinacea 1:5, 59,6 ml.\nProducto de venta libre.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": "PFT2019-0002672",
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FIT011",
+  "incluir": false,
+  "motivo": "los candidatos son «Amecol» y la bodega dice «Amebacol»; el registro tampoco lista ese nombre"
+ },
+ {
+  "codigo": "FIT012",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "Fitocol-Logo.png"
+  ],
+  "nombre": "L-Carchite L-Carnitina Fitocol x 60 cápsulas",
+  "nombre_corto": "L-Carchite Fitocol x 60 cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "L-Carchite L-Carnitina de la marca Fitocol, en cápsulas.\nPresentación: frasco por 60 cápsulas.\nIngredientes: polvo de semillas de linaza, polvo de semillas de psyllium, polvo deshidratado de hojas de té verde, polvo seco del fruto de berenjena, polvo seco de chitosan, L-carnitina, vitamina C, yoduro de potasio y cloruro de cromo.\nModo de uso: 3 cápsulas al día.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños. Puede causar hipersensibilidad; no usar en caso de hipersensibilidad a alguno de sus componentes.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FIT013",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "Fitocol-Logo.png"
+  ],
+  "nombre": "Totumo Fitocol 240 ml",
+  "nombre_corto": "Totumo Fitocol 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Totumo de la marca Fitocol.\nPresentación: frasco por 240 ml.\nComposición: totumo.\nProducto de venta libre.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": "PFT2023-0002913",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FIT014",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "Fitocol-Logo.png"
+  ],
+  "nombre": "Passiflora Fitocol gotas 60 ml",
+  "nombre_corto": "Passiflora Fitocol gotas 60 ml",
+  "presentacion": "Frasco gotero x 60 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Passiflora de la marca Fitocol, en gotas.\nPresentación: frasco por 60 ml.\nComposición: pasiflora.\nProducto de venta libre.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FIT015",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "Fitocol-Logo.png"
+  ],
+  "nombre": "Valeriana Compuesta Fitocol gotas 60 ml",
+  "nombre_corto": "Valeriana Compuesta Fitocol 60 ml",
+  "presentacion": "Frasco gotero x 60 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Valeriana Compuesta de la marca Fitocol, en gotas.\nPresentación: frasco por 60 ml.\nProducto de venta libre.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FIT022",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "fitocol-1.png"
+  ],
+  "nombre": "Magycol Spray Fitocol 120 ml",
+  "nombre_corto": "Magycol Spray Fitocol 120 ml",
+  "presentacion": "Spray x 120 ml",
+  "tipo": "cosmetico",
+  "descripcion": "Magycol Spray de la marca Fitocol.\nPresentación: spray por 120 ml.\nComposición: árnica, romero, tomillo, caléndula, manzanilla, salvia, eucaliptus, gentiana, melissa, sauce, castaño de Indias, pronto alivio, harpagofitos, mentol y methyl salicylate.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.2,
+  "largo_cm": 5,
+  "ancho_cm": 5,
+  "alto_cm": 17,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FIT026",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "RapiFiber-Fitocol.webp",
+   "Fitocol-Logo.png"
+  ],
+  "nombre": "Rapifiber fibra Fitocol 500 g",
+  "nombre_corto": "Rapifiber fibra Fitocol 500 g",
+  "presentacion": "Tarro x 500 g",
+  "tipo": "alimento",
+  "descripcion": "Rapifiber (fibra) de la marca Fitocol.\nPresentación: tarro por 500 g.\nIngredientes: salvado de trigo, germen de trigo, avena molida, linaza molida, psyllium, fibra de naranja, fibra de manzana, sabor artificial, C.M.C. y benzoato de sodio.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FIT027",
+  "incluir": false,
+  "motivo": "la única fuente cubre 100 g y 500 g y su única foto no permite confirmar que sea la de 100 g"
+ },
+ {
+  "codigo": "FIT028",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "fitocol-1.png"
+  ],
+  "nombre": "Vitagel Fitocol colágeno hidrolizado polvo 400 g",
+  "nombre_corto": "Vitagel Fitocol colágeno 400 g",
+  "presentacion": "Frasco en polvo x 400 g",
+  "tipo": "alimento",
+  "descripcion": "Vitagel de la marca Fitocol, producto en polvo con colágeno hidrolizado.\nPresentación: frasco de polvo por 400 g.\nIngredientes: colágeno hidrolizado, maltodextrina, vitamina C e hidroxiprolina e hidroxilisina (aminoácidos).\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 11,
+  "ancho_cm": 11,
+  "alto_cm": 16,
+  "ficha_corta": true
+ }
+]

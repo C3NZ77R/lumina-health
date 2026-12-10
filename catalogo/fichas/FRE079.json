@@ -1,0 +1,31 @@
+{
+  "codigo": "FRE079",
+  "nombre": "Esencia Floral Estrella de Belén Natural Freshly 25 ml",
+  "presentacion": "Frasco x 25 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Esencia floral Estrella de Belén de Natural Freshly, elaborada con macerado natural de flores.\nPresentación: frasco de 25 ml en gotas.\nComposición: esencia floral de estrella de Belén.\nModo de uso: aplicar de 7 a 13 gotas debajo de la lengua, 3 veces al día, tanto en adultos como en niños. Respete las indicaciones del rótulo.\nAdvertencias: no usar si hay alergia conocida a alguno de los componentes. Almacenar en un lugar fresco y seco, fuera del alcance de los niños.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/esencia-estrella-de-belen-natural-freshly/",
+    "https://www.variedadesel47.co/esencia-estrella-de-belen-x-25ml-freshly/",
+    "https://naturlinecolombia.com.co/inicio/662-esencia-estrella-de-belenenvios-a-colombia-fco25ml-natural-freshly.html"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/ESENCIA_ESTRELLA_DE_BELEN_X_25ML_FRESHLY_1024x1024@2x.webp",
+      "pagina": "https://www.hebevital.com.co/product/esencia-estrella-de-belen-natural-freshly/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://naturlinecolombia.com.co/1194-large_default/esencia-estrella-de-belenenvios-a-colombia-fco25ml-natural-freshly.jpg",
+      "pagina": "https://naturlinecolombia.com.co/inicio/662-esencia-estrella-de-belenenvios-a-colombia-fco25ml-natural-freshly.html"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

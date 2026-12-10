@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Lumina Health · Plan TikTok y Reels</title>
+<style>
+@font-face{font-family:Anton;src:url(anton-0.woff2) format('woff2')}
+@font-face{font-family:Inter;src:url(inter-1.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:Yellowtail;src:url(yellowtail-2.woff2) format('woff2')}
+:root{--deep:#06140f;--ink:#0b3d2e;--green:#1fa971;--mint:#bfebd8;--sun:#ffd23f;--cream:#f5f8f3;--red:#ff6b5a;
+  --line:rgba(191,235,216,.16);--card:rgba(191,235,216,.06);--soft:rgba(245,248,243,.72)}
+@page{size:1280px 720px;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--deep)}
+body{font-family:Inter,sans-serif;color:var(--cream);-webkit-print-color-adjust:exact;print-color-adjust:exact;font-size:17px;line-height:1.45}
+.p{width:1280px;height:720px;position:relative;overflow:hidden;page-break-after:always;padding:64px 72px 70px;
+  background:radial-gradient(1100px 600px at 100% 0%,rgba(31,169,113,.20),transparent 60%),radial-gradient(800px 500px at 0% 100%,rgba(255,210,63,.07),transparent 60%),var(--deep)}
+.p.alt{background:radial-gradient(900px 600px at 0% 0%,rgba(191,235,216,.14),transparent 60%),var(--ink)}
+.top{position:absolute;top:28px;left:72px;right:72px;display:flex;justify-content:space-between;font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--mint);opacity:.85}
+.top b{color:var(--sun);font-weight:700}
+.foot{position:absolute;bottom:26px;left:72px;right:72px;display:flex;justify-content:space-between;font-size:12px;color:rgba(191,235,216,.55);letter-spacing:.04em}
+.kick{font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--green);font-weight:700;margin-bottom:10px}
+h1,h2{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;line-height:.98;letter-spacing:.005em}
+h2{font-size:54px;margin-bottom:26px}
+h2 em,h1 em{font-style:normal;color:var(--sun)}
+.script{font-family:Yellowtail,cursive;color:var(--sun);text-transform:none;font-size:1.05em;letter-spacing:0}
+.lead{font-size:20px;color:var(--soft);max-width:760px}
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px 24px}
+.card h3{font-size:19px;font-weight:750;margin-bottom:6px;color:#fff}
+.card p,.card li{color:var(--soft);font-size:15.5px}
+.num{font-family:Anton;font-size:58px;line-height:1;color:var(--sun)}
+.num small{font-family:Inter;font-size:16px;color:var(--mint);font-weight:600;margin-left:6px}
+.chip{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 11px;border-radius:99px;background:rgba(31,169,113,.18);color:var(--mint);border:1px solid rgba(31,169,113,.45)}
+.chip.sun{background:rgba(255,210,63,.14);color:var(--sun);border-color:rgba(255,210,63,.45)}
+.chip.red{background:rgba(255,107,90,.14);color:#ffb1a6;border-color:rgba(255,107,90,.45)}
+.chip.mint{background:rgba(191,235,216,.12)}
+ul.ck{list-style:none}
+ul.ck li{position:relative;padding-left:30px;margin:9px 0;color:var(--soft);font-size:16px}
+ul.ck li:before{content:"";position:absolute;left:0;top:3px;width:18px;height:18px;border-radius:6px;background:var(--green)}
+ul.ck li:after{content:"";position:absolute;left:6px;top:6px;width:5px;height:9px;border:solid var(--deep);border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+ul.no li:before{background:var(--red)}
+ul.no li:after{left:4px;top:11px;width:10px;height:0;border-width:0 0 2.5px 0;transform:none}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:14.5px}
+th{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--green);text-align:left;padding:0 14px 10px;font-weight:700}
+td{padding:11px 14px;border-top:1px solid var(--line);color:var(--soft);vertical-align:top}
+td b{color:#fff}
+.bar{height:10px;border-radius:9px;background:rgba(191,235,216,.12);overflow:hidden;margin-top:14px}
+.bar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--green),var(--sun))}
+.wm{font-family:Anton;letter-spacing:.32em;font-size:15px;color:var(--mint)}
+.phone{width:236px;height:420px;border-radius:34px;border:7px solid #0f241c;box-shadow:0 30px 60px rgba(0,0,0,.45),0 0 0 1px var(--line);overflow:hidden;position:relative;background:#000}
+.phone img{width:100%;height:100%;object-fit:cover}
+.tag{position:absolute;font-size:11px;font-weight:700;background:rgba(6,20,15,.75);color:var(--mint);padding:4px 9px;border-radius:99px}
+.poster{border-radius:16px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.4);border:1px solid var(--line)}
+.poster img{display:block;width:100%}
+.big{font-family:Anton;text-transform:uppercase;font-size:118px;line-height:.92}
+.tl{display:grid;grid-template-columns:repeat(8,1fr);gap:10px;margin-top:8px}
+.tl .w{border-radius:18px;padding:16px 14px;background:var(--card);border:1px solid var(--line);min-height:250px;position:relative}
+.tl .w.hot{background:rgba(255,210,63,.10);border-color:rgba(255,210,63,.45)}
+.tl .n{font-family:Anton;font-size:34px;color:var(--sun);line-height:1}
+.tl .d{font-size:12px;color:var(--mint);margin:4px 0 10px;letter-spacing:.04em}
+.tl h4{font-size:15px;color:#fff;margin-bottom:6px}
+.tl p{font-size:12.5px;color:var(--soft);line-height:1.4}
+.vid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.v{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;min-height:215px;justify-content:space-between;display:flex;flex-direction:column;gap:8px}
+.v .h{display:flex;justify-content:space-between;align-items:center}
+.v .n{font-family:Anton;font-size:30px;color:var(--sun);line-height:1}
+.v q{font-size:20px;font-weight:700;color:#fff;quotes:"«" "»";line-height:1.3}
+.v .m{font-size:14px;color:var(--mint);opacity:.85}
+.v .w{font-size:13.5px;color:#ffb1a6}
+.seg{display:flex;height:64px;border-radius:16px;overflow:hidden;margin:10px 0 8px}
+.seg div{display:flex;flex-direction:column;justify-content:center;padding:0 16px;font-size:13px;color:var(--deep);font-weight:700}
+.seg div span{font-weight:500;font-size:12px;opacity:.8}
+.toc{columns:2;column-gap:60px;margin-top:8px}
+.toc div{break-inside:avoid;display:flex;gap:18px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--line);font-size:18px}
+.toc span{font-family:Anton;color:var(--sun);font-size:22px;width:38px}
+.tight td{padding:6px 14px}
+.note{font-size:13px;color:rgba(191,235,216,.7)}
+.quote{font-size:26px;font-weight:700;line-height:1.3;color:#fff}
+</style>
+</head>
+<body>
+
+<!-- 1 PORTADA -->
+<section class="p" style="padding:0;background:radial-gradient(900px 700px at 80% 20%,rgba(31,169,113,.35),transparent 60%),radial-gradient(700px 500px at 10% 100%,rgba(255,210,63,.14),transparent 60%),var(--deep)">
+  <div style="position:absolute;left:72px;top:64px" class="wm">LUMINA HEALTH</div>
+  <div style="position:absolute;left:72px;top:170px;width:700px">
+    <div class="kick">Plan de implementación · Diciembre 2026 a febrero 2027</div>
+    <h1 style="font-size:124px">TikTok<br>y <em>Reels</em></h1>
+    <div class="script" style="font-size:54px;margin-top:6px">la bodega se vuelve contenido</div>
+    <p class="lead" style="margin-top:22px;font-size:19px">Qué publicamos, cómo lo grabamos, cuánto pautamos y cómo medimos. Las primeras 5 páginas son el resumen para el equipo; el resto es el detalle para ejecutarlo.</p>
+  </div>
+  <div style="position:absolute;right:250px;top:110px;transform:rotate(-5deg)" class="phone"><img src="img/vid_belleza.jpg"></div>
+  <div style="position:absolute;right:70px;top:190px;transform:rotate(6deg)" class="phone"><img src="img/vid_parael.jpg"></div>
+  <div class="foot" style="bottom:28px"><span>Preparado para el equipo de Lumina Health</span><span>Documento interno · nada de esto está publicado todavía</span></div>
+</section>
+
+<!-- 2 EN UN MINUTO -->
+<section class="p">
+  <div class="top"><span><b>01</b> · Resumen</span><span>El plan en un minuto</span></div>
+  <div class="grid" style="grid-template-columns:1.05fr 1fr;gap:56px;margin-top:22px">
+    <div>
+      <div class="kick">La idea</div>
+      <h2 style="font-size:58px">Gente real empacando pedidos <em>vende más</em> que cualquier anuncio bonito</h2>
+      <p class="lead" style="font-size:18px">El cliente de contraentrega duda de si la tienda existe. Nuestra ventaja es la bodega: cajas, guías y pedidos saliendo todos los días. Con eso grabamos 10 a 12 videos en una jornada a la semana, los publicamos en TikTok e Instagram y los 3 que más retengan pasan a pauta.</p>
+      <div style="margin-top:26px;display:flex;gap:10px;flex-wrap:wrap">
+        <span class="chip sun">1. Abrir la tienda</span><span class="chip sun">2. Grabar la tanda 1</span><span class="chip sun">3. Probar pauta 7 días</span>
+      </div>
+    </div>
+    <div class="grid g2" style="align-content:start">
+      <div class="card"><div class="num">1<small>al día</small></div><h3 style="margin-top:10px">Video en TikTok</h3><p>Todos los días, desde el 15 de diciembre.</p></div>
+      <div class="card"><div class="num">5<small>por semana</small></div><h3 style="margin-top:10px">Reels en Instagram</h3><p>Compartidos a Facebook y a Historias.</p></div>
+      <div class="card"><div class="num">12<small>videos</small></div><h3 style="margin-top:10px">Por jornada</h3><p>Un día de grabación a la semana en la bodega.</p></div>
+      <div class="card"><div class="num">150<small>mil COP/día</small></div><h3 style="margin-top:10px">Prueba de pauta</h3><p>7 días, 100 mil en Meta y 50 mil en TikTok. Propuesta: lo fija Camilo.</p></div>
+    </div>
+  </div>
+  <div class="foot"><span>Lumina Health · Plan TikTok y Reels</span><span class="pg"></span></div>
+</section>
+
+<!-- 3 PILARES -->
+<section class="p alt">
+  <div class="top"><span><b>02</b> · Resumen</span><span>Qué publicamos</span></div>
+  <div class="kick" style="margin-top:20px">Cuatro pilares de contenido</div>
+  <h2>De cada 10 videos, <em>así se reparten</em></h2>
+  <div class="grid g4">
+    <div class="card"><span class="chip">Bodega · 30%</span><h3 style="margin-top:14px;font-size:22px">Confianza</h3><p>Empaque, guías, pedidos del día, la transportadora recogiendo. Prueba de que existimos y despachamos.</p><div class="bar"><i style="width:100%"></i></div></div>
+    <div class="card"><span class="chip">Rutina · 30%</span><h3 style="margin-top:14px;font-size:22px">Uso real</h3><p>El producto en la mesa de noche, el desayuno, la cartera. Que la gente se vea usándolo.</p><div class="bar"><i style="width:100%"></i></div></div>
+    <div class="card"><span class="chip">Etiqueta · 20%</span><h3 style="margin-top:14px;font-size:22px">Autoridad</h3><p>Cómo leer el registro INVIMA, cuánto trae, cómo se toma. Enseñamos sin prometer curas.</p><div class="bar"><i style="width:66%"></i></div></div>
+    <div class="card"><span class="chip sun">Oferta · 20%</span><h3 style="margin-top:14px;font-size:22px">Venta</h3><p>Combos de regalo, unboxing contraentrega y fecha de corte de Navidad. Es el material de pauta.</p><div class="bar"><i style="width:66%"></i></div></div>
+  </div>
+  <div class="card" style="margin-top:20px;display:flex;gap:30px;align-items:center">
+    <div class="quote" style="font-size:21px;flex:1">Estilo: pantalla completa, voz real, luz natural y subtítulos simples. Sin efectos, destellos ni sonidos añadidos. Siempre la misma persona en cámara.</div>
+    <span class="chip red">Nada de avatares de IA haciéndose pasar por clientes</span>
+  </div>
+  <div class="foot"><span>Lumina Health · Plan TikTok y Reels</span><span class="pg"></span></div>
+</section>
+
+<!-- 4 RUTA 8 SEMANAS -->
+<section class="p">
+  <div class="top"><span><b>03</b> · Resumen</span><span>Hoja de ruta</span></div>
+  <div class="kick" style="margin-top:20px">8 semanas, del 8 de diciembre al 1 de febrero</div>
+  <h2>Navidad primero, <em>propósitos</em> después</h2>
+  <div class="tl">
+    <div class="w hot"><div class="n">1</div><div class="d">8 al 14 dic</div><h4>Abrir</h4><p>Tienda abierta, cuentas y píxeles listos, tanda 1 grabada, video de muestra aprobado.</p></div>
+    <div class="w hot"><div class="n">2</div><div class="d">15 al 21 dic</div><h4>Navidad</h4><p>1 video diario. Prueba de pauta de 7 días. Corte de envíos el 20.</p></div>
+    <div class="w"><div class="n">3</div><div class="d">22 al 28 dic</div><h4>Cierre</h4><p>Remarketing, «llega para Año Nuevo», primer informe.</p></div>
+    <div class="w"><div class="n">4</div><div class="d">29 dic al 4 ene</div><h4>Propósitos</h4><p>Combo Energía de enero en pauta. Creatina en orgánico.</p></div>
+    <div class="w"><div class="n">5</div><div class="d">5 al 11 ene</div><h4>Escalar</h4><p>Más presupuesto a los ganadores. Reseñas de los primeros clientes.</p></div>
+    <div class="w"><div class="n">6</div><div class="d">12 al 18 ene</div><h4>Clases</h4><p>Combo Niños sanos. Tanda 2 de videos.</p></div>
+    <div class="w"><div class="n">7</div><div class="d">19 al 25 ene</div><h4>Precios</h4><p>Revisar la regla de precios con datos reales de conversión.</p></div>
+    <div class="w"><div class="n">8</div><div class="d">26 ene al 1 feb</div><h4>Balance</h4><p>Informe de ventas, costo por pedido y recompra. Plan de febrero.</p></div>
+  </div>
+  <p class="note" style="margin-top:18px">La tienda tiene que estar abierta el 14 de diciembre para alcanzar una semana de ventas de Navidad antes del corte del 20.</p>
+  <div class="foot"><span>Lumina Health · Plan TikTok y Reels</span><span class="pg"></span></div>
+</section>
+
+<!-- 5 METAS Y EQUIPO -->
+<section class="p alt">
+  <div class="top"><span><b>04</b> · Resumen</span><span>Metas y responsables</span></div>
+  <div class="grid g2" style="gap:44px;margin-top:20px">
+    <div>
+      <div class="kick">Cómo sabemos que funciona</div>
+      <h2 style="font-size:46px">Metas <em>iniciales</em></h2>
+      <table>
+        <tr><th>Métrica</th><th>Meta</th></tr>
+        <tr><td><b>Retención a 3 s</b></td><td>30% o más para pasar a pauta</td></tr>
+        <tr><td><b>Pedidos por día</b></td><td>5 en la semana 2, 15 en la semana 6</td></tr>
+        <tr><td><b>Costo por pedido</b></td><td>Mitad de la ganancia bruta del producto</td></tr>
+        <tr><td><b>Entregados y pagados</b></td><td>75% o más de los despachados</td></tr>
+        <tr><td><b>Reseñas reales</b></td><td>30 al final de enero</td></tr>
+      </table>
+      <p class="note" style="margin-top:10px">Son supuestos para una tienda nueva. Se ajustan con los datos de las semanas 2 y 3.</p>
+    </div>
+    <div>
+      <div class="kick">Quién hace qué</div>
+      <h2 style="font-size:46px">El <em>equipo</em></h2>
+      <table>
+        <tr><th>Quién</th><th>Qué</th></tr>
+        <tr><td><b>Camilo</b></td><td>Plan de Shopify, presupuesto de pauta, aprobar el video de muestra</td></tr>
+        <tr><td><b>Juan</b></td><td>Productos del ecommerce y revisión de combos</td></tr>
+        <tr><td><b>Miguel</b></td><td>Avisar qué se mueve más en Dropi para llevarlo a video</td></tr>
+        <tr><td><b>Persona en cámara</b></td><td>Por definir: una jornada de grabación por semana</td></tr>
+        <tr><td><b>Bodega</b></td><td>Dejar grabar el despacho y empacar los combos</td></tr>
+        <tr><td><b>Claude</b></td><td>Guiones, edición, textos, pósters e informe semanal</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="foot"><span>Lumina Health · Plan TikTok y Reels</span><span class="pg"></span></div>
+</section>
+
+<!-- 6 DIVISOR -->
+<section class="p" style="background:radial-gradient(900px 600px at 50% 50%,rgba(31,169,113,.28),transparent 65%),var(--deep)">
+  <div class="top"><span><b>Parte 2</b></span><span>Detalle para ejecutar</span></div>
+  <div style="margin-top:40px">
+    <div class="script" style="font-size:46px">ahora sí,</div>
+    <div class="big">El plan <span style="color:var(--sun)">completo</span></div>
+  </div>
+  <div class="toc" style="margin-top:34px">
+    <div><span>05</span>Antes de publicar el primer video</div>
+    <div><span>06</span>Perfil y cuentas</div>
+    <div><span>07</span>Reglas de grabación</div>
+    <div><span>08</span>Anatomía de un video</div>
+    <div><span>09</span>Los 12 videos de la primera tanda</div>
+    <div><span>10</span>Semana de producción</div>
+    <div><span>11</span>TikTok contra Reels</div>
+    <div><span>12</span>Pauta, presupuesto y cortes</div>
+    <div><span>13</span>Material que ya está listo</div>
+    <div><span>14</span>Comentarios, mensajes y WhatsApp</div>
+    <div><span>15</span>Qué no decir</div>
+    <div><span>16</span>Métricas, riesgos y pendientes</div>
+  </div>
+  <div class="foot"><span>Lumina Health · Plan TikTok y Reels</span><span class="pg"></span></div>
+</section>
+
+<!-- 7 ANTES DE PUBLICAR -->
+<section class="p alt">
+  <div class="top"><span><b>05</b> · Detalle</span><span>Antes de publicar</span></div>
+  <div class="kick" style="margin-top:20px">Ningún video sirve si el link no vende</div>
+  <h2>Lista de <em>arranque</em></h2>
+  <div class="grid g2" style="gap:24px">
+    <div class="card">
+      <h3>Tienda</h3>
+      <ul class="ck">
+        <li>Plan de Shopify activo y contraseña quitada</li>
+        <li>Pago contraentrega funcionando (recomendado: por Dropi)</li>
+        <li>Formulario corto: nombre, celular, ciudad, dirección</li>
+        <li>Botón flotante de WhatsApp con el número de ventas</li>
+        <li>Combos creados con su ficha y su foto</li>
+        <li>Pedido de prueba completo: compra, guía, entrega y recaudo</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Medición y cuentas</h3>
+      <ul class="ck">
+        <li>Píxel de TikTok y de Meta desde sus apps oficiales de Shopify</li>
+        <li>Eventos probados: ver producto, carrito, pago y compra</li>
+        <li>TikTok como cuenta de empresa (TikTok Business Center)</li>
+        <li>Instagram profesional unido a la página de Facebook en Meta Business Suite</li>
+        <li>Catálogo de Meta sincronizado para etiquetar productos en Reels</li>
+        <li>Solo audios de la librería comercial de TikTok y de Meta</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Lumina Health · Plan TikTok y Reels</span><span class="pg"></span></div>
+</section>
+
+<!-- 8 PERFIL -->
+<section class="p">
+  <div class="top"><span><b>06</b> · Detalle</span><span>Perfil y cuentas</span></div>
+  <div class="grid" style="grid-template-columns:1fr 330px;gap:50px;margin-top:20px">
+    <div>
+      <div class="kick">Lo primero que mira quien llega de un video</div>
+      <h2 style="font-size:46px">Un perfil que <em>da confianza</em> en 3 segundos</h2>
+      <table>
+        <tr><th style="width:190px">Elemento</th><th>Qué va</th></tr>
+        <tr><td><b>Nombre</b></td><td>Lumina Health (igual en TikTok, Instagram y Facebook). Usuario: por definir, el mismo en las tres.</td></tr>
+        <tr><td><b>Foto</b></td><td>El logo sobre fondo verde de la marca, que se lea en un círculo pequeño.</td></tr>
+        <tr><td><b>Bio</b></td><td>«Suplementos, vitaminas y cuidado personal 🌿 Envíos a toda Colombia. Pagas cuando te llega.»</td></tr>
+        <tr><td><b>Link</b></td><td>La tienda con dominio propio, no el link de myshopify.</td></tr>
+        <tr><td><b>Contacto</b></td><td>Botón de WhatsApp de ventas en ambas cuentas.</td></tr>
+        <tr><td><b>Destacadas</b></td><td>Cómo pedir · Envíos · Bodega · Combos · Reseñas reales.</td></tr>
+        <tr><td><b>Fijados</b></td><td>Arriba del perfil: pedido contraentrega, bodega y el combo del momento.</td></tr>
+      </table>
+    </div>
+    <div style="padding-top:0">
+      <div class="phone" style="width:290px;height:500px;background:var(--cream);color:var(--ink);padding:26px 20px">
+        <div style="display:flex;gap:14px;align-items:center">
+          <div style="width:74px;height:74px;border-radius:50%;background:var(--ink);display:grid;place-items:center;color:var(--mint);font-family:Anton;font-size:30px">L</div>
+          <div style="font-size:12px;line-height:1.5"><b style="font-size:15px">Lumina Health</b><br>Tienda de suplementos</div>
+        </div>
+        <p style="font-size:12.5px;margin:14px 0 8px;line-height:1.45">Suplementos, vitaminas y cuidado personal 🌿<br>Envíos a toda Colombia. Pagas cuando te llega.</p>
+        <div style="font-size:12px;color:#14774f;font-weight:700">tienda.lumina 🔗 · WhatsApp</div>
+        <div style="display:flex;gap:10px;margin:16px 0">
+          <div style="width:46px;height:46px;border-radius:50%;background:#bfebd8"></div><div style="width:46px;height:46px;border-radius:50%;background:#ffd23f"></div><div style="width:46px;height:46px;border-radius:50%;background:#1fa971"></div><div style="width:46px;height:46px;border-radius:50%;background:#dbe6de"></div>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:3px">
+          <img src="img/vid_belleza.jpg" style="width:100%;height:118px;object-fit:cover"><img src="img/colageno.jpg" style="width:100%;height:112px;object-fit:cover"><img src="img/vid_parael.jpg" style="width:100%;height:118px;object-fit:cover">
+          <img src="img/face.jpg" style="width:100%;height:118px;object-fit:cover"><img src="img/max.jpg" style="width:100%;height:118px;object-fit:cover"><img src="img/te.jpg" style="width:100%;height:118px;object-fit:cover">
+        </div>
+      </div>
+      <p class="note" style="margin-top:12px;text-align:center">Maqueta ilustrativa: el usuario y el link reales se definen al abrir las cuentas.</p>
+    </div>
+  </div>
+  <div class="foot"><span>Lumina Health · Plan TikTok y Reels</span><span class="pg"></span></div>
+</section>
+
+<!-- 9 REGLAS GRABACION -->
+<section class="p alt">
+  <div class="top"><span><b>07</b> · Detalle</span><span>Reglas de grabación</span></div>
+  <div class="kick" style="margin-top:20px">Aplican a todos los videos</div>
+  <h2>Grabar <em>así</em>, nunca así</h2>
+  <div class="grid g2" style="gap:24px">
+    <div class="card"><h3 style="color:var(--mint)">Sí</h3>
+      <ul class="ck">
+        <li>Celular en vertical, 1080 x 1920, luz de ventana o la de la bodega</li>
+        <li>Una persona real del equipo con su ropa de siempre</li>
+        <li>Etiqueta enfocada y quieta un segundo para que se lea</li>
+        <li>Subtítulos blancos con borde negro, tercio de abajo, dos líneas máximo</li>
+        <li>Cartón final con la leyenda legal del producto</li>
+        <li>Frases en primera persona solo si son ciertas para quien graba</li>
+        <li>Datos entre [corchetes] se llenan con el número real antes de grabar</li>
+      </ul></div>
+    <div class="card"><h3 style="color:#ffb1a6">No</h3>
+      <ul class="ck no">
+        <li>Bata blanca o cualquier cosa que parezca consultorio</li>
+        <li>Golpes, destellos, sacudidas o sonidos añadidos</li>
+        <li>Fotos de antes y después del cuerpo</li>
+        <li>Testimonios inventados o avatares de IA como clientes</li>
+        <li>Mostrar caras de clientes o plata de cerca en la entrega</li>
+        <li>Productos que no son suplemento en un video con leyenda de suplemento</li>
+        <li>Música de la librería personal: en cuentas de empresa se usa la comercial</li>
+      </ul></div>
+  </div>
+  <div class="foot"><span>Lumina Health · Plan TikTok y Reels</span><span class="pg"></span></div>
+</section>
+
+<!-- 10 ANATOMIA -->
+<section class="p">
+  <div class="top"><span><b>08</b> · Detalle</span><span>Anatomía de un video</span></div>
+  <div class="grid" style="grid-template-columns:1fr 250px;gap:56px;margin-top:20px">
+    <div>
+      <div class="kick">15 a 30 segundos</div>
+      <h2>Cuatro tiempos, <em>un solo mensaje</em></h2>
+      <div class="seg">
+        <div style="flex:2;background:var(--sun)">0 a 2 s<span>Gancho</span></div>
+        <div style="flex:7;background:var(--mint)">3 a 10 s<span>Contexto</span></div>
+        <div style="flex:10;background:var(--green)">10 a 20 s<span>Producto</span></div>
+        <div style="flex:8;background:#dbe6de">20 a 30 s<span>Cierre</span></div>
+      </div>
+      <div class="grid g2" style="gap:14px;margin-top:16px">
+        <div class="card"><h3>Gancho</h3><p>Texto en pantalla y la misma frase dicha. El producto ya se ve. Si en 2 segundos no engancha, el resto no importa.</p></div>
+        <div class="card"><h3>Contexto</h3><p>La situación del día a día: la bodega, la cocina de noche, el regalo sin envolver.</p></div>
+        <div class="card"><h3>Producto</h3><p>Etiqueta en primer plano, cuánto trae y cómo se usa según el empaque.</p></div>
+        <div class="card"><h3>Cierre</h3><p>«Pagas cuando te llega. Link en el perfil.» y la leyenda legal en el cartón final.</p></div>
+      </div>
+    </div>
+    <div style="padding-top:20px;position:relative">
+      <div class="phone" style="width:250px;height:445px"><img src="img/vid_parael.jpg"><span class="tag" style="top:12px;left:12px">Gancho</span><span class="tag" style="bottom:14px;left:12px">Leyenda al final</span></div>
+      <p class="note" style="margin-top:12px;text-align:center">Fotograma del video Para él, hecho con IA y marcado como tal.</p>
+    </div>
+  </div>
+  <div class="foot"><span>Lumina Health · Plan TikTok y Reels</span><span class="pg"></span></div>
+</section>
+
+<!-- 11 VIDEOS 1-6 -->
+<section class="p alt">
+  <div class="top"><span><b>09</b> · Detalle</span><span>Primera tanda · videos 1 a 6</span></div>
+  <div class="kick" style="margin-top:18px">Semana del 15 de diciembre · guion completo en docs/marketing/guiones_y_anuncios.md</div>
+  <h2 style="font-size:46px;margin-bottom:18px">Los 12 <em>videos</em></h2>
+  <div class="vid">
+    <div class="v"><div class="h"><span class="n">01</span><span class="chip">Bodega</span></div><q>Así salen 100 pedidos de una bodega naturista en Colombia</q><div class="m">Varios · 28 s · bodega</div><div class="w">Grabar un día que de verdad salgan cerca de 100</div></div>
+    <div class="v"><div class="h"><span class="n">02</span><span class="chip sun">Oferta</span></div><q>Armé el regalo de Navidad que sí se usa</q><div class="m">Combo Regalo de belleza · 30 s · casa</div><div class="w">Colágeno es suplemento; sérum y crema, cosméticos</div></div>
+    <div class="v"><div class="h"><span class="n">03</span><span class="chip">Rutina</span></div><q>Mi rutina de las 9 p.m. para desconectarme</q><div class="m">Melatonina + Valeriana · 30 s · casa</div><div class="w">La valeriana es medicamento: no pautar así</div></div>
+    <div class="v"><div class="h"><span class="n">04</span><span class="chip mint">Etiqueta</span></div><q>Tres cosas que reviso antes de comprar colágeno: la primera es el INVIMA</q><div class="m">Colágeno Pept HTY109 · 30 s · bodega</div><div class="w">Leer el registro en el frasco antes de grabar</div></div>
+    <div class="v"><div class="h"><span class="n">05</span><span class="chip sun">Oferta</span></div><q>Pedido contraentrega: así te llega y así pagas</q><div class="m">Cualquier suplemento · 27 s · bodega y puerta</div><div class="w">Ajustar los pasos al proceso real</div></div>
+    <div class="v"><div class="h"><span class="n">06</span><span class="chip">Rutina</span></div><q>Lo que le echo al agua antes de dormir</q><div class="m">Bisgly Magnesio JQN101 · 25 s · cocina</div><div class="w">Figura como alimento: confirmar en el envase</div></div>
+  </div>
+  <div class="foot"><span>Lumina Health · Plan TikTok y Reels</span><span class="pg"></span></div>
+</section>
+
+<!-- 12 VIDEOS 7-12 -->
+<section class="p alt">
+  <div class="top"><span><b>09</b> · Detalle</span><span>Primera tanda · videos 7 a 12</span></div>
+  <div class="kick" style="margin-top:18px">Cada video sale en TikTok, Reels e Historias</div>
+  <h2 style="font-size:46px;margin-bottom:18px">Los 12 <em>videos</em></h2>
+  <div class="vid">
+    <div class="v"><div class="h"><span class="n">07</span><span class="chip sun">Oferta</span></div><q>El regalo para papá que no es otra corbata</q><div class="m">Combo Para él · 30 s · sala con árbol</div><div class="w">Pedir antes del 20 para que llegue antes del 24</div></div>
+    <div class="v"><div class="h"><span class="n">08</span><span class="chip mint">Etiqueta</span></div><q>Ácido hialurónico en cápsula: qué dice la etiqueta</q><div class="m">Face Lift SIS078 · 28 s · bodega</div><div class="w">Es cosmético: aclarar que no se toma</div></div>
+    <div class="v"><div class="h"><span class="n">09</span><span class="chip">Bodega</span></div><q>Lo que más se pidió esta semana en la bodega</q><div class="m">Top 3 de la semana · 20 s · bodega</div><div class="w">Llenar con el reporte real de pedidos</div></div>
+    <div class="v"><div class="h"><span class="n">10</span><span class="chip">Rutina</span></div><q>Lo que tengo en la mesa de noche desde octubre</q><div class="m">Vit E 400 + Selenio HTY100 · 28 s · casa</div><div class="w">«Desde octubre» solo si es cierto</div></div>
+    <div class="v"><div class="h"><span class="n">11</span><span class="chip mint">Etiqueta</span></div><q>Gotas, cápsulas o polvo: cuál me rinde más al mes</q><div class="m">Melatonina, Bisgly, Valeriana · 30 s · bodega</div><div class="w">Lleva un medicamento: no pautar así</div></div>
+    <div class="v"><div class="h"><span class="n">12</span><span class="chip sun">Oferta</span></div><q>Último día para que llegue antes del 24</q><div class="m">Los 5 combos · 30 s · bodega · sale el 20 dic</div><div class="w">Confirmar el corte con la transportadora</div></div>
+  </div>
+  <div class="foot"><span>Lumina Health · Plan TikTok y Reels</span><span class="pg"></span></div>
+</section>
+
+<!-- 13 SEMANA DE PRODUCCION -->
+<section class="p">
+  <div class="top"><span><b>10</b> · Detalle</span><span>Semana de producción</span></div>
+  <div class="kick" style="margin-top:20px">Un ciclo que se repite cada semana</div>
+  <h2>De la bodega <em>al feed</em></h2>
+  <div class="grid" style="grid-template-columns:repeat(7,1fr);gap:10px">
+    <div class="card" style="padding:16px;border-color:rgba(255,210,63,.45)"><span class="chip sun">Lun</span><h3 style="margin-top:12px;font-size:16px">Grabar</h3><p style="font-size:13.5px">Jornada en la bodega: 10 a 12 videos con guion de una línea.</p></div>
+    <div class="card" style="padding:16px"><span class="chip">Mar</span><h3 style="margin-top:12px;font-size:16px">Muestra</h3><p style="font-size:13.5px">Se edita un video y Camilo lo aprueba antes de seguir.</p></div>
+    <div class="card" style="padding:16px"><span class="chip">Mié</span><h3 style="margin-top:12px;font-size:16px">Editar</h3><p style="font-size:13.5px">Los otros 11: subtítulos, color y cartón legal.</p></div>
+    <div class="card" style="padding:16px"><span class="chip">Jue</span><h3 style="margin-top:12px;font-size:16px">Revisar</h3><p style="font-size:13.5px">Cada pieza contra la tabla de «qué no decir».</p></div>
+    <div class="card" style="padding:16px"><span class="chip">Vie</span><h3 style="margin-top:12px;font-size:16px">Programar</h3><p style="font-size:13.5px">Calendario de la semana siguiente en las dos apps.</p></div>
+    <div class="card" style="padding:16px"><span class="chip">Sáb</span><h3 style="margin-top:12px;font-size:16px">Comunidad</h3><p style="font-size:13.5px">Responder comentarios y mensajes del fin de semana.</p></div>
+    <div class="card" style="padding:16px"><span class="chip mint">Dom</span><h3 style="margin-top:12px;font-size:16px">Medir</h3><p style="font-size:13.5px">Retención y ventas por video. Los 3 mejores pasan a pauta el lunes.</p></div>
+  </div>
+  <div class="grid g3" style="margin-top:18px">
+    <div class="card"><h3>Publicación diaria</h3><p>TikTok primero. El mismo día, Reels sin marca de agua de TikTok (se exporta el archivo limpio) y el corte a Historias.</p></div>
+    <div class="card"><h3>Horarios a probar</h3><p>Mediodía (12 a 1 p.m.) y noche (7 a 9 p.m.). Es una hipótesis: después de dos semanas mandan las estadísticas de cada cuenta.</p></div>
+    <div class="card"><h3>Banco de ideas</h3><p>Miguel avisa qué se mueve en Dropi y eso entra como video de bodega o de etiqueta en la tanda siguiente.</p></div>
+  </div>
+  <div class="foot"><span>Lumina Health · Plan TikTok y Reels</span><span class="pg"></span></div>
+</section>
+
+<!-- 14 TIKTOK VS REELS -->
+<section class="p alt">
+  <div class="top"><span><b>11</b> · Detalle</span><span>TikTok contra Reels</span></div>
+  <div class="kick" style="margin-top:20px">El mismo video, dos públicos</div>
+  <h2>Qué cambia en <em>cada app</em></h2>
+  <table style="font-size:15.5px">
+    <tr><th style="width:210px">Punto</th><th>TikTok</th><th>Instagram Reels</th></tr>
+    <tr><td><b>Ritmo</b></td><td>1 video al día</td><td>5 por semana, más Historias diarias</td></tr>
+    <tr><td><b>Duración</b></td><td>15 a 30 s; los de etiqueta pueden llegar a 45 s</td><td>15 a 30 s; el gancho pesa todavía más</td></tr>
+    <tr><td><b>Texto</b></td><td>Corto, como se habla, con la leyenda legal incluida</td><td>Primera línea fuerte, detalle abajo y leyenda al final</td></tr>
+    <tr><td><b>Hashtags</b></td><td>3 a 5 de tema y de Colombia</td><td>3 a 5; la portada y el texto cuentan más</td></tr>
+    <tr><td><b>Audio</b></td><td>Solo librería comercial; casi siempre la voz real</td><td>Audio de Meta con licencia o la voz real</td></tr>
+    <tr><td><b>Venta</b></td><td>Link del perfil y Spark Ads sobre el video orgánico</td><td>Productos etiquetados del catálogo y botón de WhatsApp</td></tr>
+    <tr><td><b>Extra</b></td><td>Responder comentarios con video</td><td>Compartir a Facebook y colaboraciones con cuentas aliadas</td></tr>
+  </table>
+  <div class="foot"><span>Lumina Health · Plan TikTok y Reels</span><span class="pg"></span></div>
+</section>
+
+<!-- 15 PAUTA -->
+<section class="p">
+  <div class="top"><span><b>12</b> · Detalle</span><span>Pauta</span></div>
+  <div class="kick" style="margin-top:20px">Prueba de 7 días · cerca de 1.050.000 COP · monto propuesto, lo fija Camilo</div>
+  <h2 style="font-size:46px;margin-bottom:20px">Pauta solo a lo que <em>ya funcionó</em> en orgánico</h2>
+  <div class="grid" style="grid-template-columns:1fr 1fr 1.1fr;gap:18px">
+    <div class="card"><span class="chip">Meta · 100 mil/día</span><h3 style="margin-top:12px">Ventas a compra</h3><p>5 conjuntos de 20 mil: Regalo de belleza, Para él, Rutina de noche, Colágeno y Face Lift. 3 videos por conjunto, Colombia de 25 a 60 años, sin intereses. Una campaña pequeña de mensajes a WhatsApp para los combos.</p></div>
+    <div class="card"><span class="chip sun">TikTok · 50 mil/día</span><h3 style="margin-top:12px">Spark Ads</h3><p>Los 3 videos orgánicos que más retengan, apuntando a la ficha del combo. Nada de quemadores, control de peso ni salud sexual: TikTok los rechaza.</p><h3 style="margin-top:14px">Desde la semana 3</h3><p>Remarketing a quien vio la ficha o la mitad del video, con los videos de bodega y contraentrega.</p></div>
+    <div class="card">
+      <h3>Cuánto pagar por pedido</h3>
+      <table class="tight" style="font-size:14px">
+        <tr><th>Producto</th><th>Objetivo</th></tr>
+        <tr><td>Regalo de belleza</td><td><b>29.700</b></td></tr>
+        <tr><td>Energía de enero</td><td><b>28.450</b></td></tr>
+        <tr><td>Para él</td><td><b>19.950</b></td></tr>
+        <tr><td>Rutina de noche</td><td><b>18.450</b></td></tr>
+        <tr><td>Niños sanos</td><td><b>17.950</b></td></tr>
+        <tr><td>Producto suelto</td><td><b>16.000</b></td></tr>
+      </table>
+      <p class="note" style="margin-top:8px">Mitad de la ganancia bruta, hasta medir envío y devoluciones reales.</p>
+    </div>
+  </div>
+  <div class="card" style="margin-top:14px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:14px 22px;font-size:14px">
+    <p><b style="color:#fff">Se apaga</b> el anuncio que gasta el doble del objetivo sin una venta.</p>
+    <p><b style="color:#fff">Cambia de gancho</b> el que tenga menos de 0,8% de clics tras 3.000 impresiones.</p>
+    <p><b style="color:#fff">Sube 20%</b> cada 2 días el conjunto que vende bajo el objetivo 3 días seguidos.</p>
+    <p><b style="color:#fff">Rota:</b> cada semana entran 3 videos nuevos y salen los 3 peores.</p>
+  </div>
+  <div class="foot"><span>Lumina Health · Plan TikTok y Reels</span><span class="pg"></span></div>
+</section>
+
+<!-- 16 MATERIAL LISTO -->
+<section class="p alt">
+  <div class="top"><span><b>13</b> · Detalle</span><span>Material que ya está listo</span></div>
+  <div class="grid" style="grid-template-columns:330px 1fr;gap:44px;margin-top:20px">
+    <div>
+      <div class="kick">Para arrancar sin esperar</div>
+      <h2 style="font-size:46px">Ya <em>hecho</em></h2>
+      <ul class="ck">
+        <li><b style="color:#fff">12 guiones</b> palabra por palabra, con planos y subtítulos</li>
+        <li><b style="color:#fff">7 paquetes de anuncio</b>: 21 textos, 14 títulos y 7 textos de TikTok</li>
+        <li><b style="color:#fff">2 videos con IA</b> de los combos Regalo de belleza y Para él</li>
+        <li><b style="color:#fff">Pósters de producto</b> con beneficios y leyenda, para carruseles e Historias</li>
+      </ul>
+      <p class="note" style="margin-top:12px">Todo lo hecho con IA sale marcado como tal. Los videos con IA no reemplazan los de la bodega: sirven de apoyo mientras se graba la tanda 1.</p>
+    </div>
+    <div style="display:flex;gap:14px;align-items:flex-start">
+      <div class="phone" style="width:168px;height:298px;border-width:5px;flex:none"><img src="img/vid_belleza.jpg"></div>
+      <div class="phone" style="width:168px;height:298px;border-width:5px;flex:none;margin-top:40px"><img src="img/vid_parael.jpg"></div>
+      <div class="grid g2" style="gap:10px;flex:1">
+        <div class="poster"><img src="img/colageno.jpg"></div>
+        <div class="poster"><img src="img/face.jpg"></div>
+        <div class="poster"><img src="img/max.jpg"></div>
+        <div class="poster"><img src="img/te.jpg"></div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Lumina Health · Plan TikTok y Reels</span><span class="pg"></span></div>
+</section>
+
+<!-- 17 COMUNIDAD -->
+<section class="p">
+  <div class="top"><span><b>14</b> · Detalle</span><span>Comentarios, mensajes y WhatsApp</span></div>
+  <div class="kick" style="margin-top:20px">El video abre la conversación, WhatsApp cierra la venta</div>
+  <h2>Nadie se queda <em>sin respuesta</em></h2>
+  <div class="grid g3">
+    <div class="card"><div class="num" style="font-size:44px">2 h</div><h3 style="margin-top:8px">Comentarios</h3><p>Se responden en menos de 2 horas en horario de oficina. Preguntas de precio y envío, con la respuesta y el link. Preguntas de salud: «Te recomendamos leer la etiqueta y consultar con tu médico».</p></div>
+    <div class="card"><div class="num" style="font-size:44px">1</div><h3 style="margin-top:8px">Mensajes directos</h3><p>Se pasan al WhatsApp de ventas con un mensaje listo. Respuestas rápidas para precio, tiempos de envío y forma de pago.</p></div>
+    <div class="card"><div class="num" style="font-size:44px">0</div><h3 style="margin-top:8px">Pedidos sin confirmar</h3><p>Todo pedido contraentrega se confirma por WhatsApp el mismo día: baja los rechazos en la puerta, que son la fuga más grande.</p></div>
+  </div>
+  <div class="grid g2" style="margin-top:18px">
+    <div class="card"><h3>Reseñas reales</h3><p>A los 10 días de la entrega se pide reseña con foto. Las mejores se vuelven videos, solo con permiso escrito del cliente.</p></div>
+    <div class="card"><h3>Recompra</h3><p>Recordatorio a los 25 días en productos de 30 porciones y a los 50 en los de 60, solo a quien aceptó recibir mensajes.</p></div>
+  </div>
+  <div class="foot"><span>Lumina Health · Plan TikTok y Reels</span><span class="pg"></span></div>
+</section>
+
+<!-- 18 QUE NO DECIR -->
+<section class="p alt">
+  <div class="top"><span><b>15</b> · Detalle</span><span>Qué no decir</span></div>
+  <div class="grid" style="grid-template-columns:1.25fr 1fr;gap:40px;margin-top:18px">
+    <div>
+      <div class="kick">Un video con promesa de salud se cae y puede traer sanción</div>
+      <h2 style="font-size:46px">Decir <em>esto</em>, no aquello</h2>
+      <table style="font-size:13.5px">
+        <tr><th>No decir</th><th>Decir en cambio</th></tr>
+        <tr><td>«Cura», «elimina», «trata», «previene»</td><td><b>«Complementa tu alimentación», «parte de tu rutina»</b></td></tr>
+        <tr><td>«Adiós al insomnio»</td><td><b>«Mi rutina de noche para desconectarme»</b></td></tr>
+        <tr><td>«Baja 5 kilos en un mes»</td><td><b>No se pauta nada de peso</b></td></tr>
+        <tr><td>«¿Sufres de…?», «¿Tienes…?»</td><td><b>Primera persona: «Yo lo tomo cuando…»</b></td></tr>
+        <tr><td>«Aprobado por el INVIMA»</td><td><b>«Con registro sanitario INVIMA» y el número</b></td></tr>
+        <tr><td>«60% OFF» sobre un precio que no existió</td><td><b>El ahorro real del combo</b></td></tr>
+        <tr><td>Reseñas inventadas o fotos de antes y después</td><td><b>Solo reseñas de compradores reales</b></td></tr>
+      </table>
+    </div>
+    <div>
+      <div class="kick">Cartón final según el producto</div>
+      <h2 style="font-size:46px;margin-bottom:18px">Leyendas</h2>
+      <div class="card" style="margin-bottom:10px;padding:14px 20px"><span class="chip">Suplemento</span><p style="margin-top:8px;color:#fff;font-weight:600">Suplemento dietario. No es un medicamento.</p></div>
+      <div class="card" style="margin-bottom:10px;padding:14px 20px"><span class="chip mint">Cosmético</span><p style="margin-top:8px;color:#fff;font-weight:600">Cosmético de uso externo. No se ingiere.</p></div>
+      <div class="card" style="margin-bottom:10px;padding:14px 20px"><span class="chip sun">Alimento</span><p style="margin-top:8px;color:#fff;font-weight:600">Producto alimenticio. No es un medicamento.</p></div>
+      <div class="card" style="padding:14px 20px"><span class="chip red">Medicamento</span><p style="margin-top:8px;color:var(--soft)">Valeriana Funat: no se pauta. Si sale en orgánico lleva la leyenda completa de su etiqueta.</p></div>
+    </div>
+  </div>
+  <div class="foot"><span>Lumina Health · Plan TikTok y Reels · guía práctica, no reemplaza la revisión de un abogado del Decreto 3249 de 2006</span><span class="pg"></span></div>
+</section>
+
+<!-- 19 METRICAS Y RIESGOS -->
+<section class="p">
+  <div class="top"><span><b>16</b> · Detalle</span><span>Métricas, riesgos y pendientes</span></div>
+  <div class="grid g2" style="gap:40px;margin-top:20px">
+    <div>
+      <div class="kick">Tablero de cada lunes</div>
+      <h2 style="font-size:44px">Lo que <em>medimos</em></h2>
+      <table style="font-size:14px">
+        <tr><th>Métrica</th><th>Dónde</th><th>Meta</th></tr>
+        <tr><td><b>Retención a 3 s</b></td><td>TikTok e Instagram</td><td>30% o más</td></tr>
+        <tr><td><b>Visto completo</b></td><td>TikTok e Instagram</td><td>Subir semana a semana</td></tr>
+        <tr><td><b>Clics al link</b></td><td>Perfil y anuncios</td><td>0,8% o más en pauta</td></tr>
+        <tr><td><b>Visitas que compran</b></td><td>Shopify</td><td>1% o más</td></tr>
+        <tr><td><b>Confirmados por WhatsApp</b></td><td>Registro de ventas</td><td>90% el mismo día</td></tr>
+        <tr><td><b>Repiten a 60 días</b></td><td>Shopify</td><td>15% o más</td></tr>
+      </table>
+    </div>
+    <div>
+      <div class="kick">Lo que falta resolver</div>
+      <h2 style="font-size:44px">Riesgos y <em>pendientes</em></h2>
+      <ul class="ck no">
+        <li>La tienda sigue con contraseña y sin plan: sin eso no hay venta</li>
+        <li>Falta definir quién sale en cámara y el presupuesto real de pauta</li>
+        <li>Registros INVIMA sin verificar en 7 productos de los videos: leer el frasco antes de grabar</li>
+        <li>La valeriana es medicamento: cambiarla en el combo Rutina de noche o no pautarlo</li>
+        <li>Milivit es para mayores de 12 años: revisar el combo Niños sanos</li>
+        <li>Corte del 20 de diciembre por confirmar con la transportadora</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Lumina Health · Plan TikTok y Reels</span><span class="pg"></span></div>
+</section>
+
+<!-- 20 CIERRE -->
+<section class="p" style="background:radial-gradient(900px 600px at 50% 40%,rgba(31,169,113,.32),transparent 65%),var(--deep);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center">
+  <div class="wm">LUMINA HEALTH</div>
+  <div class="big" style="margin-top:26px;font-size:96px">Primero abrir,<br>luego <span style="color:var(--sun)">grabar</span></div>
+  <div class="script" style="font-size:44px;margin-top:14px">y medir todo, cada lunes</div>
+  <p class="lead" style="margin:26px auto 0;text-align:center;max-width:820px">Próximo paso: abrir la tienda esta semana y definir quién graba. Con eso la tanda 1 sale el 15 de diciembre.</p>
+  <div class="foot"><span>Lumina Health · Plan TikTok y Reels · diciembre 2026</span><span class="pg"></span></div>
+</section>
+
+<script>
+const ps=document.querySelectorAll('.p');ps.forEach((p,i)=>{const s=p.querySelector('.pg');if(s)s.textContent=(i+1)+' / '+ps.length});
+</script>
+</body>
+</html>

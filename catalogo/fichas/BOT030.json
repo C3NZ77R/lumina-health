@@ -1,0 +1,41 @@
+{
+  "codigo": "BOT030",
+  "nombre": "Alcachofa + Boldo Botanitas x 100 Cápsulas",
+  "presentacion": "Frasco x 100 cápsulas",
+  "tipo": "fitoterapeutico",
+  "registro": "PFM2019-0002651",
+  "descripcion": "Alcachofa + Boldo Botanitas es un producto fitoterapéutico en cápsulas duras, elaborado por Laboratorios Medick.\n\nPresentación: frasco hexagonal por 100 cápsulas.\n\nComposición: cada cápsula contiene alcachofa, hojas secas en polvo (Cynara scolymus) 200 mg, y boldo, hojas secas en polvo (Peumus boldus) 100 mg.\n\nUso terapéutico según la etiqueta: colerético y colagogo.\n\nModo de uso: tomar 3 cápsulas, 3 veces al día. No exceder la dosis indicada.\n\nContraindicaciones y advertencias: hipersensibilidad a los componentes de la planta; embarazo y lactancia; niños menores de 12 años; obstrucción biliar. Utilizar con precaución en caso de hipertensión arterial. Almacenar a temperatura inferior a 30 °C y humedad relativa inferior al 65 %. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: PFM2019-0002651\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://botanitas.com/products/alcachofa-boldo",
+    "https://www.drogueriascolsubsidio.com/alcachofa--boldo-capsula-dura-botanitas-7703286116900/p",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20137221"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/5_dad83a5d-39e8-4d39-85c4-c0ec0752f3a5.jpg?v=1783614555",
+      "pagina": "https://botanitas.com/products/alcachofa-boldo"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/FITOS_01ed2311-5487-4850-9db4-dbf28f248d31.jpg?v=1783614769",
+      "pagina": "https://botanitas.com/products/alcachofa-boldo"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/176126/7703286116900.jpg?v=637681081082730000",
+      "pagina": "https://www.drogueriascolsubsidio.com/alcachofa--boldo-capsula-dura-botanitas-7703286116900/p"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://copservir.vteximg.com.br/arquivos/ids/1946596/ALCACHOFA---BOLDO--BOTANITAS-_F.png?v=639185753338330000",
+      "pagina": "https://www.larebajavirtual.com/alcachofa-boldo-botanitas-146137/p"
+    }
+  ],
+  "peso_kg": 0.08,
+  "largo_cm": 6,
+  "ancho_cm": 5,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "Composición del sitio oficial; modo de uso, advertencias, medidas y peso bruto (77,7 g) de Droguerías Colsubsidio. Se omitió «coadyuvante en el tratamiento de dispepsias…» (palabra bloqueada) y los beneficios adicionales que lista Colsubsidio por no estar en la etiqueta. No se usaron las fotos de packs x2/x3 del sitio oficial."
+}

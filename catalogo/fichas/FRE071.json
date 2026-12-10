@@ -1,0 +1,25 @@
+{
+  "codigo": "FRE071",
+  "nombre": "Esencia Floral Bon Memorix Natural Freshly 25 ml",
+  "presentacion": "Frasco x 25 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Esencia Floral Bon Memorix de la marca Natural Freshly.\nPresentación: frasco de 25 ml.\nComponentes: Esencia Floral Europea Bon Memorix.\nModo de uso: niños y adultos, de 7 a 13 gotas debajo de la lengua 3 veces al día.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/esencia-floral-bon-memorix-25-ml-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0792-Esencia-Floral-Bon-Memorix-25-ml-Natural-Freshly-misnaturales-tienda-naturista-medellin-colombia.png",
+      "pagina": "https://misnaturales.com/tienda/esencia-floral-bon-memorix-25-ml-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,35 @@
+{
+  "codigo": "FUN069",
+  "nombre": "Clorofixa Plus (Clorofila Plus) Funat 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Clorofixa Plus (Clorofila Plus) de la marca Funat, bebida líquida con sabor natural a menta.\nPresentación: frasco por 500 ml.\nComposición: Bebida a base de agua sin azúcar añadida con mezcla de espinaca, alfalfa, spirulina, brócoli y moringa.\nModo de uso: mezclar una cucharada en medio vaso de agua.\nCaracterísticas: sin azúcar añadida y con sabor natural a menta.",
+  "fuentes_descripcion": [
+    "https://funat.co/producto/clorofixa-plus-500-ml/",
+    "https://naturistaacosta.com/producto/clorifixa-plus-500-ml-funat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/09/clorofixaplus500ml_7706849119554_1_1200x1200_ALIMENTACIONSALUDABLE_funat_col.jpg",
+      "pagina": "https://funat.co/producto/clorofixa-plus-500-ml/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/09/clorofixaplus500ml_7706849119554_2_1200x1200_ALIMENTACIONSALUDABLE_funat_col.jpg",
+      "pagina": "https://funat.co/producto/clorofixa-plus-500-ml/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/08/Clorifixa-Plus-500-ml-Funat.png",
+      "pagina": "https://naturistaacosta.com/producto/clorifixa-plus-500-ml-funat/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

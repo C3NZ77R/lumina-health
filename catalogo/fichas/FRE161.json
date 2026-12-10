@@ -1,0 +1,30 @@
+{
+  "codigo": "FRE161",
+  "nombre": "Vinagre de Manzana Natural Freshly x 750 ml",
+  "presentacion": "Botella x 750 ml",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Vinagre de manzana de Natural Freshly, elaborado con manzanas seleccionadas, para consumo en bebidas o en la cocina.\nPresentación: 750 ml.\nComposición: vinagre de manzana, sin conservantes ni colorantes artificiales.\nModo de uso: diluir de 1 a 2 cucharadas en un vaso de agua, jugo o infusión, preferiblemente antes de las comidas principales. También puede emplearse como aderezo en ensaladas o preparaciones de cocina.",
+  "fuentes_descripcion": [
+    "https://supermercadonaturista.com/vinagre-de-manzana-natural-freshly-290.html",
+    "https://naturistaacosta.com/producto/vinagre-de-manzana-750ml-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://supermercadonaturista.com/2015-large_default/vinagre-de-manzana-natural-freshly.jpg",
+      "pagina": "https://supermercadonaturista.com/vinagre-de-manzana-natural-freshly-290.html"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/09/Vinagre-de-Manzana-750ml-Natural-Freshly.png",
+      "pagina": "https://naturistaacosta.com/producto/vinagre-de-manzana-750ml-natural-freshly/"
+    }
+  ],
+  "peso_kg": 1.1,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 29,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

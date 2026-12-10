@@ -1,0 +1,34 @@
+{
+  "codigo": "HTY010",
+  "nombre": "Bon Nuit Healthy America x 100 cápsulas",
+  "presentacion": "100 cápsulas duras",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Suplemento dietario en cápsulas duras Bon Nuit de la marca Healthy America.\nPresentación: 100 cápsulas duras.\nComposición por cápsula: vitamina B6 (piridoxina clorhidrato 2,43 mg, equivalente a 2 mg); carbonato de calcio 249,73 mg (equivalente a 100 mg); óxido de magnesio 82,91 mg (equivalente a 50 mg de magnesio); inositol 80 mg; L-taurina 25 mg; L-triptófano 100 mg; semilla de sésamo 100 mg; lecitina de soya 150 mg.\nModo de uso: solo adultos. Tomar 2 cápsulas una hora antes de acostarse. Tomar este suplemento una hora después de tomar medicamentos. No exceder la porción recomendada.\nAdvertencias: No consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/bon-nuit™-100-capsules"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/759-1_BON_NUIT_100_CAPSULAS_DURAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/bon-nuit™-100-capsules"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/759-2_BON_NUIT_100_CAPSULAS_DURAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/bon-nuit™-100-capsules"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/759-3_BON_NUIT_100_CAPSULAS_DURAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/bon-nuit™-100-capsules"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

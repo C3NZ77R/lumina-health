@@ -1,0 +1,37 @@
+{
+  "codigo": "FUN046",
+  "nombre": "Gomitas Vitamina C + Zinc Funat x 45 sin azúcar",
+  "presentacion": "Frasco x 45 gomitas",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Gomitas con adición de vitamina C y zinc de la marca Funat, sin azúcar y de sabor surtido.\nPresentación: frasco por 45 gomitas.\nComposición: una porción de 3 gomitas (9 g) aporta 20 calorías, 0 g de azúcar, 0 g de grasa y 0 mg de sodio, con vitamina C y zinc.\nModo de uso: seguir las indicaciones señaladas en el empaque.\nAdvertencias: no reemplazan una dieta equilibrada. Consulte a su médico o nutricionista si está tomando medicamentos.",
+  "fuentes_descripcion": [
+    "https://www.variedadesel47.co/gomitas-vitamina-c-zinc-x-45-unida/",
+    "https://drogueriaverdeynatural.com/tienda/gomitas-con-vitamina-c-funat/",
+    "https://funat.co/producto/gomitas-con-vitamina-c-zinc/",
+    "https://ecofarma.co/producto/vitamina-c-y-zinc-gomitas-sin-azucar-sabor-surtido-fx-45und-funat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.variedadesel47.co/wp-content/uploads/2026/07/GOMITAS-VITAMINA-C-ZINC-X-45-UNIDA.webp",
+      "pagina": "https://www.variedadesel47.co/gomitas-vitamina-c-zinc-x-45-unida/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://www.variedadesel47.co/wp-content/uploads/2026/07/GOMITAS-VITAMINA-C-ZINC-X-45-UNIDA-1.webp",
+      "pagina": "https://www.variedadesel47.co/gomitas-vitamina-c-zinc-x-45-unida/"
+    },
+    {
+      "archivo": "3.webp",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/06/Gomitas-con-vitamina-c-zinc-funat.webp",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/gomitas-con-vitamina-c-funat/"
+    }
+  ],
+  "peso_kg": 0.2,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

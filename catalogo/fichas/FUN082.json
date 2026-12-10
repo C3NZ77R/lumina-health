@@ -1,0 +1,31 @@
+{
+  "codigo": "FUN082",
+  "nombre": "Gomitas Citrato de Magnesio Funat 112,5 g",
+  "presentacion": "Gomitas x 112,5 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Gomitas con citrato de magnesio de la marca Funat, con saborizante a limón.\nPresentación: 112,5 g en gomitas.\nIngredientes: entre ellos sorbitol (edulcorante artificial), gelatina, agua potable, citrato de magnesio, saborizante idéntico al natural (limón), ácido cítrico (acidulante), benzoato de sodio (conservante) y esteviol de estevia (edulcorante).\nModo de uso: porción recomendada de 3 gomitas.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7706849118878-gomitas-funat-citrato-magnesio-x-112-5-g/p",
+    "https://funat.co/producto/gomitas-citrato-de-magnesio-5-off/",
+    "https://tiendaonline.puntoscolombia.com/gomitas-funat-citrato-magnesio-x-1125-g-981256/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/412911/7706849118878_1_Gomitas-Funat-Citrato-Magnesio-X-1125-g.jpg",
+      "pagina": "https://www.locatelcolombia.com/7706849118878-gomitas-funat-citrato-magnesio-x-112-5-g/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/412912/7706849118878_2_Gomitas-Funat-Citrato-Magnesio-X-1125-g.jpg",
+      "pagina": "https://www.locatelcolombia.com/7706849118878-gomitas-funat-citrato-magnesio-x-112-5-g/p"
+    }
+  ],
+  "peso_kg": 0.2,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

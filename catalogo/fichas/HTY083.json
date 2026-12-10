@@ -1,0 +1,40 @@
+{
+  "codigo": "HTY083",
+  "nombre": "Super Magnesium 400 mg Healthy America x 100 softgels",
+  "presentacion": "100 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Suplemento dietario en cápsulas blandas Super Magnesium Formula 400 mg, con citrato, aspartato y lactato de magnesio, de la marca Healthy America.\nPresentación: 100 cápsulas blandas.\nComposición por cápsula blanda: magnesio 200 mg, compuesto por aspartato de magnesio anhidro 237,35 mg (aporta 20 mg de magnesio); lactato de magnesio anhidro 41,64 mg (aporta 5 mg de magnesio); citrato de magnesio tribásico 1.082,47 mg (aporta 175 mg de magnesio).\nVía de administración: oral.\nAdvertencias: No consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/super-magnesium-formula-400-mg-magnesium-citrate-aspartate-and-lactate-100-softgels",
+    "https://www.locatelcolombia.com/751273783052-super-magnesium-softgels-400mg-x-100und/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1876_-_SUPER_MAGNESIUM_FORMULA_400_MG_100_CAPSULAS_BLANDAS_1.jpg",
+      "pagina": "https://healthy-america.com.co/products/super-magnesium-formula-400-mg-magnesium-citrate-aspartate-and-lactate-100-softgels"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1876_-_SUPER_MAGNESIUM_FORMULA_400_MG_100_CAPSULAS_BLANDAS_2.jpg",
+      "pagina": "https://healthy-america.com.co/products/super-magnesium-formula-400-mg-magnesium-citrate-aspartate-and-lactate-100-softgels"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1876_-_SUPER_MAGNESIUM_FORMULA_400_MG_100_CAPSULAS_BLANDAS_3.jpg",
+      "pagina": "https://healthy-america.com.co/products/super-magnesium-formula-400-mg-magnesium-citrate-aspartate-and-lactate-100-softgels"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/238860/751273783052_1_SUPER-MAGNESIUM-SOFTGELS-400MG-X-100UND.jpg",
+      "pagina": "https://www.locatelcolombia.com/751273783052-super-magnesium-softgels-400mg-x-100und/p"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

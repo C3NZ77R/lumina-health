@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="{{ request.locale.iso_code | default: 'es' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b3d2e">
+<link rel="canonical" href="{{ canonical_url }}">
+<title>{{ page_title }}{% if current_page != 1 %} – Página {{ current_page }}{% endif %}{% unless page_title contains shop.name %} — {{ shop.name }}{% endunless %}</title>
+{%- assign descripcion = page_description | default: shop.description | default: 'Suplementos, fitoterapéuticos y cosméticos naturales. Pago contra entrega en toda Colombia.' -%}
+<meta name="description" content="{{ descripcion | escape }}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b3d2e'/%3E%3Cpath d='M16 6c6 4 8 9 8 12a8 8 0 0 1-16 0c0-3 2-8 8-12z' fill='%231fa971'/%3E%3C/svg%3E">
+<meta property="og:type" content="{% if template.name == 'product' %}product{% else %}website{% endif %}">
+<meta property="og:site_name" content="{{ shop.name }}">
+<meta property="og:title" content="{{ page_title | escape }}">
+<meta property="og:description" content="{{ descripcion | escape }}">
+<meta property="og:url" content="{{ canonical_url }}">
+<meta property="og:locale" content="es_CO">
+{%- if template.name == 'product' and product.featured_image -%}
+<meta property="og:image" content="https:{{ product.featured_image | image_url: width: 1200 }}">
+<meta property="product:price:amount" content="{{ product.price | divided_by: 100 }}">
+<meta property="product:price:currency" content="{{ cart.currency.iso_code }}">
+{%- endif -%}
+<link rel="preload" href="{{ 'anton-0.woff2' | asset_url }}" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url({{ 'anton-0.woff2' | asset_url }}) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 600;font-display:swap;src:url({{ 'inter-1.woff2' | asset_url }}) format('woff2')}
+@font-face{font-family:'Yellowtail';font-style:normal;font-weight:400;font-display:swap;src:url({{ 'yellowtail-2.woff2' | asset_url }}) format('woff2')}
+</style>
+{{ 'lumina.css' | asset_url | stylesheet_tag }}
+{{ 'lumina-tienda.css' | asset_url | stylesheet_tag }}
+<script>if(matchMedia("(prefers-reduced-motion: no-preference)").matches)document.documentElement.classList.add("anim")</script>
+{{ content_for_header }}
+</head>
+<body class="t-{{ template.name }}">
+<a class="solo-lector" href="#contenido">Ir al contenido</a>
+{% section 'header' %}
+<main id="contenido">
+{{ content_for_layout }}
+</main>
+{% section 'footer' %}
+<script>window.luminaListo = true; window.lumina = { carrito: {{ routes.cart_url | json }}, agregar: {{ routes.cart_add_url | append: '.js' | json }} };</script>
+<script defer src="{{ 'gsap.min.js' | asset_url }}"></script>
+<script defer src="{{ 'ScrollTrigger.min.js' | asset_url }}"></script>
+<script defer src="{{ 'lumina-tienda.js' | asset_url }}"></script>
+<script defer src="{{ 'lumina-motion.js' | asset_url }}"></script>
+</body>
+</html>

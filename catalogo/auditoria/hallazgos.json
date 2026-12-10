@@ -1,0 +1,349 @@
+{
+ "dropi_total": 315,
+ "dropi_sin_sku": [
+  [
+   "2359297",
+   "Melatonina 3 mg Healthy America"
+  ],
+  [
+   "2359288",
+   "Creatina Monohidratada Micronizad 3000mg"
+  ]
+ ],
+ "sku_repetido": {},
+ "sku_desconocido": [],
+ "precio_bajo_piso": [],
+ "stock_distinto_300": [],
+ "publicos": 115,
+ "privados": 198,
+ "publico_que_no_deberia": {},
+ "privado_ya_publicable": [
+  "HTY119"
+ ],
+ "reclamos_en_publicos": {
+  "BOT003": [
+   "hipertensión"
+  ],
+  "BOT030": [
+   "hipertensión",
+   "indicada"
+  ],
+  "BOT075": [
+   "indicada"
+  ],
+  "FRE090": [
+   "indicada"
+  ],
+  "FRE091": [
+   "indicada"
+  ],
+  "FRE106": [
+   "proteger"
+  ],
+  "FRE107": [
+   "protege"
+  ],
+  "FRE154": [
+   "coadyuvante"
+  ],
+  "FUN032": [
+   "coadyuvante",
+   "colesterol"
+  ],
+  "FUN054": [
+   "coadyuvante",
+   "colesterol"
+  ],
+  "FUN077": [
+   "protege"
+  ],
+  "FUN079": [
+   "ayuda"
+  ],
+  "HTY045": [
+   "ansiedad",
+   "coadyuvante",
+   "hipertensión"
+  ],
+  "HTY086": [
+   "indicada"
+  ],
+  "NTF001": [
+   "coadyuvante",
+   "hipertensión"
+  ],
+  "NTF002": [
+   "coadyuvante",
+   "hipertensión"
+  ],
+  "NTF015": [
+   "coadyuvante",
+   "hipertensión"
+  ],
+  "NTF026": [
+   "ansiedad",
+   "coadyuvante"
+  ],
+  "NTF034": [
+   "ansiedad",
+   "coadyuvante"
+  ],
+  "SIS001": [
+   "aliviar",
+   "ayuda"
+  ],
+  "SIS016": [
+   "aliviar",
+   "ayuda"
+  ],
+  "SIS049": [
+   "ayuda"
+  ],
+  "SIS078": [
+   "mejora"
+  ],
+  "SIS114": [
+   "ayuda"
+  ]
+ },
+ "registro_distinto_en_publicos": {},
+ "publicos_sin_fila_local": [],
+ "foto_compartida_cantidades_distintas": [],
+ "estado_1129": {
+  "en archivo con foto pendiente": 475,
+  "en Dropi": 313,
+  "en archivo listo": 302,
+  "fuera": 39
+ },
+ "dropi_privados_con_foto_pendiente": [
+  "FRE096",
+  "FRE097",
+  "FRE232",
+  "FUN037",
+  "HTY079",
+  "HTY084",
+  "HTY089",
+  "HTY118",
+  "JQN003",
+  "JQN004",
+  "JQN006",
+  "JQN028",
+  "JQN029",
+  "JQN035",
+  "JQN041",
+  "JQN064",
+  "MRL001",
+  "MRL014",
+  "MRL019",
+  "MRL060",
+  "MRL063",
+  "NTF007",
+  "NTF019",
+  "SIS017",
+  "SIS099",
+  "SIS122"
+ ],
+ "por_archivo_pendiente": {
+  "TANDA_11_PRUEBA_3.xlsx": {
+   "filas": 3,
+   "ya_en_dropi": 0
+  },
+  "TANDA_11_formula_medica.xlsx": {
+   "filas": 23,
+   "ya_en_dropi": 0
+  },
+  "TANDA_11_foto_pendiente_01.xlsx": {
+   "filas": 87,
+   "ya_en_dropi": 0
+  },
+  "TANDA_11_foto_pendiente_02.xlsx": {
+   "filas": 100,
+   "ya_en_dropi": 0
+  },
+  "TANDA_11_foto_pendiente_03.xlsx": {
+   "filas": 98,
+   "ya_en_dropi": 0
+  },
+  "TANDA_11_foto_pendiente_04.xlsx": {
+   "filas": 100,
+   "ya_en_dropi": 0
+  },
+  "TANDA_11_foto_pendiente_05.xlsx": {
+   "filas": 46,
+   "ya_en_dropi": 0
+  },
+  "TANDA_6a10_3fotos_01.xlsx": {
+   "filas": 50,
+   "ya_en_dropi": 0
+  },
+  "TANDA_6a10_3fotos_02.xlsx": {
+   "filas": 50,
+   "ya_en_dropi": 0
+  },
+  "TANDA_6a10_3fotos_03.xlsx": {
+   "filas": 44,
+   "ya_en_dropi": 0
+  },
+  "TANDA_6a10_3fotos_04.xlsx": {
+   "filas": 31,
+   "ya_en_dropi": 0
+  },
+  "TANDA_6a10_3fotos_05.xlsx": {
+   "filas": 50,
+   "ya_en_dropi": 0
+  },
+  "TANDA_6a10_3fotos_06.xlsx": {
+   "filas": 50,
+   "ya_en_dropi": 0
+  },
+  "TANDA_6a10_3fotos_07.xlsx": {
+   "filas": 23,
+   "ya_en_dropi": 0
+  },
+  "TANDA_6a10_PRUEBA_3.xlsx": {
+   "filas": 3,
+   "ya_en_dropi": 0
+  },
+  "TANDA_6a10_foto_pendiente_01.xlsx": {
+   "filas": 18,
+   "ya_en_dropi": 0
+  },
+  "TANDA_rezagados.xlsx": {
+   "filas": 1,
+   "ya_en_dropi": 0
+  }
+ },
+ "sin_foto_real": 540,
+ "sin_foto_real_por_marca": {
+  "HTY": 30,
+  "SIS": 48,
+  "JQN": 68,
+  "NMD": 39,
+  "BOT": 41,
+  "FIT": 13,
+  "FUN": 34,
+  "NLB": 37,
+  "NTF": 15,
+  "MRL": 36,
+  "BIO": 18,
+  "3QS": 34,
+  "FRE": 127
+ },
+ "en_dropi_fotos_sin_revisar_a_ojo": [
+  "BOT002",
+  "BOT004",
+  "BOT005",
+  "BOT012",
+  "BOT014",
+  "BOT015",
+  "BOT016",
+  "BOT017",
+  "BOT018",
+  "BOT026",
+  "BOT027",
+  "BOT038",
+  "BOT043",
+  "BOT057",
+  "BOT058",
+  "BOT059",
+  "BOT065",
+  "BOT066",
+  "BOT067",
+  "BOT083",
+  "FIT002",
+  "FIT003",
+  "FIT017",
+  "FIT021",
+  "FIT024",
+  "FRE134",
+  "FUN006",
+  "FUN010",
+  "FUN011",
+  "FUN012",
+  "FUN026",
+  "FUN027",
+  "FUN030",
+  "FUN035",
+  "FUN044",
+  "FUN045",
+  "FUN046",
+  "FUN051",
+  "FUN052",
+  "FUN053",
+  "FUN058",
+  "FUN060",
+  "FUN069",
+  "FUN071",
+  "FUN072",
+  "FUN081",
+  "FUN084",
+  "HTY003",
+  "HTY007",
+  "HTY010",
+  "HTY011",
+  "HTY012",
+  "HTY015",
+  "HTY017",
+  "HTY020",
+  "HTY022",
+  "HTY023",
+  "HTY026",
+  "HTY028",
+  "HTY029",
+  "HTY030",
+  "HTY031",
+  "HTY033",
+  "HTY038",
+  "HTY040",
+  "HTY052",
+  "HTY056",
+  "HTY057",
+  "HTY061",
+  "HTY069",
+  "HTY073",
+  "HTY078",
+  "HTY083",
+  "HTY085",
+  "HTY087",
+  "HTY091",
+  "HTY092",
+  "HTY096",
+  "HTY097",
+  "HTY098",
+  "HTY105",
+  "HTY115",
+  "HTY119",
+  "HTY125",
+  "HTY127",
+  "HTY131",
+  "MRL008",
+  "SIS012",
+  "SIS022",
+  "SIS026",
+  "SIS028",
+  "SIS034",
+  "SIS042",
+  "SIS052",
+  "SIS058",
+  "SIS062",
+  "SIS063",
+  "SIS065",
+  "SIS072",
+  "SIS084",
+  "SIS086",
+  "SIS088",
+  "SIS097",
+  "SIS105",
+  "SIS107",
+  "SIS109",
+  "SIS119",
+  "SIS126",
+  "SIS128",
+  "SIS130"
+ ],
+ "invima": {
+  "sin_verificar": 797,
+  "con": 309,
+  "sin": 23
+ }
+}

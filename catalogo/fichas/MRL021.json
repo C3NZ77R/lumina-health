@@ -1,0 +1,41 @@
+{
+  "codigo": "MRL021",
+  "nombre": "Sales de Schussler Mineralin 60 Cápsulas",
+  "presentacion": "60 cápsulas",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Sales de Schussler de Laboratorios Mineralin, combinación de sales minerales en cápsulas formulada bajo el concepto de la bioquímica de Schüssler.\nPresentación: 60 cápsulas.\nComposición: Calcarea phosphorica, Ferrum phosphoricum, Kali phosphoricum, Natrum phosphoricum, Magnesia phosphorica, Kali muriaticum, Natrum muriaticum, Calcarea sulphurica, Natrum sulphuricum, Kali sulphuricum, Calcarea fluorica y Silicea.\nVía de administración: oral.\nCondición de venta: venta libre.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/sales-de-schussler-x-60-capsulas-mineralin-equilibrio-mineral/",
+    "https://naturistaacosta.com/producto/sales-de-schussler-esencia-mineral-x-60-capsulas-mineralin/",
+    "https://www.falabella.com.co/falabella-co/product/150320472/suplemento-con-minerales-x-60-unidades-sales-de-schussler"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2026/07/sales-de-schussler-x-60-capsulas-mineralin-.jpg",
+      "pagina": "https://www.hebevital.com.co/product/sales-de-schussler-x-60-capsulas-mineralin-equilibrio-mineral/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2026/04/Sales-de-Schussler-Esencia-Mineral-x-60-capsulas-Mineralin-0.png",
+      "pagina": "https://naturistaacosta.com/producto/sales-de-schussler-esencia-mineral-x-60-capsulas-mineralin/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/150320473_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/150320472/suplemento-con-minerales-x-60-unidades-sales-de-schussler"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://media.falabella.com/falabellaCO/150320473_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/150320472/suplemento-con-minerales-x-60-unidades-sales-de-schussler"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,31 @@
+{
+  "codigo": "FRE175",
+  "nombre": "Esencia Floral St. John's Wort Natural Freshly 25 ml",
+  "presentacion": "Frasco x 25 ml en gotas",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Esencia floral St. John's Wort de Natural Freshly, preparación en gotas elaborada a partir de un macerado natural de flores en segunda dilución.\nPresentación: frasco de 25 ml.\nComposición: macerado de flores de Hypericum perforatum (hierba de San Juan).\nModo de uso: unas gotas debajo de la lengua o en agua, según las indicaciones de la etiqueta.\nAdvertencias: usar bajo recomendación y con precaución si toma medicamentos. Mantener fuera del alcance de los niños y conservar en un lugar fresco y seco.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/esencia-st-johns-wort-25ml-natural-freshly/",
+    "https://naturlinecolombia.com.co/inicio/1127-esencia-st-johns-wort-envios-a-colombia-fco25-ml-natural-freshly.html",
+    "https://vidanut.com/producto/st-johns-wort-25ml-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/ESENCIA_ST_JHONS_WORD_X_25_ML_natural-freshly.webp",
+      "pagina": "https://www.hebevital.com.co/product/esencia-st-johns-wort-25ml-natural-freshly/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://naturlinecolombia.com.co/1654-large_default/esencia-st-johns-wort-envios-a-colombia-fco25-ml-natural-freshly.jpg",
+      "pagina": "https://naturlinecolombia.com.co/inicio/1127-esencia-st-johns-wort-envios-a-colombia-fco25-ml-natural-freshly.html"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "JQN085",
+  "nombre": "FeCaQuin Fibra en Polvo Jaquin de Francia 300 g",
+  "presentacion": "Bolsa doy pack 300 g (15 porciones)",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "FeCaQuin es una mezcla en polvo del laboratorio Jaquin de Francia.\nPresentación: bolsa doy pack de 300 g (15 porciones).\nComposición: salvado de avena, linaza, germen de trigo, pitaya, psyllium, ciruela, ácido cítrico e inulina.\nModo de uso: producto en polvo que se puede mezclar en agua, jugos u otras bebidas.\nAdvertencias: revisar la información de la etiqueta del producto antes de consumirlo.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/fecaqin-jaquin-de-francia-300g/",
+    "https://drogueriaverdeynatural.com/tienda/fecaquin-jaquin-de-francia/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/12/fecaquin-jaquin-de-francia-300g.jpg",
+      "pagina": "https://www.hebevital.com.co/product/fecaqin-jaquin-de-francia-300g/"
+    }
+  ],
+  "peso_kg": 0.4,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 14,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

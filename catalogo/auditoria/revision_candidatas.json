@@ -1,0 +1,1139 @@
+{
+ "final": {
+  "3QS003": [],
+  "3QS006": [
+   8
+  ],
+  "3QS008": [
+   1
+  ],
+  "3QS013": [],
+  "3QS016": [
+   1
+  ],
+  "3QS017": [
+   4
+  ],
+  "3QS025": [],
+  "3QS026": [],
+  "3QS027": [],
+  "3QS028": [],
+  "3QS029": [],
+  "3QS030": [
+   2
+  ],
+  "3QS032": [
+   6
+  ],
+  "3QS036": [],
+  "3QS037": [
+   1
+  ],
+  "3QS043": [
+   3,
+   2
+  ],
+  "3QS046": [
+   1,
+   2
+  ],
+  "BIO002": [
+   1,
+   3,
+   6,
+   8,
+   2
+  ],
+  "BIO004": [],
+  "BIO006": [
+   5
+  ],
+  "BIO008": [
+   1,
+   5
+  ],
+  "BIO012": [
+   1,
+   2
+  ],
+  "BIO013": [
+   1,
+   4,
+   2
+  ],
+  "BIO017": [
+   2,
+   6,
+   7
+  ],
+  "BIO018": [
+   2
+  ],
+  "BIO019": [
+   1
+  ],
+  "BIO020": [
+   1
+  ],
+  "BIO023": [
+   7,
+   5,
+   1,
+   6
+  ],
+  "BIO024": [
+   1,
+   2
+  ],
+  "BIO025": [
+   1
+  ],
+  "BIO028": [
+   2,
+   3,
+   1
+  ],
+  "BIO033": [],
+  "BOT006": [
+   1,
+   6,
+   8
+  ],
+  "BOT031": [],
+  "BOT035": [],
+  "BOT041": [],
+  "BOT046": [],
+  "BOT049": [
+   1
+  ],
+  "BOT061": [],
+  "BOT063": [],
+  "BOT069": [
+   6,
+   4
+  ],
+  "BOT070": [],
+  "BOT071": [],
+  "BOT072": [],
+  "BOT074": [],
+  "BOT076": [
+   1,
+   5
+  ],
+  "BOT080": [
+   2,
+   8
+  ],
+  "BOT081": [
+   2,
+   4
+  ],
+  "BOT082": [],
+  "BOT084": [],
+  "BOT086": [
+   5
+  ],
+  "BOT088": [
+   1
+  ],
+  "BOT089": [],
+  "FIT007": [
+   3
+  ],
+  "FIT011": [
+   2,
+   1
+  ],
+  "FIT009": [
+   2,
+   5
+  ],
+  "FIT027": [],
+  "FRE003": [
+   1,
+   2
+  ],
+  "FRE005": [
+   4
+  ],
+  "FRE009": [
+   1
+  ],
+  "FRE010": [],
+  "FRE016": [],
+  "FRE018": [
+   8
+  ],
+  "FRE025": [],
+  "FRE027": [],
+  "FRE028": [
+   4
+  ],
+  "FRE029": [],
+  "FRE033": [
+   7
+  ],
+  "FRE034": [
+   8
+  ],
+  "FRE035": [
+   1
+  ],
+  "FRE037": [
+   2
+  ],
+  "FRE039": [],
+  "FRE040": [
+   2
+  ],
+  "FRE042": [],
+  "FRE044": [],
+  "FRE046": [
+   1
+  ],
+  "FRE048": [
+   3,
+   2,
+   5
+  ],
+  "FRE057": [],
+  "FRE058": [
+   4,
+   3
+  ],
+  "FRE067": [
+   1
+  ],
+  "FRE069": [
+   3,
+   1,
+   4
+  ],
+  "FRE077": [
+   1
+  ],
+  "FRE083": [],
+  "FRE089": [
+   1
+  ],
+  "FRE099": [],
+  "FRE100": [
+   3,
+   1
+  ],
+  "FRE104": [],
+  "FRE113": [
+   8,
+   2
+  ],
+  "FRE120": [
+   2,
+   1,
+   3
+  ],
+  "FRE121": [],
+  "FRE123": [
+   1,
+   5,
+   3
+  ],
+  "FRE124": [
+   1
+  ],
+  "FRE127": [],
+  "FRE129": [
+   4
+  ],
+  "FRE137": [],
+  "FRE140": [],
+  "FRE141": [],
+  "FRE142": [],
+  "FRE143": [],
+  "FRE144": [],
+  "FRE148": [
+   8,
+   1,
+   5
+  ],
+  "FRE149": [
+   8,
+   4
+  ],
+  "FRE150": [],
+  "FRE151": [],
+  "FRE152": [
+   1
+  ],
+  "FRE156": [
+   2
+  ],
+  "FRE157": [
+   1,
+   2
+  ],
+  "FRE158": [
+   5
+  ],
+  "FRE159": [],
+  "FRE162": [],
+  "FRE163": [],
+  "FRE164": [],
+  "FRE166": [],
+  "FRE169": [
+   2
+  ],
+  "FRE170": [
+   2,
+   5
+  ],
+  "FRE174": [],
+  "FRE176": [],
+  "FRE178": [],
+  "FRE180": [],
+  "FRE182": [
+   2,
+   1,
+   3
+  ],
+  "FRE184": [],
+  "FRE185": [],
+  "FRE186": [],
+  "FRE188": [],
+  "FRE189": [
+   1,
+   2
+  ],
+  "FRE192": [
+   8,
+   2
+  ],
+  "FRE193": [],
+  "FRE194": [
+   2,
+   4,
+   3
+  ],
+  "FRE195": [
+   6,
+   1
+  ],
+  "FRE200": [
+   7,
+   1
+  ],
+  "FRE202": [],
+  "FRE204": [],
+  "FRE206": [
+   1
+  ],
+  "FRE211": [],
+  "FRE212": [
+   3,
+   1,
+   2
+  ],
+  "FRE215": [
+   1
+  ],
+  "FRE217": [
+   3,
+   1,
+   4
+  ],
+  "FRE231": [],
+  "FRE233": [
+   7,
+   8
+  ],
+  "FRE235": [
+   2
+  ],
+  "FRE236": [
+   1,
+   3
+  ],
+  "FRE237": [
+   1
+  ],
+  "FRE244": [
+   2,
+   1,
+   3
+  ],
+  "FRE245": [],
+  "FRE249": [
+   2,
+   1
+  ],
+  "FRE251": [
+   1
+  ],
+  "FRE252": [],
+  "FRE254": [],
+  "FRE255": [
+   2
+  ],
+  "FUN001": [
+   5,
+   8,
+   6,
+   4
+  ],
+  "FUN004": [],
+  "FUN005": [],
+  "FUN008": [],
+  "FUN017": [
+   1,
+   5,
+   6
+  ],
+  "FUN018": [],
+  "FUN021": [],
+  "FUN025": [],
+  "FUN028": [
+   1
+  ],
+  "FUN029": [],
+  "FUN031": [],
+  "FUN042": [],
+  "FUN047": [
+   1
+  ],
+  "FUN050": [],
+  "FUN064": [
+   8,
+   5
+  ],
+  "FUN065": [],
+  "FUN068": [
+   2,
+   3,
+   1
+  ],
+  "FUN070": [
+   1,
+   3,
+   5,
+   2,
+   6,
+   8
+  ],
+  "FUN073": [],
+  "FUN074": [
+   1
+  ],
+  "FUN076": [],
+  "FUN080": [],
+  "HTY001": [
+   4,
+   1,
+   3
+  ],
+  "HTY024": [
+   3,
+   1,
+   6
+  ],
+  "HTY027": [
+   4,
+   7,
+   5,
+   1,
+   6
+  ],
+  "HTY039": [
+   1,
+   4,
+   7,
+   8,
+   6
+  ],
+  "HTY041": [
+   1,
+   8
+  ],
+  "HTY042": [
+   4,
+   8,
+   5,
+   1
+  ],
+  "HTY043": [
+   1
+  ],
+  "HTY044": [
+   8,
+   5,
+   2
+  ],
+  "HTY082": [
+   7,
+   5,
+   6,
+   1
+  ],
+  "HTY088": [
+   1
+  ],
+  "HTY101": [
+   3,
+   1
+  ],
+  "HTY102": [
+   8,
+   6,
+   1
+  ],
+  "HTY103": [
+   1,
+   3
+  ],
+  "HTY111": [],
+  "HTY112": [
+   1,
+   3
+  ],
+  "HTY114": [
+   7,
+   4,
+   5,
+   6,
+   1
+  ],
+  "HTY120": [],
+  "HTY129": [
+   3,
+   6,
+   1
+  ],
+  "JQN001": [
+   1
+  ],
+  "JQN002": [
+   1
+  ],
+  "JQN008": [],
+  "JQN017": [],
+  "JQN037": [
+   1,
+   7,
+   2
+  ],
+  "JQN044": [],
+  "JQN052": [],
+  "JQN053": [],
+  "JQN054": [],
+  "JQN058": [
+   1,
+   3,
+   5,
+   4,
+   2
+  ],
+  "JQN064": [
+   2,
+   1,
+   3,
+   4
+  ],
+  "JQN065": [],
+  "JQN066": [
+   1,
+   2
+  ],
+  "JQN068": [
+   1
+  ],
+  "JQN071": [
+   1
+  ],
+  "JQN072": [
+   2
+  ],
+  "JQN074": [
+   1
+  ],
+  "JQN077": [],
+  "JQN080": [
+   1
+  ],
+  "JQN084": [
+   1
+  ],
+  "JQN088": [
+   1,
+   4,
+   5
+  ],
+  "JQN089": [
+   1
+  ],
+  "JQN098": [],
+  "JQN100": [
+   1
+  ],
+  "JQN102": [],
+  "JQN103": [
+   1
+  ],
+  "JQN105": [
+   1
+  ],
+  "MRL002": [],
+  "MRL004": [
+   1,
+   2
+  ],
+  "MRL006": [],
+  "MRL010": [],
+  "MRL011": [
+   1
+  ],
+  "MRL012": [
+   1,
+   6,
+   2
+  ],
+  "MRL013": [
+   3,
+   1
+  ],
+  "MRL016": [
+   1
+  ],
+  "MRL022": [],
+  "MRL024": [
+   1,
+   6
+  ],
+  "MRL025": [
+   1,
+   2
+  ],
+  "MRL029": [],
+  "MRL030": [],
+  "MRL031": [],
+  "MRL037": [
+   3,
+   2
+  ],
+  "MRL038": [
+   1,
+   2,
+   3
+  ],
+  "MRL040": [],
+  "MRL041": [
+   3
+  ],
+  "MRL045": [
+   3,
+   4
+  ],
+  "MRL056": [
+   3
+  ],
+  "MRL058": [],
+  "MRL059": [
+   1
+  ],
+  "MRL066": [],
+  "MRL068": [],
+  "NLB004": [
+   4,
+   1
+  ],
+  "NLB010": [
+   1
+  ],
+  "NLB020": [],
+  "NLB037": [],
+  "NLB048": [],
+  "NLB050": [],
+  "NLB052": [],
+  "NMD004": [],
+  "NMD006": [],
+  "NMD007": [],
+  "NMD010": [
+   3,
+   7
+  ],
+  "NMD013": [
+   1
+  ],
+  "NMD016": [
+   1
+  ],
+  "NMD018": [
+   1
+  ],
+  "NMD025": [],
+  "NMD029": [
+   6,
+   1
+  ],
+  "NMD033": [
+   1
+  ],
+  "NMD037": [
+   6
+  ],
+  "NMD038": [],
+  "NMD040": [],
+  "NMD041": [
+   1
+  ],
+  "NMD042": [
+   1
+  ],
+  "NMD043": [],
+  "NMD044": [],
+  "NMD047": [
+   1
+  ],
+  "NMD048": [],
+  "NMD049": [],
+  "NMD050": [
+   1
+  ],
+  "NMD054": [
+   2
+  ],
+  "NMD055": [],
+  "NTF005": [
+   1,
+   2
+  ],
+  "NTF007": [
+   3
+  ],
+  "NTF009": [
+   1
+  ],
+  "NTF012": [
+   4,
+   1,
+   3,
+   2
+  ],
+  "NTF017": [],
+  "NTF019": [
+   2,
+   3
+  ],
+  "NTF025": [],
+  "NTF029": [
+   4
+  ],
+  "NTF031": [],
+  "NTF033": [],
+  "NTF039": [],
+  "SIS003": [],
+  "SIS017": [
+   2,
+   3,
+   1
+  ],
+  "SIS025": [
+   7,
+   1,
+   3,
+   2
+  ],
+  "SIS029": [
+   1,
+   3,
+   2,
+   5
+  ],
+  "SIS030": [],
+  "SIS031": [
+   4,
+   1,
+   3,
+   2
+  ],
+  "SIS038": [
+   1
+  ],
+  "SIS051": [
+   6,
+   8
+  ],
+  "SIS056": [],
+  "SIS059": [
+   2
+  ],
+  "SIS070": [],
+  "SIS071": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "SIS073": [
+   1
+  ],
+  "SIS077": [
+   3,
+   5,
+   4,
+   6
+  ],
+  "SIS079": [
+   1
+  ],
+  "SIS081": [
+   4,
+   7,
+   1
+  ],
+  "SIS085": [
+   1
+  ],
+  "SIS087": [],
+  "SIS093": [
+   7
+  ],
+  "SIS098": [
+   1
+  ],
+  "SIS106": [
+   4,
+   6,
+   1,
+   7
+  ],
+  "SIS108": [],
+  "SIS110": [
+   7,
+   1,
+   3,
+   2
+  ],
+  "SIS115": [],
+  "SIS120": [
+   4
+  ],
+  "SIS121": [
+   2,
+   1
+  ],
+  "SIS127": [
+   1
+  ]
+ },
+ "revisados": 308,
+ "grupos_caidos": 0,
+ "lotes_verificacion_caidos": 0,
+ "motivos": {
+  "3QS003": "No hay frasco plástico de colágeno 3Q de 1000 g. Las fotos son gomitas, sobres, latas y la línea Organ100.",
+  "3QS006": "La 8 es la lata Collegen 3Q de colágeno hidrolizado. La CGNO es marina y lo demás no es lata. El peso no se lee.",
+  "3QS008": "Frasco plástico Gink Max 3Q, coincide.",
+  "3QS013": "Ninguna foto muestra 'Sure Max'. Las Ok Sure en lata y el Pro Sure no confirman el producto ni los 900 g.",
+  "3QS016": "Frasco de Reguf 3Q en jarabe, coincide.",
+  "3QS017": "La 4 es la lata CGNO de colágeno marino 3Q. Las demás son sobres, frascos plásticos, botella o gomitas.",
+  "3QS025": "No hay bolsa de 500 g. Las fotos son cajas, frascos, lata y botella.",
+  "3QS026": "Son varios Organ100 distintos y no se puede confirmar cuál es 'CO ORGAN 900 g'.",
+  "3QS027": "Son varios Organ100 distintos y ninguno se confirma como 'CAL ORGAN'.",
+  "3QS028": "La bodega pide bolsa de 500 g y las fotos son latas.",
+  "3QS029": "No hay bolsa de colágeno de 500 g entre las fotos.",
+  "3QS030": "La 2 es la lata Ok Sure de vainilla. La 1 es sabor fresa, tiene fondo recortado y es de baja calidad. La 3 es fresa.",
+  "3QS032": "La 6 es el frasco plástico Colagmarin de colágeno marino 3Q. Las demás son sobres, lata, botella, Organ100 o gomitas.",
+  "3QS036": "No hay jarabe de potasio. La 2 es potasio en frasco de polvo y las demás son otros productos.",
+  "3QS037": "La 1 es la botella de jarabe de magnesio Muno-MX. La 2 es en polvo y las demás son otros productos.",
+  "3QS043": "Gomitas Gummy Resveratrol 3Q. La 4 repite la 3 y las demás son otros productos.",
+  "3QS046": "Gomitas Gummy de vinagre de manzana 3Q. La 3 es la 1 repetida en pequeño.",
+  "BIO002": "Bioprosure de adulto con calostro. La 7 es la versión infantil. La 4 y la 5 tienen una tarjeta de tienda.",
+  "BIO004": "La única foto lleva una tarjeta de tienda como utilería y es pequeña.",
+  "BIO006": "La 5 es el colágeno hidrolizado Biopronat en polvo. Las 1 y 8 son líquidos y las 2, 3, 4, 6 y 7 tienen tarjeta de tienda.",
+  "BIO008": "Colágeno con péptidos Biopronat en polvo. La 4 es un banner, las 2 y 3 son DR-12 y las 6 a 8 son líquidos.",
+  "BIO012": "Botella de Jamaica Biopronat, frente y reverso.",
+  "BIO013": "Moringa Biopronat líquida. Las 3 y 5 son en polvo, la 6 es un banner y la 7 parece de otro tamaño.",
+  "BIO017": "Frasco de colágeno marino en polvo. Las 3 y 4 tienen marca de agua y las 1, 5 y 8 son líquidos.",
+  "BIO018": "La 2 es la bolsa de colágeno marino. La 4 tiene marca de agua y las 1, 3 y 5 son botellas.",
+  "BIO019": "La 1 es la bolsa Fimicol de 450 g. Las 2 y 3 son Finicol líquido.",
+  "BIO020": "La 1 es el frente de Maxtor. Las 2 a 4 tienen tarjeta de tienda.",
+  "BIO023": "Lata de Gelicol. Las 2 a 4 tienen tarjeta de tienda y la 8 es colágeno líquido.",
+  "BIO024": "Frasco XL-S Biopronat. La 3 es Bioprosure, la 5 es colágeno, la 6 es solo la tabla nutricional, la 7 no se confirma y la 4 parece de otro tamaño.",
+  "BIO025": "Bolsa de colágeno hidrolizado Colastiv Biopronat.",
+  "BIO028": "Lata Factorvit Advance. La 4 tiene marca de agua y es otro producto.",
+  "BIO033": "El frasco de Vitamina C y Zinc no muestra el nombre Ultraforce ni los 500 g de forma legible.",
+  "BOT006": "Levadura de cerveza Botanitas x100. Las 3 y 4 tienen tarjeta de tienda. Las 2, 5 y 7 repiten tomas.",
+  "BOT031": "La foto es el protector labial Labisan, no el protector solar SPF61.",
+  "BOT035": "La foto es un jabón para piel delicada, no la aplicación de vitamina E y aloe.",
+  "BOT041": "Las fotos son Remineral y melena de león, no crema de urea.",
+  "BOT046": "La foto es el protector labial Labisan, no el spray SPF40.",
+  "BOT049": "Loción antisudoral Desidrol en spray, coincide.",
+  "BOT061": "Las fotos son alcachofa, magnesio, jengibre y complejo B, no crema de azucena.",
+  "BOT063": "Son un combo con otra marca, gel térmico y enjuague bucal. Ninguna se confirma como 'Aceite M'.",
+  "BOT069": "Roll-on Botanitas Desodorante, etiqueta azul. La 7 es diminuta. 1, 2, 3 y 5 son otros productos (repelente, moringa, alcachofa). No se lee el contenido de 60 ml.",
+  "BOT070": "Ninguna foto es el aceite esencial de menta de 10 ml: son aceite de coco/cabello y crema dental.",
+  "BOT071": "La foto es Labisan, protector labial, no el protector solar SPF50 de 50 g.",
+  "BOT072": "Es el mismo roll-on 'Desodorante' de BOT069. La etiqueta no dice antitranspirante ni 60 ml, así que no se confirma la variante.",
+  "BOT074": "El frasco es 'Esencias florales del alma, Siesta en paz 30 ml', pero no aparece la marca Botanitas. La marca no se confirma.",
+  "BOT076": "Sobre individual de Melena de León de 5 g. Las cajas y sus caras traseras o laterales son otra presentación.",
+  "BOT080": "Sobre individual de Remineral, 10 g. Las cajas y sus caras son otra presentación.",
+  "BOT081": "Caja de Probióticos y prebióticos de 30 sachets. La 1 es el sobre suelto. La 5 lleva el sello 'Nuevo producto'. La 3 es la cara trasera. 6, 7 y 8 son Remineral.",
+  "BOT082": "Ninguna es Biocolágeno de 240 ml: son alcachofa, jarabe de jengibre, citrato de magnesio, complejo B y caras traseras.",
+  "BOT084": "Las fotos de multivitamínico son frascos de 30 tabletas, no jarabe de 240 ml. El resto son otros productos.",
+  "BOT086": "Tarro de Panela con jengibre en polvo, 250 g. Las demás son jarabe de jengibre de 240 ml.",
+  "BOT088": "Sobre individual de Probióticos y prebióticos. Las cajas son otra presentación. La 3 es la cara trasera, no legible. La 8 lleva el sello 'Nuevo producto'. 5, 6 y 7 son Melena de León.",
+  "BOT089": "No hay caja de 30 sobres: hay un banner Vidanut, jarabe de 240 ml y tarro de 250 g.",
+  "FIT007": "Gotas Parasivitta de Fitocol, 30 ml. Las tres fotos son el mismo render, así que se deja una sola.",
+  "FIT011": "Amebacol de Fitocol, 24 cápsulas.",
+  "FIT009": "AcDoff de Fitocol, 360 ml. 1 y 4 duplican el render de la 2. La 3 dice 'ADOFF', otra etiqueta.",
+  "FIT027": "El tarro de Rapi Fiber indica unos 500 g de contenido neto, no 100 g.",
+  "FRE003": "Aceite para masajes Bio Pronnabis de Natural Freshly: frente y cara trasera.",
+  "FRE005": "Aceite de coco virgen, 180 g. Las demás son spray, jabón, valeriana u otro tamaño.",
+  "FRE009": "Aceite para masajes Lavanda de Natural Freshly. Las demás son otros aceites, jabón o aceite de coco.",
+  "FRE010": "No hay aceite de linaza de 240 ml: hay almendras, coco, jabón, linaza en polvo con promo 'Gratis' y aceite de coco.",
+  "FRE016": "Las fotos son Meltertos y glucosamina, no Activox Mastic.",
+  "FRE018": "Caja de Apetifort 500 mg, 30 cápsulas. Las demás son jarabe o jalea.",
+  "FRE025": "Las fotos son esencias florales en gotas y crema Bon Sleep, no tisanas x20.",
+  "FRE027": "La foto es Activox Ice Zero, no Bucocare.",
+  "FRE028": "Calci-Soya Light, versión actual con 445 UI. La 1 es otra versión (1250 UI, apto diabéticos). 2 y 3 son combos. La 5 es banner. 6 y 7 son otros productos.",
+  "FRE029": "La 1 es Cicatrifort para mascotas. 2 a 4 son un frasco de sangre de drago, no la crema de 80 g.",
+  "FRE033": "Caja de Colágeno Biotina Vit C, 12 sobres. Las demás son tarro, cápsulas u otros productos.",
+  "FRE034": "Frasco de cápsulas Colágeno Complex. La 2 es el mismo render. Las demás son polvo u otros productos.",
+  "FRE035": "Tarro de Colágeno en polvo, 500 g. Las demás son cápsulas u otros productos.",
+  "FRE037": "Caja tipo blíster de Colicort Max Forte 500 mg, 12 cápsulas. La 8 la duplica. 1 y 3 son la presentación en frasco. Las demás son otros productos.",
+  "FRE039": "La foto es el contorno de ojos 'Uso diario día', no la versión de noche.",
+  "FRE040": "Caja blíster de Cortilip Card, 60 cápsulas. 1 y 3 son frasco. La 4 es la cara trasera del frasco.",
+  "FRE042": "Son gomitas CRE-C en frasco o caja de 12 sobres. No se confirma la presentación 'Colita' de 60 g.",
+  "FRE044": "Las fotos son CRE-C Alimento y Sport Junior, no gomas de 25 sobres.",
+  "FRE046": "CRE-C Jalea, caja y frasco de 300 g. Las demás son gomitas.",
+  "FRE048": "Crema Anhmorroida Max Forte, 80 g. Las demás son el frasco de cápsulas o la tabla de composición.",
+  "FRE057": "No hay caja de Digestar de 12 sobres: hay Digestar para mascotas, árnica, jaleas y Meltertos.",
+  "FRE058": "Jalea Digestar de ciruela, 190 g, según la etiqueta del fabricante. En 1 y 5 no se confirma el tamaño. La 2 es diminuta. 6 y 8 son otros productos.",
+  "FRE067": "Caja de Esencias Florales Adicciones, 25 ml. Las demás son otras esencias.",
+  "FRE069": "Apetit Control 25ml caja+frasco; 4 es reverso de la caja; 2 y 5 repiten la foto 1",
+  "FRE077": "Solo la 1 es Buen Genio; el resto son otras esencias",
+  "FRE083": "Ninguna foto muestra Grip Out; son otras esencias florales",
+  "FRE089": "Artrit Flex 500mg 50 cáps; la 8 es variante Harpagofito sin conteo legible; resto otros productos",
+  "FRE099": "Caja de Glucosamina+Condroitina Powder demasiado pequeña: no se confirma x15 sobres",
+  "FRE100": "Gregorian 30 ml legible en 3 y 1; las demás dicen 30g o solo caja",
+  "FRE104": "Fotos son jabón Carbón Activado y Antibacterial, no anti acné",
+  "FRE113": "Jabón exfoliante Aceite de Coco; 1 repite la 8; resto otros jabones",
+  "FRE120": "Jabón Ruda; 4 y 5 repiten tomas; 6-8 otros jabones",
+  "FRE121": "Ninguna foto es jabón de Sábila",
+  "FRE123": "Jabón Tierra (3 reverso); 2 y 4 repiten tomas; 6-8 otros jabones",
+  "FRE124": "Lecitina de Soya 1200mg 2x1 frascos; 2-4 son granulada/harina; 5 tabla",
+  "FRE127": "La bombonera de la foto 4 es Noche, no Día; resto sobres sueltos o caja x6",
+  "FRE129": "Bombonera tapa amarilla Mieltertos masticable miel y propóleo; 5 es bombonera Noche; resto otras presentaciones",
+  "FRE137": "Ninguna foto es Milivit Niños 400g (Mieltertos Niños, Milivit Mamás, etc.)",
+  "FRE140": "Nutrefort Plus visible pero no se puede confirmar 1000g; 1 empaque distinto, 2 con shaker",
+  "FRE141": "Fotos son Omega 3-6-9 Pets and Cats, Milivit, Calci-Soya, logo; ninguna Natural Medicine",
+  "FRE142": "Fotos son Omega-3 Colsrol y Pets and Cats, no Omega 3 Natural Medicine",
+  "FRE143": "Nombre de bodega ambiguo (qué Omega); varios productos distintos, no se puede confirmar",
+  "FRE144": "Fotos son ParaTos jarabe, no blister x50 cápsulas",
+  "FRE148": "Propóleo miel jengibre 350g; 4 es emulsionado (otro); 2 repite toma; 6-7 ilegibles",
+  "FRE149": "Propomielito 350g; 1 y 6 repiten la 4; 2 emulsionado y 7 Con Miel otras variantes; 5 gotas",
+  "FRE150": "Solo la 1 es Mieltertos Max Forte pero en spray y sin volumen legible; resto otros productos",
+  "FRE151": "Psyllium tarro con peso ilegible (no se confirma 200g); 7 reverso dice 100g; resto Fybofort/Digestar",
+  "FRE152": "Stevia caja 50 sobres; 3 es tarro 200g; resto otros productos",
+  "FRE156": "Urovital bebida concentrada 500ml; resto cápsulas, cajas o Colágeno",
+  "FRE157": "Venasfull Max Forte caja 30 cápsulas; resto otros productos",
+  "FRE158": "Venasfull crema tónico piernas 420g frasco dosificador; resto cápsulas, tubo o spray",
+  "FRE159": "No hay tubo de 60g; fotos son crema 420g y cápsulas",
+  "FRE162": "Vinagre Plus visible pero no se confirma 750ml (misma foto aparece para 375ml); resto otros productos",
+  "FRE163": "Ninguna foto es Vitamina A; son Cartílago de Tiburón y Omega-3",
+  "FRE164": "Foto es Biotin + Vitamin E, no Vitamin E 1000 UI",
+  "FRE166": "Fotos son Zin-Cal-Mag polvo 400g, no blister softgel",
+  "FRE169": "Sobre Mieltertos Noche; 1 repite la 2; 3-5,7,8 cajas; 6 es Día",
+  "FRE170": "Sobre Mieltertos Día; 1 repite la 2; 3,7 Noche; 4 caja; 6,8 masticables",
+  "FRE174": "1 es combo de dos frascos Urovital sin volumen legible; 2 es otro jabón íntimo (caléndula)",
+  "FRE176": "Vinagre Plus sin volumen legible, no se confirma 375ml; resto otros productos",
+  "FRE178": "Botellas de vinagre manzana sin volumen legible; 2 es Manzana y Cidra; resto cápsulas/gomitas",
+  "FRE180": "Ninguna foto es Prodefens; son otras esencias florales",
+  "FRE182": "BHSN Forte 100 cápsulas; 4 es 200 cáps; 5 repite la 1; 6-8 otros productos",
+  "FRE184": "Vita Vida Powder Food en caja de 12 sobres (120 g), no es la presentación de 400 g",
+  "FRE185": "Todas son stevia en polvo, tabletas o sobres; ninguna es la presentación en gotas de 60 ml",
+  "FRE186": "Los frascos no son blíster; en la caja (foto 4) no se lee la cantidad, así que no se puede confirmar x30",
+  "FRE188": "Todas son Fybofort en polvo (psyllium/complex forte), ninguna es jarabe de 360 ml",
+  "FRE189": "Jabón en barra Manzanilla Natural Freshly; las demás son otros jabones",
+  "FRE192": "Jabón exfoliante Aceite de Coco; la 1 es la misma imagen que la 8 en pequeño; las demás son otros jabones",
+  "FRE193": "La única foto de la jalea Ciruelfort (1) es diminuta y no deja confirmar los 300 g; las demás son Digestar, cápsulas Max Forte u otros productos",
+  "FRE194": "Té Esbelt Rojo 300 g con frutos rojos y arándanos; se omite la 1 por ser una etiqueta anterior (Sin Azúcar)",
+  "FRE195": "Té Esbelt Verde sabor limón 300 g; se rechazan la 4 (versión distinta), la 5 (collage), la 7 (solo tabla nutricional) y la 8 (promo 3x2)",
+  "FRE200": "Frasco Ortiga 500 mg de 100 cápsulas; las demás son crema, jabón o la contraetiqueta",
+  "FRE202": "La foto es Pilopront For Women en frasco de cápsulas, no la presentación de 60 ml",
+  "FRE204": "Todas son colágeno o BHSN; ninguna es Biotina blíster de 30 softgel",
+  "FRE206": "Colágeno Marino Natural Freshly 500 g; las demás son CGNO u otros productos",
+  "FRE211": "La foto de Ciruelfort Max Forte es un frasco (corresponde a FRE237) y no se confirma x20; las demás son otros productos",
+  "FRE212": "Esencias Florales Bon Star de 25 ml; las demás son Bon Rescate o Bon Sleep",
+  "FRE215": "Milivit Gomitas de colágeno, vitamina E y biotina en frasco; las demás son colágeno en polvo o cápsulas",
+  "FRE217": "Frasco CortiLip Card de 60 cápsulas (frente y reverso); la 2 es la caja, no el frasco",
+  "FRE231": "La crema Biopronnabis Triple Acción marca 55 g, no 50 g; las demás son otros productos",
+  "FRE233": "Citrato de Mg en caramelo blando, 60 unidades (frente y reverso); las demás son polvo de 400 g, Zoi o Citrato de K",
+  "FRE235": "Vinagre de Manzana 500 mg en caramelo blando, frasco y caja; las demás son vinagre líquido o Urovital",
+  "FRE236": "Caja Zinc+Hierro de 60 unidades (frente y lateral); la 2 es solo la tabla nutricional y las demás son otros productos",
+  "FRE237": "Frasco Ciruelfort Triple Acción Max Forte; la cantidad no se lee pero coincide la forma frasco. Las demás son otros productos",
+  "FRE244": "Frasco Diente de León de 100 cápsulas; las demás son Melena de León u hongos",
+  "FRE245": "Ninguna foto es Electrofort; son Biopronnabis, crema de ortiga y jabones",
+  "FRE249": "Frasco Cartílago de Tiburón de 100 cápsulas",
+  "FRE251": "Pilopront Herbal tónico capilar de 150 ml",
+  "FRE252": "No hay Pocimax Morada: las fotos son Reino Fungi, Roja, Dorada, Verde o un collage",
+  "FRE254": "La 1 es Biotin + Vit E de 50 softgels, no un multivitamínico; las demás son otros productos",
+  "FRE255": "Frasco Zin-Cal-Mag Max Forte; se rechazan la 3 (solo tabla), la 1 y la 5 (polvo de 400 g) y la 4 (otro producto)",
+  "FUN001": "Funat Alcachofa Compuesta de 100 unidades (la etiqueta dice cápsulas); la 1 es duplicada, la 2 una etiqueta plana y la 3 un código de barras",
+  "FUN004": "Todas son frascos de cápsulas o tabletas; ninguna es la presentación líquida de 60 ml",
+  "FUN005": "No hay foto del pack promocional 360+170 ml; solo hay frascos sueltos u otras presentaciones",
+  "FUN008": "Son cajas de cápsulas Artritend y una crema de 70 g; no es el gel",
+  "FUN017": "Frasco Funat Castaño de Indias de 80; se rechazan las cajas de 100, la 4 (duplicada) y la 7 y la 8 (collages con Gelindias)",
+  "FUN018": "Desodorante Funat de 60 g, pero no se puede confirmar la variante antibacterial en la etiqueta",
+  "FUN021": "Solo hay cápsulas de Castaño; el gel solo aparece en un collage con insignias",
+  "FUN025": "Todas son lecitina en softgel de 100, no polvo de 300 g",
+  "FUN028": "Frasco Funat Ortiga de 100 unidades; la 2 es una etiqueta plana",
+  "FUN029": "Las fotos son el frasco de cápsulas, no las gotas de 60 ml",
+  "FUN031": "Fotos sueltas de Castaño; la única del combo con gel (8) es un collage con insignias de Nueva Imagen",
+  "FUN042": "Las cajas son de 30 cápsulas y el frasco de 80 (Cardo Mariano, con sello 'Nueva imagen'). Ninguna es de 60.",
+  "FUN047": "La 1 es Antax Caléndula 100 tabletas. Las demás son suspensión, sobres o Antax Digest.",
+  "FUN050": "Son Colagmin de 60 tabletas o Bel Colagmin de 300 g en distintas variantes (marino, uva, original). No se puede confirmar qué producto o variante corresponde a 'Colagmin x300 gr'.",
+  "FUN064": "La 8 y la 5 muestran Hardcore de 2 lb (908 g). La 1 es XPRO, la 3 es de 1 lb, la 7 es de 454 g, la 6 es un collage y la 2 y la 4 son reversos.",
+  "FUN065": "Hay Endulnat líquido, un tarro de polvo y una foto con marca de agua. Ninguna muestra 250 tabletas.",
+  "FUN068": "Hierba de San Juan en gotas de 25 mL. La 4 es demasiado pequeña.",
+  "FUN070": "Aceite de coco Funat de 200. La 4 es un collage con la etiqueta y la 7 es una etiqueta antigua cuyo contenido no se puede confirmar.",
+  "FUN073": "Solo aparecen presentaciones de 360 mL, 170 mL, sobres, tabletas y Digest. Ninguna es de 240 mL.",
+  "FUN074": "En la 1 el frasco parece decir 240 ml. La 3 y la 5 son de 500 ml, la 2 y la 4 son etiqueta y tabla, y la 6 a la 8 son otros productos.",
+  "FUN076": "Todas son tarros de Bel Colagmin o Colagmin Plus. Ninguna es el blíster de 10 tabletas.",
+  "FUN080": "Aparecen EliteMax, cloruro de magnesio, citrato de magnesio y Goomii. No hay bisglicinato Funat.",
+  "HTY001": "Alive de 60 softgels. La 2 es el reverso y la 5 es demasiado pequeña.",
+  "HTY024": "Caja Demzenil 80 mg de 60 softgels. La 5 y la 8 son de Ginkgo Biloba y la 2, la 4 y la 7 son texto.",
+  "HTY027": "Echinacea 250 mg de 100 cápsulas. La 2, la 3 y la 8 son reverso o texto.",
+  "HTY039": "Garlic Oil 1500 mg de 100 softgels. La 5 es un banner promocional y la 2 y la 3 son reverso o texto.",
+  "HTY041": "La 1 y la 8 son de 100 softgels. La 4, la 6 y la 7 son de 60 y la 2, la 3 y la 5 son reverso o texto.",
+  "HTY042": "Ginkgo 60 mg de 60 softgels. La 7 es pequeña y repetida y la 2, la 3 y la 6 son reverso o texto.",
+  "HTY043": "La 1 se lee 80 mg y 60 softgels. En la 3, la 4 y la 5 el conteo no es legible o parece 90, la 8 es Demzenil y el resto es texto o reverso.",
+  "HTY044": "Ginkgo 80 mg de 90 softgels. La 6 es pequeña, la 7 es Alive y la 3 y la 4 son reverso o texto.",
+  "HTY082": "St. John's 300 mg de 100 cápsulas. La 4 es un banner de tienda, la 8 es pequeña y la 2 y la 3 son reverso o texto.",
+  "HTY088": "La 1 es la caja Pro-Move de 30 cápsulas. La 2 es la tabla y la 3 es otro empaque, UC-II.",
+  "HTY101": "Vitaton Kids de 60 gomas. La 4 y la 5 son un diseño antiguo sin conteo legible, la 7 es pequeña y la 2, la 6 y la 8 son tablas.",
+  "HTY102": "WellFlex de 120 caplets. La 7 es de 60, la 4 y la 5 son pequeñas y la 3 es texto.",
+  "HTY103": "WellFlex de 60 caplets. En la 4 la caja no confirma el conteo, la 5 es texto y la 6 a la 8 son laterales o fondo.",
+  "HTY111": "La bodega solo dice 'ENER', sin presentación, así que no se puede confirmar. Además hay collages, una tabla y otro producto (Defense).",
+  "HTY112": "Beautonic SHN de 60. La 2 es pequeña y la 4 es una tabla.",
+  "HTY114": "Nastrogen 800 mg de 60 softgels. La 8 es pequeña y la 2 y la 3 son reverso o texto.",
+  "HTY120": "Gotu Kola 400 mg en softgels (parece 90), no 60 cápsulas. La 1, la 2 y la 8 son productos de magnesio.",
+  "HTY129": "Geriavital de 60 softgels. La 7 es pequeña, la 8 es B-100 y la 2, la 4 y la 5 son tablas o reverso.",
+  "JQN001": "Spray Adicciones Jaquin de 30 mL.",
+  "JQN002": "Spray Agresividad Jaquin de 20 mL.",
+  "JQN008": "Solo aparecen Gastropatique y Arthropatique. No hay foto del combo con Stomatique.",
+  "JQN017": "Son fotos de ambiente con tarjetas de tienda y la etiqueta es diminuta. No se puede confirmar.",
+  "JQN037": "Spray Le Cutique. La 4 y la 5 llevan tarjeta de tienda, la 6 y la 8 son Recutique y la 3 es texto.",
+  "JQN044": "La marca de la etiqueta es fbh, no Jaquin.",
+  "JQN052": "La caja dice 60 cápsulas, pero la bodega pide 50.",
+  "JQN053": "La caja de Recutique dice 60 tabletas, pero la bodega pide cápsulas, así que hay duda. La 8 es una publicidad con modelo y el resto es Le Cutique.",
+  "JQN054": "La 1 dice Cont. 20 mL, pero la bodega pide 30 mL. La 2 es otro producto, Rescate.",
+  "JQN058": "Spray Sinustique. La 6 a la 8 son de ambiente con tarjeta de tienda y etiqueta pequeña.",
+  "JQN064": "Spray Uropatique. La 5 es Viropatique, la 6 es el kit Desintoxaquin y la 7 es texto.",
+  "JQN065": "Spray Varon Vital Jaquin de 30 ml. Se asume que VIRION es una errata de la bodega. Las fotos 4 y 5 repiten la 1 y la 2. Las fotos 3 y 6 son Vaon Vital en tabletas.",
+  "JQN066": "Veinojaquin, caja de 50 cápsulas.",
+  "JQN068": "AleroVitta spray nasal de 30 ml. La foto 2 es Allergius, otro producto.",
+  "JQN071": "ColanoQuin, caja de 15 sobres. La foto 2 es Colagoquin, otro producto.",
+  "JQN072": "Caja del kit Emotive by Nervovitta en gotas. La foto 1 es de ambiente con un sello de tienda. Las fotos 3 a 8 son otros kits.",
+  "JQN074": "Chancapiedra fbh de 60 cápsulas. La línea fbh se elabora para Jaquin de Francia, según la etiqueta trasera.",
+  "JQN077": "Todas las fotos son CitraMag en polvo de 300 g. La bodega pide 60 cápsulas.",
+  "JQN080": "Melatonina D3 fbh de 60 cápsulas, línea homeopática hecha para Jaquin.",
+  "JQN084": "Ginkgo Biloba D3 fbh de 60 cápsulas, medicamento homeopático oficinal (H.O).",
+  "JQN088": "Ashwagandha D3 fbh de 60 cápsulas: frente, diseño alterno y etiqueta trasera. Las fotos 2 y 3 duplican la 1. En la 6 no se lee el nombre. Las fotos 7 y 8 son otros productos.",
+  "JQN089": "Citra Soave Jaquin en tarro de polvo. No se pudo leer el contenido neto en la foto.",
+  "JQN098": "La foto 1 es Omega 3 en softgels, no jarabe de 240 ml. La foto 2 es Desintoxaquin.",
+  "JQN100": "Inmorquin en frasco de 200 g.",
+  "JQN102": "La foto muestra Gionova Resveratrol de 150 g. La bodega pide 300 g.",
+  "JQN103": "Biotina Jaquin compuesta (selenio, zinc y silicio), 50 softgels.",
+  "JQN105": "Vitamina E 400 UI Jaquin, 50 softgels. Las fotos 2 y 3 son otros productos.",
+  "MRL002": "Todas las fotos son gel de Árnica y Apitoxina en tubo, no gotas de 30 ml.",
+  "MRL004": "Belladona Esencia Floral de 30 ml (frasco con caja y solo la caja). La foto 3 es la versión de Medicamento Homeopático Simple, otra línea.",
+  "MRL006": "Todas las fotos son gotas de otros productos o un banner. Ninguna es Cartílago en cápsulas.",
+  "MRL010": "En la bolsa de Cúrcuma de 60 g no se ve la marca Mineralin. La foto 2 es un cartel de texto.",
+  "MRL011": "Drosera Esencia Floral de 30 ml. Las fotos 2 y 3 son Drosera Rossolis Rotundifolia homeopática, otra línea.",
+  "MRL012": "Echinacea Esencia Floral en gotas de 30 ml. La foto 4 es la versión homeopática y la 5 son cápsulas. La 3 y la 8 son reversos sin nombre. La 7 es de ambiente con un sello.",
+  "MRL013": "Echinacea Esencia Floral en polvo de 130 g. La foto 2 es Echinacea Angustifolia homeopática. Las demás son gotas o cápsulas.",
+  "MRL016": "Lycopodium Esencia Floral Mineralin, gotas de 30 ml.",
+  "MRL022": "Nombre ambiguo: hay fotos de Salisburia Adiantifolia 3D homeopática y de Ginkgo Biloba Esencia Floral, y no se puede saber cuál es. Las demás son cápsulas o banner.",
+  "MRL024": "Tabacum Esencia Floral de 30 ml. Las fotos 5 y 7 son Tabacum 3D homeopático. Las 2 a 4 son de ambiente con un sello.",
+  "MRL025": "Té Verde jengibre y canela Mineralin en bolsa, frente y reverso. El 300 g no se lee del todo bien. La 5 duplica la 1, la 3 parece de otro tamaño, la 4 es un banner y la 6 es diminuta.",
+  "MRL029": "Las fotos muestran Apium 3D homeopático. La bodega no indica 3D y podría ser la línea Esencia Floral. La foto 3 es solo texto.",
+  "MRL030": "Todas las fotos son Saw Palmeto en gotas. La bodega pide 100 cápsulas.",
+  "MRL031": "Las fotos son Castaño de Indias Esencia Floral de 100 cápsulas. La bodega dice 3D y no se puede confirmar que sea el mismo producto. La foto 6 es un banner.",
+  "MRL037": "Adicciones esencia floral Mineralin en gotas. En la foto 1 no se ve el nombre del producto.",
+  "MRL038": "Actea Esencia Floral de 30 ml. La foto 4 es Actaea Racemosa 3D homeopática y la 5 es un banner.",
+  "MRL040": "El nombre TE RORO no es claro. Las fotos son tés verdes de varios sabores, gotas o un banner, y ninguna se puede confirmar.",
+  "MRL041": "Sueño Mineralin de 60 cápsulas. En la foto 4 no se lee el nombre. Las demás son gotas o productos distintos.",
+  "MRL045": "Fibramin Psyllium Mineralin de 200 g en dos diseños (la foto 1 es sabor naranja). La 4 es el reverso. Las demás son gotas o fotos de ambiente.",
+  "MRL056": "Pulsatilla Esencia Floral de 30 ml. Las fotos 1 y 2 son Pulsatilla 3D homeopática.",
+  "MRL058": "Nombre ambiguo: Tilo Esencia Floral (fotos 1 y 4) frente a Tilia Europaea homeopática (fotos 2 y 3). No se puede saber cuál es.",
+  "MRL059": "Magnesium Chloratum Esencia Mineral de 30 ml, que corresponde a magnesio en gotas. Las demás son cápsulas o tablas nutricionales.",
+  "MRL066": "La foto 1 es de Rossi Productos Naturales y la 2 es de ZOI en 250 g. Ninguna es Mineralin de 500 g.",
+  "MRL068": "Todas las fotos son gotas o un banner. La bodega pide blíster de 30 cápsulas.",
+  "NLB004": "Collagen-o NT Labs polvo 700g en 1 y 4; 2, 3 y 5 son botellas líquidas (Biotina/BGEL 300ml)",
+  "NLB010": "1 es tarro NT Labs Ciruela Piña & Papaya 700g; 2 es Colnax líquido, otro producto",
+  "NLB020": "Ninguna es colágeno líquido de 1000ml: hay tarros en polvo de 700g y BGEL de 300ml",
+  "NLB037": "La única foto es BGEL 300ml, no Bio Resveratrol 500ml",
+  "NLB048": "El frasco de 1 no permite confirmar 200g (parece 700g); 2 es doypack, otra presentación",
+  "NLB050": "Ninguna muestra caja de 20 sachets: hay doypacks, frascos y otro producto (Té Matcha)",
+  "NLB052": "Calostro, CRX y Algreen son otros productos; no hay Vitamina E 90 softgels",
+  "NMD004": "Muestra Bilogen en frasco/jarabe con caja, no presentación de 12 ampollas",
+  "NMD006": "Las fotos son H-PAT en jarabe, banners y tablas; no Bio Pat x12 ampollas",
+  "NMD007": "Las fotos son H-PAT en jarabe, banners y tablas; no Bio Pat polvo 800g",
+  "NMD010": "3 y 7: Caléndula Natural Medy, frasco + caja de solución oral; 1 tiene etiqueta antigua distinta y no se lee el contenido; las demás son textos o banners",
+  "NMD013": "1: Cloromed frasco + caja Natural Medy; 2 es tabla y 3 banner",
+  "NMD016": "1: Fos Gen-H 360ml frasco + caja; 2 es tabla y 3 banner",
+  "NMD018": "1: lata G-Star Sure Natural Medy; 2 es tabla y 3 banner",
+  "NMD025": "Gin & Gin malteada en polvo (tarro), no jarabe 360ml; además hay banners y tablas",
+  "NMD029": "6 y 1: Salfem frasco + caja (12 porciones x 30ml = 360ml); 2 es la variante SM con otra etiqueta; las demás son tablas o banners",
+  "NMD033": "1: Shar con Omega 3 con sello de edulcorantes (versión sin azúcar), 800g; 2 es tabla",
+  "NMD037": "6 y 1: Shar con calcio + omega, 800g; 4 es la versión sin azúcar (edulcorantes); 7 es Omega 3 Max-Epa, otro producto; 3 es banner y 2, 5 y 8 son tablas",
+  "NMD038": "No aparece TE 100: hay CLG-100, SH-100 y SH-100 Biotina, más banners y tablas",
+  "NMD040": "Collage de dos productos (Ucalizan Niños y Ucalizan) y no se confirma 120ml",
+  "NMD041": "1: Urogan frasco + caja Natural Medy; 2 es tabla",
+  "NMD042": "1: Vitacerbin-A solución oral, frasco + caja; 2 es polvo, otra presentación",
+  "NMD043": "2 es el tarro en polvo pero se lee 700g + texto ilegible y no se confirma 800g; 1 es jarabe",
+  "NMD044": "No aparece VTL 100: hay CLG-100, SH-100 y SH-100 Biotina, más banners y tablas",
+  "NMD047": "1: Megavital Mamá tarro Natural Medy; 2 es tabla y 3 banner",
+  "NMD048": "Las fotos son Fiber Vital líquido, no Kinder Vital 800g; además hay tabla y banners",
+  "NMD049": "Muestra jarabe y tarro en polvo, no 12 ampollas",
+  "NMD050": "1: Vita Calzim, contenido neto 800g; 2 es tabla y 3 banner",
+  "NMD054": "2: SH-100 colágeno, contenido neto 800g; 1 es CLG-100 y 7 Shar; las demás son tablas o banners",
+  "NMD055": "1 es collage de frasco y caja de sachets (dos presentaciones); las demás son SH-100, tablas o banners",
+  "NTF005": "Naturfar Biotina + Zinc + Selenio, 60 cápsulas; 3 a 6 son Marine Collagen, otro producto",
+  "NTF007": "3: Caléndula Naturfar gotas 60ml; 1, 2 y 8 parecen el mismo render repetido; 4 es crema, 5 cápsulas y 6-7 pomada",
+  "NTF009": "1: Naturfar Carbón Sen + Ruibarbo, 60 tabletas; 2 dice 100 tabletas",
+  "NTF012": "Cloruro de Magnesio Naturfar, 90 cápsulas; 5 tiene fondo negro y 6 es el mismo render que 2",
+  "NTF017": "El tubo de gel (7) parece de 100g, no 60g; las demás son cápsulas, gotas o cajas",
+  "NTF019": "Kadein 60 cápsulas Naturfar en 2 y 3; 1 es el mismo render que 2; 7 es etiqueta antigua; 4 son gotas, 5 caja de 30 y 6 y 8 gel",
+  "NTF025": "1 es Passiflora de 60ml, no 35ml; 2 y 3 llevan marca de agua de la tienda Vital",
+  "NTF029": "4: Pomada de Caléndula Naturfar 25g; 1, 2 y 5 son de 50g, 3 de 10g, 7 mezcla tamaños y 6 y 8 llevan marca de agua Vital",
+  "NTF031": "1 es collage de gotas y frasco que no parece de 100 tabletas; 2 a 4 son gotas",
+  "NTF033": "1 es Valepass Forte 60ml, no 35ml; 2 a 5 llevan marca de agua Vital",
+  "NTF039": "Bodega pide Kadein Gel 120 g; las fotos son cápsulas, gotas o un gel que marca 100 g",
+  "SIS003": "La única foto es L-Carnitine, otro producto",
+  "SIS017": "CLA 1000 mg x90 softgels N.S. Se rechazan: 6 (no se lee el conteo), 4 y 7 (reversos con lupa), 5 (banner) y 8 (Colostrum)",
+  "SIS025": "Echinacea 250 mg x60 softgels. Se rechazan: 4 (duplicado pequeño), 5 (solo texto), 6 (Selenium) y 8 (reverso)",
+  "SIS029": "Ginkgo 60 mg x60 softgels. Se rechazan: 4 (x100) y 6 (Ginseng + Ginkgo)",
+  "SIS030": "Bodega pide Glucosamina Fusion softgel; las fotos son Glucosamine & Chondroitin cápsulas, crema o sobres",
+  "SIS031": "Glucosamine & Chondroitin x60 cápsulas. Se rechazan: 5 (ilegible), 6 (crema), 7 (sobres) y 8 (parece x100)",
+  "SIS038": "Melatonina 5 mg x100 softgels. La 2 es un reverso que dice tabletas",
+  "SIS051": "Saw Palmetto 320 mg x60 confirmado en 6 y 8. Se rechazan: 1, 3 y 4 (x100), 2 y 5 (conteo ilegible) y 7 (reverso)",
+  "SIS056": "Vitamin E 1000 UI se ve x100 softgels y no x60; las demás son 400 UI, Aloe Vera o banners",
+  "SIS059": "Vitamin C 500 mg + Acerola x100 softgels. Las demás son otros productos (Collagen, C 1000, Maca), reversos o banners",
+  "SIS070": "El nombre 'FORMULA' es ambiguo (Neur, VI, Thermogenesis); no se puede confirmar el producto",
+  "SIS071": "Saw Palmetto 320 mg x100 softgels. Se rechazan: 5 (duplicado de 1), 6 (pequeña), 7 y 8 (parecen x60)",
+  "SIS073": "Melatonina 3 mg x60. Se rechazan: 6 y 7 (parecen x100), 8 (x120), 2, 4 y 5 (reversos) y 3 (escena)",
+  "SIS077": "Glucosamine & Chondroitin x100 cápsulas. Se rechazan: 1 (ilegible), 2 (etiqueta desplegada), 7 (crema) y 8 (sobres)",
+  "SIS079": "Tribulus 500 mg x60 cápsulas. La 2 es un reverso",
+  "SIS081": "Ginkgo 60 mg x100 softgels. Se rechazan: 5 (conteo dudoso), 6 (x60), 8 (ilegible), 2 (reverso con lupa) y 3 (banner)",
+  "SIS085": "Cardo Mariano Boldo 250 ml N.S. Se rechazan: 2 (reverso con lupa), 3 (banner) y 4 (LIV-C)",
+  "SIS087": "La única foto es Top Collagen, no Artrisolución Colágeno + MSM",
+  "SIS093": "Isolate Whey 3 lbs en bolsa. Se rechazan: 1 (tarro 2 lbs), 2, 4 y 6 (sobres de 50 g) y 3, 5 y 8 (reversos)",
+  "SIS098": "Alphalip 500 mg x60 softgels. Se rechazan: 2 (diminuta) y las demás (Castaño de Indias, Cáscara Sagrada)",
+  "SIS106": "Face Lift Ácido Hialurónico con Goji x60 twist caps. Se rechazan: 2 (reverso con lupa), 3 (banner), 5 (duplicado) y 8 (diminuta)",
+  "SIS108": "El nombre 'SIL' no permite confirmar el producto ni la presentación",
+  "SIS110": "St John's Wort 300 mg x60 cápsulas. Se rechazan: 4 (pequeña), 5 (duplicado), 6 (texto) y 8 (reverso)",
+  "SIS115": "Daily Shake vainilla, pero no se lee el peso 900 g en ninguna foto",
+  "SIS120": "NAC x60 N.S. Se rechazan: 1 (diminuta) y 2 y 3 (LifNAC en polvo)",
+  "SIS121": "Ginkgo 120 mg x100 softgels. Se rechazan: 3 (ilegible), 4 (etiqueta desplegada), 5 (60 mg) y 6 (reverso)",
+  "SIS127": "Veggie Protein 2.3 lbs (~1050 g). Se rechazan: 2 (reverso) y 3 (Isolate)"
+ }
+}

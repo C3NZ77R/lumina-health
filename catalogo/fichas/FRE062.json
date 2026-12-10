@@ -1,0 +1,37 @@
+{
+  "codigo": "FRE062",
+  "nombre": "Digestar Max Forte Jarabe Natural Freshly 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "fitoterapeutico",
+  "registro": "PFM2011-0001850",
+  "descripcion": "Digestar Max Forte en jarabe, de la marca Natural Freshly, de venta libre.\nPresentación: frasco x 240 ml.\nModo de uso: consumir la dosis indicada en la etiqueta, preferiblemente después de las comidas principales. Puede tomarse solo o diluido en poca agua.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.\n\nRegistro sanitario INVIMA: PFM2011-0001850\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/digestar-max-forte-jarabe-240-ml-natural-freshly-apoyo-digestivo-colon-y-salud-estomacal/",
+    "https://estarbienonline.com/producto/digestar-max-forte-fco-solucion-x-240ml-natural-freshly/",
+    "https://www.olimpica.com/digestar-max-forte-solucion-frasco-x-240-mililitros-7707232096483-862100/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/DIGESTAR_MAX_FORTE_X_240_ML_natural-freshly-colon-e-irritacion-estomacal.webp",
+      "pagina": "https://www.hebevital.com.co/product/digestar-max-forte-jarabe-240-ml-natural-freshly-apoyo-digestivo-colon-y-salud-estomacal/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://estarbienonline.com/wp-content/uploads/2024/05/DIGESTAR-MAX-FORTE-FCO-SOLUCION-X-240ML-LAXANTE-1-3.png",
+      "pagina": "https://estarbienonline.com/producto/digestar-max-forte-fco-solucion-x-240ml-natural-freshly/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://olimpica.vteximg.com.br/arquivos/ids/626259/7707232096483.jpg",
+      "pagina": "https://www.olimpica.com/digestar-max-forte-solucion-frasco-x-240-mililitros-7707232096483-862100/p"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

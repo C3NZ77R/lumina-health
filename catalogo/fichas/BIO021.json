@@ -1,0 +1,35 @@
+{
+  "codigo": "BIO021",
+  "nombre": "Natrunmax Biopronat Polvo 700 g",
+  "presentacion": "Polvo x 700 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "NatrunMax de Biopronat: suplemento alimenticio en polvo para preparar como malteada.\nPresentación: tarro x 700 g.\nComposición declarada: jalea real, noni, polen, omega 3-6-9 (EPA y DHA), vitaminas y minerales.\nModo de uso: disolver 1 medida (aproximadamente 30 g) en un vaso de agua, leche o la bebida de su preferencia. Consumir 1 vez al día o según la recomendación de un profesional de la salud.\nAdvertencias: no consumir en caso de hipersensibilidad a alguno de sus componentes.",
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/natrumax-700-gr-%f0%9f%a7%a1/",
+    "https://www.hebevital.com.co/product/natrunmax-biopronat-700g/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/03/WhatsApp-Image-2026-08-29-at-11.30.50-AM-2.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/natrumax-700-gr-%f0%9f%a7%a1/"
+    },
+    {
+      "archivo": "3.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/natrunmax-biopronax-concentracion-y-memoria-bipronat.webp",
+      "pagina": "https://www.hebevital.com.co/product/natrunmax-biopronat-700g/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/03/WhatsApp-Image-2026-08-29-at-11.30.50-AM-3.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/natrumax-700-gr-%f0%9f%a7%a1/"
+    }
+  ],
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow) | fotos: Foto 3 es un diseño de etiqueta distinto (antiguo) y su gramaje se lee borroso."
+}

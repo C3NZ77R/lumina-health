@@ -1,0 +1,30 @@
+{
+  "codigo": "FRE015",
+  "nombre": "Activox Jengibre Uva-Mora Silvestre x6 Sobres",
+  "presentacion": "6 sobres",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Activox sabor jengibre y uva con mora silvestre, en sobres.\nPresentación: 6 sobres.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.drogueriascolsubsidio.com/activox-jengibre-uva-mora-7707232091358/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/205669/7707232091358-1.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/activox-jengibre-uva-mora-7707232091358/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/205670/7707232091358-2.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/activox-jengibre-uva-mora-7707232091358/p"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

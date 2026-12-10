@@ -1,0 +1,1130 @@
+﻿codigo;producto_bodega;en_dropi;id_dropi;nombre_dropi;privado;precio_dropi;stock;invima;subido_hoy_en
+HTY001;ALIVE X60 SOF H.A;si;2365198;Alive H.America x60 Sof;true;60000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+HTY002;ALLUREN X60 SOF;si;2365199;Alluren x60 Sof H.America;true;47000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+HTY003;AM-PM X30 Y 30 TAB H.A;si;2363626;AM-PM Healthy America x 30+30 Tab;true;59000;300;sin_verificar;
+HTY004;ARTH7 X60 CAP H.A;si;2363721;Arth7 Healthy America x 60 Cap;false;72000;300;con;
+HTY005;B COMPLEX B12 X90 TAB H.A;si;2363722;B-Complex B12 H.America x 90 Tab;false;35000;300;con;
+HTY006;BELLY CUTS X60 SOF H.A;si;2363583;Belly Cuts Healthy America x 60 Sof;false;53000;300;con;
+HTY007;BETACAROTENO X100 SOF H.A;si;2363628;Betacaroteno H.America x 100 Sof;true;25000;300;con;
+HTY008;BIOTINA 900MCG BLISTER X90 SOF H.A;si;2363724;Biotina 900 mcg H.America Blíster x 90;false;32500;300;con;
+HTY009;BIOTINA 900MCG X120 SOF H.A;si;2363725;Biotina 900 mcg H.America x 120 Sof;false;33000;300;con;
+HTY010;BON NUIT X100 CAP H.A;si;2363629;Bon Nuit Healthy America x 100 Cap;true;54000;300;con;
+HTY011;BRAINY X60 SOF H.A;si;2363913;Brainy Healthy America x60 Softgels;true;71000;300;con;
+HTY012;CAL MAG ZINC X90 SOF H.A;si;2363630;Cal-Mag-Zinc D3 H.America x 90 Sof;true;46000;300;sin_verificar;
+HTY013;CALCITRATE X120 TAB H.A;si;2365200;Calcitrate x120 Tab H.America;true;50500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+HTY014;CALCIUM LIQUID 1200MG X100 SOF H.A;si;2363726;Calcium 1200 D3 H.America x 100 Sof;false;40000;300;con;
+HTY015;CAPELL X60 CAP H.A;si;2363788;Capell Healthy America x 60 Cap;true;54000;300;sin_verificar;
+HTY016;CHLOPHYL 100MG X100 SOF H.A;si;2363727;Chlophyll 100 mg H.America x 100 Sof;false;47000;300;con;
+HTY017;CLIMATERIX X60 SOF H.A;si;2363914;Climaterix Healthy America x60 Sg;true;68500;300;con;
+HTY018;COLAGEN JUVENAL X100 CAP H.A;si;2364765;Colágeno Juvenal H.America x100 cáps;true;55500;300;sin_verificar;T03_fotos_50_p1.xlsx
+HTY019;COLAGEN JUVENAL X60 CAP H.A;si;2364766;Colágeno Juvenal H.America x60 cáps;true;36000;300;sin_verificar;T03_fotos_50_p1.xlsx
+HTY020;COLAGEN Y BIOTIN X60 SOF H.A;si;2363789;Collagen Biotin H.America x 60 Sof;true;50000;300;sin_verificar;
+HTY021;COLOSTRUM 650MG X60 TAB H.A;si;2364768;Colostrum 650mg Healthy America x60;true;49500;300;sin_verificar;T04_fotos_50.xlsx
+HTY022;CROMIUN PICOLINATE 500MCG X100 SOF H.A;si;2363790;GTF Chromium 500 mcg H.America x 100;true;38500;300;sin_verificar;
+HTY023;DEFENSE X60 CAP H.A;si;2363915;Defense Healthy America x60 Cápsulas;true;76000;300;sin_verificar;
+HTY024;DEMZENIL 80MG X60 SOF H.A;si;2365201;Demzenil 80mg x60 Sof H.America;true;38500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+HTY025;DYPHLAMIN 480MG X30 SOF H.A;si;2364769;Dyphlamin 480mg Healthy America x30;true;48000;300;sin_verificar;T04_fotos_50.xlsx
+HTY026;DYROID FORMULA X60 CAP;si;2363791;Dyroid Healthy America x 60 Cap;true;53000;300;sin_verificar;
+HTY027;ECHINACEA 250MG X100 CAP H.A;si;2365202;Echinacea 250mg H.America x100 Cap;true;40000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+HTY028;ENER C 1000MG X10 EFERV H.A;si;2363792;EnerC Vit C Zinc H.America x 10 Eferv;true;16000;300;sin_verificar;
+HTY029;ENERGYTON X100 SOF;si;2363793;Energyton Healthy America x 100 Sof;true;66000;300;sin_verificar;
+HTY030;ENERGYTON X30 SOF H.A;si;2363794;Energyton Healthy America x 30 Sof;true;42000;300;sin_verificar;
+HTY031;ENERGYTON X60 SOF;si;2363795;Energyton Healthy America x 60 Sof;true;62500;300;sin_verificar;
+HTY032;ENTHEROPHYLUS 215MG X30 CAP H.A;si;2363584;Enterophylus H.America x 30 Cap;false;45000;300;con;
+HTY033;ENTHEROPHYLUS 215MG X60 CAP H.A;si;2363796;Enterophylus H.America x 60 Cap;true;68000;300;con;
+HTY034;EPO PLUS X60 SOF H.A;si;2364770;Epo Plus Isoflavones H.America x 60 Sof;true;44500;300;sin_verificar;T04_fotos_50.xlsx
+HTY035;FIBAXIL X120 CAP H.A;si;2363730;Fibaxil Healthy America x 120 Cap;false;54000;300;con;
+HTY036;FLORAPHILUS 10MG X100 SOF H.A;si;2364771;Floraphilus 10mg H.America x100 Sg;true;43500;300;sin_verificar;T04_fotos_50.xlsx
+HTY037;FLORAPHILUS 10MG X60 SOF H.A;si;2364036;Floraphilus 10mg Healthy America x60;true;35000;300;sin_verificar;
+HTY038;GARCINIA MANGOSTANA X60 SOF H.A;si;2363916;Garcinia Mangostana H.America x60 Sg;true;37500;300;sin_verificar;
+HTY039;GARLIC 1500MG X100 SOF H.A;si;2365203;Garlic 1500mg H.America x100 Sof;true;23000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+HTY040;GERIAVITAL 50+ X100 SOF H.A;si;2363917;Geriavital H.America x100 Softgels;true;79500;300;con;
+HTY041;GINKGO BILOBA 60MG X100 SOF H.A;si;2365204;Ginkgo Biloba 60mg H.America x100 Sg;true;41000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+HTY042;GINKGO BILOBA 60MG X60 SOF H.A;si;2365205;Ginkgo Biloba 60mg H.America x60 Sg;true;29000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+HTY043;GINKGO BILOBA 80MG X60 SOF H.A;si;2365206;Ginkgo Biloba 80mg x60 Sof H.America;true;37500;300;con;P03_foto_pendiente_100.xlsx
+HTY044;GINKGO BILOBA 80MG X90 SOF H.A;si;2365207;Ginkgo Biloba 80mg H.America x90 Sg;true;49500;300;con;P03_foto_pendiente_100.xlsx
+HTY045;GINSENG COMPLETE 420MG X60 SOF H.A;si;2363585;Ginseng 420 mg H.America x 60 Sof;false;50500;300;con;
+HTY046;GOTU KOLA 400MG X90 SOF H.A;si;2364772;Gotu Kola 400mg H.America x90 Sg;true;46000;300;sin_verificar;T04_fotos_50.xlsx
+HTY047;HGH X60 SOF H.A;si;2364773;Advance HGH H.America x60 Softgels;true;60000;300;sin_verificar;T04_fotos_50.xlsx
+HTY048;INFECTURIN CISTIXIN X100 SOF H.A;si;2363586;Cistixin H.America x 100 Sof;false;42000;300;con;
+HTY049;INFECTURIN CISTIXIN X60 SOF H.A;si;2363731;Cistixin H.America x 60 Sof;false;37500;300;con;
+HTY050;KAMADEVA X30 SOF H.A;si;2363587;Kamadeva H.America x 30 Cap;false;55500;300;con;
+HTY051;L TRYPTOPHAN X60 CAP H.A;si;2363588;L-Tryptophan Plus H.America x 60 Cap;false;54000;300;con;
+HTY052;MAX FOR MEN X60 TAB H.A;si;2363797;Max For Men H.America x 60 Tab;true;57000;300;sin_verificar;
+HTY053;MEGA CRANBERRY 850MG X60 SOF H.A;si;2363589;Mega Cranberry 850 H.America x 60 Sof;false;58000;300;con;
+HTY054;MEGA LECITHIN 1200MG X100 SOF H.A;si;2363732;Mega Lecithin 1200 H.America x 100 Sof;false;37500;300;con;
+HTY055;MEGA POWER WOMEN X60 TAB H.A;si;2363590;Mega Power Women H.America x 60 Tab;false;58000;300;con;
+HTY056;MELATONINA 3MG X120 SOF H.A;si;2363798;Melatonina 3 mg H.America x 120 Sof;true;38500;300;con;
+HTY057;METHYL B12 2000MCG X100 PAST H.A;si;2363799;Methyl B12 2000 H.America x 100 Mast;true;72000;300;sin_verificar;
+HTY058;MILK THISTLE 300MG X60 SOF H.A;si;2364774;Milk Thistle 300mg H.America x60 Sg;true;43500;300;sin_verificar;T04_fotos_50.xlsx
+HTY059;MILK THISTLE 300MG X90 SOF H.A;si;2364775;Milk Thistle 300mg H.America x90 Sg;true;58000;300;sin_verificar;T04_fotos_50.xlsx
+HTY060;NATSULIM X60 SOF;si;2363591;Natsulin H.America x 60 Cap;false;64000;300;con;
+HTY061;NEO VEINS X30 SOF H.A;si;2363800;Neo Veins H.America x 30 Sof;true;32000;300;con;
+HTY062;NEURO SERINE ELITE X30 SOF;si;2363592;Neuro Serine Elite H.America x 30 Sof;false;59000;300;con;
+HTY063;NOXTEROL X60 SOF H.A;si;2363594;Noxterol H.America x 60 Cap;false;62000;300;con;
+HTY064;NOVA BELA X60 CAP H.A;si;2365208;Nova Bela x60 Cap H.America;true;30000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+HTY065;NUTRALAX X30 SOF H.A;si;2364776;Nutralax Healthy America x30 Softgels;true;27000;300;con;T04_fotos_50.xlsx
+HTY066;OCCUS X60 SOF H.A;si;2363733;Occus Luteína H.America x 60 Sof;false;48000;300;con;
+HTY067;OMEGA 3 1200MG X100 SOF H.A;si;2363595;Omega 3 1200 mg H.America x 100 Sof;false;50500;300;con;
+HTY068;OMEGA 3 1200MG X60 SOF H.A;si;2363596;Omega 3 1200 mg H.America x 60 Sof;false;36000;300;con;
+HTY069;P NATAL X60 SOF;si;2363801;P-Natal DHA H.America x 60 Sof;true;56900;300;con;
+HTY070;POLYPEP COLOSTRUM 100MG X60 SOF H.A;si;2365209;Polypep Colostrum 100mg H.A x60 Sof;true;55500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+HTY071;POTASSIUM 99MG VITAMINS X60 SOF H.A;si;2363734;Potassium Vitaminas H.America x 60 Sof;false;37500;300;con;
+HTY072;POTASSIUM 99MG X100 TAB H.A;si;2363737;Potassium 99 mg H.America x 100 Tab;false;36000;300;con;
+HTY073;PROVER X60 CAP;si;2363802;Prover Healthy America x 60 Cap;true;61500;300;sin_verificar;
+HTY074;PSA X60 SOF H.A;si;2363738;PSA Healthy America x 60 Sof;false;62000;300;con;
+HTY075;RED KRILL 1000MG X30 SOF H.A;si;2363597;Red Krill 1000 mg H.America x 30 Sof;false;64000;300;con;
+HTY076;COLAGENER LIQUIDO H.A X16 OZ;si;2363739;Collagener Líquido H.America x 473 ml;false;68500;300;con;
+HTY077;REJUVICARE POLVO X198GR H.A;no;;;;;;sin_verificar;
+HTY078;RESWINE 260MG X60 CAP;si;2363804;Reswine 260 mg H.America x 60 Cap;true;45000;300;sin_verificar;
+HTY079;SAW PALMETTO 320MG X60 SOF H.A;si;2364050;Saw Palmetto 320mg x60 Sof H.America;true;50500;300;sin;
+HTY080;SHARK CARTILAGE 750MG X100 CAP H.A;si;2363740;Shark Cartilage H.America x 100 Cap;false;62500;300;con;
+HTY081;SPIRULINA 400MG X90 SOF H.A;si;2363741;Spirulina 400 mg H.America x 90 Sof;false;47000;300;con;
+HTY082;ST JOHNS WORT 300MG X100 CAP H.A;si;2365210;St Johns Wort 300mg H.America x100 Cap;true;36000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+HTY083;SUPER MAGNESIO X100 SOF H.A;si;2363805;Super Magnesium 400 H.America x 100 Sof;true;61500;300;sin_verificar;
+HTY084;SUPPRESS X30 SOF H.A;si;2364051;Suppress x30 Sof H.America;true;58200;300;sin;
+HTY085;SYLBIN X60 SOF H.A;si;2363806;Sylbin+ Healthy America x 60 Cap;true;76000;300;sin_verificar;
+HTY086;TRIPLE OMEGA 3-6-9 1200MG X60 SOF H.A;si;2363743;Triple Omega 369 H.America x 60 Sof;false;46000;300;con;
+HTY087;TURBO X60 TAB H.A;si;2363807;Turbo Healthy America x 60 Tab;true;68500;300;sin_verificar;
+HTY088;PRO MOVE UC II X30 CAP H.A;si;2365211;Promove UC-II H.America x30 cápsulas;true;62000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+HTY089;VASCUSUR X60 SOF H.A;si;2364052;Vascusur x60 Sof H.America;true;58000;300;sin;
+HTY090;VITA DAY X60 TAB H.A;si;2363744;Vitaday Multivitamínico H.America x 60;false;50500;300;con;
+HTY091;VITAMINA A Y D X100 SOF H.A;si;2363808;Vitamina A y D Bilberry H.America x 100;true;34000;300;sin_verificar;
+HTY092;VITAMIN C 1000MG BIOFLAV X100 CAP H.A;si;2363809;Vit C 1000 Bioflavonoides H.America 100;true;48000;300;sin_verificar;
+HTY093;VITAMIN C 1000MG ZINC X100 TAB H.A;si;2363745;Vitamina C 1000 Zinc H.America x 100;false;47000;300;con;
+HTY094;VITAMIN C 500MG ZINC X100 SOF H.A;no;;;;;;con;
+HTY095;VITAMIN C 500MG ZINC X60 SOF H.A;no;;;;;;con;
+HTY096;VITAMIN D3 2000UI X100 SOF H.A;si;2363810;Absorb D3 2000 UI H.America x 100 Sof;true;34000;300;sin_verificar;
+HTY097;VITAMIN E 1000UI X100 SOF H.A;si;2363811;Vit E 1000 Selenio H.America x 100 Sof;true;88000;300;sin_verificar;
+HTY098;VITAMIN E 1000UI X50 SOF H.A;si;2363812;Vit E 1000 Selenio H.America x 50 Sof;true;54000;300;sin_verificar;
+HTY099;VITAMIN E 400UI X100 SOF H.A;si;2363746;Vit E 400 Selenio H.America x 100 Sof;false;44500;300;con;
+HTY100;VITAMIN E 400UI X60 SOF H.A;si;2363747;Vit E 400 Selenio H.America x 60 Sof;false;32500;300;con;
+HTY101;VITATON KIDS X60 GOMAS H.A;si;2365212;Vitaton Kids x60 Gomas H.America;true;37500;300;con;P03_foto_pendiente_100.xlsx
+HTY102;WELLFLEX X120 CAPLETS H.A;si;2365213;Wellflex x120 Caplets H.America;true;103500;300;con;P03_foto_pendiente_100.xlsx
+HTY103;WELLFLEX X60 CAPLETS H.A;si;2365214;Wellflex x60 Caplets H.America;true;70000;300;con;P03_foto_pendiente_100.xlsx
+HTY104;ZINC 40MG X100 TAB H.A;si;2363598;Zinc Quelado 40 mg H.America x 100 Tab;false;34000;300;con;
+HTY105;ENZYMAX X60 CAP H.A;si;2363813;Enzymax Healthy America x 60 Cap;true;56000;300;sin_verificar;
+HTY106;COQ10 COENZIMA 200MG X30 SOF H.A;si;2364777;CoQ10 200mg H.America x30 softgels;true;66000;300;con;T04_fotos_50.xlsx
+HTY107;TRIPLE OMEGA 3-6-9 1200MG X120 SOF H.A;si;2363748;Triple Omega 369 H.America x 120 Sof;false;70000;300;con;
+HTY108;SELENIUM 200MCG X100 TAB H.A;si;2363749;Selenium 200 mcg H.America x 100 Tab;false;40000;300;con;
+HTY109;COLAGEN PEPTIDES 1500MG X60 SOF H.A;si;2364778;Colágeno Pept 1500mg H.America x60 Sg;true;58000;300;sin_verificar;T04_fotos_50.xlsx
+HTY110;VITAMIN E 1000 BLISTER CAJA X60 SOF H.A;si;2363750;Vit E 1000 Selenio H.America Blíster 60;false;62500;300;con;
+HTY111;ENER;si;2365215;Ener H.America;true;18000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+HTY112;BEAUTONIC SHN X60 CAP;si;2365216;Beautonic Shn x60 Cap H.America;true;40000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+HTY113;CALCIUM LIQUID 1200MG X60 SOF H.A;si;2363751;Calcium Liquid D3 H.America x 60 Sof;false;30000;300;con;
+HTY114;NASTROGEN X60 SOF H.A;si;2365217;Nastrogen H.America x60 Sof;true;47000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+HTY115;REJUVICARE X30 SOB H.A;si;2363814;Rejuvicare Colágeno H.America x 30 Sob;true;66000;300;con;
+HTY116;DUOVIT VITAMIN D3 + K2 X100 SOF;si;2363752;Duovit D3 K2 H.America x 100 Sof;false;58000;300;con;
+HTY117;WHITONE L GLUTATION 500MG X30 CAP;si;2364779;Whitone L-Glutation 500mg H.A. x30;true;72000;300;con;T04_fotos_50.xlsx
+HTY118;REJUVITALE X60 SOF H.A;si;2364053;Rejuvitale x60 Sof H.America;true;54000;300;sin;
+HTY119;CROMIUN PICOLINATE 200MCG X100 SOF H.A;si;2363815;Chromium 200 mcg H.America x 100 Sof;true;28000;300;con;
+HTY120;GOT K 400MG X60 CAP;si;2365218;Got K 400mg x60 Cap H.America;true;34000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+HTY121;COCONUT OIL 3000MG X90 SOF;si;2363753;Coconut Oil 3000 H.America x 90 Sof;false;45000;300;con;
+HTY122;PEPTIDROL X30 CAP H.A;si;2363754;Peptidrol H.America x 30 Cap;false;47000;300;con;
+HTY123;DEVAGRASS X30 CAP H.A;si;2365219;Devagrass x30 Cap H.America;true;46000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+HTY124;FISH OMEGA 3 CONCENTRADO 1360MG X60 SOF H.A;si;2363755;Fish Omega 3 1360 H.America x 60 Sof;false;54000;300;con;
+HTY125;VITAMIN D3 5000 IU X100 SOF H.A;si;2363816;Vitamina D3 5000 H.America x 100 Sof;true;38500;300;con;
+HTY126;SPOROGENEX X30 SOF H.A;si;2363599;Sporogenex H.America x 30 Sof;false;64000;300;con;
+HTY127;BIOXIN X60 SOF H.A;si;2363818;Bioxin Healthy America x 60 Sof;true;52000;300;sin_verificar;
+HTY128;HIGH T X30 CAP BLISTER H.A;si;2364780;High T H.America x30 Cápsulas Blíster;true;40000;300;con;T04_fotos_50.xlsx
+HTY129;GERIAVITAL 50+ X60 SOF H.A;si;2365220;Geriavital 50+ x60 Sof H.America;true;56500;300;con;P03_foto_pendiente_100.xlsx
+HTY130;B100 COMPLEX X50 TAB H.A;si;2363600;B-100 Complex H.America x 50 Tab;false;55000;300;con;
+HTY131;SUCANON X60 SOF H.A;si;2363819;Sucanon Healthy America x 60 Sof;true;64000;300;sin_verificar;
+SIS001;ALOE + VIT E APLICACION X60 N.S;si;2363765;Aloe y Vitamina E N.Systems x 60 Cap;false;46500;300;con;
+SIS002;FOLIC 400MCG X100 SOF N.S;si;2364899;Ácido Fólico 400mcg N.Systems x100 sg;true;33000;300;sin_verificar;T06_fotos_48.xlsx
+SIS003;ASTAXANTHIN 25000MCG X60 SOF N.S;si;2365418;Astaxanthin 25000mcg x60 Sof N.Systems;true;58000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS004;ASTAXANTHIN 250MG X30 SOF N.S;si;2364900;Astaxanthin 250mg N.Systems x30 sg;true;87500;300;sin_verificar;T06_fotos_48.xlsx
+SIS005;BALANCED B COMPLEX X100 SOF N.S;si;2364901;Balanced B Complex MNS x100 Softgels;true;38500;300;sin_verificar;T06_fotos_48.xlsx
+SIS006;BIOTINA 10000MCG X100 SOF N.S;si;2364042;Biotina 10000mcg Natural Systems x100;true;64500;300;sin_verificar;
+SIS007;BIOTINA 5000MCG X100 SOF N.S;si;2364903;Biotina 5000mcg N.Systems x100 sg;true;55500;300;sin_verificar;T06_fotos_48.xlsx
+SIS008;BIOTINA 900MCG X100 SOF N.S;si;2364904;Biotina 900mcg MNS x100 Softgels;true;37000;300;sin_verificar;T06_fotos_48.xlsx
+SIS009;BWELL PROBIOTICS X30 SACH N.S;si;2363766;Bwell Probiotics N.Systems x 30 Sobres;false;57500;300;con;
+SIS010;BWELL PROBIOTICS X60 SACH N.S;si;2363767;Bwell Probiotics N.Systems x 60 Sobres;false;92000;300;con;
+SIS011;CAL MAG ZINC PLUS X100 SOF N.S;no;;;;;;sin_verificar;
+SIS012;CAL MAG ZINC PLUS X60 SOF N.S;si;2364018;Cal Mag Zinc + Vit D MNS x60 Softgels;true;32500;300;sin_verificar;
+SIS013;CALCIUM 600+D X60 SOF N.S;si;2363768;Calcium 600 Vit D N.Systems x 60 Sof;false;20500;300;con;
+SIS014;CASCARA SAGRADA 500MG X60 SOF N.S;no;;;;;;sin_verificar;
+SIS015;CASTANO DE INDIAS 500MG X60 CAP N.S;si;2364905;Castaño Indias 500mg MNS x60 Cápsulas;true;40000;300;sin_verificar;T06_fotos_48.xlsx
+SIS016;CENTELLA ASIATICA 400MG X60 CAP N.S;si;2363769;Centella Asiática N.Systems x 60 Cap;false;31000;300;con;
+SIS017;CLA 1000MG X90 SOF N.S;si;2364017;CLA 1000mg MNS x90 Softgels;true;64000;300;sin_verificar;
+SIS018;COENZIMA Q10 100MG + RED YEAST X30 SOF N.S;si;2365419;CoQ10 100mg+Red Yeast x30 N.Systems Sof;true;54500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS019;COENZYME Q10 200MG X30 SOF N.S;si;2363605;CoQ10 200 mg N.Systems x 30 Sof;false;65500;300;con;
+SIS020;COLAGEN Y ELASTIN CREMA 8 OZ N.S;si;2363606;Crema Collagen Elastin N.Systems 8 oz;false;49500;300;con;
+SIS021;COLAGEN PLUS X100 SOF N.S;si;2364906;Collagen Plus Vit C MNS x100 Softgels;true;62500;300;sin_verificar;T06_fotos_48.xlsx
+SIS022;COLAGEN PLUS X60 SOF N.S;si;2363821;Collagen Vitamin C N.Systems x 60 Sof;true;40500;300;sin_verificar;
+SIS023;CALOSTRUM 100MG X90 SOF N.S;no;;;;;;sin_verificar;
+SIS024;DHEA 50MG X60 SOF N.S;si;2365420;Dhea 50mg x60 Sof N.Systems;true;53000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS025;ECHINACEA 250MG X60 SOF N.S;si;2365421;Echinacea 250mg MNS x60 Softgels;true;31500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS026;EVENING PRIMROSE X100 SOF N.S;si;2363822;Evening Primrose N.Systems x 100 Sof;true;40000;300;sin_verificar;
+SIS028;GARLIC 1500MG X100 SOF N.S;si;2363823;Garlic 1500 mg N.Systems x 100 Sof;true;25000;300;sin_verificar;
+SIS029;GINKGO BILOBA 60MG X60 SOF N.S;si;2365422;Ginkgo Biloba 60mg MNS x60 Softgels;true;32000;300;con;P05_foto_pendiente_75.xlsx
+SIS030;GLUCOSAMINA FUSION X60 SOF N.S;si;2365423;Glucosamina Fusion x60 Sof N.Systems;true;50500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS031;GLUCOSAMINA + CHONDRO X60 CAP N.S;si;2365424;Glucosamina+Condroitina MNS x60 Cap;true;40500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS032;L ARGININA 1000MG X60 SOF N.S;si;2364907;L-Arginina 1000mg MNS x60 Softgels;true;50500;300;sin_verificar;T06_fotos_48.xlsx
+SIS033;LIV C X60 CAP N.S;si;2363607;Liv-C Natural Systems x 60 Cap;false;49000;300;con;
+SIS034;MACA 500MG X60 CAP N.S;si;2363824;Maca Vitamina C N.Systems x 60 Cap;true;46000;300;sin_verificar;
+SIS035;MAGNESIUM 400MG X100 SOF N.S;si;2363770;Magnesium 400 mg N.Systems x 100 Sof;false;44500;300;con;
+SIS036;MELATONIN 10MG X100 SOF N.S;si;2364043;Melatonina 10mg+B6 Nat. Systems x100;true;53000;300;sin_verificar;
+SIS037;MELATONIN 3MG X120 SOF N.S;no;;;;;;con;
+SIS038;MELATONIN 5MG X100 SOF N.S;si;2365425;Melatonin 5mg x100 Sof N.Systems;true;43500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS039;MELATONIN SUBLINGUAL 5MG X100 TAB N.S;si;2365426;Melatonin Sublingual 5mg x100 N.Systems;true;38500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS040;MENOP FORMULA X60 CAP;si;2363608;Menop Formula N.Systems x 60 Cap;false;57500;300;con;
+SIS041;MITRUM VIT X120 SOF N.S;si;2364908;Mitrum Vit MNS x120 Softgels;true;58000;300;sin_verificar;T06_fotos_48.xlsx
+SIS042;OMEGA 3 1300MG X100 SOF N.S;si;2364012;Omega 3 1300mg Natural Sys x100;true;50000;300;sin_verificar;
+SIS043;PAPAY ENZYM X100 SOF N.S;si;2364909;Papayenz Natural Sys x100 Softgels;true;52000;300;sin_verificar;T06_fotos_48.xlsx
+SIS044;PROBIOTICS Y PREBIOT X60 CAP N.S;si;2363771;Probiotics N.Systems x 60 Cap;false;44500;300;con;
+SIS045;PROS FORMULA X60 CAP N.S;si;2363609;Pros Formula N.Systems x 60 Cap;false;50500;300;con;
+SIS046;RADIAN SKIN X30 APLICACION;si;2364910;Radiant Skin Vit C MNS x30 Caps;true;51000;300;con;T06_fotos_48.xlsx
+SIS047;RADIAN SKIN X60 APLICACION;si;2363610;Sérum Vitamina C N.Systems x 60 Cap;false;64000;300;con;
+SIS048;RENEW HAIR ARGAN X30 APL;no;;;;;;con;
+SIS049;RENEW HAIR ARGAN X60 APLICACION;si;2363611;Renew Hair Argan N.Systems x 60 Cap;false;55000;300;con;
+SIS050;RETINOL + Q10 APLICACION X60;si;2363772;Retinol y Q10 N.Systems x 60 Cap;false;56000;300;con;
+SIS051;SAW PALMETTO 320MG X60 SOF N.S;si;2365427;Saw Palmetto 320mg MNS x60 Softgels;true;43000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS052;SOY ISOFLAVONES 80MG X60 SOF N.S;si;2363825;Soy Isoflavones 80 N.Systems x 60 Sof;true;33500;300;sin_verificar;
+SIS053;TOP COLAGEN LIQ X960 ML;si;2364911;Top Collagen Plus Nat. Systems 960ml;true;83000;300;sin_verificar;T06_fotos_48.xlsx
+SIS054;URINE FLOW 450MG X60 CAP N.S;si;2365428;Urine Flow 450mg x60 Cap N.Systems;true;38500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS055;VITAMIN E 1000 X100 SOF N.S;no;;;;;;sin_verificar;
+SIS056;VITAMIN E 1000 X60 SOF N.S;si;2365429;Vitamin E 1000 x60 Sof N.Systems;true;61000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS057;VITAMIN C 1000 X100 SOF N.S;si;2364912;Vit C 1000mg Rose Hips MNS x100;true;52500;300;sin_verificar;T06_fotos_48.xlsx
+SIS058;VITAMIN C 1000 X60 SOF N.S;si;2364019;Vitamina C 1000 mg N.Systems x 60 Sof;true;38000;300;sin_verificar;
+SIS059;VITAMIN C 500 X100 SOF N.S;si;2365430;Vitamin C 500 x100 Sof N.Systems;true;29000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS060;VITAMIN C 500 X60 SOF N.S;no;;;;;;sin_verificar;
+SIS061;VITAMIN D3 5000UI X100 SOF N.S;si;2364913;Vitamina D3 5000IU Natural Sys x100;true;41500;300;sin_verificar;T06_fotos_48.xlsx
+SIS062;VITAMIN E400 + ZINC X100 SOF N.S;si;2364013;Vit E 400UI + Zinc MNS x100 Softgels;true;47500;300;sin_verificar;
+SIS063;VITAMIN E400 + ZINC X60 SOF N.S;si;2364014;Vit E 400UI + Zinc MNS x60 Softgels;true;35000;300;sin_verificar;
+SIS064;ZINC GLUCONATE 120MG X100 SOF N.S;si;2364914;Zinc Gluconate 120mg MNS x100;true;43000;300;con;T06_fotos_48.xlsx
+SIS065;OMEGA 3-6-9 X90 N.S;si;2363826;Omega 3-6-9 N.Systems x 90 Sof;true;56000;300;con;
+SIS066;SPIRULINA 800MG X100 TAB N.S;si;2364915;Spirulina 800mg Natural Sys x100 Tab;true;46000;300;sin_verificar;T06_fotos_48.xlsx
+SIS067;GLUCOSAMINA + CHONDRO X30 SOBRES N.S;si;2364916;Glucosamina 1500mg+Condr NS x30 sobres;true;70000;300;sin_verificar;T06_fotos_48.xlsx
+SIS068;MAXI MALE X60 CAP N.S;si;2365431;Maxi Male x60 Cap N.Systems;true;58000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS069;MAXI FEMALE X60 CAP N.S;si;2365432;Maxi Female x60 Cap N.Systems;true;44500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS070;FORMULA X60 SOF N.S;si;2365433;Formula x60 Sof N.Systems;true;35000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS071;SAW PALMETTO 320MG X100 SOF N.S;si;2365434;Saw Palmetto 320mg MNS x100 Softgels;true;56500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS072;KRILL OIL X30 SOF N.S;si;2363827;Krill Oil 1000 mg N.Systems x 30 Sof;true;65500;300;sin_verificar;
+SIS073;MELATONINA 3MG X60 SOF N.S;si;2365435;Melatonina 3mg x60 Sof N.Systems;true;29500;300;con;P05_foto_pendiente_75.xlsx
+SIS074;CHLO GREEN X960 ML N.S;si;2363612;Chlo Green Drink N.Systems x 960 ml;false;44000;300;con;
+SIS075;POTASSIUM 120MG X100 SOF N.S;si;2364917;Potassium 120mg Natural Sys x100;true;35500;300;sin_verificar;T06_fotos_48.xlsx
+SIS076;ANTIOXIPLUS X60 SOF N.S;si;2363613;Antioxiplus N.Systems x 60 Sof;false;52500;300;con;
+SIS077;GLUCOSAMINA + CHONDRO X100 CAP N.S;si;2365436;Glucosamina+Condroitina MNS x100 Cap;true;68500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS078;ACID HYALURONIC FACE LIFT X60 APLICACIONES N.S;si;2363614;Face Lift Hialurónico N.Systems x60 Cap;false;79500;300;con;
+SIS079;TRIBULUS TERRESTRIS X60 CAP N.S;si;2365437;Tribulus Terrestris x60 Cap N.Systems;true;47500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS080;L GLUTATHIONE 175MG X90 CAP N.S;si;2364044;L-Glutathione 175mg+Vit C MNS x90;true;95000;300;sin_verificar;
+SIS081;GINKGO BILOBA 60MG X100 SOF N.S;si;2365439;Ginkgo Biloba 60mg x100 Sof N.Systems;true;39000;300;con;P05_foto_pendiente_75.xlsx
+SIS082;TRYPTO ESSEN X60 CAP N.S;si;2364918;Trypto Essen MNS x60 Cápsulas;true;54000;300;con;T06_fotos_48.xlsx
+SIS083;GINSENG + GINKGO X60 TAB N.S;si;2364045;Ginseng+Ginkgo Natural Systems x60;true;31500;300;sin_verificar;
+SIS084;COLOSTRUM 1000MG X90 SOF N.S;si;2363828;Colostrum 1000 N.Systems x 90 Sof;true;79500;300;sin_verificar;
+SIS085;CARDO MARIANO 2D X250 ML N.S;si;2365440;Cardo Mariano 2d x250 ml N.Systems;true;37500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS086;L GLUTAMINA 1000MG X60 SOF N.S;si;2363829;L-Glutamina 1000 N.Systems x 60 Sof;true;52000;300;sin_verificar;
+SIS087;ARTRISOLUCION COLAGEN + MSM X32 OZ N.S;si;2365441;Artrisolucion Colagen+MSM x32oz N.S;true;100000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS088;VITAMIN A PLUS VITAMIN E X100 SOF N.S;si;2364020;Vitamina A + E Natural Sys x100;true;37500;300;sin_verificar;
+SIS089;ASHWAGANDHA X60 SOF N.S;si;2365442;Ashwagandha x60 Sof N.Systems;true;53500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS090;BCAA 750MG X120 SOF N.S;si;2364919;BCAA 750mg MNS x120 Softgels;true;74000;300;sin_verificar;T06_fotos_48.xlsx
+SIS091;BETACAROTENO 7500UI X100 SOF N.S;si;2363773;Betacaroteno 7500 N.Systems x 100 Sof;false;43000;300;con;
+SIS092;L CITRULINA + ARGININA X60 SOF;si;2363616;Citrulina Arginina N.Systems x 60 Sof;false;49000;300;con;
+SIS093;ISOLATE WHEY PROTEIN X3 LB N.S;si;2365443;Isolate Whey Protein x3 Lb N.Systems;true;198000;300;con;P05_foto_pendiente_75.xlsx
+SIS094;KLB6 VINAGRE MANZANA X100 SOF;si;2365444;Klb6 Vinagre Manzana x100 Sof N.Systems;true;60000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS095;VITAMIN B12 + B6 X100 SOF N.S;si;2364920;Vitamina B12 + B6 MNS x100 Softgels;true;56000;300;sin_verificar;T06_fotos_48.xlsx
+SIS096;FLEX BON X60 SOF N.S;si;2365445;Flex Bon x60 Sof N.Systems;true;40000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS097;SELENIUM 250MCG X100 SOF N.S;si;2363830;Selenium 250 mcg N.Systems x 100 Sof;true;42000;300;con;
+SIS098;ALPHALIP 500MG X60 SOF N.S;si;2365446;Alphalip 500mg Natural Systems x60 Sof;true;59000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS099;RESVERATROL COMPLEX 325MG X100 CAP N.S;si;2364054;Resveratrol Complex 325mg x100Cap;true;67000;300;sin;
+SIS100;ALEVITOR X60 CAP N.S;si;2365447;Alevitor x60 Cap N.Systems;true;55500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS101;SHARK CARTILAGE 750MG X90 CAP N.S;si;2363618;Shark Cartilage 750 N.Systems x 90 Cap;false;59000;300;con;
+SIS102;CORAL CALCIUM 1000MG X60 SOF;si;2363619;Coral Calcium 1000 N.Systems x 60 Sof;false;32000;300;con;
+SIS104;LSINA X60 SOF N.S;si;2363620;Lsina N.Systems x 60 Sof;false;50000;300;con;
+SIS105;NEURO FORMULA X60 SOF N.S;si;2363831;Neur Formula N.Systems x 60 Sof;true;49000;300;sin_verificar;
+SIS106;ACID HYALURONIC X60 SOF N.S;si;2365448;Acid Hyaluronic x60 Sof N.Systems;true;48500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS107;RENEWH X100 SOF;si;2364015;Renewh Hair MNS x100 Softgels;true;54000;300;sin_verificar;
+SIS108;SIL;si;2365449;Sil N.Systems;true;42000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS109;KRILL OIL X60 SOF N.S;si;2363832;Krill Oil 1000 mg N.Systems x 60 Sof;true;97500;300;sin_verificar;
+SIS110;ST JOHNS WORT 300MG X60 CAP N.S;si;2365451;St John's Wort 300mg MNS x60 Caps;true;35000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS112;SOFTY Y YOUNG X60 APLICACIONES N.S;si;2365452;Softy y Young x60 Aplic N.Systems;true;54000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS113;CITRATO MAGNESIO POTASIO POLVO X300GR N.S;si;2363621;Citrato Magnesio Potasio N.Systems 300g;false;61000;300;con;
+SIS114;WRINKLE OUT X60 APLICACION N.S;si;2363622;Wrinkle Out N.Systems x 60 Cap;false;62000;300;con;
+SIS115;KIDS DAILY SHAKE X900GR;si;2365453;Kids Daily Shake x900gr N.Systems;true;73500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS116;VI FORMULA LUTEIN X60 SOF N.S;si;2364921;VI Formula Lutein MNS x60 Softgels;true;56500;300;con;T06_fotos_48.xlsx
+SIS117;IMMUNE BOOSTER CAJA X30 SOB N.S;si;2365454;Immune Booster Caja x30 Sob N.Systems;true;60000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS118;COLOSTRUM + C + C POLVO X300GR N.S;si;2363623;Colostrum C+C Vainilla N.Systems 300 g;false;67500;300;con;
+SIS119;CROMIUN PICOLINATE 400MCG X100 SOF N.S;si;2363833;Picolinato Cromo N.Systems x 100 Sof;true;41000;300;sin_verificar;
+SIS120;NAC N-ACETILCISTEINA X60 SOF N.S;si;2365455;NAC N-Acetilcisteina N.Systems x60 Sof;true;50500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+SIS121;GINKGO BILOBA 120MG X100 SOF N.S;si;2365456;Ginkgo Biloba 120mg MNS x100 Sof;true;52000;300;con;P05_foto_pendiente_75.xlsx
+SIS122;MARIGOLD PLANT CALENDULA GEL X100ML;si;2364055;Marigold Plant Calendula Gel x100ml;true;43500;300;sin;
+SIS123;GRAPERESV RESVERATROL POLVO X300GR N.S;si;2363624;Resveratrol Uva N.Systems x 300 g;false;84000;300;con;
+SIS124;MELENA DE LEON LIONS MANE X60 CAP SYSTEM;si;2364046;Lion's Mane 1000mg Nat. Systems x60;true;53500;300;sin_verificar;
+SIS125;SHILAJIT X60 SOF N.S;si;2364922;Shilajit 1000mg Natural Sys x60;true;47500;300;sin_verificar;T06_fotos_48.xlsx
+SIS126;LECITINA SYSTEM X100 SOF N.S;si;2363834;Lecitina 1200 mg N.Systems x 100 Sof;true;35500;300;sin_verificar;
+SIS127;VEGGIE PROTEINA VEGANA SYSTEM X1050GR;si;2365457;Veggie Proteina Vegana x1050g N.Systems;true;134500;300;con;P05_foto_pendiente_75.xlsx
+SIS128;KOREAN GINSENG 820MG X60 SOF;si;2363835;Korean Ginseng 820 N.Systems x 60 Sof;true;41000;300;sin_verificar;
+SIS129;SUN BLOCKERS X60 APLICACIONES;si;2363625;Sun Blockers SPF 70 N.Systems x 60 Cap;false;71000;300;con;
+SIS130;SILINAT PLUS GOTAS X60ML N.S;si;2364021;Silinat Plus Silicio MNS Gotas 60ml;true;62000;300;con;
+JQN001;ADICCIONES JAQUIN X30ML SPRAY;si;2365222;Adicciones x30ml Spray Jaquin;true;24000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN002;AGRESIVIDAD X20ML SPRAY;si;2365223;Agresividad x20ml Spray Jaquin;true;15500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN003;ALERHOME X30ML SPRAY;si;2364056;Alerhome x30ml Spray Jaquin;true;24000;300;sin;
+JQN004;ANSIOHOME X30ML SPRAY;si;2364057;Ansiohome x30ml Spray Jaquin;true;24000;300;sin;
+JQN005;ARTRHO PATIQUE X30 CAP;si;2364781;Arthro Patique Jaquin x30 cápsulas;true;40000;300;sin_verificar;T04_fotos_50.xlsx
+JQN006;ARTRIHOME X30ML SPRAY;si;2364058;Artrihome x30ml Spray Jaquin;true;24000;300;sin;
+JQN007;BRONTOSTIQUE X120ML JRB;si;2364782;Brontostique Jarabe Jaquin 120ml;true;28500;300;sin_verificar;T04_fotos_50.xlsx
+JQN008;STOMATIQUE + GASTROPATIQUE PROM;si;2365224;Stomatique + Gastropatique Prom Jaquin;true;38500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN009;STOMATIQUE X360ML;si;2365225;Stomatique Jaquin 360 ml;true;36000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN010;CANTABIS ACEITE;si;2365226;Cantabis Aceite Jaquin;true;20500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN011;CANTABIS + TRAUMATOQUIN;no;;;;;;sin_verificar;
+JQN012;CARDOMARIN X30 CAP;si;2364783;Cardomarin Jaquin 300mg x30 Cápsulas;true;38500;300;sin_verificar;T04_fotos_50.xlsx
+JQN013;CELOS X30ML SPRAY;si;2365227;Celos x30ml Spray Jaquin;true;15500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN014;CLORURO DE MAGNESIO X25 SOBRES;si;2364784;Cl. Magnesio Plus Jaquin x25 sobres;true;40000;300;sin_verificar;T04_fotos_50.xlsx
+JQN015;CRANBIOTIC X20 SACHETS JAQUIN;si;2364785;Cranbiotic Jaquin x20 sobres;true;46000;300;sin_verificar;T04_fotos_50.xlsx
+JQN016;DAMIANAX X30ML SPRAY;si;2364786;Damianax Spray 30 ml Jaquin;true;24000;300;sin_verificar;T04_fotos_50.xlsx
+JQN017;DEPRESION Y DUELOS X30ML;si;2365228;Depresion y Duelos x30ml Jaquin;true;22500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN018;DESINTOXAQUIN KIT;si;2364787;Kit Desintoxaquin 90 ml Jaquin;true;53000;300;sin_verificar;T04_fotos_50.xlsx
+JQN019;DISNEHOME X30ML SPRAY;si;2364788;Disnehome Spray 30 ml Jaquin;true;22600;300;sin_verificar;T04_fotos_50.xlsx
+JQN020;ECHINACOCCIDOS X7 SOBRES;si;2364789;Echinacoccidos Jaquin x7 sobres 15g;true;32500;300;sin_verificar;T04_fotos_50.xlsx
+JQN021;ENZYDOPHILUS X50 CAP;si;2364790;Enzydophilus 50 Cápsulas Jaquin;true;51000;300;sin_verificar;T04_fotos_50.xlsx
+JQN022;FEMINSWISS X30GR GEL;si;2365229;Feminswiss x30gr Gel Jaquin;true;43500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN023;GASTROPATIQUE X30ML SPRAY;si;2364791;Gastropatique Spray 30 ml Jaquin;true;24000;300;sin_verificar;T04_fotos_50.xlsx
+JQN024;GELY X25 SOBRES;si;2365230;Gely x25 Sobres Jaquin;true;114000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN025;GLANDUTIROXQUIN X30ML SPRAY;si;2364037;Glandutiroxquin Spray Jaquin 30ml;true;24000;300;sin_verificar;
+JQN026;GLUCOPATIQUE X30ML SPRAY;si;2364793;Glucopatique Spray 30 ml Jaquin;true;24000;300;sin_verificar;T04_fotos_50.xlsx
+JQN027;GRIFATOPATIQUE X20 CAP;si;2364794;Grifatopatique Jaquin x20 cápsulas;true;35000;300;sin_verificar;T04_fotos_50.xlsx
+JQN028;HEPATOQUIN X30ML SPRAY;si;2364059;Hepatoquin x30ml Spray Jaquin;true;24000;300;sin;
+JQN029;HOMEDOL X30ML SPRAY;si;2364060;Homedol x30ml Spray Jaquin;true;24000;300;sin;
+JQN030;HOMELMIN X30ML SPRAY;si;2364796;Homelmin Spray 30 ml Jaquin;true;24000;300;sin_verificar;T04_fotos_50.xlsx
+JQN031;HOMEOCOKSINUM PAG1 LLEV2;si;2365231;Homeocoksinum Pag1 Llev2 Jaquin;true;34000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN032;HOMEOCOKSINUM X3;no;;;;;;sin_verificar;
+JQN033;HOMEOCOKSINUM X6;no;;;;;;sin_verificar;
+JQN034;INMUNO PROTERQUIN X50 CAP;si;2365232;Inmuno Proterquin x50 Cap Jaquin;true;47000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN035;KARDIOHOME X30ML SPRAY;si;2364061;Kardiohome x30ml Spray Jaquin;true;24000;300;sin;
+JQN036;KARDIOPROTERQUIN KIT;si;2364797;Kit Kardoproterquin 3x30 ml Jaquin;true;53000;300;sin_verificar;T04_fotos_50.xlsx
+JQN037;LE CUTIQUE X30ML SPRAY;si;2365233;Le Cutique x30ml Spray Jaquin;true;24000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN038;LIPIDOSTIQUE X30ML SPRAY;si;2364798;Lipidostique Spray 30 ml Jaquin;true;24000;300;sin_verificar;T04_fotos_50.xlsx
+JQN039;MALGENIO X30ML SPRAY;si;2365234;Malgenio x30ml Spray Jaquin;true;15500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN040;MIEDOS X20ML SPRAY;si;2365235;Miedos x20ml Spray Jaquin;true;15500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN041;MUJER PLENA X30ML SPRAY;si;2364062;Mujer Plena x30ml Spray Jaquin;true;24200;300;sin;
+JQN042;NEUTRANEURAQUIN KIT;si;2364799;Kit Neutraneuraquin 80 ml Jaquin;true;53000;300;sin_verificar;T04_fotos_50.xlsx
+JQN043;NUTRICERBOQUIN X50 CAP;si;2364800;Nutricerboquin 50 Cápsulas Jaquin;true;45500;300;sin_verificar;T04_fotos_50.xlsx
+JQN044;SAW PALMETTO D3 JAQUIN X60 CAP;si;2365236;Saw Palmetto D3 Jaquin x60 cápsulas;true;27000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN045;PEDIATROQUIN X30ML SPRAY;si;2364801;Pediatroquin Spray Jaquin 30ml;true;24000;300;sin_verificar;T04_fotos_50.xlsx
+JQN046;PROM ARTHROPATIQUE + ARTRIHOME;no;;;;;;sin_verificar;
+JQN047;PROM INMUNOPROTERQUIN;no;;;;;;sin_verificar;
+JQN048;PROMOCION ALEROVITA;no;;;;;;sin_verificar;
+JQN049;PROTERGONIUM X30ML GOTAS;no;;;;;;sin_verificar;
+JQN050;PROXAQUIN LIQ;si;2365237;Proxaquin Liq Jaquin;true;74500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN051;QUINA GOTAS X30ML;si;2365238;Quina Gotas x30ml Jaquin;true;29000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN052;QUISMIOQUIN X50 CAP;si;2365239;Quismioquin x50 Cap Jaquin;true;51000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN053;RECUTIQUE X60 CAP;si;2365240;Recutique x60 Cap Jaquin;true;56500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN054;RESCATE RQ7 X30ML;si;2365241;Rescate RQ7 Jaquin 30 ml;true;19000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN055;RESCATE X30ML SPRAY JAQUIN;si;2364802;Rescate Spray Jaquin 30 ml;true;15500;300;sin_verificar;T04_fotos_50.xlsx
+JQN056;RETARQUIN X30ML SPRAY;si;2364803;Retarquin Spray Jaquin 30 ml;true;24000;300;sin_verificar;T04_fotos_50.xlsx
+JQN057;REUTAQUIN X20 CAP;no;;;;;;sin_verificar;
+JQN058;SINUSTIQUE X30ML SPRAY;si;2365242;Sinustique Spray 30 ml Jaquin;true;24000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN059;SOGNOVITA X30ML;si;2364804;Sognovitta Esencia Floral Jaquin 30 ml;true;26500;300;sin_verificar;T04_fotos_50.xlsx
+JQN060;SOMNIAQUIN X30ML SPRAY;si;2364805;Somniaquin Spray 30 ml Jaquin;true;24000;300;sin_verificar;T04_fotos_50.xlsx
+JQN061;TRANQUILOQUIN X120ML JRB;si;2364806;Tranquiloquin Jarabe Jaquin 120ml;true;28500;300;sin_verificar;T04_fotos_50.xlsx
+JQN062;TRAUMATOQUIN X30ML SPRAY;si;2364808;Traumatoquin Spray Jaquin 30ml;true;24000;300;sin_verificar;T04_fotos_50.xlsx
+JQN063;TUSA X30ML SPRAY;si;2365243;Tusa x30ml Spray Jaquin;true;15500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN064;UROPATIQUE X30ML SPRAY;si;2364016;Uropatique Spray 30 ml Jaquin;true;24000;300;sin_verificar;
+JQN065;VIRION VITAL X30ML SPRAY;si;2365244;Virion Vital x30ml Spray Jaquin;true;24000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN066;VEINOQUIN X50 CAP;si;2365246;Veinoquin x50 Cap Jaquin;true;48000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN067;PROPOLEO JRB X120ML JQN;si;2365247;Propoleo Jrb x120ml Jqn Jaquin;true;17500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN068;ALEROVITA SPRAY NASAL 30ML;si;2365248;Alerovita Spray Nasal 30ml Jaquin;true;32500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN069;APETIQUE CONTROL X30ML SPRAY;si;2364809;Apetique Control Spray Jaquin 30 ml;true;24000;300;sin_verificar;T04_fotos_50.xlsx
+JQN070;ANAS BARBARIE X15GR;si;2365249;Anas Barbarie x15gr Jaquin;true;36000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN071;COLANOQUIN X15 SOB;si;2365250;Colanoquin x15 Sob Jaquin;true;42000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN072;EMOTIVE KIT X3 GOT;si;2365251;Emotive Kit x3 Got Jaquin;true;48000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN073;CASTANO DE INDIAS JAQUIN X60 CAP;si;2365252;Castano de Indias x60 Cap Jaquin;true;27000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN074;CHANCAPIEDRA JAQUIN X60 CAP;si;2365253;Chancapiedra CH5 Jaquin 60 cápsulas;true;27000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+JQN075;FEMIN HARMONY KIT;si;2365254;Femin Harmony Kit Jaquin;true;48000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+JQN076;ECHINACEA JAQUIN X60 CAP;si;2365255;Echinacea x60 Cap Jaquin;true;27000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+JQN077;CITRATO MAGNESIO JAQUIN X60 CAP;si;2365256;Citrato Magnesio x60 Cap Jaquin;true;27000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+JQN078;CENTELLA ASIATICA JAQUIN X60 CAP;si;2365257;Centella Asiatica x60 Cap Jaquin;true;27000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+JQN079;CITRAMAG POLVO JAQUIN X300GR;si;2364810;Citramag Magnesio+Potasio 300 g Jaquin;true;47000;300;con;T04_fotos_50.xlsx
+JQN080;MELATONINA JAQUIN X60 CAP;si;2365258;Melatonina D3 Jaquin 60 cápsulas;true;27000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+JQN081;PLENAX INTIMO GEL X120GR;si;2364811;Plenax Íntimo Gel 120 g Jaquin;true;26500;300;sin_verificar;T04_fotos_50.xlsx
+JQN082;INTERFERON GOTAS X30ML;si;2365259;Interferon Gotas x30ml Jaquin;true;34000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+JQN083;CURCUMA 170GR JAQUIN;si;2364812;Curkama Cúrcuma Polvo 170 g Jaquin;true;36000;300;con;T04_fotos_50.xlsx
+JQN084;GINKGO BILOBA H.O JAQUIN X60 CAP;si;2365260;Ginkgo Biloba D3 Jaquin 60 cápsulas;true;27000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+JQN085;FECAQUIN FIBRA X300GR JAQUIN;si;2364813;FeCaQuin Fibra Polvo Jaquin 300 g;true;23000;300;sin_verificar;T04_fotos_50.xlsx
+JQN086;PROVEGAN X300GR BOLSA JAQUIN;si;2365261;Provegan x300gr Bolsa Jaquin;true;50500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+JQN087;RELACHA ROJA POLVO X200GR JAQUIN;si;2364814;Relacha Roja Polvo 200 g Jaquin;true;54000;300;con;T04_fotos_50.xlsx
+JQN088;ASHWAGANDHA D3 JAQUIN X60 CAP;si;2365262;Ashwagandha D3 x60 Cap Jaquin;true;27000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+JQN089;CITRA SOAVE X300GR JAQUIN;si;2365263;Citra Soave x300gr Jaquin;true;43500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+JQN090;PROTEC AL X360ML JARABE JAQUIN;si;2365265;Protec Al x360ml Jarabe Jaquin;true;35000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+JQN091;GELYNAQUIN ADVANCE X200GR;si;2364815;GelynaQuin ADV Colágeno 200 g Jaquin;true;44500;300;sin_verificar;T04_fotos_50.xlsx
+JQN092;GARPINIA POLVO X200GR JAQUIN;si;2364816;Garpinia Polvo Jaquin 200 g;true;55500;300;con;T04_fotos_50.xlsx
+JQN093;QUILOSTASIN X60 TAB JAQUIN;si;2365266;Quilostasin x60 Tab Jaquin;true;50500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+JQN094;PROACTIV@ SLIM KIT JAQUIN;si;2365267;Proactiv@ Slim Kit Jaquin;true;50500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+JQN095;VALERIANA JAQUIN GOTAS X30ML;si;2365268;Valeriana Gotas x30ml Jaquin;true;10700;300;sin_verificar;P04_foto_pendiente_100.xlsx
+JQN096;ENZOPRO X25 SACHETS;si;2364817;Enzopro Jaquin 25 sobres;true;46000;300;sin_verificar;T04_fotos_50.xlsx
+JQN097;NAD + GLUTATION X150GR JAQUIN;si;2364818;SMB Magnesio NAD+ Glutatión 150g Jaquin;true;46000;300;sin_verificar;T04_fotos_50.xlsx
+JQN098;OMEGA 3 JARABE JAQUIN X240ML;si;2365269;Omega 3 Jarabe x240ml Jaquin;true;55500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+JQN099;INMORQUIN CAJA X20 SACHETS JAQUIN;si;2365270;Inmorquin Caja x20 Sachets Jaquin;true;46000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+JQN100;INMORQUIN FRASCO X200GR JAQUIN;si;2365271;Inmorquin Frasco Jaquin 200 g;true;41000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+JQN101;BISGLY BISGLICINATO MAGNESIO FRASCO X300GR JAQUIN;si;2364819;Bisgly Magnesio Polvo 300 g Jaquin;true;47000;300;sin_verificar;T04_fotos_50.xlsx
+JQN102;GIONOVA RESVERATROL POLVO X300GR JAQUIN;si;2365272;Gionova Resveratrol Polvo x300gr Jaquin;true;43500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+JQN103;BIOTINA COMPUESTA X50 SOF JAQUIN;si;2365273;Biotina Compuesta x50 Sof Jaquin;true;32500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+JQN104;OMEGA FISH OIL X50 SOF JAQUIN;si;2365274;Omega Fish Oil x50 Sof Jaquin;true;35500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+JQN105;VITAMINA E400 JAQUIN X50 SOF;si;2365275;Vitamina E400 Jaquin x50 Sof;true;42000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NMD001;3G SURE GOLD X800GR;si;2364870;3G Sure Gold Natural Medy 800 g;true;33000;300;con;T05_fotos_50.xlsx
+NMD002;ALOVAY JRB X360ML;si;2364871;Alovay Aloe Vera Natural Medy 360 ml;true;15000;300;sin_verificar;T05_fotos_50.xlsx
+NMD003;BILOGEN JRB X360ML;si;2364872;Bilogen Ginkgo Natural Medy 360 ml;true;15000;300;sin_verificar;T06_fotos_48.xlsx
+NMD004;BILOGEN X12 AMP;si;2365368;Bilogen x12 Amp N.Medy;true;17500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NMD005;BIOFULL X800GR;si;2365369;Biofull x800gr N.Medy;true;34900;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NMD006;BIO PAT X12 AMP;si;2365370;Bio Pat x12 Amp N.Medy;true;17500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NMD007;BIO PAT X800GR;si;2365371;Bio Pat x800gr N.Medy;true;34900;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NMD008;BIOFULL X20 AMP;si;2365372;Biofull x20 Amp N.Medy;true;26500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NMD009;BOLDEN JRB X360ML;si;2363601;Bolden Jarabe Natural Medy x 360 ml;false;15200;300;con;
+NMD010;CALENDULA MEDY JRB X360ML;si;2365373;Calendula Jrb x360ml N.Medy;true;15000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NMD011;CINRAY JRB X360ML;si;2365374;Cinray Jrb x360ml N.Medy;true;15200;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NMD012;CINRRAN JRB X360ML;si;2365375;Cinrran Jrb x360ml N.Medy;true;15000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NMD013;CLOROMED JRB X360ML;si;2365376;Cloromed Jrb x360ml N.Medy;true;15200;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NMD014;EXTRALIM JRB X360ML;si;2363602;Extralim Jarabe Natural Medy x 360 ml;false;15000;300;con;
+NMD015;FERROCITON JRB X360ML;si;2364873;Ferrociton Jarabe 360 ml Natural Medy;true;18800;300;con;T06_fotos_48.xlsx
+NMD016;FOSGEN JRB X360ML;si;2365377;Fosgen Jrb x360ml N.Medy;true;19100;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NMD017;GIN GIN X800GR;si;2364874;Gin & Gin Sure Natural Medy 800 g;true;33000;300;sin_verificar;T06_fotos_48.xlsx
+NMD018;G-STAR X500GR;si;2365378;G-star x500gr N.Medy;true;22600;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NMD019;H PAT JRB X360ML;si;2363603;H-Pat Jarabe Natural Medy x 360 ml;false;13500;300;con;
+NMD020;HEPATOGEN JRB X360ML;si;2365379;Hepatogen Jrb x360ml N.Medy;true;15000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NMD021;N-FITIN KIDS JRB X360ML;si;2364875;N-Fitin Kids Natural Medy 360 ml;true;18500;300;sin_verificar;T06_fotos_48.xlsx
+NMD022;LIM CHIN FEN JRB X360ML;si;2365380;Lim Chin Fen Jrb x360ml N.Medy;true;13500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NMD023;MORINGA MEDY JRB X360ML;si;2365381;Moringa Jrb x360ml N.Medy;true;13500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NMD024;NUTRI GIN GIN BLANCO X12 AMP;si;2365382;Nutri Gin Gin Blanco x12 Amp N.Medy;true;17500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NMD025;NUTRI GIN GIN JRB X360ML;si;2365383;Nutri Gin Gin Jrb x360ml N.Medy;true;13500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NMD026;NUTRI GIN GIN ROJO X12 AMP;si;2365384;Nutri Gin Gin Rojo x12 Amp N.Medy;true;17500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NMD027;NUTRICER JRB X360ML;si;2364876;Nutricer Natural Medy 360 ml;true;15200;300;sin_verificar;T06_fotos_48.xlsx
+NMD029;SALFEM JRB X360ML;si;2365385;Salfem Natural Medy 360 ml;true;15000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NMD030;SANGRETOR JRB X360ML;si;2365386;Sangretor Jrb x360ml N.Medy;true;15000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NMD031;SANGRETOR X12 AMP;si;2365387;Sangretor x12 Amp N.Medy;true;17500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NMD032;SH100 BIOTINA X800GR;si;2364877;SH-100 Biotina Natural Medy 800g;true;42000;300;sin_verificar;T06_fotos_48.xlsx
+NMD033;SHAR SIN AZUCAR X800GR;si;2365388;Shar Sin Azucar x800gr N.Medy;true;46000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NMD034;SHAR + CLORURO MAG X800GR;si;2364878;Shar Calcio y Cloruro Mg N.Medy 800g;true;36000;300;con;T06_fotos_48.xlsx
+NMD035;SHAR + COLAGENO X800GR;si;2364879;Shar Colágeno y Calcio N.Medy 800g;true;36000;300;sin_verificar;T06_fotos_48.xlsx
+NMD036;SHAR + D3 X800GR;si;2364880;Shar Calcio + D3 Natural Medy 800g;true;36000;300;sin_verificar;T06_fotos_48.xlsx
+NMD037;SHAR + OMEGA X800GR;si;2365389;Shar + Omega x800gr N.Medy;true;36000;300;con;P05_foto_pendiente_75.xlsx
+NMD038;TE 100 X800GR;si;2365390;Te 100 x800gr N.Medy;true;31500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NMD039;TOTUMEL JRB X240ML;si;2365391;Totumel Jrb x240ml N.Medy;true;11000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NMD040;UCALIZAN JRB X120ML;si;2365392;Ucalizan Jrb x120ml N.Medy;true;7000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NMD041;UROGAN JRB X360ML;si;2365393;Urogan Jrb x360ml N.Medy;true;15200;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NMD042;VITALCERBINA VITCERBY JRB X360ML MEDY;si;2365394;Vitalcerbina Vitcerby Jrb x360ml N.Medy;true;18500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NMD043;VITALCERBINA VITCER POLVO X800GR MEDY;si;2365395;Vitalcerbina Vitcer Polvo x800gr N.Medy;true;40800;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NMD044;VTL 100 X700GR;si;2365396;Vtl 100 x700gr N.Medy;true;36200;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NMD045;ZARZIL JRB X360ML;si;2363604;Zarzil Jarabe Natural Medy x 360 ml;false;13500;300;con;
+NMD046;WAN POOL JRB X360ML;si;2365397;Wan Pool Jrb x360ml N.Medy;true;18500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NMD047;MEGAVITAL MAMA X800GR;si;2365398;Megavital Mama x800gr N.Medy;true;33000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NMD048;KINDER VITAL X800GR MEDY;si;2365399;Kinder Vital x800gr N.Medy;true;31500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NMD049;VITALCERBINA X12 AMP;si;2365400;Vitalcerbina x12 Amp N.Medy;true;17500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NMD050;VITACALZIN X800GR MEDY;si;2365401;Vitacalzin x800gr N.Medy;true;37400;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NMD051;COLAVITAL X700GR;si;2365402;Colavital x700gr N.Medy;true;31500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NMD052;CASCABEL X30 CAP;si;2365403;Cascabel x30 Cap N.Medy;true;36000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NMD053;3G SURE SILVER X500GR;si;2364881;3G Sure Silver Stevia N.Medy 500g;true;40000;300;sin_verificar;T06_fotos_48.xlsx
+NMD054;SH100 COLAGENO X800GR;si;2365404;Sh100 Colageno x800gr N.Medy;true;36000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NMD055;CLG-100 COLAGENO MEDY X360ML;si;2365405;Clg-100 Colageno x360ml N.Medy;true;16000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NMD057;PROPOLIZAN JALEA MEDY X240ML;si;2365406;Propolizan Jalea x240ml N.Medy;true;12500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+BOT001;AJO BOTANIT X80 CAP;si;2364619;Ajo Botanitas 480mg x80 Cápsulas;true;24500;300;sin_verificar;T01_fotos_50.xlsx
+BOT002;CANELA + MAGNESIO X100 TAB;si;2363868;Canela + Magnesio Botanitas x100 Tab;true;16500;300;sin_verificar;
+BOT003;ALCACHOFA BOTANIT X100 TAB;si;2363698;Alcachofa Botanitas x 100 Tab;false;17300;300;con;
+BOT004;VALERIANA + PASIFLORA BOTANIT GOTAS X60ML;si;2363786;Valeriana Pasiflora Botanitas x 60 ml;true;13500;300;sin_verificar;
+BOT005;CITRATO MAGNESIO BOTANIT X90 CAP;si;2363869;Citrato Magnesio Botanitas x90 Cáps;true;42800;300;con;
+BOT006;LEVADURA CERVEZA BOTANIT X100 CAP;si;2364977;Levadura Cerveza x100 Cap Botanitas;true;15700;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT007;CAFETAB X120 TAB;si;2364620;Cafetab Botanitas x 120 Tab;true;22500;300;con;T01_fotos_50.xlsx
+BOT008;CASCARA SAGRADA BOTANIT X30 TAB;si;2364621;Cáscara Sagrada Botanitas x30 Tab;true;15300;300;con;T01_fotos_50.xlsx
+BOT009;COMPLEJO B BOTANIT X80 TAB;si;2364622;Complejo B Botanitas x80 Tabletas;true;21000;300;sin_verificar;T01_fotos_50.xlsx
+BOT010;COMPLEJO B + VITAMINAS BOTANIT X60 TAB;si;2364623;Complejo B+C+Ca+Zinc Botanitas x60;true;21000;300;con;T01_fotos_50.xlsx
+BOT011;ORTIGA BOTANIT X80 TAB;si;2364624;Ortiga Botanitas x80 Tabletas;true;16400;300;sin_verificar;T01_fotos_50.xlsx
+BOT012;LECITINA SOYA BOTANIT X100 SOF;si;2363870;Lecitina Soya 1200mg Botanitas x100;true;37600;300;con;
+BOT013;MULTIVITAMINICO BOTANIT X30 SOF;si;2364625;Multivitamínico Botanitas x 30 Cap;true;36000;300;sin_verificar;T01_fotos_50.xlsx
+BOT014;OMEGA 3 BOTANIT X50 SOF;si;2363871;Omega 3 + Vit E Botanitas x50 Cáps;true;26500;300;sin_verificar;
+BOT015;OMEGA 3 BOTANIT X100 SOF;si;2363872;Omega 3 + Vit E Botanitas x100 Cáps;true;43200;300;sin_verificar;
+BOT016;COLAGENO BIOTINA BOTANIT X60 CAP;si;2363873;Colágeno + Biotina Botanitas x60 Cáps;true;29500;300;con;
+BOT017;CASTANO INDIAS GOTAS BOTANIT X60ML;si;2363874;Castaño de Indias Gotas Botanitas 60ml;true;18000;300;con;
+BOT018;BOLDO RUIBARBO CASCARA GOTAS BOTANIT X60ML;si;2363875;Boldo Ruib Cáscara Gotas Botanitas 60ml;true;15800;300;sin_verificar;
+BOT019;ORTIGA BOTANIT GOTAS X60ML;si;2364626;Ortiga Gotas Botanitas 60 ml;true;14000;300;sin_verificar;T01_fotos_50.xlsx
+BOT020;ADICCIONES BOTANIT GOTAS X20ML;si;2364978;Adicciones Gotas x20ml Botanitas;true;16200;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT021;ANSIAS BOTANIT GOTAS X20ML;si;2364979;Ansias Gotas x20ml Botanitas;true;16200;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT022;AUTOESTIMA BOTANIT GOTAS X60ML;si;2364980;Autoestima Gotas x60ml Botanitas;true;15000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT023;DUELOS BOTANIT GOTAS X20ML;si;2364981;Duelos Gotas x20ml Botanitas;true;16200;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT024;RESCATE BOTANIT GOTAS X60ML;si;2364982;Rescate Gotas x60ml Botanitas;true;16200;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT025;OSTEOCALCIO BOTANIT X90 CAP;si;2364627;Osteocalcio Mg D3 Botanitas x90 Cáps;true;30000;300;con;T01_fotos_50.xlsx
+BOT026;SEN BOLDO BOTANIT X30 TAB;si;2363876;Sen Boldo Botanitas x30 Tabletas;true;15900;300;sin_verificar;
+BOT027;DENTIFRESH CREMA DENTAL X85G;si;2363877;Crema Dental Dentifresh Botanitas 85g;true;16000;300;con;
+BOT028;ENJUAGUE BUCAL SALVIA BOTANIT X240ML;si;2364580;Enjuague Bucal Salvia Botanitas 240 ml;true;16000;300;sin_verificar;
+BOT029;VITAMIN D3 2000UI BOTANIT X90 TAB;si;2363699;Vitamina D3 2000 UI Botanitas x 90 Tab;false;19800;300;con;
+BOT030;ALCACHOFA BOLDO BOTANIT X100 CAP;si;2363702;Alcachofa y Boldo Botanitas x 100 Cap;false;23000;300;con;
+BOT031;PROTECTOR SOLAR SPF61 X50GR;si;2364983;Protector Solar Spf61 x50gr Botanitas;true;43000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT032;COMPLEJO B + VITAMINAS BOTANIT X100 TAB;no;;;;;;sin_verificar;
+BOT033;DES X60ML;si;2364984;Des x60ml Botanitas;true;17500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT034;DESOD X60ML;si;2364985;Desod x60ml Botanitas;true;17500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT035;APLICACION BOTANIT VIT E + ALOE X15;si;2364986;Aplicacion Vit E + Aloe x15 Botanitas;true;20000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT036;APLICACION BOTANIT ACIDO HIALURONICO X15;si;2364987;Aplic Ac Hialuronico x15 Botanitas;true;17500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT037;APLICACION BOTANIT COLAGENO + VIT E X15;si;2364989;Aplicacion Colageno + Vit x15 Botanitas;true;19000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT038;ALCACHOFA GOTAS BOTANIT X60ML;si;2363878;Alcachofa Gotas Botanitas 60ml;true;12000;300;con;
+BOT039;CREMA UREA POTE X120GR;si;2364990;Crema Urea Pote x120gr Botanitas;true;35500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT040;CREMA UREA CAJA X24 SACHET;si;2364991;Crema Urea Caja x24 Sachet Botanitas;true;78000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT041;CREMA UREA SACHET X10GR;si;2364992;Crema Urea Sachet x10gr Botanitas;true;6000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT042;MINOXIDIL 5% + PROCAPIL 60ML;si;2364993;Minoxidil 5% + Procapil 60ml Botanitas;true;48000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT043;SAUCO JARABE BOTANITAS X240ML;si;2363879;Saúco Solución Oral Botanitas 240ml;true;20500;300;sin_verificar;
+BOT044;WHEY PROTEIN X250GR BOTANITAS;si;2364628;Whey Protein Botanitas 250 g;true;52500;300;sin_verificar;T01_fotos_50.xlsx
+BOT045;CITRATO MAGNESIO POLVO X250GR BOTANITAS;si;2364027;Citrato Magnesio Botanitas Polvo 250 g;true;48700;300;sin_verificar;
+BOT046;PROTECTOR SOLAR SPF40 SPRAY X100GR;si;2364994;Prot Solar SPF40 Spray x100g Botanitas;true;37500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT047;CALENDULA GOTAS BOTANITAS X60ML;si;2364028;Caléndula Gotas Botanitas 60 ml;true;13400;300;sin_verificar;
+BOT048;CITRATO K POTASIO POLVO X250GR BOTANITAS;si;2364029;Citrato Potasio Botanitas Polvo 250 g;true;54000;300;sin_verificar;
+BOT049;DESIDROL SOLUCION ANTISUDORAL X60ML BOTANITAS;si;2364995;Desidrol Sol Antisudoral x60ml Botanit;true;23500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT050;TONICO REGENERADOR CAPILAR X100ML;si;2364996;Tonico Regen Capilar x100ml Botanitas;true;35000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT051;SHAMPOO ESTIMULANTE REFORCE X400ML;si;2364997;Shampoo Estim Reforce x400ml Botanitas;true;40000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT052;CREMA SIN VARIC CENTELLA ASIATICA X60GR;si;2364998;Crema Sin Varic C.Asiatica x60g Botanit;true;38500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT053;CASTANO INDIAS BLISTER X30 SOF BOTANITAS;si;2364030;Castaño Indias Botanitas 250mg x30 cáps;true;33600;300;sin_verificar;
+BOT054;GEL HUMECTANTE NEW ASS X15GR BOTANITAS;si;2364999;Gel Humectante New Ass x15gr Botanitas;true;34000;300;con;P01_foto_pendiente_100.xlsx
+BOT055;JABON PIEL DELICADA X240ML BOTANITAS;si;2364629;Jabón Piel Delicada Botanitas 240ml;true;37000;300;con;T01_fotos_50.xlsx
+BOT056;CALENDULA CAPSULAS X100 BOTANITAS;si;2364630;Caléndula Botanitas x 100 cápsulas;true;22600;300;con;T01_fotos_50.xlsx
+BOT057;REISHI GANODERMA X240ML BOTANITAS;si;2363880;Reishi Jarabe Botanitas 240 ml;true;26500;300;sin_verificar;
+BOT058;GOCE 100 X60 CAP BOTANITAS;si;2363881;Goce 100 Botanitas x60 Cápsulas;true;35500;300;sin_verificar;
+BOT059;HIERRO AB FORTIS X30 CAP BOTANITAS;si;2363882;Hierro AB-Fortis Botanitas x30 Cáps;true;41000;300;sin_verificar;
+BOT060;ACIDO GLICOLICO DESMANCHADORA X30ML BOTANITAS;si;2365000;Ac Glicolico Desmanchadora x30ml Botan;true;52500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT061;CREMA AZUCENA X30GR BOTANITAS;si;2365001;Crema Azucena x30gr Botanitas;true;29000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT062;LOCION FACIAL TEA TREE X30ML BOTANITAS;si;2365002;Locion Facial Tea Tree x30ml Botanitas;true;21000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT063;ACEITE M;si;2365003;Aceite M Botanitas;true;26000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT064;CREMA CALENDULA BOTANITAS X60GR;si;2364631;Crema de Caléndula Botanitas 60 g;true;18000;300;sin_verificar;T01_fotos_50.xlsx
+BOT065;VINAGRE MANZANA BOTANITAS X500ML;si;2363883;Vinagre de Manzana Botanitas 500 ml;true;32000;300;sin_verificar;
+BOT066;JENGIBRE BOTANITAS JARABE X240ML;si;2363884;Jarabe de Jengibre Botanitas 240 ml;true;18700;300;sin_verificar;
+BOT067;BIOTINA BOTANITAS X30 SOF;si;2363885;Biotina 900mcg Botanitas x30 Softgel;true;24200;300;sin_verificar;
+BOT068;MELENA DE LEON POLVO BOTANITAS X250GR;si;2364632;Melena de León Botanitas Polvo 250 g;true;78000;300;sin_verificar;T01_fotos_50.xlsx
+BOT069;DESODORANTE NATURAL AZUL X60ML BOTANITAS;si;2365004;Desodorante Natural Azul x60ml Botanit;true;21000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT070;ACEITE ESENCIAL MENTA BOTANITAS X10ML;si;2365006;Aceite Esencial Menta x10ml Botanitas;true;28500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT071;PROTECTOR SOLAR SPF+50 X50G BOTANITAS;si;2365008;Protector Solar Spf+50 x50g Botanitas;true;50500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT072;DESODORANTE ANTITRANSPIRANTE X60ML BOTANITAS;si;2365010;Desodorante Antitranspirante x60ml Bot;true;24000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT073;MEI;si;2365012;Mei Botanitas;true;50500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT074;SIESTA EN PAZ BOTANIT GOTAS X30ML;si;2365015;Siesta en Paz Gotas x30ml Botanitas;true;16200;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT075;MELENA DE LEON BOTANITAS CAJA X30;si;2363703;Melena de León Mg Botanitas x 30 Sobres;false;50500;300;con;
+BOT076;SOBRE MELENA DE LEON BOTANITAS X5GR;si;2365017;Sobre Melena de Leon x5gr Botanitas;true;4500;300;con;P01_foto_pendiente_100.xlsx
+BOT077;CASTANO INDIAS X100 CAP BOTANITAS;si;2364633;Castaño de Indias Botanitas x100 Cáps;true;20000;300;sin_verificar;T01_fotos_50.xlsx
+BOT078;REMINERAL CAJA X30 SACHETS BOTANITAS;si;2364031;Remineral Iones Botanitas x30 sachets;true;67500;300;sin_verificar;
+BOT079;CREATINA BOTANITAS X300GR;si;2364634;Creatina Monohidrat. Botanitas 300 g;true;112000;300;sin_verificar;T01_fotos_50.xlsx
+BOT080;SOBRE REMINERAL X10GR BOTANITAS;si;2365018;Sobre Remineral x10gr Botanitas;true;5000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT081;PROBIOTICOS Y PREBIOTICOS BOTANITAS X30 SACHETS;si;2365021;Probiot y Prebiot x30 Sachets Botanitas;true;62500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT082;BIOCOLAGENO X240ML BOTANITAS;si;2365023;Biocolageno x240ml Botanitas;true;41500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT083;CALENDULA SOLUCION BOTANITAS X360ML;si;2363886;Caléndula Solución Botanitas 360 ml;true;28000;300;sin_verificar;
+BOT084;MULTIVITAMINICO JARABE BOTANITAS X240ML;si;2365025;Multivitaminico Jarabe x240ml Botanitas;true;25700;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT085;DIENTE DE LEON X80 TAB BOTANITAS;si;2364582;Diente de León Botanitas x80 Tabletas;true;17200;300;con;
+BOT086;PANELA JENGIBRE POLVO X250GR BOTANITAS;si;2365027;Panela Jengibre Polvo x250gr Botanitas;true;25500;300;con;P01_foto_pendiente_100.xlsx
+BOT087;CITRATO POTASIO BOTANITAS X60 CAP;si;2364635;Citrato Potasio+B6 Botanitas x60 Cáps;true;34000;300;con;T01_fotos_50.xlsx
+BOT088;SOBRE PROBIOTICOS Y PREBIOTICOS BOTANITAS;si;2365029;Sobre Probiot y Prebiot Botanitas;true;5000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BOT089;PANELA JENGIBRE BOTANITAS CAJA X30 SOBRES;si;2365031;Panela Jengibre Caja x30 Sob Botanitas;true;43500;300;con;P01_foto_pendiente_100.xlsx
+FIT001;BOROCHON X500 ML;si;2364636;Borochón Fitocol 500 ml;true;41000;300;sin_verificar;T01_fotos_50.xlsx
+FIT002;V10 *360 ML FITOCOL;si;2363887;V10 Chontaduro Borojó Fitocol 360 ml;true;37500;300;con;
+FIT003;PFULL *360 ML FITOCOL;si;2363888;P-Full Multivitamínico Fitocol 360 ml;true;37500;300;sin_verificar;
+FIT004;DRETOX VITA X3;si;2365034;Dretox Vita Fitocol x3;true;58800;300;sin_verificar;P01_foto_pendiente_100.xlsx
+FIT005;RESCATE FITOCOL GOT;si;2364637;Rescate Fitocol gotas 20 ml;true;19000;300;sin_verificar;T01_fotos_50.xlsx
+FIT006;NERVIUX PANICUSS GOT;si;2364638;Nerviux Panicuss Fitocol gotas 30 ml;true;30000;300;sin_verificar;T01_fotos_50.xlsx
+FIT007;PARASMITTA FITOCOL GOT;si;2365036;Parasmitta Got Fitocol;true;30000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+FIT008;ECHINACEA FITOCOL X 60ML GOTAS;si;2364639;Equinácea Fitocol gotas 60 ml;true;19800;300;con;T01_fotos_50.xlsx
+FIT009;ACDOFF SUSPENSION X360ML;si;2365038;Acdoff Suspension x360ml Fitocol;true;35800;300;con;P01_foto_pendiente_100.xlsx
+FIT010;ZARGUCOL X 240ML;si;2364640;Zargucol Jarabe Fitocol 240 ml;true;27500;300;con;T01_fotos_50.xlsx
+FIT011;AMEBACOL X 24 CAP;si;2365040;Amebacol x 24 Cap Fitocol;true;28500;300;con;P01_foto_pendiente_100.xlsx
+FIT012;L CARCHITE X60 CAP FITOCOL;si;2364641;L-Carchite Fitocol x 60 cápsulas;true;47900;300;sin_verificar;T01_fotos_50.xlsx
+FIT013;TOTUMO X240 ML FITOCOL;si;2364642;Totumo Fitocol 240 ml;true;24500;300;con;T01_fotos_50.xlsx
+FIT014;PASIFLORA FITOCOL X 60ML GOTAS;si;2364643;Passiflora Fitocol gotas 60 ml;true;14200;300;sin_verificar;T01_fotos_50.xlsx
+FIT015;VALERIANA COMPUESTA FITOCOL X 60ML GOTAS;si;2364644;Valeriana Compuesta Fitocol 60 ml;true;17000;300;sin_verificar;T02_fotos_50.xlsx
+FIT016;CITRATO MAGNESIO FITOCOL *60 CAP;si;2365042;Citrato Magnesio x60 Cap Fitocol;true;30500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+FIT017;HARPAGOFITO FITOCOL *30 CAP;si;2363889;Harpagofito Fitocol x30 Cápsulas;true;22000;300;sin_verificar;
+FIT018;ALCACHOFA FITOCOL *60 CAP;si;2365044;Alcachofa x60 Cap Fitocol;true;26500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+FIT019;SAW PALMETO FITOCOL *60 CAP;si;2365045;Saw Palmeto x60 Cap Fitocol;true;27000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+FIT020;MELATONINA FITOCOL *60 CAP;si;2365046;Melatonina x60 Cap Fitocol;true;27100;300;sin_verificar;P01_foto_pendiente_100.xlsx
+FIT021;CHANCAPIEDRA FITOCOL *60 CAP;si;2363890;Chancapiedra Fitocol x60 Cápsulas;true;27000;300;sin_verificar;
+FIT022;MAGYCOL SPRAY *120ml FITOCOL;si;2364645;Magycol Spray Fitocol 120 ml;true;31800;300;sin_verificar;T02_fotos_50.xlsx
+FIT023;PLATA COLOIDAL FITOCOL *500ML;si;2365047;Plata Coloidal x500ml Fitocol;true;47700;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FIT024;CURCUMA FITOCOL *60cap;si;2363891;Cúrcuma Fitocol x60 Cápsulas;true;34000;300;sin_verificar;
+FIT025;RESVERATROL FITOCOL *60cap;si;2365048;Resveratrol X60cap Fitocol;true;35000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FIT026;RAPIFIBER *500gr FITICOL;si;2364646;Rapifiber fibra Fitocol 500 g;true;61000;300;sin_verificar;T02_fotos_50.xlsx
+FIT027;RAPIFIBER *100GR FITOCOL;si;2365049;Rapifiber x100gr Fitocol;true;17500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FIT028;VITAGEL *400gr FITOCOL;si;2364647;Vitagel Fitocol colágeno 400 g;true;88000;300;sin_verificar;T02_fotos_50.xlsx
+FIT029;ASHAWANDA FITOCOL *60cap;si;2365050;Ashawanda X60cap Fitocol;true;37000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FIT030;VITAGEL *100gr FITOCOL;si;2365051;Vitagel x100gr Fitocol;true;29100;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FUN001;ALCACHOFA COMPUESTA X100TAB;si;2365169;Alcachofa Compuesta X100tab Funat;true;27400;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FUN002;ALCACHOFA X60ML GOTAS;si;2364749;Alcachofa Gotas Funat 60 ml;true;10000;300;con;T03_fotos_50_p1.xlsx
+FUN003;ALCACHOFA X100TAB;si;2364750;Alcachofa Funat x 100 Tabletas;true;21000;300;con;T03_fotos_50_p1.xlsx
+FUN004;ALCACHOFA+BOLDO X60ML;si;2365170;Alcachofa+boldo x60ml Funat;true;10000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FUN005;ANTAX PROMOCION 360+170ML;si;2365171;Antax Promocion 360+170ml Funat;true;44400;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FUN006;ANTAX X170ML;si;2363892;Antax Caléndula Funat 170 ml;true;21500;300;con;
+FUN007;ANTAX X360ML;si;2363712;Antax Caléndula Funat x 360 ml;false;32500;300;con;
+FUN008;ARTRITEND GEL;si;2365172;Artritend Gel Funat;true;26500;300;con;P03_foto_pendiente_100.xlsx
+FUN009;B COMPLEX HIERRO ZINC X30SOF;no;;;;;;sin_verificar;
+FUN010;BIOTINA 900MCG PANTENOL X60SOF;si;2363893;Biotina 900mcg Funat x60 Softgels;true;54000;300;con;
+FUN011;BQNAT X240ML;si;2363894;Bqnat Jarabe Funat 240 ml;true;22500;300;con;
+FUN012;BRONQUINAT X240ML SIN AZUCAR;si;2363895;Bronquinat Sin Azúcar Funat 240 ml;true;26500;300;con;
+FUN013;CALENDULA GOT X60ML FUNAT;si;2364751;Caléndula Gotas Funat 60 ml;true;16000;300;con;T03_fotos_50_p1.xlsx
+FUN014;CASCARA SAGRADA X100TAB;si;2365173;Cascara Sagrada X100tab Funat;true;25500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FUN015;CASCARA SAGRADA GOT X60ML;si;2365174;Cascara Sagrada Got x60ml Funat;true;12500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FUN016;CASTAÑO DE INDIAS GOT X60ML;si;2364752;Castaño de Indias Gotas Funat 60 ml;true;14000;300;sin_verificar;T03_fotos_50_p1.xlsx
+FUN017;CASTAÑO DE INDIAS *80tab FUNAT;si;2365175;Castaño de Indias X80tab Funat;true;41400;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FUN018;DESODORANTE FUNAT ANTIBAC X60GR;si;2365176;Desodorante Antibac x60gr Funat;true;21700;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FUN019;DIENTE LEON GOTAS X60ML FUN;si;2365177;Diente Leon Gotas x60ml Fun Funat;true;10000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FUN020;FUN-AGE CONTORNO DE OJOS;no;;;;;;sin_verificar;
+FUN021;GEL INDIAS X250GR;si;2365178;Gel Indias x250gr Funat;true;38000;300;con;P03_foto_pendiente_100.xlsx
+FUN022;GINGO BILOBA FUNAT *60sof;si;2365179;Gingo Biloba X60sof Funat;true;34000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FUN023;HEPANAT X30CAP;si;2364753;Hepanat Silimarina Funat x30 Cápsulas;true;35200;300;sin_verificar;T03_fotos_50_p1.xlsx
+FUN024;JABON LIQUIDO FACIAL X150G;no;;;;;;con;
+FUN025;LECITINA POLVO X 300GR;si;2365180;Lecitina Polvo x 300gr Funat;true;14000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FUN026;LEVADURA CERVEZA POLVO X250GR;si;2363896;Levadura de Cerveza Funat Polvo 250 g;true;26500;300;con;
+FUN027;LEVADURA CERVEZA FUNAT X100TAB;si;2363897;Levadura de Cerveza Funat x100 Tabletas;true;19500;300;sin_verificar;
+FUN028;ORTIGA X100TAB FUNAT;si;2365181;Ortiga X100tab Funat;true;23000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FUN029;ORTIGA GOT X60ML FUN;si;2365182;Ortiga Got x60ml Fun Funat;true;15300;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FUN030;PASIFLORA GOT X60ML FUN;si;2363898;Extracto Passiflora Funat Gotas 60 ml;true;16500;300;sin_verificar;
+FUN031;PROMOCION CASTAÑO+GEL INDIAS;si;2365183;Promocion Castaño+gel Indias Funat;true;47000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FUN032;PURVEG X13GR;si;2363579;Purveg Polvo Funat Sobre x 13 g;false;11000;300;con;
+FUN033;REGENERADORA CREMA FACIAL DE UVA;no;;;;;;con;
+FUN034;SANGRE DRAGO GOT X60ML FUNAT;si;2363580;Sangre de Drago Gotas Funat x 60 ml;false;24000;300;con;
+FUN035;TE BLANCO TIZANAS;si;2363899;Té Blanco Funat x 30 Tisanas;true;15000;300;sin_verificar;
+FUN036;TEA TREE FUNAT *10ml;si;2363713;Aceite de Tea Tree Funat x 10 ml;false;35200;300;con;
+FUN037;URIFIN VIRA VIRA GOT *60ml;si;2364063;Urifin Vira Vira Got x60ml Funat;true;16200;300;sin;
+FUN038;VALERIANA GOT X60ML FUNAT;si;2363714;Valeriana Gotas Funat x 60 ml;false;16000;300;con;
+FUN039;VINa X 200ML;si;2365184;Vina x 200ml Funat;true;12000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FUN040;TE AMARILLO X30 TIZ;si;2364754;Té Amarillo Funat x30 Tisanas;true;15700;300;sin_verificar;T03_fotos_50_p1.xlsx
+FUN041;ZINC PLUS X30TAB FUNAT;si;2364034;Zinc Plus Funat x 30 tabletas;true;19700;300;sin_verificar;
+FUN042;HEPANAT X60 CAP;si;2365185;Hepanat x60 Cap Funat;true;46500;300;con;P03_foto_pendiente_100.xlsx
+FUN043;VINAGRE MANZANA FUNAT X 500ML;si;2364035;Vinagre Sidra Manzana Funat 500 ml;true;24500;300;sin_verificar;
+FUN044;ANTAX MASTICABLE BLISTER;si;2363900;Antax Caléndula Funat Blíster x10 Tab;true;6000;300;con;
+FUN045;GOMITAS COLAGENO-BIOTINA X45;si;2363901;Gomitas Colágeno Biotina Funat x45;true;26500;300;sin_verificar;
+FUN046;GOMITAS VITAMINA C ZINC X45;si;2363902;Gomitas Vit C + Zinc Funat x45;true;29500;300;sin_verificar;
+FUN047;ANTAX MASTICABLE CALENDULA X100 TAB;si;2365186;Antax Masticable Calendula x100 Funat;true;29000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FUN048;ESTEVIA FUNAT GOTAS ENDULNAT *25ml;si;2364755;Endulnat Estevia Funat Gotas 25 ml;true;18000;300;sin_verificar;T03_fotos_50_p1.xlsx
+FUN049;PURE HYDROLIZED X5.2LB;si;2364756;Pure Hydrolyzed Whey Funat 5.2 lb;true;318000;300;sin_verificar;T03_fotos_50_p1.xlsx
+FUN050;COLAGMIN X300 GR FUNAT;si;2365187;Colagmin x300 gr Funat;true;60000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FUN051;TE MATCHA FUNAT X 100GR;si;2363903;Té Matcha Funat en Polvo 100 g;true;77000;300;sin_verificar;
+FUN052;SIN VERTIGO GOTAS FUNAT X25;si;2363904;Esencia Floral Sin Vértigo Funat 25 ml;true;16200;300;sin_verificar;
+FUN053;GOMITAS PROBIOTICOS X 45 UNI;si;2363905;Gomitas Probióticos Funat x45;true;30000;300;sin_verificar;
+FUN054;FIBRAFRUT FUNAT X 200GR;si;2363716;Fibrafrut Psyllium Funat x 200 g;false;29000;300;con;
+FUN055;ESTEVIA FUNAT X 200 GR;si;2364757;Estevia Funat Endulzante Polvo 200 g;true;20500;300;sin_verificar;T03_fotos_50_p1.xlsx
+FUN056;DULCES SUEÑOS GOTAS *25ML;si;2364758;Esencia Dulces Sueños Funat 25 ml;true;16200;300;sin_verificar;T03_fotos_50_p1.xlsx
+FUN057;PASSY CALM GOTAS X 60ML FUNAT;si;2363717;Passycalm Gotas Funat x 60 ml;false;17700;300;con;
+FUN058;MACASOURSE FUNAT *60 CAP;si;2363906;MacaSource Maca Funat x60 Cápsulas;true;45000;300;con;
+FUN059;PAS.;si;2365188;Pas. Funat;true;16000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FUN060;RESCATE FUNAT *25 ML GOTAS;si;2363907;Esencia Floral Rescate Funat 25 ml;true;18700;300;sin_verificar;
+FUN061;AUTOESTIMA FUNAT *25 ML GOTAS;si;2365189;Autoestima x25 ml Gotas Funat;true;16200;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FUN062;LIBIDO FUNAT *25 ML GOTAS;si;2364759;Esencia Floral Libido Funat 25 ml;true;16200;300;sin_verificar;T03_fotos_50_p1.xlsx
+FUN063;BRONQUINAT CON MIEL *240ML;si;2364760;Bronquinat Totumo Funat x 240 mL;true;21500;300;con;T03_fotos_50_p1.xlsx
+FUN064;WHEY PROTEIN HARDCORE FUNAT BOLSA *2 lb;si;2365190;Whey Protein Hardcore Bolsa x2 Lb Funat;true;55200;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FUN065;ESTEVIA FUNAT *250 TABLETAS;si;2365191;Estevia Funat x250 Tabletas;true;20500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FUN066;CITRATO MAGNESIO POLVO FUNAT *240gr;si;2363581;Citrato de Magnesio Limón Funat 240 g;false;58000;300;con;
+FUN067;TAUMERIC CURCUMA 1100mg *60cap;si;2363718;Turmeric Cúrcuma 1100 Funat x 60 Cap;false;35000;300;con;
+FUN068;HIERBA SAN JUAN FUNAT GOTAS *25ML;si;2365192;Hierba San Juan Gotas x25ml Funat;true;16200;300;con;P03_foto_pendiente_100.xlsx
+FUN069;CLOROFILA PLUS FUNAT *500ml;si;2363908;Clorofila Clorofixa Plus Funat 500 ml;true;37000;300;con;
+FUN070;ACEITE COCO FUNAT *200gr;si;2365193;Aceite Coco x200gr Funat;true;30000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FUN071;GEL ALOE VERA VERAFRESH *250gr;si;2363909;Gel Aloe Vera Verafresh Funat 250 g;true;41500;300;con;
+FUN072;MELENA LEON HONGO POLVO *60gr;si;2363910;Melena de León Funat Polvo 60 g;true;68500;300;sin_verificar;
+FUN073;ANTAX BID *240ml FUNAT;si;2365194;Antax Bid x240ml Funat;true;31500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FUN074;CLOROFILA PLUS *240ML FUNAT;si;2365195;Clorofila Plus Funat 240 ml;true;25000;300;con;P03_foto_pendiente_100.xlsx
+FUN075;FUNASURE REISHI *400gr FUNAT;si;2364761;Funasure Reishi Funat Vainilla 400 g;true;56500;300;sin_verificar;T03_fotos_50_p1.xlsx
+FUN076;COLAGMIN BLISTER *10tab FUNAT;si;2365196;Colagmin Blister X10tab Funat;true;8800;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FUN077;ACEITE ESENCIAL OREGANO *10ml FUNAT;si;2363582;Aceite de Orégano Funat x 10 ml;false;37500;300;con;
+FUN078;ECHINACEA FUNAT GOTAS *25ml;si;2364762;Esencia Floral Echinacea Funat 25 ml;true;16200;300;sin_verificar;T03_fotos_50_p1.xlsx
+FUN079;ACEITE ROSA MOSQUETA *10ml FUNAT;si;2363720;Aceite de Rosa Mosqueta Funat x 10 ml;false;35000;300;con;
+FUN080;BISGLICINATO MAGNESIO FUNAT;si;2365197;Bisglicinato Magnesio Funat;true;64500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FUN081;VINAGRE ALCACHOFA FUNAT *500ML;si;2363911;Vinagre Manzana Alcachofa Funat 500 ml;true;24000;300;sin_verificar;
+FUN082;GOMITAS CITRATO MAGNESIO FUNAT;si;2364763;Gomitas Citrato Magnesio Funat 112,5 g;true;42000;300;sin_verificar;T03_fotos_50_p1.xlsx
+FUN083;OMEGA3 FUNAT *60sof;si;2364764;Omega 3 Funat x60 Cápsulas Blandas;true;44500;300;sin_verificar;T03_fotos_50_p1.xlsx
+FUN084;MELENA LEON POLVO FUNAT *60gr;si;2363912;Melena de León en Polvo Funat 60 g;true;73500;300;sin_verificar;
+NLB001;ALOE GRENN X500ML;si;2364849;Aloe Vera Algreen NT Labs 500 ml;true;18000;300;sin_verificar;T05_fotos_50.xlsx
+NLB002;A17 JARABE *300 ML;si;2365320;A17 Jarabe NT Labs 300 ml;true;18700;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB003;GRUPO B NT LABS X500ML;si;2364850;Grupo B NT Labs 500 ml;true;18000;300;sin_verificar;T05_fotos_50.xlsx
+NLB004;COLAGENO NT LABS POLVO X700GR;si;2365322;Colageno Polvo x700gr NT Labs;true;24000;300;con;P04_foto_pendiente_100.xlsx
+NLB005;COLAGENO NT LABS X500ML;si;2364851;Colágeno Hidrolizado NT Labs 500 ml;true;18000;300;sin_verificar;T05_fotos_50.xlsx
+NLB006;COLONAX NT LABS X500ML;si;2365325;Colonax x500ml NT Labs;true;18000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB007;CRX CEREBREX NT LABS X500ML;si;2364852;CRX NT Labs 500 ml;true;18000;300;sin_verificar;T05_fotos_50.xlsx
+NLB008;CRANBERRY RD BERRY NT LABS *500ml;si;2364853;RD Berry Arándano NT Labs 500 ml;true;18000;300;sin_verificar;T05_fotos_50.xlsx
+NLB009;FIBRA CIRUELA-PIÑA *450GR NT LABS;si;2364854;Fibra Linaza Ciruela Piña NT Labs 450g;true;20000;300;sin_verificar;T05_fotos_50.xlsx
+NLB010;FIBRA CIRUELA-PIÑA *700GR NT LABS;si;2365327;Fibra Ciruela-piña x700gr NT Labs;true;30000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB011;FIBRA TE VERDE PSYLLIUM *450GR NT LABS;si;2364855;Fibra Psyllium Té Verde NT Labs 450g;true;20500;300;con;T05_fotos_50.xlsx
+NLB012;FIBRA TE VERDE PSYLLIUM *700GR NT LABS;si;2364856;Fibra Psyllium Té Verde NT Labs 700g;true;31500;300;con;T05_fotos_50.xlsx
+NLB013;FORCE FRC NT LABS X500ML;si;2364857;FRC Force NT Labs 500 ml;true;23000;300;sin_verificar;T05_fotos_50.xlsx
+NLB014;RED C + ZINC X400GR;si;2365331;Red C + Zinc x400gr NT Labs;true;17000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB015;TOROVITAE NT LABS X500ML;si;2365333;Torovitae x500ml NT Labs;true;18000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB016;COLAGMIX BOLSA X 450GR;si;2365335;Colagmix Bolsa x 450gr NT Labs;true;16500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB017;GINK NT GINGO BILOBA *500ml NT LABS;si;2364858;Ginkgo Biloba NT Labs 500 ml;true;19000;300;con;T05_fotos_50.xlsx
+NLB018;CALCIO MAG-ZINC NT LABS X700 GR;si;2365336;Calcio Mag-zinc x700 gr NT Labs;true;24000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB019;VITATOR VTR X 500ML NT LABS;si;2364859;Vitator VTR NT Labs 500 ml;true;23000;300;sin_verificar;T05_fotos_50.xlsx
+NLB020;COLAGENO NT LABS X 1000ML;si;2365337;Colageno x 1000ml NT Labs;true;28500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB021;CALOS X 700GR;si;2365338;Calos x 700gr NT Labs;true;25500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB022;FIBRA AZUL X 400 GR;si;2365339;Fibra Azul x 400 gr NT Labs;true;18000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB023;FIBRA CRANBERRY JAMAICA *450GR NT LABS;si;2364860;Linaza Cranberry Jamaica NT Labs 450 g;true;20000;300;con;T05_fotos_50.xlsx
+NLB024;AJO CEBOLLA NT LABS X 500ML;si;2364861;Ajo Cebolla NT Labs 500 ml;true;18000;300;sin_verificar;T05_fotos_50.xlsx
+NLB025;BGEL BIO GEL JRB X 300ML;si;2364862;Bgel Colágeno Cúrcuma NT Labs 300 ml;true;20000;300;sin_verificar;T05_fotos_50.xlsx
+NLB026;PROXTEX TOMATE ARBOL ARNDANO JRBE * 500ML NT LABS;si;2365340;Proxtex T.Arbol Arandano Jbe 500ml NT;true;18000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB027;FIBRA TE MATCHA NT LABS BOLSA *450GR;si;2364863;Fibra Linaza Té Matcha NT Labs 450g;true;22500;300;con;T05_fotos_50.xlsx
+NLB028;FIBRA FENOGRECO BERENJENA NT LABS BOLSA *450GR;si;2364864;Fibra Fenogreco Berenjena NT Labs 450g;true;19500;300;con;T05_fotos_50.xlsx
+NLB029;100P CLOROFILA NT LABS * 500 ML;si;2364865;Clorofila 100 Plant NT Labs 500 ml;true;18000;300;sin_verificar;T05_fotos_50.xlsx
+NLB030;FIBRA NOPAL JENGIBRE *450GR NT LABS;si;2364866;Linaza Nopal Jengibre NT Labs 450 g;true;20500;300;con;T05_fotos_50.xlsx
+NLB031;CALOSTREM NT LABS POLVO *700gr;si;2365341;Calostrem Polvo x700gr NT Labs;true;50000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB032;CUTIX NT LABS POLVO *700gr;si;2364867;Colágeno Cutix NT Labs 700 g;true;46000;300;con;T05_fotos_50.xlsx
+NLB033;COLAGEN-O NT LABS POLVO *700gr;si;2364868;Colágeno Marino Collagen-O NT Labs 700g;true;39000;300;sin_verificar;T05_fotos_50.xlsx
+NLB034;BIONIX LACTOBACILUS *60 NT LABS;si;2365342;Bionix Lactobacilus x60 NT Labs;true;23000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB035;OPTIUM *700gr POLVO NT LABS;si;2365343;Optium x700gr Polvo NT Labs;true;35000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB036;ORIGEN *30tab NT LABS;si;2365345;Origen X30tab NT Labs;true;24000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB037;BIO RESVERATROL NT LABS *500ml;si;2365346;Bio Resveratrol x500ml NT Labs;true;18000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB038;ASHAWANDA ULTRATECK *60sof;si;2365347;Ashawanda Ultrateck X60sof NT Labs;true;30000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB039;NAD+RESVERATROL ULTRATECK *100sof;si;2365348;Nad+resveratrol X100sof NT Labs;true;40000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB040;GLICINATO MAGNESIO ULTRATECK *60;no;;;;;;sin;
+NLB041;BISGLICINATO MAGNESIO ULTRATECK *100sof;si;2365349;Bisglicinato Magnesio X100sof NT Labs;true;38500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB042;MELATONINA ULTRATECK *100sof;si;2365350;Melatonina Ultrateck X100sof NT Labs;true;31500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB043;CREATECH ULTRATECK *480gr;si;2365351;Createch Ultrateck x480gr NT Labs;true;60000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB044;ORIGEN *15tab NT LABS;si;2365352;Origen X15tab NT Labs;true;19500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB045;GOMITAS CREATINA *150 unid;si;2365353;Gomitas Creatina x150 Unid NT Labs;true;57000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB046;GOMITAS ASHAWANDA *90 NT LABS;si;2365354;Gomitas Ashawanda x90 NT Labs;true;48000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB047;RESVERATROL NICOTINAMIDA *90sof NT LABS;si;2365355;Resveratrol Nicotinamida X90sof NT Labs;true;38500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB048;PSYLLIUM NT LABS FRASCO *200gr;si;2365356;Psyllium Frasco x200gr NT Labs;true;29000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB049;CREATINA NT BLABS FRASCO *300gr;si;2365357;Creatina Frasco x300gr NT Labs;true;50500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB050;FIBRA TE VERDE CAJA *20sachets;si;2365358;Fibra Te Verde Caja X20sachets NT Labs;true;44500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB052;VITAMINA E1000 *90sof NT LABS;si;2365359;Vitamina E1000 X90sof NT Labs;true;37500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB053;BIOTINA NT LABS *90sof;si;2365360;Biotina X90sof NT Labs;true;37500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB054;OMEGA 3 NT LABS *90sof;si;2365361;Omega 3 X90sof NT Labs;true;37500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB055;GOMITAS ACEITE OREGANO *90 NT LABS;si;2365363;Gomitas Aceite Oregano x90 NT Labs;true;44500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB056;NT SURE *700gr NT LABS;si;2364869;NT Sure NT Labs 700 g;true;35000;300;sin_verificar;T05_fotos_50.xlsx
+NLB057;GOMITAS MELATONINA *90 NT LABS;si;2365364;Gomitas Melatonina x90 NT Labs;true;48000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB058;OSTEO FLEX JRBE *400ml NT LABS;si;2365365;Osteo Flex Jrbe x400ml NT Labs;true;20000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NLB059;H-GLOBINA UVA MORA ESP *500ml NT LABS;si;2365367;H-globina Uva Mora Esp x500ml NT Labs;true;18000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+NTF001;ALCACHOFA X100TAB Naturfar;si;2363756;Alcachofa Naturfar x 100 Tab;false;19000;300;con;
+NTF002;ALCACHOFA BOLDO,RUIBARDO X60ML GOTAS;si;2363757;Alcachofa Boldo Gotas Naturfar x 60 ml;false;15100;300;con;
+NTF003;ALFALFA X 100TAB;no;;;;;;sin_verificar;
+NTF004;BIDENS PILOSA X240ML NF;si;2364883;Bidesan Bidens Pilosa Naturfar x 240 ml;true;18000;300;con;T06_fotos_48.xlsx
+NTF005;BIOTINA+ZINC X60SOF NATURFAR;si;2365407;Biotina+zinc X60sof Naturfar;true;44500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NTF006;CALENDULA X100TAB NF;si;2364884;Caléndula Naturfar x 100 Tabletas;true;21000;300;con;T06_fotos_48.xlsx
+NTF007;CALENDULA X60ML GOTAS NF;si;2364010;Caléndula Gotas Naturfar 60 ml;true;15000;300;sin_verificar;
+NTF008;CARBON ACTIVADO X100TAB;no;;;;;;sin_verificar;
+NTF009;CARBON ACTIVO X60TAB;si;2365408;Carbon Activo X60tab Naturfar;true;20500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NTF010;CICALEN X240ML JRB;si;2364885;Cicalen Gel Oral Naturfar 240 ml;true;25100;300;con;T06_fotos_48.xlsx
+NTF011;CICALEN X360ML JRB;si;2363758;Cicalen Gel Oral Naturfar x 360 ml;false;31100;300;con;
+NTF012;CLORURO DE MAGENESIO X90CAP NF;si;2365409;Cloruro de Magenesio X90cap Naturfar;true;37500;300;con;P05_foto_pendiente_75.xlsx
+NTF013;COLAGENO X60CAP NATURFAR;si;2364886;Colágeno + Vit C Naturfar 60 cáps;true;31700;300;con;T06_fotos_48.xlsx
+NTF014;DIENTE DE LEON X100TAB NF;si;2364887;Diente de León Naturfar x100 Tabletas;true;19000;300;sin_verificar;T06_fotos_48.xlsx
+NTF015;DIENTE LEON GOT X60ML NF;si;2363759;Diente de León Gotas Naturfar x 60 ml;false;14300;300;con;
+NTF016;JENGIBRE NATURFAR *240ml JRB;si;2364888;Jarabe de Jengibre Naturfar 240 ml;true;15700;300;con;T06_fotos_48.xlsx
+NTF017;KADEIN GEL X60GR;si;2365410;Kadein Gel x60gr Naturfar;true;20500;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NTF018;KADEIN X30CAP;si;2364889;Kadein Naturfar 30 cápsulas;true;19400;300;sin_verificar;T06_fotos_48.xlsx
+NTF019;KADEIN X60CAP;si;2364011;Kadein Naturfar 60 cápsulas;true;32600;300;sin_verificar;
+NTF020;KADEIN X60ML GOTAS;si;2364890;Kadein Gotas Naturfar 60 ml;true;17100;300;sin_verificar;T06_fotos_48.xlsx
+NTF021;LAXPLUX X8TAB;si;2364891;Laxplux Naturfar 8 tabletas;true;11500;300;con;T06_fotos_48.xlsx
+NTF022;NATURFIBRA X200 GR;si;2365411;Naturfibra x200 gr Naturfar;true;30000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NTF023;NATURFLORA X60CAP;si;2363760;Naturflora Naturfar x 60 Cap;false;36300;300;con;
+NTF024;ORTIGA X100TAB Naturfar;si;2364893;Ortiga Naturfar x 100 Tabletas;true;19000;300;con;T06_fotos_48.xlsx
+NTF025;PASIFLORA X35ML GOTAS NF;si;2365412;Pasiflora x35ml Gotas Naturfar;true;9200;300;con;P05_foto_pendiente_75.xlsx
+NTF026;PASIFLORA X60ML GOTAS NF;si;2363761;Passiflora Gotas Naturfar x 60 ml;false;14300;300;con;
+NTF027;PIELCALEN CREMA X 180GR;si;2363762;Pielcalen Crema Naturfar x 180 g;false;28900;300;con;
+NTF028;POMADA CALENDULA NATURFAR *10gr;si;2364894;Pomada Caléndula Naturfar 10 g;true;11000;300;sin_verificar;T06_fotos_48.xlsx
+NTF029;POMADA CALENDULA NATURFAR *25gr;si;2365413;Pomada Calendula x25gr Naturfar;true;12200;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NTF030;POMADA CALENDULA NATURFAR *50gr;si;2364895;Pomada Caléndula Naturfar 50 g;true;19000;300;sin_verificar;T06_fotos_48.xlsx
+NTF031;SAGRAX X100TAB;si;2365414;Sagrax X100tab Naturfar;true;28000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NTF032;VALEPASS FORTE X60ML GOTAS;si;2364896;Valepass Forte Gotas Naturfar 60 ml;true;15700;300;sin_verificar;T06_fotos_48.xlsx
+NTF033;VALEPASS X35ML GOTAS;si;2365415;Valepass x35ml Gotas Naturfar;true;9400;300;con;P05_foto_pendiente_75.xlsx
+NTF034;VALEPASS X60ML GOTAS;si;2363764;Valepass Gotas Naturfar x 60 ml;false;15600;300;con;
+NTF035;VALESAN X60ML GOTAS NF;si;2364041;Valesan Valeriana Naturfar Gotas 60 ml;true;14400;300;sin_verificar;
+NTF036;VIRA VIRA X60ML GOTAS NF;si;2364897;Vira Vira Naturfar Gotas 60 ml;true;14300;300;sin_verificar;T06_fotos_48.xlsx
+NTF037;ZEROTOX JRB X 120ML;si;2364898;Zerotox Jarabe Hiedra Naturfar 120 ml;true;22200;300;con;T06_fotos_48.xlsx
+NTF038;PROPOLEO + MIEL NFAR X 240ML;si;2365416;Propoleo + Miel Nfar x 240ml Naturfar;true;22000;300;sin_verificar;P05_foto_pendiente_75.xlsx
+NTF039;KADEIN GEL X120GR;si;2365417;Kadein Gel x120gr Naturfar;true;31800;300;sin_verificar;P05_foto_pendiente_75.xlsx
+MRL001;AGNUS GOTAS X30 ML;si;2364064;Agnus Gotas x30 ml Mineralin;true;28000;300;sin;
+MRL002;APITOXINA GOTAS X30ML;si;2365276;Apitoxina Gotas x30ml Mineralin;true;28000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL003;ARNICA GOTAS X30 ML;si;2364820;Árnica Mineralin Gotas 30 ml;true;28000;300;sin_verificar;T04_fotos_50.xlsx
+MRL004;BELLADONA GOTAS X30 ML;si;2365277;Belladona Gotas x30 ml Mineralin;true;28000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL005;SILIMARINA CARDUS MARIANO GOTAS X30 ML;si;2364821;Silimarina Mineralin Gotas 30 ml;true;28000;300;sin_verificar;T05_fotos_50.xlsx
+MRL006;CARTILAGO 3D X60 CAP MNR;si;2365278;Cartilago 3d x60 Cap Mineralin;true;22000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL007;CARTILAGO POLVO X130 GR MNR;si;2365279;Cartilago Polvo x130 gr Mineralin;true;22000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL008;CITRATO MAGNESIO MINERALIM X90 CAP;si;2363820;Citrato de Magnesio Mineralin x 90 Cap;true;49500;300;sin_verificar;
+MRL009;CURCUMA X120 GR;no;;;;;;con;
+MRL010;CURCUMA X60GR;si;2365280;Cúrcuma x60 gr Mineralin;true;19500;300;con;P04_foto_pendiente_100.xlsx
+MRL011;DROSERA GOTAS X30 ML;si;2365281;Drosera Mineralin Gotas 30 ml;true;28000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL012;ECHINACEA MINERALIM GOTAS X30 ML;si;2365282;Echinacea Gotas x30 ml Mineralin;true;28000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL013;ECHINACEA POLVO X130 GR;si;2365283;Echinacea Polvo Mineralin 130 g;true;34500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL014;HAMAMELIS GOTAS X30 ML;si;2364065;Hamamelis Gotas x30 ml Mineralin;true;28000;300;sin;
+MRL015;HI GOT X30ML;si;2365284;Hi Got x30ml Mineralin;true;24500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL016;LYCOPODIUM GOTAS *30ml MINERALIM;si;2365285;Lycopodium Gotas x30ml Mineralin;true;28000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL017;LITIO GOTAS X30 ML;si;2364822;Litio Lithii Mineralin Gotas 30 ml;true;28000;300;sin_verificar;T05_fotos_50.xlsx
+MRL018;NUEVE GEMAS X30ML;si;2364823;Nueve Gemas Mineralin Gotas 30 ml;true;28000;300;sin_verificar;T05_fotos_50.xlsx
+MRL019;NUX VOMICA MRL GOTAS X30 ML;si;2364066;Nux Vomica Mrl Gotas x30 ml Mineralin;true;28000;300;sin;
+MRL020;SALES SHULER POLVO X130 GR;si;2364824;Sales Schussler Mineralin Polvo 130 g;true;28500;300;sin_verificar;T05_fotos_50.xlsx
+MRL021;SALES SHULER X60 CAP;si;2364825;Sales de Schussler Mineralin 60 cáps;true;27000;300;sin_verificar;T05_fotos_50.xlsx
+MRL022;SALISBURIA GINGO BILOBA X30 ML GOTAS;si;2365287;Salisburia Gingo Biloba Gotas x30ml;true;28000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL023;SILIMARINA X100 CAP;si;2364826;Silimarina Mineralin 100 cápsulas;true;29500;300;sin_verificar;T05_fotos_50.xlsx
+MRL024;TABACUM GOTAS X30 ML;si;2365288;Tabacum Gotas x30 ml Mineralin;true;28000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL025;TE VERDE CANELA JENJIBRE BOLSA MINERALIM *300gr;si;2365289;Té Verde Canela Jengibre Bolsa x300gr;true;38500;300;con;P04_foto_pendiente_100.xlsx
+MRL026;TE VERDE LIMON BOLSA MINERALIM *300gr;si;2364827;Té Verde Limón Mineralin 300 g;true;38500;300;con;T05_fotos_50.xlsx
+MRL027;MELATONINA GOT X30ML;si;2365290;Melatonina Got x30ml Mineralin;true;28000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL028;F G MRL X30ML;si;2365291;F g Mrl x30ml Mineralin;true;24500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL029;APIUM GOTAS MRL X30 ML;si;2365292;Apium Gotas Mrl x30 ml Mineralin;true;28000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL030;SAW PALMETO 3D X100 CAP MRL;si;2365293;Saw Palmeto 3d x100 Cap Mrl Mineralin;true;34000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL031;CASTAÑO DE INDIAS 3D MINR X100CAP;si;2365294;Castaño de Indias 3d X100cap Mineralin;true;30000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL032;FUCUS GOTAS X30 ML;si;2364828;Fucus Mineralin Gotas 30 ml;true;28000;300;sin_verificar;T05_fotos_50.xlsx
+MRL033;VITAMIN D3 X60 CAP MINRL;si;2364829;Vit D3 2000 UI + Mg Mineralin 60 cáps;true;22500;300;sin_verificar;T05_fotos_50.xlsx
+MRL034;EQUISETUM GOTAS X30ML MRL;si;2364830;Equisetum Mineralin Gotas 30 ml;true;28000;300;sin_verificar;T05_fotos_50.xlsx
+MRL035;ANSIEDAD MINRALIM GOTAS X30ML;si;2364831;Ansiedad Angustia Mineralin Gotas 30 ml;true;16000;300;sin_verificar;T05_fotos_50.xlsx
+MRL036;RESCATE MINERALIM GOT X30ML;si;2364832;Esencia Rescate Mineralin Gotas 30 ml;true;16000;300;sin_verificar;T05_fotos_50.xlsx
+MRL037;ADICCIONES MINERALIN GOTAS X30ML;si;2365295;Adicciones Gotas x30ml Mineralin;true;16000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL038;ACTEA GOTAS X30ML;si;2365297;Actea Gotas x30ml Mineralin;true;28000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL039;SAUCO MINER GOTAS X30ML;si;2364834;Saúco Mineralin Gotas 30 ml;true;28000;300;sin_verificar;T05_fotos_50.xlsx
+MRL040;TE RORO;si;2365299;Te Roro Mineralin;true;38500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL041;SUEÑO X60CAP MINERAL;si;2365301;Sueño X60cap Mineral Mineralin;true;31000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL042;ANSIEDAD X60CAP MINERAL;si;2364835;Ansiedad Mineralin x 60 Cápsulas;true;31000;300;sin_verificar;T05_fotos_50.xlsx
+MRL043;SULPHUR GOTAS X30ML MRL;si;2364836;Sulphur Azufre Mineralin Gotas 30 ml;true;28000;300;sin_verificar;T05_fotos_50.xlsx
+MRL044;ESPINO ALBAR GOTAS X30 ML;si;2364837;Espino Albar Crataegus Mineralin 30ml;true;28000;300;sin_verificar;T05_fotos_50.xlsx
+MRL045;FIBRAMIN X200GR MINERL;si;2365303;Fibramin x200gr Mineralin;true;27000;300;con;P04_foto_pendiente_100.xlsx
+MRL046;HEPAR SUIS X130 GR;si;2365304;Hepar Suis x130 gr Mineralin;true;22500;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL047;ECHINACEA CAP MINERALIM X100;si;2364838;Echinacea Mineralin x 100 Cápsulas;true;34000;300;sin_verificar;T05_fotos_50.xlsx
+MRL048;ALCACHOFA CAP MINERALIM X100;si;2364839;Alcachofa Mineralin x 100 Cápsulas;true;31000;300;sin_verificar;T05_fotos_50.xlsx
+MRL049;TE MATCHA MINERALIN X300GR;si;2364038;Té Verde Matcha Limón Mineralin 300g;true;41000;300;con;
+MRL050;HYPERICUM GOTAS X30ML MRL;si;2364840;Hypericum San Juan Mineralin Gotas 30ml;true;28000;300;sin_verificar;T05_fotos_50.xlsx
+MRL051;SELLO DORADO GOTAS X30ML MRL;si;2364841;Sello Dorado Mineralin Gotas 30 ml;true;28000;300;sin_verificar;T05_fotos_50.xlsx
+MRL052;GEL ARNICA APITOXINA *60GR;si;2364842;Gel Árnica y Apitoxina Mineralin 60g;true;24000;300;con;T05_fotos_50.xlsx
+MRL053;GEL ARNICA APITOXINA *120GR;si;2364039;Gel Árnica y Apitoxina Mineralin 120g;true;31500;300;con;
+MRL054;GEL ALOE VERA *120GR;si;2364040;Gel Aloe Vera Compuesto Mineralin 120 g;true;23000;300;con;
+MRL055;CITRATO POTASIO MINERALIN *60 CAP;si;2364843;Citrato Potasio Mineralin x 60 Cáps;true;33000;300;sin_verificar;T05_fotos_50.xlsx
+MRL056;PULSATILLA GOTAS *30 ML MINERALIM;si;2365307;Pulsatilla 3D Mineralin Gotas 30ml;true;28000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL057;HIERBA SAN JUAN GOTAS *30 ML MINERALIM;si;2364844;Hierba San Juan Gotas Mineralin 30 ml;true;28000;300;sin_verificar;T05_fotos_50.xlsx
+MRL058;TILO EUROPEA *30ML GOTAS MINERALIM;si;2365309;Tilo Europea x30ml Gotas Mineralin;true;28000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL059;MAGNESIO GOTAS MINERALIN *30ML;si;2365311;Magnesio Gotas x30ml Mineralin;true;28000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL060;ORCUPLAMIN GOTAS *30 ML;si;2364067;Orcuplamin Gotas x30 ml Mineralin;true;28000;300;sin;
+MRL061;SIZIGIUM GOTAS *30ML MIRERALIM;si;2365314;Sizigium Gotas x30ml Mineralin;true;28000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL062;RESCATE MINERALIM *60cap;si;2364845;Rescate Mineralin x 60 Cápsulas;true;31000;300;sin_verificar;T05_fotos_50.xlsx
+MRL063;SAW PALMETO GOTAS MINERALIM *30ml;si;2364068;Saw Palmeto Gotas x30ml Mineralin;true;28000;300;sin;
+MRL064;COLAGENO MARINO BOLSA ROMI *500gr mineralim;si;2364846;Romi Colágeno Marino Mineralin 500 g;true;42000;300;sin_verificar;T05_fotos_50.xlsx
+MRL065;COLAGENO MARINI BOLSA ROMI *250gr mineralim;si;2364847;Romi Colágeno Marino Mineralin 250 g;true;22000;300;sin_verificar;T05_fotos_50.xlsx
+MRL066;MACA ROJA NEGRA *500gr MINERALIM;si;2365316;Maca Roja Negra x500gr Mineralin;true;42000;300;sin_verificar;P04_foto_pendiente_100.xlsx
+MRL067;COLAGENO MARINO ROMI *1000gr;si;2364848;Romi Colágeno Marino Mineralin 1000 g;true;82000;300;sin_verificar;T05_fotos_50.xlsx
+MRL068;SILIMARINA BLISTER *30cap;si;2365318;Silimarina Blister X30cap Mineralin;true;15800;300;sin_verificar;P04_foto_pendiente_100.xlsx
+BIO001;BINERGY BIOPRONAT X700GR;si;2364602;Binergy Biopronat 700 g;true;33000;300;con;T01_fotos_50.xlsx
+BIO002;BIOPROSURE ADU BIOPRONAT X700GR;si;2364958;Bioprosure Adu x700gr Biopronat;true;33000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BIO003;BIOPROSURE NIÑOS BIOPRONAT X700GR;si;2364603;Bioprosure Kids Biopronat 700 g;true;33000;300;sin_verificar;T01_fotos_50.xlsx
+BIO004;BIOPROVIT BIOPRONAT X500ML;si;2364959;Bioprovit Biopronat 500 ml;true;18000;300;con;P01_foto_pendiente_100.xlsx
+BIO005;CLOROFILA BIOPRONAT X500ML;si;2364604;Clorofila Líquida Biopronat 500ml;true;18000;300;con;T01_fotos_50.xlsx
+BIO006;COLAGENO BIOPRONAT X700GR;si;2364960;Colageno x700gr Biopronat;true;30500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BIO007;COLAGENO BIOPRONAT X500ML;si;2363925;Colágeno Líquido Biopronat 500ml;true;18000;300;sin_verificar;
+BIO008;COLAGENO PEPTIDOS BIOPRONAT X700GR;si;2364961;Colageno Peptidos x700gr Biopronat;true;34500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BIO009;CRANBERRY BIOPRONAT X500ML;si;2363926;Cranberry Líquido Biopronat 500ml;true;18000;300;con;
+BIO010;FACTORVIT BIOPRONAT X700GR;si;2364605;Factorvit Biopronat Vainilla 700g;true;33000;300;con;T01_fotos_50.xlsx
+BIO011;FINICOL BIOPRONAT X500ML;si;2364606;Finicol Jarabe Biopronat 500 ml;true;18000;300;con;T01_fotos_50.xlsx
+BIO012;JAMAICA BIOPRONAT X500ML;si;2364962;Flor de Jamaica Biopronat 500 ml;true;18000;300;con;P01_foto_pendiente_100.xlsx
+BIO013;MORINGA BIORONAT X500ML;si;2364963;Moringa Líquida Biopronat 500ml;true;18000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BIO014;MORINGA BIORONAT X700GR;si;2364607;Moringa Biopronat Polvo 700 g;true;33000;300;sin_verificar;T01_fotos_50.xlsx
+BIO015;PROSLAN BIOPRONAT X500ML;si;2364608;Proslan Jarabe Biopronat 500 ml;true;18000;300;sin_verificar;T01_fotos_50.xlsx
+BIO016;ALOEFIT X500ML BIOPRONAT;si;2364964;Aloefit x500ml Biopronat;true;18000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BIO017;COLAGENO MARINO X800GR BIOPRONAT;si;2364965;Colageno Marino x800gr Biopronat;true;58000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BIO018;COLAGENO MARINO BOLSA*450gr BIOPRON;si;2364966;Colageno Marino Bolsa x450gr Biopronat;true;32500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BIO019;FIMICOL FIBRA X450G;si;2364968;Fimicol Fibra x450g Biopronat;true;19000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BIO020;MAXTOR X600GR;si;2364969;Maxtor Vitaminas Biopronat 600 g;true;44500;300;con;P01_foto_pendiente_100.xlsx
+BIO021;NATRUNMAX x700 GR;si;2363927;Natrunmax Biopronat 700g;true;28000;300;sin_verificar;
+BIO022;COLASTIV COLAGENO X800GR BIOPRO;si;2364609;Colastiv Colágeno Biopronat 800 g;true;56500;300;sin_verificar;T01_fotos_50.xlsx
+BIO023;GELICOL COLAGENO X1000GR BIOPRONAT;si;2364970;Gelicol Colágeno Biopronat 1000 g;true;49500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BIO024;BIO XL-S X700GR BIOPRONAT;si;2364971;Bio XL-S x700gr Biopronat;true;33000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BIO025;COLASTIV COLAGENO BOLSA X450GR BIOPRO;si;2364972;Colastiv Colageno x450gr Biopronat;true;31500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BIO026;HIGZAR BIOPRONAT X500ML;si;2364610;Higzar Jarabe Biopronat 500 ml;true;18000;300;sin_verificar;T01_fotos_50.xlsx
+BIO027;COLAGENO MARINO X500ML BIOPRONAT;si;2364611;Colágeno Marino Biopronat Jbe 500 ml;true;18000;300;sin_verificar;T01_fotos_50.xlsx
+BIO028;FACTORVIT ADVANCE X1000G BIOPRONAT;si;2364973;FactorVit Advance Biopronat 1000g;true;49500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BIO029;MAKAPLUS X700GR BIOPRONAT;si;2364612;Makaplus Biopronat 700 g;true;34500;300;sin_verificar;T01_fotos_50.xlsx
+BIO030;BIOMAK BIOPRONAT X500ML;si;2364613;Biomak Jarabe Biopronat 500 ml;true;18000;300;sin_verificar;T01_fotos_50.xlsx
+BIO031;BIOPROMIEL X250ML BIOPRONAT;si;2364974;Biopromiel x250ml Biopronat;true;11300;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BIO032;BIOMAK X700GR BIOPRONAT;si;2364614;Biomak Biopronat 700 g;true;33000;300;sin_verificar;T01_fotos_50.xlsx
+BIO033;ILTRAFORCE VITAMIN C *500gr BIOPRONAT;si;2364975;Iltraforce Vitamin C x500gr Biopronat;true;29500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+BIO034;BIOPROSUR +50 BIOPRONAT *1000gr;si;2363955;Bioprosure +50 Biopronat 1000g;true;49500;300;sin_verificar;
+BIO035;COMPLEJO B BIOPRONAT *60sof;si;2363928;Complejo B + Zinc Biopronat x60 Softgel;true;30000;300;sin_verificar;
+BIO036;OMEGA 3 BIOPRONAT *60sof;si;2364615;Omega 3 1000mg Biopronat x60 Softgel;true;30000;300;sin_verificar;T01_fotos_50.xlsx
+BIO037;COLAGENO BIOPRONAT *60sof;si;2364616;Colágeno Biopronat x60 Cáps Blandas;true;29000;300;sin_verificar;T01_fotos_50.xlsx
+BIO038;BIOTINA BIOPRONAT *60sof;si;2364617;Biotina 900mcg Biopronat x60 Cáps;true;32500;300;sin_verificar;T01_fotos_50.xlsx
+BIO039;VITAMINA E1000 *60sof BIOPRONAT;si;2364618;Vit E 1000IU+Selenio Biopronat x60;true;35500;300;sin_verificar;T01_fotos_50.xlsx
+BIO040;BIOPROFIT WHEY ISOLATE 2 LB;si;2364976;Bioprofit Whey Isolate 2 Lb Biopronat;true;126000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS001;ALMEND VID 3Q X900 GR;si;2364923;Almend Vid 3q x900 gr 3Q;true;35000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS002;CALOSTRUM 3Q PLASTICO *1000 GR;si;2364581;Calostrum Shiitake 3Q 1000 g;true;42000;300;sin_verificar;
+3QS003;COLAGENO 3Q PLASTICO *1000 GR;si;2364924;Colageno 3q Plastico x1000 gr 3Q;true;42000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS004;AMP COLG X10 3Q;si;2364925;Amp Colg x10 3q 3Q;true;14000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS005;COLG SOBRES X30 3Q;si;2364926;Colg Sobres x30 3q 3Q;true;34000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS006;COLAGENO 3Q HOJALATA *1000 GR;si;2364927;Colageno 3q Hojalata x1000 gr 3Q;true;47000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS007;EGOCAL 3Q X900 GR;si;2364928;Egocal 3q x900 gr 3Q;true;35000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS008;GINK 3Q PLASTICO *1000 GR;si;2364929;Gink 3q Plastico x1000 gr 3Q;true;42000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS009;FOC3 3Q *1000 GR;si;2364930;Foc3 3q x1000 gr 3Q;true;35000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS010;NUTRIX JR 3Q PLASTICO *1000gr;si;2364583;Nutrix Jr 3Q Vainilla 1000 g;true;42000;300;sin_verificar;
+3QS011;OK SURE X1000 GR VAINILLA HOJALATA;si;2364022;OK Sure Omega 3-6-9 Vainilla 3Q 1000 g;true;47000;300;sin_verificar;
+3QS012;OK SURE X1000 GR FRESA HOJALATA;si;2364023;OK Sure Omega 3-6-9 Fresa 3Q 1000 g;true;47000;300;sin_verificar;
+3QS013;SURE MAX 3Q X900 GR;si;2364931;Sure Max 3q x900 gr 3Q;true;35000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS014;VIPROCAL 3Q X900 GR;si;2364932;Viprocal 3q x900 gr 3Q;true;35000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS015;VITA C MAXX X600 GR;si;2364933;Vita C Maxx x600 gr 3Q;true;20500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS016;REGUF X360ML 3Q;si;2364934;Reguf x360ml 3q 3Q;true;17000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS017;COLAGENO MARINO 3Q HOJALATA *1000G;si;2364935;Colageno Marino 3q Hojalata x1000g 3Q;true;44000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS018;FOS 3Q;si;2364936;Fos 3q 3Q;true;15000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS019;COL m;si;2364937;Col M 3Q;true;15000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS020;COL *500ML;si;2364938;Col x500ml 3Q;true;15000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS021;JAR X 500 ML;si;2364939;Jar x 500 ml 3Q;true;15000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS022;FACTOR JR 3Q HOJALATA *1000gr;si;2364594;Factor Jr Calostro 3Q 1000 g;true;47000;300;sin_verificar;T01_fotos_50.xlsx
+3QS023;PSY 500ML;si;2364940;Psy 500ml 3Q;true;15000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS024;SPIR X 500ML;si;2364941;Spir x 500ml 3Q;true;15000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS025;COLAGENO MARINO BOLSA *500gr 3Q;si;2364942;Colageno Marino Bolsa x500gr 3q 3Q;true;25500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS026;CO ORGAN X 900GR 3Q;si;2364943;Co Organ x 900gr 3q 3Q;true;42000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS027;CAL ORGAN X 900GR 3Q;si;2364944;Cal Organ x 900gr 3q 3Q;true;42000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS028;OK SURE BOLSA 3Q *500gr;si;2364946;Ok Sure Bolsa 3q x500gr 3Q;true;25500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS029;COLAGENO BOLSA 500gr 3Q;si;2364947;Colageno Bolsa 500gr 3q 3Q;true;25500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS030;OK X400 GR VAL;si;2364948;Ok x400 gr Val 3Q;true;20000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS031;OK S400 GR FRE;si;2364949;Ok S400 gr Fre 3Q;true;20000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS032;COLAGENO MARINO 3Q PLASTICO *1000gr;si;2364950;Colageno Marino 3q Plastico x1000gr 3Q;true;44500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS033;PROSURE 3Q PLASTICO *1000gr;si;2364951;Prosure 3q Plastico x1000gr 3Q;true;42000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS034;FOSFORO JRB *1000ml 3Q;si;2364595;Fósforo Omega 3 3Q Líq 1000 ml;true;23000;300;sin_verificar;T01_fotos_50.xlsx
+3QS035;COLAGENO MARINO JRB *1000ml 3Q;si;2364596;Colágeno Marino Líquido 3Q 1000ml;true;23000;300;sin_verificar;T01_fotos_50.xlsx
+3QS036;CITRATO POTASIO JRB *1000ml 3Q;si;2364952;Citrato de Potasio 3Q Líq 1000 ml;true;23000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS037;CITRATO MAGNESIO JRB *1000ml 3Q;si;2364953;Citrato Magnesio Jrb x1000ml 3q 3Q;true;23000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS038;GRIP JENGIBRE MARAÑON JRB *240ml 3Q;si;2364597;3Q Grip Jengibre Marañón 240 ml;true;12500;300;sin_verificar;T01_fotos_50.xlsx
+3QS039;RESVERATROL JRB *1000ml 3Q;si;2364024;Resveratrol Vit C Regenew 3Q 1000 ml;true;23000;300;sin_verificar;
+3QS040;COLAGENO LIQUIDO JRBE *1000ml 3Q;si;2364954;Colageno Liquido Jrbe x1000ml 3q 3Q;true;23000;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS041;PSYLLIUM JRB *1000ml 3Q;si;2364598;Psyllium Papaya Linaza 3Q 1000 ml;true;23000;300;sin_verificar;T01_fotos_50.xlsx
+3QS042;SPIRULINA JRB *1000ml 3Q;si;2364025;Spirulina Té Verde Regenew 3Q 1000 ml;true;23000;300;sin_verificar;
+3QS043;GOMITAS RESVERATROL 3Q *;si;2364955;Gomitas Resveratrol 3q x 3Q;true;25500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS044;C BRIDEL 3Q HOJALATA *1000gr;si;2364599;C-Bridel Fósforo 3Q 1000 g Vainilla;true;47000;300;sin_verificar;T01_fotos_50.xlsx
+3QS045;CLO3Q JRB *1000m;si;2364956;Clo3q Jrb X1000m 3Q;true;25500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS046;GOMITAS VINAGRE 3Q *60;si;2364957;Gomitas de Vinagre 3Q x60;true;25500;300;sin_verificar;P01_foto_pendiente_100.xlsx
+3QS047;GOMITAS COLAGENO 3Q *60;si;2364600;Gomitas Colágeno 3Q x60 Uva;true;25500;300;sin_verificar;T01_fotos_50.xlsx
+3QS048;GOMITAS TORONJIL CIDRON 3Q *60;si;2364601;Gomas Toronjil y Cidrón 3Q 150 g;true;25500;300;sin_verificar;T01_fotos_50.xlsx
+3QS049;ALOE VERA + CLOROFILA JRBE *1000ml 3Q;si;2364026;Aloe Vera Clorofila Regenew 3Q 1000 ml;true;23000;300;sin_verificar;
+FRE001;ACEITE BIOPRONNABIS Y ARNICA 240ml;si;2363929;Aceite Cannabis Árnica Freshly 240ml;true;22000;300;con;
+FRE002;ACEITE ALMENDRAS Fco x 240ml;si;2363930;Aceite Almendras Vit E Freshly 240ml;true;22500;300;con;
+FRE003;ACEITE BIOPRONNABIS CORP Fcox240ml;si;2365052;Aceite Biopronnabis Corp Fcox240ml;true;22500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE004;ACEITE COCO CORPORAL FCO X 240 ML;si;2364648;Aceite Coco Masajes N. Freshly 240 ml;true;22500;300;sin_verificar;T02_fotos_50.xlsx
+FRE005;ACEITE COCO VIRGEN FRESLY *180gr;si;2365053;Aceite Coco Virgen x180gr Freshly;true;35000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE006;ACEITE COCO VIRGEN FRRESLY *300gr;no;;;;;;sin_verificar;
+FRE007;ACEITE GERMEN DE TRIGO Fco x 240ml;si;2364649;Aceite Germen Trigo N. Freshly 240 ml;true;22500;300;sin_verificar;T02_fotos_50.xlsx
+FRE008;ACEITE HIGADO BACALAO X60SOF;si;2364650;Aceite Hígado Bacalao Freshly x60;true;34500;300;con;T02_fotos_50.xlsx
+FRE009;ACEITE LAVANDA FCO x 240 ML;si;2365054;Aceite Lavanda Fco x 240 ml Freshly;true;22500;300;con;P02_foto_pendiente_100.xlsx
+FRE010;ACEITE LINAZA FCO x 240 ML;si;2365055;Aceite Linaza Fco x 240 ml Freshly;true;22500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE011;ACEITE MANO DE RES Fco x 240ml;si;2364651;Aceite Mano de Res N. Freshly 240 ml;true;22500;300;sin_verificar;T02_fotos_50.xlsx
+FRE012;ACEITE NARANJA Y CALENDULA Fco x 240ml;si;2364652;Aceite Naranja Caléndula NF 240 ml;true;22500;300;con;T02_fotos_50.xlsx
+FRE013;ACTIVOX JENGIBRE-DURAZNO x 6 SOB;si;2364653;Activox Jengibre Durazno x6 Sobres;true;16500;300;sin_verificar;T02_fotos_50.xlsx
+FRE014;ACTIVOX JENGIBRE-LIMON x 6 SOB;si;2363931;Activox Jengibre Limón x6 Sobres;true;16000;300;sin_verificar;
+FRE015;ACTIVOX JENGIBRE-UVA-MORA x 6 SOB;si;2364654;Activox Jengibre Uva-Mora x6 Sobres;true;16000;300;sin_verificar;T02_fotos_50.xlsx
+FRE016;ACTIVOX MASTIC CAJA X 12 SOB;si;2365056;Activox Mastic Caja x 12 Sob Freshly;true;25500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE017;ANTIHEMORROIDA FCO X 50 CAPS;si;2364655;Anhmorroida N. Freshly 500mg x50 Cáps;true;33000;300;con;T02_fotos_50.xlsx
+FRE018;APETIFORT BLISTER X 30 CAPS;si;2365057;Apetifort Blister x 30 Caps Freshly;true;28000;300;con;P02_foto_pendiente_100.xlsx
+FRE019;APETIFORT JALEA X 300 gr;si;2364656;Apetifort Jalea Natural Freshly 300g;true;31500;300;con;T02_fotos_50.xlsx
+FRE020;APETIFORT JARABE FCO x 240ml;si;2363932;Apetifort Jarabe Natural Freshly 240ml;true;33000;300;con;
+FRE021;ARTRISAN ANTIARTRITICO-BLIST X20;si;2365058;Artrisan Antiartritico Blist x20;true;18000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE022;ARTRISAN PLUS BLISTER x 20 CAPSULAS;si;2364657;Artrisan Plus N. Freshly x20 Cápsulas;true;16000;300;con;T02_fotos_50.xlsx
+FRE023;B H S N BIOTINA COMPLEX X50SOF USA;si;2364658;BHSN Complex Biotina NF x50 Cáps;true;34000;300;sin_verificar;T02_fotos_50.xlsx
+FRE024;BHSN CREMA 100g;no;;;;;;sin_verificar;
+FRE025;BON SLEEP TISANAS X20;si;2365059;Bon Sleep Tisanas x20 Freshly;true;20500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE026;BUCOCARE CAL-ECH-SALV-MENT 250ml;si;2365060;Bucocare Cal-Ech-Salv-Ment 250ml;true;29000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE027;BUCOCARE MENTHOLYPTUS X 250 ML;si;2365061;Bucocare Mentholyptus x 250 ml Freshly;true;29000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE028;CALCI SOYA LIGHT 400 GR;si;2365062;Calci Soya Light Vainilla NF 400 g;true;29500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE029;CICATRIFORT CREMA X 80 gr;si;2365063;Cicatrifort Crema x 80 gr Freshly;true;38500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE030;CICATRIFORT SOLUCION TOPICO X80GR;si;2365064;Cicatrifort Solucion Topico x80gr;true;13000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE031;CIRUELFORT JALEA X 180GR;si;2364659;Ciruelfort Jalea Natural Freshly 180g;true;23000;300;sin_verificar;T02_fotos_50.xlsx
+FRE032;CLORURO DE MAGNESIO *50 CAP FRESLY;si;2363704;Cloruro de Magnesio Freshly x 50 Cap;false;26000;300;con;
+FRE033;COLAGENO CAJA X 12 Sobres;si;2365065;Colageno Caja x 12 Sobres Freshly;true;26500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE034;COLAGENO FRESLY X 60 CAP;si;2365066;Colageno x 60 Cap Freshly;true;32500;300;con;P02_foto_pendiente_100.xlsx
+FRE035;COLAGENO FRESLY POLVO X500 GR;si;2365067;Colageno Polvo x500 gr Freshly;true;44500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE036;COLAGENO+BIOT+ZINC FRES LIQ X500ml;si;2365068;Colageno+Biot+Zinc Liq x500ml Freshly;true;24000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE037;COLICORT blister x12Cap 500mg;si;2365069;Colicort Blister X12cap 500mg Freshly;true;14000;300;con;P02_foto_pendiente_100.xlsx
+FRE038;CONTORNO OJOS DIA x30 g;si;2364660;Contorno Ojos Día N. Freshly 30 g;true;31500;300;con;T02_fotos_50.xlsx
+FRE039;CONTORNO OJOS NOCHE x30g;si;2365070;Contorno Ojos Noche x30g Freshly;true;31500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE040;CORTILIP BLISTER X60SOF;si;2365071;Cortilip Blister X60sof Freshly;true;28000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE041;CRE-C Gomitas x 60;si;2364661;CRE-C Gomitas Natural Freshly x60;true;28000;300;sin_verificar;T02_fotos_50.xlsx
+FRE042;CRE-C COLITA X60GR;si;2365072;Cre-c Colita x60gr Freshly;true;18000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE043;CRE-C GOMAS CAJA x 12 SOBRES;si;2364662;Cre-C Gomitas N. Freshly x12 Sobres;true;17000;300;sin_verificar;T02_fotos_50.xlsx
+FRE044;CRE-C GOMAS X 25 SOBRES + BOMB;si;2365073;Cre-c Gomas x 25 Sobres + Bomb Freshly;true;34000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE045;CRE-C POLVO x 400 GR;si;2364663;Cre-C Malteada Vainilla Freshly 400g;true;35000;300;sin_verificar;T02_fotos_50.xlsx
+FRE046;CRE-C JALEA x 300 G;si;2365074;Cre-c Jalea x 300 g Freshly;true;26500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE047;CRE-C JARABE x 240 ML;si;2364664;Cre-C Jarabe Multivit. Freshly 240ml;true;31500;300;sin_verificar;T02_fotos_50.xlsx
+FRE048;CREMA ANTIHEMORROIDAL x 80g;si;2365075;Crema Antihemorroidal x 80g Freshly;true;36000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE049;CREMA ARNICA X 60g FRES;si;2364665;Crema de Árnica Natural Freshly 60g;true;24000;300;sin_verificar;T02_fotos_50.xlsx
+FRE050;CREMA AZUCENA x 60g FRES;si;2363956;Crema Azucena Q10 Natural Freshly 60g;true;24000;300;sin_verificar;
+FRE051;CREMA CALENDULA X 60g FRES;si;2363920;Crema Caléndula Natural Freshly 60g;false;21000;300;con;
+FRE052;CREMA CASTANO INDIAS x60g FRES;si;2363964;Crema Castaño de Indias Freshly 60g;false;24000;300;con;
+FRE053;CREMA COLAGENO ELASTINA x60g FRES;si;2363933;Crema Colágeno Elastina Freshly 60g;true;24000;300;sin_verificar;
+FRE054;CREMA CONCHA NACAR x60g FRES;si;2363921;Crema Concha de Nácar Freshly 60g;false;24000;300;con;
+FRE055;CREMA ORTIGA X60g FRES;si;2364666;Crema de Ortiga Natural Freshly 60g;true;21000;300;con;T02_fotos_50.xlsx
+FRE056;CREMA SANGRE DRAGO X60g FRES;si;2364667;Crema Sangre de Drago NF 60 g;true;24000;300;con;T02_fotos_50.xlsx
+FRE057;DIGESTAR CAJA x 12 SOBRES;si;2365076;Digestar Caja x 12 Sobres Freshly;true;18000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE058;DIGESTAR JALEA Fco x 190g;si;2365077;Digestar Jalea Fco x 190g Freshly;true;38500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE059;DIGESTAR JALEA Fco X 300gr.;si;2364668;Digestar Jalea N. Freshly 300 g;true;61500;300;sin_verificar;T02_fotos_50.xlsx
+FRE060;DIGESTAR MAX FORTE BLISTER *20CAP;si;2364669;Digestar Max Forte NF x20 Cápsulas;true;17000;300;sin_verificar;T02_fotos_50.xlsx
+FRE061;DIGESTAR MAX FORTE Fco x 50 Caps.;si;2364670;Digestar Max Forte Freshly 50 Cáps;true;37500;300;con;T02_fotos_50.xlsx
+FRE062;DIGESTAR MAX FORTE JRB X 240ML;si;2364671;Digestar Max Forte Jarabe NF 240 ml;true;22500;300;con;T02_fotos_50.xlsx
+FRE063;DIGESTAR FIBRA TARRO X 300 GR;si;2364672;Digestar Fibra Psyllium Freshly 300g;true;50500;300;con;T02_fotos_50.xlsx
+FRE064;DIUREMAX DIURETICO X30 CAP;si;2364673;Diuremax N. Freshly 500mg x30 Cáps;true;18000;300;con;T02_fotos_50.xlsx
+FRE065;DIUREMAX DIURETICO FCO X 50 CAP;si;2363957;Diuremax Freshly 500mg 50 Cápsulas;true;24000;300;con;
+FRE066;DIUREMAX FCO X50CAP;si;2364675;Diuremax Nat. Freshly x 50 cápsulas;true;22000;300;con;T02_fotos_50.xlsx
+FRE067;ESENCIA FLORAL ADICCIONES FCOX25 ML;si;2365078;Esencia Floral Adicciones 25ml Freshly;true;16500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE068;ESENCIA FLORAL ANSIEPAZ Fco x 25ml;si;2363934;Esencia Ansiepaz Freshly 25ml;true;16500;300;sin_verificar;
+FRE069;ESENCIA FLORAL APETIT CONTROL Fcox25ml;si;2365079;Esencia Floral Apetit Control 25ml;true;16500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE070;ESENCIA FLORAL BON FELIZ Fco x 25ml;si;2364676;Esencia Bon Feliz Freshly 25ml;true;16500;300;sin_verificar;T02_fotos_50.xlsx
+FRE071;ESENCIA FLORAL BON MEMORIX Fco x 25 ml;si;2364677;Esencia Bon Memorix NF 25 ml;true;16500;300;sin_verificar;T02_fotos_50.xlsx
+FRE072;ESENCIA FLORAL BON NERVIN Fco x 25ml;si;2364679;Esencia Bon Nervin Freshly 25ml;true;16500;300;sin_verificar;T02_fotos_50.xlsx
+FRE073;ESENCIA FLORAL BON RELAX Fco x 25ml;si;2363935;Esencia Bon Relax Freshly 25ml;true;16500;300;sin_verificar;
+FRE074;ESENCIA FLORAL BON RESCATE Fco x 25ml;si;2363936;Esencia Bon Rescate Freshly 25ml;true;16500;300;sin_verificar;
+FRE075;ESENCIA FLORAL BON SLEEP Fco x 25ml;si;2363937;Esencia Bon Sleep Freshly 25ml;true;16500;300;sin_verificar;
+FRE076;ESENCIA FLORAL BON SLEEP RELAX x 25 ML;si;2363938;Esencia Bon Sleep Relax Freshly 25ml;true;16500;300;sin_verificar;
+FRE077;ESENCIA FLORAL BUEN GENIO Fco x 25ml;si;2365080;Esencia Floral Buen Genio 25ml Freshly;true;16500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE078;ESENCIA FLORAL ECHINACEA Fco x 25ml;si;2364680;Esencia Floral Echinacea NF 25 ml;true;16500;300;sin_verificar;T02_fotos_50.xlsx
+FRE079;ESENCIA FLORAL ESTRELLA DE BELEN fco 25ml;si;2364681;Esencia Estrella de Belén Freshly 25ml;true;16500;300;sin_verificar;T02_fotos_50.xlsx
+FRE080;ESENCIA FLORAL ESTRESS OUT Fco x 25ml;si;2364682;Esencia floral Estress Freshly x 25 ml;true;16500;300;sin_verificar;T02_fotos_50.xlsx
+FRE081;ESENCIA FLORAL EXAMEN ESTUDIANTE Fco25ml;si;2365081;Esencia Floral Examen Estudiante 25ml;true;16500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE082;ESENCIA FLORAL FRESLYPAUSIA Fco x 25ml;si;2364683;Esencia Floral Freshlypausia 25 ml;true;16500;300;sin_verificar;T02_fotos_50.xlsx
+FRE083;ESENCIA FLORAL GRIP OUT Fco 25ml;si;2365082;Esencia Floral Grip Out 25ml Freshly;true;16500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE084;FINACID REFLUJ X180 ML;si;2364684;Finacid Reflu Jarabe N. Freshly 180 ml;true;20500;300;sin_verificar;T02_fotos_50.xlsx
+FRE085;FINACID REFLUJ X360 ML;si;2364685;Finacid Reflu Freshly 360ml;true;32500;300;sin_verificar;T02_fotos_50.xlsx
+FRE086;FINACID x 180 ml;no;;;;;;con;
+FRE087;FINACID x 360 ml;no;;;;;;con;
+FRE088;FLEXARTRIT 500 MG X 30 CAP;si;2364686;Flex Artrit N. Freshly 500 mg x30 cáps;true;29000;300;con;T02_fotos_50.xlsx
+FRE089;FLEXARTRIT 500 MG X 50 CAP;si;2365083;Flexartrit 500 mg x 50 Cap Freshly;true;44500;300;con;P02_foto_pendiente_100.xlsx
+FRE090;FRESLYPAUSIA COMPLEX BLISTER CAJA X60 CAP;si;2363705;Freshlypausia Complex Freshly x 60 Cap;false;46000;300;con;
+FRE091;FRESLYPAUSIA MAX FORTE TARRO X50 CAP;si;2363922;FreshlyPausia Max Forte 50 Cáps;false;43500;300;con;
+FRE092;FRESLYPAUSIA COMPLEX X 50CAP;no;;;;;;con;
+FRE093;FRESLYPAUSIA GEL INTIMO X 30g;si;2363939;Gel Íntimo FreshlyPausia Freshly 30g;true;29500;300;sin_verificar;
+FRE094;FYBOFORT CON PREBIOTICOS x400gr;si;2364687;Fybofort Forte Prebióticos NF 400 g;true;37500;300;con;T02_fotos_50.xlsx
+FRE095;GAX OFF BLISTER X 30 CAPSULAS;si;2363958;Gax Off Freshly x30 Cápsulas;true;23000;300;sin_verificar;
+FRE096;GAX OFF SUSPENSION X 180ML;si;2364069;Gax Off Suspension x 180ml Freshly;true;14500;300;sin;
+FRE097;GAX OFF SUSPENSION X 360 ML;si;2364070;Gax Off Suspension x 360 ml Freshly;true;24000;300;sin;
+FRE098;GEL ANTI ACNE Tubo x 30g;si;2365084;Gel Anti Acne Tubo x 30g Freshly;true;28500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE099;GLUCOSAMINA 1500mg + CHOND x15 SOB;si;2365085;Glucosamina 1500mg+Chond x15 Sob;true;36000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE100;GOTAS GREGORIANAS Fco x 30 ml;si;2365087;Gotas Gregorianas Fco x 30 ml Freshly;true;15000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE101;HEPATODREN BLISTER X 60 CAPSULAS;si;2363940;Hepatodren Freshly x60 Cápsulas;true;42000;300;con;
+FRE102;HEPATODREN FRASCO X 240 ML;si;2363959;Hepatodren Jarabe Freshly 240 ml;true;28500;300;con;
+FRE103;JABON ALOE VERA Barra 90 gr;si;2363941;Jabón Aloe Vera Freshly 90 g;true;11500;300;sin_verificar;
+FRE104;JABON ANTI ACNE X 90GR;si;2365088;Jabon Anti Acne x 90gr Freshly;true;11500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE105;JABON ARROZ LECHE ALMEND 90gr;si;2363923;Jabón Arroz Leche Almendra Freshly 90g;false;11500;300;con;
+FRE106;JABON AVENA Barra 90 gr;si;2363707;Jabón de Avena Natural Freshly x 90 g;false;11500;300;con;
+FRE107;JABON AZUFRE Barra 90 gr;si;2363708;Jabón de Azufre Natural Freshly x 90 g;false;11500;300;con;
+FRE108;JABON BICARBONATO x90g;si;2363942;Jabón Bicarbonato Freshly 90 g;true;11500;300;sin_verificar;
+FRE109;JABON BIOPRONNABIS x90g;si;2363960;Jabón Biopronnabis Freshly 90 g;true;11500;300;sin_verificar;
+FRE110;JABON CALENDULA Barra 90 gr;si;2363943;Jabón Caléndula Freshly 90 g;true;11500;300;con;
+FRE111;JABON CANELA Barra 90 gr;si;2363944;Jabón Canela Freshly 90 g;true;11500;300;sin_verificar;
+FRE112;JABON CARBON ACTIVADO x90g;si;2363961;Jabón Carbón Activado Freshly 90 g;true;11500;300;sin_verificar;
+FRE113;JABON COCO BARRA 90 GR;si;2365089;Jabon Coco Barra 90 gr Freshly;true;11500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE114;JABON CONCHA DE NACAR x 90 g;si;2363962;Jabón Concha de Nácar Freshly 90 g;true;11500;300;sin_verificar;
+FRE115;JABON FRESHLY ANTIGNE BARRA x 90g;si;2364688;Jabón Antigné Freshly 90 g;true;11500;300;con;T02_fotos_50.xlsx
+FRE116;JABON MIEL 90gr;si;2363945;Jabón Miel de Abeja Freshly 90 g;true;11500;300;sin_verificar;
+FRE117;JABON ORTIGA Barra 90 gr;si;2364689;Jabón Ortiga Freshly 90 g;true;11500;300;sin_verificar;T02_fotos_50.xlsx
+FRE118;JABON PAPAYA BARRA X 90 G;si;2363946;Jabón Papaya Freshly 90 g;true;11500;300;sin_verificar;
+FRE119;JABON PETROLEO Barra 90 gr;si;2364690;Jabón Petróleo N. Freshly 90 g;true;11500;300;con;T02_fotos_50.xlsx
+FRE120;JABON RUDA Barra 90 gr;si;2365090;Jabon Ruda Barra 90 gr Freshly;true;11500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE121;JABON SABILA - Barra x 90g;si;2365091;Jabon Sabila - Barra x 90g Freshly;true;11500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE122;JABON SANGRE DE DRAGO 90 gr;si;2364691;Jabón Sangre de Drago Freshly 90 g;true;11500;300;con;T02_fotos_50.xlsx
+FRE123;JABON TIERRA Barra 90 gr;si;2365092;Jabon Tierra Barra 90 gr Freshly;true;11500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE124;LECITINA DE SOYA (2X1) x 50 SOF;si;2365093;Lecitina de Soya (2x1) x 50 Sof Freshly;true;36000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE125;MIELTERTOS ADULTO X240ML;si;2363709;Mieltertos Jarabe Freshly x 240 ml;false;31500;300;con;
+FRE126;MIELTERTOS DIA *6sob;si;2363947;Mieltertos Día Freshly x6 Sobres;true;14000;300;con;
+FRE127;MIELTERTOS DIA BOMBONERA *25sob;si;2365094;Mieltertos Dia Bombonera X25sob Freshly;true;52000;300;con;P02_foto_pendiente_100.xlsx
+FRE128;MIELTERTOS DIA Caja *24sob;si;2364692;Mieltertos Día Freshly x24 Sobres;true;52000;300;con;T02_fotos_50.xlsx
+FRE129;MIELTERTOS MASTICABLE BOMBONERA *25sob;si;2365095;Mieltertos Masticable Bombonera x25Sob;true;53000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE130;MIELTERTOS MASTICABLE CAJA *12sob;si;2364693;Mieltertos Masticables NF x12 sobres;true;26500;300;sin_verificar;T02_fotos_50.xlsx
+FRE131;MIELTERTOS NIÑOS X 180 ML;si;2363948;Mieltertos Niños Freshly 180 ml;true;28000;300;con;
+FRE132;MIELTERTOS NOCHE BOMBONERA *25sob;si;2364694;Mieltertos Noche NF 25 sobres x15 g;true;52000;300;con;T02_fotos_50.xlsx
+FRE133;MIELTERTOS NOCHE Caja *24sob;si;2364695;Mieltertos Noche Freshly x24 Sobres;true;52000;300;con;T02_fotos_50.xlsx
+FRE134;MIELTERTOS NOCHE Caja *6sob;si;2363787;Mieltertos Noche Freshly x 6 Sobres;true;14000;300;con;
+FRE136;MILIVIT MAMAS FCO X400G;si;2363963;Milivit Mamás Freshly Vainilla 400 g;true;36000;300;sin_verificar;
+FRE137;MILIVIT NIÑOS x400gr;si;2365096;Milivit Niños x400gr Freshly;true;32000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE138;NUTREFORT AMINOASIDOS X50CAP;no;;;;;;sin_verificar;
+FRE139;NUTREFORT COMPLE X50CAP;no;;;;;;sin_verificar;
+FRE140;NUTREFORT PLUS Fcox1000g;si;2365097;Nutrefort Plus Fcox1000g Freshly;true;43500;300;con;P02_foto_pendiente_100.xlsx
+FRE141;OMEGA 3 6 9 N. MEDICINE x 50 SOF;si;2365098;Omega 3 6 9 N.Medy x50 Sof Freshly;true;36000;300;con;P02_foto_pendiente_100.xlsx
+FRE142;OMEGA 3 N. MEDICINE x 50 SOF;si;2365099;Omega 3 N. Medicine x 50 Sof Freshly;true;30000;300;con;P02_foto_pendiente_100.xlsx
+FRE143;OMEGA X 50 OFERTA (2x1);si;2365100;Omega x 50 Oferta (2x1) Freshly;true;58000;300;con;P02_foto_pendiente_100.xlsx
+FRE144;PARATOS BLISTER X 50 CAPS;si;2365101;Paratos Blister x 50 Caps Freshly;true;26500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE145;PARATOS X240 ML ANTITUSIVO;si;2363577;Paratos Jarabe Freshly x 240 ml;false;25500;300;con;
+FRE146;PERISTOP BLISTER x 30 CAP;si;2364717;Peristop Natural Freshly x 30 cápsulas;true;32500;300;sin_verificar;T03_fotos_50_p1.xlsx
+FRE147;PRODEFENSE FRESLY FCO X 400G;si;2364718;Prodefens Polvo Natural Freshly 400 g;true;40000;300;con;T03_fotos_50_p1.xlsx
+FRE148;PROPOLEO FRESLY Fco x 350g;si;2365102;Propóleo Freshly Fco x350g;true;22000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE149;PROPOMIELITO FRESLY x 350g;si;2365103;Propomielito Freshly x350g;true;23000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE150;MIELTERTOS GARGANTA GOTAS MAX FORTE X 120mL;si;2365104;Mieltertos Garganta Got MaxForte 120ml;true;22000;300;con;P02_foto_pendiente_100.xlsx
+FRE151;PSYLLIUM FRESLY TARRO x 200 G;si;2365105;Psyllium Tarro x 200 g Freshly;true;30000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE152;ESTEVIA FRESLY Caja x 50 Sobres;si;2365106;Estevia Caja x 50 Sobres Freshly;true;20000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE153;ESTEVIA FRESLY Fco x 200g;si;2363949;Stevia Polvo Natural Freshly 200 g;true;22000;300;sin_verificar;
+FRE154;UROVITAL BLISTER X 60 CAP;si;2363578;Urovital Cranberry Freshly x 60 Cap;false;46000;300;con;
+FRE155;UROVITAL FCO X 60 CAP;no;;;;;;con;
+FRE156;UROVITAL LIQ X500ML;si;2365107;Urovital Liq x500ml Freshly;true;24000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE157;VENASFULL CAJA BLISTER X 30 CAP;si;2365108;Venasfull Caja Blister x30 Cap;true;40000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE158;VENASFULL CREMA X420g;si;2365109;Venasfull Crema x420g Freshly;true;35000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE159;VENASFULL TONICO PIERNAS X60GR;si;2365110;Venasfull Tonico Piernas x60gr Freshly;true;11000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE160;VINAGRE MANZANA Y CIDRA x 750 ML;si;2364719;Vinagre de Manzana Freshly x 750 ml;true;20500;300;sin_verificar;T03_fotos_50_p1.xlsx
+FRE161;VINAGRE MANZANA x 750ml;si;2364032;Vinagre de Manzana Freshly 750 ml;true;20500;300;sin_verificar;
+FRE162;VINAGRE PLUS * 750ml;si;2365111;Vinagre Plus Natural Freshly 750 ml;true;20000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE163;VITAMINA A PAGUE 50 lleve 100 Cap;si;2365112;Vitamina A Pague50 Lleve100 Cap;true;29000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE164;VITAMIN E1000 UI N. MEDICINE x 50 SOF;si;2365113;Vitamina E 1000 UI N.Medicine x50 Sof;true;32500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE165;ZINC CAL MAG x 400gr;si;2364720;Zin-Cal-Mag Powerful N. Freshly 400 g;true;37500;300;con;T03_fotos_50_p1.xlsx
+FRE166;ZIN CAL MAG max forte BLISTER FRESLY *30sof;si;2365114;Zin Cal Mag Max Forte Blister x30Sof;true;32500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE167;ZI FORTE Blister x 30 Sof;no;;;;;;sin_verificar;
+FRE168;SOBRE MIELTERTOS MASTIC X4 PAST;si;2364721;Mieltertos Pastillas NF sobre x 4;true;5000;300;sin_verificar;T03_fotos_50_p1.xlsx
+FRE169;SOBRE MIELTERTOS NOCHE;si;2365115;Sobre Mieltertos Noche Freshly;true;5000;300;con;P02_foto_pendiente_100.xlsx
+FRE170;SOBRE MIELTERTOS DIA;si;2365116;Sobre Mieltertos Dia Freshly;true;5000;300;con;P02_foto_pendiente_100.xlsx
+FRE172;SOBRE ACTIVOX MAST X4;si;2364722;Activox Pastillas NF sobre x 4;true;4900;300;sin_verificar;T03_fotos_50_p1.xlsx
+FRE173;ARTRISAN CREMA MSM+GLCOS X80GR;si;2365117;Artrisan Crema Msm+glcos x80gr Freshly;true;28000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE173B;PAZYDOL 500MG X30 CAP;no;;;;;;sin_verificar;
+FRE174;UROVITAL JABON INTIMO X 280ML;si;2365118;Jabón Íntimo Urovital NF 280 ml;true;19500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE174B;VINAGRE MANZANA Y CIDRA * 375ML;no;;;;;;sin_verificar;
+FRE175;ESENCIA FLORAL ST JOHNS WORT;si;2364033;Esencia St John's Wort Freshly 25 ml;true;16500;300;sin_verificar;
+FRE176;VINAGRE PLUS X 375ML;si;2365119;Vinagre Plus x 375ml Freshly;true;15000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE177;ACEITE PALO SANTO X 240ML;si;2365120;Aceite Palo Santo x 240ml Freshly;true;22500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE178;VINAGRE MANZANA X 375ML;si;2365121;Vinagre Manzana x 375ml Freshly;true;15000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE179;COLAGEN;no;;;;;;sin_verificar;
+FRE180;ESENCIA FLORAL PRODEFENS X 25ML;si;2365122;Esencia Floral Prodefens x 25ml Freshly;true;16500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE181;PERISTOP BLISTER X 10CAP;si;2365123;Peristop Blister x 10cap Freshly;true;16500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE182;BHSN FORTE X 100 CAP FRESLY;si;2365124;BHSN Forte N.Freshly x100 Cap;true;30000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE184;VITA VIDA X 400GR FRES;si;2365125;Vita Vida x 400gr Fres Freshly;true;60000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE185;ESTEVIA GOTAS FRESLY X 60ML;si;2365126;Estevia Gotas x 60ml Freshly;true;28500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE186;CLORURO DE MAGNESIO BLISTER X 30 FRESLY;si;2365127;Cloruro de Magnesio Blister x30;true;17500;300;con;P02_foto_pendiente_100.xlsx
+FRE187;ESENCIA FLORAL ALERGIAS FCO X25ML;si;2364723;Esencia Floral Alergias NF 25 ml;true;16500;300;sin_verificar;T03_fotos_50_p1.xlsx
+FRE188;FYBOFORT PYRUS JARABE X 360ML;si;2365128;Fybofort Pyrus Jarabe x 360ml Freshly;true;26500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE189;JABON MANZANILLA Barra x 90gr;si;2365129;Jabon Manzanilla Barra x 90gr Freshly;true;11500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE190;JABON SANDALO Barra x 90gr;si;2364724;Jabón Sándalo Natural Freshly 90 g;true;11500;300;sin_verificar;T03_fotos_50_p1.xlsx
+FRE191;TOTUMO JARABE FERSLY X 240ML;si;2364725;Jarabe Totumo Natural Freshly 240 ml;true;25500;300;con;T03_fotos_50_p1.xlsx
+FRE192;JABON COCO Barra X90 GR;si;2365130;Jabon Coco Barra x90 gr Freshly;true;11500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE193;CIRUELFORT JALEA X 300GR;si;2365131;Ciruelfort Jalea x 300gr Freshly;true;34000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE194;TE ROJO ARANDANO X 300GR FRESLY;si;2365132;Te Rojo Arandano x 300gr Freshly;true;29000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE195;TE VERDE FRESLY LIMON X 300GR;si;2365133;Te Verde Limon x 300gr Freshly;true;29000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE196;HIERRO FORTE X 50CAP FRESLY;si;2364726;Hierro Forte Freshly x 50 Cap;true;25500;300;con;T03_fotos_50_p1.xlsx
+FRE197;MIELTERTOS ZERO MASTIC CAJA X 12SOB;si;2364727;Mieltertos Zero NF x 12 sobres;true;29000;300;sin_verificar;T03_fotos_50_p1.xlsx
+FRE198;SWEAT CLINICAL ANTITRANSPIRANTE 50ML;si;2364728;Sweat Clinical Roll-On N.F. 50 ml;true;25500;300;sin_verificar;T03_fotos_50_p1.xlsx
+FRE199;ALCACHOFA FRESLY *75CAP;si;2363710;Alcachofa 500 mg Freshly x 75 Cap;false;26500;300;con;
+FRE200;ORTIGA FRESLY *100CAP;si;2365135;Ortiga x100 Cap Freshly;true;26500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE201;DE *50ML;si;2365136;de x50ml Freshly;true;22500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE202;PILOPRONT FOR WOMEN *60 ML;si;2365137;Pilopront For Women x60 ml Freshly;true;26000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE203;AGUA MICELAR FRESLY *80ML;si;2363924;Agua Micelar Natural Freshly 80 ml;false;13000;300;con;
+FRE204;BIOTINA BLISTER FRESLY *30SOF;si;2365138;Biotina Blister X30sof Freshly;true;17000;300;con;P02_foto_pendiente_100.xlsx
+FRE205;CITRATO MAGNESIO POLVO FRESLY *400GR;si;2364729;Citrato Magnesio N. Freshly 400 g;true;54000;300;con;T03_fotos_50_p1.xlsx
+FRE206;COLAGENO MARINO FRESLY *500GR;si;2365140;Colageno Marino x500gr Freshly;true;62500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE207;ESBELT ALFA CREMA REDUCTORA *250gr;si;2365141;Esbelt Alfa Crema Reductora x250gr;true;36000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE208;SANGRE DRAGO LATEX FRESLY GOTAS *60ml;si;2364730;Sangre de Drago Gotas NF 60 ml;true;38500;300;con;T03_fotos_50_p1.xlsx
+FRE209;BON SLEEP BLISTER *30cap FRESLY;si;2364731;Bon Sleep Natural Freshly x 30 cápsulas;true;25500;300;sin_verificar;T03_fotos_50_p1.xlsx
+FRE210;CITRATO POTASIO FRESLY *500gr;si;2364732;Citrato Potasio N. Freshly 500 g;true;54000;300;con;T03_fotos_50_p1.xlsx
+FRE211;CIRUELFORT MAX FORTE *20 cap;si;2365142;Ciruelfort Max Forte x20 Cap Freshly;true;18000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE212;ESENCIA FLORAL BON-STAR *25ml;si;2365143;Esencia Floral Bon-Star 25ml Freshly;true;16500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE213;CLOROFILA FRESLY BEBEDA FUNCIONAL *500ml;si;2365144;Clorofila Bebeda Funcional x500ml;true;24000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE214;SERUM FACIAL BIOPRONABIS ANTI AGE *50gr;si;2365145;Serum Facial Biopronabis AntiAge x50gr;true;50500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE215;MILIVIT GOMITAS COLAGENO-BIOTINA FRESLY *50;si;2365146;Milivit Gomitas Colageno-Biotina x50;true;35000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE216;MILIVIT GOMITAS VINAGRE MANZANA FRESLY *50;si;2363950;Milivit Vinagre Manzana x50 gomas;true;32500;300;sin_verificar;
+FRE217;CORTILIP FRASCO *60cap;si;2365147;Cortilip Frasco X60cap Freshly;true;28000;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE218;JABON LECHE CABRA *90gr;si;2363951;Jabón Leche Cabra Almendras Freshly 90g;true;11500;300;con;
+FRE219;MILIVIT GOMITAS CALCIO+D3 *50;si;2364733;Milivit Calcio + Vit D3 x50 gomas;true;32500;300;sin_verificar;T03_fotos_50_p1.xlsx
+FRE220;MILIVIT GOMITAS MULTIVITAMINICO *50;si;2364734;Milivit Multivitamínico x50 gomas;true;32500;300;sin_verificar;T03_fotos_50_p1.xlsx
+FRE221;POCIMAX REINO FUNGI FRESLY *200gr POLVO;si;2364735;Pocimax Reino Fungi NF 200 g;true;43500;300;sin_verificar;T03_fotos_50_p1.xlsx
+FRE222;POCIMAX VERDE DETOX FRESLY *200gr;si;2363952;Pocimax Verde Freshly polvo 200g;true;48000;300;sin_verificar;
+FRE223;POCIMAX ROJA MIX 9 *200gr;si;2364736;Pocimax Roja Natural Freshly 200 g;true;43500;300;sin_verificar;T03_fotos_50_p1.xlsx
+FRE224;VALERIANA FRESLY GOTAS *50ml;si;2364737;Valeriana Gotas Natural Freshly 50 ml;true;19500;300;sin_verificar;T03_fotos_50_p1.xlsx
+FRE225;MILIVIT GOMITAS VITAMINA C + ZINC FRESLY *50;si;2365148;Milivit Gomitas Vit C+Zinc x50 Freshly;true;32500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE226;PAPICHULO VIGORIZANTE CAJA *10sobres;si;2365149;Papichulo Vigorizante Caja x10sobres;true;50500;300;sin_verificar;P02_foto_pendiente_100.xlsx
+FRE227;SOBRE PAPICHULO VIGOTIZANTE *UNIDAD;si;2365151;Sobre Papichulo Vigotizante Unidad;true;7500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FRE228;ACEITE RECINO CASTOR OIL FRESLY *50ml;si;2364738;Aceite de Ricino Freshly 50ml;true;17500;300;con;T03_fotos_50_p1.xlsx
+FRE229;ACEITE HIGADO BACALAO *200sof;si;2364739;Aceite Hígado Bacalao NF x200 softgels;true;88000;300;sin_verificar;T03_fotos_50_p1.xlsx
+FRE230;ESENCIA FLORAL SANGRE DRAGO *25ML FRESLY;si;2364740;Esencia Floral Sangre Drago NF 25ml;true;16500;300;sin_verificar;T03_fotos_50_p1.xlsx
+FRE231;BIOPRONABIS TRIPLE ACCION CREMA POTE *50gr;si;2365152;Biopronabis Triple Accion Crema x50gr;true;23000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FRE232;PROSTAFORT FORTE *50cap 160mg FRESLY;si;2364071;Prostafort Forte X50cap 160mg Freshly;true;58000;300;sin;
+FRE233;CITRATO MAGNESIO FRESLY *60sof;si;2365153;Citrato Magnesio X60sof Freshly;true;70000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FRE234;PENTAMAGNESIO POLVO FRESLY *400gr;si;2365154;Pentamagnesio Polvo x400gr Freshly;true;67500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FRE235;VINAGRE MANZANA SOFGEL FRESLY *60;si;2365155;Vinagre Manzana Sofgel x60 Freshly;true;60000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FRE236;ZINC + HIERRO FRESLY *60sof;si;2365156;Zinc + Hierro X60sof Freshly;true;60000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FRE237;CIRUELFORT MAX FORTE FRASCO *50cap;si;2365157;Ciruelfort Max Forte Frasco x50Cap;true;30000;300;con;P03_foto_pendiente_100.xlsx
+FRE238;FUNGI REISHI GANODERMA *120gr FRESLY;si;2365158;Fungi Reishi Ganoderma x120gr Freshly;true;48000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FRE239;FUNGI SHITAKE *120gr FRESLY;si;2364741;Shiitake Natural Freshly polvo 120g;true;48000;300;sin_verificar;T03_fotos_50_p1.xlsx
+FRE240;FUNGI MELENA DE LEON FRESLY *120gr;si;2364743;Melena de León Freshly polvo 120g;true;43500;300;sin_verificar;T03_fotos_50_p1.xlsx
+FRE241;PROPOLEO MAX FORTE ANTIBACTERIAL GOTAS *50ML;si;2364744;Propóleo+Vit C Max Forte NF 50ml;true;16000;300;con;T03_fotos_50_p1.xlsx
+FRE242;ESENCIA FLORAL VALERIANA Fco *25ml;si;2364745;Esencia Floral Valeriana NF 25 ml;true;16500;300;sin_verificar;T03_fotos_50_p1.xlsx
+FRE243;CURCUMA FRESLY POLVO *50gr;si;2364746;Cúrcuma en Polvo Natural Freshly 50g;true;20500;300;sin_verificar;T03_fotos_50_p1.xlsx
+FRE244;DIENTE LEON *100cap FRESLY;si;2365159;Diente de León N. Freshly 400mg x100;true;29000;300;con;P03_foto_pendiente_100.xlsx
+FRE245;ELECTROFORT HIDRATANTE *12 sobres FRESLY;si;2365160;Electrofort Hidratante x12 sobres;true;44500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FRE246;CARDO MARIANO FRESLY CAJA *30CAP;si;2365161;Cardo Mariano Caja X30cap Freshly;true;32500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FRE247;TE MATCHA FRESLY *200gr;si;2364747;Té Matcha Freshly Lulo 200g;true;48000;300;con;T03_fotos_50_p1.xlsx
+FRE248;PURANTE NATURAL Caja * 8cap FRESLY;si;2363953;Purante Natural Freshly x8 cápsulas;true;22500;300;con;
+FRE249;CARTILAGO TIBURON FRESLY *100cap;si;2365162;Cartilago Tiburon X100cap Freshly;true;47000;300;con;P03_foto_pendiente_100.xlsx
+FRE250;PILOPRONT WOMEN FRESLY *60cap;si;2364748;Pilopront For Woman Freshly x60 Cáps;true;26500;300;sin_verificar;T03_fotos_50_p1.xlsx
+FRE251;PILOPRONT HERBAL TONICO FRESLY *150ml;si;2365163;Pilopront Herbal Tonico x150ml Freshly;true;24000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FRE252;POCIMAX MORADA FRESLY *200gr;si;2365164;Pocimax Morada x200gr Freshly;true;43500;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FRE253;COLAGEN PLUSVIT MEDICINE *60cap;si;2365166;Colagen Plusvit Medicine X60cap Freshly;true;65000;300;sin_verificar;P03_foto_pendiente_100.xlsx
+FRE254;MULTIVITAMINICO MEDICINE *50sof;si;2365167;Multivitaminico Medicine X50sof Freshly;true;41000;300;con;P03_foto_pendiente_100.xlsx
+FRE255;ZIN CAL MAG max forte FRASCO *50 FRESLY;si;2365168;Zin Cal Mag Max Forte Frasco x50;true;44500;300;sin_verificar;P03_foto_pendiente_100.xlsx

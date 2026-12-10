@@ -1,0 +1,503 @@
+[
+ {
+  "codigo": "LIS045",
+  "bodega": "TINTES LISSIA 6-0",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-oscuro-natural-6-0/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-onix-1-0/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-oscuro-natural-esencia-6-0/"
+  ]
+ },
+ {
+  "codigo": "LIS046",
+  "bodega": "TINTES LISSIA 6-1",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-negro-violeta-1-6/",
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-extra-claro-gris-9-1-2/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-violeta-purpura-6-68/"
+  ]
+ },
+ {
+  "codigo": "LIS047",
+  "bodega": "TINTES LISSIA 6-2",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-claro-mate-8-2/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-oscuro-mate-6-2/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-violeta-purpura-6-68/"
+  ]
+ },
+ {
+  "codigo": "LIS048",
+  "bodega": "TINTES LISSIA 6-3",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-castano-oscuro-violeta-rojizo-gris-3-64/",
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-oscuro-dorado-brillante-6-3/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-violeta-purpura-6-68/"
+  ]
+ },
+ {
+  "codigo": "LIS049",
+  "bodega": "TINTES LISSIA 6-4",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-rojo-pasion-6-4/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-oscuro-natural-esencia-6-0/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-violeta-purpura-6-68/"
+  ]
+ },
+ {
+  "codigo": "LIS050",
+  "bodega": "TINTES LISSIA 6-45",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-oscuro-rojizo-caoba-6-45/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-oscuro-mate-6-2/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-violeta-purpura-6-68/"
+  ]
+ },
+ {
+  "codigo": "LIS051",
+  "bodega": "TINTES LISSIA 6-5",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-5-minutos-chocolate/",
+   "https://lissia.com.co/producto/tinte-5-minutos-negro/",
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-oscuro-caoba-6-5/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-violeta-purpura-6-68/"
+  ]
+ },
+ {
+  "codigo": "LIS052",
+  "bodega": "TINTES LISSIA 6-7",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-medio-rojizo-dorado-7-43/",
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-oscuro-marron-cacao-6-7/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-medio-natural-7-0/"
+  ]
+ },
+ {
+  "codigo": "LIS053",
+  "bodega": "TINTES LISSIA 6-74",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-negro-violeta-1-6/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-oscuro-mate-6-2/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-oscuro-natural-esencia-6-0/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-violeta-purpura-6-68/"
+  ]
+ },
+ {
+  "codigo": "LIS054",
+  "bodega": "TINTES LISSIA 7-0",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-mediano-natural-7-0/",
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-medio-rojizo-dorado-7-43/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-onix-1-0/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-medio-natural-7-0/"
+  ]
+ },
+ {
+  "codigo": "LIS055",
+  "bodega": "TINTES LISSIA 7-1",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-extra-claro-gris-9-1-2/",
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-medio-ceniza-gris-7-1/",
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-medio-rojizo-dorado-7-43/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-medio-natural-7-0/"
+  ]
+ },
+ {
+  "codigo": "LIS056",
+  "bodega": "TINTES LISSIA 7-2",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-mediano-mate-verdemar-7-2/",
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-medio-rojizo-dorado-7-43/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-medio-natural-7-0/"
+  ]
+ },
+ {
+  "codigo": "LIS057",
+  "bodega": "TINTES LISSIA 7-3",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-castano-oscuro-violeta-rojizo-gris-3-64/",
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-avellana-brillante-7-3/",
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-medio-rojizo-dorado-7-43/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-medio-dorado-7-3/"
+  ]
+ },
+ {
+  "codigo": "LIS058",
+  "bodega": "TINTES LISSIA 7-7",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-medio-rojizo-dorado-7-43/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rojo-fuego-7-44/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-medio-natural-7-0/"
+  ]
+ },
+ {
+  "codigo": "LIS059",
+  "bodega": "TINTES LISSIA 7-77",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-medio-marron-intenso-7-77/",
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-medio-rojizo-dorado-7-43/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-medio-natural-7-0/"
+  ]
+ },
+ {
+  "codigo": "LIS060",
+  "bodega": "TINTES LISSIA 8-0",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-claro-natural-8-0/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-onix-1-0/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-claro-natural-esencia-8-0/"
+  ]
+ },
+ {
+  "codigo": "LIS061",
+  "bodega": "TINTES LISSIA 8-1",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-claro-gris-8-1/",
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-extra-claro-gris-9-1-2/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-claro-cenizo-8-1/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-claro-dorado-8-3/"
+  ]
+ },
+ {
+  "codigo": "LIS062",
+  "bodega": "TINTES LISSIA 8-11",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-ceniza-gris-muy-profundo-8-11/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-cenizo-7-11/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-claro-dorado-8-3/"
+  ]
+ },
+ {
+  "codigo": "LIS063",
+  "bodega": "TINTES LISSIA 8-2",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-claro-mate-verdemar-8-2/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-claro-dorado-8-3/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-claro-mate-8-2/"
+  ]
+ },
+ {
+  "codigo": "LIS064",
+  "bodega": "TINTES LISSIA 8-3",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-castano-oscuro-violeta-rojizo-gris-3-64/",
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-claro-dorado-brillante-8-3/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-claro-dorado-8-3/"
+  ]
+ },
+ {
+  "codigo": "LIS065",
+  "bodega": "TINTES LISSIA 8-4",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-claro-rojo-rubi-8-4/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-claro-dorado-8-3/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-claro-mate-8-2/"
+  ]
+ },
+ {
+  "codigo": "LIS066",
+  "bodega": "TINTES LISSIA 8-43",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-rojo-cobrizo-8-43/",
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-medio-rojizo-dorado-7-43/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-claro-dorado-8-3/"
+  ]
+ },
+ {
+  "codigo": "LIS067",
+  "bodega": "TINTES LISSIA 8-46",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-rojo-cereza-8-46/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-claro-dorado-8-3/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-claro-mate-8-2/"
+  ]
+ },
+ {
+  "codigo": "LIS068",
+  "bodega": "TINTES LISSIA 8-7",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-claro-marron-cacao-8-7/",
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-medio-rojizo-dorado-7-43/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-medio-natural-7-0/"
+  ]
+ },
+ {
+  "codigo": "LIS069",
+  "bodega": "TINTES LISSIA 9-0",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-extra-claro-gris-9-1-2/",
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-muy-claro-natural-9-0/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-onix-1-0/"
+  ]
+ },
+ {
+  "codigo": "LIS070",
+  "bodega": "TINTES LISSIA 9-1",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-extra-claro-gris-9-1-2/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-negro-azul-1-11/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-claro-cenizo-8-1/"
+  ]
+ },
+ {
+  "codigo": "LIS071",
+  "bodega": "TINTES LISSIA 9-2",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-extra-claro-gris-9-1-2/",
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-extra-claro-mate-verdemar-9-2/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-claro-mate-8-2/"
+  ]
+ },
+ {
+  "codigo": "LIS074",
+  "bodega": "TRATAMIENTO DE CEBOLLA X260ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/shampoo-romero-y-cebolla/",
+   "https://lissia.com.co/producto/solucion-capilar-romero-y-cebolla-12-unidades/",
+   "https://lissia.com.co/producto/tratamiento-capilar-fusion-ancestral/",
+   "https://lissia.com.co/producto/tratamiento-capilar-sellador-de-cuticula/",
+   "https://lissia.com.co/producto/tratamiento-la-bomba-con-oleos-y-vitaminas/"
+  ]
+ },
+ {
+  "codigo": "LIS075",
+  "bodega": "TRATAMIENTO EMBRION DE PATO X260ML",
+  "invima": {
+   "estado": "con",
+   "registro": "NSOC07680-02CO",
+   "tipo": "cosmetico",
+   "vence": "2029-08-30",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19933641",
+   "nota": "NSO: nombre y variante coinciden con el dato abierto (único candidato); tamaño por confirmar en la foto de la etiqueta (Tarea 7)"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/balsamo-embrion-de-pato/",
+   "https://lissia.com.co/producto/crema-embrion-de-pato/",
+   "https://lissia.com.co/producto/tratamiento-embrion-de-pato/"
+  ]
+ }
+]

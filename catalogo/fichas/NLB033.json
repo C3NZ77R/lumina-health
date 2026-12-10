@@ -1,0 +1,30 @@
+{
+  "codigo": "NLB033",
+  "nombre": "Colágeno Marino Hidrolizado Collagen-O NT Labs 700 g",
+  "presentacion": "Polvo, 700 g",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Colágeno Marino Hidrolizado COLLAGEN-O de la marca NT Labs, producto en polvo a base de colágeno hidrolizado.\nPresentación: 700 g en polvo.\nComposición: colágeno marino hidrolizado, zinc, calcio, citrato de magnesio y vitamina D3.\nModo de uso: disolver 2 cucharadas soperas en agua, leche o el jugo de su preferencia y consumir 2 veces al día.\nRecomendación: mantener una hidratación adecuada.",
+  "fuentes_descripcion": [
+    "https://www.variedadesel47.co/collagen-o-marino-x-700gr-nt-labs/",
+    "https://www.hebevital.com.co/product/colageno-marino-hidrolizado-nt-labs-700g/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.variedadesel47.co/wp-content/uploads/2025/12/COLLAGEN-O-MARINO-X-700GR-NT-LABS.jpg",
+      "pagina": "https://www.variedadesel47.co/collagen-o-marino-x-700gr-nt-labs/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/COLAGEN-O-HIDROLIZADO-NTLABS-EN-POLVO-NUEVO.jpg",
+      "pagina": "https://www.hebevital.com.co/product/colageno-marino-hidrolizado-nt-labs-700g/"
+    }
+  ],
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

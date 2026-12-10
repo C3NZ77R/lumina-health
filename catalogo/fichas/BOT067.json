@@ -1,0 +1,37 @@
+{
+  "codigo": "BOT067",
+  "nombre": "Biotina Advanced 900 mcg Botanitas x 30 Cápsulas",
+  "presentacion": "Frasco x 30 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Biotina Advanced 900 mcg de Botanitas (Laboratorios Medick), suplemento que combina biotina (vitamina B7) y vitamina A.\nPresentación: 30 cápsulas blandas.\nComposición: biotina 900 mcg y vitamina A.\nModo de uso: adultos, tomar 1 cápsula al día con los alimentos.\nPrecauciones: mantener fuera del alcance de los niños. Almacenar a temperaturas inferiores a 30 °C y humedad relativa menor de 65 %.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7703286110151-biotina-botanitas-900mcg-x-30-capsulas/p",
+    "https://tiendaonline.puntoscolombia.com/biotina-botanitas-900mcg-x-30-capsulas-853015/p",
+    "https://vidanut.com/producto/biotina-botanitas-x-30-capsulas/",
+    "https://ecofarma.co/producto/botanitas-biotina-advance-900mcg-fx30-cap-vitamina-b7-vitamina-a/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/399842/7703286110151_1_Biotina-Botanitas-900mcg-X-30-capsulas.jpg",
+      "pagina": "https://www.locatelcolombia.com/7703286110151-biotina-botanitas-900mcg-x-30-capsulas/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-1.20.13-PM.jpeg",
+      "pagina": "https://vidanut.com/producto/biotina-botanitas-x-30-capsulas/"
+    },
+    {
+      "archivo": "3.webp",
+      "url": "https://ecofarma.co/wp-content/uploads/2024/11/BOTANITAS-BIOTINA-ADVANCE-900MCG-FX30-CAP-VITAMINA-B7-VITAMINA-A-1.webp",
+      "pagina": "https://ecofarma.co/producto/botanitas-biotina-advance-900mcg-fx30-cap-vitamina-b7-vitamina-a/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

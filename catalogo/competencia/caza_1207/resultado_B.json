@@ -1,0 +1,698 @@
+{
+ "BIO031": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/BIO031_1.webp",
+  "url": "https://villavoexpress.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NzY4NTI5LCJwdXIiOiJibG9iX2lkIn19--66cfe178a96c424f782bec316e840f496ace571f/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzYwMCw2MDBdfSwicHVyIjoidmFyaWF0aW9uIn19--f071e30ecad735fd2ab55c9d9f5412fe02d64321/png_20230608_171025_0000.png?locale=en",
+  "pagina": "https://villavoexpress.com/en/store/naturalhousestore/biopromiel-240-ml-biopronat",
+  "titulo": "Biopromiel 240 Ml Biopronat",
+  "estado": "dudosa",
+  "problema": "etiqueta 240 ml (lista dice 250 ml)"
+ },
+ "BIO034": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/BIO034_2.png",
+  "url": "https://jardinencantadopasto.com/wp-content/uploads/2024/08/BIOPROSURE-50.png",
+  "pagina": "https://jardinencantadopasto.com/producto/bioprosure-50/",
+  "titulo": "Bioprosure + 50 x 1000 gr (Adulto Mayor) - Biopronat - Jardín Encantado",
+  "estado": "buena",
+  "problema": ""
+ },
+ "BOT012": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/BOT012_1.jpg",
+  "url": "https://farmawell.co/wp-content/uploads/2025/05/LECITINA-DE-SOYA-BOTANITAS-595x595.jpg",
+  "pagina": "https://farmawell.co/producto/lecitina-de-soya-1200-mg-100-softgels-botanitas/",
+  "titulo": "LECITINA DE SOYA 1200 MG 100 SOFTGELS BOTANITAS - Farmawell",
+  "estado": "buena",
+  "problema": ""
+ },
+ "LIS003": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/LIS003_1.png",
+  "url": "https://lissia.com.co/wp-content/uploads/2023/11/aceites-corporales-mano-de-res-250.png",
+  "pagina": "https://lissia.com.co/producto/aceite-mano-de-res-2/",
+  "titulo": "Aceite Mano de Res",
+  "estado": "dudosa",
+  "problema": "frasco 250 ml (lista 115 ml)"
+ },
+ "LIS012": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/LIS012_1.jpg",
+  "url": "https://lissia.com.co/wp-content/uploads/2026/04/ACIDO-HIALURONICO-CREMA-PARA-PEINAR-290ml.jpg",
+  "pagina": "https://lissia.com.co/producto/crema-para-peinar-acido-hialuronico/",
+  "titulo": "Crema Para Peinar Ácido Hialuronico",
+  "estado": "dudosa",
+  "problema": "presentacion 290 ml (lista 260 ml)"
+ },
+ "LIS043": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/LIS043_2.jpg",
+  "url": "https://lissia.com.co/wp-content/uploads/2021/04/5-5_LATERAL-TTE.jpg",
+  "pagina": "https://lissia.com.co/producto/tinte-en-crema-caoba-5-5/",
+  "titulo": "Tinte en Crema Caoba 5-5",
+  "estado": "buena",
+  "problema": ""
+ },
+ "LIS057": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/LIS057_2.jpg",
+  "url": "https://lissia.com.co/wp-content/uploads/2021/04/7-3_LATERAL-TTE.jpg",
+  "pagina": "https://lissia.com.co/producto/tinte-en-crema-rubio-avellana-brillante-7-3/",
+  "titulo": "Tinte en Crema Rubio Avellana Brillante 7-3",
+  "estado": "buena",
+  "problema": ""
+ },
+ "LIS074": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/LIS074_2.jpg",
+  "url": "https://lissia.com.co/wp-content/uploads/2021/02/CEBOLLA-Y-BIOTINA-Mascarilla-Capilar-x-260-g-1.jpg",
+  "pagina": "https://lissia.com.co/producto/mascarilla-capilar-cebolla-y-biotina/",
+  "titulo": "Mascarilla Capilar Cebolla y Biotina",
+  "estado": "buena",
+  "problema": ""
+ },
+ "LIS081": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/LIS081_1.jpg",
+  "url": "https://lissia.com.co/wp-content/uploads/2021/02/REPOLARIZANTE-EN-FRIO-Mascarilla-Capilar-x-490-g.jpg",
+  "pagina": "https://lissia.com.co/producto/repolarizante-en-frio/",
+  "titulo": "Repolarizante En Frio",
+  "estado": "dudosa",
+  "problema": "pote 490 g (lista 260 ml)"
+ },
+ "LIS098": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/LIS098_1.png",
+  "url": "https://lissia.com.co/wp-content/uploads/2022/03/Aceite-Capilar-Cebolla-x-55ml.png",
+  "pagina": "https://lissia.com.co/producto/aceite-de-cebolla-y-biotina/",
+  "titulo": "Aceite de Cebolla y biotina",
+  "estado": "dudosa",
+  "problema": "frasco 55 ml (lista 115 ml)"
+ },
+ "LIS106": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/LIS106_1.png",
+  "url": "https://lissia.com.co/wp-content/uploads/2022/12/Aceite-de-Ricino.png",
+  "pagina": "https://lissia.com.co/producto/aceite-de-ricino/",
+  "titulo": "Aceite de ricino",
+  "estado": "dudosa",
+  "problema": "aceite de ricino Lissia, no se ve que sea la pestanina Ligne"
+ },
+ "LIS112": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/LIS112_1.jpg",
+  "url": "https://lissia.com.co/wp-content/uploads/2023/07/La-Bomba-con-Vitaminas-Acondicionador-x-425-2000x2000-1-scaled.jpg",
+  "pagina": "https://lissia.com.co/producto/acondicionador-la-bomba-de-vitaminas-425-ml/",
+  "titulo": "Acondicionador La Bomba de Vitaminas – 425 ml",
+  "estado": "buena",
+  "problema": ""
+ },
+ "LIS123": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/LIS123_1.jpg",
+  "url": "https://lissia.com.co/wp-content/uploads/2026/04/Acido-Hialuronico-x-750-Nuevo.jpg",
+  "pagina": "https://lissia.com.co/producto/crema-con-acido-hialuronico/",
+  "titulo": "Crema con Ácido Hialuronico",
+  "estado": "dudosa",
+  "problema": "750 ml linea Lignedor (lista 850 g)"
+ },
+ "BOT052": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/BOT052_1.webp",
+  "url": "https://images.rappi.com/products/160560587039_yqwnsngnzaqy_167371947050_mmydjdoeaczf_41925_1.png?d=900x750&e=webp&q=30",
+  "pagina": "https://www.rappi.com.co/p/botanitas-crema-sin-vari-c-para-var-41925",
+  "titulo": "Botanitas Crema sin Vari-C para Varices de Centella Asiática - Rappi",
+  "estado": "dudosa",
+  "problema": "tubo 120 g (lista 60 g)"
+ },
+ "BOT057": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/BOT057_1.jpg",
+  "url": "https://artemisa.co/cdn/shop/files/reishi-ganoderma-jarabe-240-ml-botanitas-6676580.jpg?v=1769447116&width=1946",
+  "pagina": "https://artemisa.co/products/reishi-ganoderma-jarabe-240-ml-botanitas",
+  "titulo": "REISHI GANODERMA JARABE 240 ml BOTANITAS – Artemisa Productos Naturales",
+  "estado": "buena",
+  "problema": ""
+ },
+ "BOT058": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/BOT058_1.jpg",
+  "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/05/WhatsApp-Image-2025-11-19-at-10.22.55-AM.jpeg",
+  "pagina": "https://jardinencantadopasto.com/producto/goce-100-formula-natural-para-energia-metabolismo-y-vitalidad-x-60-cap-botanitas/",
+  "titulo": "Goce 100 x 60 Cap - Botanitas - Jardín Encantado",
+  "estado": "buena",
+  "problema": ""
+ },
+ "BOT072": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/BOT072_2.webp",
+  "url": "https://images.rappi.com/products/835292887910_txeehjlwrzzr_252378947526_gvuyhgbusbriit_7703286122758_1.jpg?d=900x750&e=webp&q=30",
+  "pagina": "https://www.rappi.com.co/p/desodorante-botanitas-natural-6900266",
+  "titulo": "Desodorante Botanitas Natural desde $ 26.495",
+  "estado": "buena",
+  "problema": ""
+ },
+ "BOT073": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/BOT073_1.jpg",
+  "url": "https://farmaprime.com.co/wp-content/uploads/2026/02/MIEL-ABEJAS-BOTANITAS-340G.jpg",
+  "pagina": "https://farmaprime.com.co/producto/miel-abejas-botanitas-340g/",
+  "titulo": "Miel Abejas Botanitas 340g | FARMAPRIME",
+  "estado": "dudosa",
+  "problema": "nombre truncado 'Mei'; se asume Miel de abejas 340 g"
+ },
+ "BOT082": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/BOT082_1.jpg",
+  "url": "https://pasteurio.vtexassets.com/arquivos/ids/176009/Salud-y-Medicamentos-Medicamentos-naturales_Botanitas_Pasteur_219190_frasco_01.jpg?v=638603421816870000",
+  "pagina": "https://www.farmaciaspasteur.com.co/salud-y-medicamentos-medicamentos-naturales-medicamentos-naturales-biocolageno-liquido-frasco-240-ml-219190/p",
+  "titulo": "BIOCOLAGENO LIQUIDO FRASCO 240 ML - Farmacia Pasteur - Farmacias Pasteur",
+  "estado": "buena",
+  "problema": ""
+ },
+ "BOT084": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/BOT084_1.webp",
+  "url": "https://images.rappi.com/products/211606277019_iitpbapgvggg_879256526012_zzhjlxqqxmgfsc_7703286123007_1.jpg?d=900x750&e=webp&q=30",
+  "pagina": "https://www.rappi.com.co/p/multivitaminico-botanitas-solucion--7390463",
+  "titulo": "Multivitaminico Botanitas Solucion Oral Frutos Verdes Frasco desde $ 39.205",
+  "estado": "buena",
+  "problema": ""
+ },
+ "FUN004": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/FUN004_1.webp",
+  "url": "https://cdnx.jumpseller.com/mis-vitaminas/image/73280582/thumb/960/960?1771007381",
+  "pagina": "https://www.misvitaminas.com.co/alcachofa-gotas-60-ml-funat",
+  "titulo": "Alcachofa Gotas 60 ml Funat | Mis Vitaminas Colombia",
+  "estado": "buena",
+  "problema": ""
+ },
+ "FUN015": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/FUN015_1.jpg",
+  "url": "https://medicamentoshomeopaticos.com/wp-content/uploads/2024/03/funat-cascara-sagrada-gotas-60-ml-01-600x600.jpg",
+  "pagina": "https://medicamentoshomeopaticos.com/producto/cascara-sagrada-gotas-x-60-ml-funat/",
+  "titulo": "CASCARA SAGRADA GOTAS X 60 ML FUNAT",
+  "estado": "buena",
+  "problema": ""
+ },
+ "FUN018": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/FUN018_1.webp",
+  "url": "https://cdnx.jumpseller.com/alimentos-naturales-vida-sana-sas/image/57051626/resize/1200/1200?1731519561",
+  "pagina": "https://www.alimentosnaturalesvidasana.com/desodorante-roll-on-80g-laboratorios-funat",
+  "titulo": "Desodorante Roll On 80g | Laboratorios Funat | Protección ...",
+  "estado": "dudosa",
+  "problema": "80 g (lista 60 g)"
+ },
+ "FUN022": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/FUN022_3.png",
+  "url": "https://lh3.googleusercontent.com/7Z_VsglUYQnJzrjkLjQOWhi0QLIfHlnK-H8l-lAk4Qyvq9ACl3-KfaoeUIQky25LJp2yICxaS0PhfHwO3E61GVMLUJMEEtTiQ5Bm",
+  "pagina": "https://www.farmatodo.com.co/producto/1043735-ginkgo-biloba-funat",
+  "titulo": "Ginkgo Biloba 80 mg Frasco x 60 Softgels",
+  "estado": "buena",
+  "problema": ""
+ },
+ "FUN041": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/FUN041_1.jpg",
+  "url": "https://farmawebonline.com/wp-content/uploads/2025/09/7706849114382-1.jpg",
+  "pagina": "https://farmawebonline.com/producto/salud-y-equipamiento-medico/suplementos-alimenticios/funat-zinc-plus-30-tabletas/",
+  "titulo": "Funat Zinc Plus 30 Tabletas - Drogueria Farmaweb",
+  "estado": "buena",
+  "problema": ""
+ },
+ "FUN042": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/FUN042_2.webp",
+  "url": "https://cdnx.jumpseller.com/alimentos-naturales-vida-sana-sas/image/47187334/thumb/1440/1440?1724256513",
+  "pagina": "https://www.alimentosnaturalesvidasana.com/hepanat-cardo-mariano-80capsulas-laboratorios-funat",
+  "titulo": "Hepanat Cardo Mariano 80 Cápsulas | Laboratorios Funat",
+  "estado": "dudosa",
+  "problema": "frasco 80 capsulas (lista 60)"
+ },
+ "FUN052": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/FUN052_2.png",
+  "url": "https://naturalhousestore.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6ODMwOTMzLCJwdXIiOiJibG9iX2lkIn19--d672db1e85956e217daf91ea94a526726c40d395/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJwbmciLCJyZXNpemVfdG9fZml0IjpbODAwLDgwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--cef66509c9cdc75663c0eefd9421db1d2ea4fead/png_20230627_161359_0000.png?locale=es",
+  "pagina": "https://naturalhousestore.com/es/productos/esencia-floral-sin-vertigo-25-ml-funat",
+  "titulo": "Esencia Floral Sin Vértigo 25 Ml Funat",
+  "estado": "buena",
+  "problema": ""
+ },
+ "FUN059": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/FUN059_2.png",
+  "url": "https://services.droguerialaeconomia.com/economia/site/img/869350.png",
+  "pagina": "https://services.droguerialaeconomia.com/producto/passiflora-funat-extracto-x-60-ml./869350",
+  "titulo": "Passiflora Funat Extracto X 60 Ml. - Inverlomer",
+  "estado": "dudosa",
+  "problema": "nombre truncado 'Pas.'; se asume Passiflora 60 ml"
+ },
+ "FUN072": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/FUN072_1.jpg",
+  "url": "https://www.variedadesel47.co/wp-content/uploads/2025/12/MELENA-DE-LEON-POLVO-X-60-GR-FUNAT.jpg",
+  "pagina": "https://www.variedadesel47.co/melena-de-leon-polvo-x-60-gr-funat/",
+  "titulo": "MELENA DE LEON POLVO X 60 GR FUNAT - FUNAT",
+  "estado": "buena",
+  "problema": ""
+ },
+ "FUN076": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/FUN076_1.webp",
+  "url": "https://aliados.funat.co/wp-content/uploads/2024/08/image-8-1-600x373.png",
+  "pagina": "https://aliados.funat.co/producto/colagmin-caja-x12-blister/",
+  "titulo": "Colagmin caja x12 blister – Funat Aliados",
+  "estado": "dudosa",
+  "problema": "caja x120 con blister (lista blister x10)"
+ },
+ "FUN077": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/FUN077_2.webp",
+  "url": "https://cdnx.jumpseller.com/alimentos-naturales-vida-sana-sas/image/70008487/thumb/1440/1440?1763923489",
+  "pagina": "https://www.alimentosnaturalesvidasana.com/aceite-esencial-oregano-10ml-funat",
+  "titulo": "Aceite Esencial Oregano 10ml Funat",
+  "estado": "buena",
+  "problema": ""
+ },
+ "HRB008": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/HRB008_1.png",
+  "url": "https://tienda.naturalsherbeats.co/storage/images/products/thumbnails1200/jRsrGgIZd0MvUnsnUjv28CKZL928O6IXuaE7Pnkn.png",
+  "pagina": "https://tienda.naturalsherbeats.co/p/bioforpat-canadian-750g",
+  "titulo": "bioforpat-canadian-750g",
+  "estado": "dudosa",
+  "problema": "750 g (lista 400 g)"
+ },
+ "HRB029": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/HRB029_1.png",
+  "url": "https://tienda.naturalsherbeats.co/storage/images/products/thumbnails1200/NimCVr0cseMarKGgqFe9zdSEN2PIDlUstmwCKPDI.png",
+  "pagina": "https://tienda.naturalsherbeats.co/p/multibul-x-500ml",
+  "titulo": "multibul-x-500ml",
+  "estado": "dudosa",
+  "problema": "500 ml (lista 360 ml)"
+ },
+ "HRB031": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/HRB031_1.png",
+  "url": "https://tienda.naturalsherbeats.co/storage/images/products/thumbnails1200/lGzPvCx3JXh1Epb1JDyL5ZSx1ld18ymHNR9lNV33.png",
+  "pagina": "https://tienda.naturalsherbeats.co/p/chankpedra-x-360ml",
+  "titulo": "chankpedra-x-360ml",
+  "estado": "dudosa",
+  "problema": "nombre truncado 'Chanc'; Chankpedra 360 ml"
+ },
+ "HRB045": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/HRB045_1.png",
+  "url": "https://tienda.naturalsherbeats.co/storage/images/products/thumbnails1200/S1wnZNHLkBmbMgnfIc02KWOG6M1g7v3OvqytNdDD.png",
+  "pagina": "https://tienda.naturalsherbeats.co/p/vitakal-d-mayores-x-400g",
+  "titulo": "vitakal-d-mayores-x-400g",
+  "estado": "dudosa",
+  "problema": "nombre truncado 'Vit'; se asume Vitakal D Mayores 400 g"
+ },
+ "HRB058": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/HRB058_1.png",
+  "url": "https://tienda.naturalsherbeats.co/storage/images/products/thumbnails1200/cLSIKKaBiTIGGP7wy31mTfdwpOzEPvf5gEywqsGs.png",
+  "pagina": "https://tienda.naturalsherbeats.co/p/placenta-oid-x-10ml",
+  "titulo": "placenta-oid-x-10ml",
+  "estado": "dudosa",
+  "problema": "15 ml (lista 10 ml)"
+ },
+ "HRB061": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/HRB061_2.webp",
+  "url": "https://www.naturalemporium.com.co/wp-content/uploads/2026/03/74_webp-600x600.webp",
+  "pagina": "https://www.naturalemporium.com.co/producto/te-verde-y-alcachofa-lipo-natural-herbeats-500-ml/",
+  "titulo": "Lipo té verde y alcachofa - Natural Herbeats - 500 ml - Natural Emporium",
+  "estado": "buena",
+  "problema": ""
+ },
+ "LIS127": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/LIS127_1.jpg",
+  "url": "https://lissia.com.co/wp-content/uploads/2021/02/pantenol-Crema-Corporal-x-750-ml-lissia.jpg",
+  "pagina": "https://lissia.com.co/producto/crema-perfumada-pantenol/",
+  "titulo": "Crema Perfumada Pantenol",
+  "estado": "dudosa",
+  "problema": "750 ml (lista 410 ml)"
+ },
+ "HTY054": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/HTY054_1.jpg",
+  "url": "https://artemisa.co/cdn/shop/products/mega-lecithin-1200-mg-x-100-softgels-268921.jpg?v=1623951496",
+  "pagina": "https://artemisa.co/products/mega-lecithin-1200-mg-x-100-softgels",
+  "titulo": "Mega Lecithin 1200 mg x 100 softgels - Healthy America – Artemisa ...",
+  "estado": "buena",
+  "problema": ""
+ },
+ "HTY056": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/HTY056_1.jpg",
+  "url": "https://proteinaya.com/cdn/shop/files/Melatonina_Healthy_America.jpg?v=1743797401&width=1206",
+  "pagina": "https://proteinaya.com/products/melatonina-3-mg-healthy-america",
+  "titulo": "Melatonina Healthy America 3 mg | 120 cápsulas – Proteina YA",
+  "estado": "buena",
+  "problema": ""
+ },
+ "HTY084": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/HTY084_2.webp",
+  "url": "https://naturalhousestore.com/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTg4OTcwNiwicHVyIjoiYmxvYl9pZCJ9fQ==--0335f3a090a754e7558024d7acc0c861fdd78e85/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJ3ZWJwIiwicmVzaXplX3RvX2ZpdCI6WzYwMCw2MDBdfSwicHVyIjoidmFyaWF0aW9uIn19--f071e30ecad735fd2ab55c9d9f5412fe02d64321/Diseño sin título.zip - 1.png?locale=es",
+  "pagina": "https://naturalhousestore.com/es/productos/suppress-30-softgels-healthy-america",
+  "titulo": "Suppress 30 Softgels Healthy America",
+  "estado": "buena",
+  "problema": ""
+ },
+ "HTY118": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/HTY118_1.jpg",
+  "url": "https://medicamentoshomeopaticos.com/wp-content/uploads/2024/03/healthy-america-rejuvitale-60-softgels-01.jpg",
+  "pagina": "https://medicamentoshomeopaticos.com/producto/rejuvitale-x-60-softgels-healthy-america/",
+  "titulo": "REJUVITALE X 60 SOFTGELS - HEALTHY AMERICA",
+  "estado": "buena",
+  "problema": ""
+ },
+ "HTY126": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/HTY126_1.jpg",
+  "url": "https://vindo.com.co/cdn/shop/files/sporogenex-with-vacillus-coagulans-30-softgels-healthy-america_c4c3e93d-d2c4-4eb0-a457-e292a050ec35_1200x1200.jpg?v=1741300437",
+  "pagina": "https://vindo.com.co/products/sporogenex-30-softgels-probioticos-healthy-america",
+  "titulo": "Sporogenex 30 Softgels Probioticos Healthy America — Vindo",
+  "estado": "buena",
+  "problema": ""
+ },
+ "HTY130": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/HTY130_1.png",
+  "url": "https://supermercadonaturista.com/1797-large_default/super-b-100-complex-x-50-cap-healthy-america.jpg",
+  "pagina": "https://supermercadonaturista.com/super-b-100-complex-x-50-cap-healthy-america-222.html",
+  "titulo": "Comprar B-100 Complex x 50 Tab - Healthy America - Supernat",
+  "estado": "buena",
+  "problema": ""
+ },
+ "HTY120": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/HTY120_6.jpg",
+  "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/gotu-kola-400-mg-healthy-america-30-softgels-1.jpg.jpg",
+  "pagina": "https://www.hebevital.com.co/product/gotu-kola-400mg-healthy-america-30-softgels-2/",
+  "titulo": "Gotu Kola 400mg Healthy America 60 softgels | Circulación, memoria y piel []",
+  "estado": "buena",
+  "problema": ""
+ },
+ "NLB020": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/NLB020_3.png",
+  "url": "https://web.archive.org/web/20221007175747im_/https://www.ntlabs.com.co/wp-content/uploads/2022/02/COLAGENO-MIX_LITRO.png",
+  "pagina": "https://web.archive.org/web/20221007175747/https://www.ntlabs.com.co/wp-content/uploads/2022/02/COLAGENO-MIX_LITRO.png",
+  "titulo": "NT Labs oficial archivado COLAGENO-MIX_LITRO.png",
+  "estado": "dudosa",
+  "problema": "etiqueta COL-GMIX durazno 1000 ml; confirmar que es la referencia pedida"
+ },
+ "NLB042": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/NLB042_1.webp",
+  "url": "https://saludsabor.com/wp-content/uploads/2025/09/Melatonina_ultratek_saludsabor.com_.webp",
+  "pagina": "https://saludsabor.com/product/melatonina-10-mg-ultrateck/",
+  "titulo": "Melatonina 10 mg Ultrateck",
+  "estado": "dudosa",
+  "problema": "60 softgels (lista 100)"
+ },
+ "NLB043": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/NLB043_1.png",
+  "url": "http://dcdn-us.mitiendanube.com/stores/003/088/511/products/creatine_full1-76fdde504ba02fa88316888506068637-640-0.png",
+  "pagina": "https://fulltraining.com.ar/productos/creatina-monohidratada-en-polvo-ultratech-en-pote-de-500g-300g-y-150g/",
+  "titulo": "Creatina Monohidratada en polvo Ultratech en pote de 500g 300g y 150g",
+  "estado": "dudosa",
+  "problema": "Ultra Tech creatina 1 kg (lista Createch 480 g)"
+ },
+ "NLB050": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/NLB050_1.webp",
+  "url": "https://www.aromasdebello.com.co/wp-content/uploads/2023/08/Fibra-verde-nt-labs-Aromasdebello.com_.co_.webp",
+  "pagina": "https://www.aromasdebello.com.co/producto/fibra-verde-nt-labs/",
+  "titulo": "Fibra Te Verde NT LABS – Aromas de Bello",
+  "estado": "dudosa",
+  "problema": "bolsa 450 g (lista caja x20 sachets)"
+ },
+ "PRO002": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/PRO002_1.jpg",
+  "url": "https://proteinaya.com/cdn/shop/files/Creatine_Power_Megaplex_2_lb_Vanilla.webp?v=1748553087&width=1445",
+  "pagina": "https://proteinaya.com/products/megaplex-creatine-power-megaplex",
+  "titulo": "Creatine Power Nutramerican| Proteína hipercalórica – Proteina YA",
+  "estado": "buena",
+  "problema": ""
+ },
+ "PRO010": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/PRO010_1.jpg",
+  "url": "https://www.hyjiyastore.com/assets/images/image-data/1UP-Whey-2-Dubai.jpg",
+  "pagina": "https://www.hyjiyastore.com/1up-nutrition/1up-whey-2-06-lbs/",
+  "titulo": "Buy 1UP Whey 2.06 Lbs in Dubai, Abu Dhabi, Sharjah, UAE | By 1UP ...",
+  "estado": "buena",
+  "problema": ""
+ },
+ "PRO011": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/PRO011_1.jpg",
+  "url": "https://www.supplementwarehouse.com.au/cdn/shop/products/1up-nutrition-whey-2lbs-coconuticecream_1024x1024.jpg?v=1540880602",
+  "pagina": "https://www.supplementwarehouse.com.au/products/1up-whey-protein-by-1up-nutrition",
+  "titulo": "1Up Whey Protein by 1Up Nutrition – Supplement Warehouse",
+  "estado": "dudosa",
+  "problema": "tarro 2 lb (lista sobre 25 g)"
+ },
+ "LIS022": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/LIS022_3.jpg",
+  "url": "https://www.lunanueva.com.co/wp-content/uploads/2020/05/shampoo-biosil-anti-caida-425ml-suavidad-y-brillo-lissia-luna-nueva-tienda-naturista.jpg",
+  "pagina": "https://www.lunanueva.com.co/producto/shampoo-biosil-anti-caida-425ml-suavidad-y-brillo-lissia/",
+  "titulo": "Shampoo Biosil Anticaida Suavidad y Brillo Lissia 425 ml - Luna Nueva ...",
+  "estado": "buena",
+  "problema": ""
+ },
+ "LIS025": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/LIS025_2.jpg",
+  "url": "https://www.lolastore.co/wp-content/uploads/CANNABIS-Shampoo-x-425-ml-600x600.jpg",
+  "pagina": "https://www.lolastore.co/cabello/shampoo/shampoo-cannabis-lissia/",
+  "titulo": "shampoo cannabis lissia – lolastore",
+  "estado": "dudosa",
+  "problema": "425 ml (lista 850 ml)"
+ },
+ "LIS046": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/LIS046_2.jpg",
+  "url": "https://lastiendasdelpeluquero.com/wp-content/uploads/2023/06/Rubio-Oscuro-Ceniza-Gris-6-1-3-scaled-1.jpg",
+  "pagina": "https://lastiendasdelpeluquero.com/lissia-tinte-en-crema-rubio-oscuro-ceniza-gris-6-1",
+  "titulo": "Lissia Tinte en Crema Rubio Oscuro Ceniza Gris 6-1 | Bogotá | Las ...",
+  "estado": "buena",
+  "problema": ""
+ },
+ "LIS047": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/LIS047_3.webp",
+  "url": "https://http2.mlstatic.com/D_NQ_NP_771264-MCO106186179393_012026-O.webp",
+  "pagina": "https://www.mercadolibre.com.co/tinte-lissia-62-rubio-oscuro-mate-sin-amoniaco-10-vol/up/MCOU3767836560",
+  "titulo": "Tinte Lissia 6-2 Rubio Oscuro Mate Sin Amoniaco 10 Vol. Rubio Oscuro ...",
+  "estado": "dudosa",
+  "problema": "linea Sin Amoniaco; la lista puede ser tinte en crema regular"
+ },
+ "LIS072": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/LIS072_3.jpg",
+  "url": "https://http2.mlstatic.com/D_NQ_NP_812709-MCO43233377045_082020-O.jpg",
+  "pagina": "https://articulo.mercadolibre.com.co/MCO-578129914-tratamiento-capilar-biosil-x260g-lissia-_JM",
+  "titulo": "Tratamiento Capilar Biosil X260g Lissia - g a $19 | MercadoLibre",
+  "estado": "buena",
+  "problema": ""
+ },
+ "LIS078": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/LIS078_2.jpg",
+  "url": "https://incibeauty.com/photos/2/f/0/2f005c46e0da6cf3a83bb72851ff82d4.jpg",
+  "pagina": "https://incibeauty.com/produit/7703819051821",
+  "titulo": "Lissia Tratamiento Capilar con Aceite Mano de Res - 90 ml - INCI Beauty",
+  "estado": "dudosa",
+  "problema": "la lista no dice variedad; es Mano de Res 90 ml"
+ },
+ "LIS102": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/LIS102_1.png",
+  "url": "https://jaleareal.com.ec/wp-content/uploads/2024/12/84.png",
+  "pagina": "https://jaleareal.com.ec/product/crece-pelo-490-gr-lissia/",
+  "titulo": "CRECE PELO 490 GR – LISSIA – Jalea Real – Productos Naturales",
+  "estado": "buena",
+  "problema": ""
+ },
+ "LIS107": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/LIS107_1.jpg",
+  "url": "https://i.ytimg.com/vi/v8rXYGcMCCk/hqdefault.jpg",
+  "pagina": "https://www.youtube.com/watch?v=v8rXYGcMCCk",
+  "titulo": "🌟 Les presento el Tratamiento Fijador de Color Marca Lissia 💇‍♀️💖 - YouTube",
+  "estado": "dudosa",
+  "problema": "miniatura de video, persona sosteniendo el sobre"
+ },
+ "LIS128": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/LIS128_2.jpg",
+  "url": "https://incibeauty.com/photos/5/1/c/51c5e91facec3f481c77a21682b49587.jpg",
+  "pagina": "https://incibeauty.com/produit/7703819019043",
+  "titulo": "Lissia Cannabis Shampoo Libre de Sal - 425 ml - INCI Beauty",
+  "estado": "buena",
+  "problema": ""
+ },
+ "LIS132": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/LIS132_2.jpg",
+  "url": "https://www.lolastore.co/wp-content/uploads/IMG_8509.jpg",
+  "pagina": "https://www.lolastore.co/cabello/mascarilla-capilar-ajo-y-biotina-90-mililitros-lissia-copy/",
+  "titulo": "mascarilla capilar ajo y biotina 90 mililitros lissia – lolastore",
+  "estado": "dudosa",
+  "problema": "la lista no dice variedad; es Ajo y Biotina 90 ml"
+ },
+ "SIS003": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/SIS003_2.webp",
+  "url": "https://www.aromasdebello.com.co/wp-content/uploads/2026/06/307.png",
+  "pagina": "https://www.aromasdebello.com.co/producto/astaxantina-25-000-mcg-natural-systems-antioxidante-premium/",
+  "titulo": "Astaxantina 25.000 mcg Natural Systems® | Antioxidante Premium – Aromas ...",
+  "estado": "buena",
+  "problema": ""
+ },
+ "SIS087": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/SIS087_1.webp",
+  "url": "https://avocfit.com/wp-content/uploads/2025/06/collagen-Photoroom-1-1024x1024.webp",
+  "pagina": "https://avocfit.com/product/arthri-solution-collagen-msm-colageno-natural-sytems/",
+  "titulo": "ARTHRI SOLUTION COLLAGEN + MSM COLÁGENO + GLUCOSAMINA MILLENIUM NATURAL ...",
+  "estado": "buena",
+  "problema": ""
+ },
+ "SIS108": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/SIS108_1.png",
+  "url": "https://www.despensanaturista.com/wp-content/uploads/2026/06/4-22.png",
+  "pagina": "https://www.despensanaturista.com/producto/silicio-organico-sili-nat-plus-60ml-natural-systems-gotas/",
+  "titulo": "Silicio Orgánico Sili Nat Plus 60ml Natural Systems Gotas – Despensa ...",
+  "estado": "dudosa",
+  "problema": "nombre truncado 'Sil'; Sili Nat Plus 60 ml, con texto promocional"
+ },
+ "SIS122": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/SIS122_1.webp",
+  "url": "https://www.naturalemporium.com.co/wp-content/uploads/2026/03/49_webp.webp",
+  "pagina": "https://www.naturalemporium.com.co/producto/marigold-plant-calendula-gel-y-serum-natural-system-100-ml/",
+  "titulo": "Marigold Plant gel y sérum de caléndula - Natural System - 100 ml ...",
+  "estado": "buena",
+  "problema": ""
+ },
+ "LIS082": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/LIS078_3.jpg",
+  "url": "https://www.belleandcherie.com/cdn/shop/files/1391_6bd59162-0c8d-4773-92cc-774340cd4c2f.png?v=1758053489&width=1445",
+  "pagina": "https://www.belleandcherie.com/products/tratamiento-biosil-anticaida-90ml",
+  "titulo": "Tratamiento Capilar Biosil Anticaída LISSIA 90 ml – Belleandcherie",
+  "estado": "buena",
+  "problema": ""
+ },
+ "BOT039": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/BOT039_2.png",
+  "url": "https://www.drogueriaetica.com/wp-content/uploads/2024/09/10191.png",
+  "pagina": "https://www.drogueriaetica.com/producto/urea-crema-hidratante-y-nutritiva-frasco-x-120-gr-medick/",
+  "titulo": "UREA CREMA HIDRATANTE Y NUTRITIVA FRASCO X 120 GR (MEDICK) - Domicilio ...",
+  "estado": "dudosa",
+  "problema": "linea Kosmaderm de Medick, no dice Botanitas; es tubo (lista pote) 120 g"
+ },
+ "BOT040": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/BOT040_90.png",
+  "url": "https://www.drogueriaetica.com/wp-content/uploads/2024/09/10191.png",
+  "pagina": "https://www.drogueriaetica.com/producto/urea-crema-hidratante-y-nutritiva-frasco-x-120-gr-medick/",
+  "titulo": "UREA CREMA HIDRATANTE Y NUTRITIVA FRASCO X 120 GR (MEDICK) - Domicilio ...",
+  "estado": "dudosa",
+  "problema": "foto del tubo 120 g (lista caja x24 sachet); linea Kosmaderm"
+ },
+ "BOT041": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/BOT041_90.png",
+  "url": "https://www.drogueriaetica.com/wp-content/uploads/2024/09/10191.png",
+  "pagina": "https://www.drogueriaetica.com/producto/urea-crema-hidratante-y-nutritiva-frasco-x-120-gr-medick/",
+  "titulo": "UREA CREMA HIDRATANTE Y NUTRITIVA FRASCO X 120 GR (MEDICK) - Domicilio ...",
+  "estado": "dudosa",
+  "problema": "foto del tubo 120 g (lista sachet 10 g); linea Kosmaderm"
+ },
+ "BOT050": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/BOT050_1.webp",
+  "url": "https://acdn-us.mitiendanube.com/stores/004/258/882/products/tonico-82e00b9284a7774b1917224622103215-480-0.webp",
+  "pagina": "https://rinosnaturista.com/productos/tonico-regenerador-capilar-x-100gr-medick/",
+  "titulo": "Tónico Regenerador Capilar 100gr Medick - Crecimiento Saludable",
+  "estado": "dudosa",
+  "problema": "etiqueta Kosmaderm de Medick, no dice Botanitas; 100 g"
+ },
+ "FUN039": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/FUN039_1.jpg",
+  "url": "https://misnaturales.com/wp-content/uploads/2023/07/0614-vinagre-de-manzana-200-ml-funat-1-botella-misnaturales-tienda-naturista-medellin-colombia.jpg",
+  "pagina": "https://misnaturales.com/tienda/vinagre-manzana-200-ml-funat/",
+  "titulo": "Vinagre De Manzana (200 Ml.) Funat - Misnaturales",
+  "estado": "dudosa",
+  "problema": "nombre truncado 'Vina'; se asume Vinagre de manzana 200 ml"
+ },
+ "HTY002": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/HTY002_1.png",
+  "url": "https://armonianaturaldietshop.com/wp-content/uploads/2021/04/alluren-healthy-america-1.png",
+  "pagina": "https://armonianaturaldietshop.com/product/alluren-colageno-hidrolizadohealthy-america/",
+  "titulo": "Alluren colageno hidrolizado Healthy America",
+  "estado": "buena",
+  "problema": "marca de agua misvitaminas"
+ },
+ "HTY070": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/HTY070_5.jpg",
+  "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/colostrum-complete-healthy-america-60-softgels-1.jpg.jpg",
+  "pagina": "https://www.hebevital.com.co/product/colostrum-complete-1000mg-healthy-america-60-softgels/",
+  "titulo": "Colostrum Complete 1000mg Healthy America 60 softgels | Defensas e inmunidad []",
+  "estado": "dudosa",
+  "problema": "Colostrum Complete 1000 mg PRPs (lista Polypep 100 mg)"
+ },
+ "HTY121": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/HTY121_4.jpg",
+  "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/aceite-de-coco-healthy-america-90-softgels-1.jpg.jpg",
+  "pagina": "https://www.hebevital.com.co/product/coconut-oil-3000mg-healthy-america-90-softgels-energia-y-bienestar-natural/",
+  "titulo": "Coconut Oil 3000mg Healthy America 90 softgels | Energía y bienestar natural []",
+  "estado": "buena",
+  "problema": ""
+ },
+ "NLB052": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/NLB052_1.webp",
+  "url": "https://ntlabs.com.co/api/uploads/VITAMINA-E.webp",
+  "pagina": "https://www.ntlabs.com.co/producto/vitamina-e",
+  "titulo": "NT Labs oficial vitamina-e",
+  "estado": "buena",
+  "problema": ""
+ },
+ "PRO012": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/PRO012_3.webp",
+  "url": "https://http2.mlstatic.com/D_NQ_NP_623097-MLC41583799248_042020-O.webp",
+  "pagina": "https://www.mercadolibre.com.mx/1up-tri-carb/p/MLM21289309",
+  "titulo": "1up Tri-carb | MercadoLibre",
+  "estado": "buena",
+  "problema": ""
+ },
+ "SIS094": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/SIS094_1.webp",
+  "url": "https://avocfit.com/wp-content/uploads/2025/12/1080x1080-Photoroom-_1__11zon-1-1024x1024.webp",
+  "pagina": "https://avocfit.com/product/klb-6-apple-vinegar-vinagre-de-manzana-milenium-natural-sytems/",
+  "titulo": "KLB -6 APPLE VINEGAR VINAGRE DE MANZANA MILENIUM NATURAL SYTEMS – avocado",
+  "estado": "buena",
+  "problema": ""
+ },
+ "BOT060": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/BOT060_1.jpg",
+  "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/07/locion-de-acido-glicolico-Kosmaderm.jpg",
+  "pagina": "https://drogueriaverdeynatural.com/tienda/locion-acido-glicolico-kosmaderm/",
+  "titulo": "Loción Ácido Glicólico al 8% Kosmaderm Laboratorio Medick",
+  "estado": "dudosa",
+  "problema": "Locion acido glicolico 8% Kosmaderm de Medick 30 ml, no dice Botanitas"
+ },
+ "HRB024": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/HRB024_3.webp",
+  "url": "https://www.naturalemporium.com.co/wp-content/uploads/2026/03/75_webp.webp",
+  "pagina": "https://www.naturalemporium.com.co/producto/toralip-fems-natural-herbeats-500-ml/",
+  "titulo": "Toralip Fems – Natural Herbeats – 500 ml []",
+  "estado": "buena",
+  "problema": ""
+ },
+ "LIS097": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/LIS097_2.webp",
+  "url": "https://estilodelpeluquero.com/wp-content/uploads/2025/03/2093946649-1642801963530-600x600.webp",
+  "pagina": "https://estilodelpeluquero.com/producto/lissia-tratamiento-capilar-con-keratina-y-silicona/",
+  "titulo": "Lissia Tratamiento Capilar con Keratina y Silicona - Estilo del peluquero",
+  "estado": "dudosa",
+  "problema": "la lista no dice variedad; es Keratina y Silicona"
+ },
+ "LIS126": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/LIS126_4.jpg",
+  "url": "https://images.rappi.com/products/1740420805456_d1d33457-888a-443c-8a42-4443b3a6ff20_7703819305030.jpeg",
+  "pagina": "https://www.rappi.com.co/p/tinte-lissia-2-kits-rubio-muy-claro-5369100",
+  "titulo": "Tinte Lissia 2 Kits Rubio Muy Claro Natural Esencia 9-0 - Rappi",
+  "estado": "dudosa",
+  "problema": "es tinte en crema (la lista dice sin amoniaco), pack 2 kits"
+ },
+ "NLB016": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/NLB016_3.png",
+  "url": "https://web.archive.org/web/2023im_/https://www.ntlabs.com.co/wp-content/uploads/2022/02/COLAGENO-MIX_BIOTINA_450ML.png",
+  "pagina": "https://web.archive.org/web/2022/https://www.ntlabs.com.co/ (2022/02/COLAGENO-MIX_BIOTINA_450ML.png)",
+  "titulo": "NT Labs oficial archivado COLAGENO-MIX_BIOTINA_450ML.png",
+  "estado": "buena",
+  "problema": ""
+ },
+ "NLB041": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/NLB041_1.jpg",
+  "url": "https://www.hebevital.com.co/wp-content/uploads/2026/03/glicinato-de-magnesio-con-vitamina-D3-x-60-capsulas-.jpg",
+  "pagina": "https://www.hebevital.com.co/product/magnesium-glycinate-con-vitamina-d3-550-mg-ultrateck/",
+  "titulo": "Magnesium Glycinate con Vitamina D3 | 550 mg – Ultrateck - hebevital",
+  "estado": "dudosa",
+  "problema": "60 capsulas glicinato con D3 (lista 100 softgels)"
+ },
+ "HRB046": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/HRB046_90.png",
+  "url": "https://tienda.naturalsherbeats.co/storage/images/products/thumbnails1200/S1wnZNHLkBmbMgnfIc02KWOG6M1g7v3OvqytNdDD.png",
+  "pagina": "https://tienda.naturalsherbeats.co/p/vitakal-d-mayores-x-400g",
+  "titulo": "vitakal-d-mayores-x-400g",
+  "estado": "dudosa",
+  "problema": "nombre truncado 'Vit'; Vitakal D Mayores 400 g (lista 380 g)"
+ },
+ "NLB014": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/NLB014_1.png",
+  "url": "https://web.archive.org/web/20221007171415im_/https://www.ntlabs.com.co/wp-content/uploads/2021/10/VITAMINA-C.png",
+  "pagina": "https://web.archive.org/web/20221007171415/https://www.ntlabs.com.co/wp-content/uploads/2021/10/VITAMINA-C.png",
+  "titulo": "NT Labs oficial archivado VITAMINA-C.png",
+  "estado": "buena",
+  "problema": ""
+ },
+ "NLB018": {
+  "archivo": "/home/camilo/Escritorio/lumina health/catalogo/competencia/caza_1207/img/NLB018_1.jpg",
+  "url": "https://web.archive.org/web/20220416082743im_/https://www.ntlabs.com.co/wp-content/uploads/2021/10/CALCIO-1.jpg",
+  "pagina": "https://web.archive.org/web/20220416082743/https://www.ntlabs.com.co/wp-content/uploads/2021/10/CALCIO-1.jpg",
+  "titulo": "NT Labs oficial archivado CALCIO-1.jpg",
+  "estado": "buena",
+  "problema": ""
+ }
+}

@@ -1,0 +1,25 @@
+{
+  "codigo": "FIT028",
+  "nombre": "Vitagel Fitocol colágeno hidrolizado polvo 400 g",
+  "presentacion": "Frasco en polvo x 400 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Vitagel de la marca Fitocol, producto en polvo con colágeno hidrolizado.\nPresentación: frasco de polvo por 400 g.\nIngredientes: colágeno hidrolizado, maltodextrina, vitamina C, hidroxiprolina (aminoácido) e hidroxilisina (aminoácido).\nModo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/vitagel-400g-fitocol/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/05/Vitagel.webp",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/vitagel-400g-fitocol/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 11,
+  "ancho_cm": 11,
+  "alto_cm": 16,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

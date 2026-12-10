@@ -1,0 +1,37 @@
+{
+  "codigo": "JQN081",
+  "nombre": "Plenax Íntimo Gel 120 g Jaquin",
+  "presentacion": "Gel 120 g",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Plenax Íntimo de Jaquin de Francia. Gel íntimo.\nPresentación: gel por 120 g.\nIngredientes: Turnera diffusa leaf extract, lactic acid, hydroxyethyl cellulose, glycerin, disodium phosphate, sodium phosphate, 2-phenoxyethanol, sodium saccharin, flavor, water.\nModo de uso: aplicar en la zona íntima (zona vulvar) con ligeros masajes.\nAdvertencias: si observa irritación o reacción desfavorable, suspenda su uso.",
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/plenax-intimo-gel-120-gr-jaquin/",
+    "https://www.apotekanatural.com/product/plenax-gel-intimo-x120g-jaquin/",
+    "https://miproductonatural.com/product/plenax-intimo-gel-x-120-gr-jaquin/",
+    "https://drogueriaverdeynatural.com/tienda/plenax-intimo-jaquin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0875-Plenax-Intimo-Gel-120-gr-Jaquin-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/plenax-intimo-gel-120-gr-jaquin/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.apotekanatural.com/wp-content/uploads/2024/12/PLENAX-GEL-INTIMO-X120G-JAQUIN.jpg",
+      "pagina": "https://www.apotekanatural.com/product/plenax-gel-intimo-x120g-jaquin/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://miproductonatural.com/wp-content/uploads/2026/06/plenax-intimo-gel-120-g-jaquin.jpg",
+      "pagina": "https://miproductonatural.com/product/plenax-intimo-gel-x-120-gr-jaquin/"
+    }
+  ],
+  "peso_kg": 0.18,
+  "largo_cm": 6,
+  "ancho_cm": 4,
+  "alto_cm": 17,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

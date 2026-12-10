@@ -1,0 +1,205 @@
+[
+{
+"codigo": "EDV004",
+"id": "2365754",
+"nombre_actual": "Full Mach Jrb x500ml Edervit",
+"nombre": "Full Mach Jarabe 500 ml Edervit",
+"descripcion": "Full Mach de Edervit, bebida vigorizante 7 en 1 en presentación líquida, sabor natural a fresa.\nPresentación: frasco de 500 ml, aproximadamente 33 porciones.\nFórmula declarada por la fuente: borojó, chontaduro, maca, guaraná, té verde y tomate, enriquecida con vitaminas B1, B6, niacina, además de calcio, hierro y zinc.\nModo de uso: mezclar 1 cucharada o copita (aprox. 15 ml) en un vaso con agua o jugo. Tomar de 1 a 2 porciones al día."
+},
+{
+"codigo": "EDV016",
+"id": "2365764",
+"nombre_actual": "Colageno Edercolag x700gr Edervit",
+"nombre": "Colágeno Edercolag Edervit 700 g",
+"descripcion": "Colágeno hidrolizado Edercolag de Edervit, con cloruro de magnesio, en polvo.\nPresentación: 700 g.\nDosis recomendada según la ficha del producto: 2 cucharadas dosificadoras (30 g).\nProducto de la marca Edervit."
+},
+{
+"codigo": "EDV022",
+"id": "2365770",
+"nombre_actual": "Colageno Marino x 1000gr Edervit",
+"nombre": "Colágeno Marino 1000 g Edervit",
+"descripcion": "Colágeno hidrolizado de origen marino de Edervit, en polvo, de sabor neutro.\nPresentación: 1000 g.\nModo de uso: disolver 1 dosificador (aprox. 30 g) en agua, jugo o batido y consumir una vez al día.\nProducto de la marca Edervit."
+},
+{
+"codigo": "EDV027",
+"id": "2365775",
+"nombre_actual": "Kamastron x500ml Edervit",
+"nombre": "Kmastron Malteada Edervit 500 g",
+"descripcion": "Kmastron malteada de Edervit.\nPresentación: 500 gramos.\nAdvertencias según la ficha del producto: contenido elevado de cafeína, no es recomendable para personas sensibles a esta. No se recomienda mezclar con bebidas embriagantes. Producto para mayores de 14 años.\nProducto de la marca Edervit."
+},
+{
+"codigo": "LED014",
+"id": "2365857",
+"nombre_actual": "Cloruro Magnesio x30 Cap Ledmar",
+"nombre": "Cloruro Magnesio Vit D Ledmar x 30 cap",
+"descripcion": "Cloruro de magnesio con vitamina D3, calcio y fósforo de Ledmar, en cápsulas.\nPresentación: caja x 30 cápsulas.\nComponentes declarados por la fuente: magnesio (cloruro de magnesio), vitamina D3, calcio y fósforo.\nSegún la tienda, es un suplemento dietario a base de magnesio, vitamina D3, calcio y fósforo.\nProducto de la marca Ledmar."
+},
+{
+"codigo": "LED019",
+"id": "2365862",
+"nombre_actual": "Emulsion x250 ml Ledmar",
+"nombre": "Emulsión Ledmar Tropical x 250 ml",
+"descripcion": "Emulsión de Ledmar, sabor tropical.\nPresentación: 250 ml.\nSegún la fuente, aporta vitaminas A y D, calcio y fósforo.\nProducto de la marca Ledmar. Consulte la etiqueta del envase para la dosis y el modo de uso."
+},
+{
+"codigo": "LED025",
+"id": "2365868",
+"nombre_actual": "Neurolife Jrb x360ml Ledmar",
+"nombre": "Neurolife Jarabe 360 ml Ledmar",
+"descripcion": "Neurolife jarabe de Ledmar.\nPresentación: 360 ml.\nComposición declarada por la fuente: polifenoles enriquecido con hierro, vitaminas y minerales.\nProducto de la marca Ledmar. Consulte la etiqueta del envase para la dosis y el modo de uso."
+},
+{
+"codigo": "LED026",
+"id": "2365869",
+"nombre_actual": "Neurolife X30cap Ledmar",
+"nombre": "Neurolife 30 cápsulas Ledmar",
+"descripcion": "Neurolife cápsulas de Ledmar.\nPresentación: 30 cápsulas.\nComposición declarada por la fuente: lecitina, vitamina A, magnesio, vitamina C, taurina, hierro, vitamina E, zinc, biotina, calcio, cobre, vitamina B1, vitamina B2, vitamina B6 y vitamina K.\nModo de uso según la fuente: adultos tomar 2 cápsulas al día, preferiblemente con alguna comida.\nProducto de la marca Ledmar."
+},
+{
+"codigo": "LIS001",
+"id": "2365745",
+"nombre_actual": "Aceite de Almendras x115ml Lissia",
+"nombre": "Aceite Almendras y Semillas Uva 115 ml",
+"descripcion": "Aceite de almendras y semillas de uva de Lissia, producto cosmético para piel y cabello.\nPresentación: 115 ml.\nSegún el fabricante, es reconocido por sus propiedades emolientes e hidratantes, ideal para nutrir la piel y el cabello. Su fórmula ligera es perfecta para todo tipo de masajes y deja una sensación de frescura y bienestar. Actúa como emoliente y humectante.\nLissia, tienda oficial."
+},
+{
+"codigo": "LIS002",
+"id": "2365887",
+"nombre_actual": "Aceite de Coco x115ml Lissia",
+"nombre": "Aceite de Coco Lissia 115 ml",
+"descripcion": "Aceite de coco de Lissia, producto cosmético hidratante, ideal para todo tipo de masajes.\nPresentación: 115 ml.\nCon extracto de coco, puede usarse como loción corporal para evitar la resequedad de la piel.\nModo de uso según el fabricante: para masajes, realizar exfoliación del área a trabajar, aplicar el producto en el área de masaje y masajear de acuerdo con la técnica a utilizar. Se recomienda aplicarlo por lo menos tres veces por semana."
+},
+{
+"codigo": "LIS003",
+"id": "2365888",
+"nombre_actual": "Aceite Mano de Res x115ml Lissia",
+"nombre": "Aceite Mano de Res Lissia 115 ml",
+"descripcion": "Aceite con mano de res de Lissia, producto cosmético para cabello y piel.\nPresentación: 115 ml.\nSegún el fabricante, conserva la humedad del cabello evitando su resequedad, mantiene la piel y el cabello en buen estado y les aporta brillo y volumen, hidratando los cabellos muy secos y maltratados.\nModo de uso: aplicar suficiente cantidad de producto en la palma de las manos, frotar y depositar en las puntas del cabello. Dejar actuar hasta la siguiente lavada."
+},
+{
+"codigo": "LIS005",
+"id": "2365890",
+"nombre_actual": "Balsamo Embrion de Pato x425ml Lissia",
+"nombre": "Bálsamo Embrión de Pato Lissia 425 ml",
+"descripcion": "Bálsamo acondicionador con embrión de pato de Lissia, producto cosmético para el cabello.\nPresentación: 425 ml.\nSegún el fabricante, es un bálsamo enriquecido con extractos naturales, ideal para cabellos fuertemente maltratados, para lucir un cabello manejable; hidrata y acondiciona.\nModo de uso: colocar en la mano, aplicar sobre el cabello, reforzar en las puntas, masajear suavemente y luego enjuagar con abundante agua.\nNotificación sanitaria INVIMA: NSOC07682-02CO"
+},
+{
+"codigo": "LIS006",
+"id": "2365891",
+"nombre_actual": "Balsamo Equino x425ml Lissia",
+"nombre": "Bálsamo Equino Lissia 425 ml",
+"descripcion": "Bálsamo acondicionador equino de Lissia, producto cosmético para el cabello.\nPresentación: 425 ml.\nSegún el fabricante, combina humectantes y extractos naturales que brindan vitalidad y brillo al cabello, especialmente si está fuertemente maltratado, y lo deja manejable.\nModo de uso: colocar en la mano, aplicar sobre el cabello, reforzar en las puntas, masajear suavemente y luego enjuagar con abundante agua.\nNotificación sanitaria INVIMA: NSOC10799-03CO"
+},
+{
+"codigo": "LIS007",
+"id": "2365892",
+"nombre_actual": "Balsamo Mano de Res x425ml Lissia",
+"nombre": "Bálsamo Mano de Res Lissia 425 ml",
+"descripcion": "Bálsamo acondicionador con aceite de mano de res de Lissia, producto cosmético para el cabello.\nPresentación: 425 ml.\nSegún el fabricante, es un bálsamo enriquecido con extractos naturales, ideal para cabellos fuertemente maltratados, para lucir un cabello manejable; hidrata y acondiciona.\nModo de uso: colocar en la mano, aplicar sobre el cabello, reforzar en las puntas, masajear suavemente y luego enjuagar con abundante agua.\nNotificación sanitaria INVIMA: NSOC34872-96CO"
+},
+{
+"codigo": "LIS008",
+"id": "2365893",
+"nombre_actual": "Cera Moldeadora Pote 260ml Lissia",
+"nombre": "Cera Moldeadora Lissia 260 g",
+"descripcion": "Cera moldeadora para caballero de Lissia, producto cosmético para el cabello.\nPresentación: pote de 260 g.\nSegún el fabricante, moldea y fija todo tipo de cabello, ideal para peinados elaborados, y deja un estilo moderno de larga duración con keratina.\nModo de uso: aplicar sobre el cabello húmedo y moldear de acuerdo con el estilo deseado. Dejar secar."
+},
+{
+"codigo": "LIS010",
+"id": "2365894",
+"nombre_actual": "Crema Avena x410ml Lissia",
+"nombre": "Crema Avena Lissia x 410 ml",
+"descripcion": "Crema con avena para manos y cuerpo. Cosmético de la marca Lissia (Beauty Line from Lissia, Laboratorios Lissia).\nPresentación: 410 ml.\nSegún el fabricante, es ideal para mantener el cuerpo y las manos humectados y suaves, por su alto contenido de emolientes y humectantes.\nModo de uso: se recomienda utilizar el producto diariamente después del baño, aplicándolo sobre todo el cuerpo, especialmente sobre codos, tobillos y talones.\nLa tienda del fabricante lista esta crema en tamaños de 410 ml y 750 ml; este producto corresponde a la presentación de 410 ml."
+},
+{
+"codigo": "LIS011",
+"id": "2365895",
+"nombre_actual": "Crema Embrion Pato x410ml Lissia",
+"nombre": "Crema Embrión de Pato Lissia x 410 ml",
+"descripcion": "Crema perfumada con extractos de embrión de pato para manos y cuerpo. Cosmético de la marca Lissia (Beauty Line from Lissia, Laboratorios Lissia).\nPresentación: 410 ml.\nSegún el fabricante, está diseñada para suavizar, nutrir e hidratar la piel de manos y cuerpo, y la deja suave desde la primera aplicación. Combina extractos de embrión de pato, vitamina E y filtro solar.\nModo de uso: se recomienda utilizar el producto diariamente después del baño, aplicándolo sobre todo el cuerpo, especialmente sobre codos, tobillos y talones."
+},
+{
+"codigo": "LIS013",
+"id": "2365897",
+"nombre_actual": "Crema Peinar Ajo Biotina 290ml Lissia",
+"nombre": "Crema Peinar Ajo y Biotina 290 ml",
+"descripcion": "Crema para peinar con ajo y biotina, línea Ajo y Biotina. Cosmético de la marca Lissia (Beauty Line from Lissia, Laboratorios Lissia).\nPresentación: 290 ml.\nSegún el fabricante, está formulada para dar una fijación suave y flexible, controla el frizz y define rizos y ondas mientras defines tu estilo.\nModo de uso: para evitar el frizz y definir la fibra capilar, aplicar la crema para peinar. Dentro de la rutina Ajo y Biotina del fabricante se usa después del shampoo, el acondicionador y, si se desea, la mascarilla y la ampolleta de la misma línea.\nNotificación sanitaria INVIMA: NSOC22778-23CO"
+},
+{
+"codigo": "LIS021",
+"id": "2365903",
+"nombre_actual": "Shampo Cebolla x850ml Lissia",
+"nombre": "Shampoo Cebolla y Biotina x 850 ml",
+"descripcion": "Shampoo libre de sal con cebolla y biotina, línea Cebolla y Biotina. Cosmético de la marca Lissia (Beauty Line from Lissia, Laboratorios Lissia).\nPresentación: 850 ml.\nSegún el fabricante, retira suavemente las impurezas del cuero cabelludo y de la fibra capilar. Su principal efecto es antioxidante e hidratante, y aporta brillo y un agradable aroma. Menciona contenido de aminoácidos esenciales, omega 3, proteínas, vitaminas A, B y F, hierro y zinc.\nModo de uso: colócalo en la mano, aplícalo sobre el cabello húmedo, masajea suavemente y luego enjuaga. Repite si es necesario."
+},
+{
+"codigo": "LIS026",
+"id": "2365908",
+"nombre_actual": "Shampo Cebolla x425ml Lissia",
+"nombre": "Shampoo Cebolla y Biotina x 425 ml",
+"descripcion": "Shampoo libre de sal con cebolla y biotina, línea Cebolla y Biotina. Cosmético de la marca Lissia (Beauty Line from Lissia, Laboratorios Lissia).\nPresentación: 425 ml.\nSegún el fabricante, retira suavemente las impurezas del cuero cabelludo y de la fibra capilar. Su principal efecto es antioxidante e hidratante, y aporta brillo y un agradable aroma. Menciona contenido de aminoácidos esenciales, omega 3, proteínas, vitaminas A, B y F, hierro y zinc.\nModo de uso: colócalo en la mano, aplícalo sobre el cabello húmedo, masajea suavemente y luego enjuaga. Repite si es necesario."
+},
+{
+"codigo": "LIS027",
+"id": "2365909",
+"nombre_actual": "Shampo Control Caspa x425ml Lissia",
+"nombre": "Shampoo Control Caspa x 425 ml",
+"descripcion": "Shampoo de la línea Control Caspa. Cosmético de la marca Lissia (Beauty Line from Lissia, Laboratorios Lissia).\nPresentación: 425 ml.\nSegún el fabricante, es una fórmula que hidrata y acondiciona el cabello en el lavado diario, diseñada para la resequedad capilar y los signos visibles de la caspa.\nModo de uso: colócalo en la mano, aplícalo sobre el cabello húmedo, masajea suavemente y luego enjuaga. Repite si es necesario."
+},
+{
+"codigo": "LIS028",
+"id": "2365910",
+"nombre_actual": "Shampo Crece Pelo x425ml Lissia",
+"nombre": "Shampoo Crece Pelo x 425 ml",
+"descripcion": "Shampoo de la línea Crece Pelo, con multivitaminas A, E, C y H y Nano Provitamina B5. Cosmético de la marca Lissia (Beauty Line from Lissia, Laboratorios Lissia).\nPresentación: 425 ml.\nSegún el fabricante, está pensado para cabellos extremadamente maltratados o sometidos a procesos químicos; aporta brillo, elasticidad y flexibilidad al cabello.\nModo de uso: colócalo en la mano, aplícalo sobre el cabello húmedo, masajea suavemente y luego enjuaga. Repite si es necesario."
+},
+{
+"codigo": "LIS029",
+"id": "2365911",
+"nombre_actual": "Shampo Embrion de Pato x425ml Lissia",
+"nombre": "Shampoo Embrión de Pato x 425 ml",
+"descripcion": "Shampoo libre de sal con embrión de pato, línea Embrión de Pato. Cosmético de la marca Lissia (Beauty Line from Lissia, Laboratorios Lissia).\nPresentación: 425 ml.\nSegún el fabricante, es una mezcla de detergentes suaves diseñados para limpiar y retirar impurezas de todo tipo de cabello, devolviéndole brillo, suavidad y volumen natural.\nModo de uso: colócalo en la mano, aplícalo sobre el cabello húmedo, masajea suavemente y luego enjuaga. Repite si es necesario.\nNotificación sanitaria INVIMA: NSOC07679-02CO"
+},
+{
+"codigo": "LIS030",
+"id": "2365912",
+"nombre_actual": "Shampo Equino x425ml Lissia",
+"nombre": "Shampoo Equino x 425 ml",
+"descripcion": "Shampoo libre de sal con 12 extractos naturales, línea Equino. Cosmético de la marca Lissia (Beauty Line from Lissia, Laboratorios Lissia).\nPresentación: 425 ml.\nExtractos que declara el fabricante: equiseto, menta piperita, salvia, ortiga, romero, capilera, cayena, abedul, sauce, algas, levadura de cerveza y avena.\nSegún el fabricante, limpia y retira impurezas y grasa del cabello de manera profunda, suavemente sin maltratarlo, y le brinda vitalidad y brillo.\nModo de uso: colócalo en la mano, aplícalo sobre el cabello húmedo, masajea suavemente y luego enjuaga. Repite si es necesario.\nNotificación sanitaria INVIMA: NSOC10802-03CO"
+},
+{
+"codigo": "LIS032",
+"id": "2365914",
+"nombre_actual": "Shampo Keratina x560ml Lissia",
+"nombre": "Shampoo Keratina y Silicona 560 ml",
+"descripcion": "Shampoo libre de sal y sulfatos con keratina y silicona, línea Keratina y Silicona. Cosmético de la marca Lissia (Beauty Line from Lissia, Laboratorios Lissia).\nPresentación: 560 ml.\nSegún el fabricante, deja el cabello limpio, fácil de peinar, con volumen y agradable al tacto, con una deliciosa fragancia. Humecta e hidrata formando una capa protectora que facilita el peinado en seco y en húmedo.\nModo de uso: colócalo en la mano, aplícalo sobre el cabello húmedo, masajea suavemente y luego enjuaga. Repite si es necesario."
+},
+{
+"codigo": "LIS033",
+"id": "2365915",
+"nombre_actual": "Shampoo Mano de Res x425ml Lissia",
+"nombre": "Shampoo Mano de Res x 425 ml",
+"descripcion": "Shampoo libre de sal con aceite de mano de res y vitamina E, línea Mano de Res. Cosmético de la marca Lissia (Beauty Line from Lissia, Laboratorios Lissia).\nPresentación: 425 ml.\nSegún el fabricante, limpia el cabello y lo deja visiblemente más sano, con gran brillo y sedosidad.\nModo de uso: colócalo en la mano, aplícalo sobre el cabello húmedo, masajea suavemente y luego enjuaga. Repite si es necesario.\nNotificación sanitaria INVIMA: NSOC36202-97CO"
+},
+{
+"codigo": "LIS045",
+"id": "2365927",
+"nombre_actual": "Tintes 6-0 Lissia",
+"nombre": "Tinte en Crema Rubio Oscuro Natural 6-0",
+"descripcion": "Tinte permanente en crema Beauty Line from Lissia, tono Rubio Oscuro Natural 6-0. Enriquecido con extractos naturales, está formulado para mantener los colores intensos y vivos, aportando brillo y agradable fragancia durante la coloración.\nSegún el fabricante, contiene pigmentos puros que dan un color más profundo e intenso, con aceite de visón y proteína de trigo, y cobertura delicada y superior de las canas.\nPresentación: kit de tinte en crema, que se mezcla con crema reveladora.\nPrueba de sensibilidad: hacerla en el pliegue del codo con un poco de tinte y una gota de crema reveladora; dejar 24 horas sin tocar ni mojar la zona. Si no hay irritación, hinchazón ni enrojecimiento, puede usarse. La prueba es una precaución razonable, pero no descarta una reacción alérgica.\nModo de uso: usar barreras de protección personal y seccionar el cabello. Mezclar el tinte con la crema reveladora en un recipiente plástico, con brocha, hasta que sea homogénea; aplicar de inmediato sobre cabello seco, preferiblemente limpio, y dejar actuar 45 minutos. Desechar el sobrante. Enjuagar con abundante agua, aplicar el fijador de color 2 a 3 minutos y enjuagar de nuevo."
+},
+{
+"codigo": "LIS048",
+"id": "2365930",
+"nombre_actual": "Tintes 6-3 Lissia",
+"nombre": "Tinte Rubio Oscuro Dorado Brillante 6-3",
+"descripcion": "Tinte permanente en crema Beauty Line from Lissia, tono Rubio Oscuro Dorado Brillante 6-3. Enriquecido con extractos naturales, está formulado para mantener los colores intensos y vivos, aportando brillo y agradable fragancia durante la coloración.\nSegún el fabricante, contiene pigmentos puros que dan un color más profundo e intenso, con aceite de visón y proteína de trigo, y cobertura delicada y superior de las canas.\nPresentación: kit de tinte en crema, que se mezcla con crema reveladora.\nPrueba de sensibilidad: hacerla en el pliegue del codo con un poco de tinte y una gota de crema reveladora; dejar 24 horas sin tocar ni mojar la zona. Si no hay irritación, hinchazón ni enrojecimiento, puede usarse. La prueba es una precaución razonable, pero no descarta una reacción alérgica.\nModo de uso: usar barreras de protección personal y seccionar el cabello. Mezclar el tinte con la crema reveladora en un recipiente plástico, con brocha, hasta que sea homogénea; aplicar de inmediato sobre cabello seco, preferiblemente limpio, y dejar actuar 45 minutos. Desechar el sobrante. Enjuagar con abundante agua, aplicar el fijador de color 2 a 3 minutos y enjuagar de nuevo."
+},
+{
+"codigo": "LIS049",
+"id": "2365931",
+"nombre_actual": "Tintes 6-4 Lissia",
+"nombre": "Tinte en Crema Rojo Pasión 6-4 Lissia",
+"descripcion": "Tinte permanente en crema Beauty Line from Lissia, tono Rojo Pasión 6-4. Enriquecido con extractos naturales, está formulado para mantener los colores intensos y vivos, aportando brillo y agradable fragancia durante la coloración.\nSegún el fabricante, contiene pigmentos puros que dan un color más profundo e intenso, con aceite de visón y proteína de trigo, y cobertura delicada y superior de las canas.\nPresentación: kit de tinte en crema, que se mezcla con crema reveladora.\nPrueba de sensibilidad: hacerla en el pliegue del codo con un poco de tinte y una gota de crema reveladora; dejar 24 horas sin tocar ni mojar la zona. Si no hay irritación, hinchazón ni enrojecimiento, puede usarse. La prueba es una precaución razonable, pero no descarta una reacción alérgica.\nModo de uso: usar barreras de protección personal y seccionar el cabello. Mezclar el tinte con la crema reveladora en un recipiente plástico, con brocha, hasta que sea homogénea; aplicar de inmediato sobre cabello seco, preferiblemente limpio, y dejar actuar 45 minutos. Desechar el sobrante. Enjuagar con abundante agua, aplicar el fijador de color 2 a 3 minutos y enjuagar de nuevo."
+}
+]

@@ -1,0 +1,99 @@
+03:22:22 OK potassium-vitaminas-h-america-x-60-sof-hty071 Nano Banana 3 27s
+03:23:08 OK red-krill-1000-mg-h-america-x-30-sof-hty075 Nano Banana 3 25s
+03:24:04 OK spirulina-400-mg-h-america-x-90-sof-hty081 Nano Banana 3 37s
+03:24:50 OK triple-omega-369-h-america-x-60-sof-hty086 Nano Banana 3 30s
+03:25:55 OK vitaday-multivitaminico-h-america-x-60-hty090 Nano Banana 3 47s
+03:26:42 OK vitamina-c-1000-zinc-h-america-x-100-hty093 Nano Banana 3 29s
+03:27:32 OK zinc-quelado-40-mg-h-america-x-100-tab-hty104 Nano Banana 3 31s
+03:28:13 OK coq10-200mg-h-america-x30-softgels-hty106 Nano Banana 3 23s
+03:29:02 OK selenium-200-mcg-h-america-x-100-tab-hty108 Nano Banana 3 31s
+03:30:09 OK duovit-d3-k2-h-america-x-100-sof-hty116 Nano Banana 3 52s
+03:30:47 OK whitone-l-glutation-500mg-h-a-x30-hty117 Nano Banana 3 22s
+03:31:40 OK coconut-oil-3000-h-america-x-90-sof-hty121 Nano Banana 3 35s
+03:32:34 OK b-100-complex-h-america-x-50-tab-hty130 Nano Banana 3 38s
+03:33:24 OK collagen-biotin-h-america-x-60-sof-hty020 Nano Banana 3 31s
+03:34:41 OK colostrum-650mg-healthy-america-x60-hty021 Nano Banana 3 59s
+03:35:36 OK methyl-b12-2000-h-america-x-100-mast-hty057 Nano Banana 3 37s
+03:36:25 OK super-magnesium-400-h-america-x-100-sof-hty083 Nano Banana 3 29s
+03:37:07 OK absorb-d3-2000-ui-h-america-x-100-sof-hty096 Nano Banana 3 24s
+03:37:46 OK enzymax-healthy-america-x-60-cap-hty105 Nano Banana 3 19s
+03:38:36 OK capell-healthy-america-x-60-cap-hty015 Nano Banana 3 33s
+03:39:32 OK reswine-260-mg-h-america-x-60-cap-hty078 Nano Banana 3 35s
+03:40:11 OK sporogenex-h-america-x-30-sof-hty126 Nano Banana 3 22s
+03:41:02 OK peptidrol-h-america-x-30-cap-hty122 Nano Banana 3 34s
+03:42:06 OK aloe-y-vitamina-e-n-systems-x-60-cap-sis001 Nano Banana 3 45s
+03:42:55 OK retinol-y-q10-n-systems-x-60-cap-sis050 Nano Banana 3 31s
+03:43:43 OK renew-hair-argan-n-systems-x-60-cap-sis049 Nano Banana 3 31s
+03:44:20 OK wrinkle-out-n-systems-x-60-cap-sis114 Nano Banana 3 21s
+03:45:11 OK antioxiplus-n-systems-x-60-sof-sis076 Nano Banana 3 33s
+03:45:46 OK lsina-n-systems-x-60-sof-sis104 Nano Banana 3 19s
+03:46:34 OK lion-s-mane-1000mg-nat-systems-x60-sis124 Nano Banana 3 31s
+03:47:20 OK shilajit-1000mg-natural-sys-x60-sis125 Nano Banana 3 29s
+03:48:10 OK collagen-plus-vit-c-mns-x100-softgels-sis021 Nano Banana 3 33s
+03:48:48 OK l-glutamina-1000-n-systems-x-60-sof-sis086 Nano Banana 3 21s
+03:49:35 OK bcaa-750mg-mns-x120-softgels-sis090 Nano Banana 3 31s
+03:50:26 OK silinat-plus-silicio-mns-gotas-60ml-sis130 Nano Banana 3 34s
+03:51:12 OK macasource-maca-funat-x60-capsulas-fun058 Nano Banana 3 29s
+03:52:03 OK turmeric-curcuma-1100-funat-x-60-cap-fun067 Nano Banana 3 31s
+03:52:53 OK gomitas-colageno-biotina-funat-x45-fun045 Nano Banana 3 31s
+03:53:29 OK gomitas-citrato-magnesio-funat-112-5-g-fun082 Nano Banana 3 19s
+03:58:48 FALLA gomitas-vit-c-zinc-funat-x45-fun046 intento 1: No image appeared within 300s
+04:01:16 FALLA gomitas-vit-c-zinc-funat-x45-fun046 intento 2: page.evaluate: Execution context was destroyed, most likely because of a navigation
+04:06:52 FALLA freshlypausia-complex-freshly-x-60-cap-fre090 intento 1: No image appeared within 300s
+04:13:15 FALLA freshlypausia-complex-freshly-x-60-cap-fre090 intento 2: No image appeared within 300s
+04:19:00 FALLA aceite-higado-bacalao-freshly-x60-fre008 intento 1: No image appeared within 300s
+04:22:07 FALLA aceite-higado-bacalao-freshly-x60-fre008 intento 2: locator.waitFor: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('div.ProseMirror') to be visible
+
+04:24:02 FALLA hierro-forte-freshly-x-50-cap-fre196 intento 1: Chrome started but CDP port 9333 did not answer within 15s
+04:25:41 FALLA hierro-forte-freshly-x-50-cap-fre196 intento 2: Chrome started but CDP port 9333 did not answer within 15s
+04:27:07 FALLA cloruro-de-magnesio-freshly-x-50-cap-fre032 intento 1: Chrome started but CDP port 9333 did not answer within 15s
+04:33:11 FALLA cloruro-de-magnesio-freshly-x-50-cap-fre032 intento 2: No image appeared within 300s
+04:38:53 FALLA lecitina-soya-1200mg-botanitas-x100-bot012 intento 1: No image appeared within 300s
+04:44:05 FALLA lecitina-soya-1200mg-botanitas-x100-bot012 intento 2: No image appeared within 300s
+04:49:46 FALLA bwell-probiotics-n-systems-x-30-sobres-sis009 intento 1: No image appeared within 300s
+04:55:01 FALLA bwell-probiotics-n-systems-x-30-sobres-sis009 intento 2: No image appeared within 300s
+05:01:00 FALLA colostrum-c-c-vainilla-n-systems-300-g-sis118 intento 1: No image appeared within 300s
+05:06:39 FALLA colostrum-c-c-vainilla-n-systems-300-g-sis118 intento 2: No image appeared within 300s
+05:07:25 FALLA mieltertos-noche-nf-25-sobres-x15-g-fre132 intento 1: page.waitForEvent: Timeout 10000ms exceeded while waiting for event "filechooser"
+=========================== logs ===========================
+waiting for event "filechooser"
+=========================
+05:09:49 FALLA mieltertos-noche-nf-25-sobres-x15-g-fre132 intento 2: browserType.connectOverCDP: Timeout 120000ms exceeded.
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9333
+  - <ws connecting> ws://127.0.0.1:9333/devtools/browser/a631c5f
+05:11:28 FALLA citrato-magnesio-n-freshly-400-g-fre205 intento 1: Chrome started but CDP port 9333 did not answer within 15s
+05:12:36 FALLA citrato-magnesio-n-freshly-400-g-fre205 intento 2: locator.waitFor: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('div.ProseMirror') to be visible
+
+05:14:07 FALLA citrato-potasio-n-freshly-500-g-fre210 intento 1: Chrome started but CDP port 9333 did not answer within 15s
+(node:20724) TimeoutNegativeWarning: -12116.533000000753 is a negative number.
+Timeout duration was set to 1.
+(Use `node --trace-warnings ...` to show where the warning was created)
+05:24:40 FALLA citrato-potasio-n-freshly-500-g-fre210 intento 2: No image appeared within 300s
+05:27:13 FALLA curkama-curcuma-polvo-170-g-jaquin-jqn083 intento 1: locator.waitFor: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('div.ProseMirror') to be visible
+
+05:31:02 FALLA curkama-curcuma-polvo-170-g-jaquin-jqn083 intento 2: browserType.connectOverCDP: Timeout 120000ms exceeded.
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9333
+  - <ws connecting> ws://127.0.0.1:9333/devtools/browser/a631c5f
+05:34:52 FALLA relacha-roja-polvo-200-g-jaquin-jqn087 intento 1: browserType.connectOverCDP: Timeout 120000ms exceeded.
+Call log:
+  - <ws preparing> retrieving websocket url from http://127.0.0.1:9333
+  - <ws connecting> ws://127.0.0.1:9333/devtools/browser/a631c5f
+05:41:19 FALLA relacha-roja-polvo-200-g-jaquin-jqn087 intento 2: No image appeared within 300s
+05:46:53 FALLA fybofort-forte-prebioticos-nf-400-g-fre094 intento 1: No image appeared within 300s
+05:51:59 FALLA fybofort-forte-prebioticos-nf-400-g-fre094 intento 2: No image appeared within 300s
+05:57:19 FALLA stevia-polvo-natural-freshly-200-g-fre153 intento 1: No image appeared within 300s
+06:01:32 FALLA stevia-polvo-natural-freshly-200-g-fre153 intento 2: page.evaluate: Execution context was destroyed, most likely because of a navigation
+06:07:16 FALLA funasure-reishi-funat-vainilla-400-g-fun075 intento 1: No image appeared within 300s
+06:12:31 FALLA funasure-reishi-funat-vainilla-400-g-fun075 intento 2: No image appeared within 300s
+06:17:51 FALLA pocimax-reino-fungi-nf-200-g-fre221 intento 1: No image appeared within 300s
+06:22:59 FALLA pocimax-reino-fungi-nf-200-g-fre221 intento 2: No image appeared within 300s
+06:28:19 FALLA colageno-cutix-nt-labs-700-g-nlb032 intento 1: No image appeared within 300s
+06:33:24 FALLA colageno-cutix-nt-labs-700-g-nlb032 intento 2: No image appeared within 300s

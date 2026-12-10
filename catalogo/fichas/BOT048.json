@@ -1,0 +1,31 @@
+{
+  "codigo": "BOT048",
+  "nombre": "Citrato de potasio Botanitas polvo 250 g limón",
+  "presentacion": "Polvo x 250 g, sabor limón",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "K-Citrate Botanitas: citrato de potasio en mezcla en polvo para preparar bebida a base de zumo de frutas, con sabor a limonada.\nPresentación: envase de 250 g, 50 porciones por envase.\nComposición: citrato de potasio, zumo de frutas y sabor a limón.\nModo de uso: disolver una cucharada del polvo en un vaso de agua (aproximadamente 200 ml), mezclar hasta completa disolución y beber de inmediato. Se recomienda tomar una vez al día en la mañana o según las indicaciones de un profesional de la salud.",
+  "fuentes_descripcion": [
+    "https://ecofarma.co/producto/botanitas-k-citrate-citrato-de-potasio-mezcla-en-polvo-lata-x-250-gr-sabor-a-limon/",
+    "https://www.misvitaminas.com.co/k-citrate-limon-250-g-botanitas",
+    "https://farmawell.co/producto/citrato-de-potasio-250-g-botanitas/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://ecofarma.co/wp-content/uploads/2026/03/BOTANITAS-K-CITRATE-CITRATO-DE-POTASIO-MEZCLA-EN-POLVO-LATA-x-250-GR-SABOR-A-LIMON.webp",
+      "pagina": "https://ecofarma.co/producto/botanitas-k-citrate-citrato-de-potasio-mezcla-en-polvo-lata-x-250-gr-sabor-a-limon/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://farmawell.co/wp-content/uploads/2025/05/CITRATO-DE-POTASIO-250-GR-BOTANITAS.webp",
+      "pagina": "https://farmawell.co/producto/citrato-de-potasio-250-g-botanitas/"
+    }
+  ],
+  "peso_kg": 0.35,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

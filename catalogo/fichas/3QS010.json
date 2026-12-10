@@ -1,0 +1,25 @@
+{
+  "codigo": "3QS010",
+  "nombre": "Nutrix Jr 3Q sabor vainilla 1000 g",
+  "presentacion": "1000 g, 50 porciones",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Nutrix Jr de 3Q, sabor artificial a vainilla.\nPresentación: 1000 gramos, 50 porciones.\nIngredientes declarados: banano en polvo (3 g), albúmina de huevo (2 g), L-leucina (1 g), L-valina (1 g) y L-arginina (500 mg). También menciona yema de huevo y proteína de suero.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://alimenticios3q.com/producto/nutrix-jr/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://alimenticios3q.com/wp-content/uploads/2025/08/nutrix-1.png",
+      "pagina": "https://alimenticios3q.com/producto/nutrix-jr/"
+    }
+  ],
+  "peso_kg": 1.15,
+  "largo_cm": 14,
+  "ancho_cm": 14,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

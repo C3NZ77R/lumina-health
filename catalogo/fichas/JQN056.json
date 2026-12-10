@@ -1,0 +1,31 @@
+{
+  "codigo": "JQN056",
+  "nombre": "Retarquin Spray Jaquin de Francia 30 ml",
+  "presentacion": "Spray 30 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Retarquin es un producto en spray de uso sublingual de la marca Jaquin de Francia.\nPresentación: spray de 30 ml.\nModo de uso: aplicar 4 puff debajo de la lengua 3 veces al día (mañana, tarde y noche), preferiblemente con el estómago vacío o antes de cada comida.\nConservar el producto en un lugar fresco y seco.\nComposición y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/retarquin-spray-jaquin-de-francia-30ml/",
+    "https://misnaturales.com/tienda/retarquin-30-ml-jaquin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/RETARQUIN_X_30_ML_JAQUIN-1.webp",
+      "pagina": "https://www.hebevital.com.co/product/retarquin-spray-jaquin-de-francia-30ml/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0835-Retarquin-30-mL-Jaquin-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/retarquin-30-ml-jaquin/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

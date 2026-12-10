@@ -1,0 +1,25 @@
+{
+  "codigo": "FIT014",
+  "nombre": "Passiflora Fitocol gotas 60 ml",
+  "presentacion": "Frasco gotero x 60 ml",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Passiflora de la marca Fitocol, en gotas.\nPresentación: frasco por 60 ml.\nComposición: pasiflora.\nProducto de venta libre.\nModo de uso y advertencias: consultar la etiqueta del producto.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/passiflora-x-60-ml-fitocol/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/03/Passiflora-Fitocol.webp",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/passiflora-x-60-ml-fitocol/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

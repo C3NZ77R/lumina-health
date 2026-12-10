@@ -1,0 +1,40 @@
+{
+  "codigo": "FUN074",
+  "nombre": "Clorofixa Plus (Clorofila Plus) Funat 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "alimento",
+  "registro": "RSA-0034414-2024",
+  "descripcion": "Clorofixa Plus (Clorofila Plus) de la marca Funat, bebida líquida con sabor natural a menta.\nPresentación: frasco por 240 ml.\nComposición: Bebida a base de agua sin azúcar añadida con mezcla de espinaca, alfalfa, spirulina, brócoli y moringa.\nModo de uso: mezclar una cucharada en medio vaso de agua.\nCaracterísticas: sin azúcar añadida y con sabor natural a menta.\nAdvertencias: indicado para personas a partir de los 12 años.\n\nRegistro sanitario INVIMA: RSA-0034414-2024",
+  "fuentes_descripcion": [
+    "https://funat.co/producto/clorofixa-plus-por-240-ml/",
+    "https://www.falabella.com.co/falabella-co/product/149488186/ALIMENTO-LIQUIDO-CON-VITAMINAS-X-240-ML.-CLOROFILA-PLUS-FUNAT"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/09/clorofixaplus240ml_7706849115815_1_1200x1200_ALIMENTACIONSALUDABLE_funat_col-1.jpg",
+      "pagina": "https://funat.co/producto/clorofixa-plus-por-240-ml/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/09/clorofixaplus240ml_7706849115815_2_1200x1200_ALIMENTACIONSALUDABLE_funat_col.jpg",
+      "pagina": "https://funat.co/producto/clorofixa-plus-por-240-ml/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/149488187_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/149488186/ALIMENTO-LIQUIDO-CON-VITAMINAS-X-240-ML.-CLOROFILA-PLUS-FUNAT"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://media.falabella.com/falabellaCO/149488187_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/149488186/ALIMENTO-LIQUIDO-CON-VITAMINAS-X-240-ML.-CLOROFILA-PLUS-FUNAT"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "revisar",
+  "nota": "desde catálogo (workflow) | dos fotos son de la presentación de 500 ml; el producto es 240 ml"
+}

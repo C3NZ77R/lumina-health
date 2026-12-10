@@ -1,0 +1,36 @@
+{
+  "codigo": "SIS114",
+  "nombre": "Wrinkle Out Millenium Natural Systems x 60 Twist Caps",
+  "presentacion": "Frasco x 60 aplicaciones (twist caps / perlas monodosis)",
+  "tipo": "cosmetico",
+  "registro": "NSOC79495-17CO",
+  "descripcion": "Wrinkle Out es una crema emoliente facial en perlas monodosis (twist caps) de la marca Millenium Natural Systems.\n\nPresentación: frasco por 60 twist caps (aplicaciones individuales).\n\nSegún el fabricante, es una crema emoliente y humectante para pieles secas que evita la profundización de las arrugas o líneas de expresión y ayuda a recuperar la luminosidad, apariencia y suavidad de la piel del rostro y el cuello.\n\nIngredientes según la etiqueta: cyclopentasiloxane, dimethiconol, beeswax, sorbitan stearate, aqua, Carthamus tinctorius (safflower) seed oil, tocopheryl acetate, niacinamide, Borago officinalis seed oil, retinyl palmitate, ceramide 2, stearic acid, cholesterol, panthenyl ethyl ether, parfum, bisabolol, farnesol, sodium hyaluronate.\n\nModo de uso: se recomienda en la noche, con la cara bien lavada. Recorte o gire la punta de la perla, aplique una cantidad en la yema de los dedos y extienda con movimientos circulares suaves.\n\nPrecauciones: para uso externo solamente, no ingerir. Evite el contacto con los ojos. Manténgase fuera del alcance de los niños.\n\nNotificación sanitaria INVIMA: NSOC79495-17CO",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/dermocosmetico-wrinkle-out-60-twist-caps-mns/",
+    "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/wrinkle-out-x-60-Twist-Caps-vista-posterior.webp",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20129256"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Wrinkle-out-x-60-Twist-Caps-vita-frontal.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-wrinkle-out-60-twist-caps-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/wrinkle-out-x-60-Twist-Caps-vista-posterior.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-wrinkle-out-60-twist-caps-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/wrinkle-out-x-60-Twist-Caps-infografia.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-wrinkle-out-60-twist-caps-mns/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "Fotos y datos de la tienda oficial (x60 twist caps)."
+}

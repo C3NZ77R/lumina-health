@@ -1,0 +1,33 @@
+{
+  "codigo": "BOT064",
+  "nombre": "Crema de Caléndula Botanitas x 60 g",
+  "presentacion": "Tubo x 60 g",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Crema de Caléndula de Botanitas (Laboratorios Medick) para el cuidado de la piel.\nPresentación: tubo de crema por 60 g.\nIngredientes, entre otros: Calendula officinalis, glyceryl stearate, cetearyl alcohol, stearic acid, sodium methylparaben, sodium propylparaben e imidazolidinyl urea.\nAplicada de forma constante, hidrata y mantiene suaves las pieles secas y ásperas.\nModo de uso: aplicar suficiente crema, masajeando circularmente hasta su total absorción. Repetir 2 o 3 veces al día.\nAdvertencias: no usar en caso de alergia a la caléndula o a cualquiera de los ingredientes. Si se presenta una reacción adversa, suspender su uso y consultar a un dermatólogo.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/crema-de-calendula-botanitas/",
+    "https://miproductonatural.com/product/crema-de-calendula-60-gr-botanitas/",
+    "https://naturistavirtual.com/producto/crema-de-calendula-60-gr-botanitas/",
+    "https://vidanut.com/producto/crema-de-calendula/",
+    "https://ecofarma.co/producto/botanitas-crema-de-calendula-x60g/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2019/12/crema-calendula-01web.jpg",
+      "pagina": "https://vidanut.com/producto/crema-de-calendula/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://ecofarma.co/wp-content/uploads/2024/11/BOTANITAS-CREMA-DE-CALENDULA-X60G-1.jpg",
+      "pagina": "https://ecofarma.co/producto/botanitas-crema-de-calendula-x60g/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 16,
+  "ancho_cm": 5,
+  "alto_cm": 4,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

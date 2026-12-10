@@ -1,0 +1,36 @@
+{
+  "codigo": "FRE145",
+  "nombre": "Paratos Jarabe Expectorante Hedera Helix Sabor Miel Natural Freshly x 240 ml",
+  "presentacion": "Frasco x 240 ml en caja",
+  "tipo": "fitoterapeutico",
+  "registro": "PFM2025-0001794-R1",
+  "descripcion": "Paratos es un jarabe fitoterapéutico de la marca Natural Freshly, sabor miel, elaborado con extracto de hojas de hiedra (Hedera helix L.). Sin alcohol, sin colorantes y sin azúcar, según el empaque.\n\nPresentación: frasco por 240 ml en caja.\n\nComposición: cada 100 ml contienen extracto de hojas de hiedra desecada (Hedera helix L.) 0,7 %; excipientes c.s.p. 100 ml.\n\nUso terapéutico según el empaque: expectorante.\n\nPosología según el empaque: niños de 2 a 7 años, 2,5 ml (media cucharadita) 3 veces al día. Niños mayores de 7 años, 5 ml (una cucharadita) 3 veces al día. Adultos, 5 a 7,5 ml 3 veces al día.\n\nLeer las contraindicaciones y advertencias impresas en el empaque antes de consumir. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: PFM2025-0001794-R1\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://colsubsidio.vteximg.com.br/arquivos/ids/205802/7707232097459-1.jpg",
+    "https://www.drogueriascolsubsidio.com/paratos-jarabe-miel-7707232097459/p",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20028784"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://coopidrogas.vteximg.com.br/arquivos/ids/36915676/paratos-hedera-helix-240-ml.jpg",
+      "pagina": "https://www.farmaexpress.com/expectorante-paratos-hedera-helix-50-capsulas-200042642/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/205802/7707232097459-1.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/paratos-jarabe-miel-7707232097459/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/205803/7707232097459-2.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/paratos-jarabe-miel-7707232097459/p"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "Composición, uso y posología leídos del lateral de la caja (imagen 2, texto pequeño). Se omitió «coadyuvante en el tratam. de la tos» del empaque por palabra vetada. El nombre de bodega dice «antitusivo» pero el empaque dice «jarabe expectorante»; se usó el sabor miel (único hallado): confirmar sabor en bodega. Contraindicaciones no legibles en la fuente. Imágenes 2 y 3 de Colsubsidio traen al pie el texto legal de fitoterapéutico."
+}

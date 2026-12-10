@@ -1,0 +1,14 @@
+Subido a Dropi el 28/11 por carga masiva (todo PRIVADO):
+T01_fotos_50.xlsx: 50
+T02_fotos_50.xlsx: 50
+T03_fotos_50_p1.xlsx: 49
+T04_fotos_50.xlsx: 50
+T05_fotos_50.xlsx: 50
+T06_fotos_48.xlsx: 48
+P01_foto_pendiente_100.xlsx: 100
+P02_foto_pendiente_100.xlsx: 100
+P03_foto_pendiente_100.xlsx: 100
+P04_foto_pendiente_100.xlsx: 100
+P05_foto_pendiente_75.xlsx: 75
++ PRUEBA_reglas_4: BOT028 3QS002 BOT085 3QS010
+Total en Dropi al terminar: 1092

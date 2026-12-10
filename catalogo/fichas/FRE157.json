@@ -1,0 +1,30 @@
+{
+  "codigo": "FRE157",
+  "nombre": "Venasfull Max Forte 500 mg x 30 Cápsulas",
+  "presentacion": "Caja x 30 cápsulas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Venasfull Max Forte 500 mg es un producto en cápsulas de la marca Natural Freshly, elaborado con castaño de indias.\nPresentación: caja por 30 cápsulas, de administración oral.\nComposición: extracto de castaño de indias como ingrediente activo, con excipientes.\nModo de uso: una cápsula al día, preferiblemente en la mañana, con un vaso de agua. Siga la dosis indicada.\nAdvertencias: consulte a un médico o profesional de la salud antes de iniciar su uso, especialmente en caso de embarazo, lactancia o si está bajo manejo médico. Evite automedicarse.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7707232093420-venasfull-max-forte-500mg-caja-x-30-capsulas-1/p",
+    "https://ecofarma.co/producto/venasfull-max-forte-500mg-cx30cap-castano-de-indiasnatural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/230304/7707232093420_1_VENASFULL-MAX-FORTE-500MG-CAJA-X-30-CAPSULAS.jpg",
+      "pagina": "https://www.locatelcolombia.com/7707232093420-venasfull-max-forte-500mg-caja-x-30-capsulas-1/p"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://ecofarma.co/wp-content/uploads/2024/11/VENASFULL-MAX-FORTE-500MG-CX30CAP-CASTANO-DE-INDIASNATURAL-FRESHLY-1.webp",
+      "pagina": "https://ecofarma.co/producto/venasfull-max-forte-500mg-cx30cap-castano-de-indiasnatural-freshly/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "revisar",
+  "nota": "desde catálogo (workflow) | rechazada por el revisor (ronda 3): cruce o composición sin confirmar"
+}

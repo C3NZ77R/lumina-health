@@ -1,0 +1,36 @@
+{
+  "codigo": "HTY075",
+  "nombre": "Red Krill Oil 1.000 mg Healthy America x 30 Softgels",
+  "presentacion": "Caja con frasco x 30 cápsulas blandas (softgels)",
+  "tipo": "suplemento",
+  "registro": "SD2026-0002984-R1",
+  "descripcion": "Red Krill es un suplemento dietario en cápsulas blandas de Healthy America elaborado con aceite de krill, un pequeño crustáceo rojo similar al camarón.\n\nPresentación: caja con frasco por 30 cápsulas blandas (softgels), para 30 días según el empaque.\n\nContenido: aceite de krill rojo (Euphausia superba) 1.000 mg por cápsula blanda. El aceite de krill es fuente de ácidos grasos omega-3 unidos a fosfolípidos y contiene astaxantina. El empaque indica que no deja olor ni sabor a pescado.\n\nModo de uso: tomar 1 cápsula blanda al día, con una comida principal. No exceder la porción recomendada.\n\nAdvertencias: contiene crustáceos (krill); no consumir en caso de alergia a mariscos. Consulte a su médico antes de usarlo si toma anticoagulantes u otros medicamentos. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2026-0002984-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/751273778157-red-krill-oil-1000mg-x-30-capsulas-1/p",
+    "https://www.drogueriascolsubsidio.com/red-krill-1000-mg-capsula-blanda-751273778157/p",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20057136"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/225884/751273778157_1_RED-KRILL-OIL-1000MG-X-30-CAPSULAS.jpg",
+      "pagina": "https://www.locatelcolombia.com/751273778157-red-krill-oil-1000mg-x-30-capsulas-1/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/203125/1223711_RED%20KRILL%201.000MG%20CJX30CAP%20HA_751273778157.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/red-krill-1000-mg-capsula-blanda-751273778157/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://drogueriascafam.vteximg.com.br/arquivos/ids/179168/comprar-en-cafam-red-krill-1000-mg-caja-con-30-capsulas-blandas-precio.jpg.jpg",
+      "pagina": "https://www.drogueriascafam.com.co/red-krill--1262192/p"
+    }
+  ],
+  "peso_kg": 0.163,
+  "largo_cm": 9,
+  "ancho_cm": 6,
+  "alto_cm": 10,
+  "estado": "ficha_lista",
+  "nota": "Sin tabla nutricional legible: no se incluyeron cantidades de EPA/DHA/fosfolípidos/astaxantina (Colsubsidio publica 300 mg EPA + 250 mg DHA, cifra dudosa para 1.000 mg de krill; verificar contra la etiqueta física). La advertencia de alergia a mariscos se deduce del ingrediente, no de una foto de la etiqueta. Fuentes: Locatel y Colsubsidio; sitio oficial healthyamerica.co no disponible (dominio estacionado). Peso y medidas reales de Locatel."
+}

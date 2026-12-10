@@ -1,0 +1,26 @@
+{
+  "codigo": "JQN027",
+  "nombre": "Grifatopatique Jaquin de Francia x20 cápsulas",
+  "presentacion": "Frasco x 20 cápsulas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Grifatopatique de Jaquin de Francia.\nPresentación: frasco por 20 cápsulas.\nComposición: embrión de pato liofilizado, concentrado de frutos de cereza acerola (Malpighia glabra), propóleo en polvo, hongo shiitake y hongo maitake.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/grifatopatique-20-caps-jaquin/",
+    "https://drogueriaverdeynatural.com/tienda/grifatopatique-jaquin-de-francia/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0824-Grifatopatique-20-caps-Jaquin-misnaturales-tienda-naturista-medellin-colombia-2.png",
+      "pagina": "https://misnaturales.com/tienda/grifatopatique-20-caps-jaquin/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

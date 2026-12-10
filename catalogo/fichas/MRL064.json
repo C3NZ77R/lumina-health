@@ -1,0 +1,25 @@
+{
+  "codigo": "MRL064",
+  "nombre": "Romi Colágeno Marino Hidrolizado Mineralin x 500 g",
+  "presentacion": "Bolsa x 500 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Romi Colágeno Marino Hidrolizado de la marca Mineralin.\nPresentación: x 500 g de mezcla en polvo granulado para preparar bebida.\nComposición: colágeno hidrolizado marino tipo 1 y 2, péptidos de colágeno, biotina, vitamina E, FOS, luteína, glicina, resveratrol, vitamina C, niacina, calcio, magnesio, vitamina D3, cloruro de magnesio, vitaminas A, B1, B2, B6, B12, D3 y stevia.\nModo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://tu.mineralin.com.co/producto/romi-colageno-marino-hidrolizado-500gr/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://tu.mineralin.com.co/wp-content/uploads/2024/07/COLMARINO500G_FRENTE.png",
+      "pagina": "https://tu.mineralin.com.co/producto/romi-colageno-marino-hidrolizado-500gr/"
+    }
+  ],
+  "peso_kg": 0.55,
+  "largo_cm": 18,
+  "ancho_cm": 8,
+  "alto_cm": 26,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

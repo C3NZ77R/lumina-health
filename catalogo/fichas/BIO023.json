@@ -1,0 +1,52 @@
+{
+  "codigo": "BIO023",
+  "nombre": "Gelicol Colágeno Hidrolizado Biopronat polvo 1000 g",
+  "presentacion": "Polvo, 1000 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Gelicol de Biopronat, alimento en polvo con colágeno hidrolizado, péptidos, vitaminas y minerales; contiene biotina, niacina y magnesio.\nPresentación: 1000 g.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/colageno-gelicol/",
+    "https://www.hebevital.com.co/product/gelicol-biopronat-colageno-hidrolizado-1000g/",
+    "https://naturistaacosta.com/producto/gelicol-colageno-hidrolizado-biopronat-1000g/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2024/08/GELICOL.png",
+      "pagina": "https://jardinencantadopasto.com/producto/colageno-gelicol/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/05/img_1613-scaled-1.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/colageno-gelicol/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/05/img_1615-scaled-1.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/colageno-gelicol/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/05/img_1614-scaled-1.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/colageno-gelicol/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/gelicol-colageno-hidrolizado.jpg",
+      "pagina": "https://www.hebevital.com.co/product/gelicol-biopronat-colageno-hidrolizado-1000g/"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/gelicol-colageno-hidrolizado-biopronat.jpg",
+      "pagina": "https://www.hebevital.com.co/product/gelicol-biopronat-colageno-hidrolizado-1000g/"
+    }
+  ],
+  "peso_kg": 1.15,
+  "largo_cm": 14,
+  "ancho_cm": 14,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

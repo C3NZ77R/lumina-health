@@ -1,0 +1,18 @@
+{
+  "codigo": "LED026",
+  "nombre": "Neurolife 30 cápsulas Ledmar",
+  "presentacion": "Frasco x 30 cápsulas",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Neurolife cápsulas de Ledmar.\nPresentación: 30 cápsulas.\nComposición declarada por la fuente: lecitina, vitamina A, magnesio, vitamina C, taurina, hierro, vitamina E, zinc, biotina, calcio, cobre, vitamina B1, vitamina B2, vitamina B6 y vitamina K.\nModo de uso según la fuente: adultos tomar 2 cápsulas al día, preferiblemente con alguna comida.\nProducto de la marca Ledmar.",
+  "fuentes_descripcion": [
+    "https://vidanut.com/producto/neurolife-30-capsulas/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "sin cantidades por porción; registro INVIMA sin verificar, no incluido"
+}

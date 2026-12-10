@@ -1,0 +1,2852 @@
+[
+ {
+  "codigo": "FRE020",
+  "bodega": "APETIFORT JARABE FCO x 240ml",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "con",
+   "registro": "NSA-000527-2016",
+   "tipo": "alimento",
+   "nota": "número publicado en larebajavirtual.com y confirmado vigente en datos abiertos INVIMA; notificación de alimento"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Jarabe Apetifort Natural Freshly Miel X 240Ml",
+    "url": "https://www.locatelcolombia.com/7707232090986-jarabe-apetifort-natural-freshly-miel-x-240ml/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7707232090986_1_Jarabe-Apetifort-Natural-Freshly-Miel-X-240Ml.jpg",
+     "7707232090986_2_Jarabe-Apetifort-Natural-Freshly-Miel-X-240Ml.jpg",
+     "7707232090986_3_Jarabe-Apetifort-Natural-Freshly-Miel-X-240Ml.jpg"
+    ],
+    "texto": "Jarabe Apetifort Natural Freshly Miel X 240Ml\nEAN: 7707232090986",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Apetifort Jalea Frasco X 300 Grm",
+    "url": "https://www.locatelcolombia.com/7707232094038-apetifort-jalea-frasco-x-300-grm/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232094038.png"
+    ],
+    "texto": "APETIFORT JALEA FRASCO X 300 GRM",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE022",
+  "bodega": "ARTRISAN PLUS BLISTER x 20 CAPSULAS",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Proteina Nutrefort Banana Plus Nfi X 1000Gr",
+    "url": "https://www.locatelcolombia.com/7707232097145-proteina-nutrefort-banana-plus-nfi-x-1000gr-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232097145_PROTEINA-NUTREFORT-BANANA-PLUS-NFI-X-1000GR.png"
+    ],
+    "texto": "PROTEINA NUTREFORT BANANA PLUS NFI X 1000GR\nRSA-003138-2017",
+    "registros": [
+     {
+      "registro": "RSA-003138-2017",
+      "oficial": {
+       "producto": "ALIMENTO A BASE DE MALTODEXTRINA, SUERO DE LECHE CON ALBUMINA DE HUEVO Y GLUTAMINA, SABORES A FRESA O VAINILLA O BANANO O BANANA SPLIT O MANGO O GUANABANA O COOKIES AND CREAM O SIN SABOR O SABOR NATURAL VAINILLA O SABOR NATURAL BANANO",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S. INSTITUTO FARMACOLOGICO BOTANICO S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2031-09-24",
+       "presentacion": "",
+       "expediente": "20124880"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Nutrefort Plus N.F",
+    "url": "https://www.locatelcolombia.com/7707232092928-nutrefort-plus-n-f-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232092928-1.png"
+    ],
+    "texto": "NUTREFORT PLUS NFI VAINILLA",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Artrisan M&M 80Gr Crema Tubo X 80 Grm",
+    "url": "https://www.locatelcolombia.com/7707232095141-artrisan-m-m-80gr-crema-tubo-x-80-grm/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232095141.png"
+    ],
+    "texto": "Vía de administración: Tópica\nPrincipios activos: Glucosamina y Arni y Msm y Colag y Aloe y Vit.a y E\nRegistro Sanitario: NSC2007CO22416\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "NSC2007CO22416",
+      "oficial": {
+       "producto": "CREMA PARA MASAJES",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vencido",
+       "vence": "2017-01-25",
+       "presentacion": "",
+       "expediente": "19974882"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "FRE032",
+  "bodega": "CLORURO DE MAGNESIO *50 CAP FRESLY",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "con",
+   "registro": "SD2024-0002001-R1",
+   "tipo": "suplemento",
+   "nota": "presentación no publicada en el dato abierto"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Cloruro De Magnesio Natural Freshly Fra 50 Cap 1 U",
+    "url": "https://secure.carulla.com/cloruro-de-magnesio-natural-freshly-fra-50-cap-1-u-100685991-mp/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "cloruro-de-magnesio-natural-freshly-fra-50-cap-1-u.jpg",
+     "cloruro-de-magnesio-natural-freshly-fra-50-cap-1-u.jpg",
+     "cloruro-de-magnesio-natural-freshly-fra-50-cap-1-u.jpg"
+    ],
+    "texto": "CLORURO DE MAGNESIO NATURAL FRESHLY CAP - ORAL FRA 50 UN LAB. NATURAL FRESHLY INFABO SA7707232096186",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Cloruro De Magnesio Frasco X 50 Capsulas",
+    "url": "https://www.locatelcolombia.com/7707232096186-cloruro-de-magnesio-frasco-x-50-capsulas-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232096186.png"
+    ],
+    "texto": "Cloruro De Magnesio Frasco X 50 Capsulas\nRegistro Sanitario: SD2024-0002001 - R1",
+    "registros": [
+     {
+      "registro": "SD2024-0002001-R1",
+      "oficial": {
+       "producto": "CLORURO DE MAGNESIO",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2034-03-15",
+       "presentacion": "FRASCO EN PVC COLOR AMBAR BLANCO LILA AMARILLO AZUL VERDE MORADO CAFÉ ROJO MAGENTA BEIGE NARANJA CON TAPA DE POLIPROPILENO COLOR AMBAR BLANCO LILA AMARILLO AZUL VERDE MORADO CAFÉ ROJO MAGENTA BEIGE NARANJA POR 20 30 40 50 60 70",
+       "expediente": "20032003"
+      }
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "CLORURO DE MAGNESIO NATURAL FRESHLY",
+    "url": "https://www.larebajavirtual.com/cloruro-de-magnesio-natural-freshly-121722/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "CLORURO-DE-MAGNESIO-NATURAL-FR_F.png",
+     "CLORURO-DE-MAGNESIO-NATURAL-FR_P.png"
+    ],
+    "texto": "CLORURO DE MAGNESIO NATURAL FRESHLY",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 1.0,
+    "titulo": "Cloruro de magnesio NATURAL FRESHLY cápsulas (50  und)",
+    "url": "https://secure.carulla.com/cloruro-de-magnesio-capsu-205356/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "Cloruro-De-Magnesio-Capsu-555266_a.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE033",
+  "bodega": "COLAGENO CAJA X 12 Sobres",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Mieltertos Natural Freshly Noche Caj 6 Sob 15 G",
+    "url": "https://secure.carulla.com/mieltertos-natural-freshly-noche-caj-6-sob-15-g-100689200-mp/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg",
+     "mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg",
+     "mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg"
+    ],
+    "texto": "MIELTERTOS NATURAL FRESHLY NOCHE CAJ 6 SOB 15 g",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Condroitina Glucosamina Natural 1500Mg Oral Caj 30 Sob 4 G",
+    "url": "https://secure.carulla.com/condroitina-glucosamina-natural-1500mg-oral-caj-30-sob-4-g-100689258-mp/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "condroitina-glucosamina-natural-1500mg-oral-caj-30-sob-4-g.jpg",
+     "condroitina-glucosamina-natural-1500mg-oral-caj-30-sob-4-g.jpg",
+     "condroitina-glucosamina-natural-1500mg-oral-caj-30-sob-4-g.jpg"
+    ],
+    "texto": "CONDROITINA / GLUCOSAMINA NATURAL FRESHLY POL 1500-1200 MG/4G ORAL CAJ 30 SO LAB. NATURAL FRESHLY INFABO SA7707232095189 /PRODUCTO FORMULADO SIN FORMULA MEDICA NO PODRAS ADQUIRIRLO",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "COLAGENO HIDROLIZADO Y UVA LIOFILIZADA CON BIOTINA Y VITAMINA C",
+    "url": "https://www.larebajavirtual.com/colageno-con-resveratrol-natural-freshly-95195/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "COLAGENO-HIDROLIZADO-Y-UVA-LIO_F.png",
+     "COLAGENO-HIDROLIZADO-Y-UVA-LIO_L.png",
+     "COLAGENO-HIDROLIZADO-Y-UVA-LIO_P.png"
+    ],
+    "texto": "COLAGENO HIDROLIZADO Y UVA LIOFILIZADA CON BIOTINA Y VITAMINA C",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Gel Lubricante Intimo Freshlypausia V Caj 1 Tub 30 G",
+    "url": "https://secure.carulla.com/gel-lubricante-intimo-freshlypausia-v-caj-1-tub-30-g-100692814-mp/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "gel-lubricante-intimo-freshlypausia-v-caj-1-tub-30-g.jpg",
+     "gel-lubricante-intimo-freshlypausia-v-caj-1-tub-30-g.jpg"
+    ],
+    "texto": "GEL LUBRICANTE INTIMO FRESHLYPAUSIA V CAJ 1 TUB 30 g",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE034",
+  "bodega": "COLAGENO FRESLY X 60 CAP",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "con",
+   "registro": "SD2023-0001840-R1",
+   "tipo": "suplemento",
+   "nota": "número publicado en farmatodo y confirmado vigente en datos abiertos INVIMA; corrige el registro anterior (era de la marca Natural Medicine)"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Colageno Natural Freshly Complex Fra 60 Cap 1 U",
+    "url": "https://secure.carulla.com/colageno-natural-freshly-complex-fra-60-cap-1-u-100688052/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "colageno-natural-freshly-complex-fra-60-cap-1-u.jpg",
+     "colageno-natural-freshly-complex-fra-60-cap-1-u.jpg",
+     "colageno-natural-freshly-complex-fra-60-cap-1-u.jpg"
+    ],
+    "texto": "COLAGENO NATURAL FRESHLY COMPLEX FRA 60 CAP 1 U",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Colageno Frasco X 60 Capsulas",
+    "url": "https://www.locatelcolombia.com/7707232092256-colageno-frasco-x-60-capsulas-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232092256.png"
+    ],
+    "texto": "COLAGENO FRASCO X 60 CAPSULAS\nReg. San. Nº INVIMA M-SD2011-0001840",
+    "registros": [
+     {
+      "registro": "SD2011-0001840",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Colageno Complex Frasco X 60 Capsulas",
+    "url": "https://www.locatelcolombia.com/7707232095882-colageno-complex-frasco-x-60-capsulas-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232095882.png"
+    ],
+    "texto": "Colageno Complex Frasco X 60 Capsulas\nPrincipio: Colageno\nRegistro Sanitario: SD2023-0001840 - R1",
+    "registros": [
+     {
+      "registro": "SD2023-0001840-R1",
+      "oficial": {
+       "producto": "COLAGENO",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2033-09-08",
+       "presentacion": "BLISTER EN PVC TRANSPARENTE Y FOIL DE ALUMINIO POR 2 4 6 8 10 CAPSULAS EN CAJA DE CARTÓN MAULE POR 1 2 3 4 5 6 7 8 9 10 11 12 BLISTER",
+       "expediente": "20031204"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 1.0,
+    "titulo": "COLAGENO HIDROLIZADO Y UVA LIOFILIZADA CON BIOTINA Y VITAMINA C",
+    "url": "https://www.larebajavirtual.com/colageno-con-resveratrol-natural-freshly-95195/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "COLAGENO-HIDROLIZADO-Y-UVA-LIO_F.png",
+     "COLAGENO-HIDROLIZADO-Y-UVA-LIO_L.png",
+     "COLAGENO-HIDROLIZADO-Y-UVA-LIO_P.png"
+    ],
+    "texto": "COLAGENO HIDROLIZADO Y UVA LIOFILIZADA CON BIOTINA Y VITAMINA C",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE035",
+  "bodega": "COLAGENO FRESLY POLVO X500 GR",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Colageno + Biotina + Vitamina C Natural Freshly Polvo 500G",
+    "url": "https://www.locatelcolombia.com/7707232095899-colageno---biotina---vitamina-c-natural-freshly-polvo-500g/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232095899_1_COLAGENO---BIOTINA---VITAMINA-C-NATURAL-FRESHLY-POLVO-500G.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Colageno y Vit.c y Biotina\nRegistro Sanitario: RSAD12I71111\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "RSAD12I71111",
+      "oficial": {
+       "producto": "MEZCLA EN POLVO PARA PREPARAR BEBIDAS CON PULPA DE FRUTA, LIOFILIZADA VARIEDADES 1 CON COLÁGENO, BIOTINA Y VITAMINA C SABOR A MORA, NARANJA, FRESA, UVA, PIÑA, LIMON, LULO, GUANABANA, FRUTOS ROJOS, FRUTOS AMARILLOS, FRUTOS TROPICALES, FRUTOS VERDES, MANZANA VERDE, DURAZNO, MANDARINA, VAINILLA, PIÑA COLADA, MARACUYÁ, MANGOSTINO, CEREZA, CRANBERRY, TROPICAL Y COCO; VARIEDAD 2 CON ESPIRULINA SABOR A MORA, NARANJA, FRESA, UVA, PIÑA, LIMON, LULO, GUANABANA.",
+       "titular": "C I GLOBAL BUSINESS S.A. EN REORGANIZACION",
+       "estado_invima": "Vencido",
+       "vence": "2021-03-11",
+       "presentacion": "",
+       "expediente": "20030970"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Colágeno Marino Natural Freshly Sabor Maracuyá Limón X 500g",
+    "url": "https://www.locatelcolombia.com/7707772811010-colageno-marino-natural-freshly-sabor-maracuya-limon-x-500g/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707772811010_1_Colageno Marino Natural Freshly Sabor Maracuya Limon X 500g.jpg"
+    ],
+    "texto": "Colágeno Marino Natural Freshly Sabor Maracuyá Limón x 500g\n Antioxidante .\nRegistro sanitario\n RSA-0025989-2023",
+    "registros": [
+     {
+      "registro": "RSA-0025989-2023",
+      "oficial": {
+       "producto": "MEZCLA EN POLVO PARA PREPARAR BEBIDA VARIEDAD 1.CON FRUTAS Y VERDURAS ROJAS ENDULZADO CON ESTEVIA, VARIEDAD 2.CON CITRATO DE MAGNESIO ENDULZADO CON ESTEVIA, VARIEDAD 3 .REGALIZ Y CLORURO DE MAGNESIO. VARIEDAD 4. CON AMALAKI, CAMU CAMU, MORINGA, MANGOSTINO Y RESVERATROL. VARIEDAD 5. CON FRUTOS MORADOS.",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2028-05-30",
+       "presentacion": "",
+       "expediente": "20255956"
+      }
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Colageno Natural Freshly Complex Fra 60 Cap 1 U",
+    "url": "https://secure.carulla.com/colageno-natural-freshly-complex-fra-60-cap-1-u-100688052/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "colageno-natural-freshly-complex-fra-60-cap-1-u.jpg",
+     "colageno-natural-freshly-complex-fra-60-cap-1-u.jpg",
+     "colageno-natural-freshly-complex-fra-60-cap-1-u.jpg"
+    ],
+    "texto": "COLAGENO NATURAL FRESHLY COMPLEX FRA 60 CAP 1 U",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 1.0,
+    "titulo": "COLAGENO HIDROLIZADO Y UVA LIOFILIZADA CON BIOTINA Y VITAMINA C",
+    "url": "https://www.larebajavirtual.com/colageno-con-resveratrol-natural-freshly-95195/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "COLAGENO-HIDROLIZADO-Y-UVA-LIO_F.png",
+     "COLAGENO-HIDROLIZADO-Y-UVA-LIO_L.png",
+     "COLAGENO-HIDROLIZADO-Y-UVA-LIO_P.png"
+    ],
+    "texto": "COLAGENO HIDROLIZADO Y UVA LIOFILIZADA CON BIOTINA Y VITAMINA C",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE037",
+  "bodega": "COLICORT blister x12Cap 500mg",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "con",
+   "registro": "PFT2026-0002306-R1",
+   "tipo": "fitoterapeutico",
+   "nota": "número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Colicort Max Forte 500Mg X 12 Capsulas",
+    "url": "https://www.locatelcolombia.com/7707232091860-colicort-max-forte-500mg-x-12-capsulas/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232091860_1_COLICORT-MAX-FORTE-500MG-X-12-CAPSULAS.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Milenrama\nRegistro Sanitario: PFM2014-0002306\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2014-0002306",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Of.Linaza Micro 500Mg Gtis Bolsa 400 Mgr",
+    "url": "https://www.locatelcolombia.com/7707232092720-of-linaza-micro-500mg-gtis-bolsa-400-mgr-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232092720-1.png"
+    ],
+    "texto": "OF.LINAZA MICRO 500MG GTIS BOLSA 400 MGR",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Colageno + Biotina + Vitamina C Natural Freshly Polvo 500G",
+    "url": "https://www.locatelcolombia.com/7707232095899-colageno---biotina---vitamina-c-natural-freshly-polvo-500g/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232095899_1_COLAGENO---BIOTINA---VITAMINA-C-NATURAL-FRESHLY-POLVO-500G.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Colageno y Vit.c y Biotina\nRegistro Sanitario: RSAD12I71111\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "RSAD12I71111",
+      "oficial": {
+       "producto": "MEZCLA EN POLVO PARA PREPARAR BEBIDAS CON PULPA DE FRUTA, LIOFILIZADA VARIEDADES 1 CON COLÁGENO, BIOTINA Y VITAMINA C SABOR A MORA, NARANJA, FRESA, UVA, PIÑA, LIMON, LULO, GUANABANA, FRUTOS ROJOS, FRUTOS AMARILLOS, FRUTOS TROPICALES, FRUTOS VERDES, MANZANA VERDE, DURAZNO, MANDARINA, VAINILLA, PIÑA COLADA, MARACUYÁ, MANGOSTINO, CEREZA, CRANBERRY, TROPICAL Y COCO; VARIEDAD 2 CON ESPIRULINA SABOR A MORA, NARANJA, FRESA, UVA, PIÑA, LIMON, LULO, GUANABANA.",
+       "titular": "C I GLOBAL BUSINESS S.A. EN REORGANIZACION",
+       "estado_invima": "Vencido",
+       "vence": "2021-03-11",
+       "presentacion": "",
+       "expediente": "20030970"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "FRE045",
+  "bodega": "CRE-C POLVO x 400 GR",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "COLAGENO HIDROLIZADO Y UVA LIOFILIZADA CON BIOTINA Y VITAMINA C",
+    "url": "https://www.larebajavirtual.com/colageno-con-resveratrol-natural-freshly-95195/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "COLAGENO-HIDROLIZADO-Y-UVA-LIO_F.png",
+     "COLAGENO-HIDROLIZADO-Y-UVA-LIO_L.png",
+     "COLAGENO-HIDROLIZADO-Y-UVA-LIO_P.png"
+    ],
+    "texto": "COLAGENO HIDROLIZADO Y UVA LIOFILIZADA CON BIOTINA Y VITAMINA C",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Propoleo+Vit C Max Forte Fra X 50 Ml",
+    "url": "https://www.locatelcolombia.com/7707232095653-propoleo-vit-c-max-forte-fra-x-50-ml/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232095653-1.png"
+    ],
+    "texto": "PROPOLEO+VITAMINA C MAX FORTE FRASCO X 50ML",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Colágeno NATURAL FRESHLY con vitamina C y biotina (50  und)",
+    "url": "https://secure.carulla.com/colageno-complexvitam-c-biot-47754/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "COLAGENO-COMPLEXVITAM-C-BIOT-667845_a.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Oferta Omega 3-6-9 Natural Freshly 2 Unds de 50 Cápsulas Blandas C/u",
+    "url": "https://www.drogueriascafam.com.co/ofomega-3-6-9-natural-freshly-1299098/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "oferta-omega-3-6-9-natural-freshly-2-unds-de-50-capsulas-blandas-cu-.jpg.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE047",
+  "bodega": "CRE-C JARABE x 240 ML",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Cre-C Alimento Liquido Vitaminas X240G",
+    "url": "https://www.locatelcolombia.com/7707232097794-cre-c-alimento-liquido-vitaminas-x240g/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232097794-1.png"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Zn y Miel y Polen y Mangostino y Vit. B1 y B6 y B12\nRegistro Sanitario: NSA-000527-2016\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "NSA-000527-2016",
+      "oficial": {
+       "producto": "ALIMENTO A BASE DE MIEL DE ABEJAS, POLEN, JALEA REAL Y MANGOSTINO",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2036-03-22",
+       "presentacion": "",
+       "expediente": "20104680"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "COLAGENO HIDROLIZADO Y UVA LIOFILIZADA CON BIOTINA Y VITAMINA C",
+    "url": "https://www.larebajavirtual.com/colageno-con-resveratrol-natural-freshly-95195/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "COLAGENO-HIDROLIZADO-Y-UVA-LIO_F.png",
+     "COLAGENO-HIDROLIZADO-Y-UVA-LIO_L.png",
+     "COLAGENO-HIDROLIZADO-Y-UVA-LIO_P.png"
+    ],
+    "texto": "COLAGENO HIDROLIZADO Y UVA LIOFILIZADA CON BIOTINA Y VITAMINA C",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Colageno + Biotina + Vitamina C Natural Freshly Polvo 500G",
+    "url": "https://www.locatelcolombia.com/7707232095899-colageno---biotina---vitamina-c-natural-freshly-polvo-500g/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232095899_1_COLAGENO---BIOTINA---VITAMINA-C-NATURAL-FRESHLY-POLVO-500G.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Colageno y Vit.c y Biotina\nRegistro Sanitario: RSAD12I71111\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "RSAD12I71111",
+      "oficial": {
+       "producto": "MEZCLA EN POLVO PARA PREPARAR BEBIDAS CON PULPA DE FRUTA, LIOFILIZADA VARIEDADES 1 CON COLÁGENO, BIOTINA Y VITAMINA C SABOR A MORA, NARANJA, FRESA, UVA, PIÑA, LIMON, LULO, GUANABANA, FRUTOS ROJOS, FRUTOS AMARILLOS, FRUTOS TROPICALES, FRUTOS VERDES, MANZANA VERDE, DURAZNO, MANDARINA, VAINILLA, PIÑA COLADA, MARACUYÁ, MANGOSTINO, CEREZA, CRANBERRY, TROPICAL Y COCO; VARIEDAD 2 CON ESPIRULINA SABOR A MORA, NARANJA, FRESA, UVA, PIÑA, LIMON, LULO, GUANABANA.",
+       "titular": "C I GLOBAL BUSINESS S.A. EN REORGANIZACION",
+       "estado_invima": "Vencido",
+       "vence": "2021-03-11",
+       "presentacion": "",
+       "expediente": "20030970"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Colageno + Biotina + Vitamina C Polvo Natural Fresh X 120G",
+    "url": "https://www.locatelcolombia.com/7707232090658-colageno---biotina---vitamina-c-polvo-natural-fresh-x-120g/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090658_1_COLAGENO---BIOTINA---VITAMINA-C-POLVO-NATURAL-FRESH-X-120G.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Colageno y Vit.c y Biotina\nRegistro Sanitario: RSAD12I71111\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "RSAD12I71111",
+      "oficial": {
+       "producto": "MEZCLA EN POLVO PARA PREPARAR BEBIDAS CON PULPA DE FRUTA, LIOFILIZADA VARIEDADES 1 CON COLÁGENO, BIOTINA Y VITAMINA C SABOR A MORA, NARANJA, FRESA, UVA, PIÑA, LIMON, LULO, GUANABANA, FRUTOS ROJOS, FRUTOS AMARILLOS, FRUTOS TROPICALES, FRUTOS VERDES, MANZANA VERDE, DURAZNO, MANDARINA, VAINILLA, PIÑA COLADA, MARACUYÁ, MANGOSTINO, CEREZA, CRANBERRY, TROPICAL Y COCO; VARIEDAD 2 CON ESPIRULINA SABOR A MORA, NARANJA, FRESA, UVA, PIÑA, LIMON, LULO, GUANABANA.",
+       "titular": "C I GLOBAL BUSINESS S.A. EN REORGANIZACION",
+       "estado_invima": "Vencido",
+       "vence": "2021-03-11",
+       "presentacion": "",
+       "expediente": "20030970"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "FRE049",
+  "bodega": "CREMA ARNICA X 60g FRES",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Crema Arnica X 60Gr",
+    "url": "https://www.locatelcolombia.com/7707232090818-crema-arnica-x-60gr-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090818.png"
+    ],
+    "texto": "CREMA ARNICA X 60GR\nReg. San. Nº INVIMA M- NSOC18842-06CO",
+    "registros": [
+     {
+      "registro": "NSOC18842-06CO",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Aceite Natural Freshly Arnica X 240Ml",
+    "url": "https://www.locatelcolombia.com/7707232092584-aceite-natural-freshly-arnica-x-240ml/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232092584_1_ACEITE-NATURAL-FRESHLY-CANNABIS-ARNICA-X-240ML.jpg"
+    ],
+    "texto": "ACEITE NATURAL FRESHLY ARNICA X 240ML\r\nBrinda una sensación de alivio y actúa como perfecto calmante y relajante.\r\nRegistro Invima: NSOC76055-16CO",
+    "registros": [
+     {
+      "registro": "NSOC76055-16CO",
+      "oficial": {
+       "producto": "ACEITE PARA MASAJES CON CANNABIS SATIVA SEED OIL, ARNICA Y VITAMINA E",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2030-11-21",
+       "presentacion": "",
+       "expediente": "20120423"
+      }
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Aceite Mano De Res Natural Freshly 240Ml",
+    "url": "https://www.locatelcolombia.com/7707232091259-aceite-mano-de-res-natural-freshly-240ml/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232091259-1.png"
+    ],
+    "texto": "ACEITE MANO DE RES NATURAL FRESHLY 240ML",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "CREMA DE ARNICA NATURAL FRESHLY",
+    "url": "https://www.larebajavirtual.com/crema-de-arnica-natural-freshly-51099/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "CREMA-DE-ARNICA_F.png"
+    ],
+    "texto": "CREMA DE ARNICA NATURAL FRESHLY",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE051",
+  "bodega": "CREMA CALENDULA X 60g FRES",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "con",
+   "registro": "PFT2023-0002211-R1",
+   "tipo": "fitoterapeutico",
+   "nota": "número publicado en farmatodo y confirmado vigente en datos abiertos INVIMA; la tienda publica PFM2013-0002211; renovado como PFT2023-0002211-R1"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Crema De Calendula Pote X 60Gr",
+    "url": "https://www.locatelcolombia.com/7707232090191-crema-de-calendula-pote-x-60gr-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090191.png"
+    ],
+    "texto": "Vía de administración: Tópica\nPrincipios activos: Extracto de Calendula\nRegistro Sanitario: 2003N-0000186\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Calendula Natural Freshly Fra 1 Fra 60 G",
+    "url": "https://secure.carulla.com/calendula-natural-freshly-fra-1-fra-60-g-100687902/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "calendula-natural-freshly-fra-1-fra-60-g.jpg"
+    ],
+    "texto": "CALENDULA NATURAL FRESHLY FRA 1 FRA 60 g",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Aceite Masajes Natural Freshly Naranja Amarga Y Calendula X 240Ml",
+    "url": "https://www.locatelcolombia.com/7707232091792-aceite-masajes-natural-freshly-naranja-amarga-y-calendula-x-240ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232091792_1_ACEITE-MASAJES-NATURAL-FRESHLY-NARANJA-AMARGA-Y-CALENDULA-X-240M"
+    ],
+    "texto": "ACEITE MASAJES NATURAL FRESHLY NARANJA AMARGA Y CALENDULA X 240ML\nAceite para masajes naranja amarga y caléndula con vitamina e.\n-Antiestrías\n-Anticelulítico\n-Masajes reductores y relajantes\nRegistro sanitario: NSOC41573-11CO",
+    "registros": [
+     {
+      "registro": "NSOC41573-11CO",
+      "oficial": {
+       "producto": "ACEITE PARA MASAJES",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A. INSTITUTO FARMACOLOGICO BOTANICO S.A.",
+       "estado_invima": "Vencido",
+       "vence": "2021-09-30",
+       "presentacion": "",
+       "expediente": "20031500"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Jabon Calendula Natural Freshly",
+    "url": "https://www.locatelcolombia.com/7707232091228-jabon-calendula-natural-freshly/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232091228-1.png"
+    ],
+    "texto": "JABON CALENDULA NATURAL FRESHLY",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE057",
+  "bodega": "DIGESTAR CAJA x 12 SOBRES",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Mieltertos Natural Freshly Noche Caj 6 Sob 15 G",
+    "url": "https://secure.carulla.com/mieltertos-natural-freshly-noche-caj-6-sob-15-g-100689200-mp/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg",
+     "mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg",
+     "mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg"
+    ],
+    "texto": "MIELTERTOS NATURAL FRESHLY NOCHE CAJ 6 SOB 15 g",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Condroitina Glucosamina Natural 1500Mg Oral Caj 30 Sob 4 G",
+    "url": "https://secure.carulla.com/condroitina-glucosamina-natural-1500mg-oral-caj-30-sob-4-g-100689258-mp/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "condroitina-glucosamina-natural-1500mg-oral-caj-30-sob-4-g.jpg",
+     "condroitina-glucosamina-natural-1500mg-oral-caj-30-sob-4-g.jpg",
+     "condroitina-glucosamina-natural-1500mg-oral-caj-30-sob-4-g.jpg"
+    ],
+    "texto": "CONDROITINA / GLUCOSAMINA NATURAL FRESHLY POL 1500-1200 MG/4G ORAL CAJ 30 SO LAB. NATURAL FRESHLY INFABO SA7707232095189 /PRODUCTO FORMULADO SIN FORMULA MEDICA NO PODRAS ADQUIRIRLO",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Gel Lubricante Intimo Freshlypausia V Caj 1 Tub 30 G",
+    "url": "https://secure.carulla.com/gel-lubricante-intimo-freshlypausia-v-caj-1-tub-30-g-100692814-mp/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "gel-lubricante-intimo-freshlypausia-v-caj-1-tub-30-g.jpg",
+     "gel-lubricante-intimo-freshlypausia-v-caj-1-tub-30-g.jpg"
+    ],
+    "texto": "GEL LUBRICANTE INTIMO FRESHLYPAUSIA V CAJ 1 TUB 30 g",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Crema De Arnica Caja X 80 Gramos",
+    "url": "https://www.locatelcolombia.com/7707232095226-crema-de-arnica-caja-x-80-gramos/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232095226-1.png"
+    ],
+    "texto": "CREMA DE ARNICA CAJA X 80 GRAMOS",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE059",
+  "bodega": "DIGESTAR JALEA Fco X 300gr.",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": "locatelcolombia.com publica N2005-0000372 (vencido en datos abiertos INVIMA); pedir etiqueta"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Digestar Jalea Fcox300G Natural Fresly",
+    "url": "https://www.locatelcolombia.com/7707232092713-digestar-jalea-fcox300g-natural-fresly-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232092713.png"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Psyllium y Boldo y Cascara Sagrada Sen\nRegistro Sanitario: N2005-0000372\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "N2005-0000372",
+      "oficial": {
+       "producto": "JALEA DE SEN. MARCA: DIGESTAR",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vencido",
+       "vence": "2016-01-23",
+       "presentacion": "FRASCO EN PEAD TAPA DE SEGURIDAD EN PP COLOR CREMA ETIQUETA CON O SIN LINNER CON O SIN BANDA TERMOENCOGIBLE CON O SIN PLEGADIZA",
+       "expediente": "19903886"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Digestar Fibra Psyllium en Polvo x 300 g",
+    "url": "https://www.locatelcolombia.com/7707232095295-digestar-polvo-fibra-psyllium-x-300g/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232095295_1_DIGESTAR-POLVO-FIBRA-PSYLLIUM-X-300G.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Psyllium\nRegistro Sanitario: PFM2010-00014449\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2010-0001444",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Jalea Real Con Mangostino Frasco X 300 Gr",
+    "url": "https://www.locatelcolombia.com/7707232092225-jalea-real-con-mangostino-frasco-x-300-gr/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232092225_1_JALEA-REAL-CON-MANGOSTINO-FRASCO-X-300-GR.jpg"
+    ],
+    "texto": "JALEA REAL CON MANGOSTINO FRASCO X 300 GR\nEAN: 7707232092225",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Digestar Natural Freshly Frasco X 50 Capsulas",
+    "url": "https://www.locatelcolombia.com/7707232090238-digestar-natural-freshly-frasco-x-50-capsulas-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090238.png"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Psyllium y Boldo y Cascara Sagrada Sen\nRegistro Sanitario: PFM2009-0001373\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2009-0001373",
+      "oficial": {
+       "producto": "DIGESTAR MAX FORTE",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vencido",
+       "vence": "2019-12-14",
+       "presentacion": "FRASCO DE PVC BLANCO CON TAPA DE POLIPROPILENO X 30 50 60 70 75 80 90 100 120 Y 240 CÁPSULAS",
+       "expediente": "20012340"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "FRE062",
+  "bodega": "DIGESTAR MAX FORTE JRB X 240ML",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "con",
+   "registro": "PFM2011-0001850",
+   "tipo": "fitoterapeutico",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.67,
+    "titulo": "Biopronnabis Gel Antigne Max Forte X 30G",
+    "url": "https://www.locatelcolombia.com/7707232091334-biopronnabis-gel-antigne-max-forte-x-30g/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232091334_1_BIOPRONNABIS-GEL-ANTIGNE-MAX-FORTE-X-30G.jpg"
+    ],
+    "texto": "BIOPRONNABIS GEL ANTIGNE MAX FORTE X 30G\r\nContiene extractos naturales y excipientes cuidadosamente seleccionados que alivian las molestias causadas por barros y espinillas en cara, pecho y espalda; ayudando a recuperar y mantener una piel sana y saludable, dejándola tersa y suave, conservando su apariencia sana y con lozanía natural.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.67,
+    "titulo": "Venasfull Max Forte 500Mg Caja X 30 Capsulas",
+    "url": "https://www.locatelcolombia.com/7707232093420-venasfull-max-forte-500mg-caja-x-30-capsulas-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232093420_1_VENASFULL-MAX-FORTE-500MG-CAJA-X-30-CAPSULAS.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Extracto de castaño de indias\nRegistro Sanitario: PFM2011-0001839\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2011-0001839",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.67,
+    "titulo": "Colicort Max Forte 500Mg X 12 Capsulas",
+    "url": "https://www.locatelcolombia.com/7707232091860-colicort-max-forte-500mg-x-12-capsulas/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232091860_1_COLICORT-MAX-FORTE-500MG-X-12-CAPSULAS.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Milenrama\nRegistro Sanitario: PFM2014-0002306\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2014-0002306",
+      "oficial": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "FRE067",
+  "bodega": "ESENCIA FLORAL ADICCIONES FCOX25 ML",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.67,
+    "titulo": "Esencia Floral Bon Sleep Fco * 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090344-esencia-floral-bon-sleep-fco--25ml-1/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML.jpg",
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML-.jpg"
+    ],
+    "texto": "ESENCIA FLORAL BON SLEEP FCO X 25ML",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.67,
+    "titulo": "Esencia Floral Bon Rescate Frasco X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090313-esencia-floral-bon-rescate-frasco-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090313.png"
+    ],
+    "texto": "ESENCIA FLORAL BON RESCATE FRASCO x 25ML",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.67,
+    "titulo": "Esencia Floral Natural Freshly Ansiepaz X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090252-esencia-floral-natural-freshly-ansiepaz-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090252_1_ESENCIA-FLORAL-NATURAL-FRESHLY-ANSIEPAZ-X-25ML.jpg"
+    ],
+    "texto": "ESENCIA FLORAL NATURAL FRESHLY ANSIEPAZ X 25ML",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.67,
+    "titulo": "Esencia Floral Estress Out X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090368-esencia-floral-estress-out-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090368.jpg"
+    ],
+    "texto": "ESENCIA FLORAL ESTRESS OUT X 25ML",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE068",
+  "bodega": "ESENCIA FLORAL ANSIEPAZ Fco x 25ml",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Esencia Floral Natural Freshly Ansiepaz X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090252-esencia-floral-natural-freshly-ansiepaz-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090252_1_ESENCIA-FLORAL-NATURAL-FRESHLY-ANSIEPAZ-X-25ML.jpg"
+    ],
+    "texto": "ESENCIA FLORAL NATURAL FRESHLY ANSIEPAZ X 25ML",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.67,
+    "titulo": "Esencia Floral Bon Sleep Fco * 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090344-esencia-floral-bon-sleep-fco--25ml-1/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML.jpg",
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML-.jpg"
+    ],
+    "texto": "ESENCIA FLORAL BON SLEEP FCO X 25ML",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.67,
+    "titulo": "Esencia Floral Bon Rescate Frasco X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090313-esencia-floral-bon-rescate-frasco-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090313.png"
+    ],
+    "texto": "ESENCIA FLORAL BON RESCATE FRASCO x 25ML",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.67,
+    "titulo": "Esencia Floral Estress Out X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090368-esencia-floral-estress-out-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090368.jpg"
+    ],
+    "texto": "ESENCIA FLORAL ESTRESS OUT X 25ML",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE069",
+  "bodega": "ESENCIA FLORAL APETIT CONTROL Fcox25ml",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Bon Sleep Fco * 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090344-esencia-floral-bon-sleep-fco--25ml-1/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML.jpg",
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML-.jpg"
+    ],
+    "texto": "ESENCIA FLORAL BON SLEEP FCO X 25ML",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Bon Rescate Frasco X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090313-esencia-floral-bon-rescate-frasco-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090313.png"
+    ],
+    "texto": "ESENCIA FLORAL BON RESCATE FRASCO x 25ML",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Natural Freshly Ansiepaz X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090252-esencia-floral-natural-freshly-ansiepaz-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090252_1_ESENCIA-FLORAL-NATURAL-FRESHLY-ANSIEPAZ-X-25ML.jpg"
+    ],
+    "texto": "ESENCIA FLORAL NATURAL FRESHLY ANSIEPAZ X 25ML",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Estress Out X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090368-esencia-floral-estress-out-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090368.jpg"
+    ],
+    "texto": "ESENCIA FLORAL ESTRESS OUT X 25ML",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE070",
+  "bodega": "ESENCIA FLORAL BON FELIZ Fco x 25ml",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.75,
+    "titulo": "Esencia Floral Bon Sleep Fco * 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090344-esencia-floral-bon-sleep-fco--25ml-1/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML.jpg",
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML-.jpg"
+    ],
+    "texto": "ESENCIA FLORAL BON SLEEP FCO X 25ML",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.75,
+    "titulo": "Esencia Floral Bon Rescate Frasco X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090313-esencia-floral-bon-rescate-frasco-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090313.png"
+    ],
+    "texto": "ESENCIA FLORAL BON RESCATE FRASCO x 25ML",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Natural Freshly Ansiepaz X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090252-esencia-floral-natural-freshly-ansiepaz-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090252_1_ESENCIA-FLORAL-NATURAL-FRESHLY-ANSIEPAZ-X-25ML.jpg"
+    ],
+    "texto": "ESENCIA FLORAL NATURAL FRESHLY ANSIEPAZ X 25ML",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Estress Out X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090368-esencia-floral-estress-out-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090368.jpg"
+    ],
+    "texto": "ESENCIA FLORAL ESTRESS OUT X 25ML",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE071",
+  "bodega": "ESENCIA FLORAL BON MEMORIX Fco x 25 ml",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.75,
+    "titulo": "Esencia Floral Bon Sleep Fco * 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090344-esencia-floral-bon-sleep-fco--25ml-1/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML.jpg",
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML-.jpg"
+    ],
+    "texto": "ESENCIA FLORAL BON SLEEP FCO X 25ML",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.75,
+    "titulo": "Esencia Floral Bon Rescate Frasco X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090313-esencia-floral-bon-rescate-frasco-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090313.png"
+    ],
+    "texto": "ESENCIA FLORAL BON RESCATE FRASCO x 25ML",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Natural Freshly Ansiepaz X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090252-esencia-floral-natural-freshly-ansiepaz-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090252_1_ESENCIA-FLORAL-NATURAL-FRESHLY-ANSIEPAZ-X-25ML.jpg"
+    ],
+    "texto": "ESENCIA FLORAL NATURAL FRESHLY ANSIEPAZ X 25ML",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Estress Out X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090368-esencia-floral-estress-out-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090368.jpg"
+    ],
+    "texto": "ESENCIA FLORAL ESTRESS OUT X 25ML",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE072",
+  "bodega": "ESENCIA FLORAL BON NERVIN Fco x 25ml",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.75,
+    "titulo": "Esencia Floral Bon Sleep Fco * 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090344-esencia-floral-bon-sleep-fco--25ml-1/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML.jpg",
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML-.jpg"
+    ],
+    "texto": "ESENCIA FLORAL BON SLEEP FCO X 25ML",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.75,
+    "titulo": "Esencia Floral Bon Rescate Frasco X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090313-esencia-floral-bon-rescate-frasco-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090313.png"
+    ],
+    "texto": "ESENCIA FLORAL BON RESCATE FRASCO x 25ML",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Natural Freshly Ansiepaz X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090252-esencia-floral-natural-freshly-ansiepaz-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090252_1_ESENCIA-FLORAL-NATURAL-FRESHLY-ANSIEPAZ-X-25ML.jpg"
+    ],
+    "texto": "ESENCIA FLORAL NATURAL FRESHLY ANSIEPAZ X 25ML",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Estress Out X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090368-esencia-floral-estress-out-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090368.jpg"
+    ],
+    "texto": "ESENCIA FLORAL ESTRESS OUT X 25ML",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE073",
+  "bodega": "ESENCIA FLORAL BON RELAX Fco x 25ml",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.75,
+    "titulo": "Esencia Floral Bon Sleep Fco * 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090344-esencia-floral-bon-sleep-fco--25ml-1/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML.jpg",
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML-.jpg"
+    ],
+    "texto": "ESENCIA FLORAL BON SLEEP FCO X 25ML",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.75,
+    "titulo": "Esencia Floral Bon Rescate Frasco X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090313-esencia-floral-bon-rescate-frasco-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090313.png"
+    ],
+    "texto": "ESENCIA FLORAL BON RESCATE FRASCO x 25ML",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.75,
+    "titulo": "Esencia Bon Relax Fco * 25Mlt",
+    "url": "https://www.locatelcolombia.com/7707232090306-esencia-bon-relax-fco-25mlt/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090306_1_ESENCIA-BON-RELAX-FCO--25MLT.png"
+    ],
+    "texto": "ESENCIA BON RELAX FCO * 25MLT",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Natural Freshly Ansiepaz X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090252-esencia-floral-natural-freshly-ansiepaz-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090252_1_ESENCIA-FLORAL-NATURAL-FRESHLY-ANSIEPAZ-X-25ML.jpg"
+    ],
+    "texto": "ESENCIA FLORAL NATURAL FRESHLY ANSIEPAZ X 25ML",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE074",
+  "bodega": "ESENCIA FLORAL BON RESCATE Fco x 25ml",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Esencia Floral Bon Rescate Frasco X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090313-esencia-floral-bon-rescate-frasco-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090313.png"
+    ],
+    "texto": "ESENCIA FLORAL BON RESCATE FRASCO x 25ML",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.75,
+    "titulo": "Esencia Floral Bon Sleep Fco * 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090344-esencia-floral-bon-sleep-fco--25ml-1/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML.jpg",
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML-.jpg"
+    ],
+    "texto": "ESENCIA FLORAL BON SLEEP FCO X 25ML",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Natural Freshly Ansiepaz X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090252-esencia-floral-natural-freshly-ansiepaz-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090252_1_ESENCIA-FLORAL-NATURAL-FRESHLY-ANSIEPAZ-X-25ML.jpg"
+    ],
+    "texto": "ESENCIA FLORAL NATURAL FRESHLY ANSIEPAZ X 25ML",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Estress Out X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090368-esencia-floral-estress-out-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090368.jpg"
+    ],
+    "texto": "ESENCIA FLORAL ESTRESS OUT X 25ML",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE075",
+  "bodega": "ESENCIA FLORAL BON SLEEP Fco x 25ml",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Esencia Floral Bon Sleep Fco * 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090344-esencia-floral-bon-sleep-fco--25ml-1/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML.jpg",
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML-.jpg"
+    ],
+    "texto": "ESENCIA FLORAL BON SLEEP FCO X 25ML",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.75,
+    "titulo": "Esencia Floral Bon Rescate Frasco X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090313-esencia-floral-bon-rescate-frasco-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090313.png"
+    ],
+    "texto": "ESENCIA FLORAL BON RESCATE FRASCO x 25ML",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Natural Freshly Ansiepaz X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090252-esencia-floral-natural-freshly-ansiepaz-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090252_1_ESENCIA-FLORAL-NATURAL-FRESHLY-ANSIEPAZ-X-25ML.jpg"
+    ],
+    "texto": "ESENCIA FLORAL NATURAL FRESHLY ANSIEPAZ X 25ML",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Estress Out X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090368-esencia-floral-estress-out-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090368.jpg"
+    ],
+    "texto": "ESENCIA FLORAL ESTRESS OUT X 25ML",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE076",
+  "bodega": "ESENCIA FLORAL BON SLEEP RELAX x 25 ML",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.8,
+    "titulo": "Esencia Floral Bon Sleep Fco * 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090344-esencia-floral-bon-sleep-fco--25ml-1/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML.jpg",
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML-.jpg"
+    ],
+    "texto": "ESENCIA FLORAL BON SLEEP FCO X 25ML",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.6,
+    "titulo": "Esencia Floral Bon Rescate Frasco X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090313-esencia-floral-bon-rescate-frasco-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090313.png"
+    ],
+    "texto": "ESENCIA FLORAL BON RESCATE FRASCO x 25ML",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.6,
+    "titulo": "Esencia Bon Relax Fco * 25Mlt",
+    "url": "https://www.locatelcolombia.com/7707232090306-esencia-bon-relax-fco-25mlt/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090306_1_ESENCIA-BON-RELAX-FCO--25MLT.png"
+    ],
+    "texto": "ESENCIA BON RELAX FCO * 25MLT",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE077",
+  "bodega": "ESENCIA FLORAL BUEN GENIO Fco x 25ml",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Bon Sleep Fco * 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090344-esencia-floral-bon-sleep-fco--25ml-1/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML.jpg",
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML-.jpg"
+    ],
+    "texto": "ESENCIA FLORAL BON SLEEP FCO X 25ML",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Bon Rescate Frasco X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090313-esencia-floral-bon-rescate-frasco-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090313.png"
+    ],
+    "texto": "ESENCIA FLORAL BON RESCATE FRASCO x 25ML",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Natural Freshly Ansiepaz X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090252-esencia-floral-natural-freshly-ansiepaz-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090252_1_ESENCIA-FLORAL-NATURAL-FRESHLY-ANSIEPAZ-X-25ML.jpg"
+    ],
+    "texto": "ESENCIA FLORAL NATURAL FRESHLY ANSIEPAZ X 25ML",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Estress Out X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090368-esencia-floral-estress-out-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090368.jpg"
+    ],
+    "texto": "ESENCIA FLORAL ESTRESS OUT X 25ML",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE078",
+  "bodega": "ESENCIA FLORAL ECHINACEA Fco x 25ml",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.67,
+    "titulo": "Esencia Floral Bon Sleep Fco * 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090344-esencia-floral-bon-sleep-fco--25ml-1/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML.jpg",
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML-.jpg"
+    ],
+    "texto": "ESENCIA FLORAL BON SLEEP FCO X 25ML",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.67,
+    "titulo": "Esencia Floral Bon Rescate Frasco X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090313-esencia-floral-bon-rescate-frasco-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090313.png"
+    ],
+    "texto": "ESENCIA FLORAL BON RESCATE FRASCO x 25ML",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.67,
+    "titulo": "Esencia Floral Natural Freshly Ansiepaz X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090252-esencia-floral-natural-freshly-ansiepaz-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090252_1_ESENCIA-FLORAL-NATURAL-FRESHLY-ANSIEPAZ-X-25ML.jpg"
+    ],
+    "texto": "ESENCIA FLORAL NATURAL FRESHLY ANSIEPAZ X 25ML",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.67,
+    "titulo": "Esencia Floral Estress Out X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090368-esencia-floral-estress-out-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090368.jpg"
+    ],
+    "texto": "ESENCIA FLORAL ESTRESS OUT X 25ML",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE079",
+  "bodega": "ESENCIA FLORAL ESTRELLA DE BELEN fco 25ml",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Bon Sleep Fco * 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090344-esencia-floral-bon-sleep-fco--25ml-1/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML.jpg",
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML-.jpg"
+    ],
+    "texto": "ESENCIA FLORAL BON SLEEP FCO X 25ML",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Bon Rescate Frasco X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090313-esencia-floral-bon-rescate-frasco-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090313.png"
+    ],
+    "texto": "ESENCIA FLORAL BON RESCATE FRASCO x 25ML",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Natural Freshly Ansiepaz X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090252-esencia-floral-natural-freshly-ansiepaz-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090252_1_ESENCIA-FLORAL-NATURAL-FRESHLY-ANSIEPAZ-X-25ML.jpg"
+    ],
+    "texto": "ESENCIA FLORAL NATURAL FRESHLY ANSIEPAZ X 25ML",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Estress Out X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090368-esencia-floral-estress-out-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090368.jpg"
+    ],
+    "texto": "ESENCIA FLORAL ESTRESS OUT X 25ML",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE080",
+  "bodega": "ESENCIA FLORAL ESTRESS OUT Fco x 25ml",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Esencia Floral Estress Out X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090368-esencia-floral-estress-out-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090368.jpg"
+    ],
+    "texto": "ESENCIA FLORAL ESTRESS OUT X 25ML",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Bon Sleep Fco * 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090344-esencia-floral-bon-sleep-fco--25ml-1/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML.jpg",
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML-.jpg"
+    ],
+    "texto": "ESENCIA FLORAL BON SLEEP FCO X 25ML",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Bon Rescate Frasco X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090313-esencia-floral-bon-rescate-frasco-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090313.png"
+    ],
+    "texto": "ESENCIA FLORAL BON RESCATE FRASCO x 25ML",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Natural Freshly Ansiepaz X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090252-esencia-floral-natural-freshly-ansiepaz-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090252_1_ESENCIA-FLORAL-NATURAL-FRESHLY-ANSIEPAZ-X-25ML.jpg"
+    ],
+    "texto": "ESENCIA FLORAL NATURAL FRESHLY ANSIEPAZ X 25ML",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE082",
+  "bodega": "ESENCIA FLORAL FRESLYPAUSIA Fco x 25ml",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.67,
+    "titulo": "Esencia Floral Bon Sleep Fco * 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090344-esencia-floral-bon-sleep-fco--25ml-1/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML.jpg",
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML-.jpg"
+    ],
+    "texto": "ESENCIA FLORAL BON SLEEP FCO X 25ML",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.67,
+    "titulo": "Esencia Floral Bon Rescate Frasco X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090313-esencia-floral-bon-rescate-frasco-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090313.png"
+    ],
+    "texto": "ESENCIA FLORAL BON RESCATE FRASCO x 25ML",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.67,
+    "titulo": "Esencia Floral Natural Freshly Ansiepaz X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090252-esencia-floral-natural-freshly-ansiepaz-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090252_1_ESENCIA-FLORAL-NATURAL-FRESHLY-ANSIEPAZ-X-25ML.jpg"
+    ],
+    "texto": "ESENCIA FLORAL NATURAL FRESHLY ANSIEPAZ X 25ML",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.67,
+    "titulo": "Esencia Floral Estress Out X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090368-esencia-floral-estress-out-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090368.jpg"
+    ],
+    "texto": "ESENCIA FLORAL ESTRESS OUT X 25ML",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE083",
+  "bodega": "ESENCIA FLORAL GRIP OUT Fco 25ml",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.75,
+    "titulo": "Esencia Floral Estress Out X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090368-esencia-floral-estress-out-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090368.jpg"
+    ],
+    "texto": "ESENCIA FLORAL ESTRESS OUT X 25ML",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Bon Sleep Fco * 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090344-esencia-floral-bon-sleep-fco--25ml-1/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML.jpg",
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML-.jpg"
+    ],
+    "texto": "ESENCIA FLORAL BON SLEEP FCO X 25ML",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Bon Rescate Frasco X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090313-esencia-floral-bon-rescate-frasco-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090313.png"
+    ],
+    "texto": "ESENCIA FLORAL BON RESCATE FRASCO x 25ML",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Esencia Floral Natural Freshly Ansiepaz X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090252-esencia-floral-natural-freshly-ansiepaz-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090252_1_ESENCIA-FLORAL-NATURAL-FRESHLY-ANSIEPAZ-X-25ML.jpg"
+    ],
+    "texto": "ESENCIA FLORAL NATURAL FRESHLY ANSIEPAZ X 25ML",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE088",
+  "bodega": "FLEXARTRIT 500 MG X 30 CAP",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "con",
+   "registro": "PFT2025-0001699-R1",
+   "tipo": "fitoterapeutico",
+   "nota": "número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA; la tienda publica PFM2011-0001699; renovado como PFT2025-0001699-R1"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Venasfull Max Forte 500Mg Caja X 30 Capsulas",
+    "url": "https://www.locatelcolombia.com/7707232093420-venasfull-max-forte-500mg-caja-x-30-capsulas-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232093420_1_VENASFULL-MAX-FORTE-500MG-CAJA-X-30-CAPSULAS.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Extracto de castaño de indias\nRegistro Sanitario: PFM2011-0001839\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2011-0001839",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Of.Linaza Micro 500Mg Gtis Bolsa 400 Mgr",
+    "url": "https://www.locatelcolombia.com/7707232092720-of-linaza-micro-500mg-gtis-bolsa-400-mgr-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232092720-1.png"
+    ],
+    "texto": "OF.LINAZA MICRO 500MG GTIS BOLSA 400 MGR",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Colageno + Biotina + Vitamina C Natural Freshly Polvo 500G",
+    "url": "https://www.locatelcolombia.com/7707232095899-colageno---biotina---vitamina-c-natural-freshly-polvo-500g/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232095899_1_COLAGENO---BIOTINA---VITAMINA-C-NATURAL-FRESHLY-POLVO-500G.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Colageno y Vit.c y Biotina\nRegistro Sanitario: RSAD12I71111\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "RSAD12I71111",
+      "oficial": {
+       "producto": "MEZCLA EN POLVO PARA PREPARAR BEBIDAS CON PULPA DE FRUTA, LIOFILIZADA VARIEDADES 1 CON COLÁGENO, BIOTINA Y VITAMINA C SABOR A MORA, NARANJA, FRESA, UVA, PIÑA, LIMON, LULO, GUANABANA, FRUTOS ROJOS, FRUTOS AMARILLOS, FRUTOS TROPICALES, FRUTOS VERDES, MANZANA VERDE, DURAZNO, MANDARINA, VAINILLA, PIÑA COLADA, MARACUYÁ, MANGOSTINO, CEREZA, CRANBERRY, TROPICAL Y COCO; VARIEDAD 2 CON ESPIRULINA SABOR A MORA, NARANJA, FRESA, UVA, PIÑA, LIMON, LULO, GUANABANA.",
+       "titular": "C I GLOBAL BUSINESS S.A. EN REORGANIZACION",
+       "estado_invima": "Vencido",
+       "vence": "2021-03-11",
+       "presentacion": "",
+       "expediente": "20030970"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "FRE089",
+  "bodega": "FLEXARTRIT 500 MG X 50 CAP",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "con",
+   "registro": "PFT2025-0001699-R1",
+   "tipo": "fitoterapeutico",
+   "nota": "número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA; la tienda publica PFM2011-0001699; renovado como PFT2025-0001699-R1"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Artritflex 500Mg X 50 Capsulas",
+    "url": "https://www.locatelcolombia.com/7707232096438-artritflex-500mg-x-50-capsulas-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232096438_1_ARTRITFLEX-500MG-X-50-CAPSULAS.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Harpagophytum Procumbens\nRegistro Sanitario: PFM2011-0001699\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2011-0001699",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Of.Linaza Micro 500Mg Gtis Bolsa 400 Mgr",
+    "url": "https://www.locatelcolombia.com/7707232092720-of-linaza-micro-500mg-gtis-bolsa-400-mgr-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232092720-1.png"
+    ],
+    "texto": "OF.LINAZA MICRO 500MG GTIS BOLSA 400 MGR",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Colageno + Biotina + Vitamina C Natural Freshly Polvo 500G",
+    "url": "https://www.locatelcolombia.com/7707232095899-colageno---biotina---vitamina-c-natural-freshly-polvo-500g/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232095899_1_COLAGENO---BIOTINA---VITAMINA-C-NATURAL-FRESHLY-POLVO-500G.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Colageno y Vit.c y Biotina\nRegistro Sanitario: RSAD12I71111\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "RSAD12I71111",
+      "oficial": {
+       "producto": "MEZCLA EN POLVO PARA PREPARAR BEBIDAS CON PULPA DE FRUTA, LIOFILIZADA VARIEDADES 1 CON COLÁGENO, BIOTINA Y VITAMINA C SABOR A MORA, NARANJA, FRESA, UVA, PIÑA, LIMON, LULO, GUANABANA, FRUTOS ROJOS, FRUTOS AMARILLOS, FRUTOS TROPICALES, FRUTOS VERDES, MANZANA VERDE, DURAZNO, MANDARINA, VAINILLA, PIÑA COLADA, MARACUYÁ, MANGOSTINO, CEREZA, CRANBERRY, TROPICAL Y COCO; VARIEDAD 2 CON ESPIRULINA SABOR A MORA, NARANJA, FRESA, UVA, PIÑA, LIMON, LULO, GUANABANA.",
+       "titular": "C I GLOBAL BUSINESS S.A. EN REORGANIZACION",
+       "estado_invima": "Vencido",
+       "vence": "2021-03-11",
+       "presentacion": "",
+       "expediente": "20030970"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "FRE090",
+  "bodega": "FRESLYPAUSIA COMPLEX BLISTER CAJA X60 CAP",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "con",
+   "registro": "SD2020-0001200-R1",
+   "tipo": "suplemento",
+   "nota": "número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Freshlypausia Complex Caj 60 Cap 1 U",
+    "url": "https://secure.carulla.com/freshlypausia-complex-caj-60-cap-100690650-mp/p",
+    "n_imagenes": 4,
+    "archivos": [
+     "freshlypausia-complex-caj-60-cap-1-u.jpg",
+     "freshlypausia-complex-caj-60-cap-1-u.jpg",
+     "freshlypausia-complex-caj-60-cap-1-u.jpg",
+     "freshlypausia-complex-caj-60-cap-1-u.jpg"
+    ],
+    "texto": "FRESHLYPAUSIA COMPLEX CAJ 60 CAP 1 U",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Freshlypausia Complex Caja con 60 Cápsulas",
+    "url": "https://www.drogueriascafam.com.co/freshlypausia--1254755/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "comprar-en-cafam-freshlypausia-complex-caja-con-60-capsulas-precio.jpg.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.67,
+    "titulo": "Freshlypausia Complex 200 Mg Cs X 60 Cap",
+    "url": "https://www.locatelcolombia.com/7707232095677-freshlypausia-complex-200-mg-cs-x-60-cap-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232095677-1.png"
+    ],
+    "texto": "FRESHLYPAUSIA COMPLEX 200 MG CS X 60 CAP",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.67,
+    "titulo": "Gel Lubricante Intimo Freshlypausia V Caj 1 Tub 30 G",
+    "url": "https://secure.carulla.com/gel-lubricante-intimo-freshlypausia-v-caj-1-tub-30-g-100692814-mp/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "gel-lubricante-intimo-freshlypausia-v-caj-1-tub-30-g.jpg",
+     "gel-lubricante-intimo-freshlypausia-v-caj-1-tub-30-g.jpg"
+    ],
+    "texto": "GEL LUBRICANTE INTIMO FRESHLYPAUSIA V CAJ 1 TUB 30 g",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE093",
+  "bodega": "FRESLYPAUSIA GEL INTIMO X 30g",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Gel Lubricante Intimo Freshlypausia V Caj 1 Tub 30 G",
+    "url": "https://secure.carulla.com/gel-lubricante-intimo-freshlypausia-v-caj-1-tub-30-g-100692814-mp/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "gel-lubricante-intimo-freshlypausia-v-caj-1-tub-30-g.jpg",
+     "gel-lubricante-intimo-freshlypausia-v-caj-1-tub-30-g.jpg"
+    ],
+    "texto": "GEL LUBRICANTE INTIMO FRESHLYPAUSIA V CAJ 1 TUB 30 g",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Gel Freshlypausia 30 Grs",
+    "url": "https://www.locatelcolombia.com/7707232092195-gel-freshlypausia-30-grs/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232092195-1.png"
+    ],
+    "texto": "GEL FRESHLYPAUSIA 30 GRS",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Freshlypausia Complex Caj 60 Cap 1 U",
+    "url": "https://secure.carulla.com/freshlypausia-complex-caj-60-cap-100690650-mp/p",
+    "n_imagenes": 4,
+    "archivos": [
+     "freshlypausia-complex-caj-60-cap-1-u.jpg",
+     "freshlypausia-complex-caj-60-cap-1-u.jpg",
+     "freshlypausia-complex-caj-60-cap-1-u.jpg",
+     "freshlypausia-complex-caj-60-cap-1-u.jpg"
+    ],
+    "texto": "FRESHLYPAUSIA COMPLEX CAJ 60 CAP 1 U",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Gel Lubricante Intimo Tubo X 100 Mg",
+    "url": "https://www.locatelcolombia.com/7707232093826-gel-lubricante-intimo-tubo-x-100-mg/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232093826-1.png"
+    ],
+    "texto": "GEL LUBRICANTE INTIMO TUBO X 100 MG",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE094",
+  "bodega": "FYBOFORT CON PREBIOTICOS x400gr",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Fybofort Natural Freshly Forte Complex Tar 1 Tar 400 G",
+    "url": "https://secure.carulla.com/fybofort-natural-freshly-forte-complex-tar-1-tar-400-g-100689257-mp/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "fybofort-natural-freshly-forte-complex-tar-1-tar-400-g.jpg",
+     "fybofort-natural-freshly-forte-complex-tar-1-tar-400-g.jpg",
+     "fybofort-natural-freshly-forte-complex-tar-1-tar-400-g.jpg"
+    ],
+    "texto": "FYBOFORT NATURAL FRESHLY FORTE COMPLEX TAR 1 TAR 400 g",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Fybofort Complex Forte X 400Gr",
+    "url": "https://www.locatelcolombia.com/7707232092416-fybofort-complex-forte-x-400gr-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232092416-1.png"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Otros\nRegistro Sanitario: PSA-000821-2017\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PSA-000821-2017",
+      "oficial": {
+       "producto": "ALIMENTO A BASE DE SALVADO DE TRIGO, AVENA Y LINAZA, CON FIBRA DE MANAZANA, TRIGO, NARANJA, AVENA, SABORES A FRESA O VAINILLA O BANANO O NARANJA O NATURAL O MANGO O MARACUYA O PAPAYA O ANÍS.",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2030-12-26",
+       "presentacion": "",
+       "expediente": "20123953"
+      }
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Fybofort Complex Tarro NATURAL FRESHLY SIN REF.",
+    "url": "https://secure.carulla.com/fybofort-complex-tarro-109869/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "FYBOFORT-COMPLEX-TARRO-120574_a.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE099",
+  "bodega": "GLUCOSAMINA 1500mg + CHOND x15 SOB",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.75,
+    "titulo": "Condroitina Glucosamina Natural 1500Mg Oral Caj 30 Sob 4 G",
+    "url": "https://secure.carulla.com/condroitina-glucosamina-natural-1500mg-oral-caj-30-sob-4-g-100689258-mp/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "condroitina-glucosamina-natural-1500mg-oral-caj-30-sob-4-g.jpg",
+     "condroitina-glucosamina-natural-1500mg-oral-caj-30-sob-4-g.jpg",
+     "condroitina-glucosamina-natural-1500mg-oral-caj-30-sob-4-g.jpg"
+    ],
+    "texto": "CONDROITINA / GLUCOSAMINA NATURAL FRESHLY POL 1500-1200 MG/4G ORAL CAJ 30 SO LAB. NATURAL FRESHLY INFABO SA7707232095189 /PRODUCTO FORMULADO SIN FORMULA MEDICA NO PODRAS ADQUIRIRLO",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE108",
+  "bodega": "JABON BICARBONATO x90g",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": "locatelcolombia.com publica NSOC90392-19CO (vigente en datos abiertos INVIMA); pedir etiqueta"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Jabon Natural Freshly Bicarbonato De Sodio X 90G",
+    "url": "https://www.locatelcolombia.com/7707232091303-jabon-natural-freshly-bicarbonato-de-sodio-x-90g/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232091303_1_JABON-NATURAL-FRESHLY-BICARBONATO-DE-SODIO-X-90G.jpg"
+    ],
+    "texto": "JABON NATURAL FRESHLY BICARBONATO DE SODIO X 90G\r\nJabón en barra ideal para el cuidado de la piel manteniéndola suave, tersa y libre de impurezas de los factores ambientales que la atacan diariamente. El jabón de Bicarbonato de sodio es ideal para controlar el exceso de grasa en la piel.\r\nRegistro Invima: NSOC90392-19CO",
+    "registros": [
+     {
+      "registro": "NSOC90392-19CO",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Jabon Natural Freshly Carbon Activado X 90G",
+    "url": "https://www.locatelcolombia.com/7707232093628-jabon-natural-freshly-carbon-act-x-90g/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232093628_1_JABON-NATURAL-FRESHLY-CARBON-ACTIVADO-X-90G.jpg",
+     "7707232093628_2_JABON-NATURAL-FRESHLY-CARBON-ACTIVADO-X-90G.jpg"
+    ],
+    "texto": "JABON NATURAL FRESHLY CARBON ACTIVADO X 90G\r\nEan: 7707232093628\r\nNSOC89972-18CO",
+    "registros": [
+     {
+      "registro": "NSOC89972-18CO",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Jabon Natural Freshly Antigne Aceite Arbol De Te X 90G",
+    "url": "https://www.locatelcolombia.com/7707232091877-jabon-natural-freshly-antigne-aceite-arbol-de-te-x-90g/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232091877_1_JABON-NATURAL-FRESHLY-ANTIGNE-ACEITE-ARBOL-DE-TE-X-90G.jpg"
+    ],
+    "texto": "JABON NATURAL FRESHLY ANTIGNE ACEITE ARBOL DE TE X 90G\r\nLa exclusiva fórmula del jabón Antigné control grasa contiene extractos puros naturales y excipientes cuidadosamente seleccionados que evitan las molestias causadas por barros y espinillas en cara, pecho y espalda; ayudando a recuperar y mantener una piel sana y saludable, dejándola tersa y suave, conservando su apariencia sana y con lozanía natural.\r\nRegistro Invima: NSOC90905-19CO",
+    "registros": [
+     {
+      "registro": "NSOC90905-19CO",
+      "oficial": {
+       "producto": "JABON EN BARRA ACEITE DE ARBOL DE TE",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2033-02-12",
+       "presentacion": "",
+       "expediente": "20158405"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Jabon Azufre Natural Freshly 90 G",
+    "url": "https://www.drogueriascafam.com.co/jabon-azufre-natural-freshly-1294681/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "jabon-azufre-natural-freshly.jpg.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE109",
+  "bodega": "JABON BIOPRONNABIS x90g",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Jabon Natural Freshly Carbon Activado X 90G",
+    "url": "https://www.locatelcolombia.com/7707232093628-jabon-natural-freshly-carbon-act-x-90g/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232093628_1_JABON-NATURAL-FRESHLY-CARBON-ACTIVADO-X-90G.jpg",
+     "7707232093628_2_JABON-NATURAL-FRESHLY-CARBON-ACTIVADO-X-90G.jpg"
+    ],
+    "texto": "JABON NATURAL FRESHLY CARBON ACTIVADO X 90G\r\nEan: 7707232093628\r\nNSOC89972-18CO",
+    "registros": [
+     {
+      "registro": "NSOC89972-18CO",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Jabon Natural Freshly Bicarbonato De Sodio X 90G",
+    "url": "https://www.locatelcolombia.com/7707232091303-jabon-natural-freshly-bicarbonato-de-sodio-x-90g/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232091303_1_JABON-NATURAL-FRESHLY-BICARBONATO-DE-SODIO-X-90G.jpg"
+    ],
+    "texto": "JABON NATURAL FRESHLY BICARBONATO DE SODIO X 90G\r\nJabón en barra ideal para el cuidado de la piel manteniéndola suave, tersa y libre de impurezas de los factores ambientales que la atacan diariamente. El jabón de Bicarbonato de sodio es ideal para controlar el exceso de grasa en la piel.\r\nRegistro Invima: NSOC90392-19CO",
+    "registros": [
+     {
+      "registro": "NSOC90392-19CO",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Jabon Natural Freshly Antigne Aceite Arbol De Te X 90G",
+    "url": "https://www.locatelcolombia.com/7707232091877-jabon-natural-freshly-antigne-aceite-arbol-de-te-x-90g/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232091877_1_JABON-NATURAL-FRESHLY-ANTIGNE-ACEITE-ARBOL-DE-TE-X-90G.jpg"
+    ],
+    "texto": "JABON NATURAL FRESHLY ANTIGNE ACEITE ARBOL DE TE X 90G\r\nLa exclusiva fórmula del jabón Antigné control grasa contiene extractos puros naturales y excipientes cuidadosamente seleccionados que evitan las molestias causadas por barros y espinillas en cara, pecho y espalda; ayudando a recuperar y mantener una piel sana y saludable, dejándola tersa y suave, conservando su apariencia sana y con lozanía natural.\r\nRegistro Invima: NSOC90905-19CO",
+    "registros": [
+     {
+      "registro": "NSOC90905-19CO",
+      "oficial": {
+       "producto": "JABON EN BARRA ACEITE DE ARBOL DE TE",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2033-02-12",
+       "presentacion": "",
+       "expediente": "20158405"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Jabon Azufre Natural Freshly 90 G",
+    "url": "https://www.drogueriascafam.com.co/jabon-azufre-natural-freshly-1294681/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "jabon-azufre-natural-freshly.jpg.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE116",
+  "bodega": "JABON MIEL 90gr",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Jabon Natural Freshly Carbon Activado X 90G",
+    "url": "https://www.locatelcolombia.com/7707232093628-jabon-natural-freshly-carbon-act-x-90g/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232093628_1_JABON-NATURAL-FRESHLY-CARBON-ACTIVADO-X-90G.jpg",
+     "7707232093628_2_JABON-NATURAL-FRESHLY-CARBON-ACTIVADO-X-90G.jpg"
+    ],
+    "texto": "JABON NATURAL FRESHLY CARBON ACTIVADO X 90G\r\nEan: 7707232093628\r\nNSOC89972-18CO",
+    "registros": [
+     {
+      "registro": "NSOC89972-18CO",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Jabon Natural Freshly Bicarbonato De Sodio X 90G",
+    "url": "https://www.locatelcolombia.com/7707232091303-jabon-natural-freshly-bicarbonato-de-sodio-x-90g/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232091303_1_JABON-NATURAL-FRESHLY-BICARBONATO-DE-SODIO-X-90G.jpg"
+    ],
+    "texto": "JABON NATURAL FRESHLY BICARBONATO DE SODIO X 90G\r\nJabón en barra ideal para el cuidado de la piel manteniéndola suave, tersa y libre de impurezas de los factores ambientales que la atacan diariamente. El jabón de Bicarbonato de sodio es ideal para controlar el exceso de grasa en la piel.\r\nRegistro Invima: NSOC90392-19CO",
+    "registros": [
+     {
+      "registro": "NSOC90392-19CO",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Jabon Natural Freshly Antigne Aceite Arbol De Te X 90G",
+    "url": "https://www.locatelcolombia.com/7707232091877-jabon-natural-freshly-antigne-aceite-arbol-de-te-x-90g/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232091877_1_JABON-NATURAL-FRESHLY-ANTIGNE-ACEITE-ARBOL-DE-TE-X-90G.jpg"
+    ],
+    "texto": "JABON NATURAL FRESHLY ANTIGNE ACEITE ARBOL DE TE X 90G\r\nLa exclusiva fórmula del jabón Antigné control grasa contiene extractos puros naturales y excipientes cuidadosamente seleccionados que evitan las molestias causadas por barros y espinillas en cara, pecho y espalda; ayudando a recuperar y mantener una piel sana y saludable, dejándola tersa y suave, conservando su apariencia sana y con lozanía natural.\r\nRegistro Invima: NSOC90905-19CO",
+    "registros": [
+     {
+      "registro": "NSOC90905-19CO",
+      "oficial": {
+       "producto": "JABON EN BARRA ACEITE DE ARBOL DE TE",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2033-02-12",
+       "presentacion": "",
+       "expediente": "20158405"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Jabon Azufre Natural Freshly 90 G",
+    "url": "https://www.drogueriascafam.com.co/jabon-azufre-natural-freshly-1294681/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "jabon-azufre-natural-freshly.jpg.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE125",
+  "bodega": "MIELTERTOS ADULTO X240ML",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "con",
+   "registro": "PFT2024-0001663-R1",
+   "tipo": "fitoterapeutico",
+   "nota": "número publicado en farmatodo y confirmado vigente en datos abiertos INVIMA; la tienda publica PFM2011-0001663; renovado como PFT2024-0001663-R1"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Mieltertos Fra 1 Fra 240 Ml",
+    "url": "https://secure.carulla.com/mieltertos-fra-1-fra-240-ml-100686055-mp/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "mieltertos-fra-1-fra-240-ml.jpg",
+     "mieltertos-fra-1-fra-240-ml.jpg",
+     "mieltertos-fra-1-fra-240-ml.jpg"
+    ],
+    "texto": "MIELTERTOS SOL - ORAL FRA 240 ML LAB. NATURAL FRESHLY INFABO SA7707232095608",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Mieltertos Jarabe Frasco X 240 Ml",
+    "url": "https://www.locatelcolombia.com/7707232095608-mieltertos-jarabe-frasco-x-240-ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232095608.png"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Totumo y Sauco y Eucalipto y Miel y Propoleo\nRegistro Sanitario: PFM2011-0001663\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2011-0001663",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Mieltertos NATURAL FRESHLY  (12  und)",
+    "url": "https://secure.carulla.com/mieltertos-pastillas-masticabl-248099/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "Mieltertos-Pastillas-Masticabl-113919_a.jpg",
+     "Mieltertos-Pastillas-Masticabl-113919_b.jpg",
+     "Mieltertos-Pastillas-Masticabl-113919_c.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Mieltertos Natural Freshly Noche Caj 6 Sob 15 G",
+    "url": "https://secure.carulla.com/mieltertos-natural-freshly-noche-caj-6-sob-15-g-100689200-mp/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg",
+     "mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg",
+     "mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg"
+    ],
+    "texto": "MIELTERTOS NATURAL FRESHLY NOCHE CAJ 6 SOB 15 g",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE126",
+  "bodega": "MIELTERTOS DIA *6sob",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "con",
+   "registro": "NSA-0014069-2023",
+   "tipo": "alimento",
+   "nota": "número publicado en larebajavirtual.com y confirmado vigente en datos abiertos INVIMA; notificación de alimento (Mieltertos día/noche con panela)"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.67,
+    "titulo": "Mieltertos Natural Freshly Noche Caj 6 Sob 15 G",
+    "url": "https://secure.carulla.com/mieltertos-natural-freshly-noche-caj-6-sob-15-g-100689200-mp/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg",
+     "mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg",
+     "mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg"
+    ],
+    "texto": "MIELTERTOS NATURAL FRESHLY NOCHE CAJ 6 SOB 15 g",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE128",
+  "bodega": "MIELTERTOS DIA Caja *24sob",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "con",
+   "registro": "NSA-0014069-2023",
+   "tipo": "alimento",
+   "nota": "número publicado en larebajavirtual.com y confirmado vigente en datos abiertos INVIMA; notificación de alimento (Mieltertos día/noche con panela)"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Mieltertos Natural Freshly Noche Caj 6 Sob 15 G",
+    "url": "https://secure.carulla.com/mieltertos-natural-freshly-noche-caj-6-sob-15-g-100689200-mp/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg",
+     "mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg",
+     "mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg"
+    ],
+    "texto": "MIELTERTOS NATURAL FRESHLY NOCHE CAJ 6 SOB 15 g",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE130",
+  "bodega": "MIELTERTOS MASTICABLE CAJA *12sob",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Mieltertos Natural Freshly Noche Caj 6 Sob 15 G",
+    "url": "https://secure.carulla.com/mieltertos-natural-freshly-noche-caj-6-sob-15-g-100689200-mp/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg",
+     "mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg",
+     "mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg"
+    ],
+    "texto": "MIELTERTOS NATURAL FRESHLY NOCHE CAJ 6 SOB 15 g",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE131",
+  "bodega": "MIELTERTOS NIÑOS X 180 ML",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "con",
+   "registro": "NSA-0013156-2022",
+   "tipo": "alimento",
+   "nota": "número publicado en larebajavirtual.com y confirmado vigente en datos abiertos INVIMA; notificación de alimento"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Mieltertos Jarabe para la Tos Niños x 180 ml",
+    "url": "https://www.locatelcolombia.com/7707232099354-mieltertos-jarabe-tos-ninos-x-180ml/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232099354_MIELTERTOS-JARABE-TOS-NINOS-X-180ML.png"
+    ],
+    "texto": "Lo que debes saber de Mieltertos Jarabe Niños\n Mieltertos Jarabe Tos Niños x 180 ml es un jarabe para la tos en presentación pediátrica. [VALIDAR: componentes, indicación y edad mínima según el inserto]\n ¿Para qué sirve?\n Para acompañar el alivio de la tos en niños, según las indicaciones del empaque.\n ¿Desde qué edad se puede usar?\n La edad mínima y la dosis están definidas en el inserto. En menores de 2 años no administres ningún jarabe para la tos sin indicación del pediatra.\n Advertencias\n Es un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consulte a su médico. En niños, consulta siempre al pediatra antes de administrar cualquier producto.\n ¿Qué jarabe para la tos le puedo dar a un niño de 1 a 2 años?\n A esa edad, solo el que indique el pediatra. La tos en bebés y niños pequeños debe ser valorada por un médico.\n ¿Cuánto jarabe se le da a un niño?\n La dosis depende de la edad y el peso, y está en el inserto. Usa siempre el dosificador incluido y no excedas la dosis.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "MIELTERTOS NIÑOS",
+    "url": "https://www.larebajavirtual.com/mieltertos-ninos-150689/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "MIELTERTOS-NIÑOS_F.png"
+    ],
+    "texto": "MIELTERTOS NIÑOS",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Mieltertos NATURAL FRESHLY  (12  und)",
+    "url": "https://secure.carulla.com/mieltertos-pastillas-masticabl-248099/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "Mieltertos-Pastillas-Masticabl-113919_a.jpg",
+     "Mieltertos-Pastillas-Masticabl-113919_b.jpg",
+     "Mieltertos-Pastillas-Masticabl-113919_c.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Mieltertos Natural Freshly Noche Caj 6 Sob 15 G",
+    "url": "https://secure.carulla.com/mieltertos-natural-freshly-noche-caj-6-sob-15-g-100689200-mp/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg",
+     "mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg",
+     "mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg"
+    ],
+    "texto": "MIELTERTOS NATURAL FRESHLY NOCHE CAJ 6 SOB 15 g",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE132",
+  "bodega": "MIELTERTOS NOCHE BOMBONERA *25sob",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "con",
+   "registro": "NSA-0014069-2023",
+   "tipo": "alimento",
+   "nota": "número publicado en larebajavirtual.com y confirmado vigente en datos abiertos INVIMA; notificación de alimento (Mieltertos día/noche con panela)"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Mieltertos Natural Freshly Noche Caj 6 Sob 15 G",
+    "url": "https://secure.carulla.com/mieltertos-natural-freshly-noche-caj-6-sob-15-g-100689200-mp/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg",
+     "mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg",
+     "mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg"
+    ],
+    "texto": "MIELTERTOS NATURAL FRESHLY NOCHE CAJ 6 SOB 15 g",
+    "registros": []
+   }
+  ]
+ }
+]

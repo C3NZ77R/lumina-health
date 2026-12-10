@@ -1,0 +1,25 @@
+{
+  "codigo": "NLB028",
+  "nombre": "Fibra Linaza Berenjena Fenogreco NT Labs 450 g",
+  "presentacion": "Bolsa doy pack x 450 g",
+  "tipo": "alimento",
+  "registro": "NSA-0011031-2021",
+  "descripcion": "Fibra de Linaza + Apio + Berenjena + Chía + Fenogreco + Inulina de NT Labs, mezcla en polvo.\nPresentación: bolsa doy pack de 450 g.\nComposición: linaza, apio, berenjena, chía, fenogreco e inulina.\nModo de uso: disolver 2 cucharadas en agua o jugo, 2 veces al día, como parte de una dieta equilibrada.\nAdvertencias: consultar la etiqueta del producto.\n\nNotificación sanitario INVIMA: NSA-0011031-2021",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/fibra-linaza-apio-berenjena-chia-fenogreco-inulina-nt-labs-450g/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/linaza-con-apio-berenjena-fenogreco-inulina-y-chia.jpg",
+      "pagina": "https://www.hebevital.com.co/product/fibra-linaza-apio-berenjena-chia-fenogreco-inulina-nt-labs-450g/"
+    }
+  ],
+  "peso_kg": 0.55,
+  "largo_cm": 18,
+  "ancho_cm": 8,
+  "alto_cm": 25,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

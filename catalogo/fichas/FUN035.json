@@ -1,0 +1,51 @@
+{
+  "codigo": "FUN035",
+  "nombre": "Té Blanco Funat x 30 tisanas",
+  "presentacion": "Empaque x 30 tisanas",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Té blanco en tisanas de la marca Funat, una mezcla de té blanco (Camellia sinensis) con hierbas y fruta para preparar infusión.\nPresentación: empaque con 30 tisanas.\nComposición: té blanco, manzanilla, toronjil, lechuga, manzana deshidratada y albahaca.\nModo de uso: preparar como infusión, una tisana al día.\nAdvertencias: recomendado para personas mayores de 18 años.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/149162905/ALIMENTO-CON-TE-BLANCO-X-30-TISANAS-FUNAT",
+    "https://vidanut.com/producto/te-blanco/",
+    "https://secure.carulla.com/te-blanco-funat-102727520-mp/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/149162907_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/149162905/ALIMENTO-CON-TE-BLANCO-X-30-TISANAS-FUNAT"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/149162907_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/149162905/ALIMENTO-CON-TE-BLANCO-X-30-TISANAS-FUNAT"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2019/04/WhatsApp-Image-2026-11-05-at-1.30.23-PM-1.jpeg",
+      "pagina": "https://vidanut.com/producto/te-blanco/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/12156029/te-blanco-funat.jpg",
+      "pagina": "https://secure.carulla.com/te-blanco-funat-102727520-mp/p"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/12156030/te-blanco-funat.jpg",
+      "pagina": "https://secure.carulla.com/te-blanco-funat-102727520-mp/p"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/12156031/te-blanco-funat.jpg",
+      "pagina": "https://secure.carulla.com/te-blanco-funat-102727520-mp/p"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 8,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

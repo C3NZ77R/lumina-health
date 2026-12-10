@@ -1,0 +1,13 @@
+{%- comment -%} Marquesina de laboratorios: sale sola de los proveedores de los productos. El contenido va repetido 3 veces para el bucle. {%- endcomment -%}
+{%- capture lista -%}{%- for l in shop.vendors -%}{%- unless l == shop.name or l == 'Proteínas' -%}{{ l }}|{%- endunless -%}{%- endfor -%}{%- endcapture -%}
+{%- assign labs = lista | split: '|' -%}
+{%- assign alreves = labs | reverse -%}
+{%- if labs.size > 0 -%}
+<section class="marcas" data-section="marcas" aria-label="Laboratorios">
+  <div class="marcas-fila">{%- for i in (1..3) -%}{%- for l in labs -%}<span>{{ l | escape }}</span>{%- endfor -%}{%- endfor -%}</div>
+  <div class="marcas-fila b">{%- for i in (1..3) -%}{%- for l in alreves -%}<span>{{ l | escape }}</span>{%- endfor -%}{%- endfor -%}</div>
+</section>
+{%- endif -%}
+{% schema %}
+{ "name": "Marcas", "settings": [], "presets": [ { "name": "Marcas" } ] }
+{% endschema %}

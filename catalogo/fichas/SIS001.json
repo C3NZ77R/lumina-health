@@ -1,0 +1,36 @@
+{
+  "codigo": "SIS001",
+  "nombre": "Aloe Vera & Vitamin E Natural Systems x 60 Twist Caps",
+  "presentacion": "Frasco x 60 twist caps (perlas de aplicación tópica)",
+  "tipo": "cosmetico",
+  "registro": "NSOC08925-21CO",
+  "descripcion": "Aloe Vera & Vitamin E de Millenium Natural Systems es una crema emoliente, humectante y suavizante para todo tipo de piel, presentada en perlas de aplicación tópica (twist caps).\n\nPresentación: frasco por 60 twist caps.\n\nIngredientes según la etiqueta: isopropyl palmitate, glyceryl stearate, glyceryl myristate, polysorbate 80, fragrance, Aloe barbadensis leaf extract, tocopheryl acetate (vitamina E), methylisothiazolinone, mica C.I. 77019, titanium dioxide C.I. 77891, iron oxide C.I. 77489.\n\nSegún el fabricante, añade humedad a la piel y ayuda a aliviar los efectos de la sequedad.\n\nModo de uso: corte la punta de la cápsula blanda y aplique el contenido en la cara y el cuello en forma suave y pareja, masajeando con movimientos circulares hasta su completa absorción. Aplique en el día y la noche sobre la piel limpia.\n\nAdvertencias: solo para uso externo, no ingerir. Evite el contacto con los ojos. No use si el sello protector falta o está roto. Manténgase fuera del alcance de los niños. Almacenar en su envase original a temperatura inferior a 30 °C.\n\nNotificación sanitaria INVIMA: NSOC08925-21CO",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/dermocosmetico-aloe-vera-vitamin-e-60-twist-caps-mns/",
+    "https://tienda.sistemanatural.com/wp-content/uploads/2026/09/Aloe-Vera-Vitamin-E-x-60-Twist-Caps-Vista-Posterior.webp",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20212261"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/09/Aloe-Vera-Vitamin-E-x-60-Twist-Caps-Vista-Frontal.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-aloe-vera-vitamin-e-60-twist-caps-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/09/Aloe-Vera-Vitamin-E-x-60-Twist-Caps-Vista-Posterior.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-aloe-vera-vitamin-e-60-twist-caps-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/131891424_01/public",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/131891423/Aloe-Vera-Vitamin-E-x-60-Twist-Caps-Natural-Systems"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "Fotos 1-2 del sitio oficial (convertidas de webp a jpg); 3 de Falabella. Se omitieron afirmaciones del sitio como cicatrización y envejecimiento por no ser efectos cosméticos."
+}

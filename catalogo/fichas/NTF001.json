@@ -1,0 +1,41 @@
+{
+  "codigo": "NTF001",
+  "nombre": "Alcachofa Naturfar x 100 Tabletas",
+  "presentacion": "Frasco x 100 tabletas",
+  "tipo": "medicamento",
+  "registro": "PFT2021-000275-R2",
+  "descripcion": "Alcachofa de Laboratorios Naturfar es un producto fitoterapéutico en tabletas, de venta libre.\n\nPresentación: frasco por 100 tabletas.\n\nComponente: alcachofa en polvo (cantidad por tableta no publicada por las fuentes consultadas).\n\nUso terapéutico según el fabricante: colerético, colagogo. Coadyuvante en dispepsias y disfunciones hepatobiliares menores.\n\nPosología: 2 tabletas 3 veces al día.\n\nContraindicaciones y advertencias: hipersensibilidad a los componentes de la planta. Embarazo y lactancia. Niños menores de 12 años. Obstrucción de los conductos biliares. Utilizar con precaución en caso de hipertensión. No consumir dosis superiores a las indicadas. Manténgase fuera del alcance de los niños. Almacenar a temperatura no mayor a 30 °C.\n\nRegistro sanitario INVIMA: PFT2021-000275-R2\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://naturfar.co/product/alcachofa-tabletas-x-100/",
+    "https://drogueriaverdeynatural.com/tienda/alcachofa-tabletas-naturfar/",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=58888"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://naturfar.co/wp-content/uploads/2023/05/alcachofa-x-100-tabs.jpg",
+      "pagina": "https://naturfar.co/product/alcachofa-tabletas-x-100/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0015/2220/4741/products/WhatsAppImage2020-07-25at8.57.12AM_d6a9833c-9602-4c25-936f-95ffd9176c96.jpg?v=1634334000",
+      "pagina": "https://www.bencos.com.co/products/alcachofa-x-100-tabletas-naturfar"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0015/2220/4741/products/WhatsAppImage2020-07-25at8.57.11AM_d7acd7c3-a3b6-455a-a458-1608bc48e524.jpg?v=1634334000",
+      "pagina": "https://www.bencos.com.co/products/alcachofa-x-100-tabletas-naturfar"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0015/2220/4741/products/WhatsAppImage2020-07-25at8.57.11AM_1_b61fc596-ec07-49f6-87a7-e48b19714ab7.jpg?v=1634334000",
+      "pagina": "https://www.bencos.com.co/products/alcachofa-x-100-tabletas-naturfar"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "Imagen 1 es el empaque nuevo (render oficial); 2-4 son fotos reales del frasco x100 con la etiqueta anterior. Se omitió «el tratamiento de» en la indicación por la regla de palabras prohibidas. El sitio oficial cita el registro como «PFM 2021-000275-R2»; INVIMA lo publica como PFT2021-000275-R2."
+}

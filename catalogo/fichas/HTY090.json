@@ -1,0 +1,37 @@
+{
+  "codigo": "HTY090",
+  "nombre": "Vitaday Once Daily Multivitamínico Healthy America x 60 Tabletas",
+  "presentacion": "Caja x 60 tabletas con cubierta entérica",
+  "tipo": "suplemento",
+  "registro": "SD2026-0003012-R1",
+  "descripcion": "Vitaday Once Daily es un suplemento dietario multivitamínico en tabletas con cubierta entérica de Healthy America.\n\nPresentación: caja por 60 tabletas (60 porciones).\n\nCantidad por tableta, según la etiqueta: vitamina A 2.100 UI, betacaroteno 840 mcg, vitamina C 90 mg, vitamina D 600 UI, vitamina E 30 UI, vitamina K 25 mcg, B1 4,5 mg, B2 5,1 mg, niacina 35 mg, B6 6 mg, ácido fólico 400 mcg, B12 18 mcg, biotina 300 mcg, ácido pantoténico 10 mg, calcio 200 mg, hierro 18 mg, magnesio 80 mg, zinc 15 mg, selenio 70 mcg, cobre 2 mg, manganeso 2 mg, cromo 120 mcg, molibdeno 75 mcg, sodio 5 mg, potasio 80 mg, mezcla de frutas en polvo 50 mg, mezcla de verduras en polvo 50 mg, licopeno 200 mcg, luteína 200 mcg y boro 150 mcg.\n\nModo de uso: adultos solamente. Tomar una (1) tableta al día con un alimento. No exceder la porción recomendada.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2026-0003012-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/152899467/vitaday-multivitaminico-con-frutas-y-verduras-en-polvo-60-tabletas",
+    "https://media.falabella.com/falabellaCO/152899468_02/w=1500",
+    "https://media.falabella.com/falabellaCO/152899468_03/w=1500",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20057036"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/152899468_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/152899467/vitaday-multivitaminico-con-frutas-y-verduras-en-polvo-60-tabletas"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/152899468_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/152899467/vitaday-multivitaminico-con-frutas-y-verduras-en-polvo-60-tabletas"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/152899468_03/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/152899467/vitaday-multivitaminico-con-frutas-y-verduras-en-polvo-60-tabletas"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "Composición, uso y advertencias leídos de las fotos de la caja (Falabella, vendedor externo); la letra es pequeña, conviene cotejar cifras con la caja física. La caja fotografiada lleva el registro anterior SD2013-0003012 (misma familia, renovado a SD2026-0003012-R1). Único origen de imágenes: una sola publicación. Peso y medidas estimados según brief."
+}

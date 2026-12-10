@@ -1,0 +1,46 @@
+{
+  "codigo": "FUN081",
+  "nombre": "Vinagre de Manzana con Alcachofa Funat 500 ml",
+  "presentacion": "Líquido x 500 ml",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Vinagre de manzana con alcachofa de la marca Funat.\nPresentación: líquido por 500 ml.\nComposición: vinagre de zumo de manzanas seleccionadas, obtenido por la fermentación de las levaduras propias del fruto, y alcachofa.\nCaracterísticas: conserva la madre del vinagre y no es pasteurizado. Sin conservantes artificiales.\nModo de uso: agregar una cucharadita a ensaladas o preparaciones preferidas.",
+  "fuentes_descripcion": [
+    "https://funat.co/producto/vinagre-de-manzana-con-alcachofa-500ml/",
+    "https://naturistaacosta.com/producto/vinagre-de-sidra-de-manzana-con-alcachofa-funat-500-ml/",
+    "https://vidanut.com/producto/vinagre-de-manzana-con-alcachofa-funat-500ml/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://funat.co/wp-content/uploads/2022/03/vinagredemanzanagoldenTAPAVERDE_7706849115457_1_1200x1200_ALIMENTACIONSALUDABLE_funat_col.jpg",
+      "pagina": "https://funat.co/producto/vinagre-de-manzana-con-alcachofa-500ml/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://funat.co/wp-content/uploads/2022/03/vinagredemanzanagoldenTAPAVERDE_7706849115457_2_1200x1200_ALIMENTACIONSALUDABLE_funat_col.jpg",
+      "pagina": "https://funat.co/producto/vinagre-de-manzana-con-alcachofa-500ml/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://funat.co/wp-content/uploads/2022/03/vinagre-de-manza-con-alcachofa.jpeg",
+      "pagina": "https://funat.co/producto/vinagre-de-manzana-con-alcachofa-500ml/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/08/Vinagre-de-Sidra-de-Manzana-Con-Alcachofa-Funat-500-ml.png",
+      "pagina": "https://naturistaacosta.com/producto/vinagre-de-sidra-de-manzana-con-alcachofa-funat-500-ml/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-05-at-10.28.55-AM-1.jpeg",
+      "pagina": "https://vidanut.com/producto/vinagre-de-manzana-con-alcachofa-funat-500ml/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

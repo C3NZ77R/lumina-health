@@ -1,0 +1,30 @@
+{
+  "codigo": "3QS049",
+  "nombre": "Aloe Vera y Clorofila sabor Menta Regenew 3Q 1000 ml",
+  "presentacion": "Líquido de 1000 ml, sabor menta",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Aloe vera y clorofila de 3Q, línea Regenew: mezcla concentrada para preparar bebida, con color natural a clorofila.\nPresentación: 1000 ml, 50 porciones, sabor artificial a menta. Sin azúcar añadida.\nComposición declarada: aloe vera 3,5 ml, uchuva 2,4 ml, flores de manzanilla 2,4 ml, raíz de jengibre 1 ml y flor de jamaica 1 ml.\nModo de empleo: disolver 20 ml (0,67 oz) del producto en un vaso de 200 ml de agua.",
+  "fuentes_descripcion": [
+    "https://www.misvitaminas.com.co/aloe-vera-sabor-menta-1000-ml-regenew-3q",
+    "https://alimenticios3q.com/producto/aloe-vera/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://cdnx.jumpseller.com/mis-vitaminas/image/73277965/Aloe_20vera_20con_20clorofila_203q_20mis_20vitaminas_20producto.webp",
+      "pagina": "https://www.misvitaminas.com.co/aloe-vera-sabor-menta-1000-ml-regenew-3q"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://alimenticios3q.com/wp-content/uploads/2025/08/aloe-vera-clorofila.png",
+      "pagina": "https://alimenticios3q.com/producto/aloe-vera/"
+    }
+  ],
+  "peso_kg": 1.15,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 27,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

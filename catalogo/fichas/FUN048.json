@@ -1,0 +1,24 @@
+{
+  "codigo": "FUN048",
+  "nombre": "Endulnat estevia líquida Funat 25 ml",
+  "presentacion": "Frasco cuentagotas x 25 ml",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Endulnat de Funat: endulzante líquido elaborado con estevia orgánica (extracto de Stevia rebaudiana).\nPresentación: frasco cuentagotas de 25 ml.\nComposición: estevia orgánica líquida. Sin gluten, sin calorías y sin colorantes.\nModo de uso: agregar de 2 a 3 gotas a la bebida o preparación favorita y ajustar la cantidad según la preferencia de dulzor. Sirve para endulzar café, jugos, postres, batidos o infusiones.",
+  "fuentes_descripcion": [
+    "https://naturistaacosta.com/producto/endulnat-25ml-con-estevia-organica-liquida-funat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/10/ENDULNAT-25ml-con-estevia-organica-liquida-Funat.png",
+      "pagina": "https://naturistaacosta.com/producto/endulnat-25ml-con-estevia-organica-liquida-funat/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

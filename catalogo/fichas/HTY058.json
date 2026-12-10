@@ -1,0 +1,52 @@
+{
+  "codigo": "HTY058",
+  "nombre": "Milk Thistle 300 mg Healthy America x60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Milk Thistle 300 mg de Healthy America, producto a base de cardo mariano (Silybum marianum) en cápsulas blandas.\nPresentación: frasco por 60 softgels.\nComposición: extracto estandarizado del fruto de Silybum marianum al 80% de silimarina (origen vegetal). Concentración: 300 mg.\nCondición de venta indicada por el distribuidor: venta libre.\nPara más información sobre este producto consulte a su médico o especialista.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/milk-thistle-300mg-healthy-america-60-softgels/",
+    "https://naturistaacosta.com/producto/milk-thistle-300-mg-60-softgels-healthy-america/",
+    "https://estarbienonline.com/producto/milk-thistle-300mg-x-60-soft-healthy-america/",
+    "https://drogueriaverdeynatural.com/tienda/milk-thistle-300-mg-healthy/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/milk-thistle-300mg-healthy-america-60-softgels-1.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/milk-thistle-300mg-healthy-america-60-softgels/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/milk-thistle-300mg-healthy-america-60-softgels-2.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/milk-thistle-300mg-healthy-america-60-softgels/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/milk-thistle-300mg-healthy-america-60-softgels-3.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/milk-thistle-300mg-healthy-america-60-softgels/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2026/04/Milk-Thistle-300-mg-60-Softgels-Healthy-America-0.png",
+      "pagina": "https://naturistaacosta.com/producto/milk-thistle-300-mg-60-softgels-healthy-america/"
+    },
+    {
+      "archivo": "5.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2026/04/Milk-Thistle-300-mg-60-Softgels-Healthy-America-1.png",
+      "pagina": "https://naturistaacosta.com/producto/milk-thistle-300-mg-60-softgels-healthy-america/"
+    },
+    {
+      "archivo": "6.png",
+      "url": "https://estarbienonline.com/wp-content/uploads/2023/10/milk-thistle-x-60.png",
+      "pagina": "https://estarbienonline.com/producto/milk-thistle-300mg-x-60-soft-healthy-america/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

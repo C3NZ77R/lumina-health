@@ -1,0 +1,36 @@
+{
+  "codigo": "HTY122",
+  "nombre": "Peptidrol Healthy America x 30 Cápsulas Vegetales",
+  "presentacion": "Caja x 30 cápsulas vegetales",
+  "tipo": "suplemento",
+  "registro": "SD2021-0004596",
+  "descripcion": "Suplemento dietario en cápsulas vegetales con betaína clorhidrato, zinc y pepsina, marca Healthy America, línea Peptidrol.\n\nPresentación: caja con 30 cápsulas vegetales. Tamaño de la porción: 1 cápsula vegetal. Porciones por envase: 30.\n\nInformación nutricional por porción (1 cápsula vegetal): betaína clorhidrato 450 mg; zinc (como carnosina de zinc) 8 mg; pepsina liofilizada 100 mg. Otros ingredientes: estearato de magnesio (vegetal), dióxido de silicio, harina de arroz (Oryza sativa).\n\nModo de uso: adultos solamente. Tome 1 cápsula vegetal por día con alimentos. Tomar este suplemento una hora después de tomar otros medicamentos. No exceder la porción recomendada.\n\nAdvertencias: no lo use si está embarazada o amamantando. Suspenda su uso y consulte a un médico si experimenta síntomas inusuales. Puede causar hipersensibilidad. No apto para menores de 18 años. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2021-0004596\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/147887150/Peptidrol-30-Capsulas-Healthy-America-Betaina",
+    "https://media.falabella.com/falabellaCO/147887151_02",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20161415"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/147887151_01",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/147887150/Peptidrol-30-Capsulas-Healthy-America-Betaina"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/147887151_02",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/147887150/Peptidrol-30-Capsulas-Healthy-America-Betaina"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/147887151_03",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/147887150/Peptidrol-30-Capsulas-Healthy-America-Betaina"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "Composición, modo de uso y advertencias leídos de la etiqueta (imágenes 2 y 3, Falabella/Natural Store)."
+}

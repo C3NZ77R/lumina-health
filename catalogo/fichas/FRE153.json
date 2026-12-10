@@ -1,0 +1,40 @@
+{
+  "codigo": "FRE153",
+  "nombre": "Stevia Endulzante en Polvo Natural Freshly 200 g",
+  "presentacion": "Frasco x 200 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Endulzante de stevia en polvo de la marca Natural Freshly. Es un endulzante natural para las bebidas.\nPresentación: frasco por 200 g de endulzante en polvo.\nComposición: contiene glucósidos de esteviol, que endulzan entre 250 y 300 veces más que el azúcar.\nModo de uso: endulce a su gusto en bebidas frías o calientes.\nConservación: consérvese a temperatura ambiente.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7707232092317-endulzante-stevia--polvo-natural-freshly-x-200grs-1/p",
+    "https://www.drogueriascolsubsidio.com/stevia-endulzante-polvo-7707232092317/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "2.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/205716/7707232092317-1.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/stevia-endulzante-polvo-7707232092317/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/205717/7707232092317-2.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/stevia-endulzante-polvo-7707232092317/p"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/205718/7707232092317-3.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/stevia-endulzante-polvo-7707232092317/p"
+    },
+    {
+      "archivo": "1.png",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/193090/7707232092317.png",
+      "pagina": "https://www.locatelcolombia.com/7707232092317-endulzante-stevia--polvo-natural-freshly-x-200grs-1/p"
+    }
+  ],
+  "peso_kg": 0.3,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow) | fotos: Duda: la foto 1 es el envase anterior, mismo contenido de 200 g."
+}

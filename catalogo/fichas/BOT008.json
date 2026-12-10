@@ -1,0 +1,31 @@
+{
+  "codigo": "BOT008",
+  "nombre": "Cáscara Sagrada Botanitas 250 mg x 30 tabletas",
+  "presentacion": "Frasco x 30 tabletas",
+  "tipo": "fitoterapeutico",
+  "registro": "PFM2021-0001121-R1",
+  "descripcion": "Cáscara Sagrada en tabletas de la marca Botanitas.\nPresentación: frasco por 30 tabletas.\nComposición: cada tableta contiene 250 mg de corteza seca en polvo de cáscara sagrada (Rhamnus purshiana), con 17,5 mg de derivados antracénicos.\nProducto de venta libre.\nAdvertencias: no usar en caso de obstrucción intestinal, apendicitis o enfermedad inflamatoria intestinal, ni durante el embarazo. Puede causar cólicos abdominales leves o diarrea; si persisten, suspender y consultar a un profesional de la salud.\n\nRegistro sanitario INVIMA: PFM2021-0001121-R1\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/cascara-sagrada-botanitas/",
+    "https://ecofarma.co/producto/botanitas-cascara-sagrada-fx30tab/",
+    "https://botanitas.com/products/cnascara-sagrada"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/14_08be621f-8c75-4f44-a7ae-021ab07d7137.jpg",
+      "pagina": "https://botanitas.com/products/cnascara-sagrada"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/15_b4f02154-847c-4e4e-a85e-539b29b2b7da.jpg",
+      "pagina": "https://botanitas.com/products/cnascara-sagrada"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

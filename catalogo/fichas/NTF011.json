@@ -1,0 +1,41 @@
+{
+  "codigo": "NTF011",
+  "nombre": "Cicalen Gel Oral de Caléndula Naturfar x 360 ml",
+  "presentacion": "Frasco x 360 ml",
+  "tipo": "medicamento",
+  "registro": "PFT2022-0000046-R2",
+  "descripcion": "Cicalen de Laboratorios Naturfar es un producto fitoterapéutico en gel oral a base de caléndula (Calendula officinalis), de venta libre.\n\nPresentación: frasco por 360 ml.\n\nComposición: cada 100 ml contienen 20 g de extracto hidroalcohólico 1:1 de flores de caléndula.\n\nUso terapéutico según el fabricante: antiinflamatorio.\n\nPosología: 1 cucharadita (5 ml) 3 o 4 veces al día.\n\nContraindicaciones y advertencias: contraindicado en embarazo y en niños menores de doce años. Usar bajo supervisión médica durante la lactancia. No consumir dosis superiores a las indicadas. Este producto no reemplaza la indicación del médico. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: PFT2022-0000046-R2\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://naturfar.co/product/cicalen-gel-x-360-ml/",
+    "https://drogueriaverdeynatural.com/tienda/cicalen-gel-oral-naturfar/",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19907056"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://naturfar.co/wp-content/uploads/2023/05/Cicalen-360.jpg",
+      "pagina": "https://naturfar.co/product/cicalen-gel-x-360-ml/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/Cicalen-Gel-Oral-360ml-Naturfar.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/cicalen-gel-oral-naturfar/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0015/2220/4741/products/a_837a37d4-a85b-4d5c-80e2-3ded4969062e.png?v=1634333749",
+      "pagina": "https://www.bencos.com.co/products/cicalen"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0015/2220/4741/products/b_abcf18c9-99e4-421b-a85e-e4a3347435c2.png?v=1634333749",
+      "pagina": "https://www.bencos.com.co/products/cicalen"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "Composición de Droguería Verde y Natural. Peso estimado del frasco de 360 ml con la medida de líquidos 240-500 ml."
+}

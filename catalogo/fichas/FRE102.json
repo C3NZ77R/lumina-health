@@ -1,0 +1,44 @@
+{
+  "codigo": "FRE102",
+  "nombre": "Hepatodren Jarabe Natural Freshly 240 ml",
+  "presentacion": "Frasco de 240 ml",
+  "tipo": "fitoterapeutico",
+  "registro": "PFM2026-0002061-R1",
+  "descripcion": "Hepatodren Jarabe de la marca Natural Freshly, producto fitoterapéutico líquido.\nPresentación: frasco de 240 ml.\nModo de uso: tomar la dosis recomendada en el envase, preferiblemente después de las comidas principales. No exceder la cantidad diaria indicada.\nContraindicaciones y advertencias: hipersensibilidad a alguno de los componentes, estados inflamatorios u obstructivos del tracto digestivo, apendicitis, obstrucción biliar, embarazo y lactancia.\n\nRegistro sanitario INVIMA: PFM2026-0002061-R1\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/hepatodren-jarabe-natural-freshly-240-ml-detox-hepatico/",
+    "https://misnaturales.com/tienda/hepatodren-triple-jarabe-240-ml-natural-freshly/",
+    "https://molinatural.com/producto/hepatodren-triple-jr-240-ml-natural-freshly/",
+    "https://miproductonatural.com/product/hepatodren-jarabe-x-240-ml-natural-freshly/",
+    "https://naturistavirtual.com/producto/hepatodren-jarabe-x-240-ml-natural-freshly/",
+    "https://www.drogueriasanjorge.com/tienda/naturales/otros/hepatodren-liquido-240-ml-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/HEPATODREN_JBE_X_240_ML-NATURAL-FRESHLY.webp",
+      "pagina": "https://www.hebevital.com.co/product/hepatodren-jarabe-natural-freshly-240-ml-detox-hepatico/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0810-Hepatodren-Triple-Jarabe-240-ml-Natural-Freshly-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/hepatodren-triple-jarabe-240-ml-natural-freshly/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://molinatural.com/wp-content/uploads/2023/07/Diseno-sin-titulo-22.png",
+      "pagina": "https://molinatural.com/producto/hepatodren-triple-jr-240-ml-natural-freshly/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://miproductonatural.com/wp-content/uploads/2026/06/hepatodren-jarabe-240-ml.jpg",
+      "pagina": "https://miproductonatural.com/product/hepatodren-jarabe-x-240-ml-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

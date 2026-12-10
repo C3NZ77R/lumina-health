@@ -1,0 +1,30 @@
+{
+  "codigo": "NMD053",
+  "nombre": "3G Sure Silver con Stevia Natural Medy 500 g",
+  "presentacion": "Polvo sabor vainilla, 500 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "3G Sure Silver es un alimento en polvo multivitamínico para adultos, de la marca Natural Medy, endulzado con stevia y con sabor a vainilla.\nPresentación: tarro de 500 g.\nComposición: proteínas, vitaminas, minerales, colágeno hidrolizado y omegas 3, 6 y 9.\nTamaño de porción: 30 g.\nModo de uso: disolver 1 porción (aproximadamente 30 g) en un vaso de agua o leche (250 ml) y mezclar bien. Se puede consumir 1 o 2 veces al día.",
+  "fuentes_descripcion": [
+    "https://naturistaacosta.com/producto/3g-sure-silver-endulzado-con-stevia-500g-natural-medy/",
+    "https://vidanut.com/producto/3g-sure-sin-azucar/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/09/3G-Sure-Silver-endulzado-con-stevia-500g-Natural-Medy.png",
+      "pagina": "https://naturistaacosta.com/producto/3g-sure-silver-endulzado-con-stevia-500g-natural-medy/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2019/12/WhatsApp-Image-2019-12-09-at-9.58.42-AM.jpeg",
+      "pagina": "https://vidanut.com/producto/3g-sure-sin-azucar/"
+    }
+  ],
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,31 @@
+{
+  "codigo": "FRE200",
+  "nombre": "Ortiga 500 mg Natural Freshly x 100 Cápsulas",
+  "presentacion": "Envase x 100 cápsulas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Ortiga de la marca Natural Freshly, producto en cápsulas elaborado con hoja de ortiga en polvo.\nPresentación: 100 cápsulas.\nComposición: cada cápsula contiene 500 mg de hoja de ortiga en polvo (Urtica urens).\nSobre el ingrediente: la ortiga es una planta que contiene vitaminas A, del grupo B, C y E, además de minerales como hierro y calcio.\nForma de consumo: cápsulas de administración oral, de 500 mg cada una.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/145206225/ORTIGA-FRESHLY-500-MG-X-100-CAPSULAS",
+    "https://misnaturales.com/tienda/ortiga-frasco-100-caps-natural-freshly/",
+    "https://molinatural.com/producto/ortiga-100-capsulas-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "3.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0813-Ortiga-Frasco-100-caps-Natural-Freshly-misnaturales-tienda-naturista-medellin-colombia-2.jpg",
+      "pagina": "https://misnaturales.com/tienda/ortiga-frasco-100-caps-natural-freshly/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/145206226_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/145206225/ORTIGA-FRESHLY-500-MG-X-100-CAPSULAS"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "revisar",
+  "nota": "desde catálogo (workflow) | fotos: Fotos 1 y 4 dicen '50 CÁPSULAS' en la etiqueta (con aviso de ahorro por 100); bodega es x100. La 3 indica 100 cápsulas."
+}

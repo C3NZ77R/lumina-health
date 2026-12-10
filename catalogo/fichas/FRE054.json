@@ -1,0 +1,49 @@
+{
+  "codigo": "FRE054",
+  "nombre": "Crema Concha de Nácar Q10 Natural Freshly 60 g",
+  "presentacion": "Crema, pote de 60 g",
+  "tipo": "cosmetico",
+  "registro": "NSOC51172-12CO",
+  "descripcion": "Crema Concha de Nácar de la marca Natural Freshly, crema cosmética con polvo de concha de nácar y coenzima Q10.\nPresentación: pote de 60 g.\nComposición publicada (parcial): nácar, ácido esteárico, alcohol cetílico, glicerina, metilparabeno, propilparabeno, óxido de zinc, ubiquinona, vaselina, paraffinum liquidum, entre otros.\nCaracterísticas: hidrata y suaviza la piel; textura ligera de rápida absorción.\nModo de uso: aplicar una pequeña cantidad sobre la piel limpia y seca y masajear con movimientos circulares hasta su completa absorción, dos veces al día.\n\nNotificación sanitario INVIMA: NSOC51172-12CO",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/145445155/crema-concha-de-nacar-q10-x-60-gr",
+    "https://www.locatelcolombia.com/7707232091044-crema-de-concha-de-nacar-pote-x-60gr-1/p",
+    "https://www.hebevital.com.co/product/crema-concha-nacar-natural-freshly/",
+    "https://misnaturales.com/tienda/crema-concha-nacar-60-gr-natural-freshly/",
+    "https://www.drogueriasanjorge.com/tienda/cuidado-personal/aseo-cuidado-femenino/cr-concha-nacar-60gr-freslhy/",
+    "https://drogueriaverdeynatural.com/tienda/concha-de-nacar-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/145445156_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/145445155/crema-concha-de-nacar-q10-x-60-gr"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/189538/7707232091044.png",
+      "pagina": "https://www.locatelcolombia.com/7707232091044-crema-de-concha-de-nacar-pote-x-60gr-1/p"
+    },
+    {
+      "archivo": "4.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/CREMA_CONCHA_DE_NACAR_X_60_GR_natural-freshly.webp",
+      "pagina": "https://www.hebevital.com.co/product/crema-concha-nacar-natural-freshly/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0781-Crema-De-Concha-De-Nacar-60-gr-Natural-Freshly-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/crema-concha-nacar-60-gr-natural-freshly/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/145445156_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/145445155/crema-concha-de-nacar-q10-x-60-gr"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 6,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

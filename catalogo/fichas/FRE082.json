@@ -1,0 +1,25 @@
+{
+  "codigo": "FRE082",
+  "nombre": "Esencia Floral Freshlypausia Natural Freshly 25 ml",
+  "presentacion": "Frasco x 25 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Esencia Floral Freshlypausia es una esencia floral de la marca Natural Freshly.\nPresentación: frasco por 25 ml.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/esencia-floral-freshlypausia-25-ml-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0797-Esencia-Floral-Freshlypausia-25-ml-Natural-Freshly-misnaturales-tienda-naturista-medellin-colombia.png",
+      "pagina": "https://misnaturales.com/tienda/esencia-floral-freshlypausia-25-ml-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,25 @@
+{
+  "codigo": "FRE117",
+  "nombre": "Jabón de Ortiga Natural Freshly Barra 90 g",
+  "presentacion": "Barra x 90 g",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Jabón de ortiga en barra de Natural Freshly, un cosmético biohidratante para el cuidado del rostro.\nPresentación: barra de 90 g.\nComposición destacada: ortiga, en una fórmula enriquecida con ingredientes naturales.\nEfectos cosméticos: limpia suavemente y remueve las impurezas. Conserva la piel suave y tersa, le aporta elasticidad y evita la acumulación de grasa.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/145539373/jabon-ortiga-en-barra-x-90-gr",
+    "https://misnaturales.com/tienda/jabon-barra-ortiga-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0658-jabon-en-barra-ortiga-1-jabon-natural-freshly-1-jabon-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/jabon-barra-ortiga-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.11,
+  "largo_cm": 9,
+  "ancho_cm": 6,
+  "alto_cm": 3,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

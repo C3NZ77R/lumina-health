@@ -1,0 +1,47 @@
+{
+  "codigo": "MRL023",
+  "nombre": "Silimarina Mineralin 100 Cápsulas",
+  "presentacion": "100 cápsulas",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Silimarina de la marca Mineralin en cápsulas, de la línea Esencias Floral. La silimarina es el principal compuesto activo del cardo mariano, una planta ampliamente utilizada.\nPresentación: por 100 cápsulas.\nComposición: extracto de cardo mariano rico en silimarina.\nModo de uso: tomar 1 cápsula con agua, media hora antes de las comidas, 3 veces al día.",
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/silimarina/",
+    "https://naturistaacosta.com/producto/silimarina-esencia-floral-x-100-capsulas-mineralin/",
+    "https://www.locatelcolombia.com/7707019892468-esencias-floral-mineralin-silimarina-x-100-capsulas/p",
+    "https://tiendaonline.puntoscolombia.com/esencias-floral-mineralin-silimarina-x-100-capsulas-848626/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2023/10/1000240816.png",
+      "pagina": "https://jardinencantadopasto.com/producto/silimarina/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/05/IMG_1340-scaled-1.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/silimarina/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/05/IMG_1341-scaled-1.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/silimarina/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2026/04/Silimarina-Esencia-Floral-x-100-capsulas-Mineralin-0.png",
+      "pagina": "https://naturistaacosta.com/producto/silimarina-esencia-floral-x-100-capsulas-mineralin/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/400514/7707019892468_1_Esencias-Floral-Mineralin-Silimarina-X-100-Capsulas.jpg",
+      "pagina": "https://www.locatelcolombia.com/7707019892468-esencias-floral-mineralin-silimarina-x-100-capsulas/p"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

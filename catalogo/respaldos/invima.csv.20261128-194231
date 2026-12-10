@@ -1,0 +1,1130 @@
+﻿codigo;descripcion;laboratorio;tipo;registro;estado;vence;titular;fuente;nivel_prueba;nota
+HTY001;ALIVE X60 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY002;ALLUREN X60 SOF;Healthy America;desconocido;;sin_verificar;;;;;
+HTY003;AM-PM X30 Y 30 TAB H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY004;ARTH7 X60 CAP H.A;Healthy America;suplemento;SD2023-0002222-R1;con;2033-12-29;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20038251;invima;
+HTY005;B COMPLEX B12 X90 TAB H.A;Healthy America;suplemento;SD2024-0002163-R1;con;2034-04-12;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20032493;invima;
+HTY006;BELLY CUTS X60 SOF H.A;Healthy America;suplemento;SD2026-0002923-R1;con;2036-10-16;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20058096;invima;
+HTY007;BETACAROTENO X100 SOF H.A;Healthy America;suplemento;SD2025-0004956;con;2035-07-24;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20212435;marca;registro publicado en la ficha de la tienda y cruzado con datos.gov.co (workflow 27/11)
+HTY008;BIOTINA 900MCG BLISTER X90 SOF H.A;Healthy America;suplemento;SD2021-0004574;con;2031-07-30;HEALTHY AMERICA COLOMBIA S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20157074;invima;
+HTY009;BIOTINA 900MCG X120 SOF H.A;Healthy America;suplemento;SD2021-0004574;con;2031-07-30;HEALTHY AMERICA COLOMBIA S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20157074;invima;
+HTY010;BON NUIT X100 CAP H.A;Healthy America;suplemento;SD2026-0002889-R1;con;2036-10-15;HEALTHY AMERICA COLOMBIA S.A.S.;https://jardinencantadopasto.com/producto/bon-nuit-healthy-america-100-capsulas/;tienda;número publicado en jardinencantadopasto.com (tienda: SD2013-0002889, renovado) y confirmado vigente y del mismo titular en datos abiertos INVIMA
+HTY011;BRAINY X60 SOF H.A;Healthy America;suplemento;SD2026-0002832-R1;con;2036-09-07;HEALTHY AMERICA COLOMBIA S.A.S.;https://jardinencantadopasto.com/producto/brainy-healthy-america-6o-softgels/;tienda;número publicado en jardinencantadopasto.com (tienda: SD2013-0002832, renovado) y confirmado vigente y del mismo titular en datos abiertos INVIMA
+HTY012;CAL MAG ZINC X90 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;"locatelcolombia.com publica SD2014-0003260 (no existe en datos abiertos INVIMA); pedir etiqueta"
+HTY013;CALCITRATE X120 TAB H.A;Healthy America;suplemento;SD2025-0002155-R1;sin_verificar;2035-12-31;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20034736;invima;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: TABLETA; cantidades: 30 60 90 100). Pedir foto de etiqueta."
+HTY014;CALCIUM LIQUID 1200MG X100 SOF H.A;Healthy America;suplemento;SD2021-0004637;con;2031-12-29;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20175922;invima;
+HTY015;CAPELL X60 CAP H.A;Healthy America;desconocido;;sin_verificar;;;;;"locatelcolombia.com publica SD2015-0003659 (no existe en datos abiertos INVIMA); pedir etiqueta"
+HTY016;CHLOPHYL 100MG X100 SOF H.A;Healthy America;suplemento;SD2026-0002605-R1;con;2036-07-09;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20047799;invima;
+HTY017;CLIMATERIX X60 SOF H.A;Healthy America;suplemento;SD2026-0002864-R1;con;2036-10-23;HEALTHY AMERICA COLOMBIA S.A.S.;https://jardinencantadopasto.com/producto/climaterix-60softels/;tienda;número publicado en jardinencantadopasto.com (tienda: SD2013-0002864, renovado) y confirmado vigente y del mismo titular en datos abiertos INVIMA
+HTY018;COLAGEN JUVENAL X100 CAP H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY019;COLAGEN JUVENAL X60 CAP H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY020;COLAGEN Y BIOTIN X60 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;"locatelcolombia.com publica SD2015-0003667 (no existe en datos abiertos INVIMA); pedir etiqueta"
+HTY021;COLOSTRUM 650MG X60 TAB H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY022;CROMIUN PICOLINATE 500MCG X100 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY023;DEFENSE X60 CAP H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY024;DEMZENIL 80MG X60 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY025;DYPHLAMIN 480MG X30 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY026;DYROID FORMULA X60 CAP;Healthy America;desconocido;;sin_verificar;;;;;
+HTY027;ECHINACEA 250MG X100 CAP H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY028;ENER C 1000MG X10 EFERV H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY029;ENERGYTON X100 SOF;Healthy America;desconocido;;sin_verificar;;;;;
+HTY030;ENERGYTON X30 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY031;ENERGYTON X60 SOF;Healthy America;desconocido;;sin_verificar;;;;;
+HTY032;ENTHEROPHYLUS 215MG X30 CAP H.A;Healthy America;suplemento;SD2026-0002822-R1;con;2036-10-14;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.locatelcolombia.com/751273778478-enterophylus-suplemento-dietario-x-30-capsulas-1/p;tienda;"número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA; tienda: Enterophylus x 30 cápsulas"
+HTY033;ENTHEROPHYLUS 215MG X60 CAP H.A;Healthy America;suplemento;SD2026-0002822-R1;con;2036-10-14;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20055135;marca;registro publicado en la ficha de la tienda y cruzado con datos.gov.co (workflow 27/11)
+HTY034;EPO PLUS X60 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY035;FIBAXIL X120 CAP H.A;Healthy America;suplemento;SD2026-0002604-R1;con;2036-07-08;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20047798;invima;
+HTY036;FLORAPHILUS 10MG X100 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY037;FLORAPHILUS 10MG X60 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY038;GARCINIA MANGOSTANA X60 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY039;GARLIC 1500MG X100 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY040;GERIAVITAL 50+ X100 SOF H.A;Healthy America;suplemento;SD2026-0002402-R1;con;2036-05-20;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20041819;invima;presentación no publicada en el dato abierto
+HTY041;GINKGO BILOBA 60MG X100 SOF H.A;Healthy America;fitoterapeutico;PFM2018-0002629;sin_verificar;2028-12-03;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20138471;invima;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: CAPSULA BLANDA; cantidades: 30). Pedir foto de etiqueta."
+HTY042;GINKGO BILOBA 60MG X60 SOF H.A;Healthy America;fitoterapeutico;PFM2018-0002629;sin_verificar;2028-12-03;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20138471;invima;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: CAPSULA BLANDA; cantidades: 30). Pedir foto de etiqueta."
+HTY043;GINKGO BILOBA 80MG X60 SOF H.A;Healthy America;fitoterapeutico;PFM2019-0002640;con;2029-04-26;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20138472;invima;
+HTY044;GINKGO BILOBA 80MG X90 SOF H.A;Healthy America;fitoterapeutico;PFM2019-0002640;con;2029-04-26;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20138472;invima;
+HTY045;GINSENG COMPLETE 420MG X60 SOF H.A;Healthy America;fitoterapeutico;PFTI2023-0002915;con;2033-06-07;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20248561;invima;
+HTY046;GOTU KOLA 400MG X90 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY047;HGH X60 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY048;INFECTURIN CISTIXIN X100 SOF H.A;Healthy America;suplemento;SD2024-0004748;con;2034-05-17;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20192316;invima;marca registrada: Cistixin
+HTY049;INFECTURIN CISTIXIN X60 SOF H.A;Healthy America;suplemento;SD2024-0004748;con;2034-05-17;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20192316;invima;marca registrada: Cistixin
+HTY050;KAMADEVA X30 SOF H.A;Healthy America;suplemento;SD2026-0003324-R1;con;2036-11-26;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.farmatodo.com.co/producto/268800287-kamadeva-frasco-healthy-america-x-30-capsulas-blandas;tienda;"número publicado en farmatodo y confirmado vigente en datos abiertos INVIMA; la tienda publica SD2014-0003324; renovado como SD2026-0003324-R1"
+HTY051;L TRYPTOPHAN X60 CAP H.A;Healthy America;suplemento;SD2026-0002947-R1;con;2036-10-23;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.locatelcolombia.com/751273778416-l-l-tryptophan-plus-healthy-america-x-60-capsulas/p;tienda;número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA
+HTY052;MAX FOR MEN X60 TAB H.A;Healthy America;desconocido;;sin_verificar;;;;;"locatelcolombia.com publica SD2013-0002695 (no existe en datos abiertos INVIMA); pedir etiqueta"
+HTY053;MEGA CRANBERRY 850MG X60 SOF H.A;Healthy America;suplemento;SD2026-0002992-R1;con;2036-10-14;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.locatelcolombia.com/751273774869-mega-cranberry-healthy-america-vitamina-c-e-x-60-capsulas/p;tienda;número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA
+HTY054;MEGA LECITHIN 1200MG X100 SOF H.A;Healthy America;suplemento;SD2019-0001053-R1;con;2029-12-04;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20001812;invima;
+HTY055;MEGA POWER WOMEN X60 TAB H.A;Healthy America;suplemento;SD2026-0002667-R1;con;2036-09-07;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20049824;invima;
+HTY056;MELATONINA 3MG X120 SOF H.A;Healthy America;medicamento;INVIMA 2015M-0016375;con;2029-07-03;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20086893;invima;
+HTY057;METHYL B12 2000MCG X100 PAST H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY058;MILK THISTLE 300MG X60 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY059;MILK THISTLE 300MG X90 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY060;NATSULIM X60 SOF;Healthy America;suplemento;SD2026-0002970-R1;con;2036-10-13;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20058044;invima;
+HTY061;NEO VEINS X30 SOF H.A;Healthy America;medicamento;INVIMA 2015M-0016530;con;;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20092128;invima;
+HTY062;NEURO SERINE ELITE X30 SOF;Healthy America;suplemento;SD2014-0001864-R1;con;2034-03-22;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20028586;marca;registro publicado en la ficha de la tienda y cruzado con datos.gov.co (workflow 27/11)
+HTY063;NOXTEROL X60 SOF H.A;Healthy America;suplemento;SD2026-0002907-R1;con;2036-11-24;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20056676;marca;registro publicado en la ficha de la tienda y cruzado con datos.gov.co (workflow 27/11)
+HTY064;NOVA BELA X60 CAP H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY065;NUTRALAX X30 SOF H.A;Healthy America;suplemento;SD2026-0002888-R1;con;2036-11-11;HEALTHY AMERICA COLOMBIA S.A.S.;https://jardinencantadopasto.com/producto/nutralax/;tienda;número publicado en jardinencantadopasto.com (tienda: SD2013-0002888, renovado) y confirmado vigente y del mismo titular en datos abiertos INVIMA
+HTY066;OCCUS X60 SOF H.A;Healthy America;suplemento;SD2021-0004573;con;2031-07-28;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20149984;invima;
+HTY067;OMEGA 3 1200MG X100 SOF H.A;Healthy America;suplemento;SD2019-0001059-R1;con;2029-12-24;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.locatelcolombia.com/751273765119-fish-oil-omega-3-healthy-america-1200mg-x-100-capsulas/p;tienda;número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA
+HTY068;OMEGA 3 1200MG X60 SOF H.A;Healthy America;suplemento;SD2019-0001059-R1;con;2029-12-24;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.larebajavirtual.com/omega-3-fish-oil-caps-blandas-1200mg-healthy-america-156720/p;tienda;número publicado en larebajavirtual.com y confirmado vigente en datos abiertos INVIMA
+HTY069;P NATAL X60 SOF;Healthy America;medicamento;INVIMA 2016M-0016999;con;;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20098323;invima;
+HTY070;POLYPEP COLOSTRUM 100MG X60 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY071;POTASSIUM 99MG VITAMINS X60 SOF H.A;Healthy America;suplemento;SD2018-0004281;con;2028-10-31;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20130288;invima;
+HTY072;POTASSIUM 99MG X100 TAB H.A;Healthy America;suplemento;SD2021-0001451-R1;con;2031-11-10;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20019441;invima;
+HTY073;PROVER X60 CAP;Healthy America;desconocido;;sin_verificar;;;;;
+HTY074;PSA X60 SOF H.A;Healthy America;suplemento;SD2026-0002847-R1;con;2036-08-13;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20055006;invima;
+HTY075;RED KRILL 1000MG X30 SOF H.A;Healthy America;suplemento;SD2026-0002984-R1;con;2036-10-14;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20057136;invima;
+HTY076;COLAGENER LIQUIDO H.A X16 OZ;Healthy America;suplemento;SD2026-0002812-R1;con;2036-09-07;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20054999;invima;registro cubre 473 ml (16 oz)
+HTY077;REJUVICARE POLVO X198GR H.A;Healthy America;suplemento;SD2026-0002807-R1;sin_verificar;2036-08-13;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20054998;invima;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: POLVO PARA RECONSTITUIR A SUSPENSION ORAL; cantidades: no publicadas). Pedir foto de etiqueta."
+HTY078;RESWINE 260MG X60 CAP;Healthy America;desconocido;;sin_verificar;;;;;
+HTY079;SAW PALMETTO 320MG X60 SOF H.A;Healthy America;fitoterapeutico;PFM2012-0001884;sin;2022-02-27;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20039759;invima;registro vencido en el INVIMA desde 2022-02-27
+HTY080;SHARK CARTILAGE 750MG X100 CAP H.A;Healthy America;suplemento;SD2026-0002082-R1;con;2036-04-15;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20034156;invima;
+HTY081;SPIRULINA 400MG X90 SOF H.A;Healthy America;suplemento;SD2023-0002164-R1;con;2034-01-05;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20034734;invima;
+HTY082;ST JOHNS WORT 300MG X100 CAP H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY083;SUPER MAGNESIO X100 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;"farmatodo publica SD2015-0003666 (no existe en datos abiertos INVIMA); pedir etiqueta"
+HTY084;SUPPRESS X30 SOF H.A;Healthy America;suplemento;SD2014-0003311;sin;2024-09-18;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20077106;invima;registro vencido en el INVIMA desde 2024-09-18
+HTY085;SYLBIN X60 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;"locatelcolombia.com publica PFM2012-0001884 (vencido en datos abiertos INVIMA); pedir etiqueta"
+HTY086;TRIPLE OMEGA 3-6-9 1200MG X60 SOF H.A;Healthy America;suplemento;SD2019-0004485;con;2029-12-16;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20154692;invima;
+HTY087;TURBO X60 TAB H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY088;PRO MOVE UC II X30 CAP H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY089;VASCUSUR X60 SOF H.A;Healthy America;suplemento;SD2011-0002019;sin;2021-10-01;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20024037;invima;registro vencido en el INVIMA desde 2021-10-01
+HTY090;VITA DAY X60 TAB H.A;Healthy America;suplemento;SD2026-0003012-R1;con;2036-08-26;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20057036;invima;
+HTY091;VITAMINA A Y D X100 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY092;VITAMIN C 1000MG BIOFLAV X100 CAP H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY093;VITAMIN C 1000MG ZINC X100 TAB H.A;Healthy America;suplemento;SD2019-0004482;con;2029-12-10;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20154697;invima;
+HTY094;VITAMIN C 500MG ZINC X100 SOF H.A;Healthy America;suplemento;SD2019-0004382;con;2029-06-04;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20149986;invima;
+HTY095;VITAMIN C 500MG ZINC X60 SOF H.A;Healthy America;suplemento;SD2019-0004382;con;2029-06-04;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20149986;invima;
+HTY096;VITAMIN D3 2000UI X100 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY097;VITAMIN E 1000UI X100 SOF H.A;Healthy America;suplemento;SD2021-0001285-R1;sin_verificar;2031-11-03;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20009731;invima;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: CAPSULA BLANDA; cantidades: 10 15 12). Pedir foto de etiqueta."
+HTY098;VITAMIN E 1000UI X50 SOF H.A;Healthy America;suplemento;SD2021-0001285-R1;sin_verificar;2031-11-03;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20009731;invima;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: CAPSULA BLANDA; cantidades: 10 15 12). Pedir foto de etiqueta."
+HTY099;VITAMIN E 400UI X100 SOF H.A;Healthy America;suplemento;SD2024-0002048-R1;con;2034-04-22;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20032491;invima;
+HTY100;VITAMIN E 400UI X60 SOF H.A;Healthy America;suplemento;SD2024-0002048-R1;con;2034-04-22;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20032491;invima;
+HTY101;VITATON KIDS X60 GOMAS H.A;Healthy America;suplemento;SD2026-0002962;con;2036-10-13;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20059026;invima;presentación no publicada en el dato abierto
+HTY102;WELLFLEX X120 CAPLETS H.A;Healthy America;medicamento;INVIMA 2015M-0016722;con;;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20086892;invima;"medicamento; CUM activo cubre frasco x120 tabletas"
+HTY103;WELLFLEX X60 CAPLETS H.A;Healthy America;medicamento;INVIMA 2015M-0016722;con;;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20086892;invima;"medicamento; CUM activo cubre frasco x60 tabletas"
+HTY104;ZINC 40MG X100 TAB H.A;Healthy America;suplemento;SD2026-0002047-R1;con;2036-04-23;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.locatelcolombia.com/751273769070-zinc-healthy-america-40mg-x-100-tabletas/p;tienda;número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA
+HTY105;ENZYMAX X60 CAP H.A;Healthy America;desconocido;;sin_verificar;;;;;"locatelcolombia.com publica SD2015-0003438 (no existe en datos abiertos INVIMA); pedir etiqueta"
+HTY106;COQ10 COENZIMA 200MG X30 SOF H.A;Healthy America;suplemento;SD2020-0004508;con;2030-02-21;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/suplementos-dietarios/coenzima-q10-200-mg-30-perlas-healthy-america/;tienda;número publicado en drogueriasanjorge.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+HTY107;TRIPLE OMEGA 3-6-9 1200MG X120 SOF H.A;Healthy America;suplemento;SD2019-0004485;con;2029-12-16;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20154692;invima;
+HTY108;SELENIUM 200MCG X100 TAB H.A;Healthy America;suplemento;SD2021-0001510-R1;con;2031-10-08;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20019440;invima;
+HTY109;COLAGEN PEPTIDES 1500MG X60 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY110;VITAMIN E 1000 BLISTER CAJA X60 SOF H.A;Healthy America;suplemento;SD2021-0001285-R1;con;2031-11-03;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20009731;invima;registro cubre blíster x10 en caja por 6 blísteres (60 cápsulas)
+HTY111;ENER;Healthy America;desconocido;;sin_verificar;;;;;
+HTY112;BEAUTONIC SHN X60 CAP;Healthy America;suplemento;SD2021-0004582;sin_verificar;2031-08-04;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20149800;invima;"registro vigente de la marca Beautonic SHN pero en tableta recubierta; la bodega lo lista como cápsula. Pedir foto de etiqueta."
+HTY113;CALCIUM LIQUID 1200MG X60 SOF H.A;Healthy America;suplemento;SD2021-0004637;con;2031-12-29;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20175922;invima;
+HTY114;NASTROGEN X60 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY115;REJUVICARE X30 SOB H.A;Healthy America;suplemento;SD2026-0002807-R1;con;2036-08-13;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.locatelcolombia.com/644216123209-colageno-hidrolizado-rejuvicare-6-6mg-x-30-sobres/p;tienda;"número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA; tienda: Rejuvicare x 30 sobres"
+HTY116;DUOVIT VITAMIN D3 + K2 X100 SOF;Healthy America;suplemento;SD2021-0004638;con;2031-12-29;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20185772;invima;
+HTY117;WHITONE L GLUTATION 500MG X30 CAP;Healthy America;suplemento;SD2021-0004601;con;2031-08-12;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20174997;invima;
+HTY118;REJUVITALE X60 SOF H.A;Healthy America;suplemento;SD2013-0002996;sin;2023-10-22;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20059027;invima;registro vencido en el INVIMA desde 2023-10-22
+HTY119;CROMIUN PICOLINATE 200MCG X100 SOF H.A;Healthy America;suplemento;SD2026-0002745-R1;con;2036-07-06;HEALTHY AMERICA COLOMBIA S.A.S.;https://secure.carulla.com/picolinato-de-cromo-healthy-america-200-mcg-100145554-mp/p;tienda;número publicado en secure.carulla.com (tienda: SD2013-0002745, renovado) y confirmado vigente y del mismo titular en datos abiertos INVIMA
+HTY120;GOT K 400MG X60 CAP;Healthy America;desconocido;;sin_verificar;;;;;
+HTY121;COCONUT OIL 3000MG X90 SOF;Healthy America;suplemento;SD2018-0004153;con;2028-02-22;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20127780;invima;
+HTY122;PEPTIDROL X30 CAP H.A;Healthy America;suplemento;SD2021-0004596;con;2031-08-09;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20161415;invima;
+HTY123;DEVAGRASS X30 CAP H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY124;FISH OMEGA 3 CONCENTRADO 1360MG X60 SOF H.A;Healthy America;suplemento;SD2021-0004575;con;2031-07-30;HEALTHY AMERICA COLOMBIA S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20157075;invima;presentación no publicada en el dato abierto
+HTY125;VITAMIN D3 5000 IU X100 SOF H.A;Healthy America;medicamento;INVIMA 2024M-0021281;con;;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20202246;invima;
+HTY126;SPOROGENEX X30 SOF H.A;Healthy America;suplemento;SD2023-0004692;con;2033-11-10;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20192581;invima;
+HTY127;BIOXIN X60 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;
+HTY128;HIGH T X30 CAP BLISTER H.A;Healthy America;suplemento;SD2026-0002901-R1;con;2036-10-13;HEALTHY AMERICA COLOMBIA S.A.S.;https://estarbienonline.com/producto/high-t-x-30-capsulas-healthy-america/;tienda;número publicado en estarbienonline.com (tienda: SD2013-0002901, renovado) y confirmado vigente y del mismo titular en datos abiertos INVIMA
+HTY129;GERIAVITAL 50+ X60 SOF H.A;Healthy America;suplemento;SD2026-0002402-R1;con;2036-05-20;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20041819;invima;presentación no publicada en el dato abierto
+HTY130;B100 COMPLEX X50 TAB H.A;Healthy America;suplemento;SD2021-0001561-R1;con;2031-11-17;HEALTHY AMERICA COLOMBIA S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20018996;invima;
+HTY131;SUCANON X60 SOF H.A;Healthy America;desconocido;;sin_verificar;;;;;
+SIS001;ALOE + VIT E APLICACION X60 N.S;Natural System;cosmetico;NSOC08925-21CO;con;2028-09-29;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20212261;invima;presentación no publicada en el dato abierto
+SIS002;FOLIC 400MCG X100 SOF N.S;Natural System;suplemento;;sin_verificar;;;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19951356;invima;"único registro hallado en el INVIMA para este nombre está vencido (SD2008-0000768, 2015-04-11, TABLETA); confirmar con la bodega si hay uno nuevo."
+SIS003;ASTAXANTHIN 25000MCG X60 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS004;ASTAXANTHIN 250MG X30 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS005;BALANCED B COMPLEX X100 SOF N.S;Natural System;suplemento;;sin_verificar;;;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19971226;invima;"único registro hallado en el INVIMA para este nombre está vencido (SD2007-0000472, 2018-01-14, TABLETA); confirmar con la bodega si hay uno nuevo."
+SIS006;BIOTINA 10000MCG X100 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS007;BIOTINA 5000MCG X100 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS008;BIOTINA 900MCG X100 SOF N.S;Natural System;suplemento;;sin_verificar;;;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20003823;invima;"único registro hallado en el INVIMA para este nombre está vencido (SD2009-0001105, 2019-06-05, CAPSULA DURA); confirmar con la bodega si hay uno nuevo. | larebajavirtual.com publica SD2013-0002919 (no existe en datos abiertos INVIMA); pedir etiqueta"
+SIS009;BWELL PROBIOTICS X30 SACH N.S;Natural System;suplemento;SD2017-0004094;con;2027-09-18;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20121145;invima;
+SIS010;BWELL PROBIOTICS X60 SACH N.S;Natural System;suplemento;SD2017-0004094;con;2027-09-18;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20121145;invima;
+SIS011;CAL MAG ZINC PLUS X100 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;"farmatodo publica SD2014-0003152 (no existe en datos abiertos INVIMA); pedir etiqueta"
+SIS012;CAL MAG ZINC PLUS X60 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;"farmatodo publica SD2014-0003152 (no existe en datos abiertos INVIMA); pedir etiqueta"
+SIS013;CALCIUM 600+D X60 SOF N.S;Natural System;suplemento;SD2026-0003092-R1;con;2036-09-18;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20067909;invima;
+SIS014;CASCARA SAGRADA 500MG X60 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;"farmatodo publica PFM2015-0002481 (no existe en datos abiertos INVIMA); pedir etiqueta"
+SIS015;CASTANO DE INDIAS 500MG X60 CAP N.S;Natural System;desconocido;;sin_verificar;;;;;"farmatodo publica PFM2021-0001732-R1 (no existe en datos abiertos INVIMA); pedir etiqueta"
+SIS016;CENTELLA ASIATICA 400MG X60 CAP N.S;Natural System;fitoterapeutico;PFM2016-0002543;con;2026-12-22;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20108331;invima;
+SIS017;CLA 1000MG X90 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS018;COENZIMA Q10 100MG + RED YEAST X30 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS019;COENZYME Q10 200MG X30 SOF N.S;Natural System;suplemento;SD2021-0004616;con;2031-10-13;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20171669;marca;registro publicado en la ficha de la tienda y cruzado con datos.gov.co (workflow 27/11)
+SIS020;COLAGEN Y ELASTIN CREMA 8 OZ N.S;Natural System;cosmetico;NSOC63144-14CO;con;2029-01-21;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20086725;marca;registro publicado en la ficha de la tienda y cruzado con datos.gov.co (workflow 27/11)
+SIS021;COLAGEN PLUS X100 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS022;COLAGEN PLUS X60 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS023;CALOSTRUM 100MG X90 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS024;DHEA 50MG X60 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS025;ECHINACEA 250MG X60 SOF N.S;Natural System;fitoterapeutico;;sin_verificar;;;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19988075;invima;"único registro hallado en el INVIMA para este nombre está vencido (PFM2008-0000830, 2018-08-05, CAPSULA DURA); confirmar con la bodega si hay uno nuevo."
+SIS026;EVENING PRIMROSE X100 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS028;GARLIC 1500MG X100 SOF N.S;Natural System;fitoterapeutico;;sin_verificar;;;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19951353;invima;"único registro hallado en el INVIMA para este nombre está vencido (PFM2005-0000293, 2015-06-03, CAPSULA BLANDA); confirmar con la bodega si hay uno nuevo. | farmatodo publica PFM2015-0002467 (no existe en datos abiertos INVIMA); pedir etiqueta"
+SIS029;GINKGO BILOBA 60MG X60 SOF N.S;Natural System;fitoterapeutico;PFM2018-0000766-R1;con;;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19985848;invima;
+SIS030;GLUCOSAMINA FUSION X60 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS031;GLUCOSAMINA + CHONDRO X60 CAP N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS032;L ARGININA 1000MG X60 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS033;LIV C X60 CAP N.S;Natural System;suplemento;SD2019-0000640-R1;con;2029-04-16;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19974340;invima;
+SIS034;MACA 500MG X60 CAP N.S;Natural System;desconocido;;sin_verificar;;;;;"farmatodo publica SD2012-0002597 (no existe en datos abiertos INVIMA); pedir etiqueta"
+SIS035;MAGNESIUM 400MG X100 SOF N.S;Natural System;suplemento;SD2026-0003110-R1;con;2036-09-14;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20067923;invima;
+SIS036;MELATONIN 10MG X100 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS037;MELATONIN 3MG X120 SOF N.S;Natural System;medicamento;INVIMA 2020M-0016353-R1;con;;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20087834;invima;
+SIS038;MELATONIN 5MG X100 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS039;MELATONIN SUBLINGUAL 5MG X100 TAB N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS040;MENOP FORMULA X60 CAP;Natural System;suplemento;SD2019-0000757-R1;con;2029-04-25;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19981344;invima;
+SIS041;MITRUM VIT X120 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;"larebajavirtual.com publica SD2014-0003156 (no existe en datos abiertos INVIMA); pedir etiqueta"
+SIS042;OMEGA 3 1300MG X100 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS043;PAPAY ENZYM X100 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS044;PROBIOTICS Y PREBIOT X60 CAP N.S;Natural System;suplemento;SD2017-0004080;con;2027-08-28;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20121146;marca;registro publicado en la ficha de la tienda y cruzado con datos.gov.co (workflow 27/11)
+SIS045;PROS FORMULA X60 CAP N.S;Natural System;suplemento;SD2018-0004319;con;2028-12-27;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20138424;invima;
+SIS046;RADIAN SKIN X30 APLICACION;Natural System;cosmetico;NSOC79494-17CO;con;2031-06-21;NATURAL SYSTEMS INTERNATIONAL S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20129255;invima;presentación no publicada en el dato abierto
+SIS047;RADIAN SKIN X60 APLICACION;Natural System;cosmetico;NSOC79494-17CO;con;2031-06-21;NATURAL SYSTEMS INTERNATIONAL S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20129255;invima;presentación no publicada en el dato abierto
+SIS048;RENEW HAIR ARGAN X30 APL;Natural System;cosmetico;NSOC79497-17CO;con;2031-05-28;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20129259;invima;presentación no publicada en el dato abierto
+SIS049;RENEW HAIR ARGAN X60 APLICACION;Natural System;cosmetico;NSOC79497-17CO;con;2031-05-28;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20129259;invima;presentación no publicada en el dato abierto
+SIS050;RETINOL + Q10 APLICACION X60;Natural System;cosmetico;NSOC08988-21CO;con;2028-10-01;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20212411;invima;presentación no publicada en el dato abierto
+SIS051;SAW PALMETTO 320MG X60 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;"farmatodo publica PFM2014-0002312 (no existe en datos abiertos INVIMA); pedir etiqueta"
+SIS052;SOY ISOFLAVONES 80MG X60 SOF N.S;Natural System;fitoterapeutico;;sin_verificar;;;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20006929;invima;"único registro hallado en el INVIMA para este nombre está vencido (PFM2009-0001220, 2019-07-16, CAPSULA DURA); confirmar con la bodega si hay uno nuevo."
+SIS053;TOP COLAGEN LIQ X960 ML;Natural System;desconocido;;sin_verificar;;;;;
+SIS054;URINE FLOW 450MG X60 CAP N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS055;VITAMIN E 1000 X100 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS056;VITAMIN E 1000 X60 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS057;VITAMIN C 1000 X100 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS058;VITAMIN C 1000 X60 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS059;VITAMIN C 500 X100 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS060;VITAMIN C 500 X60 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS061;VITAMIN D3 5000UI X100 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS062;VITAMIN E400 + ZINC X100 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS063;VITAMIN E400 + ZINC X60 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS064;ZINC GLUCONATE 120MG X100 SOF N.S;Natural System;suplemento;SD2026-0003103-R1;con;2036-10-08;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20067922;marca;registro publicado en la ficha de la tienda y cruzado con datos.gov.co (workflow 27/11)
+SIS065;OMEGA 3-6-9 X90 N.S;Natural System;suplemento;SD2019-0000625-R1;con;2029-04-04;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.farmatodo.com.co/producto/500014267-omega-3-6-9-x-90-natural-systems-frasco-x-90;tienda;número publicado en farmatodo y confirmado vigente en datos abiertos INVIMA
+SIS066;SPIRULINA 800MG X100 TAB N.S;Natural System;desconocido;;sin_verificar;;;;;"farmatodo publica SD2014-0003157 (no existe en datos abiertos INVIMA); pedir etiqueta"
+SIS067;GLUCOSAMINA + CHONDRO X30 SOBRES N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS068;MAXI MALE X60 CAP N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS069;MAXI FEMALE X60 CAP N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS070;FORMULA X60 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS071;SAW PALMETTO 320MG X100 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;"farmatodo publica PFM2014-0002312 (no existe en datos abiertos INVIMA); pedir etiqueta"
+SIS072;KRILL OIL X30 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS073;MELATONINA 3MG X60 SOF N.S;Natural System;medicamento;INVIMA 2020M-0016353-R1;con;;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20087834;invima;
+SIS074;CHLO GREEN X960 ML N.S;Natural System;alimento;RSA-0037171-2025;con;2030-07-11;NATURAL SYSTEMS INTERNATIONAL S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20310683;invima;registrado como alimento (variedad Chlo-Green Drink), no como suplemento
+SIS075;POTASSIUM 120MG X100 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS076;ANTIOXIPLUS X60 SOF N.S;Natural System;suplemento;SD2018-0004235;con;2028-08-09;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20130266;invima;
+SIS077;GLUCOSAMINA + CHONDRO X100 CAP N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS078;ACID HYALURONIC FACE LIFT X60 APLICACIONES N.S;Natural System;cosmetico;NSOC93341-19CO;con;2033-06-06;NATURAL SYSTEMS INTERNATIONAL S. A. S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20164231;invima;presentación no publicada en el dato abierto
+SIS079;TRIBULUS TERRESTRIS X60 CAP N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS080;L GLUTATHIONE 175MG X90 CAP N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS081;GINKGO BILOBA 60MG X100 SOF N.S;Natural System;fitoterapeutico;PFM2018-0000766-R1;con;;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19985848;invima;
+SIS082;TRYPTO ESSEN X60 CAP N.S;Natural System;suplemento;SD2017-0004139;con;2028-01-17;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20125049;marca;registro publicado en la ficha de la tienda y cruzado con datos.gov.co (workflow 27/11)
+SIS083;GINSENG + GINKGO X60 TAB N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS084;COLOSTRUM 1000MG X90 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS085;CARDO MARIANO 2D X250 ML N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS086;L GLUTAMINA 1000MG X60 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS087;ARTRISOLUCION COLAGEN + MSM X32 OZ N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS088;VITAMIN A PLUS VITAMIN E X100 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS089;ASHWAGANDHA X60 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS090;BCAA 750MG X120 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS091;BETACAROTENO 7500UI X100 SOF N.S;Natural System;suplemento;SD2019-0000679-R1;con;2029-05-15;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.farmatodo.com.co/producto/500014249-betacaroteno-7-500-ui-x-100-natural-systems-frasco-x-100;tienda;número publicado en farmatodo y confirmado vigente en datos abiertos INVIMA
+SIS092;L CITRULINA + ARGININA X60 SOF;Natural System;suplemento;SD2016-0003959;con;2027-01-19;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20107013;invima;presentación no publicada en el dato abierto
+SIS093;ISOLATE WHEY PROTEIN X3 LB N.S;Natural System;alimento;RSA-003202-2017;con;2031-10-01;NATURAL SYSTEMS INTERNATIONAL S.A.S.;https://tienda.sistemanatural.com/producto/alimento-isolate-whey-protein-sabor-chocolate-sachet-50-g-mns/;marca;número publicado en tienda.sistemanatural.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+SIS094;KLB6 VINAGRE MANZANA X100 SOF;Natural System;desconocido;;sin_verificar;;;;;
+SIS095;VITAMIN B12 + B6 X100 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS096;FLEX BON X60 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS097;SELENIUM 250MCG X100 SOF N.S;Natural System;suplemento;SD2026-0003037-R1;con;2036-09-18;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.farmatodo.com.co/producto/500016301-selenio--250-mcg-natural-systems-frasco-x-100-sofgels-natural-systems-frasco-x-100;tienda;"número publicado en farmatodo y confirmado vigente en datos abiertos INVIMA; la tienda publica SD2013-0003037; renovado como SD2026-0003037-R1"
+SIS098;ALPHALIP 500MG X60 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS099;RESVERATROL COMPLEX 325MG X100 CAP N.S;Natural System;suplemento;SD2011-0002152;sin;2021-12-01;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20039983;invima;registro vencido en el INVIMA desde 2021-12-01
+SIS100;ALEVITOR X60 CAP N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS101;SHARK CARTILAGE 750MG X90 CAP N.S;Natural System;suplemento;SD2017-0000076-R1;con;2027-07-04;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19971242;invima;
+SIS102;CORAL CALCIUM 1000MG X60 SOF;Natural System;suplemento;SD2020-0001035-R1;con;2030-07-06;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20001440;invima;
+SIS104;LSINA X60 SOF N.S;Natural System;suplemento;SD2018-0004184;con;2028-04-12;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20130432;invima;
+SIS105;NEURO FORMULA X60 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS106;ACID HYALURONIC X60 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS107;RENEWH X100 SOF;Natural System;desconocido;;sin_verificar;;;;;
+SIS108;SIL;Natural System;desconocido;;sin_verificar;;;;;
+SIS109;KRILL OIL X60 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS110;ST JOHNS WORT 300MG X60 CAP N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS112;SOFTY Y YOUNG X60 APLICACIONES N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS113;CITRATO MAGNESIO POTASIO POLVO X300GR N.S;Natural System;alimento;RSA-0031956-2024;con;2029-06-14;NATURAL SYSTEMS INTERNATIONAL S. A. S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20281882;invima;registrado como alimento en polvo con citrato de magnesio y potasio
+SIS114;WRINKLE OUT X60 APLICACION N.S;Natural System;cosmetico;NSOC79495-17CO;con;2031-06-20;NATURAL SYSTEMS INTERNATIONAL S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20129256;invima;presentación no publicada en el dato abierto
+SIS115;KIDS DAILY SHAKE X900GR;Natural System;alimento;RSA-0035186-2024;sin_verificar;2029-12-23;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20297793;invima;"el registro nombra «Daily Shake» sin la variedad Kids; confirmar con etiqueta."
+SIS116;VI FORMULA LUTEIN X60 SOF N.S;Natural System;suplemento;SD2017-0004129;con;2027-12-07;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20125040;invima;
+SIS117;IMMUNE BOOSTER CAJA X30 SOB N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS118;COLOSTRUM + C + C POLVO X300GR N.S;Natural System;alimento;RSA-0035159-2024;con;2029-12-20;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20297771;invima;registrado como alimento
+SIS119;CROMIUN PICOLINATE 400MCG X100 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS120;NAC N-ACETILCISTEINA X60 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS121;GINKGO BILOBA 120MG X100 SOF N.S;Natural System;fitoterapeutico;PFM2022-0002830;con;2032-04-25;NATURAL SYSTEMS INTERNATIONAL S.A.;https://tienda.sistemanatural.com/producto/fitoterapeutico-ginkgo-biloba-120-mg-x-100-softgels/;marca;número publicado en tienda.sistemanatural.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+SIS122;MARIGOLD PLANT CALENDULA GEL X100ML;Natural System;cosmetico;NSOC86417-18CO;sin;2025-07-06;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20147504;invima;registro vencido en el INVIMA desde 2025-07-06
+SIS123;GRAPERESV RESVERATROL POLVO X300GR N.S;Natural System;alimento;RSA-0036436-2025;con;2030-05-05;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20305401;invima;registrado como alimento (nombre de fantasía Graperesvt)
+SIS124;MELENA DE LEON LIONS MANE X60 CAP SYSTEM;Natural System;desconocido;;sin_verificar;;;;;
+SIS125;SHILAJIT X60 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;
+SIS126;LECITINA SYSTEM X100 SOF N.S;Natural System;desconocido;;sin_verificar;;;;;"farmatodo publica SD2016-0000008-R1 (no existe en datos abiertos INVIMA); pedir etiqueta"
+SIS127;VEGGIE PROTEINA VEGANA SYSTEM X1050GR;Natural System;alimento;RSA-0016892-2021;con;2031-10-01;NATURAL SYSTEMS INTERNATIONAL S.A.S.;https://estarbienonline.com/producto/veggie-protein-150-gr/;tienda;número publicado en estarbienonline.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+SIS128;KOREAN GINSENG 820MG X60 SOF;Natural System;desconocido;;sin_verificar;;;;;
+SIS129;SUN BLOCKERS X60 APLICACIONES;Natural System;cosmetico;NSOC85102-18CO;con;2032-04-24;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20144041;invima;presentación no publicada en el dato abierto
+SIS130;SILINAT PLUS GOTAS X60ML N.S;Natural System;suplemento;SD2018-0004284;con;2028-11-07;NATURAL SYSTEMS INTERNATIONAL S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20133914;marca;registro publicado en la ficha de la tienda y cruzado con datos.gov.co (workflow 27/11)
+JQN001;ADICCIONES JAQUIN X30ML SPRAY;Jaquin;desconocido;;sin_verificar;;;;;
+JQN002;AGRESIVIDAD X20ML SPRAY;Jaquin;desconocido;;sin_verificar;;;;;
+JQN003;ALERHOME X30ML SPRAY;Jaquin;medicamento;MH2009-0001314;sin;2019-09-25;JAQUIN DE FRANCIA S.A;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19987446;invima;registro vencido en el INVIMA desde 2019-09-25
+JQN004;ANSIOHOME X30ML SPRAY;Jaquin;medicamento;MH2009-0001327;sin;2019-10-06;JAQUIN DE FRANCIA S.A;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19987449;invima;registro vencido en el INVIMA desde 2019-10-06
+JQN005;ARTRHO PATIQUE X30 CAP;Jaquin;desconocido;;sin_verificar;;;;;
+JQN006;ARTRIHOME X30ML SPRAY;Jaquin;medicamento;MH2009-0001325;sin;2019-09-28;JAQUIN DE FRANCIA S.A;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19988190;invima;registro vencido en el INVIMA desde 2019-09-28
+JQN007;BRONTOSTIQUE X120ML JRB;Jaquin;desconocido;;sin_verificar;;;;;
+JQN008;STOMATIQUE + GASTROPATIQUE PROM;Jaquin;desconocido;;sin_verificar;;;;;
+JQN009;STOMATIQUE X360ML;Jaquin;desconocido;;sin_verificar;;;;;
+JQN010;CANTABIS ACEITE;Jaquin;desconocido;;sin_verificar;;;;;
+JQN011;CANTABIS + TRAUMATOQUIN;Jaquin;desconocido;;sin_verificar;;;;;
+JQN012;CARDOMARIN X30 CAP;Jaquin;desconocido;;sin_verificar;;;;;
+JQN013;CELOS X30ML SPRAY;Jaquin;desconocido;;sin_verificar;;;;;
+JQN014;CLORURO DE MAGNESIO X25 SOBRES;Jaquin;desconocido;;sin_verificar;;;;;
+JQN015;CRANBIOTIC X20 SACHETS JAQUIN;Jaquin;desconocido;;sin_verificar;;;;;
+JQN016;DAMIANAX X30ML SPRAY;Jaquin;desconocido;;sin_verificar;;;;;
+JQN017;DEPRESION Y DUELOS X30ML;Jaquin;desconocido;;sin_verificar;;;;;
+JQN018;DESINTOXAQUIN KIT;Jaquin;desconocido;;sin_verificar;;;;;
+JQN019;DISNEHOME X30ML SPRAY;Jaquin;desconocido;;sin_verificar;;;;;
+JQN020;ECHINACOCCIDOS X7 SOBRES;Jaquin;desconocido;;sin_verificar;;;;;
+JQN021;ENZYDOPHILUS X50 CAP;Jaquin;desconocido;;sin_verificar;;;;;
+JQN022;FEMINSWISS X30GR GEL;Jaquin;desconocido;;sin_verificar;;;;;
+JQN023;GASTROPATIQUE X30ML SPRAY;Jaquin;desconocido;;sin_verificar;;;;;
+JQN024;GELY X25 SOBRES;Jaquin;desconocido;;sin_verificar;;;;;
+JQN025;GLANDUTIROXQUIN X30ML SPRAY;Jaquin;desconocido;;sin_verificar;;;;;
+JQN026;GLUCOPATIQUE X30ML SPRAY;Jaquin;desconocido;;sin_verificar;;;;;
+JQN027;GRIFATOPATIQUE X20 CAP;Jaquin;desconocido;;sin_verificar;;;;;
+JQN028;HEPATOQUIN X30ML SPRAY;Jaquin;medicamento;MH2009-0001323;sin;2019-09-28;JAQUIN DE FRANCIA S.A;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19987445;invima;registro vencido en el INVIMA desde 2019-09-28
+JQN029;HOMEDOL X30ML SPRAY;Jaquin;medicamento;MH2009-0001302;sin;2019-09-18;JAQUIN DE FRANCIA S.A;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19988189;invima;registro vencido en el INVIMA desde 2019-09-18
+JQN030;HOMELMIN X30ML SPRAY;Jaquin;desconocido;;sin_verificar;;;;;
+JQN031;HOMEOCOKSINUM PAG1 LLEV2;Jaquin;desconocido;;sin_verificar;;;;;
+JQN032;HOMEOCOKSINUM X3;Jaquin;desconocido;;sin_verificar;;;;;
+JQN033;HOMEOCOKSINUM X6;Jaquin;desconocido;;sin_verificar;;;;;
+JQN034;INMUNO PROTERQUIN X50 CAP;Jaquin;desconocido;;sin_verificar;;;;;
+JQN035;KARDIOHOME X30ML SPRAY;Jaquin;medicamento;MH2009-0001295;sin;2019-09-10;JAQUIN DE FRANCIA S.A;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19988187;invima;registro vencido en el INVIMA desde 2019-09-10
+JQN036;KARDIOPROTERQUIN KIT;Jaquin;desconocido;;sin_verificar;;;;;
+JQN037;LE CUTIQUE X30ML SPRAY;Jaquin;desconocido;;sin_verificar;;;;;
+JQN038;LIPIDOSTIQUE X30ML SPRAY;Jaquin;desconocido;;sin_verificar;;;;;
+JQN039;MALGENIO X30ML SPRAY;Jaquin;desconocido;;sin_verificar;;;;;
+JQN040;MIEDOS X20ML SPRAY;Jaquin;desconocido;;sin_verificar;;;;;
+JQN041;MUJER PLENA X30ML SPRAY;Jaquin;medicamento;MH2009-0001326;sin;2019-09-28;JAQUIN DE FRANCIA S.A;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19988186;invima;registro vencido en el INVIMA desde 2019-09-28
+JQN042;NEUTRANEURAQUIN KIT;Jaquin;desconocido;;sin_verificar;;;;;
+JQN043;NUTRICERBOQUIN X50 CAP;Jaquin;desconocido;;sin_verificar;;;;;
+JQN044;SAW PALMETTO D3 JAQUIN X60 CAP;Jaquin;desconocido;;sin_verificar;;;;;
+JQN045;PEDIATROQUIN X30ML SPRAY;Jaquin;desconocido;;sin_verificar;;;;;
+JQN046;PROM ARTHROPATIQUE + ARTRIHOME;Jaquin;desconocido;;sin_verificar;;;;;
+JQN047;PROM INMUNOPROTERQUIN;Jaquin;desconocido;;sin_verificar;;;;;
+JQN048;PROMOCION ALEROVITA;Jaquin;desconocido;;sin_verificar;;;;;
+JQN049;PROTERGONIUM X30ML GOTAS;Jaquin;desconocido;;sin_verificar;;;;;
+JQN050;PROXAQUIN LIQ;Jaquin;desconocido;;sin_verificar;;;;;
+JQN051;QUINA GOTAS X30ML;Jaquin;desconocido;;sin_verificar;;;;;
+JQN052;QUISMIOQUIN X50 CAP;Jaquin;desconocido;;sin_verificar;;;;;
+JQN053;RECUTIQUE X60 CAP;Jaquin;desconocido;;sin_verificar;;;;;
+JQN054;RESCATE RQ7 X30ML;Jaquin;desconocido;;sin_verificar;;;;;
+JQN055;RESCATE X30ML SPRAY JAQUIN;Jaquin;desconocido;;sin_verificar;;;;;
+JQN056;RETARQUIN X30ML SPRAY;Jaquin;desconocido;;sin_verificar;;;;;
+JQN057;REUTAQUIN X20 CAP;Jaquin;desconocido;;sin_verificar;;;;;
+JQN058;SINUSTIQUE X30ML SPRAY;Jaquin;desconocido;;sin_verificar;;;;;
+JQN059;SOGNOVITA X30ML;Jaquin;desconocido;;sin_verificar;;;;;
+JQN060;SOMNIAQUIN X30ML SPRAY;Jaquin;desconocido;;sin_verificar;;;;;
+JQN061;TRANQUILOQUIN X120ML JRB;Jaquin;desconocido;;sin_verificar;;;;;
+JQN062;TRAUMATOQUIN X30ML SPRAY;Jaquin;desconocido;;sin_verificar;;;;;
+JQN063;TUSA X30ML SPRAY;Jaquin;desconocido;;sin_verificar;;;;;
+JQN064;UROPATIQUE X30ML SPRAY;Jaquin;desconocido;;sin_verificar;;;;;
+JQN065;VIRION VITAL X30ML SPRAY;Jaquin;desconocido;;sin_verificar;;;;;
+JQN066;VEINOQUIN X50 CAP;Jaquin;desconocido;;sin_verificar;;;;;
+JQN067;PROPOLEO JRB X120ML JQN;Jaquin;desconocido;;sin_verificar;;;;;
+JQN068;ALEROVITA SPRAY NASAL 30ML;Jaquin;desconocido;;sin_verificar;;;;;
+JQN069;APETIQUE CONTROL X30ML SPRAY;Jaquin;desconocido;;sin_verificar;;;;;
+JQN070;ANAS BARBARIE X15GR;Jaquin;desconocido;;sin_verificar;;;;;
+JQN071;COLANOQUIN X15 SOB;Jaquin;desconocido;;sin_verificar;;;;;
+JQN072;EMOTIVE KIT X3 GOT;Jaquin;desconocido;;sin_verificar;;;;;
+JQN073;CASTANO DE INDIAS JAQUIN X60 CAP;Jaquin;desconocido;;sin_verificar;;;;;
+JQN074;CHANCAPIEDRA JAQUIN X60 CAP;Jaquin;desconocido;;sin_verificar;;;;;
+JQN075;FEMIN HARMONY KIT;Jaquin;desconocido;;sin_verificar;;;;;
+JQN076;ECHINACEA JAQUIN X60 CAP;Jaquin;desconocido;;sin_verificar;;;;;
+JQN077;CITRATO MAGNESIO JAQUIN X60 CAP;Jaquin;desconocido;;sin_verificar;;;;;
+JQN078;CENTELLA ASIATICA JAQUIN X60 CAP;Jaquin;desconocido;;sin_verificar;;;;;
+JQN079;CITRAMAG POLVO JAQUIN X300GR;Jaquin;alimento;RSA-0027875-2023;con;2028-09-28;JAQUIN DE FRANCIA S.A.;https://jardinencantadopasto.com/producto/citramag-potasio-y-magnesio/;tienda;número publicado en jardinencantadopasto.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+JQN080;MELATONINA JAQUIN X60 CAP;Jaquin;desconocido;;sin_verificar;;;;;
+JQN081;PLENAX INTIMO GEL X120GR;Jaquin;desconocido;;sin_verificar;;;;;
+JQN082;INTERFERON GOTAS X30ML;Jaquin;desconocido;;sin_verificar;;;;;
+JQN083;CURCUMA 170GR JAQUIN;Jaquin;alimento;NSA-0015007-2023;con;2033-11-03;JAQUIN DE FRANCIA S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20266795;marca;registro publicado en la ficha de la tienda y cruzado con datos.gov.co (workflow 27/11)
+JQN084;GINKGO BILOBA H.O JAQUIN X60 CAP;Jaquin;desconocido;;sin_verificar;;;;;
+JQN085;FECAQUIN FIBRA X300GR JAQUIN;Jaquin;desconocido;;sin_verificar;;;;;
+JQN086;PROVEGAN X300GR BOLSA JAQUIN;Jaquin;desconocido;;sin_verificar;;;;;
+JQN087;RELACHA ROJA POLVO X200GR JAQUIN;Jaquin;alimento;NSA-0015007-2023;con;2033-11-03;JAQUIN DE FRANCIA S.A.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20266795;marca;registro publicado en la ficha de la tienda y cruzado con datos.gov.co (workflow 27/11)
+JQN088;ASHWAGANDHA D3 JAQUIN X60 CAP;Jaquin;desconocido;;sin_verificar;;;;;
+JQN089;CITRA SOAVE X300GR JAQUIN;Jaquin;desconocido;;sin_verificar;;;;;
+JQN090;PROTEC AL X360ML JARABE JAQUIN;Jaquin;desconocido;;sin_verificar;;;;;
+JQN091;GELYNAQUIN ADVANCE X200GR;Jaquin;desconocido;;sin_verificar;;;;;
+JQN092;GARPINIA POLVO X200GR JAQUIN;Jaquin;alimento;NSA-0015125-2023;con;2033-11-23;JAQUIN DE FRANCIA S.A.;https://drogueriaverdeynatural.com/tienda/garpinia-jaquin-de-francia/;tienda;número publicado en drogueriaverdeynatural.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+JQN093;QUILOSTASIN X60 TAB JAQUIN;Jaquin;desconocido;;sin_verificar;;;;;
+JQN094;PROACTIV@ SLIM KIT JAQUIN;Jaquin;desconocido;;sin_verificar;;;;;
+JQN095;VALERIANA JAQUIN GOTAS X30ML;Jaquin;desconocido;;sin_verificar;;;;;
+JQN096;ENZOPRO X25 SACHETS;Jaquin;desconocido;;sin_verificar;;;;;
+JQN097;NAD + GLUTATION X150GR JAQUIN;Jaquin;desconocido;;sin_verificar;;;;;
+JQN098;OMEGA 3 JARABE JAQUIN X240ML;Jaquin;desconocido;;sin_verificar;;;;;
+JQN099;INMORQUIN CAJA X20 SACHETS JAQUIN;Jaquin;desconocido;;sin_verificar;;;;;
+JQN100;INMORQUIN FRASCO X200GR JAQUIN;Jaquin;desconocido;;sin_verificar;;;;;
+JQN101;BISGLY BISGLICINATO MAGNESIO FRASCO X300GR JAQUIN;Jaquin;desconocido;;sin_verificar;;;;;
+JQN102;GIONOVA RESVERATROL POLVO X300GR JAQUIN;Jaquin;desconocido;;sin_verificar;;;;;
+JQN103;BIOTINA COMPUESTA X50 SOF JAQUIN;Jaquin;desconocido;;sin_verificar;;;;;
+JQN104;OMEGA FISH OIL X50 SOF JAQUIN;Jaquin;desconocido;;sin_verificar;;;;;
+JQN105;VITAMINA E400 JAQUIN X50 SOF;Jaquin;desconocido;;sin_verificar;;;;;
+NMD001;3G SURE GOLD X800GR;Natural Medy;alimento;RSA-0014892-2021;con;2031-07-07;NATURAL MEDY DISTRIBUCIONES S.A.S.;https://vidanut.com/producto/3g-sure/;tienda;número publicado en vidanut.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+NMD002;ALOVAY JRB X360ML;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD003;BILOGEN JRB X360ML;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD004;BILOGEN X12 AMP;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD005;BIOFULL X800GR;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD006;BIO PAT X12 AMP;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD007;BIO PAT X800GR;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD008;BIOFULL X20 AMP;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD009;BOLDEN JRB X360ML;Natural Medy;suplemento;SD2026-0002875-R1;con;2036-10-15;NATURAL MEDY DISTRIBUCIONES SAS;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20055317;invima;"marca registrada: Bolden; solución oral por 360 ml"
+NMD010;CALENDULA MEDY JRB X360ML;Natural Medy;fitoterapeutico;PFT2026-0003119;sin_verificar;2036-01-09;NATURAL MEDY DISTRIBUCIONES S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20319382;invima;"registro vigente de «extracto de flores de caléndula» de Natural Medy; falta confirmar que es este jarabe."
+NMD011;CINRAY JRB X360ML;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD012;CINRRAN JRB X360ML;Natural Medy;suplemento;SD2025-0002468-R1;sin_verificar;2035-07-11;NATURAL MEDY DISTRIBUCIONES S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20045460;invima;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: SOLUCION ORAL; cantidades: no publicadas). Pedir foto de etiqueta."
+NMD013;CLOROMED JRB X360ML;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD014;EXTRALIM JRB X360ML;Natural Medy;suplemento;SD2019-0004448;con;2029-09-20;NATURAL MEDY DISTRIBUCIONES S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20146816;invima;"marca registrada: Extralim; solución oral por 360 ml"
+NMD015;FERROCITON JRB X360ML;Natural Medy;suplemento;SD2025-0002469-R1;con;2035-07-11;NATURAL MEDY DISTRIBUCIONES S.A.S.;https://vidanut.com/producto/ferrociton/;tienda;número publicado en vidanut.com (tienda: SD2012-0002469, renovado) y confirmado vigente y del mismo titular en datos abiertos INVIMA
+NMD016;FOSGEN JRB X360ML;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD017;GIN GIN X800GR;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD018;G-STAR X500GR;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD019;H PAT JRB X360ML;Natural Medy;suplemento;SD2026-0002875-R1;con;2036-10-15;NATURAL MEDY DISTRIBUCIONES SAS;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20055317;invima;"marca registrada: H-Pat; solución oral por 360 ml"
+NMD020;HEPATOGEN JRB X360ML;Natural Medy;suplemento;SD2026-0002875-R1;sin_verificar;2036-10-15;NATURAL MEDY DISTRIBUCIONES SAS;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20055317;invima;"el registro lista la marca «He-Patogn», no «Hepatogen»; confirmar con etiqueta."
+NMD021;N-FITIN KIDS JRB X360ML;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD022;LIM CHIN FEN JRB X360ML;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD023;MORINGA MEDY JRB X360ML;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD024;NUTRI GIN GIN BLANCO X12 AMP;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD025;NUTRI GIN GIN JRB X360ML;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD026;NUTRI GIN GIN ROJO X12 AMP;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD027;NUTRICER JRB X360ML;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD029;SALFEM JRB X360ML;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD030;SANGRETOR JRB X360ML;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD031;SANGRETOR X12 AMP;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD032;SH100 BIOTINA X800GR;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD033;SHAR SIN AZUCAR X800GR;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD034;SHAR + CLORURO MAG X800GR;Natural Medy;alimento;RSA-003185-2017;con;2027-03-25;NATURAL MEDY DISTRIBUCIONES S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20125238;marca;registro publicado en la ficha de la tienda y cruzado con datos.gov.co (workflow 27/11)
+NMD035;SHAR + COLAGENO X800GR;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD036;SHAR + D3 X800GR;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD037;SHAR + OMEGA X800GR;Natural Medy;alimento;RSA-003185-2017;con;2027-03-25;NATURAL MEDY DISTRIBUCIONES S.A.S.;https://vidanut.com/producto/shar/;tienda;número publicado en vidanut.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+NMD038;TE 100 X800GR;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD039;TOTUMEL JRB X240ML;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD040;UCALIZAN JRB X120ML;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD041;UROGAN JRB X360ML;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD042;VITALCERBINA VITCERBY JRB X360ML MEDY;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD043;VITALCERBINA VITCER POLVO X800GR MEDY;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD044;VTL 100 X700GR;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD045;ZARZIL JRB X360ML;Natural Medy;suplemento;SD2019-0004448;con;2029-09-20;NATURAL MEDY DISTRIBUCIONES S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20146816;invima;"marca registrada: Zarzil; solución oral por 360 ml"
+NMD046;WAN POOL JRB X360ML;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD047;MEGAVITAL MAMA X800GR;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD048;KINDER VITAL X800GR MEDY;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD049;VITALCERBINA X12 AMP;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD050;VITACALZIN X800GR MEDY;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD051;COLAVITAL X700GR;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD052;CASCABEL X30 CAP;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD053;3G SURE SILVER X500GR;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD054;SH100 COLAGENO X800GR;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD055;CLG-100 COLAGENO MEDY X360ML;Natural Medy;desconocido;;sin_verificar;;;;;
+NMD057;PROPOLIZAN JALEA MEDY X240ML;Natural Medy;desconocido;;sin_verificar;;;;;
+BOT001;AJO BOTANIT X80 CAP;Botanitas;suplemento;SD2025-0004975;sin_verificar;2035-08-25;HIGH NUTRITION COMPANY S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20205860;invima;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT002;CANELA + MAGNESIO X100 TAB;Botanitas;suplemento;SD2019-0001150-R1;sin_verificar;2029-12-24;LABORATORIOS MEDICK S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20006075;invima;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT003;ALCACHOFA BOTANIT X100 TAB;Botanitas;fitoterapeutico;PFM2017-0002576;con;2027-09-04;LABORATORIOS MEDICK S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20115401;invima;
+BOT004;VALERIANA + PASIFLORA BOTANIT GOTAS X60ML;Botanitas;desconocido;;sin_verificar;;;;;"locatelcolombia.com publica PFM2022-0001888-R1 (no existe en datos abiertos INVIMA); pedir etiqueta"
+BOT005;CITRATO MAGNESIO BOTANIT X90 CAP;Botanitas;suplemento;SD2026-0003008-R1;con;2036-09-25;LABORATORIOS MEDICK S.A.S;https://www.locatelcolombia.com/7703286115101-citrato-de-magnesio-botanitas-capsulas-x-90und/p;tienda;número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA
+BOT006;LEVADURA CERVEZA BOTANIT X100 CAP;Botanitas;suplemento;SD2018-0000389-R1;sin_verificar;2028-09-05;LABORATORIOS MEDICK S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19972963;invima;"registro vigente de levadura de cerveza en tableta; la bodega lo lista en cápsula y la marca no está publicada. Confirmar con etiqueta."
+BOT007;CAFETAB X120 TAB;Botanitas;suplemento;SD2019-0000537-R1;con;2029-05-08;LABORATORIOS MEDICK S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19983828;invima;
+BOT008;CASCARA SAGRADA BOTANIT X30 TAB;Botanitas;fitoterapeutico;PFM2021-0001121-R1;con;2031-03-29;LABORATORIOS MEDICK  S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19984379;invima;
+BOT009;COMPLEJO B BOTANIT X80 TAB;Botanitas;suplemento;SD2019-0001055-R1;sin_verificar;2029-11-27;LABORATORIOS MEDICK S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20001401;invima;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT010;COMPLEJO B + VITAMINAS BOTANIT X60 TAB;Botanitas;suplemento;SD2021-0001490-R1;con;2031-11-16;LABORATORIOS MEDICK S.A.S.;https://www.locatelcolombia.com/7703286110403-complejo-b-botanitas-x-60-tabletas/p;tienda;número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA
+BOT011;ORTIGA BOTANIT X80 TAB;Botanitas;medicamento;;sin_verificar;;;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=42965;invima;"único registro hallado en el INVIMA para este nombre está vencido (INVIMA N-000274, 2010-06-07, TABLETA); confirmar con la bodega si hay uno nuevo."
+BOT012;LECITINA SOYA BOTANIT X100 SOF;Botanitas;suplemento;SD2018-0000382-R1;con;2028-03-12;LABORATORIOS MEDICK S.A.S;https://jardinencantadopasto.com/producto/lecitina-de-soya-1200-mg-x100-cap-botanitas/;tienda;número publicado en jardinencantadopasto.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+BOT013;MULTIVITAMINICO BOTANIT X30 SOF;Botanitas;desconocido;;sin_verificar;;;;;
+BOT014;OMEGA 3 BOTANIT X50 SOF;Botanitas;suplemento;SD2019-0000588-R1;sin_verificar;2029-09-09;HIGH NUTRITION COMPANY S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19982153;invima;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta. | locatelcolombia.com publica SD2015-0003622 (no existe en datos abiertos INVIMA); pedir etiqueta"
+BOT015;OMEGA 3 BOTANIT X100 SOF;Botanitas;suplemento;SD2019-0000588-R1;sin_verificar;2029-09-09;HIGH NUTRITION COMPANY S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19982153;invima;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta. | locatelcolombia.com publica SD2015-0003622 (no existe en datos abiertos INVIMA); pedir etiqueta"
+BOT016;COLAGENO BIOTINA BOTANIT X60 CAP;Botanitas;suplemento;SD2018-0004321;con;2029-01-24;LABORATORIOS MEDICK S.A.S;https://www.locatelcolombia.com/7703286118508-colageno-hidrolizado---biotina-botanitas-x-60-capsulas/p;tienda;número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA
+BOT017;CASTANO INDIAS GOTAS BOTANIT X60ML;Botanitas;fitoterapeutico;PFT2026-0002383-R1;con;2036-08-06;LABORATORIOS MEDICK S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20074079;invima;presentación no publicada en el dato abierto
+BOT018;BOLDO RUIBARBO CASCARA GOTAS BOTANIT X60ML;Botanitas;desconocido;;sin_verificar;;;;;
+BOT019;ORTIGA BOTANIT GOTAS X60ML;Botanitas;desconocido;;sin_verificar;;;;;
+BOT020;ADICCIONES BOTANIT GOTAS X20ML;Botanitas;desconocido;;sin_verificar;;;;;
+BOT021;ANSIAS BOTANIT GOTAS X20ML;Botanitas;desconocido;;sin_verificar;;;;;
+BOT022;AUTOESTIMA BOTANIT GOTAS X60ML;Botanitas;desconocido;;sin_verificar;;;;;
+BOT023;DUELOS BOTANIT GOTAS X20ML;Botanitas;desconocido;;sin_verificar;;;;;
+BOT024;RESCATE BOTANIT GOTAS X60ML;Botanitas;desconocido;;sin_verificar;;;;;
+BOT025;OSTEOCALCIO BOTANIT X90 CAP;Botanitas;suplemento;SD2016-0003960;con;2027-01-19;LABORATORIOS MEDICK S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20107986;invima;
+BOT026;SEN BOLDO BOTANIT X30 TAB;Botanitas;medicamento;;sin_verificar;;;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=42970;invima;"único registro hallado en el INVIMA para este nombre está vencido (M-014663, 2005-01-11, forma no publicada); confirmar con la bodega si hay uno nuevo."
+BOT027;DENTIFRESH CREMA DENTAL X85G;Botanitas;cosmetico;NSOC02448-20CO;con;2027-10-22;LABORATORIOS MEDICK S.AS.;https://jardinencantadopasto.com/producto/crema-de-dental-85g/;tienda;número publicado en jardinencantadopasto.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+BOT028;ENJUAGUE BUCAL SALVIA BOTANIT X240ML;Botanitas;cosmetico;NSOC03646-20CO;sin_verificar;2027-12-23;LABORATORIOS MEDICK  S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20194852;invima;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT029;VITAMIN D3 2000UI BOTANIT X90 TAB;Botanitas;suplemento;SD2021-0004611;con;2031-09-08;LABORATORIOS MEDICK  S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20175027;invima;
+BOT030;ALCACHOFA BOLDO BOTANIT X100 CAP;Botanitas;fitoterapeutico;PFM2019-0002651;con;2029-09-16;LABORATORIOS MEDICK S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20137221;invima;
+BOT031;PROTECTOR SOLAR SPF61 X50GR;Botanitas;desconocido;;sin_verificar;;;;;
+BOT032;COMPLEJO B + VITAMINAS BOTANIT X100 TAB;Botanitas;suplemento;SD2021-0001490-R1;sin_verificar;2031-11-16;LABORATORIOS MEDICK S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20018668;invima;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT033;DES X60ML;Botanitas;desconocido;;sin_verificar;;;;;
+BOT034;DESOD X60ML;Botanitas;desconocido;;sin_verificar;;;;;
+BOT035;APLICACION BOTANIT VIT E + ALOE X15;Botanitas;desconocido;;sin_verificar;;;;;
+BOT036;APLICACION BOTANIT ACIDO HIALURONICO X15;Botanitas;desconocido;;sin_verificar;;;;;
+BOT037;APLICACION BOTANIT COLAGENO + VIT E X15;Botanitas;desconocido;;sin_verificar;;;;;
+BOT038;ALCACHOFA GOTAS BOTANIT X60ML;Botanitas;fitoterapeutico;PFM2018-0002609;con;2028-08-03;LABORATORIOS MEDICK S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20134635;invima;presentación no publicada en el dato abierto
+BOT039;CREMA UREA POTE X120GR;Botanitas;desconocido;;sin_verificar;;;;;
+BOT040;CREMA UREA CAJA X24 SACHET;Botanitas;desconocido;;sin_verificar;;;;;
+BOT041;CREMA UREA SACHET X10GR;Botanitas;desconocido;;sin_verificar;;;;;
+BOT042;MINOXIDIL 5% + PROCAPIL 60ML;Botanitas;desconocido;;sin_verificar;;;;;
+BOT043;SAUCO JARABE BOTANITAS X240ML;Botanitas;desconocido;;sin_verificar;;;;;
+BOT044;WHEY PROTEIN X250GR BOTANITAS;Botanitas;desconocido;;sin_verificar;;;;;
+BOT045;CITRATO MAGNESIO POLVO X250GR BOTANITAS;Botanitas;desconocido;;sin_verificar;;;;;
+BOT046;PROTECTOR SOLAR SPF40 SPRAY X100GR;Botanitas;desconocido;;sin_verificar;;;;;
+BOT047;CALENDULA GOTAS BOTANITAS X60ML;Botanitas;desconocido;;sin_verificar;;;;;"locatelcolombia.com publica PFT2022-0001854-R1 (no existe en datos abiertos INVIMA); pedir etiqueta"
+BOT048;CITRATO K POTASIO POLVO X250GR BOTANITAS;Botanitas;desconocido;;sin_verificar;;;;;
+BOT049;DESIDROL SOLUCION ANTISUDORAL X60ML BOTANITAS;Botanitas;desconocido;;sin_verificar;;;;;
+BOT050;TONICO REGENERADOR CAPILAR X100ML;Botanitas;cosmetico;NSOC22130-23CO;sin_verificar;2030-05-05;LABORATORIOS MEDICK S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20254265;invima;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT051;SHAMPOO ESTIMULANTE REFORCE X400ML;Botanitas;cosmetico;NSOC08287-21CO;sin_verificar;2028-08-25;LABORATORIOS MEDICK S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20209631;invima;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT052;CREMA SIN VARIC CENTELLA ASIATICA X60GR;Botanitas;desconocido;;sin_verificar;;;;;
+BOT053;CASTANO INDIAS BLISTER X30 SOF BOTANITAS;Botanitas;fitoterapeutico;PFT2025-0003093;sin_verificar;2035-08-14;LABORATORIOS MEDICK S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20309289;invima;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT054;GEL HUMECTANTE NEW ASS X15GR BOTANITAS;Botanitas;cosmetico;NSOC26637-23CO;con;2030-11-09;LABORATORIOS MEDICK S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20267144;invima;presentación no publicada en el dato abierto
+BOT055;JABON PIEL DELICADA X240ML BOTANITAS;Botanitas;cosmetico;NSOC45239-11CO;con;2028-10-29;LABORATORIOS MEDICK S.A.S;https://drogueriaverdeynatural.com/tienda/jabon-para-piel-sensible/;tienda;número publicado en drogueriaverdeynatural.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+BOT056;CALENDULA CAPSULAS X100 BOTANITAS;Botanitas;fitoterapeutico;PFM2020-0002716;con;2030-04-22;LABORATORIOS MEDICK S.A.S;https://jardinencantadopasto.com/producto/calendula-capsulas/;tienda;número publicado en jardinencantadopasto.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+BOT057;REISHI GANODERMA X240ML BOTANITAS;Botanitas;desconocido;;sin_verificar;;;;;
+BOT058;GOCE 100 X60 CAP BOTANITAS;Botanitas;desconocido;;sin_verificar;;;;;
+BOT059;HIERRO AB FORTIS X30 CAP BOTANITAS;Botanitas;desconocido;;sin_verificar;;;;;
+BOT060;ACIDO GLICOLICO DESMANCHADORA X30ML BOTANITAS;Botanitas;desconocido;;sin_verificar;;;;;
+BOT061;CREMA AZUCENA X30GR BOTANITAS;Botanitas;desconocido;;sin_verificar;;;;;
+BOT062;LOCION FACIAL TEA TREE X30ML BOTANITAS;Botanitas;cosmetico;NSOC99256-20CO;sin_verificar;2027-03-13;LABORATORIOS MEDICK S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20178337;invima;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT063;ACEITE M;Botanitas;desconocido;;sin_verificar;;;;;
+BOT064;CREMA CALENDULA BOTANITAS X60GR;Botanitas;desconocido;;sin_verificar;;;;;"locatelcolombia.com publica PFT2022-0001854-R1 (no existe en datos abiertos INVIMA); pedir etiqueta"
+BOT065;VINAGRE MANZANA BOTANITAS X500ML;Botanitas;desconocido;;sin_verificar;;;;;
+BOT066;JENGIBRE BOTANITAS JARABE X240ML;Botanitas;desconocido;;sin_verificar;;;;;
+BOT067;BIOTINA BOTANITAS X30 SOF;Botanitas;desconocido;;sin_verificar;;;;;
+BOT068;MELENA DE LEON POLVO BOTANITAS X250GR;Botanitas;alimento;RSA-0035989-2025;sin_verificar;2030-03-17;LABORATORIOS MEDICK S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20303023;invima;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT069;DESODORANTE NATURAL AZUL X60ML BOTANITAS;Botanitas;desconocido;;sin_verificar;;;;;
+BOT070;ACEITE ESENCIAL MENTA BOTANITAS X10ML;Botanitas;desconocido;;sin_verificar;;;;;
+BOT071;PROTECTOR SOLAR SPF+50 X50G BOTANITAS;Botanitas;cosmetico;NSOC41178-25CO;sin_verificar;2032-06-19;LABORATORIOS MEDICK S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20309719;invima;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT072;DESODORANTE ANTITRANSPIRANTE X60ML BOTANITAS;Botanitas;cosmetico;NSOC36352-24CO;sin_verificar;2031-12-17;LABORATORIOS MEDICK S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20297330;invima;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT073;MEI;Botanitas;desconocido;;sin_verificar;;;;;
+BOT074;SIESTA EN PAZ BOTANIT GOTAS X30ML;Botanitas;desconocido;;sin_verificar;;;;;
+BOT075;MELENA DE LEON BOTANITAS CAJA X30;Botanitas;alimento;RSA-0035989-2025;con;2030-03-17;LABORATORIOS MEDICK S.A.S;https://www.locatelcolombia.com/7703286122505-melena-leon-botanitas-polvo-limon-sobre-x-30-x-5g/p;tienda;"número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA; registro de alimento; tienda: caja x 30 sobres"
+BOT076;SOBRE MELENA DE LEON BOTANITAS X5GR;Botanitas;alimento;RSA-0035989-2025;con;2030-03-17;LABORATORIOS MEDICK S.A.S;https://www.locatelcolombia.com/7703286122505-melena-leon-botanitas-polvo-limon-sobre-x-30-x-5g/p;tienda;"número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA; registro de alimento; tienda: caja x 30 sobres"
+BOT077;CASTANO INDIAS X100 CAP BOTANITAS;Botanitas;fitoterapeutico;PFT2025-0003093;sin_verificar;2035-08-14;LABORATORIOS MEDICK S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20309289;invima;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT078;REMINERAL CAJA X30 SACHETS BOTANITAS;Botanitas;desconocido;;sin_verificar;;;;;
+BOT079;CREATINA BOTANITAS X300GR;Botanitas;desconocido;;sin_verificar;;;;;
+BOT080;SOBRE REMINERAL X10GR BOTANITAS;Botanitas;desconocido;;sin_verificar;;;;;
+BOT081;PROBIOTICOS Y PREBIOTICOS BOTANITAS X30 SACHETS;Botanitas;desconocido;;sin_verificar;;;;;
+BOT082;BIOCOLAGENO X240ML BOTANITAS;Botanitas;desconocido;;sin_verificar;;;;;
+BOT083;CALENDULA SOLUCION BOTANITAS X360ML;Botanitas;fitoterapeutico;PFT2024-0003003;sin_verificar;2035-01-28;LABORATORIOS MEDICK S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20284942;invima;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta. | locatelcolombia.com publica PFT2022-0001854-R1 (no existe en datos abiertos INVIMA); pedir etiqueta"
+BOT084;MULTIVITAMINICO JARABE BOTANITAS X240ML;Botanitas;desconocido;;sin_verificar;;;;;
+BOT085;DIENTE DE LEON X80 TAB BOTANITAS;Botanitas;fitoterapeutico;PFT2021-0001036-R1;con;2031-06-11;LABORATORIOS MEDICK S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19997885;invima;
+BOT086;PANELA JENGIBRE POLVO X250GR BOTANITAS;Botanitas;alimento;NSA-0008615-2020;con;2030-05-20;LABORATORIOS MEDICK S.A.S;https://vidanut.com/producto/panela-con-jengibre-240g-botanitas/;tienda;"número publicado en vidanut.com y confirmado vigente y del mismo titular en datos abiertos INVIMA; notificación de alimento"
+BOT087;CITRATO POTASIO BOTANITAS X60 CAP;Botanitas;suplemento;SD2025-0004872;con;2035-03-25;LABORATORIOS MEDICK S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20217212;invima;
+BOT088;SOBRE PROBIOTICOS Y PREBIOTICOS BOTANITAS;Botanitas;desconocido;;sin_verificar;;;;;
+BOT089;PANELA JENGIBRE BOTANITAS CAJA X30 SOBRES;Botanitas;alimento;NSA-0008615-2020;con;2030-05-20;LABORATORIOS MEDICK S.A.S;https://vidanut.com/producto/panela-con-jengibre-240g-botanitas/;tienda;"número publicado en vidanut.com y confirmado vigente y del mismo titular en datos abiertos INVIMA; notificación de alimento; la tienda vende la presentación en polvo de 240 g"
+FIT001;BOROCHON X500 ML;Fitocol;desconocido;;sin_verificar;;;;;
+FIT002;V10 *360 ML FITOCOL;Fitocol;alimento;RSA-0021962-2022;con;2027-09-19;COMERCIALIZADORA FITOCOL S.A.S.;https://jardinencantadopasto.com/producto/v10-360ml-fitocol/;tienda;número publicado en jardinencantadopasto.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+FIT003;PFULL *360 ML FITOCOL;Fitocol;desconocido;;sin_verificar;;;;;
+FIT004;DRETOX VITA X3;Fitocol;desconocido;;sin_verificar;;;;;
+FIT005;RESCATE FITOCOL GOT;Fitocol;desconocido;;sin_verificar;;;;;
+FIT006;NERVIUX PANICUSS GOT;Fitocol;desconocido;;sin_verificar;;;;;
+FIT007;PARASMITTA FITOCOL GOT;Fitocol;desconocido;;sin_verificar;;;;;
+FIT008;ECHINACEA FITOCOL X 60ML GOTAS;Fitocol;fitoterapeutico;PFT2019-0002672;con;2036-04-28;COMERCIALIZADORA FITOCOL S.A.S;https://drogueriaverdeynatural.com/tienda/equinacea-purpurea-60-ml-fitocol/;tienda;número publicado en drogueriaverdeynatural.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+FIT009;ACDOFF SUSPENSION X360ML;Fitocol;fitoterapeutico;PFT2019-0002645;con;2029-08-12;COMERCIALIZADORA FITOCOL S.A.S;https://www.drogueriasanjorge.com/tienda/naturales/adoff-suspension-manzanilla-360ml-fitoco/;tienda;"número publicado en drogueriasanjorge.com y confirmado vigente y del mismo titular en datos abiertos INVIMA; la tienda lo llama Adoff (suspensión de manzanilla 360 ml)"
+FIT010;ZARGUCOL X 240ML;Fitocol;suplemento;SD2017-0003983;con;2027-03-17;COMERCIALIZADORA FITOCOL S.A.S;https://drogueriaverdeynatural.com/tienda/zargucol-x-240-ml-fitocol/;tienda;número publicado en drogueriaverdeynatural.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+FIT011;AMEBACOL X 24 CAP;Fitocol;suplemento;SD2017-0003984;con;2027-03-17;COMERCIALIZADORA FITOCOL S.A.S;https://drogueriaverdeynatural.com/tienda/amecol-x-24-capsulas-fitocol/;tienda;"número publicado en drogueriaverdeynatural.com y confirmado vigente y del mismo titular en datos abiertos INVIMA; marca registrada y en tienda: Amecol x 24 cápsulas"
+FIT012;L CARCHITE X60 CAP FITOCOL;Fitocol;desconocido;;sin_verificar;;;;;
+FIT013;TOTUMO X240 ML FITOCOL;Fitocol;fitoterapeutico;PFT2023-0002913;con;2033-05-31;COMERCIALIZADORA FITOCOL S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20251445;invima;
+FIT014;PASIFLORA FITOCOL X 60ML GOTAS;Fitocol;desconocido;;sin_verificar;;;;;
+FIT015;VALERIANA COMPUESTA FITOCOL X 60ML GOTAS;Fitocol;fitoterapeutico;PFT2024-0002994;sin_verificar;2034-09-03;COMERCIALIZADORA FITOCOL S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20278205;invima;"el registro de «valeriana compuesta» venció en 2024; hay uno vigente de valeriana + toronjil + pasiflora en solución oral que puede ser su reemplazo. Confirmar con etiqueta."
+FIT016;CITRATO MAGNESIO FITOCOL *60 CAP;Fitocol;desconocido;;sin_verificar;;;;;
+FIT017;HARPAGOFITO FITOCOL *30 CAP;Fitocol;desconocido;;sin_verificar;;;;;
+FIT018;ALCACHOFA FITOCOL *60 CAP;Fitocol;desconocido;;sin_verificar;;;;;
+FIT019;SAW PALMETO FITOCOL *60 CAP;Fitocol;desconocido;;sin_verificar;;;;;
+FIT020;MELATONINA FITOCOL *60 CAP;Fitocol;desconocido;;sin_verificar;;;;;
+FIT021;CHANCAPIEDRA FITOCOL *60 CAP;Fitocol;desconocido;;sin_verificar;;;;;
+FIT022;MAGYCOL SPRAY *120ml FITOCOL;Fitocol;desconocido;;sin_verificar;;;;;
+FIT023;PLATA COLOIDAL FITOCOL *500ML;Fitocol;desconocido;;sin_verificar;;;;;
+FIT024;CURCUMA FITOCOL *60cap;Fitocol;desconocido;;sin_verificar;;;;;
+FIT025;RESVERATROL FITOCOL *60cap;Fitocol;desconocido;;sin_verificar;;;;;
+FIT026;RAPIFIBER *500gr FITICOL;Fitocol;desconocido;;sin_verificar;;;;;
+FIT027;RAPIFIBER *100GR FITOCOL;Fitocol;desconocido;;sin_verificar;;;;;
+FIT028;VITAGEL *400gr FITOCOL;Fitocol;desconocido;;sin_verificar;;;;;
+FIT029;ASHAWANDA FITOCOL *60cap;Fitocol;desconocido;;sin_verificar;;;;;
+FIT030;VITAGEL *100gr FITOCOL;Fitocol;desconocido;;sin_verificar;;;;;
+FUN001;ALCACHOFA COMPUESTA X100TAB;Funat;fitoterapeutico;PFT2023-0002939;sin_verificar;2033-10-04;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20263238;invima;"registro vigente de alcachofa compuesta en cápsula; la bodega lo lista en tableta. Confirmar con etiqueta. | locatelcolombia.com publica PFM2013-0002117 (vencido en datos abiertos INVIMA); pedir etiqueta"
+FUN002;ALCACHOFA X60ML GOTAS;Funat;fitoterapeutico;PFM2021-000187-R2;con;;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=216029;invima;presentación no publicada en el dato abierto
+FUN003;ALCACHOFA X100TAB;Funat;fitoterapeutico;PFT2019-000143-R2;con;2029-12-27;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=216085;invima;presentación no publicada en el dato abierto
+FUN004;ALCACHOFA+BOLDO X60ML;Funat;desconocido;;sin_verificar;;;;;
+FUN005;ANTAX PROMOCION 360+170ML;Funat;desconocido;;sin_verificar;;;;;
+FUN006;ANTAX X170ML;Funat;fitoterapeutico;PFT2022-0002845;con;2032-08-11;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20229690;invima;presentación no publicada en el dato abierto
+FUN007;ANTAX X360ML;Funat;fitoterapeutico;PFT2022-0002845;con;2032-08-11;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20229690;invima;presentación no publicada en el dato abierto
+FUN008;ARTRITEND GEL;Funat;cosmetico;NSOC43417-25CO;con;2032-09-11;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20316017;invima;presentación no publicada en el dato abierto
+FUN009;B COMPLEX HIERRO ZINC X30SOF;Funat;desconocido;;sin_verificar;;;;;
+FUN010;BIOTINA 900MCG PANTENOL X60SOF;Funat;suplemento;SD2018-0004230;con;2028-08-01;LABORATORIOS FUNAT S.A.S.;https://drogueriaverdeynatural.com/tienda/biotina-900-mg-d-pantenol-funat/;tienda;número publicado en drogueriaverdeynatural.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+FUN011;BQNAT X240ML;Funat;alimento;NSA-0010695-2021;con;2031-06-22;LABORATORIOS FUNAT S.A.S.;https://drogueriaverdeynatural.com/tienda/bqnat-x-240-ml-funat/;tienda;"número publicado en drogueriaverdeynatural.com y confirmado vigente y del mismo titular en datos abiertos INVIMA; notificación de alimento"
+FUN012;BRONQUINAT X240ML SIN AZUCAR;Funat;fitoterapeutico;PFT2024-0003002;con;2034-09-16;LABORATORIOS FUNAT S.A.S.;https://funat.co/producto/bronquinat-totumo-sin-azucar-240-ml/;marca;número publicado en funat.co y confirmado vigente y del mismo titular en datos abiertos INVIMA
+FUN013;CALENDULA GOT X60ML FUNAT;Funat;fitoterapeutico;PFM2021-000148-R2;con;;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=216091;marca;registro publicado en la ficha de la tienda y cruzado con datos.gov.co (workflow 27/11)
+FUN014;CASCARA SAGRADA X100TAB;Funat;fitoterapeutico;PFM2025-0003041;sin_verificar;2035-04-08;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20215988;invima;"registro vigente de cáscara sagrada en cápsula; la bodega lo lista en tableta. Confirmar con etiqueta."
+FUN015;CASCARA SAGRADA GOT X60ML;Funat;fitoterapeutico;PFM2026-0003128;sin_verificar;2036-05-20;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20269402;invima;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: no publicada; cantidades: no publicadas). Pedir foto de etiqueta."
+FUN016;CASTAÑO DE INDIAS GOT X60ML;Funat;fitoterapeutico;PFT2026-0003132;sin_verificar;2036-06-12;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20243364;invima;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: no publicada; cantidades: no publicadas). Pedir foto de etiqueta."
+FUN017;CASTAÑO DE INDIAS *80tab FUNAT;Funat;fitoterapeutico;PFM2018-0000795-R1;sin_verificar;;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19984113;invima;"registro vigente de castaño de Indias Funat en cápsula; la bodega lo lista en tableta x80. Confirmar con etiqueta."
+FUN018;DESODORANTE FUNAT ANTIBAC X60GR;Funat;desconocido;;sin_verificar;;;;;
+FUN019;DIENTE LEON GOTAS X60ML FUN;Funat;fitoterapeutico;;sin_verificar;;;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20061443;invima;"único registro hallado en el INVIMA para este nombre está vencido (PFM2013-0002185, 2023-10-07, SOLUCION ORAL); confirmar con la bodega si hay uno nuevo."
+FUN020;FUN-AGE CONTORNO DE OJOS;Funat;desconocido;;sin_verificar;;;;;
+FUN021;GEL INDIAS X250GR;Funat;fitoterapeutico;PFM2017-0002562;con;2027-05-11;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20111999;invima;presentación no publicada en el dato abierto
+FUN022;GINGO BILOBA FUNAT *60sof;Funat;fitoterapeutico;PFM2016-0000370-R1;sin_verificar;;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19953423;invima;"registro vigente de ginkgo biloba en tableta; la bodega lo lista en cápsula blanda. Confirmar con etiqueta."
+FUN023;HEPANAT X30CAP;Funat;fitoterapeutico;;sin_verificar;;LABORATORIOS FUNAT S.A.S.;;;"el registro PFT2024-0002998 es de cápsulas de 300 mg; este x30 declara 167 mg (revisión 27/11)"
+FUN024;JABON LIQUIDO FACIAL X150G;Funat;cosmetico;NSOC45038-25CO;con;2032-10-31;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20319678;invima;presentación no publicada en el dato abierto
+FUN025;LECITINA POLVO X 300GR;Funat;desconocido;;sin_verificar;;;;;
+FUN026;LEVADURA CERVEZA POLVO X250GR;Funat;alimento;RSA-0016716-2021;con;2026-12-16;LABORATORIOS FUNAT S.A.S.;https://www.locatelcolombia.com/7706849111145-levadura-de-cerveza-funat-en-polvo-x-250g/p;tienda;"número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA; vence 2026-12-16: revisar renovación"
+FUN027;LEVADURA CERVEZA FUNAT X100TAB;Funat;desconocido;;sin_verificar;;;;;
+FUN028;ORTIGA X100TAB FUNAT;Funat;desconocido;;sin_verificar;;;;;
+FUN029;ORTIGA GOT X60ML FUN;Funat;desconocido;;sin_verificar;;;;;
+FUN030;PASIFLORA GOT X60ML FUN;Funat;desconocido;;sin_verificar;;;;;
+FUN031;PROMOCION CASTAÑO+GEL INDIAS;Funat;desconocido;;sin_verificar;;;;;
+FUN032;PURVEG X13GR;Funat;fitoterapeutico;PFT2023-0002931;con;2033-09-11;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20261403;invima;presentación no publicada en el dato abierto
+FUN033;REGENERADORA CREMA FACIAL DE UVA;Funat;cosmetico;NSOC21447-23CO;con;2030-04-14;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20252646;invima;presentación no publicada en el dato abierto
+FUN034;SANGRE DRAGO GOT X60ML FUNAT;Funat;fitoterapeutico;PFT2023-0002946;con;2033-11-21;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20264943;invima;presentación no publicada en el dato abierto
+FUN035;TE BLANCO TIZANAS;Funat;desconocido;;sin_verificar;;;;;
+FUN036;TEA TREE FUNAT *10ml;Funat;cosmetico;NSOC52256-26CO;con;2033-07-08;LABORATORIOS FUNAT S.A.S,;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20332545;invima;presentación no publicada en el dato abierto
+FUN037;URIFIN VIRA VIRA GOT *60ml;Funat;fitoterapeutico;PFM2015-0002421;sin;2025-07-23;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20084890;invima;registro vencido en el INVIMA desde 2025-07-23
+FUN038;VALERIANA GOT X60ML FUNAT;Funat;fitoterapeutico;PFT2021-0002795;con;2031-08-11;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20207152;invima;presentación no publicada en el dato abierto
+FUN039;VINa X 200ML;Funat;desconocido;;sin_verificar;;;;;
+FUN040;TE AMARILLO X30 TIZ;Funat;desconocido;;sin_verificar;;;;;
+FUN041;ZINC PLUS X30TAB FUNAT;Funat;desconocido;;sin_verificar;;;;;
+FUN042;HEPANAT X60 CAP;Funat;fitoterapeutico;PFT2024-0002998;con;2034-09-12;LABORATORIOS FUNAT S.A.S.;https://www.locatelcolombia.com/7706849114139-hepanat-funat-cardo-mariano-x-80-capsulas/p;tienda;"número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA; el registro nombra Hepanat cápsulas; la tienda vende x 80"
+FUN043;VINAGRE MANZANA FUNAT X 500ML;Funat;alimento;NSA-0009384-2020;sin_verificar;2030-11-06;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20191860;invima;"notificación vigente de vinagre de sidra de manzana de Funat; falta confirmar variedad y presentación."
+FUN044;ANTAX MASTICABLE BLISTER;Funat;fitoterapeutico;PFM2017-0002567;con;2027-06-21;LABORATORIOS FUNAT S.A.S.;https://drogueriaverdeynatural.com/tienda/antax-masticable-tabletas-funat/;tienda;número publicado en drogueriaverdeynatural.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+FUN045;GOMITAS COLAGENO-BIOTINA X45;Funat;desconocido;;sin_verificar;;;;;
+FUN046;GOMITAS VITAMINA C ZINC X45;Funat;desconocido;;sin_verificar;;;;;
+FUN047;ANTAX MASTICABLE CALENDULA X100 TAB;Funat;fitoterapeutico;PFM2017-0002567;sin_verificar;2027-06-21;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20109431;invima;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: TABLETA; cantidades: 10 12 16 20). Pedir foto de etiqueta."
+FUN048;ESTEVIA FUNAT GOTAS ENDULNAT *25ml;Funat;alimento;NSA-0011683-2021;sin_verificar;2031-12-17;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20218819;invima;"notificación vigente de endulzante líquido con stevia de Funat; falta confirmar que es Endulnat."
+FUN049;PURE HYDROLIZED X5.2LB;Funat;desconocido;;sin_verificar;;;;;
+FUN050;COLAGMIN X300 GR FUNAT;Funat;desconocido;;sin_verificar;;;;;
+FUN051;TE MATCHA FUNAT X 100GR;Funat;desconocido;;sin_verificar;;;;;"locatelcolombia.com publica NSA-0008985-2020 (vigente en datos abiertos INVIMA); pedir etiqueta"
+FUN052;SIN VERTIGO GOTAS FUNAT X25;Funat;desconocido;;sin_verificar;;;;;
+FUN053;GOMITAS PROBIOTICOS X 45 UNI;Funat;desconocido;;sin_verificar;;;;;
+FUN054;FIBRAFRUT FUNAT X 200GR;Funat;fitoterapeutico;PFM2020-000229-R2;con;;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19905414;invima;presentación no publicada en el dato abierto
+FUN055;ESTEVIA FUNAT X 200 GR;Funat;desconocido;;sin_verificar;;;;;
+FUN056;DULCES SUEÑOS GOTAS *25ML;Funat;desconocido;;sin_verificar;;;;;
+FUN057;PASSY CALM GOTAS X 60ML FUNAT;Funat;fitoterapeutico;PFT2022-0002839;con;2032-07-29;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20228927;invima;presentación no publicada en el dato abierto
+FUN058;MACASOURSE FUNAT *60 CAP;Funat;suplemento;SD2019-0004348;con;2029-04-02;LABORATORIOS FUNAT S.A.S.;https://funat.co/producto/macasource/;marca;número publicado en funat.co y confirmado vigente y del mismo titular en datos abiertos INVIMA
+FUN059;PAS.;Funat;desconocido;;sin_verificar;;;;;
+FUN060;RESCATE FUNAT *25 ML GOTAS;Funat;desconocido;;sin_verificar;;;;;
+FUN061;AUTOESTIMA FUNAT *25 ML GOTAS;Funat;desconocido;;sin_verificar;;;;;
+FUN062;LIBIDO FUNAT *25 ML GOTAS;Funat;desconocido;;sin_verificar;;;;;
+FUN063;BRONQUINAT CON MIEL *240ML;Funat;fitoterapeutico;PFM2016-0002488;con;;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20084611;invima;presentación no publicada en el dato abierto
+FUN064;WHEY PROTEIN HARDCORE FUNAT BOLSA *2 lb;Funat;desconocido;;sin_verificar;;;;;
+FUN065;ESTEVIA FUNAT *250 TABLETAS;Funat;desconocido;;sin_verificar;;;;;
+FUN066;CITRATO MAGNESIO POLVO FUNAT *240gr;Funat;alimento;RSA-0030793-2024;con;2029-04-12;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20276743;invima;registrado como alimento (mezcla en polvo con citrato de magnesio)
+FUN067;TAUMERIC CURCUMA 1100mg *60cap;Funat;suplemento;SD2024-0004724;con;2034-03-20;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20202538;invima;presentación no publicada en el dato abierto
+FUN068;HIERBA SAN JUAN FUNAT GOTAS *25ML;Funat;fitoterapeutico;PFM2021-0001102-R1;con;;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19990792;invima;presentación no publicada en el dato abierto
+FUN069;CLOROFILA PLUS FUNAT *500ml;Funat;alimento;RSA-0034414-2024;con;2029-11-07;LABORATORIOS FUNAT S.A.S.;https://funat.co/producto/clorofixa-plus-500-ml/;marca;número publicado en funat.co y confirmado vigente y del mismo titular en datos abiertos INVIMA
+FUN070;ACEITE COCO FUNAT *200gr;Funat;desconocido;;sin_verificar;;;;;
+FUN071;GEL ALOE VERA VERAFRESH *250gr;Funat;cosmetico;NSOC11778-04CO;con;2028-03-04;LABORATORIOS FUNAT S.A.S.;https://secure.carulla.com/gel-de-aloe-vera-verafresh-250-g-100612772-mp/p;tienda;número publicado en secure.carulla.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+FUN072;MELENA LEON HONGO POLVO *60gr;Funat;desconocido;;sin_verificar;;;;;
+FUN073;ANTAX BID *240ml FUNAT;Funat;desconocido;;sin_verificar;;;;;
+FUN074;CLOROFILA PLUS *240ML FUNAT;Funat;alimento;RSA-0034414-2024;con;2029-11-07;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20294188;marca;registro publicado en la ficha de la tienda y cruzado con datos.gov.co (workflow 27/11)
+FUN075;FUNASURE REISHI *400gr FUNAT;Funat;desconocido;;sin_verificar;;;;;
+FUN076;COLAGMIN BLISTER *10tab FUNAT;Funat;desconocido;;sin_verificar;;;;;
+FUN077;ACEITE ESENCIAL OREGANO *10ml FUNAT;Funat;cosmetico;NSOC31750-24CO;con;2031-07-03;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20283363;invima;presentación no publicada en el dato abierto
+FUN078;ECHINACEA FUNAT GOTAS *25ml;Funat;desconocido;;sin_verificar;;;;;
+FUN079;ACEITE ROSA MOSQUETA *10ml FUNAT;Funat;cosmetico;NSOC36946-25CO;con;2032-01-03;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20298586;invima;presentación no publicada en el dato abierto
+FUN080;BISGLICINATO MAGNESIO FUNAT;Funat;desconocido;;sin_verificar;;;;;
+FUN081;VINAGRE ALCACHOFA FUNAT *500ML;Funat;desconocido;;sin_verificar;;;;;
+FUN082;GOMITAS CITRATO MAGNESIO FUNAT;Funat;desconocido;;sin_verificar;;;;;
+FUN083;OMEGA3 FUNAT *60sof;Funat;suplemento;SD2019-0000632-R1;sin_verificar;2029-05-14;LABORATORIOS FUNAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19988237;invima;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: CAPSULA BLANDA; cantidades: 45). Pedir foto de etiqueta. | locatelcolombia.com publica SD2019-0004443 (vigente en datos abiertos INVIMA); pedir etiqueta"
+FUN084;MELENA LEON POLVO FUNAT *60gr;Funat;desconocido;;sin_verificar;;;;;"locatelcolombia.com publica RSA-1287-2025 (no existe en datos abiertos INVIMA); pedir etiqueta"
+NLB001;ALOE GRENN X500ML;NT Labs;desconocido;;sin_verificar;;;;;
+NLB002;A17 JARABE *300 ML;NT Labs;desconocido;;sin_verificar;;;;;
+NLB003;GRUPO B NT LABS X500ML;NT Labs;desconocido;;sin_verificar;;;;;
+NLB004;COLAGENO NT LABS POLVO X700GR;NT Labs;alimento;RSA-0031402-2024;con;2029-05-20;NT LABS S.A.S.;https://www.hebevital.com.co/product/colageno-marino-hidrolizado-nt-labs-700g/;tienda;"número publicado en hebevital.com.co y confirmado vigente y del mismo titular en datos abiertos INVIMA; registro de alimento, variedad con colágeno"
+NLB005;COLAGENO NT LABS X500ML;NT Labs;desconocido;;sin_verificar;;;;;
+NLB006;COLONAX NT LABS X500ML;NT Labs;desconocido;;sin_verificar;;;;;
+NLB007;CRX CEREBREX NT LABS X500ML;NT Labs;desconocido;;sin_verificar;;;;;
+NLB008;CRANBERRY RD BERRY NT LABS *500ml;NT Labs;desconocido;;sin_verificar;;;;;
+NLB009;FIBRA CIRUELA-PIÑA *450GR NT LABS;NT Labs;alimento;NSA-001954-2016;sin_verificar;2036-11-09;NT LABS S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20117679;invima;"linaza molida con ciruela, piña y papaya: coincide con una variedad de un registro vigente del laboratorio, pero el registro no nombra la marca ni la presentación; confirmar el número en la etiqueta."
+NLB010;FIBRA CIRUELA-PIÑA *700GR NT LABS;NT Labs;alimento;NSA-001954-2016;sin_verificar;2036-11-09;NT LABS S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20117679;invima;"linaza molida con ciruela, piña y papaya: coincide con una variedad de un registro vigente del laboratorio, pero el registro no nombra la marca ni la presentación; confirmar el número en la etiqueta."
+NLB011;FIBRA TE VERDE PSYLLIUM *450GR NT LABS;NT Labs;alimento;NSA-001954-2016;con;2036-11-09;NT LABS S.A.S.;https://www.hebevital.com.co/product/linaza-psyllium-alcachofa-noni-te-verde-semillas-de-chia-nt-labs-700-g-fibra-y-detox-natural/;tienda;"número publicado en hebevital.com.co y confirmado vigente y del mismo titular en datos abiertos INVIMA; linaza molida, variedad con té verde y psyllium"
+NLB012;FIBRA TE VERDE PSYLLIUM *700GR NT LABS;NT Labs;alimento;NSA-001954-2016;con;2036-11-09;NT LABS S.A.S.;https://www.hebevital.com.co/product/linaza-psyllium-alcachofa-noni-te-verde-semillas-de-chia-nt-labs-700-g-fibra-y-detox-natural/;tienda;"número publicado en hebevital.com.co y confirmado vigente y del mismo titular en datos abiertos INVIMA; linaza molida, variedad con té verde y psyllium"
+NLB013;FORCE FRC NT LABS X500ML;NT Labs;desconocido;;sin_verificar;;;;;
+NLB014;RED C + ZINC X400GR;NT Labs;desconocido;;sin_verificar;;;;;
+NLB015;TOROVITAE NT LABS X500ML;NT Labs;desconocido;;sin_verificar;;;;;
+NLB016;COLAGMIX BOLSA X 450GR;NT Labs;desconocido;;sin_verificar;;;;;
+NLB017;GINK NT GINGO BILOBA *500ml NT LABS;NT Labs;fitoterapeutico;PFT2021-0002746;con;;NT LABS S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20191028;invima;"registro cubre jarabe por 500 ml; el INVIMA no publica fecha de vencimiento"
+NLB018;CALCIO MAG-ZINC NT LABS X700 GR;NT Labs;desconocido;;sin_verificar;;;;;
+NLB019;VITATOR VTR X 500ML NT LABS;NT Labs;desconocido;;sin_verificar;;;;;
+NLB020;COLAGENO NT LABS X 1000ML;NT Labs;desconocido;;sin_verificar;;;;;
+NLB021;CALOS X 700GR;NT Labs;desconocido;;sin_verificar;;;;;
+NLB022;FIBRA AZUL X 400 GR;NT Labs;desconocido;;sin_verificar;;;;;
+NLB023;FIBRA CRANBERRY JAMAICA *450GR NT LABS;NT Labs;alimento;NSA-001954-2016;con;2036-11-09;NT LABS S.A.S.;https://drogueriaverdeynatural.com/tienda/cranberry-pitahaya-nt-labs/;tienda;"número publicado en drogueriaverdeynatural.com y confirmado vigente y del mismo titular en datos abiertos INVIMA; linaza molida, variedad con cranberry, pitahaya y flor de Jamaica"
+NLB024;AJO CEBOLLA NT LABS X 500ML;NT Labs;desconocido;;sin_verificar;;;;;
+NLB025;BGEL BIO GEL JRB X 300ML;NT Labs;desconocido;;sin_verificar;;;;;
+NLB026;PROXTEX TOMATE ARBOL ARNDANO JRBE * 500ML NT LABS;NT Labs;desconocido;;sin_verificar;;;;;
+NLB027;FIBRA TE MATCHA NT LABS BOLSA *450GR;NT Labs;alimento;NSA-0011031-2021;con;2031-08-27;NT LABS S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20209845;marca;registro publicado en la ficha de la tienda y cruzado con datos.gov.co (workflow 27/11)
+NLB028;FIBRA FENOGRECO BERENJENA NT LABS BOLSA *450GR;NT Labs;alimento;NSA-0011031-2021;con;2031-08-27;NT LABS S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20209845;marca;registro publicado en la ficha de la tienda y cruzado con datos.gov.co (workflow 27/11)
+NLB029;100P CLOROFILA NT LABS * 500 ML;NT Labs;desconocido;;sin_verificar;;;;;
+NLB030;FIBRA NOPAL JENGIBRE *450GR NT LABS;NT Labs;alimento;NSA-0011031-2021;con;2031-08-27;NT LABS S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20209845;marca;registro publicado en la ficha de la tienda y cruzado con datos.gov.co (workflow 27/11)
+NLB031;CALOSTREM NT LABS POLVO *700gr;NT Labs;desconocido;;sin_verificar;;;;;
+NLB032;CUTIX NT LABS POLVO *700gr;NT Labs;alimento;RSA-0031402-2024;con;2029-05-20;NT LABS S.A.S.;https://www.hebevital.com.co/product/colageno-hidrolizado-cutix-nt-labs-700g/;tienda;"número publicado en hebevital.com.co y confirmado vigente y del mismo titular en datos abiertos INVIMA; registro de alimento"
+NLB033;COLAGEN-O NT LABS POLVO *700gr;NT Labs;desconocido;;sin_verificar;;;;;
+NLB034;BIONIX LACTOBACILUS *60 NT LABS;NT Labs;desconocido;;sin_verificar;;;;;
+NLB035;OPTIUM *700gr POLVO NT LABS;NT Labs;desconocido;;sin_verificar;;;;;
+NLB036;ORIGEN *30tab NT LABS;NT Labs;desconocido;;sin_verificar;;;;;
+NLB037;BIO RESVERATROL NT LABS *500ml;NT Labs;desconocido;;sin_verificar;;;;;
+NLB038;ASHAWANDA ULTRATECK *60sof;NT Labs;desconocido;;sin_verificar;;;;;
+NLB039;NAD+RESVERATROL ULTRATECK *100sof;NT Labs;desconocido;;sin_verificar;;;;;
+NLB040;GLICINATO MAGNESIO ULTRATECK *60;NT Labs;desconocido;;sin;;;;;alerta INVIMA 4-2026 (Ultrateck)
+NLB041;BISGLICINATO MAGNESIO ULTRATECK *100sof;NT Labs;desconocido;;sin_verificar;;;;;
+NLB042;MELATONINA ULTRATECK *100sof;NT Labs;desconocido;;sin_verificar;;;;;
+NLB043;CREATECH ULTRATECK *480gr;NT Labs;desconocido;;sin_verificar;;;;;
+NLB044;ORIGEN *15tab NT LABS;NT Labs;desconocido;;sin_verificar;;;;;
+NLB045;GOMITAS CREATINA *150 unid;NT Labs;desconocido;;sin_verificar;;;;;
+NLB046;GOMITAS ASHAWANDA *90 NT LABS;NT Labs;desconocido;;sin_verificar;;;;;
+NLB047;RESVERATROL NICOTINAMIDA *90sof NT LABS;NT Labs;desconocido;;sin_verificar;;;;;
+NLB048;PSYLLIUM NT LABS FRASCO *200gr;NT Labs;desconocido;;sin_verificar;;;;;
+NLB049;CREATINA NT BLABS FRASCO *300gr;NT Labs;desconocido;;sin_verificar;;;;;
+NLB050;FIBRA TE VERDE CAJA *20sachets;NT Labs;desconocido;;sin_verificar;;;;;
+NLB052;VITAMINA E1000 *90sof NT LABS;NT Labs;desconocido;;sin_verificar;;;;;
+NLB053;BIOTINA NT LABS *90sof;NT Labs;desconocido;;sin_verificar;;;;;
+NLB054;OMEGA 3 NT LABS *90sof;NT Labs;desconocido;;sin_verificar;;;;;
+NLB055;GOMITAS ACEITE OREGANO *90 NT LABS;NT Labs;desconocido;;sin_verificar;;;;;
+NLB056;NT SURE *700gr NT LABS;NT Labs;desconocido;;sin_verificar;;;;;
+NLB057;GOMITAS MELATONINA *90 NT LABS;NT Labs;desconocido;;sin_verificar;;;;;
+NLB058;OSTEO FLEX JRBE *400ml NT LABS;NT Labs;desconocido;;sin_verificar;;;;;
+NLB059;H-GLOBINA UVA MORA ESP *500ml NT LABS;NT Labs;desconocido;;sin_verificar;;;;;
+NTF001;ALCACHOFA X100TAB Naturfar;Naturfar;fitoterapeutico;PFT2021-000275-R2;con;2031-08-18;LABORATORIOS NATURFAR S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=58888;invima;
+NTF002;ALCACHOFA BOLDO,RUIBARDO X60ML GOTAS;Naturfar;fitoterapeutico;PFT2021-00161-R2;con;2031-07-23;LABORATORIOS NATURFAR S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=58887;invima;
+NTF003;ALFALFA X 100TAB;Naturfar;desconocido;;sin_verificar;;;;;
+NTF004;BIDENS PILOSA X240ML NF;Naturfar;fitoterapeutico;PFM2017-0002578;con;2027-10-09;LABORATORIOS NATURFAR S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20119011;invima;
+NTF005;BIOTINA+ZINC X60SOF NATURFAR;Naturfar;suplemento;SD2017-0004022;sin_verificar;2027-05-04;LABORATORIOS NATURFAR S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20114546;invima;"registro vigente de «biotina + zinc + selenio» en cápsula dura (marca Biozin-C); la bodega lo lista en cápsula blanda. Confirmar con etiqueta."
+NTF006;CALENDULA X100TAB NF;Naturfar;fitoterapeutico;PFM2016-0000344-R1;con;;LABORATORIOS NATURFAR S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19955375;invima;
+NTF007;CALENDULA X60ML GOTAS NF;Naturfar;desconocido;;sin_verificar;;;;;
+NTF008;CARBON ACTIVADO X100TAB;Naturfar;medicamento;;sin_verificar;;;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=58885;invima;"único registro hallado en el INVIMA para este nombre está vencido (INVIMA M-14422, 2010-06-07, forma no publicada); confirmar con la bodega si hay uno nuevo."
+NTF009;CARBON ACTIVO X60TAB;Naturfar;medicamento;;sin_verificar;;;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=58885;invima;"único registro hallado en el INVIMA para este nombre está vencido (INVIMA M-14422, 2010-06-07, forma no publicada); confirmar con la bodega si hay uno nuevo."
+NTF010;CICALEN X240ML JRB;Naturfar;fitoterapeutico;PFT2022-0000046-R2;con;2032-11-22;LABORATORIOS NATURFAR S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19907056;invima;"registrado como Cicalen gel oral; cubre 240 ml"
+NTF011;CICALEN X360ML JRB;Naturfar;fitoterapeutico;PFT2022-0000046-R2;con;2032-11-22;LABORATORIOS NATURFAR S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19907056;invima;"registrado como Cicalen gel oral; cubre 360 ml"
+NTF012;CLORURO DE MAGENESIO X90CAP NF;Naturfar;suplemento;SD2019-0004329;con;2029-02-01;LABORATORIOS NATURFAR S.A.S.;https://drogueriaverdeynatural.com/tienda/cloruro-de-magnesio-con-colageno/;tienda;número publicado en drogueriaverdeynatural.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+NTF013;COLAGENO X60CAP NATURFAR;Naturfar;suplemento;SD2017-0004023;con;2027-05-04;LABORATORIOS NATURFAR S.A.S.;https://www.locatelcolombia.com/7705006700604-colageno-hidrolizado---vitamina-c-naturfar-x-60-capsulas/p;tienda;número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA
+NTF014;DIENTE DE LEON X100TAB NF;Naturfar;desconocido;;sin_verificar;;;;;
+NTF015;DIENTE LEON GOT X60ML NF;Naturfar;fitoterapeutico;PFM2018-0000352-R1;con;;LABORATORIOS NATURFAR S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19953460;invima;
+NTF016;JENGIBRE NATURFAR *240ml JRB;Naturfar;fitoterapeutico;PFT2023-0002933;con;2033-09-14;LABORATORIOS NATURFAR S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20260513;invima;
+NTF017;KADEIN GEL X60GR;Naturfar;desconocido;;sin_verificar;;;;;"locatelcolombia.com publica PFT2026-0000276-R2 (no existe en datos abiertos INVIMA); pedir etiqueta"
+NTF018;KADEIN X30CAP;Naturfar;desconocido;;sin_verificar;;;;;"locatelcolombia.com publica PFT2026-0000276-R2 (no existe en datos abiertos INVIMA); pedir etiqueta"
+NTF019;KADEIN X60CAP;Naturfar;desconocido;;sin_verificar;;;;;"locatelcolombia.com publica PFT2026-0000276-R2 (no existe en datos abiertos INVIMA); pedir etiqueta"
+NTF020;KADEIN X60ML GOTAS;Naturfar;fitoterapeutico;PFT2026-0000249-R2;sin_verificar;2036-07-30;LABORATORIOS NATURFAR S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19947463;invima;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: SOLUCION ORAL; cantidades: 10 15 35 70 120). Pedir foto de etiqueta. | locatelcolombia.com publica PFT2026-0000276-R2 (no existe en datos abiertos INVIMA); pedir etiqueta"
+NTF021;LAXPLUX X8TAB;Naturfar;fitoterapeutico;PFM2026-0000228-R2;con;2036-11-30;LABORATORIOS NATURFAR LIMITADA;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19941662;invima;
+NTF022;NATURFIBRA X200 GR;Naturfar;desconocido;;sin_verificar;;;;;
+NTF023;NATURFLORA X60CAP;Naturfar;suplemento;SD2019-0004404;con;2029-07-19;LABORATORIOS NATURFAR S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20139839;invima;
+NTF024;ORTIGA X100TAB Naturfar;Naturfar;fitoterapeutico;PFT2022-000185-R2;con;2032-06-17;LABORATORIOS NATURFAR LIMITADA;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=1983266;invima;
+NTF025;PASIFLORA X35ML GOTAS NF;Naturfar;fitoterapeutico;PFM2016-0000407-R1;con;;LABORATORIOS NATURFAR S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19953459;invima;
+NTF026;PASIFLORA X60ML GOTAS NF;Naturfar;fitoterapeutico;PFM2016-0000407-R1;con;;LABORATORIOS NATURFAR S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19953459;invima;
+NTF027;PIELCALEN CREMA X 180GR;Naturfar;fitoterapeutico;PFM2018-0000569-R1;con;;LABORATORIOS NATURFAR LTDA;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19972568;invima;
+NTF028;POMADA CALENDULA NATURFAR *10gr;Naturfar;desconocido;;sin_verificar;;;;;
+NTF029;POMADA CALENDULA NATURFAR *25gr;Naturfar;desconocido;;sin_verificar;;;;;
+NTF030;POMADA CALENDULA NATURFAR *50gr;Naturfar;desconocido;;sin_verificar;;;;;
+NTF031;SAGRAX X100TAB;Naturfar;fitoterapeutico;PFM2016-0000319-R1;sin_verificar;;LABORATORIOS NATURFAR S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19956313;invima;"registro vigente de Sagrax en cápsula; la bodega lo lista en tableta x100. Confirmar con etiqueta."
+NTF032;VALEPASS FORTE X60ML GOTAS;Naturfar;desconocido;;sin_verificar;;;;;
+NTF033;VALEPASS X35ML GOTAS;Naturfar;fitoterapeutico;PFT2023-0000182-R2;con;2033-11-28;LABORATORIOS NATURFAR S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19938273;invima;
+NTF034;VALEPASS X60ML GOTAS;Naturfar;fitoterapeutico;PFT2023-0000182-R2;con;2033-11-28;LABORATORIOS NATURFAR S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19938273;invima;
+NTF035;VALESAN X60ML GOTAS NF;Naturfar;fitoterapeutico;;sin_verificar;;;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19950272;invima;"el INVIMA publica el registro de Valesan (PFT2026-0000310-R2) como vencido y sin fecha aunque el número es una renovación de 2026; verificar con la bodega."
+NTF036;VIRA VIRA X60ML GOTAS NF;Naturfar;desconocido;;sin_verificar;;;;;
+NTF037;ZEROTOX JRB X 120ML;Naturfar;fitoterapeutico;PFM2022-0001933-R1;con;2032-12-02;LABORATORIOS NATURFAR S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20045271;invima;
+NTF038;PROPOLEO + MIEL NFAR X 240ML;Naturfar;desconocido;;sin_verificar;;;;;
+NTF039;KADEIN GEL X120GR;Naturfar;desconocido;;sin_verificar;;;;;"locatelcolombia.com publica PFT2026-0000276-R2 (no existe en datos abiertos INVIMA); pedir etiqueta"
+MRL001;AGNUS GOTAS X30 ML;Mineralin;medicamento;MH2009-0001268;sin;2019-08-14;LABORATORIOS MINERALIN S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20006472;invima;registro vencido en el INVIMA desde 2019-08-14
+MRL002;APITOXINA GOTAS X30ML;Mineralin;desconocido;;sin_verificar;;;;;
+MRL003;ARNICA GOTAS X30 ML;Mineralin;desconocido;;sin_verificar;;;;;
+MRL004;BELLADONA GOTAS X30 ML;Mineralin;desconocido;;sin_verificar;;;;;
+MRL005;SILIMARINA CARDUS MARIANO GOTAS X30 ML;Mineralin;desconocido;;sin_verificar;;;;;
+MRL006;CARTILAGO 3D X60 CAP MNR;Mineralin;desconocido;;sin_verificar;;;;;
+MRL007;CARTILAGO POLVO X130 GR MNR;Mineralin;desconocido;;sin_verificar;;;;;
+MRL008;CITRATO MAGNESIO MINERALIM X90 CAP;Mineralin;desconocido;;sin_verificar;;;;;"locatelcolombia.com publica SD2015-0003478 (no existe en datos abiertos INVIMA); pedir etiqueta"
+MRL009;CURCUMA X120 GR;Mineralin;alimento;NSA-005172-2018;con;2028-07-24;LABORATORIOS MINERALIN S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20147443;invima;presentación no publicada en el dato abierto
+MRL010;CURCUMA X60GR;Mineralin;alimento;NSA-005172-2018;con;2028-07-24;LABORATORIOS MINERALIN S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20147443;invima;presentación no publicada en el dato abierto
+MRL011;DROSERA GOTAS X30 ML;Mineralin;desconocido;;sin_verificar;;;;;
+MRL012;ECHINACEA MINERALIM GOTAS X30 ML;Mineralin;desconocido;;sin_verificar;;;;;
+MRL013;ECHINACEA POLVO X130 GR;Mineralin;desconocido;;sin_verificar;;;;;
+MRL014;HAMAMELIS GOTAS X30 ML;Mineralin;medicamento;MHS2009-0001279;sin;2019-08-25;LABORATORIOS MINERALIN S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20008852;invima;registro vencido en el INVIMA desde 2019-08-25
+MRL015;HI GOT X30ML;Mineralin;desconocido;;sin_verificar;;;;;
+MRL016;LYCOPODIUM GOTAS *30ml MINERALIM;Mineralin;desconocido;;sin_verificar;;;;;
+MRL017;LITIO GOTAS X30 ML;Mineralin;desconocido;;sin_verificar;;;;;
+MRL018;NUEVE GEMAS X30ML;Mineralin;desconocido;;sin_verificar;;;;;
+MRL019;NUX VOMICA MRL GOTAS X30 ML;Mineralin;medicamento;MHS2009-0001305;sin;2019-09-18;JAIME ALBERTO ESCOBAR URREA PROPIETARIO DEL ESTABLECIMIENTO DE COMERCIO DENOMINADO LABORATORIOS MINERALIN;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20009008;invima;registro vencido en el INVIMA desde 2019-09-18
+MRL020;SALES SHULER POLVO X130 GR;Mineralin;desconocido;;sin_verificar;;;;;
+MRL021;SALES SHULER X60 CAP;Mineralin;desconocido;;sin_verificar;;;;;
+MRL022;SALISBURIA GINGO BILOBA X30 ML GOTAS;Mineralin;desconocido;;sin_verificar;;;;;
+MRL023;SILIMARINA X100 CAP;Mineralin;desconocido;;sin_verificar;;;;;
+MRL024;TABACUM GOTAS X30 ML;Mineralin;desconocido;;sin_verificar;;;;;
+MRL025;TE VERDE CANELA JENJIBRE BOLSA MINERALIM *300gr;Mineralin;alimento;NSA-0018140-2024;con;2034-09-25;LABORATORIOS MINERALIN S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20290859;marca;registro publicado en la ficha de la tienda y cruzado con datos.gov.co (workflow 27/11)
+MRL026;TE VERDE LIMON BOLSA MINERALIM *300gr;Mineralin;alimento;NSA-002647-2017;con;2027-04-27;LABORATORIOS MINERALIN S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20123938;invima;presentación no publicada en el dato abierto
+MRL027;MELATONINA GOT X30ML;Mineralin;desconocido;;sin_verificar;;;;;
+MRL028;F G MRL X30ML;Mineralin;desconocido;;sin_verificar;;;;;
+MRL029;APIUM GOTAS MRL X30 ML;Mineralin;desconocido;;sin_verificar;;;;;
+MRL030;SAW PALMETO 3D X100 CAP MRL;Mineralin;desconocido;;sin_verificar;;;;;
+MRL031;CASTAÑO DE INDIAS 3D MINR X100CAP;Mineralin;desconocido;;sin_verificar;;;;;
+MRL032;FUCUS GOTAS X30 ML;Mineralin;desconocido;;sin_verificar;;;;;
+MRL033;VITAMIN D3 X60 CAP MINRL;Mineralin;desconocido;;sin_verificar;;;;;
+MRL034;EQUISETUM GOTAS X30ML MRL;Mineralin;desconocido;;sin_verificar;;;;;
+MRL035;ANSIEDAD MINRALIM GOTAS X30ML;Mineralin;desconocido;;sin_verificar;;;;;
+MRL036;RESCATE MINERALIM GOT X30ML;Mineralin;desconocido;;sin_verificar;;;;;
+MRL037;ADICCIONES MINERALIN GOTAS X30ML;Mineralin;desconocido;;sin_verificar;;;;;
+MRL038;ACTEA GOTAS X30ML;Mineralin;desconocido;;sin_verificar;;;;;
+MRL039;SAUCO MINER GOTAS X30ML;Mineralin;desconocido;;sin_verificar;;;;;
+MRL040;TE RORO;Mineralin;desconocido;;sin_verificar;;;;;
+MRL041;SUEÑO X60CAP MINERAL;Mineralin;desconocido;;sin_verificar;;;;;
+MRL042;ANSIEDAD X60CAP MINERAL;Mineralin;desconocido;;sin_verificar;;;;;
+MRL043;SULPHUR GOTAS X30ML MRL;Mineralin;desconocido;;sin_verificar;;;;;
+MRL044;ESPINO ALBAR GOTAS X30 ML;Mineralin;desconocido;;sin_verificar;;;;;
+MRL045;FIBRAMIN X200GR MINERL;Mineralin;alimento;NSA-003673-2017;con;2027-12-20;LABORATORIOS MINERALIN S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20133732;marca;registro publicado en la ficha de la tienda y cruzado con datos.gov.co (workflow 27/11)
+MRL046;HEPAR SUIS X130 GR;Mineralin;desconocido;;sin_verificar;;;;;
+MRL047;ECHINACEA CAP MINERALIM X100;Mineralin;desconocido;;sin_verificar;;;;;
+MRL048;ALCACHOFA CAP MINERALIM X100;Mineralin;desconocido;;sin_verificar;;;;;
+MRL049;TE MATCHA MINERALIN X300GR;Mineralin;alimento;NSA-0018140-2024;con;2034-09-25;LABORATORIOS MINERALIN S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20290859;marca;registro publicado en la ficha de la tienda y cruzado con datos.gov.co (workflow 27/11)
+MRL050;HYPERICUM GOTAS X30ML MRL;Mineralin;desconocido;;sin_verificar;;;;;
+MRL051;SELLO DORADO GOTAS X30ML MRL;Mineralin;desconocido;;sin_verificar;;;;;
+MRL052;GEL ARNICA APITOXINA *60GR;Mineralin;cosmetico;NSOC40268-25CO;con;2032-05-26;LABORATORIOS MINERALIN S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20307937;invima;presentación no publicada en el dato abierto
+MRL053;GEL ARNICA APITOXINA *120GR;Mineralin;cosmetico;NSOC40268-25CO;con;2032-05-26;LABORATORIOS MINERALIN S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20307937;invima;presentación no publicada en el dato abierto
+MRL054;GEL ALOE VERA *120GR;Mineralin;cosmetico;NSOC39772-25CO;con;2032-05-14;LABORATORIOS MINERALIN S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20306822;invima;presentación no publicada en el dato abierto
+MRL055;CITRATO POTASIO MINERALIN *60 CAP;Mineralin;desconocido;;sin_verificar;;;;;
+MRL056;PULSATILLA GOTAS *30 ML MINERALIM;Mineralin;desconocido;;sin_verificar;;;;;
+MRL057;HIERBA SAN JUAN GOTAS *30 ML MINERALIM;Mineralin;desconocido;;sin_verificar;;;;;
+MRL058;TILO EUROPEA *30ML GOTAS MINERALIM;Mineralin;desconocido;;sin_verificar;;;;;
+MRL059;MAGNESIO GOTAS MINERALIN *30ML;Mineralin;desconocido;;sin_verificar;;;;;"locatelcolombia.com publica SD2015-0003478 (no existe en datos abiertos INVIMA); pedir etiqueta"
+MRL060;ORCUPLAMIN GOTAS *30 ML;Mineralin;medicamento;MH2009-0001374;sin;2019-12-18;LABORATORIOS MINERALIN S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20003796;invima;registro vencido en el INVIMA desde 2019-12-18
+MRL061;SIZIGIUM GOTAS *30ML MIRERALIM;Mineralin;desconocido;;sin_verificar;;;;;
+MRL062;RESCATE MINERALIM *60cap;Mineralin;desconocido;;sin_verificar;;;;;
+MRL063;SAW PALMETO GOTAS MINERALIM *30ml;Mineralin;medicamento;MHS2010-0001472;sin;2021-10-01;JAIME ALBERTO ESCOBAR URREA PROPIETARIO DEL ESTABLECIMIENTO DE COMERCIO DENOMINADO LABORATORIOS MINERALIN;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20001387;invima;registro vencido en el INVIMA desde 2021-10-01
+MRL064;COLAGENO MARINO BOLSA ROMI *500gr mineralim;Mineralin;desconocido;;sin_verificar;;;;;
+MRL065;COLAGENO MARINI BOLSA ROMI *250gr mineralim;Mineralin;desconocido;;sin_verificar;;;;;
+MRL066;MACA ROJA NEGRA *500gr MINERALIM;Mineralin;desconocido;;sin_verificar;;;;;
+MRL067;COLAGENO MARINO ROMI *1000gr;Mineralin;desconocido;;sin_verificar;;;;;
+MRL068;SILIMARINA BLISTER *30cap;Mineralin;desconocido;;sin_verificar;;;;;
+BIO001;BINERGY BIOPRONAT X700GR;Biopronat;alimento;RSA-0032379-2024;con;2029-07-10;LABORATORIOS BIOPRONAT S.A.S.;https://jardinencantadopasto.com/producto/binergy-x-700gr-biopronat/;tienda;"número publicado en jardinencantadopasto.com y confirmado vigente y del mismo titular en datos abiertos INVIMA; registro de alimento"
+BIO002;BIOPROSURE ADU BIOPRONAT X700GR;Biopronat;desconocido;;sin_verificar;;;;;
+BIO003;BIOPROSURE NIÑOS BIOPRONAT X700GR;Biopronat;desconocido;;sin_verificar;;;;;
+BIO004;BIOPROVIT BIOPRONAT X500ML;Biopronat;alimento;RSA-003386-2017;con;2027-05-06;LABORATORIOS BIOPRONAT S.A.S.;https://jardinencantadopasto.com/producto/bioprovit-500ml-biopronat/;tienda;"número publicado en jardinencantadopasto.com y confirmado vigente y del mismo titular en datos abiertos INVIMA; registro de alimento (bebidas, varias variedades)"
+BIO005;CLOROFILA BIOPRONAT X500ML;Biopronat;alimento;RSA-003386-2017;con;2027-05-06;LABORATORIOS BIOPRONAT S.A.S.;https://www.hebevital.com.co/product/clorofila-liquida-biopronat-500ml/;tienda;"número publicado en hebevital.com.co y confirmado vigente y del mismo titular en datos abiertos INVIMA; registro de alimento (bebidas, varias variedades)"
+BIO006;COLAGENO BIOPRONAT X700GR;Biopronat;desconocido;;sin_verificar;;;;;
+BIO007;COLAGENO BIOPRONAT X500ML;Biopronat;desconocido;;sin_verificar;;;;;
+BIO008;COLAGENO PEPTIDOS BIOPRONAT X700GR;Biopronat;desconocido;;sin_verificar;;;;;
+BIO009;CRANBERRY BIOPRONAT X500ML;Biopronat;alimento;RSA-003386-2017;con;2027-05-06;LABORATORIOS BIOPRONAT S.A.S.;https://jardinencantadopasto.com/producto/cranberry-500-ml-biopronat/;tienda;"número publicado en jardinencantadopasto.com y confirmado vigente y del mismo titular en datos abiertos INVIMA; registro de alimento (bebidas, varias variedades)"
+BIO010;FACTORVIT BIOPRONAT X700GR;Biopronat;alimento;RSA-0032379-2024;con;2029-07-10;LABORATORIOS BIOPRONAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20283820;marca;registro publicado en la ficha de la tienda y cruzado con datos.gov.co (workflow 27/11)
+BIO011;FINICOL BIOPRONAT X500ML;Biopronat;alimento;RSA-003386-2017;con;2027-05-06;LABORATORIOS BIOPRONAT S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20126812;marca;registro publicado en la ficha de la tienda y cruzado con datos.gov.co (workflow 27/11)
+BIO012;JAMAICA BIOPRONAT X500ML;Biopronat;alimento;RSA-003386-2017;con;2027-05-06;LABORATORIOS BIOPRONAT S.A.S.;https://jardinencantadopasto.com/producto/flor-de-jamaica-500-ml-%f0%9f%8c%ba-biopronat/;tienda;"número publicado en jardinencantadopasto.com y confirmado vigente y del mismo titular en datos abiertos INVIMA; registro de alimento; variedad flor de Jamaica"
+BIO013;MORINGA BIORONAT X500ML;Biopronat;desconocido;;sin_verificar;;;;;
+BIO014;MORINGA BIORONAT X700GR;Biopronat;desconocido;;sin_verificar;;;;;
+BIO015;PROSLAN BIOPRONAT X500ML;Biopronat;desconocido;;sin_verificar;;;;;
+BIO016;ALOEFIT X500ML BIOPRONAT;Biopronat;desconocido;;sin_verificar;;;;;
+BIO017;COLAGENO MARINO X800GR BIOPRONAT;Biopronat;desconocido;;sin_verificar;;;;;
+BIO018;COLAGENO MARINO BOLSA*450gr BIOPRON;Biopronat;desconocido;;sin_verificar;;;;;
+BIO019;FIMICOL FIBRA X450G;Biopronat;desconocido;;sin_verificar;;;;;
+BIO020;MAXTOR X600GR;Biopronat;alimento;RSA-0013064-2021;con;2031-04-24;LABORATORIOS BIOPRONAT S.A.S.;https://jardinencantadopasto.com/producto/max-tor-vitaminas/;tienda;"número publicado en jardinencantadopasto.com y confirmado vigente y del mismo titular en datos abiertos INVIMA; registro de alimento"
+BIO021;NATRUNMAX x700 GR;Biopronat;desconocido;;sin_verificar;;;;;
+BIO022;COLASTIV COLAGENO X800GR BIOPRO;Biopronat;desconocido;;sin_verificar;;;;;
+BIO023;GELICOL COLAGENO X1000GR BIOPRONAT;Biopronat;desconocido;;sin_verificar;;;;;
+BIO024;BIO XL-S X700GR BIOPRONAT;Biopronat;desconocido;;sin_verificar;;;;;
+BIO025;COLASTIV COLAGENO BOLSA X450GR BIOPRO;Biopronat;desconocido;;sin_verificar;;;;;
+BIO026;HIGZAR BIOPRONAT X500ML;Biopronat;desconocido;;sin_verificar;;;;;
+BIO027;COLAGENO MARINO X500ML BIOPRONAT;Biopronat;desconocido;;sin_verificar;;;;;
+BIO028;FACTORVIT ADVANCE X1000G BIOPRONAT;Biopronat;desconocido;;sin_verificar;;;;;
+BIO029;MAKAPLUS X700GR BIOPRONAT;Biopronat;desconocido;;sin_verificar;;;;;
+BIO030;BIOMAK BIOPRONAT X500ML;Biopronat;desconocido;;sin_verificar;;;;;
+BIO031;BIOPROMIEL X250ML BIOPRONAT;Biopronat;desconocido;;sin_verificar;;;;;
+BIO032;BIOMAK X700GR BIOPRONAT;Biopronat;desconocido;;sin_verificar;;;;;
+BIO033;ILTRAFORCE VITAMIN C *500gr BIOPRONAT;Biopronat;desconocido;;sin_verificar;;;;;
+BIO034;BIOPROSUR +50 BIOPRONAT *1000gr;Biopronat;desconocido;;sin_verificar;;;;;
+BIO035;COMPLEJO B BIOPRONAT *60sof;Biopronat;desconocido;;sin_verificar;;;;;
+BIO036;OMEGA 3 BIOPRONAT *60sof;Biopronat;desconocido;;sin_verificar;;;;;
+BIO037;COLAGENO BIOPRONAT *60sof;Biopronat;desconocido;;sin_verificar;;;;;
+BIO038;BIOTINA BIOPRONAT *60sof;Biopronat;desconocido;;sin_verificar;;;;;
+BIO039;VITAMINA E1000 *60sof BIOPRONAT;Biopronat;desconocido;;sin_verificar;;;;;
+BIO040;BIOPROFIT WHEY ISOLATE 2 LB;Biopronat;desconocido;;sin_verificar;;;;;
+3QS001;ALMEND VID 3Q X900 GR;3Q;desconocido;;sin_verificar;;;;;
+3QS002;CALOSTRUM 3Q PLASTICO *1000 GR;3Q;desconocido;;sin_verificar;;;;;
+3QS003;COLAGENO 3Q PLASTICO *1000 GR;3Q;desconocido;;sin_verificar;;;;;
+3QS004;AMP COLG X10 3Q;3Q;desconocido;;sin_verificar;;;;;
+3QS005;COLG SOBRES X30 3Q;3Q;desconocido;;sin_verificar;;;;;
+3QS006;COLAGENO 3Q HOJALATA *1000 GR;3Q;desconocido;;sin_verificar;;;;;
+3QS007;EGOCAL 3Q X900 GR;3Q;desconocido;;sin_verificar;;;;;
+3QS008;GINK 3Q PLASTICO *1000 GR;3Q;desconocido;;sin_verificar;;;;;
+3QS009;FOC3 3Q *1000 GR;3Q;desconocido;;sin_verificar;;;;;
+3QS010;NUTRIX JR 3Q PLASTICO *1000gr;3Q;desconocido;;sin_verificar;;;;;
+3QS011;OK SURE X1000 GR VAINILLA HOJALATA;3Q;desconocido;;sin_verificar;;;;;
+3QS012;OK SURE X1000 GR FRESA HOJALATA;3Q;desconocido;;sin_verificar;;;;;
+3QS013;SURE MAX 3Q X900 GR;3Q;desconocido;;sin_verificar;;;;;
+3QS014;VIPROCAL 3Q X900 GR;3Q;desconocido;;sin_verificar;;;;;
+3QS015;VITA C MAXX X600 GR;3Q;desconocido;;sin_verificar;;;;;
+3QS016;REGUF X360ML 3Q;3Q;desconocido;;sin_verificar;;;;;
+3QS017;COLAGENO MARINO 3Q HOJALATA *1000G;3Q;desconocido;;sin_verificar;;;;;
+3QS018;FOS 3Q;3Q;desconocido;;sin_verificar;;;;;
+3QS019;COL m;3Q;desconocido;;sin_verificar;;;;;
+3QS020;COL *500ML;3Q;desconocido;;sin_verificar;;;;;
+3QS021;JAR X 500 ML;3Q;desconocido;;sin_verificar;;;;;
+3QS022;FACTOR JR 3Q HOJALATA *1000gr;3Q;desconocido;;sin_verificar;;;;;
+3QS023;PSY 500ML;3Q;desconocido;;sin_verificar;;;;;
+3QS024;SPIR X 500ML;3Q;desconocido;;sin_verificar;;;;;
+3QS025;COLAGENO MARINO BOLSA *500gr 3Q;3Q;desconocido;;sin_verificar;;;;;
+3QS026;CO ORGAN X 900GR 3Q;3Q;desconocido;;sin_verificar;;;;;
+3QS027;CAL ORGAN X 900GR 3Q;3Q;desconocido;;sin_verificar;;;;;
+3QS028;OK SURE BOLSA 3Q *500gr;3Q;desconocido;;sin_verificar;;;;;
+3QS029;COLAGENO BOLSA 500gr 3Q;3Q;desconocido;;sin_verificar;;;;;
+3QS030;OK X400 GR VAL;3Q;desconocido;;sin_verificar;;;;;
+3QS031;OK S400 GR FRE;3Q;desconocido;;sin_verificar;;;;;
+3QS032;COLAGENO MARINO 3Q PLASTICO *1000gr;3Q;desconocido;;sin_verificar;;;;;
+3QS033;PROSURE 3Q PLASTICO *1000gr;3Q;desconocido;;sin_verificar;;;;;
+3QS034;FOSFORO JRB *1000ml 3Q;3Q;desconocido;;sin_verificar;;;;;
+3QS035;COLAGENO MARINO JRB *1000ml 3Q;3Q;desconocido;;sin_verificar;;;;;
+3QS036;CITRATO POTASIO JRB *1000ml 3Q;3Q;desconocido;;sin_verificar;;;;;
+3QS037;CITRATO MAGNESIO JRB *1000ml 3Q;3Q;desconocido;;sin_verificar;;;;;
+3QS038;GRIP JENGIBRE MARAÑON JRB *240ml 3Q;3Q;desconocido;;sin_verificar;;;;;
+3QS039;RESVERATROL JRB *1000ml 3Q;3Q;desconocido;;sin_verificar;;;;;
+3QS040;COLAGENO LIQUIDO JRBE *1000ml 3Q;3Q;desconocido;;sin_verificar;;;;;
+3QS041;PSYLLIUM JRB *1000ml 3Q;3Q;desconocido;;sin_verificar;;;;;
+3QS042;SPIRULINA JRB *1000ml 3Q;3Q;desconocido;;sin_verificar;;;;;
+3QS043;GOMITAS RESVERATROL 3Q *;3Q;desconocido;;sin_verificar;;;;;
+3QS044;C BRIDEL 3Q HOJALATA *1000gr;3Q;desconocido;;sin_verificar;;;;;
+3QS045;CLO3Q JRB *1000m;3Q;desconocido;;sin_verificar;;;;;
+3QS046;GOMITAS VINAGRE 3Q *60;3Q;desconocido;;sin_verificar;;;;;
+3QS047;GOMITAS COLAGENO 3Q *60;3Q;alimento;RSA-0032583-2024;sin_verificar;2029-07-18;3Q S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20284933;invima;"gomas de gelatina con colágeno hidrolizado: coincide con una variedad de un registro vigente del laboratorio, pero el registro no nombra la marca ni la presentación; confirmar el número en la etiqueta."
+3QS048;GOMITAS TORONJIL CIDRON 3Q *60;3Q;desconocido;;sin_verificar;;;;;
+3QS049;ALOE VERA + CLOROFILA JRBE *1000ml 3Q;3Q;desconocido;;sin_verificar;;;;;
+FRE001;ACEITE BIOPRONNABIS Y ARNICA 240ml;Natural Freshly;cosmetico;NSOC76055-16CO;con;2030-11-21;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20120423;invima;presentación no publicada en el dato abierto
+FRE002;ACEITE ALMENDRAS Fco x 240ml;Natural Freshly;cosmetico;NSOC34529-24CO;con;2031-10-07;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20291806;invima;presentación no publicada en el dato abierto
+FRE003;ACEITE BIOPRONNABIS CORP Fcox240ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE004;ACEITE COCO CORPORAL FCO X 240 ML;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE005;ACEITE COCO VIRGEN FRESLY *180gr;Natural Freshly;alimento;PSA-000671-2016;sin_verificar;2030-10-24;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20118586;invima;"permiso sanitario vigente de «aceite de coco» (alimento) de Natural Freshly; falta confirmar que cubre el aceite virgen de esta presentación."
+FRE006;ACEITE COCO VIRGEN FRRESLY *300gr;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE007;ACEITE GERMEN DE TRIGO Fco x 240ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE008;ACEITE HIGADO BACALAO X60SOF;Natural Freshly;suplemento;SD2026-0002205-R1;con;2036-04-13;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20040994;invima;
+FRE009;ACEITE LAVANDA FCO x 240 ML;Natural Freshly;cosmetico;NSOC40093-25CO;con;2032-05-21;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20307486;invima;presentación no publicada en el dato abierto
+FRE010;ACEITE LINAZA FCO x 240 ML;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE011;ACEITE MANO DE RES Fco x 240ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE012;ACEITE NARANJA Y CALENDULA Fco x 240ml;Natural Freshly;cosmetico;NSOC35174-24CO;con;2031-11-05;LABORATORIOS NATURAL FRESHLY INFABO S.A.S. INSTITUTO FARMACOLOGICO BOTANICO S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20293916;invima;presentación no publicada en el dato abierto
+FRE013;ACTIVOX JENGIBRE-DURAZNO x 6 SOB;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE014;ACTIVOX JENGIBRE-LIMON x 6 SOB;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE015;ACTIVOX JENGIBRE-UVA-MORA x 6 SOB;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE016;ACTIVOX MASTIC CAJA X 12 SOB;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE017;ANTIHEMORROIDA FCO X 50 CAPS;Natural Freshly;fitoterapeutico;PFT2024-0002293-R1;con;2034-10-22;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20068711;invima;
+FRE018;APETIFORT BLISTER X 30 CAPS;Natural Freshly;fitoterapeutico;PFM2016-0002542;con;2026-12-21;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.drogueriasanjorge.com/tienda/naturales/digestivos/apetifort-30-capsulas-freslhy/;tienda;"número publicado en drogueriasanjorge.com y confirmado vigente y del mismo titular en datos abiertos INVIMA; vence 2026-12: revisar renovación"
+FRE019;APETIFORT JALEA X 300 gr;Natural Freshly;alimento;NSA-000527-2016;con;2036-03-22;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.locatelcolombia.com/7707232094038-apetifort-jalea-frasco-x-300-grm/p;tienda;"número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA; notificación de alimento"
+FRE020;APETIFORT JARABE FCO x 240ml;Natural Freshly;alimento;NSA-000527-2016;con;2036-03-22;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.larebajavirtual.com/apetifort-jarabe-51102/p;tienda;"número publicado en larebajavirtual.com y confirmado vigente en datos abiertos INVIMA; notificación de alimento"
+FRE021;ARTRISAN ANTIARTRITICO-BLIST X20;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE022;ARTRISAN PLUS BLISTER x 20 CAPSULAS;Natural Freshly;fitoterapeutico;PFM2026-0001900-R1;con;2036-10-21;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.drogueriasanjorge.com/tienda/naturales/control-articular/artrisan-plus-20-capsulas-freslhy/;tienda;número publicado en drogueriasanjorge.com (tienda: PFM2012-0001900, renovado) y confirmado vigente y del mismo titular en datos abiertos INVIMA
+FRE023;B H S N BIOTINA COMPLEX X50SOF USA;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE024;BHSN CREMA 100g;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE025;BON SLEEP TISANAS X20;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE026;BUCOCARE CAL-ECH-SALV-MENT 250ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE027;BUCOCARE MENTHOLYPTUS X 250 ML;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE028;CALCI SOYA LIGHT 400 GR;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE029;CICATRIFORT CREMA X 80 gr;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE030;CICATRIFORT SOLUCION TOPICO X80GR;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE031;CIRUELFORT JALEA X 180GR;Natural Freshly;desconocido;;sin_verificar;;;;;"larebajavirtual.com publica PFM2023-0002206-R1 (no existe en datos abiertos INVIMA); pedir etiqueta"
+FRE032;CLORURO DE MAGNESIO *50 CAP FRESLY;Natural Freshly;suplemento;SD2024-0002001-R1;con;2034-03-15;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20032003;invima;presentación no publicada en el dato abierto
+FRE033;COLAGENO CAJA X 12 Sobres;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE034;COLAGENO FRESLY X 60 CAP;Natural Freshly;suplemento;SD2023-0001840-R1;con;2033-09-08;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.farmatodo.com.co/producto/1039835-colageno-complex-natural-freshly-frasco-x-60-capsulas;tienda;"número publicado en farmatodo y confirmado vigente en datos abiertos INVIMA; corrige el registro anterior (era de la marca Natural Medicine)"
+FRE035;COLAGENO FRESLY POLVO X500 GR;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE036;COLAGENO+BIOT+ZINC FRES LIQ X500ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE037;COLICORT blister x12Cap 500mg;Natural Freshly;fitoterapeutico;PFT2026-0002306-R1;con;2036-05-28;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.locatelcolombia.com/7707232091860-colicort-max-forte-500mg-x-12-capsulas/p;tienda;número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA
+FRE038;CONTORNO OJOS DIA x30 g;Natural Freshly;cosmetico;NSOC82713-17CO;con;2031-11-08;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.locatelcolombia.com/7707232090764-crema-facial-natural-freshly-contorno-ojos-dia-x-30g/p;tienda;número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA
+FRE039;CONTORNO OJOS NOCHE x30g;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE040;CORTILIP BLISTER X60SOF;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE041;CRE-C Gomitas x 60;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE042;CRE-C COLITA X60GR;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE043;CRE-C GOMAS CAJA x 12 SOBRES;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE044;CRE-C GOMAS X 25 SOBRES + BOMB;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE045;CRE-C POLVO x 400 GR;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE046;CRE-C JALEA x 300 G;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE047;CRE-C JARABE x 240 ML;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE048;CREMA ANTIHEMORROIDAL x 80g;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE049;CREMA ARNICA X 60g FRES;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE050;CREMA AZUCENA x 60g FRES;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE051;CREMA CALENDULA X 60g FRES;Natural Freshly;fitoterapeutico;PFT2023-0002211-R1;con;2033-12-05;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.farmatodo.com.co/producto/1037918-crema-calendula-natural-freshly-frasco-x-60-gr;tienda;"número publicado en farmatodo y confirmado vigente en datos abiertos INVIMA; la tienda publica PFM2013-0002211; renovado como PFT2023-0002211-R1"
+FRE052;CREMA CASTANO INDIAS x60g FRES;Natural Freshly;cosmetico;NSOC62782-14CO;con;2028-11-10;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20085891;invima;presentación no publicada en el dato abierto
+FRE053;CREMA COLAGENO ELASTINA x60g FRES;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE054;CREMA CONCHA NACAR x60g FRES;Natural Freshly;cosmetico;NSOC51172-12CO;con;2029-09-26;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20056155;invima;presentación no publicada en el dato abierto
+FRE055;CREMA ORTIGA X60g FRES;Natural Freshly;cosmetico;NSOC37990-10CO;con;2027-08-10;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20021958;invima;presentación no publicada en el dato abierto
+FRE056;CREMA SANGRE DRAGO X60g FRES;Natural Freshly;cosmetico;NSOC59966-14CO;con;2028-06-04;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20078265;invima;presentación no publicada en el dato abierto
+FRE057;DIGESTAR CAJA x 12 SOBRES;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE058;DIGESTAR JALEA Fco x 190g;Natural Freshly;desconocido;;sin_verificar;;;;;"locatelcolombia.com publica N2005-0000372 (vencido en datos abiertos INVIMA); pedir etiqueta"
+FRE059;DIGESTAR JALEA Fco X 300gr.;Natural Freshly;desconocido;;sin_verificar;;;;;"locatelcolombia.com publica N2005-0000372 (vencido en datos abiertos INVIMA); pedir etiqueta"
+FRE060;DIGESTAR MAX FORTE BLISTER *20CAP;Natural Freshly;fitoterapeutico;PFT2020-0002695;sin_verificar;2030-02-03;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20174413;invima;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: CAPSULA DURA; cantidades: 30 50 60 70 75 80 90 100 120 240). Pedir foto de etiqueta."
+FRE061;DIGESTAR MAX FORTE Fco x 50 Caps.;Natural Freshly;fitoterapeutico;PFT2020-0002695;con;2030-02-03;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20174413;invima;
+FRE062;DIGESTAR MAX FORTE JRB X 240ML;Natural Freshly;fitoterapeutico;PFM2011-0001850;con;2036-06-25;LABORATORIOS NATURAL FRESHLY INFABO S.A.S. INSTITUTO FARMACOLOGICO BOTANICO S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20029132;invima;
+FRE063;DIGESTAR FIBRA TARRO X 300 GR;Natural Freshly;fitoterapeutico;PFM2024-0001449-R1;con;2034-02-15;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20013885;invima;presentación no publicada en el dato abierto
+FRE064;DIUREMAX DIURETICO X30 CAP;Natural Freshly;fitoterapeutico;PFM2012-0001913;con;2036-05-20;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.olimpica.com/diuremax-500-mg-caja-x-30-cap-7707232096940-985798/p;tienda;número publicado en olimpica.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+FRE065;DIUREMAX DIURETICO FCO X 50 CAP;Natural Freshly;fitoterapeutico;PFM2012-0001913;con;2036-05-20;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.olimpica.com/diuremax-500-mg-caja-x-30-cap-7707232096940-985798/p;tienda;número publicado en olimpica.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+FRE066;DIUREMAX FCO X50CAP;Natural Freshly;fitoterapeutico;PFM2012-0001913;con;2036-05-20;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://drogueriaverdeynatural.com/tienda/diuremax-capsula-natural-freshly/;tienda;número publicado en drogueriaverdeynatural.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+FRE067;ESENCIA FLORAL ADICCIONES FCOX25 ML;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE068;ESENCIA FLORAL ANSIEPAZ Fco x 25ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE069;ESENCIA FLORAL APETIT CONTROL Fcox25ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE070;ESENCIA FLORAL BON FELIZ Fco x 25ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE071;ESENCIA FLORAL BON MEMORIX Fco x 25 ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE072;ESENCIA FLORAL BON NERVIN Fco x 25ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE073;ESENCIA FLORAL BON RELAX Fco x 25ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE074;ESENCIA FLORAL BON RESCATE Fco x 25ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE075;ESENCIA FLORAL BON SLEEP Fco x 25ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE076;ESENCIA FLORAL BON SLEEP RELAX x 25 ML;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE077;ESENCIA FLORAL BUEN GENIO Fco x 25ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE078;ESENCIA FLORAL ECHINACEA Fco x 25ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE079;ESENCIA FLORAL ESTRELLA DE BELEN fco 25ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE080;ESENCIA FLORAL ESTRESS OUT Fco x 25ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE081;ESENCIA FLORAL EXAMEN ESTUDIANTE Fco25ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE082;ESENCIA FLORAL FRESLYPAUSIA Fco x 25ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE083;ESENCIA FLORAL GRIP OUT Fco 25ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE084;FINACID REFLUJ X180 ML;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE085;FINACID REFLUJ X360 ML;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE086;FINACID x 180 ml;Natural Freshly;fitoterapeutico;PFM2020-0000968-R1;con;;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19996221;invima;presentación no publicada en el dato abierto
+FRE087;FINACID x 360 ml;Natural Freshly;fitoterapeutico;PFM2020-0000968-R1;con;;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19996221;invima;
+FRE088;FLEXARTRIT 500 MG X 30 CAP;Natural Freshly;fitoterapeutico;PFT2025-0001699-R1;con;2035-11-06;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.locatelcolombia.com/7707232096421-artritflex-500-mg-x-30-capsulas-1/p;tienda;"número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA; la tienda publica PFM2011-0001699; renovado como PFT2025-0001699-R1"
+FRE089;FLEXARTRIT 500 MG X 50 CAP;Natural Freshly;fitoterapeutico;PFT2025-0001699-R1;con;2035-11-06;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.locatelcolombia.com/7707232096438-artritflex-500mg-x-50-capsulas-1/p;tienda;"número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA; la tienda publica PFM2011-0001699; renovado como PFT2025-0001699-R1"
+FRE090;FRESLYPAUSIA COMPLEX BLISTER CAJA X60 CAP;Natural Freshly;suplemento;SD2020-0001200-R1;con;2031-01-19;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.locatelcolombia.com/7707232095677-freshlypausia-complex-200-mg-cs-x-60-cap-1/p;tienda;número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA
+FRE091;FRESLYPAUSIA MAX FORTE TARRO X50 CAP;Natural Freshly;suplemento;SD2026-0002296-R1;con;2036-05-05;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.farmatodo.com.co/producto/1023182-freshlypausia-isoflavonas-de-soya-560-mg-natural-freshly-frasco-x-50-capsulas;tienda;"número publicado en farmatodo y confirmado vigente en datos abiertos INVIMA; la tienda publica SD2012-0002296; renovado como SD2026-0002296-R1"
+FRE092;FRESLYPAUSIA COMPLEX X 50CAP;Natural Freshly;suplemento;SD2020-0001200-R1;con;2031-01-19;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.locatelcolombia.com/7707232095400-freshlypausia-complex-50-capsulas-1/p;tienda;número publicado en locatelcolombia.com (tienda: SD2009-0001200, renovado) y confirmado vigente y del mismo titular en datos abiertos INVIMA
+FRE093;FRESLYPAUSIA GEL INTIMO X 30g;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE094;FYBOFORT CON PREBIOTICOS x400gr;Natural Freshly;alimento;PSA-000821-2017;con;2030-12-26;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://misnaturales.com/tienda/fybofort-complex-forte-prebioticos-400-gr-natural-freshly/;tienda;"número publicado en misnaturales.com y confirmado vigente y del mismo titular en datos abiertos INVIMA; permiso de alimento"
+FRE095;GAX OFF BLISTER X 30 CAPSULAS;Natural Freshly;fitoterapeutico;;sin_verificar;;;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20014954;invima;"único registro hallado en el INVIMA para este nombre está vencido (PFM2010-0001504, 2021-10-01, SOLUCION ORAL); confirmar con la bodega si hay uno nuevo."
+FRE096;GAX OFF SUSPENSION X 180ML;Natural Freshly;fitoterapeutico;PFM2010-0001504;sin;2021-10-01;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20014954;invima;registro vencido en el INVIMA desde 2021-10-01
+FRE097;GAX OFF SUSPENSION X 360 ML;Natural Freshly;fitoterapeutico;PFM2010-0001504;sin;2021-10-01;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20014954;invima;registro vencido en el INVIMA desde 2021-10-01
+FRE098;GEL ANTI ACNE Tubo x 30g;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE099;GLUCOSAMINA 1500mg + CHOND x15 SOB;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE100;GOTAS GREGORIANAS Fco x 30 ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE101;HEPATODREN BLISTER X 60 CAPSULAS;Natural Freshly;fitoterapeutico;PFM2026-0001977-R1;con;2036-10-13;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20043641;invima;presentación no publicada en el dato abierto
+FRE102;HEPATODREN FRASCO X 240 ML;Natural Freshly;fitoterapeutico;PFM2026-0002061-R1;con;2036-11-30;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20049698;invima;
+FRE103;JABON ALOE VERA Barra 90 gr;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE104;JABON ANTI ACNE X 90GR;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE105;JABON ARROZ LECHE ALMEND 90gr;Natural Freshly;cosmetico;NSOC65229-15CO;con;2029-06-08;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20091870;invima;presentación no publicada en el dato abierto
+FRE106;JABON AVENA Barra 90 gr;Natural Freshly;cosmetico;NSOC49764-12CO;con;2029-07-27;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20052112;invima;presentación no publicada en el dato abierto
+FRE107;JABON AZUFRE Barra 90 gr;Natural Freshly;cosmetico;NSOC37357-10CO;con;2027-05-29;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20020212;invima;presentación no publicada en el dato abierto
+FRE108;JABON BICARBONATO x90g;Natural Freshly;desconocido;;sin_verificar;;;;;"locatelcolombia.com publica NSOC90392-19CO (vigente en datos abiertos INVIMA); pedir etiqueta"
+FRE109;JABON BIOPRONNABIS x90g;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE110;JABON CALENDULA Barra 90 gr;Natural Freshly;cosmetico;NSOC57739-14CO;con;2028-02-24;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.hebevital.com.co/product/jabon-calendula-natural-freshly/;tienda;número publicado en hebevital.com.co y confirmado vigente y del mismo titular en datos abiertos INVIMA
+FRE111;JABON CANELA Barra 90 gr;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE112;JABON CARBON ACTIVADO x90g;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE113;JABON COCO BARRA 90 GR;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE114;JABON CONCHA DE NACAR x 90 g;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE115;JABON FRESHLY ANTIGNE BARRA x 90g;Natural Freshly;cosmetico;NSOC90905-19CO;con;2033-02-12;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.locatelcolombia.com/7707232091877-jabon-natural-freshly-antigne-aceite-arbol-de-te-x-90g/p;tienda;número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA
+FRE116;JABON MIEL 90gr;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE117;JABON ORTIGA Barra 90 gr;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE118;JABON PAPAYA BARRA X 90 G;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE119;JABON PETROLEO Barra 90 gr;Natural Freshly;cosmetico;NSOC59235-14CO;con;2028-06-08;LABORATORIOS NATURAL FRESHLY INFABO S.A.S. INSTITUTO FARMACOLOGICO BOTANICO S.A.S.;https://misnaturales.com/tienda/jabon-barra-petroleo-natural-freshly/;tienda;número publicado en misnaturales.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+FRE120;JABON RUDA Barra 90 gr;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE121;JABON SABILA - Barra x 90g;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE122;JABON SANGRE DE DRAGO 90 gr;Natural Freshly;cosmetico;NSOC59235-14CO;con;2028-06-08;LABORATORIOS NATURAL FRESHLY INFABO S.A.S. INSTITUTO FARMACOLOGICO BOTANICO S.A.S.;https://misnaturales.com/tienda/jabon-barra-sangre-drago-natural-freshly/;tienda;"número publicado en misnaturales.com y confirmado vigente y del mismo titular en datos abiertos INVIMA; la marca publica la misma notificación para sus jabones en barra"
+FRE123;JABON TIERRA Barra 90 gr;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE124;LECITINA DE SOYA (2X1) x 50 SOF;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE125;MIELTERTOS ADULTO X240ML;Natural Freshly;fitoterapeutico;PFT2024-0001663-R1;con;2034-02-19;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.farmatodo.com.co/producto/1037451-mieltertos-jarabe-natural-freshly-frasco-x-240-ml;tienda;"número publicado en farmatodo y confirmado vigente en datos abiertos INVIMA; la tienda publica PFM2011-0001663; renovado como PFT2024-0001663-R1"
+FRE126;MIELTERTOS DIA *6sob;Natural Freshly;alimento;NSA-0014069-2023;con;2033-05-15;LABORATORIOS NATURAL FRESHLY INFABO S.A.S. INSTITUTO FARMACOLOGICO BOTANICO S.A.S.;https://www.larebajavirtual.com/mieltertos-gripa-dia-naranja-100348/p;tienda;"número publicado en larebajavirtual.com y confirmado vigente en datos abiertos INVIMA; notificación de alimento (Mieltertos día/noche con panela)"
+FRE127;MIELTERTOS DIA BOMBONERA *25sob;Natural Freshly;alimento;NSA-0014069-2023;con;2033-05-15;LABORATORIOS NATURAL FRESHLY INFABO S.A.S. INSTITUTO FARMACOLOGICO BOTANICO S.A.S.;https://www.larebajavirtual.com/mieltertos-gripa-dia-naranja-100348/p;tienda;"número publicado en larebajavirtual.com y confirmado vigente en datos abiertos INVIMA; notificación de alimento (Mieltertos día/noche con panela)"
+FRE128;MIELTERTOS DIA Caja *24sob;Natural Freshly;alimento;NSA-0014069-2023;con;2033-05-15;LABORATORIOS NATURAL FRESHLY INFABO S.A.S. INSTITUTO FARMACOLOGICO BOTANICO S.A.S.;https://www.larebajavirtual.com/mieltertos-gripa-dia-naranja-100348/p;tienda;"número publicado en larebajavirtual.com y confirmado vigente en datos abiertos INVIMA; notificación de alimento (Mieltertos día/noche con panela)"
+FRE129;MIELTERTOS MASTICABLE BOMBONERA *25sob;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE130;MIELTERTOS MASTICABLE CAJA *12sob;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE131;MIELTERTOS NIÑOS X 180 ML;Natural Freshly;alimento;NSA-0013156-2022;con;2032-12-01;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.larebajavirtual.com/mieltertos-ninos-150689/p;tienda;"número publicado en larebajavirtual.com y confirmado vigente en datos abiertos INVIMA; notificación de alimento"
+FRE132;MIELTERTOS NOCHE BOMBONERA *25sob;Natural Freshly;alimento;NSA-0014069-2023;con;2033-05-15;LABORATORIOS NATURAL FRESHLY INFABO S.A.S. INSTITUTO FARMACOLOGICO BOTANICO S.A.S.;https://www.larebajavirtual.com/kit-mieltertos-gripa-noche-panela-100349/p;tienda;"número publicado en larebajavirtual.com y confirmado vigente en datos abiertos INVIMA; notificación de alimento (Mieltertos día/noche con panela)"
+FRE133;MIELTERTOS NOCHE Caja *24sob;Natural Freshly;alimento;NSA-0014069-2023;con;2033-05-15;LABORATORIOS NATURAL FRESHLY INFABO S.A.S. INSTITUTO FARMACOLOGICO BOTANICO S.A.S.;https://www.larebajavirtual.com/kit-mieltertos-gripa-noche-panela-100349/p;tienda;"número publicado en larebajavirtual.com y confirmado vigente en datos abiertos INVIMA; notificación de alimento (Mieltertos día/noche con panela)"
+FRE134;MIELTERTOS NOCHE Caja *6sob;Natural Freshly;alimento;NSA-0014069-2023;con;2033-05-15;LABORATORIOS NATURAL FRESHLY INFABO S.A.S. INSTITUTO FARMACOLOGICO BOTANICO S.A.S.;https://www.larebajavirtual.com/kit-mieltertos-gripa-noche-panela-100349/p;tienda;"número publicado en larebajavirtual.com y confirmado vigente en datos abiertos INVIMA; notificación de alimento (Mieltertos día/noche con panela)"
+FRE136;MILIVIT MAMAS FCO X400G;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE137;MILIVIT NIÑOS x400gr;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE138;NUTREFORT AMINOASIDOS X50CAP;Natural Freshly;suplemento;SD2017-0004068;sin_verificar;2027-07-18;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20117712;invima;"registro vigente de Nutrefort aminoácidos en tableta; la bodega lo lista en cápsula. Confirmar con etiqueta."
+FRE139;NUTREFORT COMPLE X50CAP;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE140;NUTREFORT PLUS Fcox1000g;Natural Freshly;alimento;RSA-003138-2017;con;2031-09-24;LABORATORIOS NATURAL FRESHLY INFABO S.A.S. INSTITUTO FARMACOLOGICO BOTANICO S.A.S.;https://www.locatelcolombia.com/7707232097145-proteina-nutrefort-banana-plus-nfi-x-1000gr-1/p;tienda;número publicado en locatelcolombia.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+FRE141;OMEGA 3 6 9 N. MEDICINE x 50 SOF;Natural Freshly;suplemento;SD2026-0002902-R1;con;2036-10-14;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20057412;invima;
+FRE142;OMEGA 3 N. MEDICINE x 50 SOF;Natural Freshly;suplemento;SD2013-0002884;con;2036-11-11;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20057424;invima;presentación no publicada en el dato abierto
+FRE143;OMEGA X 50 OFERTA (2x1);Natural Freshly;suplemento;SD2019-0000438-R1;con;2029-05-29;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/suplementos-dietarios/omega-3-plus-100-capsulas-natural-freshly-oferta-2x1/;tienda;"número publicado en drogueriasanjorge.com (tienda: SD2007-0000438, renovado) y confirmado vigente y del mismo titular en datos abiertos INVIMA; Omega 3 Colsrol (oferta 2 x 50 cápsulas)"
+FRE144;PARATOS BLISTER X 50 CAPS;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE145;PARATOS X240 ML ANTITUSIVO;Natural Freshly;fitoterapeutico;PFM2025-0001794-R1;con;2035-11-06;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20028784;invima;presentación no publicada en el dato abierto
+FRE146;PERISTOP BLISTER x 30 CAP;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE147;PRODEFENSE FRESLY FCO X 400G;Natural Freshly;alimento;RSA-000324-2015;con;2030-06-20;LABORATORIOS NATURAL FRESHLY INFABO S.A.S. INSTITUTO FARMACOLOGICO BOTANICO S.A.S.;https://www.locatelcolombia.com/7707232094984-prodefens-fibra-prebiotica-vainilla-x-400g/p;tienda;número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA
+FRE148;PROPOLEO FRESLY Fco x 350g;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE149;PROPOMIELITO FRESLY x 350g;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE150;MIELTERTOS GARGANTA GOTAS MAX FORTE X 120mL;Natural Freshly;suplemento;SD2022-0001682-R1;con;2032-06-10;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.olimpica.com/mieltertos-max-forte-spray-frasco-x-120-mililitros-7707232096803-944961/p;tienda;"número publicado en olimpica.com (tienda: SD2010-0001682, renovado) y confirmado vigente y del mismo titular en datos abiertos INVIMA; la marca publica este registro de propóleo + vitamina C para Mieltertos Max Forte spray"
+FRE151;PSYLLIUM FRESLY TARRO x 200 G;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE152;ESTEVIA FRESLY Caja x 50 Sobres;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE153;ESTEVIA FRESLY Fco x 200g;Natural Freshly;alimento;NSA-0020637-2025;sin_verificar;2035-06-17;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20309407;invima;"notificación vigente de edulcorante con stevia en polvo y tableta; falta confirmar presentación."
+FRE154;UROVITAL BLISTER X 60 CAP;Natural Freshly;fitoterapeutico;PFT2026-0002514-R1;con;2036-09-22;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20098556;invima;
+FRE155;UROVITAL FCO X 60 CAP;Natural Freshly;fitoterapeutico;PFT2026-0002514-R1;con;2036-09-22;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20098556;invima;
+FRE156;UROVITAL LIQ X500ML;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE157;VENASFULL CAJA BLISTER X 30 CAP;Natural Freshly;desconocido;;sin_verificar;;;;;"locatelcolombia.com publica PFM2011-0001839 (no existe en datos abiertos INVIMA); pedir etiqueta"
+FRE158;VENASFULL CREMA X420g;Natural Freshly;desconocido;;sin_verificar;;;;;"locatelcolombia.com publica PFM2011-0001839 (no existe en datos abiertos INVIMA); pedir etiqueta"
+FRE159;VENASFULL TONICO PIERNAS X60GR;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE160;VINAGRE MANZANA Y CIDRA x 750 ML;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE161;VINAGRE MANZANA x 750ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE162;VINAGRE PLUS * 750ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE163;VITAMINA A PAGUE 50 lleve 100 Cap;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE164;VITAMIN E1000 UI N. MEDICINE x 50 SOF;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE165;ZINC CAL MAG x 400gr;Natural Freshly;alimento;RSA-0008725-2019;con;2029-08-26;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://drogueriaverdeynatural.com/tienda/zin-cal-mag-natrual-freshly/;tienda;número publicado en drogueriaverdeynatural.com y confirmado vigente y del mismo titular en datos abiertos INVIMA
+FRE166;ZIN CAL MAG max forte BLISTER FRESLY *30sof;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE167;ZI FORTE Blister x 30 Sof;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE168;SOBRE MIELTERTOS MASTIC X4 PAST;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE169;SOBRE MIELTERTOS NOCHE;Natural Freshly;alimento;NSA-0014069-2023;con;2033-05-15;LABORATORIOS NATURAL FRESHLY INFABO S.A.S. INSTITUTO FARMACOLOGICO BOTANICO S.A.S.;https://www.larebajavirtual.com/kit-mieltertos-gripa-noche-panela-100349/p;tienda;"número publicado en larebajavirtual.com y confirmado vigente en datos abiertos INVIMA; notificación de alimento (Mieltertos día/noche con panela)"
+FRE170;SOBRE MIELTERTOS DIA;Natural Freshly;alimento;NSA-0014069-2023;con;2033-05-15;LABORATORIOS NATURAL FRESHLY INFABO S.A.S. INSTITUTO FARMACOLOGICO BOTANICO S.A.S.;https://www.larebajavirtual.com/mieltertos-gripa-dia-naranja-100348/p;tienda;"número publicado en larebajavirtual.com y confirmado vigente en datos abiertos INVIMA; notificación de alimento (Mieltertos día/noche con panela)"
+FRE172;SOBRE ACTIVOX MAST X4;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE173;ARTRISAN CREMA MSM+GLCOS X80GR;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE173B;PAZYDOL 500MG X30 CAP;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE174;UROVITAL JABON INTIMO X 280ML;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE174B;VINAGRE MANZANA Y CIDRA * 375ML;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE175;ESENCIA FLORAL ST JOHNS WORT;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE176;VINAGRE PLUS X 375ML;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE177;ACEITE PALO SANTO X 240ML;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE178;VINAGRE MANZANA X 375ML;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE179;COLAGEN;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE180;ESENCIA FLORAL PRODEFENS X 25ML;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE181;PERISTOP BLISTER X 10CAP;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE182;BHSN FORTE X 100 CAP FRESLY;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE184;VITA VIDA X 400GR FRES;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE185;ESTEVIA GOTAS FRESLY X 60ML;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE186;CLORURO DE MAGNESIO BLISTER X 30 FRESLY;Natural Freshly;suplemento;SD2024-0002001-R1;con;2034-03-15;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20032003;invima;registro cubre envase por 30 cápsulas
+FRE187;ESENCIA FLORAL ALERGIAS FCO X25ML;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE188;FYBOFORT PYRUS JARABE X 360ML;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE189;JABON MANZANILLA Barra x 90gr;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE190;JABON SANDALO Barra x 90gr;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE191;TOTUMO JARABE FERSLY X 240ML;Natural Freshly;fitoterapeutico;PFM2016-0000340-R1;con;2036-07-22;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19956161;marca;registro publicado en la ficha de la tienda y cruzado con datos.gov.co (workflow 27/11)
+FRE192;JABON COCO Barra X90 GR;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE193;CIRUELFORT JALEA X 300GR;Natural Freshly;desconocido;;sin_verificar;;;;;"larebajavirtual.com publica PFM2023-0002206-R1 (no existe en datos abiertos INVIMA); pedir etiqueta"
+FRE194;TE ROJO ARANDANO X 300GR FRESLY;Natural Freshly;alimento;NSA-0010071-2021;sin_verificar;2031-03-08;LABORATORIOS NATURAL FRESHLY INFABO S.A.S. INSTITUTO FARMACOLOGICO BOTANICO S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20198614;invima;"notificación vigente de mezclas en polvo para té (incluye té rojo); falta confirmar la variedad con arándano."
+FRE195;TE VERDE FRESLY LIMON X 300GR;Natural Freshly;alimento;NSA-0010071-2021;sin_verificar;2031-03-08;LABORATORIOS NATURAL FRESHLY INFABO S.A.S. INSTITUTO FARMACOLOGICO BOTANICO S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20198614;invima;"notificación vigente de mezclas en polvo para té (incluye té verde); falta confirmar la variedad con limón."
+FRE196;HIERRO FORTE X 50CAP FRESLY;Natural Freshly;suplemento;SD2026-0003030-R1;con;2036-10-08;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.olimpica.com/hierro-forte-frasco-x-50-cap-7707232097558-974796/p;tienda;número publicado en olimpica.com (tienda: SD2013-0003030, renovado) y confirmado vigente y del mismo titular en datos abiertos INVIMA
+FRE197;MIELTERTOS ZERO MASTIC CAJA X 12SOB;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE198;SWEAT CLINICAL ANTITRANSPIRANTE 50ML;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE199;ALCACHOFA FRESLY *75CAP;Natural Freshly;fitoterapeutico;PFT2024-0001430-R1;con;2034-02-22;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20010818;invima;presentación no publicada en el dato abierto
+FRE200;ORTIGA FRESLY *100CAP;Natural Freshly;fitoterapeutico;PFT2023-0002084-R1;sin_verificar;2033-06-22;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20058393;invima;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: CAPSULA DURA; cantidades: 10 12). Pedir foto de etiqueta."
+FRE201;DE *50ML;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE202;PILOPRONT FOR WOMEN *60 ML;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE203;AGUA MICELAR FRESLY *80ML;Natural Freshly;cosmetico;NSOC11116-21CO;con;2028-12-24;LABORATORIOS NATURAL FRESHLY INFABO S.A.S. INSTITUTO FARMACOLOGICO BOTANICO S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20219497;invima;presentación no publicada en el dato abierto
+FRE204;BIOTINA BLISTER FRESLY *30SOF;Natural Freshly;suplemento;SD2026-0002934-R1;con;2036-10-16;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20057422;invima;
+FRE205;CITRATO MAGNESIO POLVO FRESLY *400GR;Natural Freshly;alimento;RSA-0025989-2023;con;2028-05-30;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.locatelcolombia.com/7707772810990-citrato-de-magnesio-natural-freshly-x-400g/p;tienda;número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA
+FRE206;COLAGENO MARINO FRESLY *500GR;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE207;ESBELT ALFA CREMA REDUCTORA *250gr;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE208;SANGRE DRAGO LATEX FRESLY GOTAS *60ml;Natural Freshly;fitoterapeutico;PFM2025-0001745-R1;con;2035-11-06;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20024468;invima;presentación no publicada en el dato abierto
+FRE209;BON SLEEP BLISTER *30cap FRESLY;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE210;CITRATO POTASIO FRESLY *500gr;Natural Freshly;alimento;RSA-0021572-2022;con;2027-08-31;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.locatelcolombia.com/7707772811003-citrato-de-potasio-natural-freshly-x-500g/p;tienda;número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA
+FRE211;CIRUELFORT MAX FORTE *20 cap;Natural Freshly;fitoterapeutico;PFT2024-0001633-R1;sin_verificar;2034-07-12;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20020350;invima;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: CAPSULA DURA; cantidades: 30 50 60 70 75 80 90 100 120 200). Pedir foto de etiqueta."
+FRE212;ESENCIA FLORAL BON-STAR *25ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE213;CLOROFILA FRESLY BEBEDA FUNCIONAL *500ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE214;SERUM FACIAL BIOPRONABIS ANTI AGE *50gr;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE215;MILIVIT GOMITAS COLAGENO-BIOTINA FRESLY *50;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE216;MILIVIT GOMITAS VINAGRE MANZANA FRESLY *50;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE217;CORTILIP FRASCO *60cap;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE218;JABON LECHE CABRA *90gr;Natural Freshly;cosmetico;NSOC65228-15CO;con;2029-05-13;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20091869;invima;presentación no publicada en el dato abierto
+FRE219;MILIVIT GOMITAS CALCIO+D3 *50;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE220;MILIVIT GOMITAS MULTIVITAMINICO *50;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE221;POCIMAX REINO FUNGI FRESLY *200gr POLVO;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE222;POCIMAX VERDE DETOX FRESLY *200gr;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE223;POCIMAX ROJA MIX 9 *200gr;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE224;VALERIANA FRESLY GOTAS *50ml;Natural Freshly;fitoterapeutico;PFT2025-0003047;sin_verificar;2035-03-21;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20293464;invima;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: no publicada; cantidades: no publicadas). Pedir foto de etiqueta."
+FRE225;MILIVIT GOMITAS VITAMINA C + ZINC FRESLY *50;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE226;PAPICHULO VIGORIZANTE CAJA *10sobres;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE227;SOBRE PAPICHULO VIGOTIZANTE *UNIDAD;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE228;ACEITE RECINO CASTOR OIL FRESLY *50ml;Natural Freshly;cosmetico;NSOC40679-25CO;con;2032-06-06;LABORATORIOS NATURAL FRESHLY INFABO S.A.S. INSTITUTO FARMACOLOGICO BOTANICO S.A.S.;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20308743;invima;presentación no publicada en el dato abierto
+FRE229;ACEITE HIGADO BACALAO *200sof;Natural Freshly;suplemento;SD2026-0002205-R1;sin_verificar;2036-04-13;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20040994;invima;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: CAPSULA BLANDA; cantidades: 10 15 20 30 40 50 60 75 80 90 100). Pedir foto de etiqueta."
+FRE230;ESENCIA FLORAL SANGRE DRAGO *25ML FRESLY;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE231;BIOPRONABIS TRIPLE ACCION CREMA POTE *50gr;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE232;PROSTAFORT FORTE *50cap 160mg FRESLY;Natural Freshly;fitoterapeutico;PFM2009-0001328;sin;2019-10-05;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19996683;invima;registro vencido en el INVIMA desde 2019-10-05
+FRE233;CITRATO MAGNESIO FRESLY *60sof;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE234;PENTAMAGNESIO POLVO FRESLY *400gr;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE235;VINAGRE MANZANA SOFGEL FRESLY *60;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE236;ZINC + HIERRO FRESLY *60sof;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE237;CIRUELFORT MAX FORTE FRASCO *50cap;Natural Freshly;fitoterapeutico;PFT2024-0001633-R1;con;2034-07-12;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20020350;invima;
+FRE238;FUNGI REISHI GANODERMA *120gr FRESLY;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE239;FUNGI SHITAKE *120gr FRESLY;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE240;FUNGI MELENA DE LEON FRESLY *120gr;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE241;PROPOLEO MAX FORTE ANTIBACTERIAL GOTAS *50ML;Natural Freshly;suplemento;SD2022-0001682-R1;con;2032-06-10;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://drogueriaverdeynatural.com/tienda/propoleo-max-forte-freshly/;tienda;número publicado en drogueriaverdeynatural.com (tienda: SD2010-0001682, renovado) y confirmado vigente y del mismo titular en datos abiertos INVIMA
+FRE242;ESENCIA FLORAL VALERIANA Fco *25ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE243;CURCUMA FRESLY POLVO *50gr;Natural Freshly;alimento;NSA-0013664-2023;sin_verificar;2033-02-17;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20248035;invima;"notificación vigente de «colorante natural cúrcuma»; falta confirmar que es este producto."
+FRE244;DIENTE LEON *100cap FRESLY;Natural Freshly;fitoterapeutico;PFT2020-0002702;con;2030-02-27;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20175651;invima;
+FRE245;ELECTROFORT HIDRATANTE *12 sobres FRESLY;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE246;CARDO MARIANO FRESLY CAJA *30CAP;Natural Freshly;fitoterapeutico;PFT2026-0003120;sin_verificar;2036-01-09;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20317832;invima;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: no publicada; cantidades: no publicadas). Pedir foto de etiqueta."
+FRE247;TE MATCHA FRESLY *200gr;Natural Freshly;alimento;RSA-0021572-2022;con;2027-08-31;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.locatelcolombia.com/7707772811607-te-matcha-natural-freshly-sabor-lulo-x-200g/p;tienda;número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA
+FRE248;PURANTE NATURAL Caja * 8cap FRESLY;Natural Freshly;fitoterapeutico;PFM2018-0000525-R1;con;;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.locatelcolombia.com/7707232092522-purante-natural-freshly-x-8capsulas/p;tienda;número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA
+FRE249;CARTILAGO TIBURON FRESLY *100cap;Natural Freshly;suplemento;SD2024-0001874-R1;con;2034-08-06;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20027217;invima;
+FRE250;PILOPRONT WOMEN FRESLY *60cap;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE251;PILOPRONT HERBAL TONICO FRESLY *150ml;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE252;POCIMAX MORADA FRESLY *200gr;Natural Freshly;desconocido;;sin_verificar;;;;;
+FRE253;COLAGEN PLUSVIT MEDICINE *60cap;Natural Freshly;suplemento;SD2026-0003106-R1;sin_verificar;2036-09-18;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20064429;invima;"registro vigente de colágeno + vitamina C en cápsula (marca Natural Medicine); falta confirmar que «Plusvit» es este producto."
+FRE254;MULTIVITAMINICO MEDICINE *50sof;Natural Freshly;suplemento;SD2026-0002904-R1;con;2036-10-20;LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S;https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20053117;invima;
+FRE255;ZIN CAL MAG max forte FRASCO *50 FRESLY;Natural Freshly;desconocido;;sin_verificar;;;;;

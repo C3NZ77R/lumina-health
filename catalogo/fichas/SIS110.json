@@ -1,0 +1,42 @@
+{
+  "codigo": "SIS110",
+  "nombre": "St. John's Wort 300 mg Natural Systems x 60 Cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "St. John's Wort (hierba de San Juan) 300 mg es un producto fitoterapéutico en cápsulas de la marca Millenium Natural Systems.\nPresentación: frasco por 60 cápsulas.\nComposición: extracto seco estandarizado en hipericina de hierba de San Juan, 300 mg.\nModo de uso: según criterio médico.\nAdvertencias: venta bajo fórmula médica. No usar en caso de hipersensibilidad a los componentes, embarazo, lactancia ni en menores de 16 años. Puede producir fotosensibilización; evitar la exposición excesiva al sol. No combinar con medicamentos psiquiátricos. En personas con esquizofrenia puede incitar estados psicóticos.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/fitoterapeutico-st-johns-wort-300-mg-x-60-capsules/",
+    "https://molinatural.com/producto/st-johns-wort-hierba-de-san-juan-300-mg-60-cap-millenium-natural-systems/",
+    "https://misnaturales.com/tienda/st-jhons-worth-300-mg-60-capsulas/",
+    "https://drogueriaverdeynatural.com/tienda/st-johns-wort-hierba-de-san-juan/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2025/05/St.-Johns-Wort-300-mg-x-60-capsules-producto-natural-MNS-1.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/fitoterapeutico-st-johns-wort-300-mg-x-60-capsules/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/Diseno-sin-titulo-32-4.png",
+      "pagina": "https://molinatural.com/producto/st-johns-wort-hierba-de-san-juan-300-mg-60-cap-millenium-natural-systems/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0158-St-Jhon´S-Worth-300-mg-millenium-natural-systems-60-cap-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/st-jhons-worth-300-mg-60-capsulas/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/St.-Johns-Wort-Hierba-de-San-Juan-300-Mg-60-Cap-Millenium-Natural-Systems.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/st-johns-wort-hierba-de-san-juan/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "venta_bajo_formula",
+  "nota": "desde catálogo (workflow)"
+}

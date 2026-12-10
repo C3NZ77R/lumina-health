@@ -1,0 +1,31 @@
+{
+  "codigo": "FRE133",
+  "nombre": "Mieltertos Noche Panela Limón Freshly x 24 sobres",
+  "presentacion": "Caja x 24 sobres de 15 g",
+  "tipo": "alimento",
+  "registro": "NSA-0014069-2023",
+  "descripcion": "Mieltertos Noche de Natural Freshly, mezcla con panela y limón en sobres para preparar una bebida caliente.\nPresentación: caja con 24 sobres; cada sobre contiene 15 g.\nComposición: panela, limón, jengibre, té verde, canela, miel, mentol y vitamina C.\nModo de uso: disolver un sobre en agua caliente antes de acostarse. Indicado para adultos y niños mayores de 12 años.\nAdvertencias: puede presentarse malestar estomacal leve o reacción alérgica a alguno de sus ingredientes; en ese caso suspenda su uso y consulte a un médico.\n\nNotificación sanitario INVIMA: NSA-0014069-2023",
+  "fuentes_descripcion": [
+    "https://naturlinecolombia.com.co/inicio/1055-mieltertos-gripa-noche-envios-a-colombia-caja24-sobres-natural-freshly.html",
+    "https://misnaturales.com/tienda/mieltertos-noche-6-sobres-natural-freshly/",
+    "https://ecofarma.co/producto/mieltertos-noche-panela-limon-cx24-sobresnatural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://ecofarma.co/wp-content/uploads/2024/11/MIELTERTOS-NOCHE-PANELA-LIMON-CX24-SOBRESNATURAL-FRESHLY-1.webp",
+      "pagina": "https://ecofarma.co/producto/mieltertos-noche-panela-limon-cx24-sobresnatural-freshly/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://naturlinecolombia.com.co/1582-large_default/mieltertos-gripa-noche-envios-a-colombia-caja24-sobres-natural-freshly.jpg",
+      "pagina": "https://naturlinecolombia.com.co/inicio/1055-mieltertos-gripa-noche-envios-a-colombia-caja24-sobres-natural-freshly.html"
+    }
+  ],
+  "peso_kg": 0.45,
+  "largo_cm": 15,
+  "ancho_cm": 10,
+  "alto_cm": 12,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

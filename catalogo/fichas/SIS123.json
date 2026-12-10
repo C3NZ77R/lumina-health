@@ -1,0 +1,42 @@
+{
+  "codigo": "SIS123",
+  "nombre": "Graperesvt Resveratrol Sabor a Uva Millenium Natural Systems Polvo x 300 g",
+  "presentacion": "Tarro x 300 g (30 porciones)",
+  "tipo": "alimento",
+  "registro": "RSA-0036436-2025",
+  "descripcion": "Graperesvt es una mezcla para preparar batido a base de frutas en polvo con colágeno hidrolizado, zinc, prebióticos y uva en polvo, fortificada con vitamina C, de la marca Millenium Natural Systems. Sabor a uva.\n\nPresentación: tarro por 300 g, 30 porciones de 10 g.\n\nIngredientes según la etiqueta: frutas en polvo (melón, piña), citrato de magnesio, uva fruto en polvo, resveratrol, colágeno hidrolizado, FOS (fructooligosacáridos), sabor natural a uva, vitamina C, gluconato de zinc, bicarbonato de sodio, glutatión, vitamina E, vitamina A y biotina. Por porción preparada (10 g en 240 ml): 35 kcal, 0 g de grasa, 8,2 g de carbohidratos, 7,9 g de azúcares totales, 0 g de azúcares añadidos, 0,7 g de proteína, 7,5 mg de sodio, vitamina A 400 µg ER, vitamina C 80 mg, vitamina E 8,6 mg, zinc 11 mg y magnesio 238 mg.\n\nModo de uso: adultos y niños mayores de 4 años, diluir 10 g en 240 ml de agua, agitar bien y beber; consumir recién preparado.\n\nAlmacenamiento: mantener bien sellado, a temperatura ambiente y lejos de la humedad y la luz solar directa.\n\nRegistro sanitario INVIMA: RSA-0036436-2025",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/alimento-graperesvt-sabor-a-uva-300-g-mns/",
+    "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Graperesvt-Sabor-a-uva-300-g-vista-posterior-registro-invima.webp",
+    "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Graperesvt-Sabor-a-uva-300-g-vista-posterior-supplement-fact.webp",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20305401"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Graperesvt-Sabor-a-uva-300-g-vista-frontal.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/alimento-graperesvt-sabor-a-uva-300-g-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Graperesvt-Sabor-a-uva-300-g-vista-posterior-registro-invima.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/alimento-graperesvt-sabor-a-uva-300-g-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Graperesvt-Sabor-a-uva-300-g-vista-posterior-supplement-fact.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/alimento-graperesvt-sabor-a-uva-300-g-mns/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Graperesvt-Sabor-a-uva-300-g-infografia.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/alimento-graperesvt-sabor-a-uva-300-g-mns/"
+    }
+  ],
+  "peso_kg": 0.45,
+  "largo_cm": 11,
+  "ancho_cm": 11,
+  "alto_cm": 12,
+  "estado": "ficha_lista",
+  "nota": "Fotos y datos de la tienda oficial (300 g sabor uva). Peso/medidas estimados para tarro de 300 g."
+}

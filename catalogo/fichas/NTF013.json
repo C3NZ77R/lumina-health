@@ -1,0 +1,32 @@
+{
+  "codigo": "NTF013",
+  "nombre": "Colágeno Hidrolizado + Vitamina C Naturfar 60 Cápsulas",
+  "presentacion": "Frasco con 60 cápsulas duras",
+  "tipo": "suplemento",
+  "registro": "SD2017-0004023",
+  "descripcion": "Colágeno Hidrolizado + Vitamina C de la marca Naturfar, suplemento dietario en cápsulas.\nPresentación: frasco con 60 cápsulas duras.\nComposición: colágeno hidrolizado y vitamina C.\nVía de administración: oral.\nModo de uso: tomar 2 cápsulas cada 12 horas.\nCondición de venta: producto de venta libre.\nAdvertencias: consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.\n\nRegistro sanitario INVIMA: SD2017-0004023\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7705006700604-colageno-hidrolizado---vitamina-c-naturfar-x-60-capsulas/p",
+    "https://www.hebevital.com.co/product/colageno-hidrolizado-vitamina-c-naturfar-60-capsulas/",
+    "https://naturfar.co/product/colgeno-hidrolizadovit-c-cpsulas-x-60/",
+    "https://tiendaonline.puntoscolombia.com/colageno-hidrolizado---vitamina-c-naturfar-x-60-capsulas-846461/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/402173/7705006700604_1_Colageno Hidrolizado + Vitamina C Naturfar X 60 Capsulas.jpg",
+      "pagina": "https://www.locatelcolombia.com/7705006700604-colageno-hidrolizado---vitamina-c-naturfar-x-60-capsulas/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/colageno-hidrolizado-vitamina-c-naturfar-60-capsulas.jpg",
+      "pagina": "https://www.hebevital.com.co/product/colageno-hidrolizado-vitamina-c-naturfar-60-capsulas/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

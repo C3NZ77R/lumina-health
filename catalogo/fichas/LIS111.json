@@ -1,0 +1,18 @@
+{
+  "codigo": "LIS111",
+  "nombre": "Shampoo Hidroxidil Liposomas 425 ml",
+  "presentacion": "425 ml",
+  "tipo": "cosmético",
+  "registro": "",
+  "descripcion": "Shampoo unisex Hidroxidil Liposomas de Lissia, en presentación de 425 ml.\nSegún el fabricante, limpia el cabello y contiene liposomas que encapsulan extractos de guaraná, yerba mate y centella asiática, además de pantenol, biotina, cafeína y vitamina E, y se formula con Capilmax.\nLissia, tienda oficial.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/shampoo-hidroxidil-liposomas-unisex-425ml/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.5,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 19,
+  "estado": "ficha_lista",
+  "nota": "bodega escribe 'Hidroxil'; la tienda 'Hidroxidil' (se usa la de la tienda); omitidas todas las promesas de caída/densidad; sin modo de uso en la fuente; registro bodega sin verificar: no incluido en el texto; imágenes pendientes (otro equipo)"
+}

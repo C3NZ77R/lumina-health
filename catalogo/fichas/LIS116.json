@@ -1,0 +1,19 @@
+{
+  "codigo": "LIS116",
+  "nombre": "Acondicionador Ajo y Biotina 425 ml",
+  "presentacion": "425 ml",
+  "tipo": "cosmético",
+  "registro": "",
+  "descripcion": "Acondicionador Ajo y Biotina de Lissia, en presentación de 425 ml.\nSegún el fabricante, está enriquecido con ajo y biotina, y proporciona hidratación y elasticidad para un cabello suave, brillante y manejable; sella, suaviza y deja la cutícula manejable.\nModo de uso: aplicar de medios a puntas emulsionando la hebra capilar, dejar actuar unos minutos y enjuagar con abundante agua.\nLissia, tienda oficial.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/acondicionador-ajo-y-biotina/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.5,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 19,
+  "estado": "sin_fuente",
+  "nota": "bodega dice 'bálsamo'; la tienda lo vende como 'Acondicionador Ajo y Biotina' 425 ML; omitidos 'fortalece' y la categoría 'anti-caída'; registro bodega con candidato sin confirmar: no incluido; imágenes pendientes (otro equipo) | Revisión 2: el código de bodega es BÁLSAMO y la única fuente es un ACONDICIONADOR: regla del controlador, no es fuente del código.",
+  "ficha_corta": false
+}

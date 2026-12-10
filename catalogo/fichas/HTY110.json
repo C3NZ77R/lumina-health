@@ -1,0 +1,35 @@
+{
+  "codigo": "HTY110",
+  "nombre": "Vitamina E 1000 UI con Selenio Healthy America Caja Blíster x 60 Softgels",
+  "presentacion": "Caja x 60 cápsulas blandas en blíster",
+  "tipo": "suplemento",
+  "registro": "SD2021-0001285-R1",
+  "descripcion": "Suplemento dietario en cápsulas blandas (softgels) de vitamina E con selenio, de la marca Healthy America (Vit E 1.000 - Vitamin E 1000 IU With Selenium).\n\nPresentación: caja por 60 cápsulas blandas en blíster (60 porciones de 1 cápsula).\n\nCada cápsula blanda contiene: vitamina E (como alfa-tocoferol acetato) 1.000 UI; selenio (como levadura de selenio) 20 mcg. Otros ingredientes: sabor a limonada natural, gelatina, glicerina USP, agua purificada.\n\nModo de uso según la etiqueta: adultos solamente. Tomar una (1) cápsula blanda al día con la comida principal. No tome este suplemento dentro de la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\n\nAdvertencias de la etiqueta: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2021-0001285-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/vit-e-1-000-vitamin-e-1000-iu-with-selenium-blister-60-softgels",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20009731"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1987-1_VITAMIN_E_1000_IU_WITH_SELENIUM-BLISTER_X_60_CAPSULAS_BLANDAS_VITAMINA_E.jpg?v=1783113738",
+      "pagina": "https://healthy-america.com.co/products/vit-e-1-000-vitamin-e-1000-iu-with-selenium-blister-60-softgels"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1987-2_VITAMIN_E_1000_IU_WITH_SELENIUM-BLISTER_X_60_CAPSULAS_BLANDAS_VITAMINA_E.jpg?v=1783113738",
+      "pagina": "https://healthy-america.com.co/products/vit-e-1-000-vitamin-e-1000-iu-with-selenium-blister-60-softgels"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1987-3_VITAMIN_E_1000_IU_WITH_SELENIUM-BLISTER_X_60_CAPSULAS_BLANDAS_VITAMINA_E.jpg?v=1783113738",
+      "pagina": "https://healthy-america.com.co/products/vit-e-1-000-vitamin-e-1000-iu-with-selenium-blister-60-softgels"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": ""
+}

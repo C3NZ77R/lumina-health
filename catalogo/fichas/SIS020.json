@@ -1,0 +1,34 @@
+{
+  "codigo": "SIS020",
+  "nombre": "Collagen Elastin Cream Natural Systems 8 oz",
+  "presentacion": "Frasco de crema x 8 oz",
+  "tipo": "cosmetico",
+  "registro": "NSOC63144-14CO",
+  "descripcion": "Collagen Elastin Cream es una crema cosmética humectante de la marca Natural Systems, con colágeno y elastina según el nombre del producto.\nPresentación: 8 oz.\nComposición: colágeno y elastina; las cantidades y la lista completa de ingredientes se consultan en la etiqueta del envase.\nCaracterísticas: crema humectante y refrescante para todo tipo de pieles.\nModo de uso: aplicar sobre la piel siguiendo las indicaciones de la etiqueta.\nAdvertencias: solo para uso externo, no ingerir. Evite el contacto con los ojos.\n\nNotificación sanitario INVIMA: NSOC63144-14CO",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/dermocosmetico-collagen-elastin-cream-8-oz-mns/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Collagen-Elastin-Cream-x-8-Oz-Vista-Frontal.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-collagen-elastin-cream-8-oz-mns/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Collagen-Elastin-Cream-x-8-Oz-Vista-Posterior.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-collagen-elastin-cream-8-oz-mns/"
+    },
+    {
+      "archivo": "3.webp",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Collagen-Elastin-Cream-x-8-Oz-Frasco-Caja.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-collagen-elastin-cream-8-oz-mns/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

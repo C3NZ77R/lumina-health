@@ -1,0 +1,30 @@
+{
+  "codigo": "BIO024",
+  "nombre": "XL-S Spirulina y Té Verde Biopronat 700 g",
+  "presentacion": "Polvo x 700 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "XL-S Spirulina y Té Verde de Biopronat: suplemento alimenticio en polvo.\nPresentación: 700 g.\nComposición: proteína de suero, harina de konjac, spirulina, té verde y picolinato de cromo, con un complejo de 12 vitaminas y 6 minerales.\nModo de uso: disolver una porción, según la indicación del envase, en un vaso con agua o bebida vegetal. Consumir según la indicación del envase o de un profesional de la salud.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/xls-biopronat-spirulina-te-verde-700g/",
+    "https://naturistaacosta.com/producto/xl-s-700-gr-biopronat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/XL-S-Biopronat-adelgazar.jpg",
+      "pagina": "https://www.hebevital.com.co/product/xls-biopronat-spirulina-te-verde-700g/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/08/Xl-S-700-Gr-Biopronat.png",
+      "pagina": "https://naturistaacosta.com/producto/xl-s-700-gr-biopronat/"
+    }
+  ],
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "estado": "revisar",
+  "nota": "desde catálogo (workflow) | rechazada por el revisor (ronda 3): cruce o composición sin confirmar"
+}

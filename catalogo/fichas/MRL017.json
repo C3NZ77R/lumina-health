@@ -1,0 +1,25 @@
+{
+  "codigo": "MRL017",
+  "nombre": "Litio (Lithii) Mineralin gotas x 30 ml",
+  "presentacion": "Solución oral x 30 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Esencia mineral Lithii (Litio) de la marca Mineralin.\nPresentación: solución oral x 30 ml. Contiene Lithium carbonicum.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://tu.mineralin.com.co/producto/oficinal-lithii-litio30-ml/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://tu.mineralin.com.co/wp-content/uploads/2022/07/LITHII-1.png",
+      "pagina": "https://tu.mineralin.com.co/producto/oficinal-lithii-litio30-ml/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

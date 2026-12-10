@@ -1,0 +1,28 @@
+{
+  "codigo": "NTF020",
+  "nombre": "Kadein Extracto Gotas Naturfar 60 ml",
+  "presentacion": "Frasco gotero x 60 ml",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Kadein Extracto de Naturfar, producto en gotas a base de semilla de castaño de Indias.\nPresentación: frasco de gotas por 60 ml.\nComposición declarada: semilla de castaño de Indias.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/kadein-extracto-x-60-ml-naturfar/",
+    "https://www.hebevital.com.co/product/kadein-naturfar-60ml-gotas/",
+    "https://naturfar.co/product/kadein-extracto-x-60-ml/",
+    "https://www.naturalia.com.co/kadein-x-60-ml-naturfar"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/07/Kadein-Extracto-x-60-ml.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/kadein-extracto-x-60-ml-naturfar/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

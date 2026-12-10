@@ -1,0 +1,25 @@
+{
+  "codigo": "NLB013",
+  "nombre": "FRC Force NT Labs 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "FRC Force de NT Labs, bebida elaborada a base de borojó y chontaduro.\nPresentación: 500 ml.\nIngredientes mencionados: borojó y chontaduro.\nModo de uso: una copita dosificadora al día, en las mañanas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/frc-force-nt-labs-500ml/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/FRC-nt-labs-energizante.jpg",
+      "pagina": "https://www.hebevital.com.co/product/frc-force-nt-labs-500ml/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

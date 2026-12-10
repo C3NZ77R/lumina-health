@@ -1,0 +1,36 @@
+{
+  "codigo": "HTY071",
+  "nombre": "Potassium 99 mg con Vitaminas y Minerales Healthy America x 60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas (softgels)",
+  "tipo": "suplemento",
+  "registro": "SD2018-0004281",
+  "descripcion": "Potassium 99 mg with Vitamins and Minerals es un suplemento dietario en cápsulas blandas de la marca Healthy America que aporta potasio junto con vitaminas y minerales.\n\nPresentación: frasco por 60 cápsulas blandas (softgels). Tamaño de porción: 2 cápsulas blandas; 30 porciones por envase.\n\nCantidad por porción (2 cápsulas), según la tabla nutricional: vitamina A (como betacaroteno) 5.000 UI, vitamina C (como ácido ascórbico) 60 mg, riboflavina (vitamina B2) 1,7 mg, vitamina B6 (como clorhidrato de piridoxina) 2 mg, ácido pantoténico (como pantotenato de calcio) 5 mg, calcio 250 mg, fósforo 50 mg, magnesio (como óxido de magnesio) 100 mg, zinc (como citrato de zinc) 5 mg y potasio (como gluconato de potasio) 99 mg.\n\nModo de uso: solo para adultos. Tomar dos (2) cápsulas blandas al día con la comida principal. No tomar durante la primera hora de tomar medicamentos. No exceder la porción recomendada.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2018-0004281\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/132462670/Potasio-99-mg-con-Vitaminas-y-Minerales-Healthy-America",
+    "https://media.falabella.com/falabellaCO/132462671_02/w=1500",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20130288"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/397491/644216128006_1_Potassium%20Healthy%20America%2099mg%20%20X%2060%20Capsulas.jpg.jpg",
+      "pagina": "https://www.locatelcolombia.com/644216128006-potassium-healthy-america-99mg--x-60-capsulas/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/132462671_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/132462670/Potasio-99-mg-con-Vitaminas-y-Minerales-Healthy-America"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/146829734_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/146829733/potasio-99-mg-con-vitaminas-y-minerales-x-60-u"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "Sitio oficial no disponible (dominio estacionado); composición y uso de Falabella (texto + tabla nutricional del envase). Peso y medidas estimados según brief. Ojo: algunos vendedores publican este producto con otros registros (RSA-0036190-2025, SD2021-0001451-R1, SD2019-0004485); se usó el verificado."
+}

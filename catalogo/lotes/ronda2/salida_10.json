@@ -1,0 +1,648 @@
+[
+ {
+  "codigo": "FRE043",
+  "incluir": false,
+  "motivo": "Único candidato exacto con texto truncado: sin composición ni modo de uso para 350 caracteres."
+ },
+ {
+  "codigo": "FRE044",
+  "incluir": false,
+  "motivo": "Ningún candidato de 25 sobres con bombonera; combo o presentación sin ficha."
+ },
+ {
+  "codigo": "FRE045",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Cre-C Malteada Vainilla Natural Freshly 400 g",
+  "nombre_corto": "Cre-C Malteada Vainilla Freshly 400g",
+  "presentacion": "Polvo, 400 g",
+  "tipo": "alimento",
+  "descripcion": "Cre-C Malteada Vainilla de la marca Natural Freshly: alimento en polvo sabor vainilla, con proteína de soya, vitaminas y minerales, para complementar la alimentación diaria de niños a partir de 4 años.\nPresentación: 400 g en polvo.\nComposición: proteína de soya, vitaminas y minerales, entre ellos hierro, zinc, magnesio y ácido fólico. Publicado como libre de gluten y lactosa, con 0% de colesterol.\nModo de uso: mezclar el polvo con agua o leche para preparar un batido, 1 vez al día.\nAdvertencias: para niños a partir de 4 años.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.5,
+  "largo_cm": 11,
+  "ancho_cm": 11,
+  "alto_cm": 15
+ },
+ {
+  "codigo": "FRE046",
+  "incluir": false,
+  "motivo": "El candidato de 300 g solo declara marca y presentación; sin datos suficientes para la descripción."
+ },
+ {
+  "codigo": "FRE047",
+  "incluir": true,
+  "candidatos": [
+   3,
+   4
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Cre-C Multivitamínico Jarabe Natural Freshly 240 ml",
+  "nombre_corto": "Cre-C Jarabe Multivit. Freshly 240ml",
+  "presentacion": "Jarabe, frasco de 240 ml",
+  "tipo": "alimento",
+  "descripcion": "Cre-C Multivitamínico Jarabe de la marca Natural Freshly: alimento líquido con miel de abejas, polen y vitaminas, de uso oral.\nPresentación: frasco de 240 ml.\nComposición: miel de abejas, polen, jalea real, mangostino, zinc y vitaminas B1 y B6, entre otros. Publicado como libre de gluten y de lactosa.\nModo de uso: tomar 1 cucharada (aproximadamente 5 a 10 ml) al día, preferiblemente con alimento. Agitar bien antes de usar. Guardar en lugar fresco y seco, lejos de la luz directa.\nAdvertencias: no usar en caso de alergia a alguno de sus componentes (miel, polen u otros). No exceder la dosis. Consulte a su médico antes de utilizar este producto.",
+  "registro": "NSA-000527-2016",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "FRE048",
+  "incluir": false,
+  "motivo": "Crema con CBD; los candidatos con 80 g no traen modo de uso ni datos suficientes sin promesas de salud."
+ },
+ {
+  "codigo": "FRE049",
+  "incluir": true,
+  "candidatos": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Crema de Árnica Natural Freshly 60 g",
+  "nombre_corto": "Crema de Árnica Natural Freshly 60g",
+  "presentacion": "Crema, 60 g",
+  "tipo": "cosmetico",
+  "descripcion": "Crema de Árnica de la marca Natural Freshly, de aplicación sobre la piel.\nPresentación: crema de 60 g.\nComposición: Arnica montana como ingrediente destacado.\nCaracterísticas: crema de aroma suave y rápida absorción.\nModo de uso: aplicar sobre la piel limpia en el área deseada, con ligeros masajes con la yema de los dedos, hasta su absorción.\nAdvertencias: solo para uso externo. Evitar el contacto con los ojos y las mucosas.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 6
+ },
+ {
+  "codigo": "FRE050",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Crema de Azucena con Q10 Natural Freshly 60 g",
+  "nombre_corto": "Crema Azucena Q10 Natural Freshly 60g",
+  "presentacion": "Crema, 60 g",
+  "tipo": "cosmetico",
+  "descripcion": "Crema de Azucena de la marca Natural Freshly, crema cosmética con extracto de azucena y coenzima Q10 para rostro, cuello y manos.\nPresentación: tarro de 60 g.\nComposición: extracto de pétalos de azucena y coenzima Q10.\nCaracterísticas: hidrata y suaviza la piel; textura ligera, de fácil absorción y sensación sin grasa.\nModo de uso: aplicar una pequeña cantidad sobre la piel limpia y seca, 2 veces al día (mañana y noche), masajeando suavemente en círculos hasta su completa absorción.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 6
+ },
+ {
+  "codigo": "FRE051",
+  "incluir": true,
+  "candidatos": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Crema de Caléndula Natural Freshly 60 g",
+  "nombre_corto": "Crema Caléndula Natural Freshly 60g",
+  "presentacion": "Crema tópica, pote de 60 g",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Crema de Caléndula de la marca Natural Freshly, crema de uso tópico a base de extracto de caléndula.\nPresentación: pote de 60 g.\nComposición: extracto de flores de caléndula.\nCaracterísticas: textura ligera y de rápida absorción.\nModo de uso: aplicar una pequeña cantidad sobre la piel limpia y seca, masajear suavemente hasta su completa absorción y repetir 2 o 3 veces al día según necesidad.\nAdvertencias: consulte a su médico antes de utilizar este producto y evite automedicarse. Siga las recomendaciones de un profesional de la salud.",
+  "registro": "PFT2023-0002211-R1",
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 6
+ },
+ {
+  "codigo": "FRE052",
+  "incluir": true,
+  "candidatos": [
+   0,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "logo-8.jpg"
+  ],
+  "nombre": "Crema de Castaño de Indias Natural Freshly 60 g",
+  "nombre_corto": "Crema Castaño de Indias Freshly 60g",
+  "presentacion": "Crema, pote de 60 g",
+  "tipo": "cosmetico",
+  "descripcion": "Crema de Castaño de Indias de la marca Natural Freshly, crema de uso externo con extracto de castaño de indias.\nPresentación: pote de 60 g.\nComposición publicada (parcial): Aesculus hippocastanum extract, glycerin, cetyl alcohol, paraffinum liquidum, stearic acid, petrolatum, menthol, fragance, camphor, triethanolamine, entre otros.\nModo de uso: limpiar y secar bien la piel, aplicar una capa fina en las piernas, desde los tobillos hacia arriba, con masajes ascendentes. Usar 2 a 3 veces al día según necesidad.\nAdvertencias: solo para uso externo. Evitar el contacto con los ojos o áreas sensibles.",
+  "registro": "NSOC62782-14CO",
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 6
+ },
+ {
+  "codigo": "FRE053",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Crema Colágeno y Elastina Natural Freshly 60 g",
+  "nombre_corto": "Crema Colágeno Elastina Freshly 60g",
+  "presentacion": "Crema, 60 g",
+  "tipo": "cosmetico",
+  "descripcion": "Crema de Colágeno y Elastina de la marca Natural Freshly, crema cosmética para rostro, manos y cuerpo.\nPresentación: frasco de 60 g.\nComposición publicada: extracto de Ricinus communis (higuerilla), ubiquinona, colágeno, elastina, biotina y queratina.\nCaracterísticas: hidrata la piel; fórmula ligera, de rápida absorción y fácil aplicación.\nModo de uso: aplicar una cantidad moderada en rostro, manos o cuerpo, con movimientos circulares y masaje suave hasta su total absorción. Puede usarse en la rutina de día y de noche.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 6
+ },
+ {
+  "codigo": "FRE054",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "logo-8.jpg"
+  ],
+  "nombre": "Crema Concha de Nácar Q10 Natural Freshly 60 g",
+  "nombre_corto": "Crema Concha de Nácar Freshly 60g",
+  "presentacion": "Crema, pote de 60 g",
+  "tipo": "cosmetico",
+  "descripcion": "Crema Concha de Nácar de la marca Natural Freshly, crema cosmética con polvo de concha de nácar y coenzima Q10.\nPresentación: pote de 60 g.\nComposición publicada (parcial): nácar, ácido esteárico, alcohol cetílico, glicerina, metilparabeno, propilparabeno, óxido de zinc, ubiquinona, vaselina, paraffinum liquidum, entre otros.\nCaracterísticas: hidrata y suaviza la piel; textura ligera de rápida absorción.\nModo de uso: aplicar una pequeña cantidad sobre la piel limpia y seca y masajear con movimientos circulares hasta su completa absorción, dos veces al día.",
+  "registro": "NSOC51172-12CO",
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 6
+ },
+ {
+  "codigo": "FRE055",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Crema de Ortiga Natural Freshly 60 g",
+  "nombre_corto": "Crema de Ortiga Natural Freshly 60g",
+  "presentacion": "Crema, 60 g",
+  "tipo": "cosmetico",
+  "descripcion": "Crema de Ortiga de la marca Natural Freshly, crema cosmética con extractos de ortiga para el cuidado de la piel de rostro, manos y cuerpo.\nPresentación: frasco de 60 g.\nComposición: extractos de ortiga como ingrediente destacado.\nCaracterísticas: hidrata y suaviza la piel; fórmula ligera de rápida absorción, para uso diario.\nModo de uso: aplicar una pequeña cantidad de crema en la zona deseada y masajear suavemente hasta su total absorción, de 1 a 2 veces al día.",
+  "registro": "NSOC37990-10CO",
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 6
+ },
+ {
+  "codigo": "FRE056",
+  "incluir": false,
+  "motivo": "Sin modo de uso y composición incompleta en los textos; datos insuficientes."
+ },
+ {
+  "codigo": "FRE057",
+  "incluir": false,
+  "motivo": "El candidato de 12 sobres hallado es veterinario o ambiguo; riesgo de producto distinto."
+ },
+ {
+  "codigo": "FRE058",
+  "incluir": false,
+  "motivo": "Existen versiones distintas de la jalea 190 g (alimento y fitoterapéutico) con registro sin verificar; pedir etiqueta."
+ },
+ {
+  "codigo": "FRE059",
+  "incluir": false,
+  "motivo": "Los candidatos de 300 g publican composiciones y registros contradictorios (uno vencido); pedir etiqueta."
+ },
+ {
+  "codigo": "FRE060",
+  "incluir": false,
+  "motivo": "Texto del candidato truncado sin modo de uso, otro publica composición contradictoria; datos insuficientes."
+ },
+ {
+  "codigo": "FRE061",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Digestar Max Forte Natural Freshly 50 cápsulas",
+  "nombre_corto": "Digestar Max Forte Freshly 50 Cáps",
+  "presentacion": "Frasco con 50 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Digestar Max Forte de la marca Natural Freshly, producto fitoterapéutico en cápsulas a base de plantas.\nPresentación: frasco con 50 cápsulas.\nComposición: boldo 150 mg, cáscara sagrada 150 mg, psyllium 100 mg y sen 50 mg.\nModo de uso: adultos, tomar 1 o 2 cápsulas 2 veces al día.\nAdvertencias: no usar en caso de hipersensibilidad a los componentes, estados inflamatorios u obstructivos del tracto digestivo, apendicitis u obstrucción biliar, ni durante el embarazo y la lactancia. No exceder el consumo. Si los síntomas persisten, consultar al médico.",
+  "registro": "PFT2020-0002695",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FRE062",
+  "incluir": false,
+  "motivo": "Los candidatos no publican composición ni advertencias del jarabe; datos insuficientes."
+ },
+ {
+  "codigo": "FRE063",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Digestar Fibra Psyllium Natural Freshly 300 g",
+  "nombre_corto": "Digestar Fibra Psyllium Freshly 300g",
+  "presentacion": "Frasco con 300 g en polvo",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Digestar Fibra Psyllium de la marca Natural Freshly, fibra de psyllium en polvo para consumo oral.\nPresentación: frasco de 300 g.\nComposición: fibra de psyllium.\nModo de uso: disolver una cucharada (aproximadamente 10 g) en un vaso con agua o jugo natural y consumir una o dos veces al día, preferiblemente antes de las comidas. Beber suficiente agua durante el día.\nAdvertencias: consulte a su médico antes de utilizar este producto y evite automedicarse. Siga las recomendaciones de un profesional de la salud.",
+  "registro": "PFM2024-0001449-R1",
+  "venta_formula": false,
+  "peso_kg": 0.4,
+  "largo_cm": 11,
+  "ancho_cm": 11,
+  "alto_cm": 14
+ },
+ {
+  "codigo": "FRE064",
+  "incluir": false,
+  "motivo": "Sin composición ni modo de uso en los candidatos de 30 cápsulas y hay una versión alimento con otro registro."
+ },
+ {
+  "codigo": "FRE065",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "logo-8.jpg"
+  ],
+  "nombre": "Diuremax Ortiga 500 mg Natural Freshly 50 cápsulas",
+  "nombre_corto": "Diuremax Freshly 500mg 50 Cápsulas",
+  "presentacion": "Frasco con 50 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Diuremax de la marca Natural Freshly, cápsulas de ortiga fáciles de consumir.\nPresentación: frasco con 50 cápsulas.\nComposición: ortiga (Urtica dioica L.), polvo seco de hojas, 500 mg por cápsula.\nModo de venta: venta libre.\nModo de uso: tomar 1 o 2 cápsulas, de acuerdo con la dosis indicada en el empaque o según la orientación de un profesional de la salud.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FRE066",
+  "incluir": true,
+  "candidatos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "logo-8.jpg"
+  ],
+  "nombre": "Diuremax Ortiga 500 mg Natural Freshly 50 cápsulas",
+  "nombre_corto": "Diuremax Freshly 500mg 50 Cápsulas",
+  "presentacion": "Frasco con 50 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Diuremax de la marca Natural Freshly, cápsulas de ortiga fáciles de consumir.\nPresentación: frasco con 50 cápsulas.\nComposición: ortiga (Urtica dioica L.), polvo seco de hojas, 500 mg por cápsula.\nModo de venta: venta libre.\nModo de uso: tomar 1 o 2 cápsulas, de acuerdo con la dosis indicada en el empaque o según la orientación de un profesional de la salud.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FRE067",
+  "incluir": false,
+  "motivo": "El único candidato exacto no tiene texto descriptivo."
+ },
+ {
+  "codigo": "FRE068",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Esencia Floral Ansiepaz Natural Freshly 25 ml",
+  "nombre_corto": "Esencia Ansiepaz Freshly 25ml",
+  "presentacion": "Gotas, frasco de 25 ml",
+  "tipo": "desconocido",
+  "descripcion": "Esencia Floral Ansiepaz de la marca Natural Freshly, gotas de esencias florales.\nPresentación: frasco de 25 ml.\nComposición: esencias florales.\nModo de uso: niños y adultos, de 7 a 13 gotas debajo de la lengua, 3 veces al día.\nAdvertencias: no usar en caso de hipersensibilidad a alguno de sus componentes. No consumir en estado de embarazo y lactancia. Conservar en un lugar fresco y seco, alejado de aparatos electrónicos o eléctricos. Mantener fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FRE069",
+  "incluir": false,
+  "motivo": "Texto truncado sin modo de uso ni advertencias; datos insuficientes."
+ },
+ {
+  "codigo": "FRE070",
+  "incluir": true,
+  "candidatos": [
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Esencia Bon Feliz Natural Freshly 25 ml",
+  "nombre_corto": "Esencia Bon Feliz Freshly 25ml",
+  "presentacion": "Gotas, frasco de 25 ml",
+  "tipo": "desconocido",
+  "descripcion": "Esencia Bon Feliz de la marca Natural Freshly, producto en gotas con extractos herbales.\nPresentación: frasco de 25 ml en gotas.\nComposición: extractos herbales.\nModo de uso: diluir las gotas en un poco de agua o jugo, siguiendo la dosis indicada en la etiqueta o la recomendación de un profesional.\nAdvertencias: no exceder la dosis sugerida. No usar en embarazo o lactancia sin supervisión médica. Mantener fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FRE071",
+  "incluir": false,
+  "motivo": "Solo hay nombre, tamaño y dosis; no alcanza para 350 caracteres sin promesas."
+ },
+ {
+  "codigo": "FRE072",
+  "incluir": true,
+  "candidatos": [
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Esencia Floral Bon Nervin Natural Freshly 25 ml",
+  "nombre_corto": "Esencia Bon Nervin Freshly 25ml",
+  "presentacion": "Gotas, frasco de 25 ml",
+  "tipo": "desconocido",
+  "descripcion": "Esencia Bon Nervin de la marca Natural Freshly, esencia floral en gotas.\nPresentación: frasco de 25 ml.\nComposición: fórmula líquida de esencia floral.\nModo de uso: niños y adultos, de 7 a 13 gotas debajo de la lengua, 3 veces al día, o según indicación de un profesional.\nAdvertencias: no exceder la dosis recomendada. Mantener fuera del alcance de los niños. No usar en embarazo o lactancia sin supervisión médica.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FRE073",
+  "incluir": true,
+  "candidatos": [
+   1,
+   2,
+   4
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Esencia Floral Bon Relax Natural Freshly 25 ml",
+  "nombre_corto": "Esencia Bon Relax Freshly 25ml",
+  "presentacion": "Gotas, frasco de 25 ml",
+  "tipo": "desconocido",
+  "descripcion": "Bon Relax de la marca Natural Freshly, esencia floral europea en gotas.\nPresentación: frasco gotero de 25 ml.\nComposición: fórmula a base de extractos florales europeos.\nModo de uso: tomar 4 gotas debajo de la lengua o diluidas en agua, 3 veces al día. La dosis puede repetirse según necesidad.\nAdvertencias: apto para adultos y jóvenes. Usar según prescripción médica.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FRE074",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Esencia Floral Bon Rescate Natural Freshly 25 ml",
+  "nombre_corto": "Esencia Bon Rescate Freshly 25ml",
+  "presentacion": "Gotas, frasco de 25 ml",
+  "tipo": "desconocido",
+  "descripcion": "Bon Rescate de la marca Natural Freshly, esencia floral en gotas basada en las esencias florales europeas.\nPresentación: frasco gotero de 25 ml.\nComposición: extractos de esencias florales.\nModo de uso: tomar 4 gotas directamente debajo de la lengua o diluidas en agua, 3 veces al día. La dosis puede repetirse según necesidad.\nAdvertencias: recomendado para mayores de 12 años.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FRE075",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2,
+   4,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Esencia Floral Bon Sleep Natural Freshly 25 ml",
+  "nombre_corto": "Esencia Bon Sleep Freshly 25ml",
+  "presentacion": "Gotas, frasco de 25 ml",
+  "tipo": "desconocido",
+  "descripcion": "Esencia Floral Bon Sleep de la marca Natural Freshly, gotas de esencias florales.\nPresentación: frasco de 25 ml.\nComposición: segunda dilución de macerado natural de flores.\nModo de uso: niños y adultos, de 7 a 13 gotas debajo de la lengua antes de acostarse.\nAdvertencias: no usar en caso de hipersensibilidad a alguno de sus componentes. Conservar en un lugar seco y fresco. Mantener fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FRE076",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Esencia Floral Bon Sleep Relax Natural Freshly 25 ml",
+  "nombre_corto": "Esencia Bon Sleep Relax Freshly 25ml",
+  "presentacion": "Gotas, frasco de 25 ml",
+  "tipo": "desconocido",
+  "descripcion": "Esencia Floral Bon Sleep Relax de la marca Natural Freshly, asociación de esencias florales en gotas.\nPresentación: frasco de 25 ml.\nComposición: esencias florales.\nModo de uso: niños y adultos, de 7 a 13 gotas debajo de la lengua antes de acostarse.\nAdvertencias: no usar en caso de hipersensibilidad a alguno de sus componentes. No consumir en estado de embarazo y lactancia. Conservar en un lugar seco y fresco, alejado de aparatos electrónicos o eléctricos. Mantener fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FRE077",
+  "incluir": false,
+  "motivo": "Textos truncados sin modo de uso; además hay una versión alimento distinta."
+ },
+ {
+  "codigo": "FRE078",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Esencia Floral Echinacea Natural Freshly 25 ml",
+  "nombre_corto": "Esencia Echinacea Freshly 25ml",
+  "presentacion": "Gotas, frasco de 25 ml",
+  "tipo": "desconocido",
+  "descripcion": "Esencia Floral Echinacea de la marca Natural Freshly, esencia floral europea en gotas.\nPresentación: frasco de 25 ml, en gotas para tomar debajo de la lengua.\nComposición: esencia floral de Echinacea.\nModo de uso: niños y adultos, de 7 a 13 gotas debajo de la lengua, 3 veces al día.\nAdvertencias: consérvese en un lugar seco y fresco. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FRE079",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Esencia Floral Estrella de Belén Natural Freshly 25 ml",
+  "nombre_corto": "Esencia Estrella de Belén Freshly 25ml",
+  "presentacion": "Gotas, frasco de 25 ml",
+  "tipo": "desconocido",
+  "descripcion": "Esencia Estrella de Belén de la marca Natural Freshly, esencia floral en gotas.\nPresentación: frasco de 25 ml.\nComposición: macerado natural de flores.\nModo de uso: adultos y niños, de 7 a 13 gotas debajo de la lengua, 3 veces al día.\nAdvertencias: almacenar en un lugar fresco y seco, fuera del alcance de los niños. No usar si hay alergia conocida a alguno de los componentes.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FRE080",
+  "incluir": false,
+  "motivo": "Los candidatos solo traen el nombre; sin datos para la descripción."
+ },
+ {
+  "codigo": "FRE082",
+  "incluir": false,
+  "motivo": "Solo hay tamaño y dosis; no alcanza para 350 caracteres sin promesas."
+ },
+ {
+  "codigo": "FRE083",
+  "incluir": false,
+  "motivo": "Ningún candidato es Grip Out."
+ },
+ {
+  "codigo": "FRE085",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Finacid Reflu Caléndula Natural Freshly 360 ml",
+  "nombre_corto": "Finacid Reflu Freshly 360ml",
+  "presentacion": "Suspensión oral, 360 ml",
+  "tipo": "desconocido",
+  "descripcion": "Finacid Reflu con Caléndula de la marca Natural Freshly, suspensión oral de uso interno.\nPresentación: 360 ml.\nComposición: contiene caléndula y menta ripiera. Publicado como libre de azúcar.\nModo de uso: agitar antes de usar. Tomar 1 cucharada (15 ml) de 2 a 3 veces al día, preferiblemente después de las comidas.\nAdvertencias: puede ser consumido por adultos y adolescentes según recomendación. No exceder la dosis recomendada.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "FRE088",
+  "incluir": false,
+  "motivo": "La composición del candidato está truncada; datos insuficientes."
+ },
+ {
+  "codigo": "FRE089",
+  "incluir": false,
+  "motivo": "El candidato de 50 cápsulas usa otro nombre (Artritflex) y no trae datos suficientes."
+ },
+ {
+  "codigo": "FRE091",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "FreshlyPausia Max Forte Natural Freshly 50 cápsulas",
+  "nombre_corto": "FreshlyPausia Max Forte 50 Cáps",
+  "presentacion": "Frasco con 50 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "FreshlyPausia Max Forte de la marca Natural Freshly, suplemento dietario en cápsulas.\nPresentación: frasco con 50 cápsulas.\nComposición: isoflavonas de soya, calcio coral, vitamina D3, vitamina E, colágeno, biotina y zinc.\nModo de venta: venta libre.\nModo de uso: consumir según recomendación médica o nutricional.\nAdvertencias: no consumir en estado de embarazo y lactancia. No exceder la dosis diaria indicada.",
+  "registro": "SD2026-0002296-R1",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FRE093",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Gel Lubricante Íntimo FreshlyPausia Freshly 30 g",
+  "nombre_corto": "Gel Íntimo FreshlyPausia Freshly 30g",
+  "presentacion": "Tubo de 30 g",
+  "tipo": "desconocido",
+  "descripcion": "Gel Lubricante Íntimo FreshlyPausia V de la marca Natural Freshly, gel de uso femenino para la zona íntima.\nPresentación: tubo de 30 g.\nComposición: elaborado con ingredientes como soya, ñame silvestre y manzanilla.\nCaracterísticas: hidrata y lubrica; textura ligera y de rápida absorción.\nModo de uso: aplicar una pequeña cantidad en la zona íntima, externa o interna, tantas veces como sea necesario. Puede usarse diariamente o antes de la actividad íntima.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.08,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 12
+ }
+]

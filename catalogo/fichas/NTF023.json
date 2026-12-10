@@ -1,0 +1,42 @@
+{
+  "codigo": "NTF023",
+  "nombre": "Naturflora Probióticos + Prebióticos Naturfar x 60 Cápsulas",
+  "presentacion": "Frasco x 60 cápsulas duras",
+  "tipo": "suplemento",
+  "registro": "SD2019-0004404",
+  "descripcion": "Naturflora de Laboratorios Naturfar es un suplemento dietario en cápsulas duras que combina un microorganismo probiótico con fibras prebióticas.\n\nPresentación: frasco por 60 cápsulas (20 porciones de 3 cápsulas).\n\nCada cápsula contiene: Bacillus coagulans 50 mg (equivalente a 100 millones de UFC), Plantago psyllium (cáscara de las semillas en polvo) 150 mg y Avena sativa (semillas en polvo) 100 mg. Por porción de 3 cápsulas: 6,7 kcal; carbohidratos totales 1,5 g; Bacillus coagulans 150 mg (300 millones de UFC); Plantago psyllium 450 mg; Avena sativa 300 mg.\n\nModo de uso: tomar 1 cápsula 3 veces al día, con las comidas.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños. Almacenar en un lugar fresco y seco, protegido de la luz, a temperatura no mayor de 30 °C.\n\nRegistro sanitario INVIMA: SD2019-0004404\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://naturfar.co/product/naturflora-cpsulas-x-60/",
+    "https://www.falabella.com.co/falabella-co/product/152713101/naturflora-60cap-probioticos",
+    "https://drogueriaverdeynatural.com/tienda/naturflora-capsulas-naturcol/",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20139839"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://naturfar.co/wp-content/uploads/2023/05/Naturflora-caps-60.jpg",
+      "pagina": "https://naturfar.co/product/naturflora-cpsulas-x-60/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/152713102_01/w=1500,h=1500,fit=pad",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/152713101/naturflora-60cap-probioticos"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/152713102_02/w=1500,h=1500,fit=pad",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/152713101/naturflora-60cap-probioticos"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://media.falabella.com/falabellaCO/152713102_03/w=1500,h=1500,fit=pad",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/152713101/naturflora-60cap-probioticos"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "Composición y tabla leídas de la foto de la etiqueta (imagen 3, Falabella) y Droguería Verde y Natural. No se copiaron las proclamas de salud del sitio oficial."
+}

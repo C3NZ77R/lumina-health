@@ -1,0 +1,40 @@
+{
+  "codigo": "HTY091",
+  "nombre": "Vitamina A y D con Bilberry Healthy America x 100 softgels",
+  "presentacion": "100 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Suplemento dietario en cápsulas blandas de vitamina A 10.000 UI y vitamina D 400 UI con extracto de bilberry de la marca Healthy America.\nPresentación: 100 cápsulas blandas.\nComposición: vitamina A (10.000 UI), vitamina D3 (400 UI) y extracto de fruta de bilberry.\nModo de uso: solo adultos. Tomar 1 cápsula al día con la comida.\nAdvertencias: Solo para adultos. No exceder la dosis recomendada.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://secure.carulla.com/vitamina-a-con-vitamina-d-healthy-america-100145548-mp/p",
+    "https://healthy-america.com.co/products/vita-a-10-000-d-400-iu-plus-bilberry-100-softgels"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/14324036/vitamina-a-con-vitamina-d-healthy-america.jpg",
+      "pagina": "https://secure.carulla.com/vitamina-a-con-vitamina-d-healthy-america-100145548-mp/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/135_1_f9e84123-2fe6-4644-b3a5-874b0fb2fd39.jpg",
+      "pagina": "https://healthy-america.com.co/products/vita-a-10-000-d-400-iu-plus-bilberry-100-softgels"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/135_2.jpg",
+      "pagina": "https://healthy-america.com.co/products/vita-a-10-000-d-400-iu-plus-bilberry-100-softgels"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/135_3.jpg",
+      "pagina": "https://healthy-america.com.co/products/vita-a-10-000-d-400-iu-plus-bilberry-100-softgels"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

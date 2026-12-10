@@ -1,0 +1,30 @@
+{
+  "codigo": "NTF028",
+  "nombre": "Pomada de Caléndula Naturfar x 10 g",
+  "presentacion": "Pomada x 10 g",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Pomada de Caléndula x 10 g de la marca Naturfar.\nPresentación: pomada x 10 g.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://supermercadonaturista.com/calendula-pomada-naturfar-373.html"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://supermercadonaturista.com/430-large_default/calendula-pomada-naturfar.jpg",
+      "pagina": "https://supermercadonaturista.com/calendula-pomada-naturfar-373.html"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://supermercadonaturista.com/3762-large_default/calendula-pomada-naturfar.jpg",
+      "pagina": "https://supermercadonaturista.com/calendula-pomada-naturfar-373.html"
+    }
+  ],
+  "peso_kg": 0.03,
+  "largo_cm": 5,
+  "ancho_cm": 5,
+  "alto_cm": 3,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

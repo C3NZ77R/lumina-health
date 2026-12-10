@@ -1,0 +1,31 @@
+{
+  "codigo": "BIO027",
+  "nombre": "Colágeno Marino Hidrolizado Biopronat jarabe 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Colágeno Marino Hidrolizado de Biopronat en jarabe, suplemento líquido.\nPresentación: frasco x 500 ml.\nComponentes principales: colágeno marino hidrolizado, péptidos bioactivos, vitaminas y minerales.\nModo de consumo: agitar antes de usar. Tomar dos cucharadas (30 ml) al día, preferiblemente en ayunas o después del desayuno. Puede mezclarse con agua, jugo o batido natural.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/colageno-marino-hidrolizado-biopronat-500-ml/",
+    "https://naturistaacosta.com/producto/colageno-marino-biopronat-jarabe-500ml/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/COLAGENO-MARINO-JBE-X-500ML-biopronat.webp",
+      "pagina": "https://www.hebevital.com.co/product/colageno-marino-hidrolizado-biopronat-500-ml/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/07/Colageno-Marino-Biopronat-Jarabe-500ml.png",
+      "pagina": "https://naturistaacosta.com/producto/colageno-marino-biopronat-jarabe-500ml/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

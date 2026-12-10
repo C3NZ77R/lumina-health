@@ -1,0 +1,30 @@
+{
+  "codigo": "BOT079",
+  "nombre": "Creatina Monohidratada Botanitas x 300 g",
+  "presentacion": "Lata x 300 g",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Creatina Monohidratada de Botanitas, suplemento dietario con creatina en polvo para preparar solución oral.\nPresentación: lata por 300 g.\nComposición: creatina monohidratada 300 g.\nModo de uso: disolver la dosis indicada en agua u otra bebida de su preferencia, mezclar hasta integrar y consumir de forma constante, manteniendo una ingesta suficiente de líquidos. Ajustar el consumo según el criterio de su nutricionista o médico.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://molinatural.com/producto/creatina-monohidratada-300-gr-botanitas/",
+    "https://ecofarma.co/producto/botanitas-suplemento-dietario-con-creatina-polvo-p-sln-oral-lata-x-300-g/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/32_e252bc4b-1e97-4313-ae78-2047adced466.jpg",
+      "pagina": "https://botanitas.com/products/creatina-monohidratada"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://molinatural.com/wp-content/uploads/2025/11/Agregar-un-titulo-5-2.png",
+      "pagina": "https://molinatural.com/producto/creatina-monohidratada-300-gr-botanitas/"
+    }
+  ],
+  "peso_kg": 0.45,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 14,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

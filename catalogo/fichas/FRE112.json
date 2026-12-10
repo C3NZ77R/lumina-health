@@ -1,0 +1,36 @@
+{
+  "codigo": "FRE112",
+  "nombre": "Jabón en Barra Carbón Activado Natural Freshly 90 g",
+  "presentacion": "Barra de 90 g",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Jabón vegetal en barra con carbón activado de la marca Natural Freshly.\nPresentación: barra de 90 g.\nComposición destacada: carbón activado.\nCaracterísticas cosméticas: limpia los poros, absorbe el exceso de grasa, controla el brillo y deja la piel suave, fresca y de aspecto mate. Pensado para pieles mixtas a grasas.\nModo de uso: humedezca la barra, haga espuma entre las manos o aplíquela sobre la piel húmeda, masajee suavemente en las zonas con brillo y enjuague por completo.\nAdvertencias: puede usarse a diario si la piel lo tolera; en piel sensible, alternar cada dos días.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7707232093628-jabon-natural-freshly-carbon-act-x-90g/p",
+    "https://tiendaonline.puntoscolombia.com/jabon-natural-freshly-carbon-activado-x-90g-431522/p",
+    "https://www.hebevital.com.co/product/jabon-carbon-activado-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/239965/7707232093628_1_JABON-NATURAL-FRESHLY-CARBON-ACTIVADO-X-90G.jpg",
+      "pagina": "https://www.locatelcolombia.com/7707232093628-jabon-natural-freshly-carbon-act-x-90g/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/239966/7707232093628_2_JABON-NATURAL-FRESHLY-CARBON-ACTIVADO-X-90G.jpg",
+      "pagina": "https://www.locatelcolombia.com/7707232093628-jabon-natural-freshly-carbon-act-x-90g/p"
+    },
+    {
+      "archivo": "3.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/jarbon-de-carbon-activado-para-control-de-acne.webp",
+      "pagina": "https://www.hebevital.com.co/product/jabon-carbon-activado-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 10,
+  "ancho_cm": 8,
+  "alto_cm": 3,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

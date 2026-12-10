@@ -1,0 +1,54 @@
+{
+  "codigo": "FUN027",
+  "nombre": "Levadura de Cerveza Funat x 100 tabletas",
+  "presentacion": "Frasco x 100 tabletas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Levadura de cerveza en tabletas de la marca Funat, con vitaminas.\nPresentación: frasco por 100 tabletas.\nComposición: levadura de cerveza (475 mg por tableta), vitamina B1, vitamina B2, vitamina B6 y vitamina C.\nModo de uso: adultos, tomar 1 tableta tres veces al día, media hora antes de las comidas.\nAdvertencias: mantener fuera del alcance de los niños. Puede causar hipersensibilidad. No consumir en estado de embarazo y lactancia.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tiendaonline.puntoscolombia.com/levadura-de-cerveza-funat-x-100-capsulas-431797/p",
+    "https://drogueriaverdeynatural.com/tienda/levadura-de-cerveza-funat/",
+    "https://funat.co/producto/levadura-de-cerveza-100-tabletas/",
+    "https://naturalmente.com.co/producto/levadura-de-cerveza-x-100-funat/",
+    "https://www.locatelcolombia.com/7706849110445-levadura-de-cerveza-funat-x-100-capsulas/p",
+    "https://www.hebevital.com.co/product/levadura-de-cerveza-funat-100-tabletas-vitamina-b-vitamina-c-para-energia-piel-y-cabello/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://puntoscolombia.vteximg.com.br/arquivos/ids/24004040/image-4c64b6ba8db8490ebb4034f12d5f7173.jpg",
+      "pagina": "https://tiendaonline.puntoscolombia.com/levadura-de-cerveza-funat-x-100-capsulas-431797/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://puntoscolombia.vteximg.com.br/arquivos/ids/24004042/image-706f62b7c9a5462e90cc4ed8ee5b6980.jpg",
+      "pagina": "https://tiendaonline.puntoscolombia.com/levadura-de-cerveza-funat-x-100-capsulas-431797/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://puntoscolombia.vteximg.com.br/arquivos/ids/24004041/image-97e0e96f2e274807800c53a97acc2920.jpg",
+      "pagina": "https://tiendaonline.puntoscolombia.com/levadura-de-cerveza-funat-x-100-capsulas-431797/p"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/levaduradecerveza100tabletas_7706849110445_1_1200x1200_VITAMINASYSUPLEMENTOS_funat_col.jpg",
+      "pagina": "https://funat.co/producto/levadura-de-cerveza-100-tabletas/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/levadura-cerveza-etiqabierta.jpg",
+      "pagina": "https://funat.co/producto/levadura-de-cerveza-100-tabletas/"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://naturalmente.com.co/wp-content/uploads/2022/12/LEVADURA-DE-CERVEZA-TABLETA-100-FRENT-MARRON.jpg",
+      "pagina": "https://naturalmente.com.co/producto/levadura-de-cerveza-x-100-funat/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

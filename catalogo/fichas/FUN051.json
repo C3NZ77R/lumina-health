@@ -1,0 +1,51 @@
+{
+  "codigo": "FUN051",
+  "nombre": "Té Matcha en polvo Funat 100 g",
+  "presentacion": "Bolsa x 100 g en polvo",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Té matcha de la marca Funat: té verde en polvo.\nPresentación: 100 g en polvo.\nComposición: té verde matcha en polvo, sin colorantes ni conservantes.\nElaboración: antes de ser cosechadas, las hojas de té verde se ponen a la sombra.\nModo de uso: adicionar media cucharadita en un pocillo con agua y dejar reposar de 3 a 5 minutos antes de consumir. Sirve para bebidas frías o calientes.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/te-matcha-por-100-g-funat-bolsa/",
+    "https://www.hebevital.com.co/product/te-matcha-funat-100g/",
+    "https://funat.co/producto/te-matcha-100-g-2/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/412732/7706849111091_1_Te-Verde-Funat-Matcha-X-100g.jpg",
+      "pagina": "https://www.locatelcolombia.com/7706849111091-te-verde-funat-matcha-x-100g/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/412733/7706849111091_2_Te-Verde-Funat-Matcha-X-100g.jpg",
+      "pagina": "https://www.locatelcolombia.com/7706849111091-te-verde-funat-matcha-x-100g/p"
+    },
+    {
+      "archivo": "3.webp",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/04/Te-Matcha-100-g-Funat.webp",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/te-matcha-por-100-g-funat-bolsa/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/TE-MATCHA-FUNAT-NUEVA-IMAGEN.jpg",
+      "pagina": "https://www.hebevital.com.co/product/te-matcha-funat-100g/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/TE-MATCHA-FUNAT-NUEVA-IMAGEN-INFORMACION-NUTRICIONAL.jpg",
+      "pagina": "https://www.hebevital.com.co/product/te-matcha-funat-100g/"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/tematcha100g_7706849118502_1_1200x1200_ALIMENTACIONSALUDABLE_funat_col-1.jpg",
+      "pagina": "https://funat.co/producto/te-matcha-100-g-2/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 6,
+  "alto_cm": 18,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

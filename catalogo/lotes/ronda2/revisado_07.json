@@ -1,0 +1,641 @@
+[
+ {
+  "codigo": "NLB027",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Fibra Linaza, Té Matcha y Espirulina NT Labs 450 g",
+  "nombre_corto": "Fibra Linaza Té Matcha NT Labs 450g",
+  "presentacion": "Bolsa doy pack de 450 g",
+  "tipo": "alimento",
+  "descripcion": "Fibra de Linaza + Té Matcha + Espirulina + Uva Verde + Moringa de la marca NT Labs: mezcla en polvo que combina cinco ingredientes, para preparar en agua o jugo.\nPresentación: bolsa doy pack de 450 g.\nComposición: linaza, té matcha, espirulina, uva verde y moringa.\nModo de uso: disolver 2 cucharadas en agua o jugo, 2 veces al día, como parte de la rutina diaria.",
+  "registro": "NSA-0011031-2021",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "aprobado": true,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NLB033",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Colágeno Marino Hidrolizado Collagen-O NT Labs 700 g",
+  "nombre_corto": "Colágeno Marino Collagen-O NT Labs 700g",
+  "presentacion": "Polvo, 700 g",
+  "tipo": "desconocido",
+  "descripcion": "Colágeno Marino Hidrolizado COLLAGEN-O de la marca NT Labs, producto en polvo a base de colágeno hidrolizado.\nPresentación: 700 g en polvo.\nComposición: colágeno marino hidrolizado, zinc, calcio, citrato de magnesio y vitamina D3.\nModo de uso: disolver 2 cucharadas soperas en agua, leche o el jugo de su preferencia y consumir 2 veces al día.\nRecomendación: mantener una hidratación adecuada.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "aprobado": true,
+  "retener_privado": "Registro publicado corresponde a mezcla de suero de leche y almendras; composición sin cantidades, confirmar etiqueta."
+ },
+ {
+  "codigo": "NLB050",
+  "incluir": false,
+  "motivo": "Solo hay bolsas de 450 g y 700 g; ningún candidato es la caja de 20 sachets.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NLB052",
+  "incluir": false,
+  "motivo": "Ningún candidato es Vitamina E 1000 de NT Labs.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NTF005",
+  "incluir": false,
+  "motivo": "La bodega indica cápsula blanda y sin selenio; los candidatos son Biotina + Zinc + Selenio en cápsula dura. Confirmar etiqueta.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NTF006",
+  "incluir": false,
+  "motivo": "Producto correcto pero el texto no alcanza para 350 caracteres sin relleno (sin modo de uso ni advertencias).",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NTF007",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "NATURFAR-LOGO.png"
+  ],
+  "nombre": "Caléndula Extracto en Gotas Naturfar 60 ml",
+  "nombre_corto": "Caléndula Gotas Naturfar 60 ml",
+  "presentacion": "Frasco gotero de 60 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Caléndula Extracto de la marca Naturfar, producto fitoterapéutico en gotas elaborado con flores de caléndula.\nPresentación: frasco por 60 ml.\nComposición: flores de caléndula y vehículo c.s.p.\nModo de uso: tomar de 20 a 30 gotas, 3 veces al día.\nAdvertencias: no usar en caso de hipersensibilidad a los componentes.\nCondición de venta: producto de venta libre.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Registro publicado sin ficha oficial; confirmar etiqueta."
+ },
+ {
+  "codigo": "NTF010",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   3
+  ],
+  "imagenes_excluir": [
+   "NATURFAR-LOGO.png",
+   "Cicalen-Gel-Oral-360ml-Naturfar.jpg"
+  ],
+  "nombre": "Cicalen Gel Oral Naturfar 240 ml",
+  "nombre_corto": "Cicalen Gel Oral Naturfar 240 ml",
+  "presentacion": "Frasco de gel oral por 240 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Cicalen Gel Oral de la marca Naturfar, producto en gel para consumo por vía oral elaborado con extracto de flores de caléndula.\nPresentación: frasco de 240 ml.\nComposición: cada 100 ml contienen extracto hidroalcohólico 1:1 de flores de caléndula 20 g.\nModo de uso: 1 cucharadita (5 ml) 3 o 4 veces al día.\nCondición de venta: producto de venta libre.\nAdvertencias: para más información consulte a su médico o especialista.",
+  "registro": "PFT2022-0000046-R2",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NTF012",
+  "incluir": false,
+  "motivo": "Los candidatos son Cloruro de Magnesio + Colágeno + Vitamina C; la bodega no lo declara. Confirmar etiqueta antes de publicar.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NTF013",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Colágeno Hidrolizado + Vitamina C Naturfar 60 Cápsulas",
+  "nombre_corto": "Colágeno + Vit C Naturfar 60 cáps",
+  "presentacion": "Frasco con 60 cápsulas duras",
+  "tipo": "suplemento",
+  "descripcion": "Colágeno Hidrolizado + Vitamina C de la marca Naturfar, suplemento dietario en cápsulas.\nPresentación: frasco con 60 cápsulas duras.\nComposición: colágeno hidrolizado y vitamina C.\nVía de administración: oral.\nModo de uso: tomar 2 cápsulas cada 12 horas.\nCondición de venta: producto de venta libre.\nAdvertencias: consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Registro oficial solo cubre caja x10 y no nombra la marca Naturfar; dosis distintas entre tiendas."
+ },
+ {
+  "codigo": "NTF014",
+  "incluir": false,
+  "motivo": "Solo hay gotas de 60 ml; ninguna publicación de 100 tabletas.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NTF016",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "NATURFAR-LOGO.png"
+  ],
+  "nombre": "Jarabe de Jengibre Naturfar 240 ml",
+  "nombre_corto": "Jarabe de Jengibre Naturfar 240 ml",
+  "presentacion": "Frasco de jarabe por 240 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Jarabe de Jengibre de la marca Naturfar, producto fitoterapéutico elaborado con jengibre (Zingiber officinale).\nPresentación: frasco de jarabe por 240 ml.\nComposición: extracto hidroalcohólico de jengibre.\nModo de uso: tomar 1 cucharada (15 ml) 3 veces al día.\nCondición de venta: producto de venta libre.\nAdvertencias: para más información consulte a su médico o especialista.",
+  "registro": "PFT2023-0002933",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NTF017",
+  "incluir": false,
+  "motivo": "Ningún candidato es Kadein Gel de 60 g.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NTF018",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "imagenes_excluir": [
+   "NATURFAR-LOGO.png"
+  ],
+  "nombre": "Kadein Castaño de Indias Naturfar 30 Cápsulas",
+  "nombre_corto": "Kadein Naturfar 30 cápsulas",
+  "presentacion": "Blíster por 30 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Kadein de la marca Naturfar, producto fitoterapéutico en cápsulas a base de castaño de indias.\nPresentación: blíster por 30 cápsulas.\nComposición: polvo de semilla de castaño de indias.\nVía de administración: oral.\nModo de uso: tomar 1 cápsula, 3 veces al día.\nCondición de venta: producto de venta libre.\nAdvertencias: consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "aprobado": true,
+  "retener_privado": "Registro dudoso: varios números publicados sin ficha oficial; confirmar etiqueta."
+ },
+ {
+  "codigo": "NTF019",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "NATURFAR-LOGO.png"
+  ],
+  "nombre": "Kadein Castaño de Indias Naturfar 60 Cápsulas",
+  "nombre_corto": "Kadein Naturfar 60 cápsulas",
+  "presentacion": "Frasco con 60 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Kadein de la marca Naturfar, producto en cápsulas a base de castaño de indias (Aesculus hippocastanum).\nPresentación: frasco con 60 cápsulas.\nComposición: polvo de semilla de castaño de indias.\nModo de uso: 1 cápsula, 3 veces al día. Venta libre.\nAdvertencias: no consumir en caso de hipersensibilidad a los componentes de la planta, embarazo, lactancia, hipertensión arterial o insuficiencia renal, ni en menores de 10 años. No exceder las dosis indicadas.\nConservación: en lugar fresco y seco, a menos de 30 ºC y fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Registro dudoso: varios números publicados sin ficha oficial; confirmar etiqueta."
+ },
+ {
+  "codigo": "NTF020",
+  "incluir": false,
+  "motivo": "Dosis contradictorias entre tiendas (20-30 vs 50-55 gotas), registros distintos sin ficha y texto insuficiente.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NTF021",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "NATURFAR-LOGO.png"
+  ],
+  "nombre": "Laxplux Naturfar 8 Tabletas",
+  "nombre_corto": "Laxplux Naturfar 8 tabletas",
+  "presentacion": "Blíster por 8 tabletas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Laxplux de la marca Naturfar, producto fitoterapéutico en tabletas elaborado con plantas.\nPresentación: blíster por 8 tabletas.\nComposición: boldo (Peumus boldus), cáscara sagrada (Rhamnus purshiana), ruibarbo (Rheum officinale) y sen (Cassia angustifolia).\nModo de uso: tomar 2 tabletas en la mañana y 2 tabletas en la noche, durante 2 días.\nCondición de venta: producto de venta libre.\nAdvertencias: para más información consulte a su médico o especialista.",
+  "registro": "PFM2026-0000228-R2",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "aprobado": true,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NTF024",
+  "incluir": false,
+  "motivo": "La única publicación de 100 tabletas tiene texto truncado e insuficiente; la del fabricante mezcla tintura y tabletas.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NTF028",
+  "incluir": false,
+  "motivo": "Sin publicación propia de 10 g: texto dice 10 mg y la foto es de 50 g.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NTF029",
+  "incluir": false,
+  "motivo": "Sin publicación propia de 25 g: texto dice 25 mg y la foto es de 50 g.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NTF030",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "NATURFAR-LOGO.png"
+  ],
+  "nombre": "Pomada de Caléndula Naturfar 50 g",
+  "nombre_corto": "Pomada Caléndula Naturfar 50 g",
+  "presentacion": "Pomada de 50 g",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Pomada de Caléndula de la marca Naturfar, producto de aplicación sobre la piel elaborado con extracto de caléndula (Calendula officinalis).\nPresentación: pomada por 50 g.\nComposición: extracto oleoso de caléndula (equivalente a 3,2 g de flores secas de caléndula) 18 ml.\nModo de uso: aplicar una capa delgada en el área de 1 a 3 veces al día.\nCondición de venta: producto de venta libre.\nAdvertencias: para más información consulte a su médico o especialista.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.1,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 5,
+  "aprobado": true,
+  "retener_privado": "Registro publicado sin ficha oficial; confirmar etiqueta y cantidad de la composición."
+ },
+ {
+  "codigo": "NTF032",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "NATURFAR-LOGO.png"
+  ],
+  "nombre": "Valepass Forte Gotas Naturfar 60 ml",
+  "nombre_corto": "Valepass Forte Gotas Naturfar 60 ml",
+  "presentacion": "Frasco gotero de 60 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Valepass Forte de la marca Naturfar, producto fitoterapéutico en extracto líquido para tomar en gotas, elaborado con valeriana, passiflora y toronjil.\nPresentación: frasco por 60 ml.\nComposición: valeriana, passiflora y toronjil.\nModo de uso: tomar de 20 a 30 gotas, 3 veces al día.\nCondición de venta: producto de venta libre.\nLaboratorio: Naturfar.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Registro publicado sin ficha oficial y fuente sin advertencias para un sedante; confirmar etiqueta."
+ },
+ {
+  "codigo": "NTF035",
+  "incluir": false,
+  "motivo": "El INVIMA publica el registro de Valesan como vencido; verificar con la bodega.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NTF037",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "NATURFAR-LOGO.png",
+   "Jarabe-De-Zerotox-240Ml-NATUFAR.jpg"
+  ],
+  "nombre": "Zerotox Jarabe de Hiedra Naturfar 120 ml",
+  "nombre_corto": "Zerotox Jarabe Hiedra Naturfar 120 ml",
+  "presentacion": "Frasco de jarabe por 120 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Zerotox de la marca Naturfar, jarabe de hiedra para consumo por vía oral.\nPresentación: frasco por 120 ml.\nComposición: cada 100 ml contienen extracto seco de hiedra 4,8:1, 0,7 g.\nCondición de venta: producto de venta libre.\nAdvertencias: no usar en caso de hipersensibilidad a los componentes de la planta. Consulte a un profesional de la salud antes de usarlo y no se automedique.",
+  "registro": "PFM2022-0001933-R1",
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NTF039",
+  "incluir": false,
+  "motivo": "Única publicación de 120 g con texto truncado, solo indicaciones terapéuticas; datos insuficientes.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "MRL002",
+  "incluir": false,
+  "motivo": "Los candidatos son geles de árnica y apitoxina, no gotas de 30 ml.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "MRL003",
+  "incluir": false,
+  "motivo": "No se distingue entre árnica homeopática (MHS sin ficha) y esencia floral; datos de composición insuficientes.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "MRL004",
+  "incluir": false,
+  "motivo": "Belladona D3 de clasificación dudosa (homeopático o esencia floral), sin ficha oficial; datos insuficientes.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "MRL006",
+  "incluir": false,
+  "motivo": "Ningún candidato es Cartílago 3D en 60 cápsulas.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "MRL010",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Cúrcuma Molida Mineralin 60 g",
+  "nombre_corto": "Cúrcuma Molida Mineralin 60 g",
+  "presentacion": "Bolsa de 60 g",
+  "tipo": "alimento",
+  "descripcion": "Cúrcuma molida pura de la marca Mineralin, alimento en polvo. La cúrcuma, también llamada azafrán de la India, es una planta nativa del suroeste de la India, de la misma familia del jengibre.\nPresentación: 60 g.\nIngredientes: cúrcuma molida pura, sin conservantes ni colorantes.\nModo de uso: para dar color y sabor a carnes, sopas, guisos, salsas, pastas, vinagretas, arroz, ensaladas y platos tradicionales.",
+  "registro": "NSA-005172-2018",
+  "venta_formula": false,
+  "peso_kg": 0.1,
+  "largo_cm": 12,
+  "ancho_cm": 4,
+  "alto_cm": 16,
+  "aprobado": true,
+  "retener_privado": null
+ },
+ {
+  "codigo": "MRL012",
+  "incluir": false,
+  "motivo": "Registros homeopáticos distintos sin ficha y publicaciones casi solo con promesas de salud.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "MRL013",
+  "incluir": false,
+  "motivo": "Registro homeopático sin ficha oficial; composición y modo de uso insuficientes para una ficha segura.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "MRL020",
+  "incluir": false,
+  "motivo": "La presentación en polvo no declara composición; solo hay promesas de salud.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "MRL021",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "sales-de-schussler-x-60-capsulas-mineralin-que-contiene.jpg",
+   "Sales-de-Schussler-Esencia-Mineral-x-60-capsulas-Mineralin-1.png"
+  ],
+  "nombre": "Sales de Schussler Mineralin 60 Cápsulas",
+  "nombre_corto": "Sales de Schussler Mineralin 60 cáps",
+  "presentacion": "60 cápsulas",
+  "tipo": "desconocido",
+  "descripcion": "Sales de Schussler de Laboratorios Mineralin, combinación de sales minerales en cápsulas formulada bajo el concepto de la bioquímica de Schüssler.\nPresentación: 60 cápsulas.\nComposición: Calcarea phosphorica, Ferrum phosphoricum, Kali phosphoricum, Natrum phosphoricum, Magnesia phosphorica, Kali muriaticum, Natrum muriaticum, Calcarea sulphurica, Natrum sulphuricum, Kali sulphuricum, Calcarea fluorica y Silicea.\nVía de administración: oral.\nCondición de venta: venta libre.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado y tipo de producto dudoso; confirmar etiqueta."
+ },
+ {
+  "codigo": "MRL022",
+  "incluir": false,
+  "motivo": "Gotas de registro homeopático sin ficha; datos insuficientes y textos con promesas de salud.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "MRL023",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "Silimarina-Esencia-Floral-x-100-capsulas-Mineralin-1.png"
+  ],
+  "nombre": "Silimarina Mineralin 100 Cápsulas",
+  "nombre_corto": "Silimarina Mineralin 100 cápsulas",
+  "presentacion": "100 cápsulas",
+  "tipo": "desconocido",
+  "descripcion": "Silimarina de la marca Mineralin en cápsulas, de la línea Esencias Floral. La silimarina es el principal compuesto activo del cardo mariano, una planta ampliamente utilizada.\nPresentación: por 100 cápsulas.\nComposición: extracto de cardo mariano rico en silimarina.\nModo de uso: tomar 1 cápsula con agua, media hora antes de las comidas, 3 veces al día.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "Sin registro; composición de una sola tienda y dosis contradictorias; confirmar etiqueta."
+ },
+ {
+  "codigo": "MRL024",
+  "incluir": false,
+  "motivo": "Tabacum D3 homeopático sin ficha oficial, promocionado para dejar de fumar; datos insuficientes.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "MRL025",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "Te-Verde-Jengibre-Y-Canela-polvo-x-300g-Mineralin-1.png"
+  ],
+  "nombre": "Té Verde Jengibre y Canela Mineralin 300 g",
+  "nombre_corto": "Té Verde Jengibre Canela Mineralin 300g",
+  "presentacion": "Polvo, 300 g",
+  "tipo": "alimento",
+  "descripcion": "Té Verde Jengibre y Canela de la marca Mineralin, mezcla en polvo lista para preparar bebidas calientes o frías.\nPresentación: 300 g.\nIngredientes: almidón hidrolizado de maíz, extracto de té verde, extracto de canela, ácido cítrico (conservante), extracto de jengibre, ácido ascórbico (antioxidante), dióxido de silicio (antiaglutinante), estevia (edulcorante) y ácido fumárico (acidulante).\nModo de uso: mezclar una cucharadita en agua caliente o fría y consumir una o dos veces al día.",
+  "registro": "NSA-0018140-2024",
+  "venta_formula": false,
+  "peso_kg": 0.35,
+  "largo_cm": 15,
+  "ancho_cm": 8,
+  "alto_cm": 22,
+  "aprobado": true,
+  "retener_privado": null
+ },
+ {
+  "codigo": "MRL026",
+  "incluir": false,
+  "motivo": "No es claro si la bodega envía el té verde limón simple o la versión con flor de jamaica; la publicación exacta casi no tiene datos.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "MRL029",
+  "incluir": false,
+  "motivo": "No se distingue entre Apium 3D y el alimento con vitaminas y minerales Apium.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "MRL030",
+  "incluir": false,
+  "motivo": "Solo hay gotas de 30 ml; ninguna publicación declara 3D en 100 cápsulas.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "MRL031",
+  "incluir": false,
+  "motivo": "Ninguna publicación declara la dilución 3D que exige el nombre de bodega.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "MRL033",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2,
+   4
+  ],
+  "imagenes_excluir": [
+   "vitamina-D3-2000-ui-magnesio-mineralin-x-60-capsulas-composicion-nutricional.jpg"
+  ],
+  "nombre": "Vitamina D3 2000 UI con Magnesio Mineralin 60 Cápsulas",
+  "nombre_corto": "Vit D3 2000 UI + Mg Mineralin 60 cáps",
+  "presentacion": "60 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Vitamina D3 2000 UI con Magnesio de Laboratorio Mineralin, suplemento dietario en cápsulas formulado para complementar la alimentación con estos dos nutrientes.\nPresentación: 60 cápsulas.\nComposición por cápsula: vitamina D3 2000 UI y magnesio 80 mg.\nVía de administración: oral, en cápsulas, dentro de la rutina diaria.\nAdvertencias: tomar alejada 2 horas de los medicamentos recetados por el médico.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Registro sin ficha oficial; dosis alta (2000 UI, hasta 3 al día), posible venta bajo fórmula."
+ },
+ {
+  "codigo": "MRL035",
+  "incluir": false,
+  "motivo": "El nombre y las publicaciones implican indicación para ansiedad; composición insuficiente.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "MRL036",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "Logo-Laboratorio-Mineralin.png"
+  ],
+  "nombre": "Esencia Floral Rescate Mineralin Gotas 30 ml",
+  "nombre_corto": "Esencia Rescate Mineralin Gotas 30 ml",
+  "presentacion": "Frasco con gotero de 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Esencia Floral Rescate de la marca Mineralin, preparación líquida de esencias florales en gotas orales.\nPresentación: frasco de 30 ml con gotero.\nComposición: combinación de cinco esencias florales: clemátide, impaciencia, heliantemo, cerasífera y estrella de Belén.\nVía de administración: oral.\nAdvertencias: para más información consulte a su médico o especialista.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Sin número de registro en la fuente; confirmar etiqueta."
+ }
+]

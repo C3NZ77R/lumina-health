@@ -1,0 +1,29 @@
+{
+  "codigo": "SIS058",
+  "nombre": "Vitamina C 1000 mg Rose Hips Natural Systems x 60 Softgels",
+  "presentacion": "Envase x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Vitamin C 1000 mg with Rose Hips es un suplemento dietario en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 60 cápsulas blandas.\nComposición: vitamina C (1000 mg según el nombre del producto) con rose hips. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-vitamin-c-1-000-mg-with-rose-hips-60-softgels-mns/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Vitamin-C-1000-mg-Rose-Hips-X-60-Softgels-vista-frontal.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-vitamin-c-1-000-mg-with-rose-hips-60-softgels-mns/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Vitamin-C-1000-mg-Rose-HipsX-60-Softegels-vista-posterior.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-vitamin-c-1-000-mg-with-rose-hips-60-softgels-mns/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

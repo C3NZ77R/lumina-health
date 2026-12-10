@@ -1,0 +1,19 @@
+{
+  "codigo": "PRO015",
+  "nombre": "Bi Pro Classic Vainilla x 3 lb",
+  "presentacion": "Envase x 3 lb",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Bi Pro Classic de Nutramerican, proteína de suero de leche en polvo sabor vainilla.\nPresentación: 3 lb (1362 g).\nSegún el fabricante, es una proteína de suero de alta pureza y concentración, con mínimos niveles de grasa y lactosa.\nUso sugerido según el fabricante: mezclar 26 g (1/2 medida) en 300 ml (10 oz) de agua o en la bebida de preferencia y consumir inmediatamente después de entrenar o entre comidas. Si el entrenamiento es nocturno, usar después de entrenar y con el desayuno. Incluye medidor (cuchara dosificadora).\nAdvertencias según el fabricante: no reemplaza ninguna comida. Los requerimientos de proteína varían según el peso corporal, el nivel de actividad física y la salud general de cada persona.",
+  "fuentes_descripcion": [
+    "https://secure.carulla.com/bipro-classic-vainilla-3-lb-proteina-103506008-mp/p"
+  ],
+  "imagenes": [],
+  "peso_kg": 1.5,
+  "largo_cm": 16,
+  "ancho_cm": 16,
+  "alto_cm": 22,
+  "estado": "ficha_lista",
+  "nota": "Sin registro verificado: no incluido. La tienda trae cifras de proteína, calorías y porciones contradictorias entre sí (40 g vs 20 g por porción, 16 servicios): omitidas hasta ver la etiqueta. | Revisión 2: el texto sale de la tienda, no de la etiqueta; «según la etiqueta» cambiado a «según el fabricante». Sin registro (sin_verificar).",
+  "ficha_corta": false
+}

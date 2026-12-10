@@ -1,0 +1,284 @@
+[
+ {
+  "codigo": "LIS068",
+  "veredicto": "ok",
+  "evidencia": "Tono, pigmentos, modo de uso y prueba de sensibilidad coinciden con la página lissia.com.co; sin promesas; sin registro (invima sin_verificar).",
+  "accion": "sin cambios"
+ },
+ {
+  "codigo": "LIS069",
+  "veredicto": "ok",
+  "evidencia": "Idem LIS068; tono 9-0 coincide con la fuente.",
+  "accion": "sin cambios"
+ },
+ {
+  "codigo": "LIS070",
+  "veredicto": "ok",
+  "evidencia": "Idem LIS068; tono 9-1 coincide con la fuente.",
+  "accion": "sin cambios"
+ },
+ {
+  "codigo": "LIS071",
+  "veredicto": "ok",
+  "evidencia": "Idem LIS068; tono 9-2 coincide (nombre acortado sin «Rubio» por límite de 39 caracteres).",
+  "accion": "sin cambios"
+ },
+ {
+  "codigo": "LIS075",
+  "veredicto": "corregida",
+  "evidencia": "260 ml, uso y efectos cosméticos coinciden con la fuente; registro NSOC07680-02CO = invima.csv (con). El texto repetía «tratamiento» (PROHIBIDAS).",
+  "accion": "Quitado «tratamiento» de la descripción; se mantiene privado del nombre."
+ },
+ {
+  "codigo": "LIS076",
+  "veredicto": "corregida",
+  "evidencia": "560 ml, 12 extractos y modo de uso coinciden; el texto traía «tratamiento» y «ayuda a devolverle sus propiedades naturales».",
+  "accion": "Reescrito sin «tratamiento» ni «ayuda»; privado del nombre se mantiene."
+ },
+ {
+  "codigo": "LIS081",
+  "veredicto": "corregida",
+  "evidencia": "260 ml = 260 GR de bodega (misma cifra, se usa ml de la fuente); uso coincide. Traía «ayudan», «aumenta la vitalidad» y «mascarilla capilar» (no está en la fuente).",
+  "accion": "Reescrito sin esas expresiones; nombre y texto ya en ml."
+ },
+ {
+  "codigo": "LIS085",
+  "veredicto": "corregida",
+  "evidencia": "Texto coincide con la página; «libre de sal*» lleva asterisco sin aclaración en la fuente.",
+  "accion": "Quitado «libre de sal»."
+ },
+ {
+  "codigo": "LIS086",
+  "veredicto": "corregida",
+  "evidencia": "Tono, kit (tinte 60 g, emulsión 60 g, fijador 10 g), Phytoscreen Gold y modo de uso coinciden con la página; el texto traía «ayudan», «mejoran visiblemente» y «tratamiento fijador», que disparan PROHIBIDAS/RECLAMOS.",
+  "accion": "Reescrito sin esas palabras (retención del color; «fijador de color 10 g»)."
+ },
+ {
+  "codigo": "LIS088",
+  "veredicto": "corregida",
+  "evidencia": "Tono, kit (tinte 60 g, emulsión 60 g, fijador 10 g), Phytoscreen Gold y modo de uso coinciden con la página; el texto traía «ayudan», «mejoran visiblemente» y «tratamiento fijador», que disparan PROHIBIDAS/RECLAMOS.",
+  "accion": "Reescrito sin esas palabras (retención del color; «fijador de color 10 g»)."
+ },
+ {
+  "codigo": "LIS089",
+  "veredicto": "corregida",
+  "evidencia": "Tono, kit (tinte 60 g, emulsión 60 g, fijador 10 g), Phytoscreen Gold y modo de uso coinciden con la página; el texto traía «ayudan», «mejoran visiblemente» y «tratamiento fijador», que disparan PROHIBIDAS/RECLAMOS.",
+  "accion": "Reescrito sin esas palabras (retención del color; «fijador de color 10 g»)."
+ },
+ {
+  "codigo": "LIS090",
+  "veredicto": "corregida",
+  "evidencia": "Tono, kit (tinte 60 g, emulsión 60 g, fijador 10 g), Phytoscreen Gold y modo de uso coinciden con la página; el texto traía «ayudan», «mejoran visiblemente» y «tratamiento fijador», que disparan PROHIBIDAS/RECLAMOS.",
+  "accion": "Reescrito sin esas palabras (retención del color; «fijador de color 10 g»)."
+ },
+ {
+  "codigo": "LIS091",
+  "veredicto": "corregida",
+  "evidencia": "Tono, kit (tinte 60 g, emulsión 60 g, fijador 10 g), Phytoscreen Gold y modo de uso coinciden con la página; el texto traía «ayudan», «mejoran visiblemente» y «tratamiento fijador», que disparan PROHIBIDAS/RECLAMOS.",
+  "accion": "Reescrito sin esas palabras (retención del color; «fijador de color 10 g»)."
+ },
+ {
+  "codigo": "LIS092",
+  "veredicto": "corregida",
+  "evidencia": "Tono, kit (tinte 60 g, emulsión 60 g, fijador 10 g), Phytoscreen Gold y modo de uso coinciden con la página; el texto traía «ayudan», «mejoran visiblemente» y «tratamiento fijador», que disparan PROHIBIDAS/RECLAMOS.",
+  "accion": "Reescrito sin esas palabras (retención del color; «fijador de color 10 g»)."
+ },
+ {
+  "codigo": "LIS093",
+  "veredicto": "corregida",
+  "evidencia": "Tono, kit (tinte 60 g, emulsión 60 g, fijador 10 g), Phytoscreen Gold y modo de uso coinciden con la página; el texto traía «ayudan», «mejoran visiblemente» y «tratamiento fijador», que disparan PROHIBIDAS/RECLAMOS.",
+  "accion": "Reescrito sin esas palabras (retención del color; «fijador de color 10 g»)."
+ },
+ {
+  "codigo": "LIS094",
+  "veredicto": "corregida",
+  "evidencia": "Tono, kit (tinte 60 g, emulsión 60 g, fijador 10 g), Phytoscreen Gold y modo de uso coinciden con la página; el texto traía «ayudan», «mejoran visiblemente» y «tratamiento fijador», que disparan PROHIBIDAS/RECLAMOS.",
+  "accion": "Reescrito sin esas palabras (retención del color; «fijador de color 10 g»)."
+ },
+ {
+  "codigo": "LIS095",
+  "veredicto": "corregida",
+  "evidencia": "Tono, kit (tinte 60 g, emulsión 60 g, fijador 10 g), Phytoscreen Gold y modo de uso coinciden con la página; el texto traía «ayudan», «mejoran visiblemente» y «tratamiento fijador», que disparan PROHIBIDAS/RECLAMOS.",
+  "accion": "Reescrito sin esas palabras (retención del color; «fijador de color 10 g»)."
+ },
+ {
+  "codigo": "LIS096",
+  "veredicto": "corregida",
+  "evidencia": "Tono, kit (tinte 60 g, emulsión 60 g, fijador 10 g), Phytoscreen Gold y modo de uso coinciden con la página; el texto traía «ayudan», «mejoran visiblemente» y «tratamiento fijador», que disparan PROHIBIDAS/RECLAMOS.",
+  "accion": "Reescrito sin esas palabras (retención del color; «fijador de color 10 g»)."
+ },
+ {
+  "codigo": "LIS098",
+  "veredicto": "corregida",
+  "evidencia": "115 ml y modo de uso coinciden; la alegación de filtro solar/protección de radiaciones no es cosmética básica y dispara RECLAMOS («proteger»).",
+  "accion": "Quitada la alegación de filtro solar."
+ },
+ {
+  "codigo": "LIS099",
+  "veredicto": "corregida",
+  "evidencia": "Tono, kit (tinte 60 g, emulsión 60 g, fijador 10 g), Phytoscreen Gold y modo de uso coinciden con la página; el texto traía «ayudan», «mejoran visiblemente» y «tratamiento fijador», que disparan PROHIBIDAS/RECLAMOS.",
+  "accion": "Reescrito sin esas palabras (retención del color; «fijador de color 10 g»)."
+ },
+ {
+  "codigo": "LIS100",
+  "veredicto": "corregida",
+  "evidencia": "Tono, kit (tinte 60 g, emulsión 60 g, fijador 10 g), Phytoscreen Gold y modo de uso coinciden con la página; el texto traía «ayudan», «mejoran visiblemente» y «tratamiento fijador», que disparan PROHIBIDAS/RECLAMOS.",
+  "accion": "Reescrito sin esas palabras (retención del color; «fijador de color 10 g»)."
+ },
+ {
+  "codigo": "LIS101",
+  "veredicto": "sin_fuente",
+  "evidencia": "Bodega «BALSAMO …»; la fuente es una página de «Acondicionador …» (no se acepta como fuente de un código bálsamo).",
+  "accion": "estado = sin_fuente."
+ },
+ {
+  "codigo": "LIS103",
+  "veredicto": "ok",
+  "evidencia": "410 ml, árnica y efecto frío/relax coinciden con la fuente; sin promesas; descripción corta.",
+  "accion": "Sin cambio de texto; marcada ficha_corta (216 caracteres)."
+ },
+ {
+  "codigo": "LIS109",
+  "veredicto": "ok",
+  "evidencia": "Texto coincide con la página (12 aceites, humectación, modo de uso, 425 ml); sin promesas; sin registro (sin_verificar).",
+  "accion": "sin cambios"
+ },
+ {
+  "codigo": "LIS110",
+  "veredicto": "ok",
+  "evidencia": "Texto coincide con la página; registro NSOC19450-23CO = invima.csv (estado con); sin promesas.",
+  "accion": "sin cambios"
+ },
+ {
+  "codigo": "LIS111",
+  "veredicto": "ok",
+  "evidencia": "Ingredientes (liposomas, guaraná, yerba mate, centella, pantenol, biotina, cafeína, vit. E, Capilmax) están en la fuente; promesas de caída/densidad omitidas. Bodega escribe «Hidroxil» y la fuente «Hidroxidil»: se acepta como errata (único shampoo Hidroxidil 425 ml de Lissia).",
+  "accion": "sin cambios"
+ },
+ {
+  "codigo": "LIS112",
+  "veredicto": "sin_fuente",
+  "evidencia": "Bodega «BALSAMO …»; la fuente es una página de «Acondicionador …» (no se acepta como fuente de un código bálsamo).",
+  "accion": "estado = sin_fuente."
+ },
+ {
+  "codigo": "LIS113",
+  "veredicto": "sin_fuente",
+  "evidencia": "Bodega «BALSAMO …»; la fuente es una página de «Acondicionador …» (no se acepta como fuente de un código bálsamo).",
+  "accion": "estado = sin_fuente."
+ },
+ {
+  "codigo": "LIS114",
+  "veredicto": "corregida",
+  "evidencia": "115 ml e ingredientes coinciden; «filtro solar» es alegación de protección sin registro verificado.",
+  "accion": "Quitado «con filtro solar»."
+ },
+ {
+  "codigo": "LIS116",
+  "veredicto": "sin_fuente",
+  "evidencia": "Bodega «BALSAMO …»; la fuente es una página de «Acondicionador …» (no se acepta como fuente de un código bálsamo).",
+  "accion": "estado = sin_fuente."
+ },
+ {
+  "codigo": "LIS117",
+  "veredicto": "sin_fuente",
+  "evidencia": "La página de Lissia del tinte 5 minutos no trae gramos; «x 20 g» (nombre y texto) solo está en la bodega.",
+  "accion": "estado = sin_fuente (cantidad no comprobable)."
+ },
+ {
+  "codigo": "LIS118",
+  "veredicto": "sin_fuente",
+  "evidencia": "La página de Lissia del tinte 5 minutos no trae gramos; «x 20 g» (nombre y texto) solo está en la bodega.",
+  "accion": "estado = sin_fuente (cantidad no comprobable)."
+ },
+ {
+  "codigo": "LIS119",
+  "veredicto": "ok",
+  "evidencia": "Texto coincide con la página (ajo y biotina, modo de uso, 425 ml); promesas de fortalece/crecimiento omitidas; sin registro (sin_verificar).",
+  "accion": "sin cambios"
+ },
+ {
+  "codigo": "LIS120",
+  "veredicto": "ok",
+  "evidencia": "Texto coincide con la página (250 ml, envase práctico, frescura); sin promesas; descripción corta.",
+  "accion": "Sin cambio de texto; marcada ficha_corta."
+ },
+ {
+  "codigo": "LIS121",
+  "veredicto": "ok",
+  "evidencia": "Texto coincide con la página (glicerina, karité, modo de uso, 750 ml); sin promesas.",
+  "accion": "sin cambios"
+ },
+ {
+  "codigo": "LIS122",
+  "veredicto": "ok",
+  "evidencia": "Texto coincide con la página (manzanilla, modo de uso, 750 ml); sin promesas.",
+  "accion": "sin cambios"
+ },
+ {
+  "codigo": "LIS124",
+  "veredicto": "corregida",
+  "evidencia": "410 GR de bodega = 410 ml de la fuente (misma cifra, se usa ml); «filtro solar» es alegación de protección sin registro verificado.",
+  "accion": "Quitado «filtro solar»."
+ },
+ {
+  "codigo": "LIS127",
+  "veredicto": "corregida",
+  "evidencia": "410 gr de bodega = 410 ml de la fuente; uso coincide; «filtro solar» es alegación de protección.",
+  "accion": "Quitado «filtro solar»."
+ },
+ {
+  "codigo": "LIS129",
+  "veredicto": "ok",
+  "evidencia": "Texto coincide con la página; registro NSOC41723-25CO = invima.csv (con); omitidas promesas de fortalece/crecimiento/caída.",
+  "accion": "sin cambios"
+ },
+ {
+  "codigo": "LIS131",
+  "veredicto": "sin_fuente",
+  "evidencia": "La página de Lissia del tinte 5 minutos no trae gramos; «x 20 g» (nombre y texto) solo está en la bodega.",
+  "accion": "estado = sin_fuente (cantidad no comprobable)."
+ },
+ {
+  "codigo": "PRO001",
+  "veredicto": "corregida",
+  "evidencia": "Fuente anterior: Carulla Natural (otro sabor) y Locatel con texto «[VALIDAR…]» y uso distinto (4 onzas). Carulla vainilla 2 lb 910 g sí trae el mismo uso y presentación.",
+  "accion": "«según la etiqueta» -> «según el fabricante»; fuente cambiada a Carulla vainilla 2 lb"
+ },
+ {
+  "codigo": "PRO008",
+  "veredicto": "corregida",
+  "evidencia": "Producto, sabor y libras coinciden con la página de Carulla; uso 26 g en 300 ml, advertencias y descripción coinciden; sin promesas. El texto decía «según la etiqueta» pero la fuente es una tienda.",
+  "accion": "«según la etiqueta» -> «según el fabricante»"
+ },
+ {
+  "codigo": "PRO009",
+  "veredicto": "corregida",
+  "evidencia": "Producto, sabor y libras coinciden con la página de Carulla; uso 26 g en 300 ml, advertencias y descripción coinciden; sin promesas. El texto decía «según la etiqueta» pero la fuente es una tienda.",
+  "accion": "«según la etiqueta» -> «según el fabricante»"
+ },
+ {
+  "codigo": "PRO013",
+  "veredicto": "corregida",
+  "evidencia": "Producto, sabor y libras coinciden con la página de Carulla; uso 26 g en 300 ml, advertencias y descripción coinciden; sin promesas. El texto decía «según la etiqueta» pero la fuente es una tienda.",
+  "accion": "«según la etiqueta» -> «según el fabricante»"
+ },
+ {
+  "codigo": "PRO014",
+  "veredicto": "corregida",
+  "evidencia": "Producto, sabor y libras coinciden con la página de Carulla; uso 26 g en 300 ml, advertencias y descripción coinciden; sin promesas. El texto decía «según la etiqueta» pero la fuente es una tienda.",
+  "accion": "«según la etiqueta» -> «según el fabricante»"
+ },
+ {
+  "codigo": "PRO015",
+  "veredicto": "corregida",
+  "evidencia": "Producto, sabor y libras coinciden con la página de Carulla; uso 26 g en 300 ml, advertencias y descripción coinciden; sin promesas. El texto decía «según la etiqueta» pero la fuente es una tienda.",
+  "accion": "«según la etiqueta» -> «según el fabricante»"
+ },
+ {
+  "codigo": "PRO020",
+  "veredicto": "ok",
+  "evidencia": "Locatel (BiPro Mass vainilla 3 lb): 72 g, 40 g proteína, 19 porciones, sin soya ni caseinatos, modo de uso coinciden; sin registro (sin_verificar).",
+  "accion": "sin cambios"
+ }
+]

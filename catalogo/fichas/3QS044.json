@@ -1,0 +1,25 @@
+{
+  "codigo": "3QS044",
+  "nombre": "C-Bridel Fósforo 3Q 1000 g sabor vainilla",
+  "presentacion": "1000 g, 50 porciones",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "C-Bridel (Fósforo), suplemento de la marca 3Q, sabor artificial a vainilla.\nPresentación: 1000 gramos, 50 porciones.\nSabor: artificial a vainilla.\nComposición declarada por la fuente: fósforo 196 mg, hierro 4,8 mg, calcio 393 mg, vitamina E 3,5 mg y vitamina C 48 mg.\nModo de uso y advertencias: consultar la etiqueta del producto antes de consumirlo.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://alimenticios3q.com/producto/c-bridel-fosforo/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://alimenticios3q.com/wp-content/uploads/2025/08/c-bridel.png",
+      "pagina": "https://alimenticios3q.com/producto/c-bridel-fosforo/"
+    }
+  ],
+  "peso_kg": 1.2,
+  "largo_cm": 14,
+  "ancho_cm": 14,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

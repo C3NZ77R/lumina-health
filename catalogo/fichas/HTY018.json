@@ -1,0 +1,35 @@
+{
+  "codigo": "HTY018",
+  "nombre": "Colágeno Juvenal Healthy America x100 cápsulas",
+  "presentacion": "Frasco x 100 cápsulas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Juvenal Hydrolyzed Collagen Complex with Vitamin C, de Healthy America: colágeno hidrolizado con vitamina C.\nPresentación: 100 cápsulas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/juvenal-hydrolyzed-collagen-healthy-america-100-capsulas/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/juvenal-hydrolyzed-collagen-healthy-america-100-capsulas-1.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/juvenal-hydrolyzed-collagen-healthy-america-100-capsulas/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/juvenal-hydrolyzed-collagen-healthy-america-100-capsulas-2.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/juvenal-hydrolyzed-collagen-healthy-america-100-capsulas/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/juvenal-hydrolyzed-collagen-healthy-america-100-capsulas-3.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/juvenal-hydrolyzed-collagen-healthy-america-100-capsulas/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

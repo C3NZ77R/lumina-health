@@ -1,0 +1,51 @@
+{
+  "codigo": "HTY038",
+  "nombre": "Garcinia Mangostana Healthy America x60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Garcinia Mangostana de Healthy America, suplemento elaborado con extracto estandarizado de Garcinia mangostana, la fruta tropical conocida como mangostán.\nPresentación: 60 cápsulas blandas (softgels).\nComposición: extracto estandarizado de Garcinia mangostana con un contenido de 60% de ácido hidroxicítrico (HCA).\nModo de uso en adultos: tomar una (1) cápsula blanda dos veces al día, con el estómago vacío.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/garcinia-mangostana/",
+    "https://armonianaturaldietshop.com/product/garcinia-mangostana-x-60-softgels-healthy-america/",
+    "https://secure.carulla.com/garcinia-mangostana-healthy-america-60-un-102689204-mp/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2024/11/1000344612.jpg",
+      "pagina": "https://jardinencantadopasto.com/producto/garcinia-mangostana/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2024/11/1000344613.jpg",
+      "pagina": "https://jardinencantadopasto.com/producto/garcinia-mangostana/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2024/11/1000344614.jpg",
+      "pagina": "https://jardinencantadopasto.com/producto/garcinia-mangostana/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://armonianaturaldietshop.com/wp-content/uploads/2021/06/Garcinia-Mangostana-X-60-Softgels-healthy-america-.jpg",
+      "pagina": "https://armonianaturaldietshop.com/product/garcinia-mangostana-x-60-softgels-healthy-america/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/16418303/garcinia-mangostana-healthy-america-60-un.jpg",
+      "pagina": "https://secure.carulla.com/garcinia-mangostana-healthy-america-60-un-102689204-mp/p"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/16418304/garcinia-mangostana-healthy-america-60-un.jpg",
+      "pagina": "https://secure.carulla.com/garcinia-mangostana-healthy-america-60-un-102689204-mp/p"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

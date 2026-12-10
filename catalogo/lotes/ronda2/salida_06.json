@@ -1,0 +1,724 @@
+[
+ {
+  "codigo": "FUN023",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "logo-funat.webp"
+  ],
+  "nombre": "Hepanat Silimarina Funat x 30 cápsulas blandas",
+  "nombre_corto": "Hepanat Silimarina Funat x30 Cápsulas",
+  "presentacion": "Caja x 30 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Hepanat Silimarina de Funat, producto en cápsulas blandas elaborado con extracto de cardo mariano.\nPresentación: caja por 30 cápsulas blandas (softgels).\nComposición: cada cápsula contiene 167 mg de extracto estandarizado de semillas de cardo mariano (Silybum marianum L.) al 80% de silimarina, equivalente a 133,6 mg de silimarina.\nModo de uso: vía oral.\nAdvertencias: consulte a su médico antes de utilizar este producto y evite automedicarse. Siga las recomendaciones de un profesional de la salud.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FUN026",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Levadura de Cerveza Funat en polvo 250 g",
+  "nombre_corto": "Levadura de Cerveza Funat Polvo 250 g",
+  "presentacion": "Polvo x 250 g",
+  "tipo": "alimento",
+  "descripcion": "Levadura de cerveza en polvo de la marca Funat. Es un alimento con contenido de proteínas, vitaminas y minerales, incluidas vitaminas del complejo B.\nPresentación: 250 g en polvo.\nComposición: levadura de cerveza; fuente de proteína vegetal y fibra.\nModo de uso: consumir 1 a 2 cucharadas al día, mezcladas en agua, jugos, batidos, yogur u otras preparaciones.\nAdvertencias: consulte a su médico antes de utilizar este producto y evite automedicarse. Siga las recomendaciones de un profesional de la salud.",
+  "registro": "RSA-0016716-2021",
+  "venta_formula": false,
+  "peso_kg": 0.35,
+  "largo_cm": 10,
+  "ancho_cm": 8,
+  "alto_cm": 18
+ },
+ {
+  "codigo": "FUN027",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "logo-funat.webp"
+  ],
+  "nombre": "Levadura de Cerveza Funat x 100 tabletas",
+  "nombre_corto": "Levadura de Cerveza Funat x100 Tabletas",
+  "presentacion": "Frasco x 100 tabletas",
+  "tipo": "suplemento",
+  "descripcion": "Levadura de cerveza en tabletas de la marca Funat, con vitaminas.\nPresentación: frasco por 100 tabletas.\nComposición: levadura de cerveza (475 mg por tableta), vitamina B1, vitamina B2, vitamina B6 y vitamina C.\nModo de uso: adultos, tomar 1 tableta tres veces al día, media hora antes de las comidas.\nAdvertencias: mantener fuera del alcance de los niños. Puede causar hipersensibilidad. No consumir en estado de embarazo y lactancia.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "FUN030",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   1,
+   3
+  ],
+  "imagenes_excluir": [
+   "OF-DIG-DIC-11.jpg"
+  ],
+  "nombre": "Extracto de Passiflora Funat gotas 60 ml",
+  "nombre_corto": "Extracto Passiflora Funat Gotas 60 ml",
+  "presentacion": "Frasco x 60 ml en gotas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Extracto de passiflora de la marca Funat, producto en presentación líquida para tomar en gotas.\nPresentación: frasco por 60 ml.\nComposición: cada ml contiene polvo de hojas secas de Passiflora incarnata 200 mg; vehículo c.s.p. 1,0 ml.\nModo de uso: la dosis recomendada es de 20 gotas 3 veces al día.\nAdvertencias: producto recomendado para personas mayores de 18 años.",
+  "registro": "PFT2023-0002899",
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FUN031",
+  "incluir": false,
+  "motivo": "Promoción/kit castaño + gel; ningún candidato es ese combo."
+ },
+ {
+  "codigo": "FUN035",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Té Blanco Funat x 30 tisanas",
+  "nombre_corto": "Té Blanco Funat x 30 Tisanas",
+  "presentacion": "Caja x 30 tisanas",
+  "tipo": "alimento",
+  "descripcion": "Té blanco en tisanas de la marca Funat, una mezcla de té blanco (Camellia sinensis) con hierbas y fruta para preparar infusión.\nPresentación: empaque con 30 tisanas.\nComposición: té blanco, manzanilla, toronjil, lechuga, manzana deshidratada y albahaca.\nModo de uso: preparar como infusión, una tisana al día.\nAdvertencias: recomendado para personas mayores de 18 años.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 8
+ },
+ {
+  "codigo": "FUN041",
+  "incluir": false,
+  "motivo": "Composición sin cantidades y dosis/forma contradictorias entre tiendas; datos insuficientes."
+ },
+ {
+  "codigo": "FUN042",
+  "incluir": false,
+  "motivo": "Ningún candidato es x 60 cápsulas (solo x 30)."
+ },
+ {
+  "codigo": "FUN043",
+  "incluir": false,
+  "motivo": "Varias variedades Funat de vinagre de manzana 500 ml con registros distintos; la bodega no indica cuál."
+ },
+ {
+  "codigo": "FUN044",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   3
+  ],
+  "imagenes_excluir": [
+   "logo-funat.webp"
+  ],
+  "nombre": "Antax Caléndula masticable Funat blíster x 10 tabletas",
+  "nombre_corto": "Antax Caléndula Funat Blíster x10 Tab",
+  "presentacion": "Blíster x 10 tabletas masticables",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Antax caléndula masticable de la marca Funat, producto fitoterapéutico en tabletas.\nPresentación: blíster por 10 tabletas masticables.\nComposición: cada tableta contiene 100 mg de extracto hidroalcohólico de flores de caléndula 5:1, equivalente a 500 mg de flor de caléndula.\nModo de uso: la dosis recomendada es tomar 1 tableta 3 veces al día, masticada.\nCondición de venta: producto de venta libre.",
+  "registro": "PFM2017-0002567",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4
+ },
+ {
+  "codigo": "FUN045",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "logo-funat.webp"
+  ],
+  "nombre": "Gomitas con Colágeno y Biotina Funat x 45",
+  "nombre_corto": "Gomitas Colágeno Biotina Funat x45",
+  "presentacion": "Frasco x 45 gomitas",
+  "tipo": "alimento",
+  "descripcion": "Gomitas con biotina y colágeno de la marca Funat, con sabor a frutos rojos.\nPresentación: frasco por 45 gomitas, con sabor natural a frutos rojos.\nIngredientes: maltitol (endulzante artificial), sorbitol, agua, gelatina, colágeno hidrolizado, ácido láctico y sabor a frutos rojos.\nPorción: 3 gomitas (9 g), que aportan 25 calorías.\nEs un producto a base de colágeno hidrolizado que puede integrarse con facilidad a una rutina diaria.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.2,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FUN046",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   5
+  ],
+  "imagenes_excluir": [
+   "logo-funat.webp"
+  ],
+  "nombre": "Gomitas Vitamina C + Zinc Funat x 45 sin azúcar",
+  "nombre_corto": "Gomitas Vit C + Zinc Funat x45",
+  "presentacion": "Frasco x 45 gomitas",
+  "tipo": "alimento",
+  "descripcion": "Gomitas con adición de vitamina C y zinc de la marca Funat, sin azúcar y de sabor surtido.\nPresentación: frasco por 45 gomitas.\nComposición: una porción de 3 gomitas (9 g) aporta 20 calorías, 0 g de azúcar, 0 g de grasa y 0 mg de sodio, con vitamina C y zinc.\nModo de uso: seguir las indicaciones señaladas en el empaque.\nAdvertencias: no reemplazan una dieta equilibrada. Consulte a su médico o nutricionista si está tomando medicamentos.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.2,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FUN047",
+  "incluir": false,
+  "motivo": "Ningún candidato de Antax caléndula declara x 100 tabletas (el x100 es Antax Digest, otro producto)."
+ },
+ {
+  "codigo": "FUN048",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Endulnat Estevia líquida Funat gotas 25 ml",
+  "nombre_corto": "Endulnat Estevia Funat Gotas 25 ml",
+  "presentacion": "Frasco cuentagotas x 25 ml",
+  "tipo": "alimento",
+  "descripcion": "Endulnat de Funat, endulzante líquido elaborado con estevia orgánica (Stevia rebaudiana).\nPresentación: frasco cuentagotas por 25 ml, con aproximadamente 60 porciones por envase.\nComposición: extracto de Stevia rebaudiana. Sin gluten, sin calorías y sin colorantes.\nModo de uso: agregar 2 a 3 gotas a la bebida o preparación, como café, jugos, postres, batidos o infusiones. Ajustar la cantidad según el dulzor deseado.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FUN049",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   2
+  ],
+  "imagenes_excluir": [
+   "Captura-de-pantalla-2026-09-01-a-las-11.48.27.png"
+  ],
+  "nombre": "Pure Hydrolyzed proteína whey Funat 5.2 lb",
+  "nombre_corto": "Pure Hydrolyzed Whey Funat 5.2 lb",
+  "presentacion": "Envase x 5.2 lb en polvo",
+  "tipo": "alimento",
+  "descripcion": "Pure Hydrolyzed de Funat, proteína en polvo elaborada con proteína de suero de leche, que incluye proteína whey hidrolizada.\nPresentación: 5.2 lb, rinde para 67 porciones.\nComposición: contiene naturalmente BCAA y arginina, y está adicionada con glutamina. Sin azúcar añadida.\nModo de uso: agregar un scoop en un shaker con 250 a 300 ml de agua, agitar con fuerza y consumir. Se recomienda prepararla en agua y no en leche.\nAdvertencias: no consumir en caso de alergia a la proteína de suero de leche, intolerancia severa a la lactosa o enfermedades renales; tampoco mujeres lactantes ni niños menores de 8 años.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 2.7,
+  "largo_cm": 22,
+  "ancho_cm": 22,
+  "alto_cm": 32
+ },
+ {
+  "codigo": "FUN050",
+  "incluir": false,
+  "motivo": "Hay varios Bel Colagmin 300 g (marino, uva, con probióticos) y la bodega no indica variedad."
+ },
+ {
+  "codigo": "FUN051",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   1,
+   2,
+   4
+  ],
+  "imagenes_excluir": [
+   "logo-funat.webp"
+  ],
+  "nombre": "Té Matcha en polvo Funat 100 g",
+  "nombre_corto": "Té Matcha Funat en Polvo 100 g",
+  "presentacion": "Bolsa x 100 g en polvo",
+  "tipo": "alimento",
+  "descripcion": "Té matcha de la marca Funat: té verde en polvo.\nPresentación: 100 g en polvo.\nComposición: té verde matcha en polvo, sin colorantes ni conservantes.\nElaboración: antes de ser cosechadas, las hojas de té verde se ponen a la sombra, lo que da su sabor, olor y textura característicos.\nModo de uso: adicionar media cucharadita en un pocillo con agua y dejar reposar de 3 a 5 minutos antes de consumir. Sirve para bebidas frías o calientes.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 6,
+  "alto_cm": 18
+ },
+ {
+  "codigo": "FUN052",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "logo-funat.webp"
+  ],
+  "nombre": "Esencia Floral Sin Vértigo Funat gotas 25 ml",
+  "nombre_corto": "Esencia Floral Sin Vértigo Funat 25 ml",
+  "presentacion": "Frasco x 25 ml en gotas",
+  "tipo": "desconocido",
+  "descripcion": "Esencia floral Sin Vértigo de la marca Funat, preparación floral presentada en gotas.\nPresentación: frasco por 25 ml.\nComposición: esencia natural extraída de flores silvestres.\nModo de uso: tomar 4 gotas, 4 veces al día, directamente en la boca o diluidas en agua. Mantener bajo la lengua unos segundos antes de tragar.\nCondición de venta: producto de venta libre.\nAdvertencias: seguir las instrucciones contenidas en la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FUN053",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   1,
+   2,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Gomitas con Probióticos Funat x 45",
+  "nombre_corto": "Gomitas Probióticos Funat x45",
+  "presentacion": "Frasco x 45 gomitas",
+  "tipo": "alimento",
+  "descripcion": "Gomitas con probióticos de la marca Funat.\nPresentación: frasco por 45 gomitas.\nInformación nutricional: una porción de 3 gomitas (9 g) aporta 15 calorías, 0 g de azúcar, 0 g de grasa y 0 mg de sodio. No es fuente significativa de calorías de grasa, grasa saturada, grasa trans, colesterol, fibra y calcio.\nModo de uso: respetar las indicaciones de uso del rótulo.\nAdvertencias: seguir las instrucciones contenidas en la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.2,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FUN055",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Estevia endulzante en polvo Funat 200 g",
+  "nombre_corto": "Estevia Funat Endulzante Polvo 200 g",
+  "presentacion": "Polvo x 200 g",
+  "tipo": "alimento",
+  "descripcion": "Estevia de la marca Funat, endulzante de origen vegetal en polvo.\nPresentación: 200 g en polvo.\nComposición: endulzante a base de hojas de Stevia rebaudiana. Libre de calorías, conservantes y saborizantes artificiales.\nModo de uso: añadir la cantidad deseada para endulzar bebidas frías o calientes, jugos, infusiones, café, postres u otras preparaciones. Una pequeña porción equivale a varias cucharaditas de azúcar.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.3,
+  "largo_cm": 10,
+  "ancho_cm": 8,
+  "alto_cm": 16
+ },
+ {
+  "codigo": "FUN056",
+  "incluir": false,
+  "motivo": "Sin datos suficientes (sin modo de uso ni más composición) para 350 caracteres honestos."
+ },
+ {
+  "codigo": "FUN058",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "MacaSource Funat maca y vitaminas x 60 cápsulas",
+  "nombre_corto": "MacaSource Maca Funat x60 Cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "MacaSource de la marca Funat, suplemento alimenticio en cápsulas con maca en polvo y vitaminas.\nPresentación: cada empaque contiene 60 cápsulas.\nComposición: maca en polvo, vitamina C y vitaminas del complejo B (B1, B2 y B6).\nModo de uso: tomar 2 cápsulas al día con abundante agua, como complemento de la dieta diaria.\nAdvertencias: dirigido a adultos y jóvenes a partir de los 12 años.",
+  "registro": "SD2019-0004348",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FUN060",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "logo-funat.webp"
+  ],
+  "nombre": "Esencia Floral Rescate Funat gotas 25 ml",
+  "nombre_corto": "Esencia Floral Rescate Funat 25 ml",
+  "presentacion": "Frasco x 25 ml en gotas",
+  "tipo": "desconocido",
+  "descripcion": "Esencia floral Rescate de la marca Funat, solución oral en gotas.\nPresentación: frasco por 25 ml.\nComposición: esencia floral extraída de flores silvestres.\nVía de administración: oral, debajo de la lengua.\nModo de uso: adultos, tomar de 7 a 13 gotas debajo de la lengua.\nCondición de venta: producto de venta libre.\nAdvertencias: recomendado para mayores de 18 años.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FUN063",
+  "incluir": false,
+  "motivo": "Bodega pide Bronquinat con miel; todos los candidatos son sin azúcar."
+ },
+ {
+  "codigo": "FUN064",
+  "incluir": false,
+  "motivo": "Fórmulas contradictorias entre tiendas (versiones distintas) y sabor sin definir."
+ },
+ {
+  "codigo": "FUN065",
+  "incluir": false,
+  "motivo": "El único candidato exacto no trae datos para la descripción."
+ },
+ {
+  "codigo": "FUN069",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Clorofixa Plus (Clorofila Plus) Funat 500 ml",
+  "nombre_corto": "Clorofila Clorofixa Plus Funat 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "descripcion": "Clorofixa Plus (Clorofila Plus) de la marca Funat, bebida líquida con sabor natural a menta.\nPresentación: frasco por 500 ml.\nComposición: Bebida a base de agua sin azúcar añadida con mezcla de espinaca, alfalfa, spirulina, brócoli y moringa.\nModo de uso: mezclar una cucharada en medio vaso de agua.\nCaracterísticas: sin azúcar añadida y con sabor natural a menta.",
+  "registro": "RSA-0034414-2024",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "FUN070",
+  "incluir": false,
+  "motivo": "Funat tiene aceite de coco regular, orgánico y extra virgen; bodega no indica cuál y la foto oficial parece promocional."
+ },
+ {
+  "codigo": "FUN071",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "funat-2.png"
+  ],
+  "nombre": "Gel de Aloe Vera Verafresh Funat 250 g",
+  "nombre_corto": "Gel Aloe Vera Verafresh Funat 250 g",
+  "presentacion": "Pote x 250 g",
+  "tipo": "cosmetico",
+  "descripcion": "Gel de aloe vera Verafresh de la marca Funat, cosmético para la piel.\nPresentación: pote por 250 g.\nComposición: aqua, extracto de aloe vera, glicerina, perfume, urea, propylene glycol, citric acid.\nEfectos cosméticos: hidrata y refresca la piel; textura ligera.\nModo de uso: aplicar sobre la zona de la piel requerida con suaves masajes hasta su completa absorción. Puede usarse después de la exposición al sol.",
+  "registro": "NSOC38455-25CO",
+  "venta_formula": false,
+  "peso_kg": 0.35,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 9
+ },
+ {
+  "codigo": "FUN072",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   2,
+   3,
+   5
+  ],
+  "imagenes_excluir": [
+   "Of-dig-enero-19.jpg",
+   "funat-2.png"
+  ],
+  "nombre": "Melena de León hongo en polvo Funat 60 g",
+  "nombre_corto": "Melena de León Funat Polvo 60 g",
+  "presentacion": "Frasco x 60 g en polvo",
+  "tipo": "alimento",
+  "descripcion": "Melena de León de la marca Funat, mezcla en polvo con el hongo Hericium erinaceus.\nPresentación: frasco por 60 g en polvo, con cuchara dosificadora.\nComposición: mezcla en polvo a base de almidón hidrolizado de maíz con melena de león (Hericium erinaceus).\nModo de uso: agregar 3 cucharadas dosificadoras en comidas o bebidas y mezclar hasta disolver. Uso diario.\nCaracterísticas: sin azúcares añadidos.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FUN073",
+  "incluir": false,
+  "motivo": "No hay candidato Antax BID 240 ml (solo sachet, tabletas y suspensión 170/360 ml)."
+ },
+ {
+  "codigo": "FUN074",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Clorofixa Plus (Clorofila Plus) Funat 240 ml",
+  "nombre_corto": "Clorofila Clorofixa Plus Funat 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "alimento",
+  "descripcion": "Clorofixa Plus (Clorofila Plus) de la marca Funat, bebida líquida con sabor natural a menta.\nPresentación: frasco por 240 ml.\nComposición: Bebida a base de agua sin azúcar añadida con mezcla de espinaca, alfalfa, spirulina, brócoli y moringa.\nModo de uso: mezclar una cucharada en medio vaso de agua.\nCaracterísticas: sin azúcar añadida y con sabor natural a menta.\nAdvertencias: indicado para personas a partir de los 12 años.",
+  "registro": "RSA-0034414-2024",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "FUN075",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Funasure con Reishi Funat 400 g sabor vainilla",
+  "nombre_corto": "Funasure Reishi Funat Vainilla 400 g",
+  "presentacion": "Tarro x 400 g en polvo",
+  "tipo": "alimento",
+  "descripcion": "Funasure con Reishi de la marca Funat, mezcla nutricional en polvo sabor vainilla gourmet.\nPresentación: 400 g.\nComposición: avena en polvo, proteína de suero, proteína de avena, maca, proteína de arveja, colágeno hidrolizado, extracto de malta, Ganoderma lucidum (reishi), cultivos probióticos y premezcla de vitaminas. Endulzado con stevia.\nModo de uso: mezclar 2 1/3 scoops (40 g) en 250 ml de agua. Para una mejor textura, preparar en licuadora.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.55,
+  "largo_cm": 12,
+  "ancho_cm": 12,
+  "alto_cm": 16
+ },
+ {
+  "codigo": "FUN076",
+  "incluir": false,
+  "motivo": "El único candidato del blíster x 10 no trae texto; sin datos para la descripción."
+ },
+ {
+  "codigo": "FUN078",
+  "incluir": false,
+  "motivo": "Candidatos son esencia floral (bodega no lo aclara) y sin datos suficientes para la descripción."
+ },
+ {
+  "codigo": "FUN080",
+  "incluir": false,
+  "motivo": "Bodega sin presentación ni cantidad; solo hay un glicinato en polvo 300 g y otros productos de magnesio."
+ },
+ {
+  "codigo": "FUN081",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Vinagre de Manzana con Alcachofa Funat 500 ml",
+  "nombre_corto": "Vinagre Manzana Alcachofa Funat 500 ml",
+  "presentacion": "Líquido x 500 ml",
+  "tipo": "alimento",
+  "descripcion": "Vinagre de manzana con alcachofa de la marca Funat.\nPresentación: líquido por 500 ml.\nComposición: vinagre de zumo de manzanas seleccionadas, obtenido por la fermentación de las levaduras propias del fruto, y alcachofa.\nCaracterísticas: conserva la madre del vinagre y no es pasteurizado. Sin conservantes artificiales.\nModo de uso: agregar una cucharadita a ensaladas o preparaciones preferidas.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "FUN082",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Gomitas Citrato de Magnesio Funat 112,5 g",
+  "nombre_corto": "Gomitas Citrato Magnesio Funat 112,5 g",
+  "presentacion": "Gomitas x 112,5 g",
+  "tipo": "alimento",
+  "descripcion": "Gomitas con citrato de magnesio de la marca Funat, con saborizante a limón.\nPresentación: 112,5 g en gomitas.\nIngredientes: entre ellos sorbitol (edulcorante), gelatina, agua potable, citrato de magnesio, saborizante idéntico al natural (limón), ácido cítrico (acidulante), benzoato de sodio (conservante) y esteviol de estevia (edulcorante).\nModo de uso: porción recomendada de 3 gomitas.\nAdvertencias: consumir de acuerdo con el modo de uso indicado.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.2,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FUN084",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "imagenes_excluir": [
+   "Of-dig-enero-19.jpg",
+   "funat-2.png"
+  ],
+  "nombre": "Melena de León en polvo Funat 60 g",
+  "nombre_corto": "Melena de León en Polvo Funat 60 g",
+  "presentacion": "Frasco x 60 g en polvo",
+  "tipo": "alimento",
+  "descripcion": "Melena de León de la marca Funat, mezcla en polvo con el hongo Hericium erinaceus.\nPresentación: frasco por 60 g en polvo, con cuchara dosificadora.\nComposición: mezcla en polvo a base de almidón hidrolizado de maíz con melena de león (Hericium erinaceus).\nModo de uso: agregar 3 cucharadas dosificadoras en comidas o bebidas. Repetir todos los días.\nAdvertencias: leer las indicaciones del empaque y consultar a un profesional de la salud si es necesario.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "NLB004",
+  "incluir": false,
+  "motivo": "Hay dos colágenos NT Labs 700 g (Collagen-O marino y Cutix); la bodega no indica cuál."
+ },
+ {
+  "codigo": "NLB005",
+  "incluir": false,
+  "motivo": "Único candidato 500 ml con texto insuficiente para 350 caracteres honestos."
+ },
+ {
+  "codigo": "NLB009",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Fibra Linaza, Ciruela, Piña y Papaya NT Labs 450 g",
+  "nombre_corto": "Fibra Linaza Ciruela Piña NT Labs 450g",
+  "presentacion": "Bolsa doy pack x 450 g",
+  "tipo": "alimento",
+  "descripcion": "Linaza con ciruela, piña y papaya de NT Labs, mezcla en polvo con fibra.\nPresentación: bolsa doy pack de 450 g.\nComposición: linaza, ciruela, piña y papaya.\nModo de uso: tomar 2 cucharadas en agua, jugo o batido, una vez al día, como parte de una alimentación equilibrada.\nCaracterísticas: producto en polvo, en empaque práctico para consumo continuo.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.55,
+  "largo_cm": 13,
+  "ancho_cm": 8,
+  "alto_cm": 22
+ },
+ {
+  "codigo": "NLB011",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   3
+  ],
+  "imagenes_excluir": [
+   "linaza-psyllium-nt-labs-bajar-de-peso.jpg",
+   "nt-labs.png"
+  ],
+  "nombre": "Fibra Linaza Psyllium Té Verde NT Labs 450 g",
+  "nombre_corto": "Fibra Psyllium Té Verde NT Labs 450g",
+  "presentacion": "Bolsa x 450 g en polvo",
+  "tipo": "alimento",
+  "descripcion": "Fibra de NT Labs: mezcla en polvo de linaza, psyllium, alcachofa, noni, té verde y semillas de chía.\nPresentación: bolsa doy pack de 450 g, con producto en polvo.\nComposición: linaza canadiense, psyllium, alcachofa, noni, té verde y semillas de chía.\nModo de uso: tomar 2 cucharadas soperas en agua o jugo, una vez al día.\nAdvertencias: no exceder la cantidad recomendada.",
+  "registro": "NSA-001954-2016",
+  "venta_formula": false,
+  "peso_kg": 0.55,
+  "largo_cm": 13,
+  "ancho_cm": 8,
+  "alto_cm": 22
+ },
+ {
+  "codigo": "NLB012",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "linaza-psyllium-y-te-verde-ntlabas-adelgazar.jpg",
+   "nt-labs.png"
+  ],
+  "nombre": "Fibra Linaza Psyllium Té Verde NT Labs 700 g",
+  "nombre_corto": "Fibra Psyllium Té Verde NT Labs 700g",
+  "presentacion": "Tarro x 700 g en polvo",
+  "tipo": "alimento",
+  "descripcion": "Fibra de NT Labs: mezcla en polvo de linaza, psyllium, alcachofa, noni, té verde y semillas de chía.\nPresentación: tarro x 700 g en polvo.\nComposición: linaza canadiense, psyllium, alcachofa, noni, té verde y semillas de chía.\nModo de uso: tomar 2 cucharadas soperas (30 g) en un vaso con agua o jugo, una vez al día, revolviendo bien hasta mezclar.\nAdvertencias: no exceder la cantidad recomendada.",
+  "registro": "NSA-001954-2016",
+  "venta_formula": false,
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18
+ },
+ {
+  "codigo": "NLB020",
+  "incluir": false,
+  "motivo": "Ningún candidato es de 1000 ml."
+ }
+]

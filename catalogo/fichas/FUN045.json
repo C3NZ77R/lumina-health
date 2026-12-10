@@ -1,0 +1,36 @@
+{
+  "codigo": "FUN045",
+  "nombre": "Gomitas con Colágeno y Biotina Funat x 45",
+  "presentacion": "Frasco x 45 gomitas",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Gomitas con biotina y colágeno de la marca Funat, con sabor a frutos rojos.\nPresentación: frasco por 45 gomitas, con sabor natural a frutos rojos.\nIngredientes: maltitol (endulzante artificial), sorbitol, agua, gelatina, colágeno hidrolizado, ácido láctico y sabor a frutos rojos.\nPorción: 3 gomitas (9 g), que aportan 25 calorías.\nEs un producto a base de colágeno hidrolizado que puede integrarse con facilidad a una rutina diaria.",
+  "fuentes_descripcion": [
+    "https://www.variedadesel47.co/gomitas-colageno-biotina-x-45-unid/",
+    "https://drogueriaverdeynatural.com/tienda/gomitas-con-biotina-y-colageno/",
+    "https://funat.co/producto/gomitas-con-biotina-y-colageno-funat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.variedadesel47.co/wp-content/uploads/2026/07/GOMITAS-COLAGENO-BIOTINA-X-45-UNID-1.webp",
+      "pagina": "https://www.variedadesel47.co/gomitas-colageno-biotina-x-45-unid/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://www.variedadesel47.co/wp-content/uploads/2026/07/GOMITAS-COLAGENO-BIOTINA-X-45-UNID.webp",
+      "pagina": "https://www.variedadesel47.co/gomitas-colageno-biotina-x-45-unid/"
+    },
+    {
+      "archivo": "3.webp",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/04/Gomitas-con-biotina-y-colageno-Funat.webp",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/gomitas-con-biotina-y-colageno/"
+    }
+  ],
+  "peso_kg": 0.2,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

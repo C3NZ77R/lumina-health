@@ -1,0 +1,36 @@
+{
+  "codigo": "BOT014",
+  "nombre": "Omega 3 + Vitamina E Botanitas x 50 cápsulas blandas",
+  "presentacion": "Frasco x 50 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Omega 3 + Vitamina E en cápsulas blandas de la marca Botanitas, de Laboratorios Medick.\nPresentación: frasco por 50 cápsulas blandas.\nComposición por cápsula: ácidos omega 3 al 30 %, 1000 mg (de la especie marina Engraulis ringens), equivalentes a EPA 180 mg y DHA 120 mg; vitamina E 1 mg.\nAdvertencias: puede causar hipersensibilidad. No consumir en estado de embarazo y lactancia. Mantener fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/omega-3-y-vitamina-e-50-capsulas/",
+    "https://botanitas.com/products/omega-3-6-9-x-50-capsulas-blandas-copia",
+    "https://vidanut.com/producto/omega-3-vitamina-e-botanitas-x-50-capsulas/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/16_94352fc3-5441-45a8-9c10-0b1cc667ab76.jpg",
+      "pagina": "https://botanitas.com/products/omega-3-6-9-x-50-capsulas-blandas-copia"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/OMEGA-3-VITAMINA-E-50-cap-BOTANITAS-e1738880056311.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/omega-3-y-vitamina-e-50-capsulas/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-5.17.55-PM-2.jpeg",
+      "pagina": "https://vidanut.com/producto/omega-3-vitamina-e-botanitas-x-50-capsulas/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

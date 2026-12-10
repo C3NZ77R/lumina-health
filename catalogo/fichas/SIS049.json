@@ -1,0 +1,41 @@
+{
+  "codigo": "SIS049",
+  "nombre": "Renew Hair Argan & Ceramides Natural Systems x 60 Twist Caps",
+  "presentacion": "Frasco x 60 twist caps (perlas de aplicación capilar)",
+  "tipo": "cosmetico",
+  "registro": "NSOC79497-17CO",
+  "descripcion": "Renew Hair Argan & Ceramides de Millenium Natural Systems es un aceite emoliente capilar y de cuero cabelludo, presentado en perlas de aplicación (twist caps).\n\nPresentación: frasco por 60 twist caps.\n\nIngredientes según la etiqueta: cyclopentasiloxane, cyclopentasiloxane (and) dimethiconol, caprylic/capric triglyceride, tocopheryl acetate, parfum, Argania spinosa kernel oil (aceite de argán), ceramide 2, stearic acid, cholesterol, panthenyl ethyl ether.\n\nSegún el fabricante, ayuda a mantener el cabello suave y sedoso, aporta vitalidad y controla el frizz.\n\nModo de uso: uso externo. Corte la punta de la perla para abrirla, aplique unas gotas en la palma de la mano y páselas por el cabello húmedo de medios a puntas.\n\nPrecauciones: solo para uso externo, no ingerir. Evite el contacto con los ojos; si hay contacto ocular, lave inmediatamente con abundante agua. No use si el sello protector falta o está roto. Manténgase fuera del alcance de los niños.\n\nNotificación sanitaria INVIMA: NSOC79497-17CO",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/dermocosmetico-renew-hair-argan-ceramides-60-twist-caps-mns/",
+    "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Renew-hair-argan-and-ceramides-x-60-Twist-Caps-Vista-Posterior.webp",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20129259"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Renew-hair-argan-and-ceramides-x-60-Twist-Caps-Vista-Frontal.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-renew-hair-argan-ceramides-60-twist-caps-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Renew-hair-argan-and-ceramides-x-60-Twist-Caps-Vista-Posterior.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-renew-hair-argan-ceramides-60-twist-caps-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Renew-hair-argan-and-ceramides-x-60-Twist-Caps-Foto-Ambientada.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-renew-hair-argan-ceramides-60-twist-caps-mns/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/07/Renew-Hair-Argan-Ceramides-x-60-Twist-Caps-etiqueta-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-renew-hair-argan-ceramides-60-twist-caps-mns/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "Fotos 3-4 de la biblioteca de medios oficial. Se omitió 'favorece el crecimiento' (no es efecto cosmético)."
+}

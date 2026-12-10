@@ -1,0 +1,35 @@
+{
+  "codigo": "SIS061",
+  "nombre": "Vitamina D3 5000 IU Natural Systems x 100 Softgels",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Vitamina D3 5000 IU es un suplemento en cápsulas blandas de la marca Natural Systems, con vitamina D3 en forma de colecalciferol.\nPresentación: frasco por 100 softgels.\nComposición: cada cápsula contiene 5000 UI de vitamina D3 (colecalciferol).\nModo de uso: tomar la dosis recomendada en el envase, preferiblemente con alimentos que contengan grasa.\nAdvertencias: se recomienda seguimiento profesional en consumos prolongados de altas dosis.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/151567391/suplemento-con-vitamina-d3-5000iu-x-100-unidades-n-s",
+    "https://www.hebevital.com.co/product/vitamina-d3-5000-iu-natural-systems-100-softgels-huesos-defensas-y-bienestar/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/151567392_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/151567391/suplemento-con-vitamina-d3-5000iu-x-100-unidades-n-s"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/151567392_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/151567391/suplemento-con-vitamina-d3-5000iu-x-100-unidades-n-s"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2026/01/Vitamina-D3-5000-IU-Natural-Systems-100-Softgels.jpg",
+      "pagina": "https://www.hebevital.com.co/product/vitamina-d3-5000-iu-natural-systems-100-softgels-huesos-defensas-y-bienestar/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

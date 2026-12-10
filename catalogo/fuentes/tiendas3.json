@@ -1,0 +1,96 @@
+[
+ {
+  "url_base": "https://www.misvitaminas.com.co",
+  "tipo": "html",
+  "listas": [
+   "https://www.misvitaminas.com.co/sitemap.xml"
+  ],
+  "patron": "."
+ },
+ {
+  "url_base": "https://www.naturalia.com.co",
+  "tipo": "html",
+  "listas": [
+   "https://www.naturalia.com.co/sitemap.xml"
+  ],
+  "patron": "."
+ },
+ {
+  "url_base": "https://supermercadonaturista.com",
+  "tipo": "html",
+  "listas": [
+   "https://supermercadonaturista.com/1_es_0_sitemap.xml"
+  ],
+  "patron": "-\\d+\\.html"
+ },
+ {
+  "url_base": "https://naturalnutritionstore.com.co",
+  "tipo": "html",
+  "listas": [
+   "https://naturalnutritionstore.com.co/sitemap.xml"
+  ],
+  "patron": "/productos/"
+ },
+ {
+  "url_base": "https://tiendanaturistavital.com",
+  "tipo": "html",
+  "listas": [
+   "https://tiendanaturistavital.com/brand/36-natural-freshly?page=1",
+   "https://tiendanaturistavital.com/brand/36-natural-freshly?page=2",
+   "https://tiendanaturistavital.com/brand/36-natural-freshly?page=3",
+   "https://tiendanaturistavital.com/brand/5-funat",
+   "https://tiendanaturistavital.com/brand/39-naturfar"
+  ],
+  "patron": "\\.html"
+ },
+ {
+  "url_base": "https://naturlinecolombia.com.co",
+  "tipo": "html",
+  "listas": [
+   "https://naturlinecolombia.com.co/buscar?controller=search&s=freshly&page=1",
+   "https://naturlinecolombia.com.co/buscar?controller=search&s=freshly&page=2",
+   "https://naturlinecolombia.com.co/buscar?controller=search&s=freshly&page=3",
+   "https://naturlinecolombia.com.co/buscar?controller=search&s=freshly&page=4",
+   "https://naturlinecolombia.com.co/buscar?controller=search&s=freshly&page=5",
+   "https://naturlinecolombia.com.co/buscar?controller=search&s=freshly&page=6",
+   "https://naturlinecolombia.com.co/buscar?controller=search&s=freshly&page=7",
+   "https://naturlinecolombia.com.co/buscar?controller=search&s=freshly&page=8",
+   "https://naturlinecolombia.com.co/buscar?controller=search&s=freshly&page=9"
+  ],
+  "patron": "\\.html"
+ },
+ {
+  "url_base": "https://www.farmatodo.com.co",
+  "tipo": "html",
+  "listas": [
+   "https://www.farmatodo.com.co/a/p/natural-freshly.html"
+  ],
+  "patron": "/producto/"
+ },
+ {
+  "url_base": "https://healthy-america.com.co",
+  "tipo": "shopify",
+  "marca": "HTY"
+ },
+ {
+  "url_base": "https://botanitas.com",
+  "tipo": "shopify",
+  "marca": "BOT"
+ },
+ {
+  "url_base": "https://vindo.com.co",
+  "tipo": "shopify"
+ },
+ {
+  "url_base": "https://saludsemillas.com.co",
+  "tipo": "shopify"
+ },
+ {
+  "url_base": "https://tiendasersaludable.com",
+  "tipo": "shopify"
+ },
+ {
+  "url_base": "https://artemisa.co",
+  "tipo": "shopify"
+ }
+]

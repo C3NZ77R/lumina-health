@@ -1,0 +1,401 @@
+{
+ "revisados": [
+  "BOT002",
+  "BOT004",
+  "BOT005",
+  "BOT012",
+  "BOT014",
+  "BOT015",
+  "BOT016",
+  "BOT017",
+  "BOT018",
+  "BOT026",
+  "BOT027",
+  "BOT038",
+  "BOT043",
+  "BOT057",
+  "BOT058",
+  "BOT059",
+  "BOT065",
+  "BOT066",
+  "BOT067",
+  "BOT083",
+  "FIT002",
+  "FIT003",
+  "FIT017",
+  "FIT021",
+  "FIT024",
+  "FRE134",
+  "FUN006",
+  "FUN010",
+  "FUN011",
+  "FUN012",
+  "FUN026",
+  "FUN027",
+  "FUN030",
+  "FUN035",
+  "FUN044",
+  "FUN045",
+  "FUN046",
+  "FUN051",
+  "FUN052",
+  "FUN053",
+  "FUN058",
+  "FUN060",
+  "FUN069",
+  "FUN071",
+  "FUN072",
+  "FUN081",
+  "FUN084",
+  "HTY003",
+  "HTY007",
+  "HTY010",
+  "HTY011",
+  "HTY012",
+  "HTY015",
+  "HTY017",
+  "HTY020",
+  "HTY022",
+  "HTY023",
+  "HTY026",
+  "HTY028",
+  "HTY029",
+  "HTY030",
+  "HTY031",
+  "HTY033",
+  "HTY038",
+  "HTY040",
+  "HTY052",
+  "HTY056",
+  "HTY057",
+  "HTY061",
+  "HTY069",
+  "HTY073",
+  "HTY078",
+  "HTY083",
+  "HTY085",
+  "HTY087",
+  "HTY091",
+  "HTY092",
+  "HTY096",
+  "HTY097",
+  "HTY098",
+  "HTY105",
+  "HTY115",
+  "HTY119",
+  "HTY125",
+  "HTY127",
+  "HTY131",
+  "MRL008",
+  "SIS012",
+  "SIS022",
+  "SIS026",
+  "SIS028",
+  "SIS034",
+  "SIS042",
+  "SIS052",
+  "SIS058",
+  "SIS062",
+  "SIS063",
+  "SIS065",
+  "SIS072",
+  "SIS084",
+  "SIS086",
+  "SIS088",
+  "SIS097",
+  "SIS105",
+  "SIS107",
+  "SIS109",
+  "SIS119",
+  "SIS126",
+  "SIS128",
+  "SIS130"
+ ],
+ "problemas": [
+  {
+   "codigo": "BOT002",
+   "gravedad": "dudosa",
+   "fotos_malas": [
+    3
+   ],
+   "motivo": "La foto 3 parece una imagen recreada: la etiqueta dice 'La canela y el magnesio son una combinación ideal...' y las fotos 1 y 2 dicen 'La vitamina E contribuye a la protección de las células...'. La forma del frasco también se ve distinta. Nombre, marca y 100 tabletas coinciden."
+  },
+  {
+   "codigo": "BOT014",
+   "gravedad": "dudosa",
+   "fotos_malas": [
+    3
+   ],
+   "motivo": "La foto 3 parece una imagen recreada con una etiqueta distinta a la de las fotos 1 y 2: agrega 'Suplemento dietario con' y viñetas sobre EPA y DHA en lugar del texto sobre mercurio y metales pesados. Marca y 50 cápsulas blandas coinciden."
+  },
+  {
+   "codigo": "BOT016",
+   "gravedad": "otra_presentacion",
+   "fotos_malas": [
+    1
+   ],
+   "motivo": "La foto 1 muestra otra versión de etiqueta, 'Colágeno hidrolizado + Biotina' con 'Vitamina C (ácido ascórbico) antioxidante'. Las fotos 2 y 3 muestran 'Colágeno + Biotina, Suplemento dietario'. Las tres son de 60 cápsulas."
+  },
+  {
+   "codigo": "BOT027",
+   "gravedad": "banner_o_sello",
+   "fotos_malas": [
+    2,
+    3
+   ],
+   "motivo": "En el fondo de las fotos 2 y 3 aparece una tarjeta publicitaria de otra tienda ('Jardín Encantado, Tienda Natural en Pasto')."
+  },
+  {
+   "codigo": "BOT057",
+   "gravedad": "banner_o_sello",
+   "fotos_malas": [
+    3
+   ],
+   "motivo": "La foto 3 es una pieza promocional con el logo 'Vidanut Market' y cuatro textos de beneficios con casillas de verificación sobre la imagen."
+  },
+  {
+   "codigo": "BOT059",
+   "gravedad": "banner_o_sello",
+   "fotos_malas": [
+    2,
+    3
+   ],
+   "motivo": "En el fondo de las fotos 2 y 3 aparece una tarjeta publicitaria de otra tienda ('Jardín Encantado, Tienda Natural en Pasto')."
+  },
+  {
+   "codigo": "BOT065",
+   "gravedad": "dudosa",
+   "fotos_malas": [
+    2
+   ],
+   "motivo": "La foto 2 muestra un frasco blanco opaco y las fotos 1 y 3 un frasco transparente con el líquido marrón. La etiqueta (Vinagre de Manzana Botanitas 500 ml) coincide, pero el envase no se ve igual; puede ser otra versión o un montaje."
+  },
+  {
+   "codigo": "FIT003",
+   "gravedad": "foto_repetida",
+   "fotos_malas": [
+    2
+   ],
+   "motivo": "Las fotos 1 y 2 son la misma imagen frontal prácticamente a la misma escala (diferencia de tamaño de cerca del 2 %), sin que funcione como acercamiento."
+  },
+  {
+   "codigo": "FUN011",
+   "gravedad": "otra_presentacion",
+   "fotos_malas": [
+    1
+   ],
+   "motivo": "La foto 1 muestra un diseño de etiqueta distinto de BQnat (hojas verdes, sol, 'Confort Natural', sin sello 'Exceso en azúcares'), al parecer el empaque anterior. Las fotos 2 y 3 muestran la etiqueta naranja actual de 240 ml."
+  },
+  {
+   "codigo": "FUN044",
+   "gravedad": "otra_presentacion",
+   "fotos_malas": [
+    3
+   ],
+   "motivo": "La foto 3 es la etiqueta de Antax Caléndula x 100 tabletas (dice '100 Tabletas' y contenido neto 100 tabletas). El producto es blíster x 10."
+  },
+  {
+   "codigo": "HTY007",
+   "gravedad": "otra_presentacion",
+   "fotos_malas": [
+    3
+   ],
+   "motivo": "La foto 3 muestra 'Beta-Carotene Provitamin A 10,000 IU' x 100 softgels, sin mención de vitamina E y con otra etiqueta. Las fotos 1 y 2 son 'βKrtne Betacarotene with Vit-E 10.000 IU'. La bodega no precisa la fórmula; confirmar cuál se despacha."
+  },
+  {
+   "codigo": "FUN051",
+   "gravedad": "otra_presentacion",
+   "fotos_malas": [
+    3
+   ],
+   "motivo": "La foto 3 es Té Matcha Funat 100 g en bolsa (empaque con 'Sin tallos'); las fotos 1 y 2 son el tubo cilíndrico de 100 g. Confirmar cuál empaque se despacha."
+  },
+  {
+   "codigo": "FUN045",
+   "gravedad": "otra_presentacion",
+   "fotos_malas": [
+    3
+   ],
+   "motivo": "La foto 3 es otro diseño de etiqueta ('Colágeno y Biotina', 45 gomas, 135 g, porciones por envase 7 aprox.). Las fotos 1 y 2 son el diseño Goomii con 23 porciones."
+  },
+  {
+   "codigo": "FUN046",
+   "gravedad": "otra_presentacion",
+   "fotos_malas": [
+    3
+   ],
+   "motivo": "La foto 3 es otro diseño de etiqueta ('Vitamina C y Zinc Gomitas', 45 gomas, 135 g, porciones por envase 7 aprox.). Las fotos 1 y 2 son el diseño Goomii con 15 porciones."
+  },
+  {
+   "codigo": "FUN071",
+   "gravedad": "otra_presentacion",
+   "fotos_malas": [
+    3
+   ],
+   "motivo": "La foto 3 es otro diseño del tubo Verafresh 250 g (verde oliva con tapa negra); las fotos 1 y 2 son el tubo blanco con tapa blanca. Confirmar cuál se despacha."
+  },
+  {
+   "codigo": "FUN030",
+   "gravedad": "otra_presentacion",
+   "fotos_malas": [
+    3
+   ],
+   "motivo": "La foto 3 es un cuadro de texto que contradice la etiqueta de la foto 1: dice 'extracto 1:1 de hojas secas, 300 mg' y 'temperatura no mayor a 65 °C'. La etiqueta real dice 'polvo de hojas secas 200 mg', no superior a 30 °C y humedad no mayor al 65 %."
+  },
+  {
+   "codigo": "FUN053",
+   "gravedad": "banner_o_sello",
+   "fotos_malas": [
+    3
+   ],
+   "motivo": "La foto 3 tiene un círculo 'NUEVO PRODUCTO' superpuesto y además muestra otro diseño de etiqueta ('Probióticos Gomitas') distinto al Goomii de las fotos 1 y 2."
+  },
+  {
+   "codigo": "FUN081",
+   "gravedad": "banner_o_sello",
+   "fotos_malas": [
+    3
+   ],
+   "motivo": "La foto 3 es un afiche publicitario ('Nueva imagen', textos, ingredientes, recomendaciones y franja 'Complementa con' otros productos)."
+  },
+  {
+   "codigo": "HTY017",
+   "gravedad": "banner_o_sello",
+   "fotos_malas": [
+    3
+   ],
+   "motivo": "La foto 3 incluye un cartel de otra tienda ('Jardín Encantado, Tienda Natural en Pasto') junto a la caja de Climaterix."
+  },
+  {
+   "codigo": "FUN084",
+   "gravedad": "foto_repetida",
+   "fotos_malas": [
+    3
+   ],
+   "motivo": "Las fotos 2 y 3 son la misma imagen del frasco Melena de León 60 g, con igual encuadre y tamaño."
+  },
+  {
+   "codigo": "FUN026",
+   "gravedad": "foto_repetida",
+   "fotos_malas": [
+    2
+   ],
+   "motivo": "Las fotos 1 y 2 son el mismo render frontal de la bolsa de 250 g, con el producto completo; solo cambian levemente el tono y la escala (no es un acercamiento)."
+  },
+  {
+   "codigo": "FUN058",
+   "gravedad": "foto_repetida",
+   "fotos_malas": [
+    3
+   ],
+   "motivo": "Las fotos 1 y 3 son el mismo render frontal del frasco Macasource, con el producto completo; solo cambian levemente el tono y la escala."
+  },
+  {
+   "codigo": "FUN069",
+   "gravedad": "foto_repetida",
+   "fotos_malas": [
+    3
+   ],
+   "motivo": "Las fotos 1 y 3 son el mismo montaje de frasco y caja Clorofixa Plus 500 ml, casi a la misma escala; solo cambian el reflejo y el encuadre."
+  },
+  {
+   "codigo": "FUN027",
+   "gravedad": "dudosa",
+   "fotos_malas": [
+    3
+   ],
+   "motivo": "La foto 3 es solo un código de barras (7706849110445, coincide con el de la etiqueta de la foto 2); por sí sola no muestra el producto."
+  },
+  {
+   "codigo": "FUN035",
+   "gravedad": "dudosa",
+   "fotos_malas": [
+    3
+   ],
+   "motivo": "La foto 3 es una escena ambientada que parece recreada: el frente de la caja no coincide con el de las fotos 1 y 2 (falta 'sin tallos' y 'Dejar reposar', y agrega 'Contenido neto: 36 g, 30 porciones')."
+  },
+  {
+   "codigo": "HTY028",
+   "gravedad": "dudosa",
+   "fotos_malas": [
+    1
+   ],
+   "motivo": "La foto 1 muestra una caja exhibidora y varios tubos de Ener-C; la bodega indica x 10 efervescentes (un tubo, foto 2). Puede sugerir que se envían varios tubos."
+  },
+  {
+   "codigo": "HTY003",
+   "gravedad": "dudosa",
+   "fotos_malas": [
+    2
+   ],
+   "motivo": "El producto es AM-PM 30+30, pero la foto 2 muestra solo el frasco AM (y la foto 3 solo la tabla del AM). Únicamente la foto 1 muestra el conjunto completo."
+  },
+  {
+   "codigo": "HTY097",
+   "gravedad": "otra_presentacion",
+   "fotos_malas": [
+    3
+   ],
+   "motivo": "El producto es Vitamina E 1000 UI x100 softgels (la foto 1 dice 100 Softgels y el reverso de la foto 2 muestra 100 porciones), pero la tabla nutricional de la foto 3 dice 'Servings Per Container: 50 / Porciones por envase: 50', es decir, corresponde a la presentación x50."
+  },
+  {
+   "codigo": "SIS022",
+   "gravedad": "otra_presentacion",
+   "fotos_malas": [
+    3
+   ],
+   "motivo": "La bodega indica x60 softgels. La foto 3 (ambientada con naranja) muestra en la etiqueta 'Contenido Neto 100 Softgels' (confirmado al ampliar). Las fotos 1 y 2 sí son x60."
+  },
+  {
+   "codigo": "SIS052",
+   "gravedad": "otra_presentacion",
+   "fotos_malas": [
+    3
+   ],
+   "motivo": "La bodega indica x60 softgels. La foto 3 (ambientada con soya) muestra '100 Softgels' en la etiqueta. Las fotos 1 y 2 son x60."
+  },
+  {
+   "codigo": "SIS058",
+   "gravedad": "otra_presentacion",
+   "fotos_malas": [
+    2
+   ],
+   "motivo": "La bodega indica x60 softgels y el frente (foto 1) dice 60. En la foto 2 (vista posterior) la tabla Supplement Facts dice 'Servings per container: 100' con porción de 1 softgel, es decir, la etiqueta posterior corresponde a la presentación x100."
+  },
+  {
+   "codigo": "SIS109",
+   "gravedad": "otra_presentacion",
+   "fotos_malas": [
+    3
+   ],
+   "motivo": "La bodega indica Krill Oil x60. La foto 3 muestra '30 Softgels'. Es el mismo archivo (hash idéntico en las imágenes locales) que la foto 3 de SIS072, que es la presentación x30."
+  },
+  {
+   "codigo": "MRL008",
+   "gravedad": "foto_repetida",
+   "fotos_malas": [
+    3
+   ],
+   "motivo": "La foto 3 es la misma toma del frasco que la foto 1, con igual encuadre y tamaño (solo cambia la fuente del archivo y levemente el color). No es un acercamiento. Producto y contenido (90 cápsulas) correctos."
+  },
+  {
+   "codigo": "SIS063",
+   "gravedad": "foto_repetida",
+   "fotos_malas": [
+    3
+   ],
+   "motivo": "La foto 3 es el mismo render frontal de la foto 1, con encuadre casi idéntico (solo sin la sombra y tomado de otra fuente). No es un acercamiento. Producto y contenido (60 softgels) correctos."
+  },
+  {
+   "codigo": "HTY131",
+   "gravedad": "dudosa",
+   "fotos_malas": [
+    1,
+    2,
+    3
+   ],
+   "motivo": "La bodega dice 'X60 SOF' (softgel), pero la etiqueta dice '60 CAPSULES' y la tabla indica porción de 2 cápsulas (los nombres de archivo de las fotos dicen '60 SOFTGELS'). Marca, producto y cantidad coinciden; conviene confirmar la forma física."
+  }
+ ],
+ "grupos_caidos": 0
+}

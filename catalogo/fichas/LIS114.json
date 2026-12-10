@@ -1,0 +1,19 @@
+{
+  "codigo": "LIS114",
+  "nombre": "Aceite de Romero Lissia 115 ml",
+  "presentacion": "115 ml",
+  "tipo": "cosmético",
+  "registro": "",
+  "descripcion": "Aceite de romero para el cabello de Lissia, en presentación de 115 ml.\nSegún el fabricante, aporta humectación y brillo; el romero es conocido por sus propiedades antioxidantes e hidratantes, y este aceite está diseñado para cuidar la fibra capilar.\nLissia, tienda oficial.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/aceite-de-romero/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.2,
+  "largo_cm": 5,
+  "ancho_cm": 5,
+  "alto_cm": 14,
+  "estado": "ficha_lista",
+  "nota": "omitidos 'estimula el crecimiento', 'antiséptico' y 'regenerar' (promesas); sin modo de uso en la fuente; registro bodega sin verificar: no incluido en el texto; imágenes pendientes (otro equipo) | Revisión 2: quitado «con filtro solar».",
+  "ficha_corta": true
+}

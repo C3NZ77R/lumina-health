@@ -1,0 +1,1654 @@
+[
+ {
+  "handle": "chancapiedra-fitocol-x60-capsulas-fit021",
+  "sku": "FIT021",
+  "titulo": "Chancapiedra Fitocol x60 Cápsulas",
+  "seleccion_juan": true,
+  "motivo": "Medicamento homeopático (Phyllanthus niruri D7); la ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "agresividad-x20ml-spray-jaquin-jqn002",
+  "sku": "JQN002",
+  "titulo": "Agresividad x20ml Spray Jaquin",
+  "seleccion_juan": true,
+  "motivo": "Spray sublingual de la línea homeopática de Jaquin; sin ficha ni etiqueta confirmada y el nombre alude a una condición"
+ },
+ {
+  "handle": "rescate-mineralin-x-60-capsulas-mrl062",
+  "sku": "MRL062",
+  "titulo": "Rescate Mineralin x 60 Cápsulas",
+  "seleccion_juan": true,
+  "motivo": "Esencia floral (remedio floral tipo Bach) sin registro de suplemento; régimen homeopático/medicamento"
+ },
+ {
+  "handle": "esencia-floral-rescate-funat-25-ml-fun060",
+  "sku": "FUN060",
+  "titulo": "Esencia Floral Rescate Funat 25 ml",
+  "seleccion_juan": true,
+  "motivo": "Esencia floral sublingual en gotas; régimen homeopático, sin registro de suplemento ni alimento"
+ },
+ {
+  "handle": "esencia-floral-echinacea-funat-25-ml-fun078",
+  "sku": "FUN078",
+  "titulo": "Esencia Floral Echinacea Funat 25 ml",
+  "seleccion_juan": true,
+  "motivo": "Esencia floral en dilución (\"segunda dilución\"); régimen homeopático"
+ },
+ {
+  "handle": "fucus-mineralin-gotas-30-ml-mrl032",
+  "sku": "MRL032",
+  "titulo": "Fucus Mineralin Gotas 30 ml",
+  "seleccion_juan": true,
+  "motivo": "Medicamento homeopático (Fucus vesiculosus 3D); la ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "disnehome-spray-30-ml-jaquin-jqn019",
+  "sku": "JQN019",
+  "titulo": "Disnehome Spray 30 ml Jaquin",
+  "seleccion_juan": true,
+  "motivo": "Spray sublingual homeopático (Grindelia, Drosera, Lobelia, Ipecacuana); nombre alude a disnea"
+ },
+ {
+  "handle": "valeriana-gotas-funat-x-60-ml-fun038",
+  "sku": "FUN038",
+  "titulo": "Valeriana Gotas Funat x 60 ml",
+  "seleccion_juan": true,
+  "motivo": "Fitoterapéutico con registro PFT2021-0002795; su etiqueta dice \"Es un medicamento\""
+ },
+ {
+  "handle": "ansias-gotas-x20ml-botanitas-bot021",
+  "sku": "BOT021",
+  "titulo": "Ansias Gotas x20ml Botanitas",
+  "seleccion_juan": true,
+  "motivo": "Gotas sin ficha ni etiqueta confirmada; el nombre (\"Ansias\") alude a un síntoma, probable homeopático"
+ },
+ {
+  "handle": "gink-3q-plastico-x1000-gr-3q-3qs008",
+  "sku": "3QS008",
+  "titulo": "Gink 3q Plastico x1000 gr 3Q",
+  "seleccion_juan": true,
+  "motivo": "Selección de Juan sin ficha ni composición; \"Gink\" sugiere ginkgo, que suele registrarse como fitoterapéutico. Confirmar etiqueta antes de hacer póster"
+ },
+ {
+  "handle": "burner-stack-x-360gr-pro006",
+  "sku": "PRO006",
+  "titulo": "Burner Stack x 360gr",
+  "seleccion_juan": true,
+  "motivo": "Sin ficha; el nombre (\"Burner\", quemador) es en sí una promesa de quemar grasa que el póster no puede llevar"
+ },
+ {
+  "handle": "ginseng-ginkgo-natural-systems-x60-sis083",
+  "sku": "SIS083",
+  "titulo": "Ginseng+Ginkgo Natural Systems x60",
+  "seleccion_juan": false,
+  "motivo": "Contiene Ginkgo biloba sin registro verificado; el ginkgo suele registrarse como fitoterapéutico. Confirmar etiqueta"
+ },
+ {
+  "handle": "ajo-botanitas-480mg-x80-capsulas-bot001",
+  "sku": "BOT001",
+  "titulo": "Ajo Botanitas 480mg x80 Cápsulas",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "alcachofa-botanitas-x-100-tab-bot003",
+  "sku": "BOT003",
+  "titulo": "Alcachofa Botanitas x 100 Tab",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2017-0002576); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "valeriana-pasiflora-botanitas-x-60-ml-bot004",
+  "sku": "BOT004",
+  "titulo": "Valeriana Pasiflora Botanitas x 60 ml",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "cascara-sagrada-botanitas-x30-tab-bot008",
+  "sku": "BOT008",
+  "titulo": "Cáscara Sagrada Botanitas x30 Tab",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2021-0001121-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "ortiga-botanitas-x80-tabletas-bot011",
+  "sku": "BOT011",
+  "titulo": "Ortiga Botanitas x80 Tabletas",
+  "seleccion_juan": false,
+  "motivo": "Clasificado como medicamento en catalogo/invima.csv; La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "castano-de-indias-gotas-botanitas-60ml-bot017",
+  "sku": "BOT017",
+  "titulo": "Castaño de Indias Gotas Botanitas 60ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2026-0002383-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "boldo-ruib-cascara-gotas-botanitas-60ml-bot018",
+  "sku": "BOT018",
+  "titulo": "Boldo Ruib Cáscara Gotas Botanitas 60ml",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "ortiga-gotas-botanitas-60-ml-bot019",
+  "sku": "BOT019",
+  "titulo": "Ortiga Gotas Botanitas 60 ml",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "sen-boldo-botanitas-x30-tabletas-bot026",
+  "sku": "BOT026",
+  "titulo": "Sen Boldo Botanitas x30 Tabletas",
+  "seleccion_juan": false,
+  "motivo": "Clasificado como medicamento en catalogo/invima.csv; La ficha dice \"Es un medicamento\"; La ficha lo describe como fitoterapéutico"
+ },
+ {
+  "handle": "alcachofa-y-boldo-botanitas-x-100-cap-bot030",
+  "sku": "BOT030",
+  "titulo": "Alcachofa y Boldo Botanitas x 100 Cap",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2019-0002651); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "alcachofa-gotas-botanitas-60ml-bot038",
+  "sku": "BOT038",
+  "titulo": "Alcachofa Gotas Botanitas 60ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2018-0002609); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "sauco-solucion-oral-botanitas-240ml-bot043",
+  "sku": "BOT043",
+  "titulo": "Saúco Solución Oral Botanitas 240ml",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "calendula-gotas-botanitas-60-ml-bot047",
+  "sku": "BOT047",
+  "titulo": "Caléndula Gotas Botanitas 60 ml",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "castano-indias-botanitas-250mg-x30-caps-bot053",
+  "sku": "BOT053",
+  "titulo": "Castaño Indias Botanitas 250mg x30 cáps",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2025-0003093); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "calendula-botanitas-x-100-capsulas-bot056",
+  "sku": "BOT056",
+  "titulo": "Caléndula Botanitas x 100 cápsulas",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2020-0002716); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "jarabe-de-jengibre-botanitas-240-ml-bot066",
+  "sku": "BOT066",
+  "titulo": "Jarabe de Jengibre Botanitas 240 ml",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "castano-de-indias-botanitas-x100-caps-bot077",
+  "sku": "BOT077",
+  "titulo": "Castaño de Indias Botanitas x100 Cáps",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2025-0003093); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "calendula-solucion-botanitas-360-ml-bot083",
+  "sku": "BOT083",
+  "titulo": "Caléndula Solución Botanitas 360 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2024-0003003); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "diente-de-leon-botanitas-x80-tabletas-bot085",
+  "sku": "BOT085",
+  "titulo": "Diente de León Botanitas x80 Tabletas",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2021-0001036-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "rescate-fitocol-gotas-20-ml-fit005",
+  "sku": "FIT005",
+  "titulo": "Rescate Fitocol gotas 20 ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "nerviux-panicuss-fitocol-gotas-30-ml-fit006",
+  "sku": "FIT006",
+  "titulo": "Nerviux Panicuss Fitocol gotas 30 ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "equinacea-fitocol-gotas-60-ml-fit008",
+  "sku": "FIT008",
+  "titulo": "Equinácea Fitocol gotas 60 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2019-0002672); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "acdoff-suspension-x360ml-fitocol-fit009",
+  "sku": "FIT009",
+  "titulo": "Acdoff Suspension x360ml Fitocol",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2019-0002645)"
+ },
+ {
+  "handle": "totumo-fitocol-240-ml-fit013",
+  "sku": "FIT013",
+  "titulo": "Totumo Fitocol 240 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2023-0002913); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "passiflora-fitocol-gotas-60-ml-fit014",
+  "sku": "FIT014",
+  "titulo": "Passiflora Fitocol gotas 60 ml",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "valeriana-compuesta-fitocol-60-ml-fit015",
+  "sku": "FIT015",
+  "titulo": "Valeriana Compuesta Fitocol 60 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2024-0002994); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "harpagofito-fitocol-x30-capsulas-fit017",
+  "sku": "FIT017",
+  "titulo": "Harpagofito Fitocol x30 Cápsulas",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\"; Homeopático según la ficha"
+ },
+ {
+  "handle": "curcuma-fitocol-x60-capsulas-fit024",
+  "sku": "FIT024",
+  "titulo": "Cúrcuma Fitocol x60 Cápsulas",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\"; Homeopático según la ficha"
+ },
+ {
+  "handle": "anhmorroida-n-freshly-500mg-x50-caps-fre017",
+  "sku": "FRE017",
+  "titulo": "Anhmorroida N. Freshly 500mg x50 Cáps",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2024-0002293-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "apetifort-blister-x-30-caps-freshly-fre018",
+  "sku": "FRE018",
+  "titulo": "Apetifort Blister x 30 Caps Freshly",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2016-0002542)"
+ },
+ {
+  "handle": "artrisan-plus-n-freshly-x20-capsulas-fre022",
+  "sku": "FRE022",
+  "titulo": "Artrisan Plus N. Freshly x20 Cápsulas",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2026-0001900-R1)"
+ },
+ {
+  "handle": "ciruelfort-jalea-natural-freshly-180g-fre031",
+  "sku": "FRE031",
+  "titulo": "Ciruelfort Jalea Natural Freshly 180g",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "colicort-blister-x12cap-500mg-freshly-fre037",
+  "sku": "FRE037",
+  "titulo": "Colicort Blister X12cap 500mg Freshly",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2026-0002306-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "crema-calendula-natural-freshly-60g-fre051",
+  "sku": "FRE051",
+  "titulo": "Crema Caléndula Natural Freshly 60g",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2023-0002211-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "digestar-jalea-n-freshly-300-g-fre059",
+  "sku": "FRE059",
+  "titulo": "Digestar Jalea N. Freshly 300 g",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "digestar-max-forte-nf-x20-capsulas-fre060",
+  "sku": "FRE060",
+  "titulo": "Digestar Max Forte NF x20 Cápsulas",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2020-0002695); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "digestar-max-forte-freshly-50-caps-fre061",
+  "sku": "FRE061",
+  "titulo": "Digestar Max Forte Freshly 50 Cáps",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2020-0002695); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "digestar-max-forte-jarabe-nf-240-ml-fre062",
+  "sku": "FRE062",
+  "titulo": "Digestar Max Forte Jarabe NF 240 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2011-0001850); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "digestar-fibra-psyllium-freshly-300g-fre063",
+  "sku": "FRE063",
+  "titulo": "Digestar Fibra Psyllium Freshly 300g",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2024-0001449-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "diuremax-n-freshly-500mg-x30-caps-fre064",
+  "sku": "FRE064",
+  "titulo": "Diuremax N. Freshly 500mg x30 Cáps",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2012-0001913); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "diuremax-freshly-500mg-50-capsulas-fre065",
+  "sku": "FRE065",
+  "titulo": "Diuremax Freshly 500mg 50 Cápsulas",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2012-0001913); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "diuremax-nat-freshly-x-50-capsulas-fre066",
+  "sku": "FRE066",
+  "titulo": "Diuremax Nat. Freshly x 50 cápsulas",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2012-0001913); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "esencia-floral-adicciones-25ml-freshly-fre067",
+  "sku": "FRE067",
+  "titulo": "Esencia Floral Adicciones 25ml Freshly",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "esencia-ansiepaz-freshly-25ml-fre068",
+  "sku": "FRE068",
+  "titulo": "Esencia Ansiepaz Freshly 25ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "esencia-floral-apetit-control-25ml-fre069",
+  "sku": "FRE069",
+  "titulo": "Esencia Floral Apetit Control 25ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "esencia-bon-memorix-nf-25-ml-fre071",
+  "sku": "FRE071",
+  "titulo": "Esencia Bon Memorix NF 25 ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "esencia-bon-nervin-freshly-25ml-fre072",
+  "sku": "FRE072",
+  "titulo": "Esencia Bon Nervin Freshly 25ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "esencia-bon-relax-freshly-25ml-fre073",
+  "sku": "FRE073",
+  "titulo": "Esencia Bon Relax Freshly 25ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "esencia-bon-rescate-freshly-25ml-fre074",
+  "sku": "FRE074",
+  "titulo": "Esencia Bon Rescate Freshly 25ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "esencia-bon-sleep-freshly-25ml-fre075",
+  "sku": "FRE075",
+  "titulo": "Esencia Bon Sleep Freshly 25ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "esencia-bon-sleep-relax-freshly-25ml-fre076",
+  "sku": "FRE076",
+  "titulo": "Esencia Bon Sleep Relax Freshly 25ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "esencia-floral-buen-genio-25ml-freshly-fre077",
+  "sku": "FRE077",
+  "titulo": "Esencia Floral Buen Genio 25ml Freshly",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "esencia-floral-echinacea-nf-25-ml-fre078",
+  "sku": "FRE078",
+  "titulo": "Esencia Floral Echinacea NF 25 ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "esencia-estrella-de-belen-freshly-25ml-fre079",
+  "sku": "FRE079",
+  "titulo": "Esencia Estrella de Belén Freshly 25ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "esencia-floral-estress-freshly-x-25-ml-fre080",
+  "sku": "FRE080",
+  "titulo": "Esencia floral Estress Freshly x 25 ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "esencia-floral-examen-estudiante-25ml-fre081",
+  "sku": "FRE081",
+  "titulo": "Esencia Floral Examen Estudiante 25ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento); Sin imagen (Image Src vacío)"
+ },
+ {
+  "handle": "esencia-floral-freshlypausia-25-ml-fre082",
+  "sku": "FRE082",
+  "titulo": "Esencia Floral Freshlypausia 25 ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "esencia-floral-grip-out-25ml-freshly-fre083",
+  "sku": "FRE083",
+  "titulo": "Esencia Floral Grip Out 25ml Freshly",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "flex-artrit-n-freshly-500-mg-x30-caps-fre088",
+  "sku": "FRE088",
+  "titulo": "Flex Artrit N. Freshly 500 mg x30 cáps",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2025-0001699-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "flexartrit-500-mg-x-50-cap-freshly-fre089",
+  "sku": "FRE089",
+  "titulo": "Flexartrit 500 mg x 50 Cap Freshly",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2025-0001699-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "gax-off-freshly-x30-capsulas-fre095",
+  "sku": "FRE095",
+  "titulo": "Gax Off Freshly x30 Cápsulas",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv; La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "gax-off-suspension-x-180ml-freshly-fre096",
+  "sku": "FRE096",
+  "titulo": "Gax Off Suspension x 180ml Freshly",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2010-0001504)"
+ },
+ {
+  "handle": "gax-off-suspension-x-360-ml-freshly-fre097",
+  "sku": "FRE097",
+  "titulo": "Gax Off Suspension x 360 ml Freshly",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2010-0001504)"
+ },
+ {
+  "handle": "gel-anti-acne-tubo-x-30g-freshly-fre098",
+  "sku": "FRE098",
+  "titulo": "Gel Anti Acne Tubo x 30g Freshly",
+  "seleccion_juan": false,
+  "motivo": "Sin imagen (Image Src vacío)"
+ },
+ {
+  "handle": "hepatodren-freshly-x60-capsulas-fre101",
+  "sku": "FRE101",
+  "titulo": "Hepatodren Freshly x60 Cápsulas",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2026-0001977-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "hepatodren-jarabe-freshly-240-ml-fre102",
+  "sku": "FRE102",
+  "titulo": "Hepatodren Jarabe Freshly 240 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2026-0002061-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "mieltertos-jarabe-freshly-x-240-ml-fre125",
+  "sku": "FRE125",
+  "titulo": "Mieltertos Jarabe Freshly x 240 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2024-0001663-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "paratos-jarabe-freshly-x-240-ml-fre145",
+  "sku": "FRE145",
+  "titulo": "Paratos Jarabe Freshly x 240 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2025-0001794-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "psyllium-tarro-x-200-g-freshly-fre151",
+  "sku": "FRE151",
+  "titulo": "Psyllium Tarro x 200 g Freshly",
+  "seleccion_juan": false,
+  "motivo": "Sin imagen (Image Src vacío)"
+ },
+ {
+  "handle": "urovital-cranberry-freshly-x-60-cap-fre154",
+  "sku": "FRE154",
+  "titulo": "Urovital Cranberry Freshly x 60 Cap",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2026-0002514-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "esencia-st-john-s-wort-freshly-25-ml-fre175",
+  "sku": "FRE175",
+  "titulo": "Esencia St John's Wort Freshly 25 ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "esencia-floral-prodefens-x-25ml-freshly-fre180",
+  "sku": "FRE180",
+  "titulo": "Esencia Floral Prodefens x 25ml Freshly",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "esencia-floral-alergias-nf-25-ml-fre187",
+  "sku": "FRE187",
+  "titulo": "Esencia Floral Alergias NF 25 ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "jarabe-totumo-natural-freshly-240-ml-fre191",
+  "sku": "FRE191",
+  "titulo": "Jarabe Totumo Natural Freshly 240 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2016-0000340-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "alcachofa-500-mg-freshly-x-75-cap-fre199",
+  "sku": "FRE199",
+  "titulo": "Alcachofa 500 mg Freshly x 75 Cap",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2024-0001430-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "ortiga-x100-cap-freshly-fre200",
+  "sku": "FRE200",
+  "titulo": "Ortiga x100 Cap Freshly",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2023-0002084-R1)"
+ },
+ {
+  "handle": "sangre-de-drago-gotas-nf-60-ml-fre208",
+  "sku": "FRE208",
+  "titulo": "Sangre de Drago Gotas NF 60 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2025-0001745-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "ciruelfort-max-forte-x20-cap-freshly-fre211",
+  "sku": "FRE211",
+  "titulo": "Ciruelfort Max Forte x20 Cap Freshly",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2024-0001633-R1)"
+ },
+ {
+  "handle": "valeriana-gotas-natural-freshly-50-ml-fre224",
+  "sku": "FRE224",
+  "titulo": "Valeriana Gotas Natural Freshly 50 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2025-0003047)"
+ },
+ {
+  "handle": "esencia-floral-sangre-drago-nf-25ml-fre230",
+  "sku": "FRE230",
+  "titulo": "Esencia Floral Sangre Drago NF 25ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "prostafort-forte-x50cap-160mg-freshly-fre232",
+  "sku": "FRE232",
+  "titulo": "Prostafort Forte X50cap 160mg Freshly",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2009-0001328)"
+ },
+ {
+  "handle": "ciruelfort-max-forte-frasco-x50cap-fre237",
+  "sku": "FRE237",
+  "titulo": "Ciruelfort Max Forte Frasco x50Cap",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2024-0001633-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "esencia-floral-valeriana-nf-25-ml-fre242",
+  "sku": "FRE242",
+  "titulo": "Esencia Floral Valeriana NF 25 ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "diente-de-leon-n-freshly-400mg-x100-fre244",
+  "sku": "FRE244",
+  "titulo": "Diente de León N. Freshly 400mg x100",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2020-0002702); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "cardo-mariano-caja-x30cap-freshly-fre246",
+  "sku": "FRE246",
+  "titulo": "Cardo Mariano Caja X30cap Freshly",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2026-0003120)"
+ },
+ {
+  "handle": "purante-natural-freshly-x8-capsulas-fre248",
+  "sku": "FRE248",
+  "titulo": "Purante Natural Freshly x8 cápsulas",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2018-0000525-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "alcachofa-compuesta-x100tab-funat-fun001",
+  "sku": "FUN001",
+  "titulo": "Alcachofa Compuesta X100tab Funat",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2023-0002939)"
+ },
+ {
+  "handle": "alcachofa-gotas-funat-60-ml-fun002",
+  "sku": "FUN002",
+  "titulo": "Alcachofa Gotas Funat 60 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2021-000187-R2); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "alcachofa-funat-x-100-tabletas-fun003",
+  "sku": "FUN003",
+  "titulo": "Alcachofa Funat x 100 Tabletas",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2019-000143-R2); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "antax-calendula-funat-170-ml-fun006",
+  "sku": "FUN006",
+  "titulo": "Antax Caléndula Funat 170 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2022-0002845); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "antax-calendula-funat-x-360-ml-fun007",
+  "sku": "FUN007",
+  "titulo": "Antax Caléndula Funat x 360 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2022-0002845); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "bronquinat-sin-azucar-funat-240-ml-fun012",
+  "sku": "FUN012",
+  "titulo": "Bronquinat Sin Azúcar Funat 240 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2024-0003002); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "calendula-gotas-funat-60-ml-fun013",
+  "sku": "FUN013",
+  "titulo": "Caléndula Gotas Funat 60 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2021-000148-R2); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "cascara-sagrada-x100tab-funat-fun014",
+  "sku": "FUN014",
+  "titulo": "Cascara Sagrada X100tab Funat",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2025-0003041)"
+ },
+ {
+  "handle": "cascara-sagrada-got-x60ml-funat-fun015",
+  "sku": "FUN015",
+  "titulo": "Cascara Sagrada Got x60ml Funat",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2026-0003128)"
+ },
+ {
+  "handle": "castano-de-indias-gotas-funat-60-ml-fun016",
+  "sku": "FUN016",
+  "titulo": "Castaño de Indias Gotas Funat 60 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2026-0003132); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "castano-de-indias-x80tab-funat-fun017",
+  "sku": "FUN017",
+  "titulo": "Castaño de Indias X80tab Funat",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2018-0000795-R1)"
+ },
+ {
+  "handle": "diente-leon-gotas-x60ml-fun-funat-fun019",
+  "sku": "FUN019",
+  "titulo": "Diente Leon Gotas x60ml Fun Funat",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv"
+ },
+ {
+  "handle": "gel-indias-x250gr-funat-fun021",
+  "sku": "FUN021",
+  "titulo": "Gel Indias x250gr Funat",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2017-0002562); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "gingo-biloba-x60sof-funat-fun022",
+  "sku": "FUN022",
+  "titulo": "Gingo Biloba X60sof Funat",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2016-0000370-R1)"
+ },
+ {
+  "handle": "hepanat-silimarina-funat-x30-capsulas-fun023",
+  "sku": "FUN023",
+  "titulo": "Hepanat Silimarina Funat x30 Cápsulas",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv; La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "extracto-passiflora-funat-gotas-60-ml-fun030",
+  "sku": "FUN030",
+  "titulo": "Extracto Passiflora Funat Gotas 60 ml",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "purveg-polvo-funat-sobre-x-13-g-fun032",
+  "sku": "FUN032",
+  "titulo": "Purveg Polvo Funat Sobre x 13 g",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2023-0002931); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "sangre-de-drago-gotas-funat-x-60-ml-fun034",
+  "sku": "FUN034",
+  "titulo": "Sangre de Drago Gotas Funat x 60 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2023-0002946); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "urifin-vira-vira-got-x60ml-funat-fun037",
+  "sku": "FUN037",
+  "titulo": "Urifin Vira Vira Got x60ml Funat",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2015-0002421)"
+ },
+ {
+  "handle": "hepanat-x60-cap-funat-fun042",
+  "sku": "FUN042",
+  "titulo": "Hepanat x60 Cap Funat",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2024-0002998); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "antax-calendula-funat-blister-x10-tab-fun044",
+  "sku": "FUN044",
+  "titulo": "Antax Caléndula Funat Blíster x10 Tab",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2017-0002567); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "antax-masticable-calendula-x100-funat-fun047",
+  "sku": "FUN047",
+  "titulo": "Antax Masticable Calendula x100 Funat",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2017-0002567)"
+ },
+ {
+  "handle": "esencia-floral-sin-vertigo-funat-25-ml-fun052",
+  "sku": "FUN052",
+  "titulo": "Esencia Floral Sin Vértigo Funat 25 ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "fibrafrut-psyllium-funat-x-200-g-fun054",
+  "sku": "FUN054",
+  "titulo": "Fibrafrut Psyllium Funat x 200 g",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2020-000229-R2); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "esencia-dulces-suenos-funat-25-ml-fun056",
+  "sku": "FUN056",
+  "titulo": "Esencia Dulces Sueños Funat 25 ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "passycalm-gotas-funat-x-60-ml-fun057",
+  "sku": "FUN057",
+  "titulo": "Passycalm Gotas Funat x 60 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2022-0002839); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "esencia-floral-libido-funat-25-ml-fun062",
+  "sku": "FUN062",
+  "titulo": "Esencia Floral Libido Funat 25 ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "bronquinat-totumo-funat-x-240-ml-fun063",
+  "sku": "FUN063",
+  "titulo": "Bronquinat Totumo Funat x 240 mL",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2016-0002488); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "hierba-san-juan-gotas-x25ml-funat-fun068",
+  "sku": "FUN068",
+  "titulo": "Hierba San Juan Gotas x25ml Funat",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2021-0001102-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "alive-h-america-x60-sof-hty001",
+  "sku": "HTY001",
+  "titulo": "Alive H.America x60 Sof",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "dyphlamin-480mg-healthy-america-x30-hty025",
+  "sku": "HTY025",
+  "titulo": "Dyphlamin 480mg Healthy America x30",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\"; La ficha lo describe como fitoterapéutico"
+ },
+ {
+  "handle": "echinacea-250mg-h-america-x100-cap-hty027",
+  "sku": "HTY027",
+  "titulo": "Echinacea 250mg H.America x100 Cap",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\"; La ficha lo describe como fitoterapéutico"
+ },
+ {
+  "handle": "garlic-1500mg-h-america-x100-sof-hty039",
+  "sku": "HTY039",
+  "titulo": "Garlic 1500mg H.America x100 Sof",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "ginkgo-biloba-60mg-h-america-x100-sg-hty041",
+  "sku": "HTY041",
+  "titulo": "Ginkgo Biloba 60mg H.America x100 Sg",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2018-0002629); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "ginkgo-biloba-60mg-h-america-x60-sg-hty042",
+  "sku": "HTY042",
+  "titulo": "Ginkgo Biloba 60mg H.America x60 Sg",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2018-0002629); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "ginkgo-biloba-80mg-x60-sof-h-america-hty043",
+  "sku": "HTY043",
+  "titulo": "Ginkgo Biloba 80mg x60 Sof H.America",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2019-0002640); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "ginkgo-biloba-80mg-h-america-x90-sg-hty044",
+  "sku": "HTY044",
+  "titulo": "Ginkgo Biloba 80mg H.America x90 Sg",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2019-0002640); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "ginseng-420-mg-h-america-x-60-sof-hty045",
+  "sku": "HTY045",
+  "titulo": "Ginseng 420 mg H.America x 60 Sof",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFTI2023-0002915); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "gotu-kola-400mg-h-america-x90-sg-hty046",
+  "sku": "HTY046",
+  "titulo": "Gotu Kola 400mg H.America x90 Sg",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "melatonina-3-mg-h-america-x-120-sof-hty056",
+  "sku": "HTY056",
+  "titulo": "Melatonina 3 mg H.America x 120 Sof",
+  "seleccion_juan": false,
+  "motivo": "Clasificado como medicamento en catalogo/invima.csv; La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "milk-thistle-300mg-h-america-x60-sg-hty058",
+  "sku": "HTY058",
+  "titulo": "Milk Thistle 300mg H.America x60 Sg",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "milk-thistle-300mg-h-america-x90-sg-hty059",
+  "sku": "HTY059",
+  "titulo": "Milk Thistle 300mg H.America x90 Sg",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "neo-veins-h-america-x-30-sof-hty061",
+  "sku": "HTY061",
+  "titulo": "Neo Veins H.America x 30 Sof",
+  "seleccion_juan": false,
+  "motivo": "Clasificado como medicamento en catalogo/invima.csv; La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "p-natal-dha-h-america-x-60-sof-hty069",
+  "sku": "HTY069",
+  "titulo": "P-Natal DHA H.America x 60 Sof",
+  "seleccion_juan": false,
+  "motivo": "Clasificado como medicamento en catalogo/invima.csv; La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "saw-palmetto-320mg-x60-sof-h-america-hty079",
+  "sku": "HTY079",
+  "titulo": "Saw Palmetto 320mg x60 Sof H.America",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2012-0001884)"
+ },
+ {
+  "handle": "st-johns-wort-300mg-h-america-x100-cap-hty082",
+  "sku": "HTY082",
+  "titulo": "St Johns Wort 300mg H.America x100 Cap",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\"; La ficha lo describe como fitoterapéutico"
+ },
+ {
+  "handle": "wellflex-x120-caplets-h-america-hty102",
+  "sku": "HTY102",
+  "titulo": "Wellflex x120 Caplets H.America",
+  "seleccion_juan": false,
+  "motivo": "Clasificado como medicamento en catalogo/invima.csv; La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "wellflex-x60-caplets-h-america-hty103",
+  "sku": "HTY103",
+  "titulo": "Wellflex x60 Caplets H.America",
+  "seleccion_juan": false,
+  "motivo": "Clasificado como medicamento en catalogo/invima.csv; La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "nastrogen-h-america-x60-sof-hty114",
+  "sku": "HTY114",
+  "titulo": "Nastrogen H.America x60 Sof",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\"; La ficha lo describe como fitoterapéutico"
+ },
+ {
+  "handle": "vitamina-d3-5000-h-america-x-100-sof-hty125",
+  "sku": "HTY125",
+  "titulo": "Vitamina D3 5000 H.America x 100 Sof",
+  "seleccion_juan": false,
+  "motivo": "Clasificado como medicamento en catalogo/invima.csv; La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "alerhome-x30ml-spray-jaquin-jqn003",
+  "sku": "JQN003",
+  "titulo": "Alerhome x30ml Spray Jaquin",
+  "seleccion_juan": false,
+  "motivo": "Clasificado como medicamento en catalogo/invima.csv"
+ },
+ {
+  "handle": "ansiohome-x30ml-spray-jaquin-jqn004",
+  "sku": "JQN004",
+  "titulo": "Ansiohome x30ml Spray Jaquin",
+  "seleccion_juan": false,
+  "motivo": "Clasificado como medicamento en catalogo/invima.csv"
+ },
+ {
+  "handle": "arthro-patique-jaquin-x30-capsulas-jqn005",
+  "sku": "JQN005",
+  "titulo": "Arthro Patique Jaquin x30 cápsulas",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "artrihome-x30ml-spray-jaquin-jqn006",
+  "sku": "JQN006",
+  "titulo": "Artrihome x30ml Spray Jaquin",
+  "seleccion_juan": false,
+  "motivo": "Clasificado como medicamento en catalogo/invima.csv"
+ },
+ {
+  "handle": "cardomarin-jaquin-300mg-x30-capsulas-jqn012",
+  "sku": "JQN012",
+  "titulo": "Cardomarin Jaquin 300mg x30 Cápsulas",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\"; La ficha lo describe como fitoterapéutico"
+ },
+ {
+  "handle": "damianax-spray-30-ml-jaquin-jqn016",
+  "sku": "JQN016",
+  "titulo": "Damianax Spray 30 ml Jaquin",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "echinacoccidos-jaquin-x7-sobres-15g-jqn020",
+  "sku": "JQN020",
+  "titulo": "Echinacoccidos Jaquin x7 sobres 15g",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "gastropatique-spray-30-ml-jaquin-jqn023",
+  "sku": "JQN023",
+  "titulo": "Gastropatique Spray 30 ml Jaquin",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "glucopatique-spray-30-ml-jaquin-jqn026",
+  "sku": "JQN026",
+  "titulo": "Glucopatique Spray 30 ml Jaquin",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "hepatoquin-x30ml-spray-jaquin-jqn028",
+  "sku": "JQN028",
+  "titulo": "Hepatoquin x30ml Spray Jaquin",
+  "seleccion_juan": false,
+  "motivo": "Clasificado como medicamento en catalogo/invima.csv"
+ },
+ {
+  "handle": "homedol-x30ml-spray-jaquin-jqn029",
+  "sku": "JQN029",
+  "titulo": "Homedol x30ml Spray Jaquin",
+  "seleccion_juan": false,
+  "motivo": "Clasificado como medicamento en catalogo/invima.csv"
+ },
+ {
+  "handle": "kardiohome-x30ml-spray-jaquin-jqn035",
+  "sku": "JQN035",
+  "titulo": "Kardiohome x30ml Spray Jaquin",
+  "seleccion_juan": false,
+  "motivo": "Clasificado como medicamento en catalogo/invima.csv"
+ },
+ {
+  "handle": "mujer-plena-x30ml-spray-jaquin-jqn041",
+  "sku": "JQN041",
+  "titulo": "Mujer Plena x30ml Spray Jaquin",
+  "seleccion_juan": false,
+  "motivo": "Clasificado como medicamento en catalogo/invima.csv"
+ },
+ {
+  "handle": "saw-palmetto-d3-jaquin-x60-capsulas-jqn044",
+  "sku": "JQN044",
+  "titulo": "Saw Palmetto D3 Jaquin x60 cápsulas",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\"; Homeopático según la ficha"
+ },
+ {
+  "handle": "rescate-rq7-jaquin-30-ml-jqn054",
+  "sku": "JQN054",
+  "titulo": "Rescate RQ7 Jaquin 30 ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "sinustique-spray-30-ml-jaquin-jqn058",
+  "sku": "JQN058",
+  "titulo": "Sinustique Spray 30 ml Jaquin",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "sognovitta-esencia-floral-jaquin-30-ml-jqn059",
+  "sku": "JQN059",
+  "titulo": "Sognovitta Esencia Floral Jaquin 30 ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "somniaquin-spray-30-ml-jaquin-jqn060",
+  "sku": "JQN060",
+  "titulo": "Somniaquin Spray 30 ml Jaquin",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "traumatoquin-spray-jaquin-30ml-jqn062",
+  "sku": "JQN062",
+  "titulo": "Traumatoquin Spray Jaquin 30ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "uropatique-spray-30-ml-jaquin-jqn064",
+  "sku": "JQN064",
+  "titulo": "Uropatique Spray 30 ml Jaquin",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "chancapiedra-ch5-jaquin-60-capsulas-jqn074",
+  "sku": "JQN074",
+  "titulo": "Chancapiedra CH5 Jaquin 60 cápsulas",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\"; Homeopático según la ficha"
+ },
+ {
+  "handle": "melatonina-d3-jaquin-60-capsulas-jqn080",
+  "sku": "JQN080",
+  "titulo": "Melatonina D3 Jaquin 60 cápsulas",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\"; Homeopático según la ficha"
+ },
+ {
+  "handle": "ginkgo-biloba-d3-jaquin-60-capsulas-jqn084",
+  "sku": "JQN084",
+  "titulo": "Ginkgo Biloba D3 Jaquin 60 cápsulas",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\"; Homeopático según la ficha"
+ },
+ {
+  "handle": "arawak-antiedad-pote-x60-gr-led005",
+  "sku": "LED005",
+  "titulo": "Arawak Antiedad Pote x60 gr",
+  "seleccion_juan": false,
+  "motivo": "Sin imagen (Image Src vacío)"
+ },
+ {
+  "handle": "agnus-gotas-x30-ml-mineralin-mrl001",
+  "sku": "MRL001",
+  "titulo": "Agnus Gotas x30 ml Mineralin",
+  "seleccion_juan": false,
+  "motivo": "Clasificado como medicamento en catalogo/invima.csv"
+ },
+ {
+  "handle": "arnica-mineralin-gotas-30-ml-mrl003",
+  "sku": "MRL003",
+  "titulo": "Árnica Mineralin Gotas 30 ml",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\"; Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "silimarina-mineralin-gotas-30-ml-mrl005",
+  "sku": "MRL005",
+  "titulo": "Silimarina Mineralin Gotas 30 ml",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\"; Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "drosera-mineralin-gotas-30-ml-mrl011",
+  "sku": "MRL011",
+  "titulo": "Drosera Mineralin Gotas 30 ml",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "echinacea-polvo-mineralin-130-g-mrl013",
+  "sku": "MRL013",
+  "titulo": "Echinacea Polvo Mineralin 130 g",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\"; Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "hamamelis-gotas-x30-ml-mineralin-mrl014",
+  "sku": "MRL014",
+  "titulo": "Hamamelis Gotas x30 ml Mineralin",
+  "seleccion_juan": false,
+  "motivo": "Clasificado como medicamento en catalogo/invima.csv"
+ },
+ {
+  "handle": "nueve-gemas-mineralin-gotas-30-ml-mrl018",
+  "sku": "MRL018",
+  "titulo": "Nueve Gemas Mineralin Gotas 30 ml",
+  "seleccion_juan": false,
+  "motivo": "Homeopático según la ficha"
+ },
+ {
+  "handle": "nux-vomica-mrl-gotas-x30-ml-mineralin-mrl019",
+  "sku": "MRL019",
+  "titulo": "Nux Vomica Mrl Gotas x30 ml Mineralin",
+  "seleccion_juan": false,
+  "motivo": "Clasificado como medicamento en catalogo/invima.csv"
+ },
+ {
+  "handle": "equisetum-mineralin-gotas-30-ml-mrl034",
+  "sku": "MRL034",
+  "titulo": "Equisetum Mineralin Gotas 30 ml",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "esencia-rescate-mineralin-gotas-30-ml-mrl036",
+  "sku": "MRL036",
+  "titulo": "Esencia Rescate Mineralin Gotas 30 ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "sauco-mineralin-gotas-30-ml-mrl039",
+  "sku": "MRL039",
+  "titulo": "Saúco Mineralin Gotas 30 ml",
+  "seleccion_juan": false,
+  "motivo": "Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "sueno-x60cap-mineral-mineralin-mrl041",
+  "sku": "MRL041",
+  "titulo": "Sueño X60cap Mineral Mineralin",
+  "seleccion_juan": false,
+  "motivo": "Sin imagen (Image Src vacío)"
+ },
+ {
+  "handle": "ansiedad-mineralin-x-60-capsulas-mrl042",
+  "sku": "MRL042",
+  "titulo": "Ansiedad Mineralin x 60 Cápsulas",
+  "seleccion_juan": false,
+  "motivo": "Homeopático según la ficha; Esencia floral (régimen homeopático, sin registro de suplemento)"
+ },
+ {
+  "handle": "espino-albar-crataegus-mineralin-30ml-mrl044",
+  "sku": "MRL044",
+  "titulo": "Espino Albar Crataegus Mineralin 30ml",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "hypericum-san-juan-mineralin-gotas-30ml-mrl050",
+  "sku": "MRL050",
+  "titulo": "Hypericum San Juan Mineralin Gotas 30ml",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "sello-dorado-mineralin-gotas-30-ml-mrl051",
+  "sku": "MRL051",
+  "titulo": "Sello Dorado Mineralin Gotas 30 ml",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "hierba-san-juan-gotas-mineralin-30-ml-mrl057",
+  "sku": "MRL057",
+  "titulo": "Hierba San Juan Gotas Mineralin 30 ml",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "orcuplamin-gotas-x30-ml-mineralin-mrl060",
+  "sku": "MRL060",
+  "titulo": "Orcuplamin Gotas x30 ml Mineralin",
+  "seleccion_juan": false,
+  "motivo": "Clasificado como medicamento en catalogo/invima.csv"
+ },
+ {
+  "handle": "saw-palmeto-gotas-x30ml-mineralin-mrl063",
+  "sku": "MRL063",
+  "titulo": "Saw Palmeto Gotas x30ml Mineralin",
+  "seleccion_juan": false,
+  "motivo": "Clasificado como medicamento en catalogo/invima.csv"
+ },
+ {
+  "handle": "ginkgo-biloba-nt-labs-500-ml-nlb017",
+  "sku": "NLB017",
+  "titulo": "Ginkgo Biloba NT Labs 500 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2021-0002746); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "calendula-jrb-x360ml-n-medy-nmd010",
+  "sku": "NMD010",
+  "titulo": "Calendula Jrb x360ml N.Medy",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2026-0003119)"
+ },
+ {
+  "handle": "alcachofa-naturfar-x-100-tab-ntf001",
+  "sku": "NTF001",
+  "titulo": "Alcachofa Naturfar x 100 Tab",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2021-000275-R2); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "alcachofa-boldo-gotas-naturfar-x-60-ml-ntf002",
+  "sku": "NTF002",
+  "titulo": "Alcachofa Boldo Gotas Naturfar x 60 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2021-00161-R2); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "bidesan-bidens-pilosa-naturfar-x-240-ml-ntf004",
+  "sku": "NTF004",
+  "titulo": "Bidesan Bidens Pilosa Naturfar x 240 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2017-0002578); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "calendula-naturfar-x-100-tabletas-ntf006",
+  "sku": "NTF006",
+  "titulo": "Caléndula Naturfar x 100 Tabletas",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2016-0000344-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "calendula-gotas-naturfar-60-ml-ntf007",
+  "sku": "NTF007",
+  "titulo": "Caléndula Gotas Naturfar 60 ml",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\"; La ficha lo describe como fitoterapéutico"
+ },
+ {
+  "handle": "carbon-activo-x60tab-naturfar-ntf009",
+  "sku": "NTF009",
+  "titulo": "Carbon Activo X60tab Naturfar",
+  "seleccion_juan": false,
+  "motivo": "Clasificado como medicamento en catalogo/invima.csv"
+ },
+ {
+  "handle": "cicalen-gel-oral-naturfar-240-ml-ntf010",
+  "sku": "NTF010",
+  "titulo": "Cicalen Gel Oral Naturfar 240 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2022-0000046-R2); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "cicalen-gel-oral-naturfar-x-360-ml-ntf011",
+  "sku": "NTF011",
+  "titulo": "Cicalen Gel Oral Naturfar x 360 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2022-0000046-R2); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "diente-de-leon-naturfar-x100-tabletas-ntf014",
+  "sku": "NTF014",
+  "titulo": "Diente de León Naturfar x100 Tabletas",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "diente-de-leon-gotas-naturfar-x-60-ml-ntf015",
+  "sku": "NTF015",
+  "titulo": "Diente de León Gotas Naturfar x 60 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2018-0000352-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "jarabe-de-jengibre-naturfar-240-ml-ntf016",
+  "sku": "NTF016",
+  "titulo": "Jarabe de Jengibre Naturfar 240 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2023-0002933); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "kadein-naturfar-30-capsulas-ntf018",
+  "sku": "NTF018",
+  "titulo": "Kadein Naturfar 30 cápsulas",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\"; La ficha lo describe como fitoterapéutico"
+ },
+ {
+  "handle": "kadein-naturfar-60-capsulas-ntf019",
+  "sku": "NTF019",
+  "titulo": "Kadein Naturfar 60 cápsulas",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "kadein-gotas-naturfar-60-ml-ntf020",
+  "sku": "NTF020",
+  "titulo": "Kadein Gotas Naturfar 60 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2026-0000249-R2); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "laxplux-naturfar-8-tabletas-ntf021",
+  "sku": "NTF021",
+  "titulo": "Laxplux Naturfar 8 tabletas",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2026-0000228-R2); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "ortiga-naturfar-x-100-tabletas-ntf024",
+  "sku": "NTF024",
+  "titulo": "Ortiga Naturfar x 100 Tabletas",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2022-000185-R2); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "pasiflora-x35ml-gotas-naturfar-ntf025",
+  "sku": "NTF025",
+  "titulo": "Pasiflora x35ml Gotas Naturfar",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2016-0000407-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "passiflora-gotas-naturfar-x-60-ml-ntf026",
+  "sku": "NTF026",
+  "titulo": "Passiflora Gotas Naturfar x 60 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2016-0000407-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "pielcalen-crema-naturfar-x-180-g-ntf027",
+  "sku": "NTF027",
+  "titulo": "Pielcalen Crema Naturfar x 180 g",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2018-0000569-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "pomada-calendula-naturfar-50-g-ntf030",
+  "sku": "NTF030",
+  "titulo": "Pomada Caléndula Naturfar 50 g",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "sagrax-x100tab-naturfar-ntf031",
+  "sku": "NTF031",
+  "titulo": "Sagrax X100tab Naturfar",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2016-0000319-R1)"
+ },
+ {
+  "handle": "valepass-forte-gotas-naturfar-60-ml-ntf032",
+  "sku": "NTF032",
+  "titulo": "Valepass Forte Gotas Naturfar 60 ml",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\"; La ficha lo describe como fitoterapéutico"
+ },
+ {
+  "handle": "valepass-x35ml-gotas-naturfar-ntf033",
+  "sku": "NTF033",
+  "titulo": "Valepass x35ml Gotas Naturfar",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2023-0000182-R2); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "valepass-gotas-naturfar-x-60-ml-ntf034",
+  "sku": "NTF034",
+  "titulo": "Valepass Gotas Naturfar x 60 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFT2023-0000182-R2); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "valesan-valeriana-naturfar-gotas-60-ml-ntf035",
+  "sku": "NTF035",
+  "titulo": "Valesan Valeriana Naturfar Gotas 60 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv; La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "vira-vira-naturfar-gotas-60-ml-ntf036",
+  "sku": "NTF036",
+  "titulo": "Vira Vira Naturfar Gotas 60 ml",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "zerotox-jarabe-hiedra-naturfar-120-ml-ntf037",
+  "sku": "NTF037",
+  "titulo": "Zerotox Jarabe Hiedra Naturfar 120 ml",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2022-0001933-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "castano-indias-500mg-mns-x60-capsulas-sis015",
+  "sku": "SIS015",
+  "titulo": "Castaño Indias 500mg MNS x60 Cápsulas",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\"; La ficha lo describe como fitoterapéutico"
+ },
+ {
+  "handle": "centella-asiatica-n-systems-x-60-cap-sis016",
+  "sku": "SIS016",
+  "titulo": "Centella Asiática N.Systems x 60 Cap",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2016-0002543); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "echinacea-250mg-mns-x60-softgels-sis025",
+  "sku": "SIS025",
+  "titulo": "Echinacea 250mg MNS x60 Softgels",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv; La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "evening-primrose-n-systems-x-100-sof-sis026",
+  "sku": "SIS026",
+  "titulo": "Evening Primrose N.Systems x 100 Sof",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\"; La ficha lo describe como fitoterapéutico"
+ },
+ {
+  "handle": "garlic-1500-mg-n-systems-x-100-sof-sis028",
+  "sku": "SIS028",
+  "titulo": "Garlic 1500 mg N.Systems x 100 Sof",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv; La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "ginkgo-biloba-60mg-mns-x60-softgels-sis029",
+  "sku": "SIS029",
+  "titulo": "Ginkgo Biloba 60mg MNS x60 Softgels",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2018-0000766-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "glucosamina-condroitina-mns-x60-cap-sis031",
+  "sku": "SIS031",
+  "titulo": "Glucosamina+Condroitina MNS x60 Cap",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "saw-palmetto-320mg-mns-x60-softgels-sis051",
+  "sku": "SIS051",
+  "titulo": "Saw Palmetto 320mg MNS x60 Softgels",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\"; La ficha lo describe como fitoterapéutico"
+ },
+ {
+  "handle": "soy-isoflavones-80-n-systems-x-60-sof-sis052",
+  "sku": "SIS052",
+  "titulo": "Soy Isoflavones 80 N.Systems x 60 Sof",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv; La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "saw-palmetto-320mg-mns-x100-softgels-sis071",
+  "sku": "SIS071",
+  "titulo": "Saw Palmetto 320mg MNS x100 Softgels",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\"; La ficha lo describe como fitoterapéutico"
+ },
+ {
+  "handle": "melatonina-3mg-x60-sof-n-systems-sis073",
+  "sku": "SIS073",
+  "titulo": "Melatonina 3mg x60 Sof N.Systems",
+  "seleccion_juan": false,
+  "motivo": "Clasificado como medicamento en catalogo/invima.csv; La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "glucosamina-condroitina-mns-x100-cap-sis077",
+  "sku": "SIS077",
+  "titulo": "Glucosamina+Condroitina MNS x100 Cap",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "ginkgo-biloba-60mg-x100-sof-n-systems-sis081",
+  "sku": "SIS081",
+  "titulo": "Ginkgo Biloba 60mg x100 Sof N.Systems",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2018-0000766-R1); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "st-john-s-wort-300mg-mns-x60-caps-sis110",
+  "sku": "SIS110",
+  "titulo": "St John's Wort 300mg MNS x60 Caps",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\"; La ficha lo describe como fitoterapéutico"
+ },
+ {
+  "handle": "ginkgo-biloba-120mg-mns-x100-sof-sis121",
+  "sku": "SIS121",
+  "titulo": "Ginkgo Biloba 120mg MNS x100 Sof",
+  "seleccion_juan": false,
+  "motivo": "Fitoterapéutico según catalogo/invima.csv (PFM2022-0002830); La ficha dice \"Es un medicamento\""
+ },
+ {
+  "handle": "korean-ginseng-820-n-systems-x-60-sof-sis128",
+  "sku": "SIS128",
+  "titulo": "Korean Ginseng 820 N.Systems x 60 Sof",
+  "seleccion_juan": false,
+  "motivo": "La ficha dice \"Es un medicamento\"; La ficha lo describe como fitoterapéutico"
+ }
+]

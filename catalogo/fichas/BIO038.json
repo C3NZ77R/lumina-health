@@ -1,0 +1,25 @@
+{
+  "codigo": "BIO038",
+  "nombre": "Biotina 900 mcg Biopronat 60 cápsulas blandas",
+  "presentacion": "60 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Biotina 900 mcg de Biopronat, suplemento en cápsulas blandas.\nPresentación: 60 cápsulas blandas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://naturistaacosta.com/producto/biotina-900-mcg-biopronat-60-capsulas-blandas/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/07/BIOTINA-900-MCG-BIOPRONAT-60-Capsulas-BLANDAS.png",
+      "pagina": "https://naturistaacosta.com/producto/biotina-900-mcg-biopronat-60-capsulas-blandas/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

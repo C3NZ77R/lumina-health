@@ -1,0 +1,1442 @@
+{
+ "archivos": [
+  {
+   "archivo": "N00_PRUEBA_3.xlsx",
+   "skus": [
+    "LIS001",
+    "PRO001",
+    "HRB001"
+   ]
+  },
+  {
+   "archivo": "N01_50.xlsx",
+   "skus": [
+    "EDV001",
+    "EDV002",
+    "EDV003",
+    "EDV004",
+    "EDV005",
+    "EDV006",
+    "EDV007",
+    "EDV008",
+    "EDV009",
+    "EDV012",
+    "EDV013",
+    "EDV014",
+    "EDV015",
+    "EDV016",
+    "EDV017",
+    "EDV018",
+    "EDV019",
+    "EDV020",
+    "EDV021",
+    "EDV022",
+    "EDV023",
+    "EDV024",
+    "EDV025",
+    "EDV026",
+    "EDV027",
+    "EDV028",
+    "EDV029",
+    "EDV030",
+    "EDV031",
+    "HRB002",
+    "HRB003",
+    "HRB004",
+    "HRB005",
+    "HRB006",
+    "HRB007",
+    "HRB008",
+    "HRB009",
+    "HRB010",
+    "HRB011",
+    "HRB013",
+    "HRB014",
+    "HRB016",
+    "HRB017",
+    "HRB018",
+    "HRB019",
+    "HRB020",
+    "HRB021",
+    "HRB022",
+    "HRB024",
+    "HRB025"
+   ]
+  },
+  {
+   "archivo": "N02_50.xlsx",
+   "skus": [
+    "HRB026",
+    "HRB027",
+    "HRB028",
+    "HRB029",
+    "HRB030",
+    "HRB031",
+    "HRB032",
+    "HRB033",
+    "HRB034",
+    "HRB035",
+    "HRB037",
+    "HRB038",
+    "HRB039",
+    "HRB040",
+    "HRB041",
+    "HRB042",
+    "HRB043",
+    "HRB044",
+    "HRB045",
+    "HRB046",
+    "HRB047",
+    "HRB048",
+    "HRB049",
+    "HRB050",
+    "HRB051",
+    "HRB052",
+    "HRB053",
+    "HRB054",
+    "HRB055",
+    "HRB056",
+    "HRB057",
+    "HRB058",
+    "HRB059",
+    "HRB060",
+    "HRB061",
+    "HRB063",
+    "HRB064",
+    "HRB065",
+    "HRB066",
+    "HRB067",
+    "LED001",
+    "LED002",
+    "LED003",
+    "LED004",
+    "LED005",
+    "LED006",
+    "LED008",
+    "LED009",
+    "LED010",
+    "LED011"
+   ]
+  },
+  {
+   "archivo": "N03_50.xlsx",
+   "skus": [
+    "LED012",
+    "LED013",
+    "LED014",
+    "LED015",
+    "LED016",
+    "LED017",
+    "LED018",
+    "LED019",
+    "LED020",
+    "LED021",
+    "LED022",
+    "LED023",
+    "LED024",
+    "LED025",
+    "LED026",
+    "LED027",
+    "LED028",
+    "LED029",
+    "LED030",
+    "LED031",
+    "LED032",
+    "LED033",
+    "LED034",
+    "LED035",
+    "LED036",
+    "LED037",
+    "LED038",
+    "LED039",
+    "LED040",
+    "LED041",
+    "LED042",
+    "LED043",
+    "LIS002",
+    "LIS003",
+    "LIS004",
+    "LIS005",
+    "LIS006",
+    "LIS007",
+    "LIS008",
+    "LIS010",
+    "LIS011",
+    "LIS012",
+    "LIS013",
+    "LIS016",
+    "LIS017",
+    "LIS018",
+    "LIS019",
+    "LIS020",
+    "LIS021",
+    "LIS022"
+   ]
+  },
+  {
+   "archivo": "N04_50.xlsx",
+   "skus": [
+    "LIS023",
+    "LIS024",
+    "LIS025",
+    "LIS026",
+    "LIS027",
+    "LIS028",
+    "LIS029",
+    "LIS030",
+    "LIS031",
+    "LIS032",
+    "LIS033",
+    "LIS034",
+    "LIS035",
+    "LIS036",
+    "LIS037",
+    "LIS038",
+    "LIS039",
+    "LIS040",
+    "LIS041",
+    "LIS042",
+    "LIS043",
+    "LIS044",
+    "LIS045",
+    "LIS046",
+    "LIS047",
+    "LIS048",
+    "LIS049",
+    "LIS050",
+    "LIS051",
+    "LIS052",
+    "LIS053",
+    "LIS054",
+    "LIS055",
+    "LIS056",
+    "LIS057",
+    "LIS058",
+    "LIS059",
+    "LIS060",
+    "LIS061",
+    "LIS062",
+    "LIS063",
+    "LIS064",
+    "LIS065",
+    "LIS066",
+    "LIS067",
+    "LIS068",
+    "LIS069",
+    "LIS070",
+    "LIS071",
+    "LIS072"
+   ]
+  },
+  {
+   "archivo": "N05_50.xlsx",
+   "skus": [
+    "LIS074",
+    "LIS075",
+    "LIS076",
+    "LIS077",
+    "LIS078",
+    "LIS079",
+    "LIS080",
+    "LIS081",
+    "LIS082",
+    "LIS083",
+    "LIS084",
+    "LIS085",
+    "LIS086",
+    "LIS087",
+    "LIS088",
+    "LIS089",
+    "LIS090",
+    "LIS091",
+    "LIS092",
+    "LIS093",
+    "LIS094",
+    "LIS095",
+    "LIS096",
+    "LIS097",
+    "LIS098",
+    "LIS099",
+    "LIS100",
+    "LIS101",
+    "LIS102",
+    "LIS103",
+    "LIS104",
+    "LIS105",
+    "LIS106",
+    "LIS107",
+    "LIS108",
+    "LIS109",
+    "LIS110",
+    "LIS111",
+    "LIS112",
+    "LIS113",
+    "LIS114",
+    "LIS115",
+    "LIS116",
+    "LIS117",
+    "LIS118",
+    "LIS119",
+    "LIS120",
+    "LIS121",
+    "LIS122",
+    "LIS123"
+   ]
+  },
+  {
+   "archivo": "N06_25.xlsx",
+   "skus": [
+    "LIS124",
+    "LIS125",
+    "LIS126",
+    "LIS127",
+    "LIS128",
+    "LIS129",
+    "LIS130",
+    "LIS131",
+    "LIS132",
+    "PRO002",
+    "PRO006",
+    "PRO007",
+    "PRO008",
+    "PRO009",
+    "PRO010",
+    "PRO011",
+    "PRO012",
+    "PRO013",
+    "PRO014",
+    "PRO015",
+    "PRO016",
+    "PRO017",
+    "PRO018",
+    "PRO019",
+    "PRO020"
+   ]
+  }
+ ],
+ "motivos_privado": {
+  "EDV001": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV002": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV003": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV004": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV005": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV006": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV007": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV008": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV009": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV012": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV013": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV014": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV015": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV016": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV017": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV018": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV019": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV020": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV021": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV022": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV023": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV024": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV025": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV026": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV027": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV028": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV029": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV030": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "EDV031": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB001": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB002": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB003": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB004": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB005": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB006": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB007": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB008": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB009": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB010": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB011": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB013": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB014": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB016": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB017": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB018": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB019": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB020": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB021": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB022": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB024": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB025": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB026": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB027": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB028": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB029": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB030": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB031": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB032": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB033": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB034": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB035": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB037": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB038": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB039": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB040": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB041": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB042": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB043": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB044": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB045": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB046": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB047": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB048": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB049": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB050": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB051": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB052": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB053": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB054": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB055": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB056": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB057": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB058": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB059": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB060": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB061": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB063": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB064": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB065": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB066": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "HRB067": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED001": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED002": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED003": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED004": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED005": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED006": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED008": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED009": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED010": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED011": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED012": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED013": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED014": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED015": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED016": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED017": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED018": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED019": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED020": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED021": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED022": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED023": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED024": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED025": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED026": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED027": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED028": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED029": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED030": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED031": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED032": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED033": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED034": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED035": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED036": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED037": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED038": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED039": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED040": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED041": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED042": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LED043": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS001": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS002": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS003": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS004": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS005": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS006": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS007": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS008": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS010": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS011": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS012": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS013": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS016": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS017": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS018": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS019": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS020": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS021": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS022": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS023": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS024": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS025": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS026": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS027": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS028": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS029": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS030": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS031": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS032": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS033": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS034": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS035": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS036": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS037": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS038": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS039": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS040": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS041": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS042": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS043": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS044": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS045": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS046": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS047": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS048": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS049": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS050": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS051": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS052": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS053": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS054": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS055": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS056": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS057": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS058": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS059": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS060": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS061": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS062": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS063": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS064": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS065": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS066": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS067": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS068": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS069": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS070": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS071": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS072": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE",
+   "palabra a revisar: tratamiento"
+  ],
+  "LIS074": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE",
+   "palabra a revisar: tratamiento"
+  ],
+  "LIS075": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE",
+   "palabra a revisar: tratamiento"
+  ],
+  "LIS076": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE",
+   "palabra a revisar: tratamiento"
+  ],
+  "LIS077": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS078": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS079": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS080": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS081": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS082": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS083": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS084": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS085": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS086": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS087": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS088": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS089": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS090": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS091": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS092": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS093": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS094": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS095": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS096": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS097": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE",
+   "palabra a revisar: tratamiento"
+  ],
+  "LIS098": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS099": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS100": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS101": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS102": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE",
+   "palabra a revisar: tratamiento"
+  ],
+  "LIS103": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS104": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS105": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS106": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS107": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE",
+   "palabra a revisar: tratamiento"
+  ],
+  "LIS108": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS109": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS110": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS111": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS112": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS113": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS114": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS115": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS116": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS117": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS118": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS119": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS120": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS121": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS122": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS123": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS124": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS125": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE",
+   "palabra a revisar: tratamiento"
+  ],
+  "LIS126": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS127": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS128": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS129": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS130": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS131": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "LIS132": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "PRO001": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "PRO002": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "PRO006": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "PRO007": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "PRO008": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "PRO009": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "PRO010": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "PRO011": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "PRO012": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "PRO013": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "PRO014": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "PRO015": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "PRO016": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "PRO017": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "PRO018": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "PRO019": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ],
+  "PRO020": [
+   "vía rápida: ficha en construcción y FOTO PENDIENTE"
+  ]
+ },
+ "reales": {
+  "EDV001": 0,
+  "EDV002": 0,
+  "EDV003": 0,
+  "EDV004": 0,
+  "EDV005": 0,
+  "EDV006": 0,
+  "EDV007": 0,
+  "EDV008": 0,
+  "EDV009": 0,
+  "EDV012": 0,
+  "EDV013": 0,
+  "EDV014": 0,
+  "EDV015": 0,
+  "EDV016": 0,
+  "EDV017": 0,
+  "EDV018": 0,
+  "EDV019": 0,
+  "EDV020": 0,
+  "EDV021": 0,
+  "EDV022": 0,
+  "EDV023": 0,
+  "EDV024": 0,
+  "EDV025": 0,
+  "EDV026": 0,
+  "EDV027": 0,
+  "EDV028": 0,
+  "EDV029": 0,
+  "EDV030": 0,
+  "EDV031": 0,
+  "HRB001": 0,
+  "HRB002": 0,
+  "HRB003": 0,
+  "HRB004": 0,
+  "HRB005": 0,
+  "HRB006": 0,
+  "HRB007": 0,
+  "HRB008": 0,
+  "HRB009": 0,
+  "HRB010": 0,
+  "HRB011": 0,
+  "HRB013": 0,
+  "HRB014": 0,
+  "HRB016": 0,
+  "HRB017": 0,
+  "HRB018": 0,
+  "HRB019": 0,
+  "HRB020": 0,
+  "HRB021": 0,
+  "HRB022": 0,
+  "HRB024": 0,
+  "HRB025": 0,
+  "HRB026": 0,
+  "HRB027": 0,
+  "HRB028": 0,
+  "HRB029": 0,
+  "HRB030": 0,
+  "HRB031": 0,
+  "HRB032": 0,
+  "HRB033": 0,
+  "HRB034": 0,
+  "HRB035": 0,
+  "HRB037": 0,
+  "HRB038": 0,
+  "HRB039": 0,
+  "HRB040": 0,
+  "HRB041": 0,
+  "HRB042": 0,
+  "HRB043": 0,
+  "HRB044": 0,
+  "HRB045": 0,
+  "HRB046": 0,
+  "HRB047": 0,
+  "HRB048": 0,
+  "HRB049": 0,
+  "HRB050": 0,
+  "HRB051": 0,
+  "HRB052": 0,
+  "HRB053": 0,
+  "HRB054": 0,
+  "HRB055": 0,
+  "HRB056": 0,
+  "HRB057": 0,
+  "HRB058": 0,
+  "HRB059": 0,
+  "HRB060": 0,
+  "HRB061": 0,
+  "HRB063": 0,
+  "HRB064": 0,
+  "HRB065": 0,
+  "HRB066": 0,
+  "HRB067": 0,
+  "LED001": 0,
+  "LED002": 0,
+  "LED003": 0,
+  "LED004": 0,
+  "LED005": 0,
+  "LED006": 0,
+  "LED008": 0,
+  "LED009": 0,
+  "LED010": 0,
+  "LED011": 0,
+  "LED012": 0,
+  "LED013": 0,
+  "LED014": 0,
+  "LED015": 0,
+  "LED016": 0,
+  "LED017": 0,
+  "LED018": 0,
+  "LED019": 0,
+  "LED020": 0,
+  "LED021": 0,
+  "LED022": 0,
+  "LED023": 0,
+  "LED024": 0,
+  "LED025": 0,
+  "LED026": 0,
+  "LED027": 0,
+  "LED028": 0,
+  "LED029": 0,
+  "LED030": 0,
+  "LED031": 0,
+  "LED032": 0,
+  "LED033": 0,
+  "LED034": 0,
+  "LED035": 0,
+  "LED036": 0,
+  "LED037": 0,
+  "LED038": 0,
+  "LED039": 0,
+  "LED040": 0,
+  "LED041": 0,
+  "LED042": 0,
+  "LED043": 0,
+  "LIS001": 0,
+  "LIS002": 0,
+  "LIS003": 0,
+  "LIS004": 0,
+  "LIS005": 0,
+  "LIS006": 0,
+  "LIS007": 0,
+  "LIS008": 0,
+  "LIS010": 0,
+  "LIS011": 0,
+  "LIS012": 0,
+  "LIS013": 0,
+  "LIS016": 0,
+  "LIS017": 0,
+  "LIS018": 0,
+  "LIS019": 0,
+  "LIS020": 0,
+  "LIS021": 0,
+  "LIS022": 0,
+  "LIS023": 0,
+  "LIS024": 0,
+  "LIS025": 0,
+  "LIS026": 0,
+  "LIS027": 0,
+  "LIS028": 0,
+  "LIS029": 0,
+  "LIS030": 0,
+  "LIS031": 0,
+  "LIS032": 0,
+  "LIS033": 0,
+  "LIS034": 0,
+  "LIS035": 0,
+  "LIS036": 0,
+  "LIS037": 0,
+  "LIS038": 0,
+  "LIS039": 0,
+  "LIS040": 0,
+  "LIS041": 0,
+  "LIS042": 0,
+  "LIS043": 0,
+  "LIS044": 0,
+  "LIS045": 0,
+  "LIS046": 0,
+  "LIS047": 0,
+  "LIS048": 0,
+  "LIS049": 0,
+  "LIS050": 0,
+  "LIS051": 0,
+  "LIS052": 0,
+  "LIS053": 0,
+  "LIS054": 0,
+  "LIS055": 0,
+  "LIS056": 0,
+  "LIS057": 0,
+  "LIS058": 0,
+  "LIS059": 0,
+  "LIS060": 0,
+  "LIS061": 0,
+  "LIS062": 0,
+  "LIS063": 0,
+  "LIS064": 0,
+  "LIS065": 0,
+  "LIS066": 0,
+  "LIS067": 0,
+  "LIS068": 0,
+  "LIS069": 0,
+  "LIS070": 0,
+  "LIS071": 0,
+  "LIS072": 0,
+  "LIS074": 0,
+  "LIS075": 0,
+  "LIS076": 0,
+  "LIS077": 0,
+  "LIS078": 0,
+  "LIS079": 0,
+  "LIS080": 0,
+  "LIS081": 0,
+  "LIS082": 0,
+  "LIS083": 0,
+  "LIS084": 0,
+  "LIS085": 0,
+  "LIS086": 0,
+  "LIS087": 0,
+  "LIS088": 0,
+  "LIS089": 0,
+  "LIS090": 0,
+  "LIS091": 0,
+  "LIS092": 0,
+  "LIS093": 0,
+  "LIS094": 0,
+  "LIS095": 0,
+  "LIS096": 0,
+  "LIS097": 0,
+  "LIS098": 0,
+  "LIS099": 0,
+  "LIS100": 0,
+  "LIS101": 0,
+  "LIS102": 0,
+  "LIS103": 0,
+  "LIS104": 0,
+  "LIS105": 0,
+  "LIS106": 0,
+  "LIS107": 0,
+  "LIS108": 0,
+  "LIS109": 0,
+  "LIS110": 0,
+  "LIS111": 0,
+  "LIS112": 0,
+  "LIS113": 0,
+  "LIS114": 0,
+  "LIS115": 0,
+  "LIS116": 0,
+  "LIS117": 0,
+  "LIS118": 0,
+  "LIS119": 0,
+  "LIS120": 0,
+  "LIS121": 0,
+  "LIS122": 0,
+  "LIS123": 0,
+  "LIS124": 0,
+  "LIS125": 0,
+  "LIS126": 0,
+  "LIS127": 0,
+  "LIS128": 0,
+  "LIS129": 0,
+  "LIS130": 0,
+  "LIS131": 0,
+  "LIS132": 0,
+  "PRO001": 0,
+  "PRO002": 0,
+  "PRO006": 0,
+  "PRO007": 0,
+  "PRO008": 0,
+  "PRO009": 0,
+  "PRO010": 0,
+  "PRO011": 0,
+  "PRO012": 0,
+  "PRO013": 0,
+  "PRO014": 0,
+  "PRO015": 0,
+  "PRO016": 0,
+  "PRO017": 0,
+  "PRO018": 0,
+  "PRO019": 0,
+  "PRO020": 0
+ },
+ "rechazadas": []
+}

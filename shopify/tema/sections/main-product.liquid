@@ -1,0 +1,75 @@
+{%- assign variante = product.selected_or_first_available_variant -%}
+{%- capture invima -%}{%- for t in product.tags -%}{%- if t contains 'INVIMA ' -%}{{ t | remove_first: 'INVIMA ' }}{%- break -%}{%- endif -%}{%- endfor -%}{%- endcapture -%}
+<div class="pag prod" data-section="producto">
+  <div class="wrap">
+    <nav class="migas" aria-label="Ruta"><a href="{{ routes.all_products_collection_url }}">Catálogo</a> / <a href="{{ product.vendor | url_for_vendor }}">{{ product.vendor }}</a></nav>
+    <div class="prod-in">
+      <div class="prod-img">
+        {%- if product.featured_image -%}
+          <img id="prod-principal" src="{{ product.featured_image | image_url: width: 900 }}" alt="{{ product.title | escape }}" width="900" height="900" fetchpriority="high">
+        {%- else -%}
+          <span class="card-sin grande">{{ product.vendor }}</span>
+        {%- endif -%}
+        {%- if product.images.size > 1 -%}
+          <div class="prod-minis">
+            {%- for img in product.images -%}
+              <button type="button" data-img="{{ img | image_url: width: 900 }}" aria-label="Foto {{ forloop.index }}"><img src="{{ img | image_url: width: 120 }}" alt="" width="60" height="60" loading="lazy"></button>
+            {%- endfor -%}
+          </div>
+        {%- endif -%}
+      </div>
+      <div class="prod-txt">
+        <a class="card-lab" href="{{ product.vendor | url_for_vendor }}">{{ product.vendor }}</a>
+        <h1>{{ product.title }}</h1>
+        <div class="precio-fila">
+          <span class="precio">{{ variante.price | money_without_trailing_zeros }}</span>
+          {%- if variante.compare_at_price > variante.price -%}<s>{{ variante.compare_at_price | money_without_trailing_zeros }}</s>{%- endif -%}
+        </div>
+        {%- form 'product', product, class: 'compra', data-compra: 'true' -%}
+          {%- if product.has_only_default_variant -%}
+            <input type="hidden" name="id" value="{{ variante.id }}">
+          {%- else -%}
+            <label class="cant">Presentación
+              <select class="campo" name="id">
+                {%- for v in product.variants -%}
+                  <option value="{{ v.id }}"{% if v.id == variante.id %} selected{% endif %}{% unless v.available %} disabled{% endunless %}>{{ v.title }} · {{ v.price | money_without_trailing_zeros }}</option>
+                {%- endfor -%}
+              </select>
+            </label>
+          {%- endif -%}
+          <label class="cant">Cantidad
+            <input class="campo" type="number" name="quantity" value="1" min="1" inputmode="numeric">
+          </label>
+          {%- if product.available -%}
+            <button class="btn claro" type="submit" name="add">Agregar al carrito</button>
+            <button class="btn" type="button" data-comprar>{{ section.settings.boton }}</button>
+          {%- else -%}
+            <button class="btn" type="button" disabled>Agotado</button>
+          {%- endif -%}
+        {%- endform -%}
+        <ul class="ventajas">
+          {%- if section.settings.ventaja1 != blank -%}<li>{{ section.settings.ventaja1 }}</li>{%- endif -%}
+          {%- if section.settings.ventaja2 != blank -%}<li>{{ section.settings.ventaja2 }}</li>{%- endif -%}
+        </ul>
+        <div class="datos">
+          <span><b>Laboratorio:</b> {{ product.vendor }}</span>
+          {%- if product.type != blank -%}<span><b>Tipo:</b> {{ product.type }}</span>{%- endif -%}
+          {%- if invima != blank -%}<span><b>Registro INVIMA:</b> {{ invima }}</span>{%- endif -%}
+          {%- if variante.sku != blank -%}<span><b>Referencia:</b> {{ variante.sku }}</span>{%- endif -%}
+        </div>
+        <div class="rte">{{ product.description }}</div>
+      </div>
+    </div>
+  </div>
+</div>
+<script type="application/ld+json">{{ product | structured_data }}</script>
+{% schema %}
+{
+  "name": "Producto",
+  "settings": [
+    { "type": "text", "id": "boton", "label": "Botón de compra directa", "default": "Pedir y pagar al recibir" },
+    { "type": "text", "id": "ventaja1", "label": "Ventaja 1", "default": "Pagas en efectivo cuando recibes" },
+    { "type": "text", "id": "ventaja2", "label": "Ventaja 2", "default": "Envío gratis a toda Colombia" }
+  ]
+}
+{% endschema %}

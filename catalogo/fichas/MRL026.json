@@ -1,0 +1,25 @@
+{
+  "codigo": "MRL026",
+  "nombre": "Té Verde Limón Mineralin x 300 g",
+  "presentacion": "x 300 g",
+  "tipo": "alimento",
+  "registro": "NSA-002647-2017",
+  "descripcion": "Té Verde Limón de la marca Mineralin.\nPresentación: x 300 g.\nPreparación: verter una cucharadita en un vaso con agua, agitar y tomar.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.\n\nNotificación sanitario INVIMA: NSA-002647-2017",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://vidanut.com/producto/te-verde-limon-300-g-mineralin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2020/04/te-verde-mineralin.jpg",
+      "pagina": "https://vidanut.com/producto/te-verde-limon-300-g-mineralin/"
+    }
+  ],
+  "peso_kg": 0.4,
+  "largo_cm": 14,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

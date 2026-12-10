@@ -1,0 +1,31 @@
+{
+  "codigo": "FIT006",
+  "nombre": "Nerviux Panicuss Fitocol gotas 30 ml",
+  "presentacion": "Frasco gotero x 30 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Nerviux Panicuss de la marca Fitocol, esencia floral en gotas.\nPresentación: frasco por 30 ml.\nComponentes: Chamomilla, Coffea arabica, Hypericum perforatum y Valeriana officinalis.\nModo de uso: tomar de 10 a 15 gotas en un vaso de agua o directamente bajo la lengua, 2 a 3 veces al día o según la recomendación de un profesional de la salud.\nAdvertencias: consultar la etiqueta del producto.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/nerviux-panicuss-30-ml-fitocol/",
+    "https://www.hebevital.com.co/product/nerviux-panicuss-gotas-x-30-ml-fitocol-relajante-natural-para-el-estres-y-la-ansiedad/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/03/NERVIUX-PANICUSS-30-ML-FITOCOL.webp",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/nerviux-panicuss-30-ml-fitocol/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2026/02/nerviux-panicuss-x-30-ml-fitocol.jpg",
+      "pagina": "https://www.hebevital.com.co/product/nerviux-panicuss-gotas-x-30-ml-fitocol-relajante-natural-para-el-estres-y-la-ansiedad/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

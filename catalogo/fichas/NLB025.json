@@ -1,0 +1,25 @@
+{
+  "codigo": "NLB025",
+  "nombre": "Bio-Gel Colágeno Cúrcuma Manzanilla NT Labs 300 ml",
+  "presentacion": "Envase x 300 ml",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Bio-Gel (Bgel) Colágeno + Cúrcuma + Manzanilla de NT Labs, bebida funcional con sabor a arándano.\nPresentación: envase de 300 ml.\nIngredientes mencionados: colágeno hidrolizado, cúrcuma, manzanilla y vitamina B1 (tiamina).\nModo de uso: media copita una vez al día después de los alimentos.\nComposición con cantidades y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/bio-gel-colageno-curcuma-manzanilla-nt-labs-300ml/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/Bgel-ntlabs.jpg",
+      "pagina": "https://www.hebevital.com.co/product/bio-gel-colageno-curcuma-manzanilla-nt-labs-300ml/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

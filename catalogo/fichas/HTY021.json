@@ -1,0 +1,43 @@
+{
+  "codigo": "HTY021",
+  "nombre": "Colostrum 650 mg Healthy America x 60 tabletas",
+  "presentacion": "Frasco x 60 tabletas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Colostrum 650 mg de Healthy America, producto en tabletas a base de calostro bovino.\nPresentación: frasco por 60 tabletas.\nComposición: calostro bovino, 650 mg. Otros ingredientes: fosfato dicálcico, celulosa microcristalina, ácido esteárico, croscarmelosa sódica, dióxido de silicio y estearato de magnesio.\nModo de uso: adultos, tomar 2 tabletas al día, preferiblemente con las comidas.\nAdvertencias: no consumir en estado de embarazo o lactancia. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.naturalia.com.co/colostrum-650-mg-x-60-tabletas-healthy-america",
+    "https://supermercadonaturista.com/colostrum-650mg-healthy-america-201.html",
+    "https://www.misvitaminas.com.co/colostrum-650-mg-60-tabletas-healthy-america",
+    "https://www.apotekanatural.com/product/colostrum-650mg-tabletas-x60-healthy-america/",
+    "https://estarbienonline.com/producto/colostrum-650mg-x-60-tabs-healthy-america/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdnx.jumpseller.com/naturalia-tienda/image/58760928/COLOSTRUM_650_MG_HEALTHY_AMERICA.jpg",
+      "pagina": "https://www.naturalia.com.co/colostrum-650-mg-x-60-tabletas-healthy-america"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://supermercadonaturista.com/1721-large_default/colostrum-650mg-healthy-america.jpg",
+      "pagina": "https://supermercadonaturista.com/colostrum-650mg-healthy-america-201.html"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://supermercadonaturista.com/3253-large_default/colostrum-650mg-healthy-america.jpg",
+      "pagina": "https://supermercadonaturista.com/colostrum-650mg-healthy-america-201.html"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://www.apotekanatural.com/wp-content/uploads/2024/12/COLOSTRUM-650MG-TABLETAS-X60-HEALTHY-AMERICA.jpg",
+      "pagina": "https://www.apotekanatural.com/product/colostrum-650mg-tabletas-x60-healthy-america/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

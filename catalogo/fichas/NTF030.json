@@ -1,0 +1,32 @@
+{
+  "codigo": "NTF030",
+  "nombre": "Pomada de Caléndula Naturfar 50 g",
+  "presentacion": "Pomada de 50 g",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Pomada de caléndula (Calendula officinalis) de Naturfar, de venta libre.\nPresentación: pomada de 50 g.\nComposición declarada: extracto oleoso de caléndula (equivalente a 3,2 g de flores secas de caléndula), 18 ml.\nModo de uso: aplicar una capa delgada sobre el área de 1 a 3 veces al día.\nAdvertencia: la información de esta ficha es solo para el conocimiento general del producto. Para más información consulte a su médico o especialista.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/pomada-de-calendula-naturfar-50g/",
+    "https://naturfar.co/product/pomada-calndula-x-50-g/",
+    "https://www.naturalia.com.co/pomada-de-calendula-x-50-gr-naturfar",
+    "https://drogueriaverdeynatural.com/tienda/pomada-calendula-naturfar/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://naturfar.co/wp-content/uploads/2023/05/Pomada-Calendula-50.jpg",
+      "pagina": "https://naturfar.co/product/pomada-calndula-x-50-g/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdnx.jumpseller.com/naturalia-tienda/image/15667223/POMADA_CALENDULA_50_GR_NT.jpeg",
+      "pagina": "https://www.naturalia.com.co/pomada-de-calendula-x-50-gr-naturfar"
+    }
+  ],
+  "peso_kg": 0.1,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 5,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,25 @@
+{
+  "codigo": "BIO039",
+  "nombre": "Vitamina E 1000 IU + Selenio 35 mcg Biopronat x60",
+  "presentacion": "60 cápsulas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Vitamina E 1000 IU con selenio 35 mcg, de Biopronat, en cápsulas.\nPresentación: 60 cápsulas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/vitamina-e-1000-iu-selenio-biopronat-60-capsulas/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/VITAMINA-E-X-60-CAPS-BIOPRONAT.webp",
+      "pagina": "https://www.hebevital.com.co/product/vitamina-e-1000-iu-selenio-biopronat-60-capsulas/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,3090 @@
+[
+ {
+  "codigo": "BOT008",
+  "bodega": "CASCARA SAGRADA BOTANIT X30 TAB",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "con",
+   "registro": "PFM2021-0001121-R1",
+   "tipo": "fitoterapeutico",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "GOTAS DE BOLDO, RUIBARBO Y CÁSCARA SAGRADA",
+    "url": "https://botanitas.com/products/gotas-de-boldo-ruibarbo-y-cascara-sagrada",
+    "n_imagenes": 2,
+    "archivos": [
+     "20_1e890230-f819-4abf-a94d-8f806930e0d0.jpg",
+     "21_12c14a95-83cd-431a-9360-1e52fba61166.jpg"
+    ],
+    "texto": "Presentación : 60ml\n Composición: Contenido por cada 100 mL: \nExtracto de Boldo ( p e u m u s b o l d u s) al 20% 30 mL\nExtracto de Ruibarbo ( R h e u m p a l m a t u m Rheum palmatum R h e u m p a l ma t u m) al 20% 6 mL\nExtracto de cascara sagrada ( R h a m n u s p u r s h i a n a Rhamnus purshiana R hamn u s p u rs hiana) al 20% 38 mL\n Cada mL 20 gotas contiene: \nExtracto de Boldo ( p e u m u s b o l d u s) al 20% 0.30 mL\nExtracto de Ruibarbo ( R h e u m p a l m a t u m Rheum palmatum R h e u m p a l ma t u m) al 20% 0.06 mL\nExtracto de cascara sagrada ( R h a m n u s p u r s h i a n a Rhamnus purshiana R hamn u s p u rs hiana) al 20% 0.38 mL",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "CÁSCARA SAGRADA",
+    "url": "https://botanitas.com/products/cnascara-sagrada",
+    "n_imagenes": 2,
+    "archivos": [
+     "14_08be621f-8c75-4f44-a7ae-021ab07d7137.jpg",
+     "15_b4f02154-847c-4e4e-a85e-539b29b2b7da.jpg"
+    ],
+    "texto": "Presentación : Frasco por 30 tabletas \n Composición: \n Cada tableta contiene corteza seca en polvo de Cáscara Sagrada 250 mg ( R hamn u s p u rs hiana , co n t e ni e n d o 17.5 m g d e d er i v a d os an t r a cé ni cos )",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT009",
+  "bodega": "COMPLEJO B BOTANIT X80 TAB",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "SD2019-0001055-R1",
+   "tipo": "suplemento",
+   "nota": "registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "COMPLEJO B  80 tabletas",
+    "url": "https://botanitas.com/products/complejo-b-vitamina-c-calcio-zinc-x-60-tabletas-copia",
+    "n_imagenes": 1,
+    "archivos": [
+     "36_8a9e6551-0436-4e79-8649-653a60765c5c.jpg"
+    ],
+    "texto": "Presentación: 80 tabletas \n Cada Tableta Contiene: \n Vitamina B1 ( Como Tiamina Clorhidrato) 0.75mg Vitamina B2 (Como Riboflavina) 0.85mg; Vitamina B6 (Piridoxina) 1.0 mg; Levadura 475mg.\n Otros Ingredientes de la Tableta: \n Almidón de maíz, Estearato de magnesio.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "COMPLEJO B + VITAMINA C + CALCIO + ZINC",
+    "url": "https://botanitas.com/products/complejo-b-vitamina-c-calcio-zinc",
+    "n_imagenes": 3,
+    "archivos": [
+     "33_fd44f119-0f14-4e83-9ab8-928dd12e187f.jpg",
+     "34_39e41287-0f2a-41e3-8ed7-9aa70a74e9d0.jpg",
+     "35_c4973bd2-0168-4a95-b09d-15d9b55a6284.jpg"
+    ],
+    "texto": "Presentación: 60 tabletas | 100 tabletas\n Cada tableta contiene: \n Vitamina B1 0,75 mg (Como Tiamina Clorhidrato 0,95 mg), Vitamina B2 0,85 mg (Como Riboflavina 5 Fosfato 1,03 mg), Vitamina B6 1,0 mg (Como Piridoxina Clorhidrato 1,21 mg), Vitamina B12 (Cianocobalamina) 3,0 mcg, Nicotinamida 10 mg, Vitamina C 30 mg, Calcio 195 mg (Como Fosfato Bicálcico 662 mg), Zinc 7,5 mg (Como Sulfato de Zinc 18,5 mg) \n Otros ingredientes de la tableta: \n Dióxido de silicio coloidal, celulosa microcristalina, estearato de magnesio, almidón de maíz parcialmente pregelatinizado, laca amarillo #6 FD&C Sunset, laca amarillo #10 D&C.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT010",
+  "bodega": "COMPLEJO B + VITAMINAS BOTANIT X60 TAB",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "con",
+   "registro": "SD2021-0001490-R1",
+   "tipo": "suplemento",
+   "nota": "número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "COMPLEJO B + VITAMINA C + CALCIO + ZINC",
+    "url": "https://botanitas.com/products/complejo-b-vitamina-c-calcio-zinc",
+    "n_imagenes": 3,
+    "archivos": [
+     "33_fd44f119-0f14-4e83-9ab8-928dd12e187f.jpg",
+     "34_39e41287-0f2a-41e3-8ed7-9aa70a74e9d0.jpg",
+     "35_c4973bd2-0168-4a95-b09d-15d9b55a6284.jpg"
+    ],
+    "texto": "Presentación: 60 tabletas | 100 tabletas\n Cada tableta contiene: \n Vitamina B1 0,75 mg (Como Tiamina Clorhidrato 0,95 mg), Vitamina B2 0,85 mg (Como Riboflavina 5 Fosfato 1,03 mg), Vitamina B6 1,0 mg (Como Piridoxina Clorhidrato 1,21 mg), Vitamina B12 (Cianocobalamina) 3,0 mcg, Nicotinamida 10 mg, Vitamina C 30 mg, Calcio 195 mg (Como Fosfato Bicálcico 662 mg), Zinc 7,5 mg (Como Sulfato de Zinc 18,5 mg) \n Otros ingredientes de la tableta: \n Dióxido de silicio coloidal, celulosa microcristalina, estearato de magnesio, almidón de maíz parcialmente pregelatinizado, laca amarillo #6 FD&C Sunset, laca amarillo #10 D&C.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.67,
+    "titulo": "Complejo B Botanitas X 60 Tabletas",
+    "url": "https://www.locatelcolombia.com/7703286110403-complejo-b-botanitas-x-60-tabletas/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7703286110403_1_Complejo B Botanitas X 60 Tabletas.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Complejo B y Vit. C\nRegistro Sanitario: SD2021-0001490-R1\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "SD2021-0001490-R1",
+      "oficial": {
+       "producto": "COMPLEJO B + VITAMINA C + CALCIO + ZINC",
+       "titular": "LABORATORIOS MEDICK S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2031-11-16",
+       "presentacion": "ENVASE PVC VERDE CON TAPA EN POLIPROPILENO COLOR AZUL Y BANDA TERMOENCOGIBLE POR 10 20 30 40 50 60 70 80 90 100 110 120 130 140 150 160 170 180 190 200 210 220 230 2 AÑOS 0 250 260 270 280 290 Y 300 TABLETAS",
+       "expediente": "20018668"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "BOT013",
+  "bodega": "MULTIVITAMINICO BOTANIT X30 SOF",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Multivitamínico con Minerales",
+    "url": "https://botanitas.com/products/multivitaminico-con-minerales",
+    "n_imagenes": 2,
+    "archivos": [
+     "18_7e5f59a3-e15d-4c86-bfdc-0ee691cb8636.jpg",
+     "19_3e8ad7cb-1711-4137-a6f3-0c5af9b2b982.jpg"
+    ],
+    "texto": "Presentación: 30 cápsulas \n La vitamina B6 contribuye al metabolismo energético normal.\nEste producto contiene 4 miligramos de vitamina B6.\nLa vitamina D ayuda a mejorar la absorción de calcio. Este producto contiene vitamina D.\nAcompañada de una alimentación saludable, la tiamina (vitamina B1) puede contribuir a la salud del corazón. Este producto contiene vitamina B1.\nLa vitamina B2 es necesaria para mantener la integridad de la piel y las mucosas. Este producto suplemento dietario contiene vitamina B2.\nEl zinc contribuye a la protección de las células frente al daño oxidativo. Este producto contiene 20 miligramos de Zinc.\nEl cobre contribuye a la pigmentación normal de la piel. Este producto contiene 2 miligramos de cobre.\n Otros ingredientes: \n Gelatina 200 bloom, Aceite vegetal, Glicerina, Dióxido de silicio, Metilparabeno sódico, Dióxido de titanio (INDEX 77891), Propilparabeno sódico, Color rojo No. 40 (INDEX 16035), Azul brillante FCF (INDEX 42090), Agua purificada.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "SOLUCION ORAL MULTIVITAMINICA + MINERALES X240ML",
+    "url": "https://botanitas.com/products/solucion-oral-multivitaminica-minerales-x240ml",
+    "n_imagenes": 1,
+    "archivos": [
+     "11_3772389d-e58f-424c-82e2-a48237d69762.jpg"
+    ],
+    "texto": "Presentación: 240ml \n PRODUCTO DE VENTA LIBRE. | Reg. San INVIMA: \n La Vitamina C contribuye al funcionamiento normal del sistema inmune.\nLa vitamina B12 contribuye a la función cognitiva en el envejecimiento. \n Composición: Cada 100 ml contiene: Vitamina B2 (Riboflavina) 2.04 mg, Vitamina B6 2.0 mg (Como Piridoxina Clorhidrato) 2.44 mg, Biotina 24 mcg, Vitamina B12 (Cianocobalamina) 6 mcg, Vitamina C (Ácido Ascórbico) 60 mg, Selenio 37 mcg (Como Selenito de Sodio 153 mg), Zinc 7.5 mg (Como Citrato de Zinc 25 mg).\n Otros: Carboximetilcelulosa, ácido cítrico, sucralosa, sorbato de potasio, benzoato de sodio, agua purificada y sabor frutas verdes.\n Modo de uso: Tomar 10 ml en copa dosificadora una vez al día. Población a la que va dirigido: Niños mayores de 4 años y adultos.\n Fabricado por:\n Laboratorios Medicik S.A.S. Rionegro - Antioquia - Colombia.\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. Manténgase fuera del alcance de los niños NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. Almacenar a temperatura no superior de 30°C y humedad relativa inferior al 75%.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT014",
+  "bodega": "OMEGA 3 BOTANIT X50 SOF",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "SD2019-0000588-R1",
+   "tipo": "suplemento",
+   "nota": "registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta. | locatelcolombia.com publica SD2015-0003622 (no existe en datos abiertos INVIMA); pedir etiqueta"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "OMEGA 3,6,9 X 50 cápsulas blandas",
+    "url": "https://botanitas.com/products/omega-3-6-9-x-50-capsulas-blandas",
+    "n_imagenes": 2,
+    "archivos": [
+     "14_13f03739-612b-4642-bd5b-51b15eabd52c.jpg",
+     "15_fd2f792b-0307-43a9-805b-51886736cb8c.jpg"
+    ],
+    "texto": "Presentación: 50 cápsulas blandas\n Ingredientes: \n Cada cápsula de gelatina blanda contiene: Aceite de Borraja (Semillas) 400 mg; Aceite de pescado 400 mg proveniente de Anchoa (Engraulis ringens); Aceite de Linaza (semillas) 400 mg; Vitamina E (Equivalente a d-alpha tocoferol 10 UI) 6.70 mg.\n Otros ingredientes: \n Gelatina, Glicerina, Agua purificada, Metilparabeno, propilparabeno.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "OMEGA 3 + VITAMINA E 50 cápsulas blandas",
+    "url": "https://botanitas.com/products/omega-3-6-9-x-50-capsulas-blandas-copia",
+    "n_imagenes": 1,
+    "archivos": [
+     "16_94352fc3-5441-45a8-9c10-0b1cc667ab76.jpg"
+    ],
+    "texto": "Presentación: 50 cápsulas blandas \n Cada cápsula contiene: \n Ácidos Omega 3 al 30%, 1000 mg (de la especie marina Engraulis ringens), equivalentes a Ácido Eicosapentaenoico - EPA - 180 mg, Ácido Docosahexaenoico - DHA - 120 mg, Vitamina E 1 mg.\n Otros ingredientes de la cápsula: \n Gelatina, Glicerina, Metilparabeno Sódico, Propilparabeno Sódico, Agua Purificada.",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "OMEGA 3 + VITAMINA E  cápsulas blandas",
+    "url": "https://botanitas.com/products/omega-3-vitamina-e-100-capsulas-blandas",
+    "n_imagenes": 3,
+    "archivos": [
+     "17_00372a9a-187a-4093-84c0-fa1a7cc68df2.jpg",
+     "SUPLEMENTOS.jpg",
+     "omega_promo.jpg"
+    ],
+    "texto": "Presentación: 100 cápsulas blandas\n Otros ingredientes de la cápsula: \n Gelatina, Glicerina, Metilparabeno Sódico, Propilparabeno Sódico, Agua Purificada.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT015",
+  "bodega": "OMEGA 3 BOTANIT X100 SOF",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "SD2019-0000588-R1",
+   "tipo": "suplemento",
+   "nota": "registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta. | locatelcolombia.com publica SD2015-0003622 (no existe en datos abiertos INVIMA); pedir etiqueta"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Omega 3 Botanitas Vitamina E X 100 Capsulas",
+    "url": "https://www.locatelcolombia.com/7703286109506-omega-3-botanitas-vitamina-e-x-100-capsulas/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7703286109506_1_Omega-3-Botanitas-Vitamina-E-X-100-Capsulas.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Omega 3\nRegistro Sanitario: SD2015-0003622\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "SD2015-0003622",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "OMEGA 3 + VITAMINA E  cápsulas blandas",
+    "url": "https://botanitas.com/products/omega-3-vitamina-e-100-capsulas-blandas",
+    "n_imagenes": 3,
+    "archivos": [
+     "17_00372a9a-187a-4093-84c0-fa1a7cc68df2.jpg",
+     "SUPLEMENTOS.jpg",
+     "omega_promo.jpg"
+    ],
+    "texto": "Presentación: 100 cápsulas blandas\n Otros ingredientes de la cápsula: \n Gelatina, Glicerina, Metilparabeno Sódico, Propilparabeno Sódico, Agua Purificada.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT016",
+  "bodega": "COLAGENO BIOTINA BOTANIT X60 CAP",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "con",
+   "registro": "SD2018-0004321",
+   "tipo": "suplemento",
+   "nota": "número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Botanitas Colageno Biotina Vitamina C 60 Capsulas Invima",
+    "url": "https://secure.carulla.com/botanitas-colageno-biotina-vitamina-c-60-capsulas-invima-100341038-mp/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "botanitas-colageno-biotina-vitamina-c-60-capsulas-invima.jpg",
+     "botanitas-colageno-biotina-vitamina-c-60-capsulas-invima.jpg"
+    ],
+    "texto": "Colágeno (500 mg), Vitamina C (30 mg), Biotina (0.25 mg).\r\nColágeno (500 mg), Vitamina C (30 mg), Biotina (0.25 mg).\r\nOtros ingredientes de la capsula: Almidón de maíz, celulosa microcristalina, estearato de \r\nmagnesio, propilparabeno sódico, metilparabeno sódico. \r\nInformación del suplemento\r\nTamaño de la porción: 2 capsulas\r\nPorciones por envase: 15 porciones \r\nCantidad por porción…………………………………….. %VD\r\nCalorías……………………………4.12 kcal……………….……*\r\nCarbohidratos……………….……317.28 mg…………….…….*\r\nGrasa……………….…………..…0.48 mg..…….….…….…….*\r\nProteina……………………………712.20 mg……………...…..*\r\nVitamina C …………………….…60.0 mg………………… 100%\r\nBiotina……………………………..0.50 mg…………….……166.7%\r\n*valor de referencia diario no establecido\r\nPROPIEDADES DEL PRODUCTO: \r\nLas vitaminas son sustancias que el cuerpo necesita para crecer y desarrollarse normalmente; la Biotina es un tipo de vitamina B, hidrosoluble, lo que significa que el cuerpo no las puede almacenar, por lo que deben reponerse todos los días. Las vitaminas del complejo B, donde encontramos la Biotina, ayudan al proceso que hace el cuerpo para obtener energía de la comida, y ayuda a la formación de glóbulos rojos. \r\nLa principal función de la Biotina es la de sintetizar lípidos en el hígado, esta también involucrada en mecanismos de crecimiento. La falta de Biotina en la dieta ha causado pérdida de cabello, piel seca, latidos irregulares del corazón, debilidad física y depresión mental e hipercolesterolemia.\r\n El colágeno es la proteina más abundante en el cuerpo, juega un papel importante en la cicatrización de heridas, es uno de los principales componentes en la piel. \r\nOTRAS PROPIEDADES DEL PRODUCTO:\r\n• El colágeno es un componente esencial en los huesos, ligamentos, tendones, cartílagos y piel.\r\n• El colágeno aporta resistencia y elasticidad a nuestr",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Colágeno Hidrolizado + Biotina Botanitas X 60 Capsulas",
+    "url": "https://www.locatelcolombia.com/7703286118508-colageno-hidrolizado---biotina-botanitas-x-60-capsulas/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7703286118508_1_Colageno-Hidrolizado---Biotina-Botanitas-X-60-Capsulas.jpg.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Biotina y Colageno\nRegistro Sanitario: SD2018-0004321\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "SD2018-0004321",
+      "oficial": {
+       "producto": "COLAGENO HIDROLIZADO + BIOTINA CON VITAMINA C",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2029-01-24",
+       "presentacion": "ENVASE PVC Ó ENVASE PEAD O ENVASE DE POLIPROPILENO Ô ENVASE PET COLORES VERDE BLANCO TRANSPARENTE ÁMBAR AZUL NEGRO TAPA ROSCA EN PVC O POLIPROPILENO COLORES AZUL VERDE BLANCA AMARILLA PLATEADA ROSADA FUCSIA CAFÉ MORADO NEGRO GRIS ROJO",
+       "expediente": "20134098"
+      }
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "COLÁGENO HIDROLIZADO + BIOTINA",
+    "url": "https://botanitas.com/products/colageno-hidrolizado-biotina",
+    "n_imagenes": 4,
+    "archivos": [
+     "37_2ef2c5d1-89d9-4ef0-a379-77cb42b7d015.jpg",
+     "38_32296b29-6805-42aa-aed0-76d4e8143e70.jpg",
+     "39_8b0ca37b-15fe-4ecf-871b-934b0a4bb444.jpg",
+     "40_85eeef5c-94a6-4f0d-9ca7-ffcfae5fd023.jpg"
+    ],
+    "texto": "Presentación: 60 cápsulas | 100 cápsulas \n Cada Cápsula Contiene: \n Colágeno Hidrolizado (371,6mg), Vitamina c ( 27mg ) y Biotina (0.25mg)\n Otros Ingredientes de la Cápsula: \n Almidón de Maíz, Estearato de magnesio, Metilparabeno Sódico, Propilparabeno Sódico, Celulosa Microcristalina.",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 1.0,
+    "titulo": "COLAGENO + BIOTINA BOTANITAS (MEDICK)",
+    "url": "https://www.larebajavirtual.com/colageno-biotina-botanitas-medick-20665/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "COLAGENO---BIOTINA-BOTANITAS_F.png"
+    ],
+    "texto": "COLAGENO + BIOTINA BOTANITAS (MEDICK)",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT017",
+  "bodega": "CASTANO INDIAS GOTAS BOTANIT X60ML",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "con",
+   "registro": "PFT2026-0002383-R1",
+   "tipo": "fitoterapeutico",
+   "nota": "presentación no publicada en el dato abierto"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "CASTAÑO DE INDIAS EN GOTAS",
+    "url": "https://botanitas.com/products/castano-de-indias-en-gotas",
+    "n_imagenes": 2,
+    "archivos": [
+     "16_11f81a7a-d0d6-494a-ac24-e5d63b1463a0.jpg",
+     "17_3a52bcfe-2614-455f-9570-f7ecd45a7f1f.jpg"
+    ],
+    "texto": "Presentación: Frasco x 60 mL.\n Composición: \n Cada 100 mL contienen Castaño de India Polvo de Semillas ( A e s c u l u s h i p p o c a s t a n u m Aesculus hippocastanum A esc u l u s hi pp oc a s t an u m ) 25,0 g.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "CASTAÑO DE INDIAS",
+    "url": "https://botanitas.com/products/castano-de-indias-capsulas",
+    "n_imagenes": 1,
+    "archivos": [
+     "SUPLEMENTOS_99bce3bf-f9e0-45a6-8ae9-ab5f2e54ccbe.jpg"
+    ],
+    "texto": "Presentación: 100 cápsulas \n Cada cápsula contiene: \n Semillas secas y molidas de Castaño de Indias ( Aesculus hippocastanum L.) 300 mg.\n Interacciones: \n La capacidad del Castaño de Indias para reducir la coagulación sanguínea indica que no debe administrarse conjuntamente con fármacos anticoagulantes como warfarina o ácido acetilsalicílico.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT026",
+  "bodega": "SEN BOLDO BOTANIT X30 TAB",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "medicamento",
+   "nota": "único registro hallado en el INVIMA para este nombre está vencido (M-014663, 2005-01-11, forma no publicada); confirmar con la bodega si hay uno nuevo."
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Botanitas Sen Boldo Purga Purgante 30 Tabletas Estreñimiento",
+    "url": "https://secure.carulla.com/botanitas-sen-boldo-purga-purgante-30-tabletas-estrenimiento-100341067-mp/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "botanitas-sen-boldo-purga-purgante-30-tabletas-estrenimiento.jpg"
+    ],
+    "texto": "CLASIFICACIÓN: FITOTERAPEUTICO \r\nNUMERO DE REGISTRO INVIMA: PFM2005-0000308 \r\nPRESENTACIÓN COMERCIAL: FRASCO POR 30 TABLETAS.\r\nPARTE APROBADA PARA USO DE LA PLANTA:\r\nUSOS MEDICINALES APROBADOS: SEN: hojas, BOLDO: hojas, MANZANILLA: flor\r\nINGREDIENTES ACTIVOS:\r\nHojas secas de en polvo equivalentes a 3,125 mg. De senósidos.\r\nHojas secas de Boldo en polvo 155 mg.\r\nflores secas de manzanilla en polvo 220 mg.\r\nPROPIEDADES DEL PRODUCTO: \r\nBOLDO: El boldo tiene propiedades coleréticas, diuréticas, colagogas. Tiene efectos beneficiosos sobre diversos síntomas como los trastornos digestivos, el estreñimiento y la flatulencia. La acción coleretica de la boldina libera bilis y su acción diurética aumenta la fluidez de la secreción y posiblemente limpia el conducto biliar de sedimentos y bacterias.\r\nSEN: Se ha usado tradicionalmente en casos de estreñimiento. El Sen tiene propiedades catárticas y se ha utilizado como laxante durante muchos años, aunque no se conoce muy bien su mecanismo de acción se cree que actúa provocando el aumento del peristaltismo.\r\nMANZANILLA: Se afirma que la manzanilla tiene propiedades carminativas, antiespasmódicas, sedantes leves, antiinflamatorias. Se ha usado para tratar la dispepsia nerviosa y flatulenta, la diarrea nerviosa, la intranquilidad y, específicamente para tratar los espasmos gastrointestinales y enfermedades inflamatorias del tracto gastrointestinal.\r\nOTRAS PROPIEDADES DEL PRODUCTO:\r\n• La boldina (principio activo del boldo) puede proporcionar alivio a pacientes con cálculos biliares para quienes la cirugía no es una opción posible, o para quienes los fármacos no son efectivos\r\n• La actividad coleretica puede ser consecuencia de la sinergia entre los flavonoides y los alcaloides, constituyentes del boldo. \r\n• De la manzanilla se han aisla",
+    "registros": [
+     {
+      "registro": "PFM2005-0000308",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "SEN BOLDO",
+    "url": "https://botanitas.com/products/sen-boldo",
+    "n_imagenes": 2,
+    "archivos": [
+     "38.jpg",
+     "37.jpg"
+    ],
+    "texto": "Presentación: 30 tabletas \n Cada tableta contiene: \n Hojas secas de sen en polvo ( C a s s i a a n g u s t i f o l i a Cassia angustifolia C a ss ia an gu s t i f o l ia ) ( EQUIVALENTE a 3.125 m g DE SENÓSIDOS ) -153 mg, HOJAS SECAS DE BOLDO EN POLVO ( P e u m u s b o l d u s M o l i n a Peumus boldus Molina P e u m u s b o l d u s M o l ina) - 153 mg, FLORES SECAS DE MANZANILLA EN POLVO ( M a t r i c a r i a c h a m o m i l l a L . Matricaria chamomilla L. M a t r i c a r ia c ham o mi ll a L . ) - 220 mg.",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "ALCACHOFA + BOLDO",
+    "url": "https://botanitas.com/products/alcachofa-boldo",
+    "n_imagenes": 4,
+    "archivos": [
+     "5_dad83a5d-39e8-4d39-85c4-c0ec0752f3a5.jpg",
+     "FITOS_01ed2311-5487-4850-9db4-dbf28f248d31.jpg",
+     "6_06922912-f59c-4040-9861-97f177c6071a.jpg",
+     "7_0e30cc2b-14c0-4aa3-9f23-d9a9a84c7215.jpg"
+    ],
+    "texto": "Presentación: 100 capsulas \n Composición: \n cada cápsula contiene Alcachofa hojas secas en polvo ( C y n a r a s c o l y m u s Cynara scolymus C y na r a sco l y m u s ) 200 mg y Boldo hojas secas en polvo ( P e u m u s b o l d u s Peumus boldus P e u m u s b o l d u s ) 100 mg.",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "GOTAS DE BOLDO, RUIBARBO Y CÁSCARA SAGRADA",
+    "url": "https://botanitas.com/products/gotas-de-boldo-ruibarbo-y-cascara-sagrada",
+    "n_imagenes": 2,
+    "archivos": [
+     "20_1e890230-f819-4abf-a94d-8f806930e0d0.jpg",
+     "21_12c14a95-83cd-431a-9360-1e52fba61166.jpg"
+    ],
+    "texto": "Presentación : 60ml\n Composición: Contenido por cada 100 mL: \nExtracto de Boldo ( p e u m u s b o l d u s) al 20% 30 mL\nExtracto de Ruibarbo ( R h e u m p a l m a t u m Rheum palmatum R h e u m p a l ma t u m) al 20% 6 mL\nExtracto de cascara sagrada ( R h a m n u s p u r s h i a n a Rhamnus purshiana R hamn u s p u rs hiana) al 20% 38 mL\n Cada mL 20 gotas contiene: \nExtracto de Boldo ( p e u m u s b o l d u s) al 20% 0.30 mL\nExtracto de Ruibarbo ( R h e u m p a l m a t u m Rheum palmatum R h e u m p a l ma t u m) al 20% 0.06 mL\nExtracto de cascara sagrada ( R h a m n u s p u r s h i a n a Rhamnus purshiana R hamn u s p u rs hiana) al 20% 0.38 mL",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT038",
+  "bodega": "ALCACHOFA GOTAS BOTANIT X60ML",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "con",
+   "registro": "PFM2018-0002609",
+   "tipo": "fitoterapeutico",
+   "nota": "presentación no publicada en el dato abierto"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "ALCACHOFA + BOLDO",
+    "url": "https://botanitas.com/products/alcachofa-boldo",
+    "n_imagenes": 4,
+    "archivos": [
+     "5_dad83a5d-39e8-4d39-85c4-c0ec0752f3a5.jpg",
+     "FITOS_01ed2311-5487-4850-9db4-dbf28f248d31.jpg",
+     "6_06922912-f59c-4040-9861-97f177c6071a.jpg",
+     "7_0e30cc2b-14c0-4aa3-9f23-d9a9a84c7215.jpg"
+    ],
+    "texto": "Presentación: 100 capsulas \n Composición: \n cada cápsula contiene Alcachofa hojas secas en polvo ( C y n a r a s c o l y m u s Cynara scolymus C y na r a sco l y m u s ) 200 mg y Boldo hojas secas en polvo ( P e u m u s b o l d u s Peumus boldus P e u m u s b o l d u s ) 100 mg.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Alcachofa Suplemento Dietario 100 Tab Botanitas",
+    "url": "https://secure.carulla.com/alcachofa-suplemento-dietario-100-tab-botanitas-102097723-mp/p",
+    "n_imagenes": 4,
+    "archivos": [
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg"
+    ],
+    "texto": "Reg. San. INVIMA PFM2017-0002576 \n La alcachofa favorece el metabolismo de las grasas y a su vez es un depurador del hígado y en consecuencia te puede ayudar a disminuir manchas en la piel. \n EN PALABRAS DEL DR. PEDRO H. PEREZ \n MEDICO CIRUJANO UPB \n • La alcachofa ayuda a quemar GRASAS \n • Estimula la eliminación de líquidos que se pueden convertir en grasa \n • Ayuda a metabolizar las GRASAS de los alimentos \n • Favorece la digestion \n • Brinda sensación de SACIEDAD \n • Deja lo bueno y elimina lo que sobra de tu organismo \n Uso terapéutico: \n Colerético (Aumenta la producción de bilis) \n Colagogo (Estimula la secreción de bilis). \n Polvo de las hojas secas \n de Alcachofa ( Cynara scolymus L. ) 500 mg \n Dosis: 3 tabletas al día, tomar \n una antes de cada comida.",
+    "registros": [
+     {
+      "registro": "PFM2017-0002576",
+      "oficial": {
+       "producto": "TABLETAS DE ALCACHOFA (MARCA: BOTANITAS)",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2027-09-04",
+       "presentacion": "FRASCO PASTILLERO VERDE HEXAGONAL DE PVC CON TAPA ROSCA AZUL DE POLIPROPILENO POR 30 50 60 80 90 100 Y 120 TABLETAS",
+       "expediente": "20115401"
+      }
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Alcachofa Botanitas Capsulas X 100Und",
+    "url": "https://www.locatelcolombia.com/7703286111653-alcachofa-botanitas-capsulas-x-100und/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7703286111653_1_Alcachofa-Botanitas-Capsulas-X-100Und.jpg",
+     "7703286111653_2_Alcachofa-Botanitas-Capsulas-X-100Und.jpg",
+     "7703286111653_3_Alcachofa-Botanitas-Capsulas-X-100Und.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Alcachofa\nRegistro Sanitario: PFM2017-0002576\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2017-0002576",
+      "oficial": {
+       "producto": "TABLETAS DE ALCACHOFA (MARCA: BOTANITAS)",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2027-09-04",
+       "presentacion": "FRASCO PASTILLERO VERDE HEXAGONAL DE PVC CON TAPA ROSCA AZUL DE POLIPROPILENO POR 30 50 60 80 90 100 Y 120 TABLETAS",
+       "expediente": "20115401"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 1.0,
+    "titulo": "Citrato De Magnesio Gratis Alcachofa",
+    "url": "https://secure.carulla.com/citrato-de-magnesio-gratis-alcachofa-102097725-mp/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "citrato-de-magnesio-gratis-alcachofa.jpg",
+     "citrato-de-magnesio-gratis-alcachofa.jpg",
+     "citrato-de-magnesio-gratis-alcachofa.jpg"
+    ],
+    "texto": "Cada cápsula contiene: Citrato de magnesio (490 mg), \n equivalentes a 79,4 mg de magnesio. \n Dosis: Adultos – Tomar 1 cápsula 3 veces al día \n con una de las comidas principales. \n Presentación: 2 Tarro C/U Por 90 cápsulas blandas \n El magnesio es un mineral que se encuentra en la tierra, el mar, las plantas, los animales y los seres humanos. Alrededor del 60% de magnesio en el cuerpo se encuentra en los huesos, mientras que el resto se encuentra en los músculos, los tejidos blandos y fluidos, incluyendo sangre. \n De hecho, cada célula de tu cuerpo lo contiene, y lo necesita para funcionar. Una de las principales funciones del magnesio está actuando como un cofactor o “molécula ayudante” en las reacciones bioquímicas realizadas de forma continua por las enzimas. y también puede reducir la retención de líquidos y otros síntomas. \n El magnesio es absolutamente esencial para una buena salud. La ingesta diaria recomendada es de 400-420 mg por día para los hombres, y de 310-320 mg por día para las mujeres. Puede obtenerse de alimentos y suplementos. \n Obtener suficiente magnesio es esencial para mantener una buena salud. Asegúrate de comer suficientes alimentos ricos en magnesio, o tomar un suplemento si no puedes obtener suficiente de tu dieta por sí sola. Sin la cantidad necesaria de este mineral, tu cuerpo simplemente no puede funcionar de manera óptima. \n Reg. San INVIMA: SD2013-0003008 \n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. \n NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. \n ACOMPAÑADO CON UNA DIETA BALANCEADA Y EJERCICIO REGULAR.",
+    "registros": [
+     {
+      "registro": "SD2013-0003008",
+      "oficial": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "BOT043",
+  "bodega": "SAUCO JARABE BOTANITAS X240ML",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Jarabe Jengibre Botanitas X 240ml",
+    "url": "https://www.locatelcolombia.com/7703286104501-jarabe-jengibre-botanitas-x-240ml/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7703286104501_1_Jarabe-Jengibre-Botanitas-X-240ml.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Jengi y Panela\nRegistro Sanitario: PFT202-0002719\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Alcachofa Suplemento Dietario 100 Tab Botanitas",
+    "url": "https://secure.carulla.com/alcachofa-suplemento-dietario-100-tab-botanitas-102097723-mp/p",
+    "n_imagenes": 4,
+    "archivos": [
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg"
+    ],
+    "texto": "Reg. San. INVIMA PFM2017-0002576 \n La alcachofa favorece el metabolismo de las grasas y a su vez es un depurador del hígado y en consecuencia te puede ayudar a disminuir manchas en la piel. \n EN PALABRAS DEL DR. PEDRO H. PEREZ \n MEDICO CIRUJANO UPB \n • La alcachofa ayuda a quemar GRASAS \n • Estimula la eliminación de líquidos que se pueden convertir en grasa \n • Ayuda a metabolizar las GRASAS de los alimentos \n • Favorece la digestion \n • Brinda sensación de SACIEDAD \n • Deja lo bueno y elimina lo que sobra de tu organismo \n Uso terapéutico: \n Colerético (Aumenta la producción de bilis) \n Colagogo (Estimula la secreción de bilis). \n Polvo de las hojas secas \n de Alcachofa ( Cynara scolymus L. ) 500 mg \n Dosis: 3 tabletas al día, tomar \n una antes de cada comida.",
+    "registros": [
+     {
+      "registro": "PFM2017-0002576",
+      "oficial": {
+       "producto": "TABLETAS DE ALCACHOFA (MARCA: BOTANITAS)",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2027-09-04",
+       "presentacion": "FRASCO PASTILLERO VERDE HEXAGONAL DE PVC CON TAPA ROSCA AZUL DE POLIPROPILENO POR 30 50 60 80 90 100 Y 120 TABLETAS",
+       "expediente": "20115401"
+      }
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Alcachofa Botanitas Capsulas X 100Und",
+    "url": "https://www.locatelcolombia.com/7703286111653-alcachofa-botanitas-capsulas-x-100und/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7703286111653_1_Alcachofa-Botanitas-Capsulas-X-100Und.jpg",
+     "7703286111653_2_Alcachofa-Botanitas-Capsulas-X-100Und.jpg",
+     "7703286111653_3_Alcachofa-Botanitas-Capsulas-X-100Und.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Alcachofa\nRegistro Sanitario: PFM2017-0002576\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2017-0002576",
+      "oficial": {
+       "producto": "TABLETAS DE ALCACHOFA (MARCA: BOTANITAS)",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2027-09-04",
+       "presentacion": "FRASCO PASTILLERO VERDE HEXAGONAL DE PVC CON TAPA ROSCA AZUL DE POLIPROPILENO POR 30 50 60 80 90 100 Y 120 TABLETAS",
+       "expediente": "20115401"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Citrato De Magnesio Botanitas Capsulas X 90Und",
+    "url": "https://www.locatelcolombia.com/7703286115101-citrato-de-magnesio-botanitas-capsulas-x-90und/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7703286115101_1_CITRATO_DE_MAGNESIO_BOTANITAS_CAP.X90.jpg.jpg",
+     "7703286115101_2_CITRATO_DE_MAGNESIO_BOTANITAS_CAP.X901.jpg.jpg",
+     "7703286115101_3_CITRATO_DE_MAGNESIO_BOTANITAS_CAP.X902.jpg.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Quercitina y Citrato De Magnesio\nRegistro Sanitario: SD2013-0003008\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "SD2013-0003008",
+      "oficial": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "BOT044",
+  "bodega": "WHEY PROTEIN X250GR BOTANITAS",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.67,
+    "titulo": "WHEY PROTEIN",
+    "url": "https://botanitas.com/products/whey-protein-x-260-g",
+    "n_imagenes": 6,
+    "archivos": [
+     "17_970fe08a-2b00-437e-baaa-5fb9714713a8.jpg",
+     "LANDINGWHEY-04.png",
+     "LANDINGWHEY-03.png",
+     "LANDINGWHEY-06.png",
+     "LANDINGWHEY-02.png",
+     "LANDINGWHEY-07.png"
+    ],
+    "texto": "Nutrición inteligente para cada etapa de la vida. \nNuestra Whey Protein está formulada para apoyar el mantenimiento de la masa muscular y una nutrición equilibrada de forma natural y segura.\n Ideal para acompañar una alimentación balanceada en adolescentes, adultos y adultos mayores.\n Aporta proteína, fibra, vitaminas, magnesio y zinc, nutrientes que contribuyen al funcionamiento normal de músculos, huesos y metabolismo energético.\n Contiene fibra prebiótica que complementa tu alimentación y favorece el bienestar digestivo.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT045",
+  "bodega": "CITRATO MAGNESIO POLVO X250GR BOTANITAS",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Citrato De Magnesio Botanitas Capsulas X 90Und",
+    "url": "https://www.locatelcolombia.com/7703286115101-citrato-de-magnesio-botanitas-capsulas-x-90und/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7703286115101_1_CITRATO_DE_MAGNESIO_BOTANITAS_CAP.X90.jpg.jpg",
+     "7703286115101_2_CITRATO_DE_MAGNESIO_BOTANITAS_CAP.X901.jpg.jpg",
+     "7703286115101_3_CITRATO_DE_MAGNESIO_BOTANITAS_CAP.X902.jpg.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Quercitina y Citrato De Magnesio\nRegistro Sanitario: SD2013-0003008\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "SD2013-0003008",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "CITRATO DE MAGNESIO BOTANITAS",
+    "url": "https://www.larebajavirtual.com/citrato-de-magnesio-botanitas-145972/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "CITRATO-DE-MAGNESIO-BOTANITAS_F.png",
+     "CITRATO-DE-MAGNESIO-BOTANITAS_L.png"
+    ],
+    "texto": "CITRATO DE MAGNESIO BOTANITAS",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Botanitas Citrato De Magnesio Capsulas Suplemento Invima",
+    "url": "https://secure.carulla.com/botanitas-citrato-de-magnesio-capsulas-suplemento-invima-100341031-mp/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "botanitas-citrato-de-magnesio-capsulas-suplemento-invima.jpg"
+    ],
+    "texto": "NOMBRE DEL PRODUCTO: CITRATO DE MAGNESIO\r\nCLASIFICACIÓN: SUPLEMENTO DIETARIO.\r\nNÚMERO DE REGISTRO: SD2013-0003008.\r\nPRESENTACIÓN COMERCIAL: FRASCO POR 90 CÁPSULAS.\r\nVIDA ÚTIL: 2 Años\r\nCOMPUESTOS FUNCIONALES: cada cápsula contiene:\r\nCitrato de Magnesio 490 mg equivalentes a 79.4 mg de magnesio\r\nPROPIEDADES DEL PRODUCTO: \r\nEl CITRATO DE MAGNESIO de laboratorios medick es una de las fuentes que mayor disponibilidad de Magnesio ofrece a tu organismo; produciendo una cantidad superior de oligoelemento absorbido por cada dosis consumida.\r\nEl Magnesio es uno de los mayores cationes intracelulares. Para una actividad neuromuscular normal, se necesitan concentraciones normales de magnesio y calcio extracelularmente. Intracelularmente, el magnesio es un importante cofactor para varias enzimas, transportadoras, y ácidos nucleicos que son esenciales para una función celular normal, replicación y metabolismo energético.\r\nCada órgano del cuerpo – especialmente el corazón, músculos y riñón – necesitan del mineral Magnesio. También contribuye a la formación de dientes y huesos. Más importante, activa las enzimas, contribuyendo a la producción de energía, y ayuda a regular los niveles de calcio, así como el cobre, zinc, potasio, vitamina D, y otros nutrientes importantes del cuerpo. \r\nMODO DE USO: Tomar una cápsula tres veces al día con las comidas principales. \r\nPOBLACIÓN A LA QUE VA DIRIGIDO: Adultos.\r\nADVERTENCIAS Y PRECAUCIONES: MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.\r\nNo consumir en estado de embarazo y lactancia.\r\nManténgase en un lugar fresco, seco y protegido de la luz. Consérvese a temperatura no mayor a 30°C y humedad relativa inferior de 65%.\r\nESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACION EQUILIBRADA.",
+    "registros": [
+     {
+      "registro": "SD2013-0003008",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.67,
+    "titulo": "Citrato De Magnesio Gratis Alcachofa",
+    "url": "https://secure.carulla.com/citrato-de-magnesio-gratis-alcachofa-102097725-mp/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "citrato-de-magnesio-gratis-alcachofa.jpg",
+     "citrato-de-magnesio-gratis-alcachofa.jpg",
+     "citrato-de-magnesio-gratis-alcachofa.jpg"
+    ],
+    "texto": "Cada cápsula contiene: Citrato de magnesio (490 mg), \n equivalentes a 79,4 mg de magnesio. \n Dosis: Adultos – Tomar 1 cápsula 3 veces al día \n con una de las comidas principales. \n Presentación: 2 Tarro C/U Por 90 cápsulas blandas \n El magnesio es un mineral que se encuentra en la tierra, el mar, las plantas, los animales y los seres humanos. Alrededor del 60% de magnesio en el cuerpo se encuentra en los huesos, mientras que el resto se encuentra en los músculos, los tejidos blandos y fluidos, incluyendo sangre. \n De hecho, cada célula de tu cuerpo lo contiene, y lo necesita para funcionar. Una de las principales funciones del magnesio está actuando como un cofactor o “molécula ayudante” en las reacciones bioquímicas realizadas de forma continua por las enzimas. y también puede reducir la retención de líquidos y otros síntomas. \n El magnesio es absolutamente esencial para una buena salud. La ingesta diaria recomendada es de 400-420 mg por día para los hombres, y de 310-320 mg por día para las mujeres. Puede obtenerse de alimentos y suplementos. \n Obtener suficiente magnesio es esencial para mantener una buena salud. Asegúrate de comer suficientes alimentos ricos en magnesio, o tomar un suplemento si no puedes obtener suficiente de tu dieta por sí sola. Sin la cantidad necesaria de este mineral, tu cuerpo simplemente no puede funcionar de manera óptima. \n Reg. San INVIMA: SD2013-0003008 \n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. \n NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. \n ACOMPAÑADO CON UNA DIETA BALANCEADA Y EJERCICIO REGULAR.",
+    "registros": [
+     {
+      "registro": "SD2013-0003008",
+      "oficial": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "BOT047",
+  "bodega": "CALENDULA GOTAS BOTANITAS X60ML",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": "locatelcolombia.com publica PFT2022-0001854-R1 (no existe en datos abiertos INVIMA); pedir etiqueta"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Calendula BOTANITAS  (53.44  gr)",
+    "url": "https://secure.carulla.com/calendula-977357/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "Calendula-805951_a.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Gotas Valeriana Botanitas + Pasiflora X 60ml",
+    "url": "https://www.locatelcolombia.com/7703286111752-gotas-valeriana-botanitas---pasiflora-x-60ml/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7703286111752_1_Gotas-Valeriana-Botanitas---Pasiflora-X-60ml.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Valeriana\nRegistro Sanitario: PFM2022-0001888-R1\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2022-0001888-R1",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "CREMA DE CALÉNDULA",
+    "url": "https://botanitas.com/products/crema-de-calalendula",
+    "n_imagenes": 4,
+    "archivos": [
+     "26_378a5913-7faa-40c4-bd29-1ab036b7d22c.jpg",
+     "29_147057ea-1662-4fc5-b1ea-b0cf372d19ac.jpg",
+     "27_ebd01af9-5462-4918-9d0a-2edc295636c4.jpg",
+     "28_29034866-b8b6-490b-8f81-48d526b7bda9.jpg"
+    ],
+    "texto": "Presentación: 30g | 60g. \n La Crema de Caléndula Botanitas, aplicada de forma regular, hidratada y mantiene suaves las pieles secas y ásperas \n INGREDIENTES: \n AQUA,PARAFFIUM LIQUIDUM,GLYCERYL,STEARATE AND PEG 100 STEARATE, CETEARYL ALCOHOL, CALENDULA OFFICINALIS FLOWER. STEARIC ACID, IMIDAZOLIDINYL UREA, SODIUM METHYPARABEN, SODIUM PROPYLPARABEN.",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Alcachofa Suplemento Dietario 100 Tab Botanitas",
+    "url": "https://secure.carulla.com/alcachofa-suplemento-dietario-100-tab-botanitas-102097723-mp/p",
+    "n_imagenes": 4,
+    "archivos": [
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg"
+    ],
+    "texto": "Reg. San. INVIMA PFM2017-0002576 \n La alcachofa favorece el metabolismo de las grasas y a su vez es un depurador del hígado y en consecuencia te puede ayudar a disminuir manchas en la piel. \n EN PALABRAS DEL DR. PEDRO H. PEREZ \n MEDICO CIRUJANO UPB \n • La alcachofa ayuda a quemar GRASAS \n • Estimula la eliminación de líquidos que se pueden convertir en grasa \n • Ayuda a metabolizar las GRASAS de los alimentos \n • Favorece la digestion \n • Brinda sensación de SACIEDAD \n • Deja lo bueno y elimina lo que sobra de tu organismo \n Uso terapéutico: \n Colerético (Aumenta la producción de bilis) \n Colagogo (Estimula la secreción de bilis). \n Polvo de las hojas secas \n de Alcachofa ( Cynara scolymus L. ) 500 mg \n Dosis: 3 tabletas al día, tomar \n una antes de cada comida.",
+    "registros": [
+     {
+      "registro": "PFM2017-0002576",
+      "oficial": {
+       "producto": "TABLETAS DE ALCACHOFA (MARCA: BOTANITAS)",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2027-09-04",
+       "presentacion": "FRASCO PASTILLERO VERDE HEXAGONAL DE PVC CON TAPA ROSCA AZUL DE POLIPROPILENO POR 30 50 60 80 90 100 Y 120 TABLETAS",
+       "expediente": "20115401"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "BOT048",
+  "bodega": "CITRATO K POTASIO POLVO X250GR BOTANITAS",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.75,
+    "titulo": "Citrato Potasio + Vitamina B6 Botanitas X 60 Cápsulas",
+    "url": "https://www.locatelcolombia.com/7703286122352-citrato-potasio---vitamina-b6-botanitas-x-60-capsulas-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7703286122352_1_Citrato-Potasio---Vitamina-B6-Botanitas-X-60-Capsulas.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Gluconato De Potasio\nRegistro Sanitario: SD2025-0004872\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "SD2025-0004872",
+      "oficial": {
+       "producto": "SUPLEMENTO DIETARIO CON CITRATO DE POTASIO Y VITAMINA B6",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2035-03-25",
+       "presentacion": "ENVASE EN PVC VERDE CON TAPA EN POLIPROPILENO AZUL LINNER EN POLIESTIRENO Y BANDA TERMOENCOGIBLE POR 10 20 30 40 50 60 70 80 90 120 130 140 150 160 170 180 190 200 210 220 230 240 250 260 270 280 290 Y 300 CAPSULAS",
+       "expediente": "20217212"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Citrato De Magnesio Botanitas Capsulas X 90Und",
+    "url": "https://www.locatelcolombia.com/7703286115101-citrato-de-magnesio-botanitas-capsulas-x-90und/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7703286115101_1_CITRATO_DE_MAGNESIO_BOTANITAS_CAP.X90.jpg.jpg",
+     "7703286115101_2_CITRATO_DE_MAGNESIO_BOTANITAS_CAP.X901.jpg.jpg",
+     "7703286115101_3_CITRATO_DE_MAGNESIO_BOTANITAS_CAP.X902.jpg.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Quercitina y Citrato De Magnesio\nRegistro Sanitario: SD2013-0003008\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "SD2013-0003008",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "CITRATO DE MAGNESIO BOTANITAS",
+    "url": "https://www.larebajavirtual.com/citrato-de-magnesio-botanitas-145972/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "CITRATO-DE-MAGNESIO-BOTANITAS_F.png",
+     "CITRATO-DE-MAGNESIO-BOTANITAS_L.png"
+    ],
+    "texto": "CITRATO DE MAGNESIO BOTANITAS",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "CITRATO DE POTASIO Y VITAMINA B6 X60 CÁPSULAS",
+    "url": "https://botanitas.com/products/citrato-de-potasio",
+    "n_imagenes": 1,
+    "archivos": [
+     "41_8f9d7346-6836-45e7-8aac-c5f932803d45.jpg"
+    ],
+    "texto": "Presentación: 60 cápsulas duras \n Cada cápsula dura contiene: \n Potasio 229mg (Como Citrato de Potasio 633,6mg) Vitamina B6 1mg ( Como Piridoxina Clorhidrato 1,22mg).\n Otros Ingredientes: \n Estearato de magnesio, Cápsula dura de gelatina.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT053",
+  "bodega": "CASTANO INDIAS BLISTER X30 SOF BOTANITAS",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "PFT2025-0003093",
+   "tipo": "fitoterapeutico",
+   "nota": "registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.67,
+    "titulo": "CASTAÑO DE INDIAS EN GOTAS",
+    "url": "https://botanitas.com/products/castano-de-indias-en-gotas",
+    "n_imagenes": 2,
+    "archivos": [
+     "16_11f81a7a-d0d6-494a-ac24-e5d63b1463a0.jpg",
+     "17_3a52bcfe-2614-455f-9570-f7ecd45a7f1f.jpg"
+    ],
+    "texto": "Presentación: Frasco x 60 mL.\n Composición: \n Cada 100 mL contienen Castaño de India Polvo de Semillas ( A e s c u l u s h i p p o c a s t a n u m Aesculus hippocastanum A esc u l u s hi pp oc a s t an u m ) 25,0 g.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.67,
+    "titulo": "CASTAÑO DE INDIAS",
+    "url": "https://botanitas.com/products/castano-de-indias-capsulas",
+    "n_imagenes": 1,
+    "archivos": [
+     "SUPLEMENTOS_99bce3bf-f9e0-45a6-8ae9-ab5f2e54ccbe.jpg"
+    ],
+    "texto": "Presentación: 100 cápsulas \n Cada cápsula contiene: \n Semillas secas y molidas de Castaño de Indias ( Aesculus hippocastanum L.) 300 mg.\n Interacciones: \n La capacidad del Castaño de Indias para reducir la coagulación sanguínea indica que no debe administrarse conjuntamente con fármacos anticoagulantes como warfarina o ácido acetilsalicílico.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT056",
+  "bodega": "CALENDULA CAPSULAS X100 BOTANITAS",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "PFM2020-119-R2",
+   "tipo": "fitoterapeutico",
+   "nota": "registro vigente de caléndula Botanitas en tableta; la bodega lo lista en cápsula. Confirmar con etiqueta. | locatelcolombia.com publica PFT2022-0001854-R1 (no existe en datos abiertos INVIMA); pedir etiqueta"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Caléndula Botanitas Solución Oral X 360ml",
+    "url": "https://www.locatelcolombia.com/7703286111950-calendula-botanitas-solucion-oral-x-360ml/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7703286111950_1_Calendula-Botanitas-Solucion-Oral-X-360ml.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Calendula\nRegistro Sanitario: PFT2022-0001854-R1\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFT2022-0001854-R1",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Calendula BOTANITAS  (53.44  gr)",
+    "url": "https://secure.carulla.com/calendula-977357/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "Calendula-805951_a.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Alcachofa Suplemento Dietario 100 Tab Botanitas",
+    "url": "https://secure.carulla.com/alcachofa-suplemento-dietario-100-tab-botanitas-102097723-mp/p",
+    "n_imagenes": 4,
+    "archivos": [
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg"
+    ],
+    "texto": "Reg. San. INVIMA PFM2017-0002576 \n La alcachofa favorece el metabolismo de las grasas y a su vez es un depurador del hígado y en consecuencia te puede ayudar a disminuir manchas en la piel. \n EN PALABRAS DEL DR. PEDRO H. PEREZ \n MEDICO CIRUJANO UPB \n • La alcachofa ayuda a quemar GRASAS \n • Estimula la eliminación de líquidos que se pueden convertir en grasa \n • Ayuda a metabolizar las GRASAS de los alimentos \n • Favorece la digestion \n • Brinda sensación de SACIEDAD \n • Deja lo bueno y elimina lo que sobra de tu organismo \n Uso terapéutico: \n Colerético (Aumenta la producción de bilis) \n Colagogo (Estimula la secreción de bilis). \n Polvo de las hojas secas \n de Alcachofa ( Cynara scolymus L. ) 500 mg \n Dosis: 3 tabletas al día, tomar \n una antes de cada comida.",
+    "registros": [
+     {
+      "registro": "PFM2017-0002576",
+      "oficial": {
+       "producto": "TABLETAS DE ALCACHOFA (MARCA: BOTANITAS)",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2027-09-04",
+       "presentacion": "FRASCO PASTILLERO VERDE HEXAGONAL DE PVC CON TAPA ROSCA AZUL DE POLIPROPILENO POR 30 50 60 80 90 100 Y 120 TABLETAS",
+       "expediente": "20115401"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Alcachofa Botanitas Capsulas X 100Und",
+    "url": "https://www.locatelcolombia.com/7703286111653-alcachofa-botanitas-capsulas-x-100und/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7703286111653_1_Alcachofa-Botanitas-Capsulas-X-100Und.jpg",
+     "7703286111653_2_Alcachofa-Botanitas-Capsulas-X-100Und.jpg",
+     "7703286111653_3_Alcachofa-Botanitas-Capsulas-X-100Und.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Alcachofa\nRegistro Sanitario: PFM2017-0002576\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2017-0002576",
+      "oficial": {
+       "producto": "TABLETAS DE ALCACHOFA (MARCA: BOTANITAS)",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2027-09-04",
+       "presentacion": "FRASCO PASTILLERO VERDE HEXAGONAL DE PVC CON TAPA ROSCA AZUL DE POLIPROPILENO POR 30 50 60 80 90 100 Y 120 TABLETAS",
+       "expediente": "20115401"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "BOT061",
+  "bodega": "CREMA AZUCENA X30GR BOTANITAS",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Alcachofa Suplemento Dietario 100 Tab Botanitas",
+    "url": "https://secure.carulla.com/alcachofa-suplemento-dietario-100-tab-botanitas-102097723-mp/p",
+    "n_imagenes": 4,
+    "archivos": [
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg"
+    ],
+    "texto": "Reg. San. INVIMA PFM2017-0002576 \n La alcachofa favorece el metabolismo de las grasas y a su vez es un depurador del hígado y en consecuencia te puede ayudar a disminuir manchas en la piel. \n EN PALABRAS DEL DR. PEDRO H. PEREZ \n MEDICO CIRUJANO UPB \n • La alcachofa ayuda a quemar GRASAS \n • Estimula la eliminación de líquidos que se pueden convertir en grasa \n • Ayuda a metabolizar las GRASAS de los alimentos \n • Favorece la digestion \n • Brinda sensación de SACIEDAD \n • Deja lo bueno y elimina lo que sobra de tu organismo \n Uso terapéutico: \n Colerético (Aumenta la producción de bilis) \n Colagogo (Estimula la secreción de bilis). \n Polvo de las hojas secas \n de Alcachofa ( Cynara scolymus L. ) 500 mg \n Dosis: 3 tabletas al día, tomar \n una antes de cada comida.",
+    "registros": [
+     {
+      "registro": "PFM2017-0002576",
+      "oficial": {
+       "producto": "TABLETAS DE ALCACHOFA (MARCA: BOTANITAS)",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2027-09-04",
+       "presentacion": "FRASCO PASTILLERO VERDE HEXAGONAL DE PVC CON TAPA ROSCA AZUL DE POLIPROPILENO POR 30 50 60 80 90 100 Y 120 TABLETAS",
+       "expediente": "20115401"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Alcachofa Botanitas Capsulas X 100Und",
+    "url": "https://www.locatelcolombia.com/7703286111653-alcachofa-botanitas-capsulas-x-100und/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7703286111653_1_Alcachofa-Botanitas-Capsulas-X-100Und.jpg",
+     "7703286111653_2_Alcachofa-Botanitas-Capsulas-X-100Und.jpg",
+     "7703286111653_3_Alcachofa-Botanitas-Capsulas-X-100Und.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Alcachofa\nRegistro Sanitario: PFM2017-0002576\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2017-0002576",
+      "oficial": {
+       "producto": "TABLETAS DE ALCACHOFA (MARCA: BOTANITAS)",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2027-09-04",
+       "presentacion": "FRASCO PASTILLERO VERDE HEXAGONAL DE PVC CON TAPA ROSCA AZUL DE POLIPROPILENO POR 30 50 60 80 90 100 Y 120 TABLETAS",
+       "expediente": "20115401"
+      }
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Citrato De Magnesio Botanitas Capsulas X 90Und",
+    "url": "https://www.locatelcolombia.com/7703286115101-citrato-de-magnesio-botanitas-capsulas-x-90und/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7703286115101_1_CITRATO_DE_MAGNESIO_BOTANITAS_CAP.X90.jpg.jpg",
+     "7703286115101_2_CITRATO_DE_MAGNESIO_BOTANITAS_CAP.X901.jpg.jpg",
+     "7703286115101_3_CITRATO_DE_MAGNESIO_BOTANITAS_CAP.X902.jpg.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Quercitina y Citrato De Magnesio\nRegistro Sanitario: SD2013-0003008\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "SD2013-0003008",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Botanitas Colageno Biotina Vitamina C 60 Capsulas Invima",
+    "url": "https://secure.carulla.com/botanitas-colageno-biotina-vitamina-c-60-capsulas-invima-100341038-mp/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "botanitas-colageno-biotina-vitamina-c-60-capsulas-invima.jpg",
+     "botanitas-colageno-biotina-vitamina-c-60-capsulas-invima.jpg"
+    ],
+    "texto": "Colágeno (500 mg), Vitamina C (30 mg), Biotina (0.25 mg).\r\nColágeno (500 mg), Vitamina C (30 mg), Biotina (0.25 mg).\r\nOtros ingredientes de la capsula: Almidón de maíz, celulosa microcristalina, estearato de \r\nmagnesio, propilparabeno sódico, metilparabeno sódico. \r\nInformación del suplemento\r\nTamaño de la porción: 2 capsulas\r\nPorciones por envase: 15 porciones \r\nCantidad por porción…………………………………….. %VD\r\nCalorías……………………………4.12 kcal……………….……*\r\nCarbohidratos……………….……317.28 mg…………….…….*\r\nGrasa……………….…………..…0.48 mg..…….….…….…….*\r\nProteina……………………………712.20 mg……………...…..*\r\nVitamina C …………………….…60.0 mg………………… 100%\r\nBiotina……………………………..0.50 mg…………….……166.7%\r\n*valor de referencia diario no establecido\r\nPROPIEDADES DEL PRODUCTO: \r\nLas vitaminas son sustancias que el cuerpo necesita para crecer y desarrollarse normalmente; la Biotina es un tipo de vitamina B, hidrosoluble, lo que significa que el cuerpo no las puede almacenar, por lo que deben reponerse todos los días. Las vitaminas del complejo B, donde encontramos la Biotina, ayudan al proceso que hace el cuerpo para obtener energía de la comida, y ayuda a la formación de glóbulos rojos. \r\nLa principal función de la Biotina es la de sintetizar lípidos en el hígado, esta también involucrada en mecanismos de crecimiento. La falta de Biotina en la dieta ha causado pérdida de cabello, piel seca, latidos irregulares del corazón, debilidad física y depresión mental e hipercolesterolemia.\r\n El colágeno es la proteina más abundante en el cuerpo, juega un papel importante en la cicatrización de heridas, es uno de los principales componentes en la piel. \r\nOTRAS PROPIEDADES DEL PRODUCTO:\r\n• El colágeno es un componente esencial en los huesos, ligamentos, tendones, cartílagos y piel.\r\n• El colágeno aporta resistencia y elasticidad a nuestr",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT063",
+  "bodega": "ACEITE M",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "GEL TÉRMICO CON ACEITE DE SEMILLAS DE CANNAB1S Y C8D x 250g",
+    "url": "https://botanitas.com/products/gel-termico-con-aceite-de-semillas-de-cannab1s-y-c8d-x-250g",
+    "n_imagenes": 2,
+    "archivos": [
+     "15.jpg",
+     "16.jpg"
+    ],
+    "texto": "Presentación: 250g\n El Gel Térmico Con Aceite de Semillas Cannab1s y C8D BOTANITAS, es una fórmula que debido a su composición genera un efecto frio/caliente en el área tratada proporcionando una sensación relajante, calmante y refrescante. \n También brinda propiedades antioxidantes, emolientes, protectoras y acondicionadora en la piel.\n INGREDIENTES:\n AQUA, ALCOHOL, CAMPHOR, MENTHOL, POLYSORBATE 80, CANNAB1S SATIVA SEED OIL, CARBOMER, CANNABIDIOL SYNTHETICALLY PRODUCED (C8D), TRIETHANOLAMINE, METHYL SALICYLATE",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "ENJUAGUE BUCAL DE SALVIA CON ACEITE ESENCIAL DE MENTA Y EXTRACTO DE CARDAMOMO X 240 ml",
+    "url": "https://botanitas.com/products/enjuague-bucal-de-salvia",
+    "n_imagenes": 2,
+    "archivos": [
+     "Diseno_sin_titulo_eb6cb67a-9c62-469a-b4d5-7614fd8270fc.jpg",
+     "12.jpg"
+    ],
+    "texto": "Presentación: 240ml\n Cuidado Oral | Calmante | Refrescante | Limpiador | Aliento fresco | Sin Alcohol | Sin Parabenos | Con Extractos Naturales | Agradable Sensación de Frescura y Limpieza | Ayuda a Prevenir las Caries | Protege Naturalmente Encías y Dientes. \n INGREDIENTES:\n SALVIA OFFICINALIS EXTRACT, MENTHA PIPERITA OIL, ELETTARIA CARDAMOMUM SEED EXTRACT CITRIC ACID, GLYCERIN, SODIUM BENZOATE, POTASSIUM SORBATE, SORBITOL, POLYSORBATE 80, SODIUM SACCHARIN, AQUA, CI19140, CI42090.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT064",
+  "bodega": "CREMA CALENDULA BOTANITAS X60GR",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": "locatelcolombia.com publica PFT2022-0001854-R1 (no existe en datos abiertos INVIMA); pedir etiqueta"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Caléndula Botanitas Solución Oral X 360ml",
+    "url": "https://www.locatelcolombia.com/7703286111950-calendula-botanitas-solucion-oral-x-360ml/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7703286111950_1_Calendula-Botanitas-Solucion-Oral-X-360ml.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Calendula\nRegistro Sanitario: PFT2022-0001854-R1\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFT2022-0001854-R1",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "CREMA DE CALÉNDULA",
+    "url": "https://botanitas.com/products/crema-de-calalendula",
+    "n_imagenes": 4,
+    "archivos": [
+     "26_378a5913-7faa-40c4-bd29-1ab036b7d22c.jpg",
+     "29_147057ea-1662-4fc5-b1ea-b0cf372d19ac.jpg",
+     "27_ebd01af9-5462-4918-9d0a-2edc295636c4.jpg",
+     "28_29034866-b8b6-490b-8f81-48d526b7bda9.jpg"
+    ],
+    "texto": "Presentación: 30g | 60g. \n La Crema de Caléndula Botanitas, aplicada de forma regular, hidratada y mantiene suaves las pieles secas y ásperas \n INGREDIENTES: \n AQUA,PARAFFIUM LIQUIDUM,GLYCERYL,STEARATE AND PEG 100 STEARATE, CETEARYL ALCOHOL, CALENDULA OFFICINALIS FLOWER. STEARIC ACID, IMIDAZOLIDINYL UREA, SODIUM METHYPARABEN, SODIUM PROPYLPARABEN.",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Alcachofa Suplemento Dietario 100 Tab Botanitas",
+    "url": "https://secure.carulla.com/alcachofa-suplemento-dietario-100-tab-botanitas-102097723-mp/p",
+    "n_imagenes": 4,
+    "archivos": [
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg"
+    ],
+    "texto": "Reg. San. INVIMA PFM2017-0002576 \n La alcachofa favorece el metabolismo de las grasas y a su vez es un depurador del hígado y en consecuencia te puede ayudar a disminuir manchas en la piel. \n EN PALABRAS DEL DR. PEDRO H. PEREZ \n MEDICO CIRUJANO UPB \n • La alcachofa ayuda a quemar GRASAS \n • Estimula la eliminación de líquidos que se pueden convertir en grasa \n • Ayuda a metabolizar las GRASAS de los alimentos \n • Favorece la digestion \n • Brinda sensación de SACIEDAD \n • Deja lo bueno y elimina lo que sobra de tu organismo \n Uso terapéutico: \n Colerético (Aumenta la producción de bilis) \n Colagogo (Estimula la secreción de bilis). \n Polvo de las hojas secas \n de Alcachofa ( Cynara scolymus L. ) 500 mg \n Dosis: 3 tabletas al día, tomar \n una antes de cada comida.",
+    "registros": [
+     {
+      "registro": "PFM2017-0002576",
+      "oficial": {
+       "producto": "TABLETAS DE ALCACHOFA (MARCA: BOTANITAS)",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2027-09-04",
+       "presentacion": "FRASCO PASTILLERO VERDE HEXAGONAL DE PVC CON TAPA ROSCA AZUL DE POLIPROPILENO POR 30 50 60 80 90 100 Y 120 TABLETAS",
+       "expediente": "20115401"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Alcachofa Botanitas Capsulas X 100Und",
+    "url": "https://www.locatelcolombia.com/7703286111653-alcachofa-botanitas-capsulas-x-100und/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7703286111653_1_Alcachofa-Botanitas-Capsulas-X-100Und.jpg",
+     "7703286111653_2_Alcachofa-Botanitas-Capsulas-X-100Und.jpg",
+     "7703286111653_3_Alcachofa-Botanitas-Capsulas-X-100Und.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Alcachofa\nRegistro Sanitario: PFM2017-0002576\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2017-0002576",
+      "oficial": {
+       "producto": "TABLETAS DE ALCACHOFA (MARCA: BOTANITAS)",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2027-09-04",
+       "presentacion": "FRASCO PASTILLERO VERDE HEXAGONAL DE PVC CON TAPA ROSCA AZUL DE POLIPROPILENO POR 30 50 60 80 90 100 Y 120 TABLETAS",
+       "expediente": "20115401"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "BOT066",
+  "bodega": "JENGIBRE BOTANITAS JARABE X240ML",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Jarabe Jengibre Botanitas X 240ml",
+    "url": "https://www.locatelcolombia.com/7703286104501-jarabe-jengibre-botanitas-x-240ml/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7703286104501_1_Jarabe-Jengibre-Botanitas-X-240ml.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Jengi y Panela\nRegistro Sanitario: PFT202-0002719\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "CURCUMA, MACA, JENGIBRE Y EXTRACTO DE TE VERDE",
+    "url": "https://botanitas.com/products/mezcla-en-polvo-para-preparar-bebida-con-curcuma-maca-jengibre-y-extracto-de-te-verde",
+    "n_imagenes": 5,
+    "archivos": [
+     "3_c309aed8-4898-4ebb-865e-d56267daa0d3.jpg",
+     "MACAS-02.png",
+     "WhatsAppImage2026-02-17at9.29.51AM.jpg",
+     "MACA_2.png",
+     "WhatsAppImage2026-02-17at9.29.52AM.jpg"
+    ],
+    "texto": "Nuestra mezcla en polvo para preparar bebida combina Cúrcuma, Maca, Jengibre y Extracto de Té Verde en una fórmula de origen vegetal , elaborada con ingredientes seleccionados por su calidad y uso tradicional Es una opción ideal para quienes buscan una bebida con ingredientes naturales , fácil de integrar en la rutina diaria.\n ¿Por qué elegir esta mezcla? \n Contiene cúrcuma, maca, jengibre y extracto de té verde en una sola fórmula.\n Ingredientes de origen vegetal .\n Perfil de sabor especiado y herbal .\n Producto en polvo, práctico y versátil.\n Ideal para complementar una alimentación equilibrada .\n La cúrcuma aporta su color característico; la maca, su tradición de uso ancestral; el jengibre, su sabor distintivo; y el extracto de té verde, su perfil vegetal reconocido. Una mezcla diseñada para quienes prefieren productos con ingredientes naturales y tradicionales , dentro de un estilo de vida consciente.\n PRECAUCIONES Y ADVETEN CIAS: \n Consérvese en un lugar fresco y seco, alejado de la luz directa del sol. Después de abierto consúmase en el menor tiempo posible.",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Alcachofa Suplemento Dietario 100 Tab Botanitas",
+    "url": "https://secure.carulla.com/alcachofa-suplemento-dietario-100-tab-botanitas-102097723-mp/p",
+    "n_imagenes": 4,
+    "archivos": [
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg"
+    ],
+    "texto": "Reg. San. INVIMA PFM2017-0002576 \n La alcachofa favorece el metabolismo de las grasas y a su vez es un depurador del hígado y en consecuencia te puede ayudar a disminuir manchas en la piel. \n EN PALABRAS DEL DR. PEDRO H. PEREZ \n MEDICO CIRUJANO UPB \n • La alcachofa ayuda a quemar GRASAS \n • Estimula la eliminación de líquidos que se pueden convertir en grasa \n • Ayuda a metabolizar las GRASAS de los alimentos \n • Favorece la digestion \n • Brinda sensación de SACIEDAD \n • Deja lo bueno y elimina lo que sobra de tu organismo \n Uso terapéutico: \n Colerético (Aumenta la producción de bilis) \n Colagogo (Estimula la secreción de bilis). \n Polvo de las hojas secas \n de Alcachofa ( Cynara scolymus L. ) 500 mg \n Dosis: 3 tabletas al día, tomar \n una antes de cada comida.",
+    "registros": [
+     {
+      "registro": "PFM2017-0002576",
+      "oficial": {
+       "producto": "TABLETAS DE ALCACHOFA (MARCA: BOTANITAS)",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2027-09-04",
+       "presentacion": "FRASCO PASTILLERO VERDE HEXAGONAL DE PVC CON TAPA ROSCA AZUL DE POLIPROPILENO POR 30 50 60 80 90 100 Y 120 TABLETAS",
+       "expediente": "20115401"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Alcachofa Botanitas Capsulas X 100Und",
+    "url": "https://www.locatelcolombia.com/7703286111653-alcachofa-botanitas-capsulas-x-100und/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7703286111653_1_Alcachofa-Botanitas-Capsulas-X-100Und.jpg",
+     "7703286111653_2_Alcachofa-Botanitas-Capsulas-X-100Und.jpg",
+     "7703286111653_3_Alcachofa-Botanitas-Capsulas-X-100Und.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Alcachofa\nRegistro Sanitario: PFM2017-0002576\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2017-0002576",
+      "oficial": {
+       "producto": "TABLETAS DE ALCACHOFA (MARCA: BOTANITAS)",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2027-09-04",
+       "presentacion": "FRASCO PASTILLERO VERDE HEXAGONAL DE PVC CON TAPA ROSCA AZUL DE POLIPROPILENO POR 30 50 60 80 90 100 Y 120 TABLETAS",
+       "expediente": "20115401"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "BOT067",
+  "bodega": "BIOTINA BOTANITAS X30 SOF",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Biotina Botanitas 900mcg X 30 cápsulas",
+    "url": "https://www.locatelcolombia.com/7703286110151-biotina-botanitas-900mcg-x-30-capsulas/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7703286110151_1_Biotina-Botanitas-900mcg-X-30-capsulas.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Biotina\nRegistro Sanitario: SD2016-0003805\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "SD2016-0003805",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "COLAGENO + BIOTINA BOTANITAS (MEDICK)",
+    "url": "https://www.larebajavirtual.com/colageno-biotina-botanitas-medick-20665/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "COLAGENO---BIOTINA-BOTANITAS_F.png"
+    ],
+    "texto": "COLAGENO + BIOTINA BOTANITAS (MEDICK)",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Probiótico Prebiótico Botanitas Polvo X6g X30 Sobres",
+    "url": "https://www.locatelcolombia.com/770328613908-probiotico-prebiotico-botanitas-polvo-x6g-x30-sobres/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "770328613908_1_Probiotico-Prebiotico-Botanitas-Polvo-X6g-X30-Sobres.jpg",
+     "770328613908_2_Probiotico-Prebiotico-Botanitas-Polvo-X6g-X30-Sobres.png",
+     "770328613908_3_Probiotico-Prebiotico-Botanitas-Polvo-X6g-X30-Sobres.png"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Probioticos y Prebioticos\nRegistro Sanitario: NSA-0930-2026\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "NSA-0930-2026",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Melena León Botanitas Polvo Limón Sobre X 30 X 5g",
+    "url": "https://www.locatelcolombia.com/7703286122505-melena-leon-botanitas-polvo-limon-sobre-x-30-x-5g/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7703286122505_3_Melena-Leon-Botanitas-Polvo-Limon-Sobre-X-30-X-5g.jpg",
+     "7703286122505_1_Melena-Leon-Botanitas-Polvo-Limon-Sobre-X-30-X-5g.jpg",
+     "7703286122505_2_Melena-Leon-Botanitas-Polvo-Limon-Sobre-X-30-X-5g.jpg"
+    ],
+    "texto": "Un toque de sabor que acompaña tus meriendas con alegría\n Melena León Botanitas Polvo Limón Sobre acompaña tus meriendas con una experiencia delicada y llena de sabor. Su preparación aporta una sensación de sabor y frescura, favoreciendo momentos de disfrute en familia.\n Características principales\n Acompaña tus frutas y meriendas con disfrute .\n Brinda una experiencia llena de aroma .\n Favorece momentos de sabor en familia.\n Aporta un toque de frescura a tus preparaciones.\n Acompaña tus frutas y meriendas con alegría .\n ¿Cómo usar Melena León Botanitas Polvo Limón Sobre X 30 X 5g?\n Espolvorea sobre frutas frescas o preparaciones de tu preferencia.\n Ajusta la cantidad según tu gusto.\n Conserva bien cerrado después de cada uso.\n Información adicional\nConserva en un lugar fresco y seco, bien cerrado después de cada uso. Consumir preferiblemente antes de la fecha indicada en el empaque.\n ¿Por qué comprarlo en Locatel?\n Encuentra productos originales con total autenticidad.\n Recibe asesoría para elegir lo que mejor se ajusta a ti.\n Aprovecha promociones pensadas para tu bienestar.\n Disfruta de la comodidad de comprar en línea.\n Registro sanitario: RSA-0035989-2025\nUn pequeño gesto de bienestar para tu día a día.",
+    "registros": [
+     {
+      "registro": "RSA-0035989-2025",
+      "oficial": {
+       "producto": "MEZCLA EN POLVO PARA PREPARAR BEBIDA CON MELENA DE LEÓN, GLICINATO DE MAGNESIO Y VITAMINA B6",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2030-03-17",
+       "presentacion": "",
+       "expediente": "20303023"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "BOT068",
+  "bodega": "MELENA DE LEON POLVO BOTANITAS X250GR",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "RSA-0035989-2025",
+   "tipo": "alimento",
+   "nota": "registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.67,
+    "titulo": "Glicinato de Magnesio con Melena de Leon",
+    "url": "https://botanitas.com/products/glicinato-de-magnesio-con-melena-de-leon",
+    "n_imagenes": 5,
+    "archivos": [
+     "4_6b15661a-0374-4ac4-8ce7-62ad81b25059.jpg",
+     "TAMANOS_LANDING-30.png",
+     "TAMANOS_LANDING-36_53c40241-c4dd-4047-a741-c5a61dd3e76d.png",
+     "TAMANOS_LANDING-35.png",
+     "TAMANOS_LANDING-37_f1d0a5cb-2938-4c68-8821-5e558b5afa65.png"
+    ],
+    "texto": "Nuestra fórmula natural combina Glicinato de Magnesio, Melena de León y Vitamina B6 en un formato práctico, delicioso y fácil de integrar en tu día.\nCada uno de sus ingredientes ha sido cuidadosamente seleccionado por su calidad y por el papel que desempeñan en el bienestar diario, creando una experiencia que equilibra ciencia, sabor y naturalidad.\n El Glicinato de Magnesio es una fuente de magnesio reconocida por su excelente asimilación y pureza; la Melena de León , un hongo ampliamente valorado por su contenido de compuestos bioactivos naturales; y la Vitamina B6 , un nutriente esencial presente en diversas funciones del organismo.\nJuntos, conforman una mezcla diseñada para acompañarte en los momentos de mayor concentración, ayudarte a mantener una sensación de equilibrio y aportar un toque funcional a tu rutina diaria.\n PRECAUCIONES Y ADVETEN CIAS: \n Consérvese en un lugar fresco y seco, alejado de la luz directa del sol. Después de abierto consúmase en el menor tiempo posible.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.67,
+    "titulo": "GLICINATO DE MAGNESIO CON MELENA DE LEÓN  SACHET",
+    "url": "https://botanitas.com/products/glicinato-de-magnesio-con-melena-de-leon-sachet",
+    "n_imagenes": 2,
+    "archivos": [
+     "1_f152bfb1-b3ed-4cd0-b455-a9668f1a536f.jpg",
+     "alimentos_2d132707-b927-4518-b696-309ddc003d7a.jpg"
+    ],
+    "texto": "Presentación: Caja x 30 sachets (5g)\n INGREDIENTES: \n Zumo de limón en polvo (zumo de limón, dextrosa monohidratada), glicinato de magnesio, acidulante (ácido cítrico), fibra prebiótica (inulina), melena de león ( Hericium erinaceus ), edulcorante artificial (sucralosa), vitamina B6 (piridoxina).",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT075",
+  "bodega": "MELENA DE LEON BOTANITAS CAJA X30",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "con",
+   "registro": "RSA-0035989-2025",
+   "tipo": "alimento",
+   "nota": "número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA; registro de alimento; tienda: caja x 30 sobres"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.75,
+    "titulo": "Melena León Botanitas Polvo Limón Sobre X 30 X 5g",
+    "url": "https://www.locatelcolombia.com/7703286122505-melena-leon-botanitas-polvo-limon-sobre-x-30-x-5g/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7703286122505_3_Melena-Leon-Botanitas-Polvo-Limon-Sobre-X-30-X-5g.jpg",
+     "7703286122505_1_Melena-Leon-Botanitas-Polvo-Limon-Sobre-X-30-X-5g.jpg",
+     "7703286122505_2_Melena-Leon-Botanitas-Polvo-Limon-Sobre-X-30-X-5g.jpg"
+    ],
+    "texto": "Un toque de sabor que acompaña tus meriendas con alegría\n Melena León Botanitas Polvo Limón Sobre acompaña tus meriendas con una experiencia delicada y llena de sabor. Su preparación aporta una sensación de sabor y frescura, favoreciendo momentos de disfrute en familia.\n Características principales\n Acompaña tus frutas y meriendas con disfrute .\n Brinda una experiencia llena de aroma .\n Favorece momentos de sabor en familia.\n Aporta un toque de frescura a tus preparaciones.\n Acompaña tus frutas y meriendas con alegría .\n ¿Cómo usar Melena León Botanitas Polvo Limón Sobre X 30 X 5g?\n Espolvorea sobre frutas frescas o preparaciones de tu preferencia.\n Ajusta la cantidad según tu gusto.\n Conserva bien cerrado después de cada uso.\n Información adicional\nConserva en un lugar fresco y seco, bien cerrado después de cada uso. Consumir preferiblemente antes de la fecha indicada en el empaque.\n ¿Por qué comprarlo en Locatel?\n Encuentra productos originales con total autenticidad.\n Recibe asesoría para elegir lo que mejor se ajusta a ti.\n Aprovecha promociones pensadas para tu bienestar.\n Disfruta de la comodidad de comprar en línea.\n Registro sanitario: RSA-0035989-2025\nUn pequeño gesto de bienestar para tu día a día.",
+    "registros": [
+     {
+      "registro": "RSA-0035989-2025",
+      "oficial": {
+       "producto": "MEZCLA EN POLVO PARA PREPARAR BEBIDA CON MELENA DE LEÓN, GLICINATO DE MAGNESIO Y VITAMINA B6",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2030-03-17",
+       "presentacion": "",
+       "expediente": "20303023"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Glicinato de Magnesio con Melena de Leon",
+    "url": "https://botanitas.com/products/glicinato-de-magnesio-con-melena-de-leon",
+    "n_imagenes": 5,
+    "archivos": [
+     "4_6b15661a-0374-4ac4-8ce7-62ad81b25059.jpg",
+     "TAMANOS_LANDING-30.png",
+     "TAMANOS_LANDING-36_53c40241-c4dd-4047-a741-c5a61dd3e76d.png",
+     "TAMANOS_LANDING-35.png",
+     "TAMANOS_LANDING-37_f1d0a5cb-2938-4c68-8821-5e558b5afa65.png"
+    ],
+    "texto": "Nuestra fórmula natural combina Glicinato de Magnesio, Melena de León y Vitamina B6 en un formato práctico, delicioso y fácil de integrar en tu día.\nCada uno de sus ingredientes ha sido cuidadosamente seleccionado por su calidad y por el papel que desempeñan en el bienestar diario, creando una experiencia que equilibra ciencia, sabor y naturalidad.\n El Glicinato de Magnesio es una fuente de magnesio reconocida por su excelente asimilación y pureza; la Melena de León , un hongo ampliamente valorado por su contenido de compuestos bioactivos naturales; y la Vitamina B6 , un nutriente esencial presente en diversas funciones del organismo.\nJuntos, conforman una mezcla diseñada para acompañarte en los momentos de mayor concentración, ayudarte a mantener una sensación de equilibrio y aportar un toque funcional a tu rutina diaria.\n PRECAUCIONES Y ADVETEN CIAS: \n Consérvese en un lugar fresco y seco, alejado de la luz directa del sol. Después de abierto consúmase en el menor tiempo posible.",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "GLICINATO DE MAGNESIO CON MELENA DE LEÓN  SACHET",
+    "url": "https://botanitas.com/products/glicinato-de-magnesio-con-melena-de-leon-sachet",
+    "n_imagenes": 2,
+    "archivos": [
+     "1_f152bfb1-b3ed-4cd0-b455-a9668f1a536f.jpg",
+     "alimentos_2d132707-b927-4518-b696-309ddc003d7a.jpg"
+    ],
+    "texto": "Presentación: Caja x 30 sachets (5g)\n INGREDIENTES: \n Zumo de limón en polvo (zumo de limón, dextrosa monohidratada), glicinato de magnesio, acidulante (ácido cítrico), fibra prebiótica (inulina), melena de león ( Hericium erinaceus ), edulcorante artificial (sucralosa), vitamina B6 (piridoxina).",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT076",
+  "bodega": "SOBRE MELENA DE LEON BOTANITAS X5GR",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "con",
+   "registro": "RSA-0035989-2025",
+   "tipo": "alimento",
+   "nota": "número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA; registro de alimento; tienda: caja x 30 sobres"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Melena León Botanitas Polvo Limón Sobre X 30 X 5g",
+    "url": "https://www.locatelcolombia.com/7703286122505-melena-leon-botanitas-polvo-limon-sobre-x-30-x-5g/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7703286122505_3_Melena-Leon-Botanitas-Polvo-Limon-Sobre-X-30-X-5g.jpg",
+     "7703286122505_1_Melena-Leon-Botanitas-Polvo-Limon-Sobre-X-30-X-5g.jpg",
+     "7703286122505_2_Melena-Leon-Botanitas-Polvo-Limon-Sobre-X-30-X-5g.jpg"
+    ],
+    "texto": "Un toque de sabor que acompaña tus meriendas con alegría\n Melena León Botanitas Polvo Limón Sobre acompaña tus meriendas con una experiencia delicada y llena de sabor. Su preparación aporta una sensación de sabor y frescura, favoreciendo momentos de disfrute en familia.\n Características principales\n Acompaña tus frutas y meriendas con disfrute .\n Brinda una experiencia llena de aroma .\n Favorece momentos de sabor en familia.\n Aporta un toque de frescura a tus preparaciones.\n Acompaña tus frutas y meriendas con alegría .\n ¿Cómo usar Melena León Botanitas Polvo Limón Sobre X 30 X 5g?\n Espolvorea sobre frutas frescas o preparaciones de tu preferencia.\n Ajusta la cantidad según tu gusto.\n Conserva bien cerrado después de cada uso.\n Información adicional\nConserva en un lugar fresco y seco, bien cerrado después de cada uso. Consumir preferiblemente antes de la fecha indicada en el empaque.\n ¿Por qué comprarlo en Locatel?\n Encuentra productos originales con total autenticidad.\n Recibe asesoría para elegir lo que mejor se ajusta a ti.\n Aprovecha promociones pensadas para tu bienestar.\n Disfruta de la comodidad de comprar en línea.\n Registro sanitario: RSA-0035989-2025\nUn pequeño gesto de bienestar para tu día a día.",
+    "registros": [
+     {
+      "registro": "RSA-0035989-2025",
+      "oficial": {
+       "producto": "MEZCLA EN POLVO PARA PREPARAR BEBIDA CON MELENA DE LEÓN, GLICINATO DE MAGNESIO Y VITAMINA B6",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2030-03-17",
+       "presentacion": "",
+       "expediente": "20303023"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Glicinato de Magnesio con Melena de Leon",
+    "url": "https://botanitas.com/products/glicinato-de-magnesio-con-melena-de-leon",
+    "n_imagenes": 5,
+    "archivos": [
+     "4_6b15661a-0374-4ac4-8ce7-62ad81b25059.jpg",
+     "TAMANOS_LANDING-30.png",
+     "TAMANOS_LANDING-36_53c40241-c4dd-4047-a741-c5a61dd3e76d.png",
+     "TAMANOS_LANDING-35.png",
+     "TAMANOS_LANDING-37_f1d0a5cb-2938-4c68-8821-5e558b5afa65.png"
+    ],
+    "texto": "Nuestra fórmula natural combina Glicinato de Magnesio, Melena de León y Vitamina B6 en un formato práctico, delicioso y fácil de integrar en tu día.\nCada uno de sus ingredientes ha sido cuidadosamente seleccionado por su calidad y por el papel que desempeñan en el bienestar diario, creando una experiencia que equilibra ciencia, sabor y naturalidad.\n El Glicinato de Magnesio es una fuente de magnesio reconocida por su excelente asimilación y pureza; la Melena de León , un hongo ampliamente valorado por su contenido de compuestos bioactivos naturales; y la Vitamina B6 , un nutriente esencial presente en diversas funciones del organismo.\nJuntos, conforman una mezcla diseñada para acompañarte en los momentos de mayor concentración, ayudarte a mantener una sensación de equilibrio y aportar un toque funcional a tu rutina diaria.\n PRECAUCIONES Y ADVETEN CIAS: \n Consérvese en un lugar fresco y seco, alejado de la luz directa del sol. Después de abierto consúmase en el menor tiempo posible.",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "GLICINATO DE MAGNESIO CON MELENA DE LEÓN  SACHET",
+    "url": "https://botanitas.com/products/glicinato-de-magnesio-con-melena-de-leon-sachet",
+    "n_imagenes": 2,
+    "archivos": [
+     "1_f152bfb1-b3ed-4cd0-b455-a9668f1a536f.jpg",
+     "alimentos_2d132707-b927-4518-b696-309ddc003d7a.jpg"
+    ],
+    "texto": "Presentación: Caja x 30 sachets (5g)\n INGREDIENTES: \n Zumo de limón en polvo (zumo de limón, dextrosa monohidratada), glicinato de magnesio, acidulante (ácido cítrico), fibra prebiótica (inulina), melena de león ( Hericium erinaceus ), edulcorante artificial (sucralosa), vitamina B6 (piridoxina).",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT077",
+  "bodega": "CASTANO INDIAS X100 CAP BOTANITAS",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "PFT2025-0003093",
+   "tipo": "fitoterapeutico",
+   "nota": "registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.67,
+    "titulo": "CASTAÑO DE INDIAS EN GOTAS",
+    "url": "https://botanitas.com/products/castano-de-indias-en-gotas",
+    "n_imagenes": 2,
+    "archivos": [
+     "16_11f81a7a-d0d6-494a-ac24-e5d63b1463a0.jpg",
+     "17_3a52bcfe-2614-455f-9570-f7ecd45a7f1f.jpg"
+    ],
+    "texto": "Presentación: Frasco x 60 mL.\n Composición: \n Cada 100 mL contienen Castaño de India Polvo de Semillas ( A e s c u l u s h i p p o c a s t a n u m Aesculus hippocastanum A esc u l u s hi pp oc a s t an u m ) 25,0 g.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.67,
+    "titulo": "CASTAÑO DE INDIAS",
+    "url": "https://botanitas.com/products/castano-de-indias-capsulas",
+    "n_imagenes": 1,
+    "archivos": [
+     "SUPLEMENTOS_99bce3bf-f9e0-45a6-8ae9-ab5f2e54ccbe.jpg"
+    ],
+    "texto": "Presentación: 100 cápsulas \n Cada cápsula contiene: \n Semillas secas y molidas de Castaño de Indias ( Aesculus hippocastanum L.) 300 mg.\n Interacciones: \n La capacidad del Castaño de Indias para reducir la coagulación sanguínea indica que no debe administrarse conjuntamente con fármacos anticoagulantes como warfarina o ácido acetilsalicílico.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT079",
+  "bodega": "CREATINA BOTANITAS X300GR",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Alcachofa Suplemento Dietario 100 Tab Botanitas",
+    "url": "https://secure.carulla.com/alcachofa-suplemento-dietario-100-tab-botanitas-102097723-mp/p",
+    "n_imagenes": 4,
+    "archivos": [
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg"
+    ],
+    "texto": "Reg. San. INVIMA PFM2017-0002576 \n La alcachofa favorece el metabolismo de las grasas y a su vez es un depurador del hígado y en consecuencia te puede ayudar a disminuir manchas en la piel. \n EN PALABRAS DEL DR. PEDRO H. PEREZ \n MEDICO CIRUJANO UPB \n • La alcachofa ayuda a quemar GRASAS \n • Estimula la eliminación de líquidos que se pueden convertir en grasa \n • Ayuda a metabolizar las GRASAS de los alimentos \n • Favorece la digestion \n • Brinda sensación de SACIEDAD \n • Deja lo bueno y elimina lo que sobra de tu organismo \n Uso terapéutico: \n Colerético (Aumenta la producción de bilis) \n Colagogo (Estimula la secreción de bilis). \n Polvo de las hojas secas \n de Alcachofa ( Cynara scolymus L. ) 500 mg \n Dosis: 3 tabletas al día, tomar \n una antes de cada comida.",
+    "registros": [
+     {
+      "registro": "PFM2017-0002576",
+      "oficial": {
+       "producto": "TABLETAS DE ALCACHOFA (MARCA: BOTANITAS)",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2027-09-04",
+       "presentacion": "FRASCO PASTILLERO VERDE HEXAGONAL DE PVC CON TAPA ROSCA AZUL DE POLIPROPILENO POR 30 50 60 80 90 100 Y 120 TABLETAS",
+       "expediente": "20115401"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Alcachofa Botanitas Capsulas X 100Und",
+    "url": "https://www.locatelcolombia.com/7703286111653-alcachofa-botanitas-capsulas-x-100und/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7703286111653_1_Alcachofa-Botanitas-Capsulas-X-100Und.jpg",
+     "7703286111653_2_Alcachofa-Botanitas-Capsulas-X-100Und.jpg",
+     "7703286111653_3_Alcachofa-Botanitas-Capsulas-X-100Und.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Alcachofa\nRegistro Sanitario: PFM2017-0002576\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2017-0002576",
+      "oficial": {
+       "producto": "TABLETAS DE ALCACHOFA (MARCA: BOTANITAS)",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2027-09-04",
+       "presentacion": "FRASCO PASTILLERO VERDE HEXAGONAL DE PVC CON TAPA ROSCA AZUL DE POLIPROPILENO POR 30 50 60 80 90 100 Y 120 TABLETAS",
+       "expediente": "20115401"
+      }
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Citrato De Magnesio Botanitas Capsulas X 90Und",
+    "url": "https://www.locatelcolombia.com/7703286115101-citrato-de-magnesio-botanitas-capsulas-x-90und/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7703286115101_1_CITRATO_DE_MAGNESIO_BOTANITAS_CAP.X90.jpg.jpg",
+     "7703286115101_2_CITRATO_DE_MAGNESIO_BOTANITAS_CAP.X901.jpg.jpg",
+     "7703286115101_3_CITRATO_DE_MAGNESIO_BOTANITAS_CAP.X902.jpg.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Quercitina y Citrato De Magnesio\nRegistro Sanitario: SD2013-0003008\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "SD2013-0003008",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Creatina",
+    "url": "https://botanitas.com/products/creatina-monohidratada",
+    "n_imagenes": 2,
+    "archivos": [
+     "32_e252bc4b-1e97-4313-ae78-2047adced466.jpg",
+     "CREATINA-02.jpg"
+    ],
+    "texto": "Presentación: 300g",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT081",
+  "bodega": "PROBIOTICOS Y PREBIOTICOS BOTANITAS X30 SACHETS",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.75,
+    "titulo": "Probiótico Prebiótico Botanitas Polvo X6g X30 Sobres",
+    "url": "https://www.locatelcolombia.com/770328613908-probiotico-prebiotico-botanitas-polvo-x6g-x30-sobres/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "770328613908_1_Probiotico-Prebiotico-Botanitas-Polvo-X6g-X30-Sobres.jpg",
+     "770328613908_2_Probiotico-Prebiotico-Botanitas-Polvo-X6g-X30-Sobres.png",
+     "770328613908_3_Probiotico-Prebiotico-Botanitas-Polvo-X6g-X30-Sobres.png"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Probioticos y Prebioticos\nRegistro Sanitario: NSA-0930-2026\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "NSA-0930-2026",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Probióticos y Prebióticos",
+    "url": "https://botanitas.com/products/probioticos-y-prebioticos",
+    "n_imagenes": 1,
+    "archivos": [
+     "prob.png"
+    ],
+    "texto": "Presentación: Caja x 30 sachets (5g)\n INGREDIENTES: \n Leche de coco en polvo ( ( Concentrado de jugo / zumo de Coco, Almidón modificado de maíz, Polidextrosa, Goma Acacia-Goma arábiga (Estabilizante), Dióxido de silicio amorfo (Antiaglutinante), Lecitina de soya (Emulsionante), Monoglicéridos y diglicéridos de ácidos grasos (Emulsionante), Hidróxido de calcio (Regulador de acidez), Tocoferol concentrado (Antioxidante), Acido ascórbico (Antioxidante), L-Glutamina, Saborizante natural vainilla ( Aromatizante ), Goma guar (Estabilizante), Inulina, Blend probiótico ( Maltodextrina, Bifidobacterium bifidum, Bifidobacterium longum, Lactococcus lactis, Lactobacillus acidophilus, Lactobacillus casei, Lactobacillus plantarum, Lactobacillus rhamnosus, Bifidobacterium lactis BB-12, Bifidobacterium breve), Fructooligosacáridos\n Contiene: Lactobacillus acidophilus, Lactobacillus casei, Lactobacillus paracasei, Lactobacillus plantarum, Lactobacillus rhamnosus, Lactococcus lactis, Bifidobacterium bifidum, Bifidobacterium lactis, Bifidobacterium longum, Bifidobacterium breve.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT082",
+  "bodega": "BIOCOLAGENO X240ML BOTANITAS",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Jarabe Jengibre Botanitas X 240ml",
+    "url": "https://www.locatelcolombia.com/7703286104501-jarabe-jengibre-botanitas-x-240ml/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7703286104501_1_Jarabe-Jengibre-Botanitas-X-240ml.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Jengi y Panela\nRegistro Sanitario: PFT202-0002719\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Alcachofa Suplemento Dietario 100 Tab Botanitas",
+    "url": "https://secure.carulla.com/alcachofa-suplemento-dietario-100-tab-botanitas-102097723-mp/p",
+    "n_imagenes": 4,
+    "archivos": [
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg"
+    ],
+    "texto": "Reg. San. INVIMA PFM2017-0002576 \n La alcachofa favorece el metabolismo de las grasas y a su vez es un depurador del hígado y en consecuencia te puede ayudar a disminuir manchas en la piel. \n EN PALABRAS DEL DR. PEDRO H. PEREZ \n MEDICO CIRUJANO UPB \n • La alcachofa ayuda a quemar GRASAS \n • Estimula la eliminación de líquidos que se pueden convertir en grasa \n • Ayuda a metabolizar las GRASAS de los alimentos \n • Favorece la digestion \n • Brinda sensación de SACIEDAD \n • Deja lo bueno y elimina lo que sobra de tu organismo \n Uso terapéutico: \n Colerético (Aumenta la producción de bilis) \n Colagogo (Estimula la secreción de bilis). \n Polvo de las hojas secas \n de Alcachofa ( Cynara scolymus L. ) 500 mg \n Dosis: 3 tabletas al día, tomar \n una antes de cada comida.",
+    "registros": [
+     {
+      "registro": "PFM2017-0002576",
+      "oficial": {
+       "producto": "TABLETAS DE ALCACHOFA (MARCA: BOTANITAS)",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2027-09-04",
+       "presentacion": "FRASCO PASTILLERO VERDE HEXAGONAL DE PVC CON TAPA ROSCA AZUL DE POLIPROPILENO POR 30 50 60 80 90 100 Y 120 TABLETAS",
+       "expediente": "20115401"
+      }
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Alcachofa Botanitas Capsulas X 100Und",
+    "url": "https://www.locatelcolombia.com/7703286111653-alcachofa-botanitas-capsulas-x-100und/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7703286111653_1_Alcachofa-Botanitas-Capsulas-X-100Und.jpg",
+     "7703286111653_2_Alcachofa-Botanitas-Capsulas-X-100Und.jpg",
+     "7703286111653_3_Alcachofa-Botanitas-Capsulas-X-100Und.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Alcachofa\nRegistro Sanitario: PFM2017-0002576\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2017-0002576",
+      "oficial": {
+       "producto": "TABLETAS DE ALCACHOFA (MARCA: BOTANITAS)",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2027-09-04",
+       "presentacion": "FRASCO PASTILLERO VERDE HEXAGONAL DE PVC CON TAPA ROSCA AZUL DE POLIPROPILENO POR 30 50 60 80 90 100 Y 120 TABLETAS",
+       "expediente": "20115401"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Citrato De Magnesio Botanitas Capsulas X 90Und",
+    "url": "https://www.locatelcolombia.com/7703286115101-citrato-de-magnesio-botanitas-capsulas-x-90und/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7703286115101_1_CITRATO_DE_MAGNESIO_BOTANITAS_CAP.X90.jpg.jpg",
+     "7703286115101_2_CITRATO_DE_MAGNESIO_BOTANITAS_CAP.X901.jpg.jpg",
+     "7703286115101_3_CITRATO_DE_MAGNESIO_BOTANITAS_CAP.X902.jpg.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Quercitina y Citrato De Magnesio\nRegistro Sanitario: SD2013-0003008\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "SD2013-0003008",
+      "oficial": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "BOT083",
+  "bodega": "CALENDULA SOLUCION BOTANITAS X360ML",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "PFT2024-0003003",
+   "tipo": "fitoterapeutico",
+   "nota": "registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta. | locatelcolombia.com publica PFT2022-0001854-R1 (no existe en datos abiertos INVIMA); pedir etiqueta"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Caléndula Botanitas Solución Oral X 360ml",
+    "url": "https://www.locatelcolombia.com/7703286111950-calendula-botanitas-solucion-oral-x-360ml/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7703286111950_1_Calendula-Botanitas-Solucion-Oral-X-360ml.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Calendula\nRegistro Sanitario: PFT2022-0001854-R1\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFT2022-0001854-R1",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.67,
+    "titulo": "🎁 SOLUCIÓN ORAL DE CALÉNDULA (100% off)",
+    "url": "https://botanitas.com/products/solucion-oral-de-calendula-sca_clone_freegift",
+    "n_imagenes": 2,
+    "archivos": [
+     "42.jpg",
+     "40_5927e467-6af2-4c7e-b8ca-afe04bcdb5e6.jpg"
+    ],
+    "texto": "OBSEQUIO",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.67,
+    "titulo": "Calendula BOTANITAS  (53.44  gr)",
+    "url": "https://secure.carulla.com/calendula-977357/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "Calendula-805951_a.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT084",
+  "bodega": "MULTIVITAMINICO JARABE BOTANITAS X240ML",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "SOLUCION ORAL MULTIVITAMINICA + MINERALES X240ML",
+    "url": "https://botanitas.com/products/solucion-oral-multivitaminica-minerales-x240ml",
+    "n_imagenes": 1,
+    "archivos": [
+     "11_3772389d-e58f-424c-82e2-a48237d69762.jpg"
+    ],
+    "texto": "Presentación: 240ml \n PRODUCTO DE VENTA LIBRE. | Reg. San INVIMA: \n La Vitamina C contribuye al funcionamiento normal del sistema inmune.\nLa vitamina B12 contribuye a la función cognitiva en el envejecimiento. \n Composición: Cada 100 ml contiene: Vitamina B2 (Riboflavina) 2.04 mg, Vitamina B6 2.0 mg (Como Piridoxina Clorhidrato) 2.44 mg, Biotina 24 mcg, Vitamina B12 (Cianocobalamina) 6 mcg, Vitamina C (Ácido Ascórbico) 60 mg, Selenio 37 mcg (Como Selenito de Sodio 153 mg), Zinc 7.5 mg (Como Citrato de Zinc 25 mg).\n Otros: Carboximetilcelulosa, ácido cítrico, sucralosa, sorbato de potasio, benzoato de sodio, agua purificada y sabor frutas verdes.\n Modo de uso: Tomar 10 ml en copa dosificadora una vez al día. Población a la que va dirigido: Niños mayores de 4 años y adultos.\n Fabricado por:\n Laboratorios Medicik S.A.S. Rionegro - Antioquia - Colombia.\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. Manténgase fuera del alcance de los niños NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. Almacenar a temperatura no superior de 30°C y humedad relativa inferior al 75%.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Jarabe Jengibre Botanitas X 240ml",
+    "url": "https://www.locatelcolombia.com/7703286104501-jarabe-jengibre-botanitas-x-240ml/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7703286104501_1_Jarabe-Jengibre-Botanitas-X-240ml.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Jengi y Panela\nRegistro Sanitario: PFT202-0002719\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Alcachofa Suplemento Dietario 100 Tab Botanitas",
+    "url": "https://secure.carulla.com/alcachofa-suplemento-dietario-100-tab-botanitas-102097723-mp/p",
+    "n_imagenes": 4,
+    "archivos": [
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg",
+     "alcachofa-suplemento-dietario-100-tab-botanitas.jpg"
+    ],
+    "texto": "Reg. San. INVIMA PFM2017-0002576 \n La alcachofa favorece el metabolismo de las grasas y a su vez es un depurador del hígado y en consecuencia te puede ayudar a disminuir manchas en la piel. \n EN PALABRAS DEL DR. PEDRO H. PEREZ \n MEDICO CIRUJANO UPB \n • La alcachofa ayuda a quemar GRASAS \n • Estimula la eliminación de líquidos que se pueden convertir en grasa \n • Ayuda a metabolizar las GRASAS de los alimentos \n • Favorece la digestion \n • Brinda sensación de SACIEDAD \n • Deja lo bueno y elimina lo que sobra de tu organismo \n Uso terapéutico: \n Colerético (Aumenta la producción de bilis) \n Colagogo (Estimula la secreción de bilis). \n Polvo de las hojas secas \n de Alcachofa ( Cynara scolymus L. ) 500 mg \n Dosis: 3 tabletas al día, tomar \n una antes de cada comida.",
+    "registros": [
+     {
+      "registro": "PFM2017-0002576",
+      "oficial": {
+       "producto": "TABLETAS DE ALCACHOFA (MARCA: BOTANITAS)",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2027-09-04",
+       "presentacion": "FRASCO PASTILLERO VERDE HEXAGONAL DE PVC CON TAPA ROSCA AZUL DE POLIPROPILENO POR 30 50 60 80 90 100 Y 120 TABLETAS",
+       "expediente": "20115401"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Alcachofa Botanitas Capsulas X 100Und",
+    "url": "https://www.locatelcolombia.com/7703286111653-alcachofa-botanitas-capsulas-x-100und/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7703286111653_1_Alcachofa-Botanitas-Capsulas-X-100Und.jpg",
+     "7703286111653_2_Alcachofa-Botanitas-Capsulas-X-100Und.jpg",
+     "7703286111653_3_Alcachofa-Botanitas-Capsulas-X-100Und.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Alcachofa\nRegistro Sanitario: PFM2017-0002576\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2017-0002576",
+      "oficial": {
+       "producto": "TABLETAS DE ALCACHOFA (MARCA: BOTANITAS)",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2027-09-04",
+       "presentacion": "FRASCO PASTILLERO VERDE HEXAGONAL DE PVC CON TAPA ROSCA AZUL DE POLIPROPILENO POR 30 50 60 80 90 100 Y 120 TABLETAS",
+       "expediente": "20115401"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "BOT087",
+  "bodega": "CITRATO POTASIO BOTANITAS X60 CAP",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "con",
+   "registro": "SD2025-0004872",
+   "tipo": "suplemento",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Citrato Potasio + Vitamina B6 Botanitas X 60 Cápsulas",
+    "url": "https://www.locatelcolombia.com/7703286122352-citrato-potasio---vitamina-b6-botanitas-x-60-capsulas-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7703286122352_1_Citrato-Potasio---Vitamina-B6-Botanitas-X-60-Capsulas.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Gluconato De Potasio\nRegistro Sanitario: SD2025-0004872\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "SD2025-0004872",
+      "oficial": {
+       "producto": "SUPLEMENTO DIETARIO CON CITRATO DE POTASIO Y VITAMINA B6",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2035-03-25",
+       "presentacion": "ENVASE EN PVC VERDE CON TAPA EN POLIPROPILENO AZUL LINNER EN POLIESTIRENO Y BANDA TERMOENCOGIBLE POR 10 20 30 40 50 60 70 80 90 120 130 140 150 160 170 180 190 200 210 220 230 240 250 260 270 280 290 Y 300 CAPSULAS",
+       "expediente": "20217212"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.67,
+    "titulo": "CITRATO DE POTASIO Y VITAMINA B6 X60 CÁPSULAS",
+    "url": "https://botanitas.com/products/citrato-de-potasio",
+    "n_imagenes": 1,
+    "archivos": [
+     "41_8f9d7346-6836-45e7-8aac-c5f932803d45.jpg"
+    ],
+    "texto": "Presentación: 60 cápsulas duras \n Cada cápsula dura contiene: \n Potasio 229mg (Como Citrato de Potasio 633,6mg) Vitamina B6 1mg ( Como Piridoxina Clorhidrato 1,22mg).\n Otros Ingredientes: \n Estearato de magnesio, Cápsula dura de gelatina.",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.67,
+    "titulo": "Citrato De Zinc Botanitas X 60 Tabletas",
+    "url": "https://www.locatelcolombia.com/7703286123106-citrato-de-zinc-botanitas-x-60-tabletas/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7703286123106_1_Citrato-De-Zinc-Botanitas-X-60-Tabletas.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Zinc\nRegistro Sanitario: SD2025-0004989\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "SD2025-0004989",
+      "oficial": {
+       "producto": "SUPLEMENTO DIETARIO CON CITRATO DE ZINC TABLETAS",
+       "titular": "LABORATORIOS MEDICK S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2035-09-30",
+       "presentacion": "",
+       "expediente": "20249787"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.67,
+    "titulo": "CITRATO DE MAGNESIO BOTANITAS",
+    "url": "https://www.larebajavirtual.com/citrato-de-magnesio-botanitas-145972/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "CITRATO-DE-MAGNESIO-BOTANITAS_F.png",
+     "CITRATO-DE-MAGNESIO-BOTANITAS_L.png"
+    ],
+    "texto": "CITRATO DE MAGNESIO BOTANITAS",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT088",
+  "bodega": "SOBRE PROBIOTICOS Y PREBIOTICOS BOTANITAS",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.75,
+    "titulo": "Probiótico Prebiótico Botanitas Polvo X6g X30 Sobres",
+    "url": "https://www.locatelcolombia.com/770328613908-probiotico-prebiotico-botanitas-polvo-x6g-x30-sobres/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "770328613908_1_Probiotico-Prebiotico-Botanitas-Polvo-X6g-X30-Sobres.jpg",
+     "770328613908_2_Probiotico-Prebiotico-Botanitas-Polvo-X6g-X30-Sobres.png",
+     "770328613908_3_Probiotico-Prebiotico-Botanitas-Polvo-X6g-X30-Sobres.png"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Probioticos y Prebioticos\nRegistro Sanitario: NSA-0930-2026\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "NSA-0930-2026",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Melena León Botanitas Polvo Limón Sobre X 30 X 5g",
+    "url": "https://www.locatelcolombia.com/7703286122505-melena-leon-botanitas-polvo-limon-sobre-x-30-x-5g/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7703286122505_3_Melena-Leon-Botanitas-Polvo-Limon-Sobre-X-30-X-5g.jpg",
+     "7703286122505_1_Melena-Leon-Botanitas-Polvo-Limon-Sobre-X-30-X-5g.jpg",
+     "7703286122505_2_Melena-Leon-Botanitas-Polvo-Limon-Sobre-X-30-X-5g.jpg"
+    ],
+    "texto": "Un toque de sabor que acompaña tus meriendas con alegría\n Melena León Botanitas Polvo Limón Sobre acompaña tus meriendas con una experiencia delicada y llena de sabor. Su preparación aporta una sensación de sabor y frescura, favoreciendo momentos de disfrute en familia.\n Características principales\n Acompaña tus frutas y meriendas con disfrute .\n Brinda una experiencia llena de aroma .\n Favorece momentos de sabor en familia.\n Aporta un toque de frescura a tus preparaciones.\n Acompaña tus frutas y meriendas con alegría .\n ¿Cómo usar Melena León Botanitas Polvo Limón Sobre X 30 X 5g?\n Espolvorea sobre frutas frescas o preparaciones de tu preferencia.\n Ajusta la cantidad según tu gusto.\n Conserva bien cerrado después de cada uso.\n Información adicional\nConserva en un lugar fresco y seco, bien cerrado después de cada uso. Consumir preferiblemente antes de la fecha indicada en el empaque.\n ¿Por qué comprarlo en Locatel?\n Encuentra productos originales con total autenticidad.\n Recibe asesoría para elegir lo que mejor se ajusta a ti.\n Aprovecha promociones pensadas para tu bienestar.\n Disfruta de la comodidad de comprar en línea.\n Registro sanitario: RSA-0035989-2025\nUn pequeño gesto de bienestar para tu día a día.",
+    "registros": [
+     {
+      "registro": "RSA-0035989-2025",
+      "oficial": {
+       "producto": "MEZCLA EN POLVO PARA PREPARAR BEBIDA CON MELENA DE LEÓN, GLICINATO DE MAGNESIO Y VITAMINA B6",
+       "titular": "LABORATORIOS MEDICK S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2030-03-17",
+       "presentacion": "",
+       "expediente": "20303023"
+      }
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Probióticos y Prebióticos",
+    "url": "https://botanitas.com/products/probioticos-y-prebioticos",
+    "n_imagenes": 1,
+    "archivos": [
+     "prob.png"
+    ],
+    "texto": "Presentación: Caja x 30 sachets (5g)\n INGREDIENTES: \n Leche de coco en polvo ( ( Concentrado de jugo / zumo de Coco, Almidón modificado de maíz, Polidextrosa, Goma Acacia-Goma arábiga (Estabilizante), Dióxido de silicio amorfo (Antiaglutinante), Lecitina de soya (Emulsionante), Monoglicéridos y diglicéridos de ácidos grasos (Emulsionante), Hidróxido de calcio (Regulador de acidez), Tocoferol concentrado (Antioxidante), Acido ascórbico (Antioxidante), L-Glutamina, Saborizante natural vainilla ( Aromatizante ), Goma guar (Estabilizante), Inulina, Blend probiótico ( Maltodextrina, Bifidobacterium bifidum, Bifidobacterium longum, Lactococcus lactis, Lactobacillus acidophilus, Lactobacillus casei, Lactobacillus plantarum, Lactobacillus rhamnosus, Bifidobacterium lactis BB-12, Bifidobacterium breve), Fructooligosacáridos\n Contiene: Lactobacillus acidophilus, Lactobacillus casei, Lactobacillus paracasei, Lactobacillus plantarum, Lactobacillus rhamnosus, Lactococcus lactis, Bifidobacterium bifidum, Bifidobacterium lactis, Bifidobacterium longum, Bifidobacterium breve.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FUN001",
+  "bodega": "ALCACHOFA COMPUESTA X100TAB",
+  "laboratorio": "Funat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "PFT2023-0002939",
+   "tipo": "fitoterapeutico",
+   "nota": "registro vigente de alcachofa compuesta en cápsula; la bodega lo lista en tableta. Confirmar con etiqueta. | locatelcolombia.com publica PFM2013-0002117 (vencido en datos abiertos INVIMA); pedir etiqueta"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Alcachofa Compuesta X 100 Cápsulas",
+    "url": "https://www.locatelcolombia.com/7706849110421-alcachofa-compuesta-x-100-capsulas/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7706849110421_1_Alcachofa-Compuesta-X-100-Capsulas.jpg",
+     "7706849110421_2_Alcachofa-Compuesta-X-100-Capsulas.jpg",
+     "7706849110421_3_Alcachofa-Compuesta-X-100-Capsulas.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Alcachofa\nRegistro Sanitario: PFM2013-0002117\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2013-0002117",
+      "oficial": {
+       "producto": "ALCACHOFA COMPUESTA",
+       "titular": "LABORATORIOS FUNAT S.A.S.",
+       "estado_invima": "Vencido",
+       "vence": "2023-07-04",
+       "presentacion": "FRASCO PASTILLERO DE PEAD BLANCO CON TAPA DE SEGURIDAD PUSH DOWN DE PP BLANCO POR 30 60 90 100 120 CÁPSULAS",
+       "expediente": "20053047"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Alcachofa Compuesta Funat",
+    "url": "https://secure.carulla.com/alcachofa-compuesta-funat-100013697-mp/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "alcachofa-compuesta-funat.jpg"
+    ],
+    "texto": "COMPOSICIÓN:\n Extracto seco de Alcachofa, extracto seco de Boldo. 100 cápsulas duras.\n BENEFICIOS:\n Coadyuvante en el tratamiento de dispepsias y disfunciones hepáticas y biliares menores.\n MODO DE USO:\n Tomar una cápsula tres veces al día con las comidas.\n PRECAUCIONES:\n Solo adultos. No exceder dosis recomendada. Insuficiencia renal.\n REGISTRO INVIMA:\n PFM2013-0002117",
+    "registros": [
+     {
+      "registro": "PFM2013-0002117",
+      "oficial": {
+       "producto": "ALCACHOFA COMPUESTA",
+       "titular": "LABORATORIOS FUNAT S.A.S.",
+       "estado_invima": "Vencido",
+       "vence": "2023-07-04",
+       "presentacion": "FRASCO PASTILLERO DE PEAD BLANCO CON TAPA DE SEGURIDAD PUSH DOWN DE PP BLANCO POR 30 60 90 100 120 CÁPSULAS",
+       "expediente": "20053047"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "FUN002",
+  "bodega": "ALCACHOFA X60ML GOTAS",
+  "laboratorio": "Funat",
+  "invima": {
+   "estado": "con",
+   "registro": "PFM2021-000187-R2",
+   "tipo": "fitoterapeutico",
+   "nota": "presentación no publicada en el dato abierto"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Alcachofa Compuesta X 100 Cápsulas",
+    "url": "https://www.locatelcolombia.com/7706849110421-alcachofa-compuesta-x-100-capsulas/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7706849110421_1_Alcachofa-Compuesta-X-100-Capsulas.jpg",
+     "7706849110421_2_Alcachofa-Compuesta-X-100-Capsulas.jpg",
+     "7706849110421_3_Alcachofa-Compuesta-X-100-Capsulas.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Alcachofa\nRegistro Sanitario: PFM2013-0002117\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2013-0002117",
+      "oficial": {
+       "producto": "ALCACHOFA COMPUESTA",
+       "titular": "LABORATORIOS FUNAT S.A.S.",
+       "estado_invima": "Vencido",
+       "vence": "2023-07-04",
+       "presentacion": "FRASCO PASTILLERO DE PEAD BLANCO CON TAPA DE SEGURIDAD PUSH DOWN DE PP BLANCO POR 30 60 90 100 120 CÁPSULAS",
+       "expediente": "20053047"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Alcachofa Compuesta Funat",
+    "url": "https://secure.carulla.com/alcachofa-compuesta-funat-100013697-mp/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "alcachofa-compuesta-funat.jpg"
+    ],
+    "texto": "COMPOSICIÓN:\n Extracto seco de Alcachofa, extracto seco de Boldo. 100 cápsulas duras.\n BENEFICIOS:\n Coadyuvante en el tratamiento de dispepsias y disfunciones hepáticas y biliares menores.\n MODO DE USO:\n Tomar una cápsula tres veces al día con las comidas.\n PRECAUCIONES:\n Solo adultos. No exceder dosis recomendada. Insuficiencia renal.\n REGISTRO INVIMA:\n PFM2013-0002117",
+    "registros": [
+     {
+      "registro": "PFM2013-0002117",
+      "oficial": {
+       "producto": "ALCACHOFA COMPUESTA",
+       "titular": "LABORATORIOS FUNAT S.A.S.",
+       "estado_invima": "Vencido",
+       "vence": "2023-07-04",
+       "presentacion": "FRASCO PASTILLERO DE PEAD BLANCO CON TAPA DE SEGURIDAD PUSH DOWN DE PP BLANCO POR 30 60 90 100 120 CÁPSULAS",
+       "expediente": "20053047"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "FUN003",
+  "bodega": "ALCACHOFA X100TAB",
+  "laboratorio": "Funat",
+  "invima": {
+   "estado": "con",
+   "registro": "PFT2019-000143-R2",
+   "tipo": "fitoterapeutico",
+   "nota": "presentación no publicada en el dato abierto"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Alcachofa Compuesta X 100 Cápsulas",
+    "url": "https://www.locatelcolombia.com/7706849110421-alcachofa-compuesta-x-100-capsulas/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7706849110421_1_Alcachofa-Compuesta-X-100-Capsulas.jpg",
+     "7706849110421_2_Alcachofa-Compuesta-X-100-Capsulas.jpg",
+     "7706849110421_3_Alcachofa-Compuesta-X-100-Capsulas.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Alcachofa\nRegistro Sanitario: PFM2013-0002117\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2013-0002117",
+      "oficial": {
+       "producto": "ALCACHOFA COMPUESTA",
+       "titular": "LABORATORIOS FUNAT S.A.S.",
+       "estado_invima": "Vencido",
+       "vence": "2023-07-04",
+       "presentacion": "FRASCO PASTILLERO DE PEAD BLANCO CON TAPA DE SEGURIDAD PUSH DOWN DE PP BLANCO POR 30 60 90 100 120 CÁPSULAS",
+       "expediente": "20053047"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Alcachofa Compuesta Funat",
+    "url": "https://secure.carulla.com/alcachofa-compuesta-funat-100013697-mp/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "alcachofa-compuesta-funat.jpg"
+    ],
+    "texto": "COMPOSICIÓN:\n Extracto seco de Alcachofa, extracto seco de Boldo. 100 cápsulas duras.\n BENEFICIOS:\n Coadyuvante en el tratamiento de dispepsias y disfunciones hepáticas y biliares menores.\n MODO DE USO:\n Tomar una cápsula tres veces al día con las comidas.\n PRECAUCIONES:\n Solo adultos. No exceder dosis recomendada. Insuficiencia renal.\n REGISTRO INVIMA:\n PFM2013-0002117",
+    "registros": [
+     {
+      "registro": "PFM2013-0002117",
+      "oficial": {
+       "producto": "ALCACHOFA COMPUESTA",
+       "titular": "LABORATORIOS FUNAT S.A.S.",
+       "estado_invima": "Vencido",
+       "vence": "2023-07-04",
+       "presentacion": "FRASCO PASTILLERO DE PEAD BLANCO CON TAPA DE SEGURIDAD PUSH DOWN DE PP BLANCO POR 30 60 90 100 120 CÁPSULAS",
+       "expediente": "20053047"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "FUN004",
+  "bodega": "ALCACHOFA+BOLDO X60ML",
+  "laboratorio": "Funat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Alcachofa Compuesta X 100 Cápsulas",
+    "url": "https://www.locatelcolombia.com/7706849110421-alcachofa-compuesta-x-100-capsulas/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7706849110421_1_Alcachofa-Compuesta-X-100-Capsulas.jpg",
+     "7706849110421_2_Alcachofa-Compuesta-X-100-Capsulas.jpg",
+     "7706849110421_3_Alcachofa-Compuesta-X-100-Capsulas.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Alcachofa\nRegistro Sanitario: PFM2013-0002117\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2013-0002117",
+      "oficial": {
+       "producto": "ALCACHOFA COMPUESTA",
+       "titular": "LABORATORIOS FUNAT S.A.S.",
+       "estado_invima": "Vencido",
+       "vence": "2023-07-04",
+       "presentacion": "FRASCO PASTILLERO DE PEAD BLANCO CON TAPA DE SEGURIDAD PUSH DOWN DE PP BLANCO POR 30 60 90 100 120 CÁPSULAS",
+       "expediente": "20053047"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Alcachofa Compuesta Funat",
+    "url": "https://secure.carulla.com/alcachofa-compuesta-funat-100013697-mp/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "alcachofa-compuesta-funat.jpg"
+    ],
+    "texto": "COMPOSICIÓN:\n Extracto seco de Alcachofa, extracto seco de Boldo. 100 cápsulas duras.\n BENEFICIOS:\n Coadyuvante en el tratamiento de dispepsias y disfunciones hepáticas y biliares menores.\n MODO DE USO:\n Tomar una cápsula tres veces al día con las comidas.\n PRECAUCIONES:\n Solo adultos. No exceder dosis recomendada. Insuficiencia renal.\n REGISTRO INVIMA:\n PFM2013-0002117",
+    "registros": [
+     {
+      "registro": "PFM2013-0002117",
+      "oficial": {
+       "producto": "ALCACHOFA COMPUESTA",
+       "titular": "LABORATORIOS FUNAT S.A.S.",
+       "estado_invima": "Vencido",
+       "vence": "2023-07-04",
+       "presentacion": "FRASCO PASTILLERO DE PEAD BLANCO CON TAPA DE SEGURIDAD PUSH DOWN DE PP BLANCO POR 30 60 90 100 120 CÁPSULAS",
+       "expediente": "20053047"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "FUN005",
+  "bodega": "ANTAX PROMOCION 360+170ML",
+  "laboratorio": "Funat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Antax Funat Suspensión Caléndula X10 Sobres",
+    "url": "https://www.locatelcolombia.com/7706849110346-antax-funat-suspension-calendula-x10-sobres/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7706849110346_1_Antax-Funat-Suspension-Calendula-X10-Sobres.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Calendula\nRegistro Sanitario: PFT2022-0002845\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFT2022-0002845",
+      "oficial": {
+       "producto": "SUSPENSIÓN DE CALÉNDULA",
+       "titular": "LABORATORIOS FUNAT S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2032-08-11",
+       "presentacion": "FRASCO EN POLIETILENO DE ALTA DENSIDAD VERDE TAPA ROSCA VERDE EN POLIPROPILENO POR 10 25 30 50 60 100 170 Y 360 ML",
+       "expediente": "20229690"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Antax FUNAT suspensión de caléndula (1  und)",
+    "url": "https://secure.carulla.com/suspension-funat-calendula-1-und-3228888/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "Suspension-FUNAT-Calendula-1-und-3763861_a.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Antax Digest Funat 100 Tabletas Masticables",
+    "url": "https://secure.carulla.com/antax-digest-funat-100-tabletas-masticables-100612826-mp/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "antax-digest-funat-100-tabletas-masticables.jpg"
+    ],
+    "texto": "Contenido: Papaya, enzimas de papaya y carbonato de calcio\n Modo de uso: 1 tableta 3 veces a día, después de las comidas.\n Registro INVIMA: SD2012-0002598",
+    "registros": [
+     {
+      "registro": "SD2012-0002598",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "ANTAX FUNAT",
+    "url": "https://www.larebajavirtual.com/antax-funat-92259/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "ANTAX-FUNAT_F.jpg"
+    ],
+    "texto": "ANTAX FUNAT",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FUN006",
+  "bodega": "ANTAX X170ML",
+  "laboratorio": "Funat",
+  "invima": {
+   "estado": "con",
+   "registro": "PFT2022-0002845",
+   "tipo": "fitoterapeutico",
+   "nota": "presentación no publicada en el dato abierto"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Antax Funat Suspensión Caléndula X10 Sobres",
+    "url": "https://www.locatelcolombia.com/7706849110346-antax-funat-suspension-calendula-x10-sobres/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7706849110346_1_Antax-Funat-Suspension-Calendula-X10-Sobres.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Calendula\nRegistro Sanitario: PFT2022-0002845\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFT2022-0002845",
+      "oficial": {
+       "producto": "SUSPENSIÓN DE CALÉNDULA",
+       "titular": "LABORATORIOS FUNAT S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2032-08-11",
+       "presentacion": "FRASCO EN POLIETILENO DE ALTA DENSIDAD VERDE TAPA ROSCA VERDE EN POLIPROPILENO POR 10 25 30 50 60 100 170 Y 360 ML",
+       "expediente": "20229690"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Antax FUNAT suspensión de caléndula (1  und)",
+    "url": "https://secure.carulla.com/suspension-funat-calendula-1-und-3228888/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "Suspension-FUNAT-Calendula-1-und-3763861_a.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Antax Digest Funat 100 Tabletas Masticables",
+    "url": "https://secure.carulla.com/antax-digest-funat-100-tabletas-masticables-100612826-mp/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "antax-digest-funat-100-tabletas-masticables.jpg"
+    ],
+    "texto": "Contenido: Papaya, enzimas de papaya y carbonato de calcio\n Modo de uso: 1 tableta 3 veces a día, después de las comidas.\n Registro INVIMA: SD2012-0002598",
+    "registros": [
+     {
+      "registro": "SD2012-0002598",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 1.0,
+    "titulo": "ANTAX FUNAT",
+    "url": "https://www.larebajavirtual.com/antax-funat-92259/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "ANTAX-FUNAT_F.jpg"
+    ],
+    "texto": "ANTAX FUNAT",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FUN010",
+  "bodega": "BIOTINA 900MCG PANTENOL X60SOF",
+  "laboratorio": "Funat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "SD2018-0004230",
+   "tipo": "suplemento",
+   "nota": "registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: CAPSULA BLANDA; cantidades: no publicadas). Pedir foto de etiqueta."
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.67,
+    "titulo": "Biotina Ultra 900mcg Funat X 60 Capsulas",
+    "url": "https://www.locatelcolombia.com/7706849114610-biotina-ultra-900mcg-funat-x-60-capsulas/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7706849114610_1_Biotina-Ultra-900mcg-Funat-X-60-Capsulas.jpg.jpg"
+    ],
+    "texto": "Biotina Ultra 900mcg Funat X 60 Cápsulas \n - Contiene biotina por 900 mg y vitamina A 3.500UI.\n- Presentación softgel.\n Uso: \n - Un sofgel con una de las comidas principales.\n Registro sanitario: SD2016-0003847",
+    "registros": [
+     {
+      "registro": "SD2016-0003847",
+      "oficial": {
+       "producto": "BIOTINA ULTRA 900 MCG.",
+       "titular": "HIGH NUTRITION COMPANY S.A.S",
+       "estado_invima": "Vencido",
+       "vence": "2026-08-05",
+       "presentacion": "FRASCO PASTILLERO EN POLIVINILCIORURO PVC POR POR 5 10 20 30 50 60 80 90 100 120 150 180 200 300 Y 500 CÁPSULAS BLANDAS EN COLORES ÁMBAR AZUL VERDE BLANCO CON TAPA ROSCA EN POLIPROPILENO PP EN COLORES BLANCO AZUL VERDE ÁMBAR AMARILLO",
+       "expediente": "20107190"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.67,
+    "titulo": "Biotina FUNAT ultra 900mcg (60  und)",
+    "url": "https://secure.carulla.com/biotina-ultra-capsula-blanda-funat-019835-244269/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "Biotina-Ultra-Capsula-Blanda-FUNAT-019835-724223_a.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.67,
+    "titulo": "Suplemento dietario FUNAT biotina, D pantenol, magnesio (60  und)",
+    "url": "https://secure.carulla.com/suplemento-funat-900-mcg-60-und-3193013/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "Suplemento-FUNAT-900-mcg-60-und-3628460_a.jpg",
+     "Suplemento-FUNAT-900-mcg-60-und-3628460_b.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FUN013",
+  "bodega": "CALENDULA GOT X60ML FUNAT",
+  "laboratorio": "Funat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Calendula Funat Solucion Oral Gotas X 60ml",
+    "url": "https://www.locatelcolombia.com/7706849110193-calendula-funat-solucion-oral-gotas-x-60ml/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7706849110193_1_Calendula Funat Solucion Oral Gotas X 60ml.jpg.jpg",
+     "7706849110193_2_Calendula Funat Solucion Oral Gotas X 60ml.jpg.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Calendula\nRegistro Sanitario: PFM2021-000148-R2\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2021-000148-R2",
+      "oficial": {
+       "producto": "EXTRACTO DE CALENDULA FUNAT",
+       "titular": "LABORATORIOS FUNAT S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "3000-01-01",
+       "presentacion": "ENVASE DE VIDRIO ÁMBAR CON TAPA ROSCA EN PROLIPROPILENO PERA EN CAUCHO NATURAL Y PIPETA EN VIDRIO TRANSPARENTE POR 10 25 30 50 60 Y 100 ML",
+       "expediente": "216091"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Calendula Unguento 90 G",
+    "url": "https://secure.carulla.com/calendula-unguento-50-g-100612828-mp/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "calendula-unguento-90-g.jpg",
+     "calendula-unguento-90-g.jpg",
+     "calendula-unguento-90-g.jpg"
+    ],
+    "texto": "Contenido: Extracto de achiote y extracto de caléndula\n Modo de uso: Aplicar directamente en el area afectada 2 o 3 veces al día con masajes.\n Registro INVIMA: NSOC12654-04CO",
+    "registros": [
+     {
+      "registro": "NSOC12654-04CO",
+      "oficial": {
+       "producto": "CALENDULA UNGÜENTO",
+       "titular": "LABORATORIOS FUNAT S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2028-06-04",
+       "presentacion": "",
+       "expediente": "19946648"
+      }
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Calendulina 120 G",
+    "url": "https://secure.carulla.com/calendulina-120-g-100612664-mp/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "calendulina-120-g.jpg",
+     "calendulina-120-g.jpg"
+    ],
+    "texto": "Contenido: Caléndula, avena, manzanilla, aceite de almendras.\n Modo de uso: Aplicar en la piel con suaves masajes.\n Registro INVIMA: NSOC17959-06CO",
+    "registros": [
+     {
+      "registro": "NSOC17959-06CO",
+      "oficial": {
+       "producto": "CREMA DE MANOS Y CUERPO",
+       "titular": "LABORATORIOS FUNAT S.A.S.",
+       "estado_invima": "Vencido",
+       "vence": "2022-12-17",
+       "presentacion": "",
+       "expediente": "19963803"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 1.0,
+    "titulo": "Antax Funat Suspensión Caléndula X10 Sobres",
+    "url": "https://www.locatelcolombia.com/7706849110346-antax-funat-suspension-calendula-x10-sobres/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7706849110346_1_Antax-Funat-Suspension-Calendula-X10-Sobres.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Calendula\nRegistro Sanitario: PFT2022-0002845\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFT2022-0002845",
+      "oficial": {
+       "producto": "SUSPENSIÓN DE CALÉNDULA",
+       "titular": "LABORATORIOS FUNAT S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2032-08-11",
+       "presentacion": "FRASCO EN POLIETILENO DE ALTA DENSIDAD VERDE TAPA ROSCA VERDE EN POLIPROPILENO POR 10 25 30 50 60 100 170 Y 360 ML",
+       "expediente": "20229690"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "FUN016",
+  "bodega": "CASTAÑO DE INDIAS GOT X60ML",
+  "laboratorio": "Funat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "PFT2026-0003132",
+   "tipo": "fitoterapeutico",
+   "nota": "registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: no publicada; cantidades: no publicadas). Pedir foto de etiqueta."
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Castaño De Indias Funat X 100 Cápsulas",
+    "url": "https://www.locatelcolombia.com/7706849113316-castaño-de-indias-funat-x-100-capsulas/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7706849113316_1_Castano-De-Indias-Funat-X-100-Capsulas.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Castañas India\nRegistro Sanitario: PFM2018-0000795-R1\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2018-0000795-R1",
+      "oficial": {
+       "producto": "FUNAT- CASTAÑO DE INDIAS CÁPSULAS",
+       "titular": "LABORATORIOS FUNAT S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "3000-01-01",
+       "presentacion": "BLISTER PVDC POR 2 4 6 8 10 12 14 16 18 20 CAPSULAS CAJA POR 1 2 4 6 8 10 15 20 30 BLISTER",
+       "expediente": "19984113"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Castaño de indias Funat",
+    "url": "https://secure.carulla.com/castano-de-indias-funat-100145551-mp/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "castano-de-indias-funat.jpg"
+    ],
+    "texto": "COMPOSICIÓN:\n Semillas secas y molidas de Castaño de Indias. 80 cápsulas.\n BENEFICIOS:\n Coadyuvante en el tratamiento sintomático de venas varicosas, insuficiencia venosa crónica de las extremidades inferiores, hinchazón de las piernas, hemorroides.\n MODO DE USO:\n Tomar dos cápsulas tres veces al día con las comidas.\n PRECAUCIONES:\n Solo adultos. No exceder dosis recomendada. Insuficiencia renal.\n REGISTRO INVIMA:\n PFM2008-0000795",
+    "registros": [
+     {
+      "registro": "PFM2008-0000795",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Castaño De Indias Funat Cap Dur Oral Caja 100 Un",
+    "url": "https://secure.carulla.com/castao-de-indias-funat-cap-dur-oral-caja-100-un-102854237/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "castano-de-indias-funat-cap-dur-oral-caja-100-un.jpg"
+    ],
+    "texto": "CASTAÐO DE INDIAS FUNAT CAJ 100 CAP 1 U PFM2018-0000795-R1",
+    "registros": [
+     {
+      "registro": "PFM2018-0000795-R1",
+      "oficial": {
+       "producto": "FUNAT- CASTAÑO DE INDIAS CÁPSULAS",
+       "titular": "LABORATORIOS FUNAT S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "3000-01-01",
+       "presentacion": "BLISTER PVDC POR 2 4 6 8 10 12 14 16 18 20 CAPSULAS CAJA POR 1 2 4 6 8 10 15 20 30 BLISTER",
+       "expediente": "19984113"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 1.0,
+    "titulo": "CASTANO DE INDIAS FUNAT",
+    "url": "https://www.larebajavirtual.com/castano-de-indias-funat-92262/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "CASTANO-DE-INDIAS-FUNAT_F.png"
+    ],
+    "texto": "CASTANO DE INDIAS FUNAT",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FUN017",
+  "bodega": "CASTAÑO DE INDIAS *80tab FUNAT",
+  "laboratorio": "Funat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "PFM2018-0000795-R1",
+   "tipo": "fitoterapeutico",
+   "nota": "registro vigente de castaño de Indias Funat en cápsula; la bodega lo lista en tableta x80. Confirmar con etiqueta."
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Castaño de indias Funat",
+    "url": "https://secure.carulla.com/castano-de-indias-funat-100145551-mp/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "castano-de-indias-funat.jpg"
+    ],
+    "texto": "COMPOSICIÓN:\n Semillas secas y molidas de Castaño de Indias. 80 cápsulas.\n BENEFICIOS:\n Coadyuvante en el tratamiento sintomático de venas varicosas, insuficiencia venosa crónica de las extremidades inferiores, hinchazón de las piernas, hemorroides.\n MODO DE USO:\n Tomar dos cápsulas tres veces al día con las comidas.\n PRECAUCIONES:\n Solo adultos. No exceder dosis recomendada. Insuficiencia renal.\n REGISTRO INVIMA:\n PFM2008-0000795",
+    "registros": [
+     {
+      "registro": "PFM2008-0000795",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Castaño De Indias Funat Cap Dur Oral Caja 100 Un",
+    "url": "https://secure.carulla.com/castao-de-indias-funat-cap-dur-oral-caja-100-un-102854237/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "castano-de-indias-funat-cap-dur-oral-caja-100-un.jpg"
+    ],
+    "texto": "CASTAÐO DE INDIAS FUNAT CAJ 100 CAP 1 U PFM2018-0000795-R1",
+    "registros": [
+     {
+      "registro": "PFM2018-0000795-R1",
+      "oficial": {
+       "producto": "FUNAT- CASTAÑO DE INDIAS CÁPSULAS",
+       "titular": "LABORATORIOS FUNAT S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "3000-01-01",
+       "presentacion": "BLISTER PVDC POR 2 4 6 8 10 12 14 16 18 20 CAPSULAS CAJA POR 1 2 4 6 8 10 15 20 30 BLISTER",
+       "expediente": "19984113"
+      }
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "CASTANO DE INDIAS FUNAT",
+    "url": "https://www.larebajavirtual.com/castano-de-indias-funat-92262/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "CASTANO-DE-INDIAS-FUNAT_F.png"
+    ],
+    "texto": "CASTANO DE INDIAS FUNAT",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FUN023",
+  "bodega": "HEPANAT X30CAP",
+  "laboratorio": "Funat",
+  "invima": {
+   "estado": "con",
+   "registro": "PFT2024-0002998",
+   "tipo": "fitoterapeutico",
+   "nota": "número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA; el registro nombra Hepanat cápsulas; la tienda vende x 80"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Hepanat Funat Silimarina X 30 Cápsulas",
+    "url": "https://www.locatelcolombia.com/7706849115921-hepanat-funat-silimarina-x-30-capsulas/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7706849115921_1_Hepanat-Funat-Silimarina-X-30-Capsulas.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Cardo Mariano\nRegistro Sanitario: PFT2021-0001703-R1\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFT2021-0001703-R1",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Hepanat FUNAT Silimarina (30  und)",
+    "url": "https://secure.carulla.com/hepanat-silimarin-funat-019769-953925/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "Hepanat-Silimarin-FUNAT-019769-1337096_a.jpg",
+     "Hepanat-Silimarin-FUNAT-019769-1337096_b.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FUN026",
+  "bodega": "LEVADURA CERVEZA POLVO X250GR",
+  "laboratorio": "Funat",
+  "invima": {
+   "estado": "con",
+   "registro": "RSA-0016716-2021",
+   "tipo": "alimento",
+   "nota": "número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA; vence 2026-12-16: revisar renovación"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Levadura De Cerveza Funat En Polvo X 250g",
+    "url": "https://www.locatelcolombia.com/7706849111145-levadura-de-cerveza-funat-en-polvo-x-250g/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7706849111145_1_Levadura-De-Cerveza-Funat-En-Polvo-X-250g.jpg.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Fibras\nRegistro Sanitario: RSA-0016716-2021\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "RSA-0016716-2021",
+      "oficial": {
+       "producto": "ALIMENTO A BASE DE AVENA CON LEVADURA DE CERVEZA.",
+       "titular": "LABORATORIOS FUNAT S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2026-12-16",
+       "presentacion": "",
+       "expediente": "20218639"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "LEVADURA DE CERVERZA FUNAT Con vitaminas (100  und)",
+    "url": "https://secure.carulla.com/levadura-de-cerveza-funat-019942-953890/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "LEVADURA-DE-CERVEZA-FUNAT-019942-1337073_a.jpg",
+     "LEVADURA-DE-CERVEZA-FUNAT-019942-1337073_b.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Levadura De Cerveza Funat X 100 Capsulas",
+    "url": "https://www.locatelcolombia.com/7706849110445-levadura-de-cerveza-funat-x-100-capsulas/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7706849110445_1_Levadura-De-Cerveza-Funat-X-100-Capsulas.jpg.jpg"
+    ],
+    "texto": "Levadura De Cerveza Funat X 100 Capsulas \n- Levadura de cerveza con Vitamina B1, Vitamina B2, Vitamina B6, Vitamina C.\n Uso: \n- Tomar una tableta 3 veces al día.\nRegistro Sanitario: SD2016-0003739",
+    "registros": [
+     {
+      "registro": "SD2016-0003739",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 1.0,
+    "titulo": "Levadura de Cerveza Funat",
+    "url": "https://www.drogueriascafam.com.co/levadura-de-cerveza-funat-1295997/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "Levadura-De-Cerveza-Funat.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   }
+  ]
+ }
+]

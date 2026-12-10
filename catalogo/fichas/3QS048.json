@@ -1,0 +1,25 @@
+{
+  "codigo": "3QS048",
+  "nombre": "Gomas Toronjil, Manzanilla, Canela y Cidrón 3Q 150 g",
+  "presentacion": "150 g, 60 porciones",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Gomas masticables sin azúcar añadida de toronjil, manzanilla (chamomilla), canela y cidrón, de la marca 3Q.\nPresentación: 150 gramos, 60 porciones.\nComposición declarada: toronjil 0,9 ml, manzanilla (Matricaria chamomilla) 0,9 ml, canela 0,36 ml, cidrón 0,2 ml y L-teonina 4,5 mg.\nModo de uso y advertencias: consultar la etiqueta del producto antes de consumirlo.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://alimenticios3q.com/producto/toronjil-chamomilla-canela-y-cidron/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://alimenticios3q.com/wp-content/uploads/2025/08/CAnel-ay-cidron.png",
+      "pagina": "https://alimenticios3q.com/producto/toronjil-chamomilla-canela-y-cidron/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,40 @@
+{%- comment -%} Una tarjeta por colección, con conteo real y la foto de uno de sus productos. {%- endcomment -%}
+{%- assign tonos = '--bg:#0b3d2e;--fg:#fff;--ac:#ffd23f|--bg:#d9f2a6;--fg:#0b3d2e;--ac:#0b3d2e|--bg:#ffd23f;--fg:#06140f;--ac:#b01e15|--bg:#bfebd8;--fg:#0b3d2e;--ac:#14774f' | split: '|' -%}
+{%- assign total = 0 -%}
+{%- capture tarjetas -%}
+  {%- for c in collections -%}
+    {%- if c.handle == 'frontpage' or c.products_count == 0 -%}{%- continue -%}{%- endif -%}
+    {%- assign foto = c.featured_image -%}
+    {%- unless foto -%}
+      {%- for p in c.products limit: 10 -%}
+        {%- if p.featured_image -%}{%- assign foto = p.featured_image -%}{%- break -%}{%- endif -%}
+      {%- endfor -%}
+    {%- endunless -%}
+    {%- assign i = total | modulo: 4 -%}
+    <a class="cat" style="{{ tonos[i] }}" href="{{ c.url }}">
+      <span class="cat-n">{{ c.products_count }} productos</span><h3>{{ c.title }}</h3>
+      <span class="cat-img">{%- if foto -%}<img src="{{ foto | image_url: width: 320 }}" srcset="{{ foto | image_url: width: 320 }} 320w, {{ foto | image_url: width: 640 }} 640w" sizes="(max-width: 820px) 45vw, 230px" alt="" loading="lazy" width="320" height="320">{%- endif -%}</span></a>
+    {%- assign total = total | plus: 1 -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- if total > 0 -%}
+{%- assign resto = total | modulo: 4 -%}
+<section class="sec" data-section="categorias">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div data-anim>
+        <h2>{{ section.settings.titulo }}</h2>
+      </div>
+      <a class="enlace" href="{{ routes.all_products_collection_url }}" data-anim>Ver los {{ collections.all.products_count }} productos</a>
+    </div>
+    <div class="cats{% if resto == 1 or resto == 2 %} tres{% endif %}" data-categorias data-batch>{{ tarjetas }}</div>
+  </div>
+</section>
+{%- endif -%}
+{% schema %}
+{
+  "name": "Categorías",
+  "settings": [ { "type": "text", "id": "titulo", "label": "Título", "default": "Productos por tipo" } ],
+  "presets": [ { "name": "Categorías" } ]
+}
+{% endschema %}

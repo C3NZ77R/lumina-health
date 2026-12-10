@@ -1,0 +1,35 @@
+{
+  "codigo": "SIS092",
+  "nombre": "L-Citrulline + L-Arginine Millenium Natural Systems x 60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "SD2016-0003959",
+  "descripcion": "L-Citrulline + L-Arginine es un suplemento dietario en cápsulas blandas de la marca Millenium Natural Systems, con los aminoácidos L-citrulina y L-arginina.\n\nPresentación: frasco por 60 cápsulas blandas (softgels).\n\nIngredientes: suplemento dietario con L-citrulina y L-arginina, según el registro sanitario. Consulte la cantidad por porción en la tabla de información nutricional impresa en el envase.\n\nModo de uso: seguir la porción y las indicaciones impresas en la etiqueta. No exceder la porción recomendada.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2016-0003959\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-l-citrulline-l-arginine-60-softgels-mns/",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20107013"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/01/L-Citrulline-L-Arginine-x-60-Softgels-producto-natural-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-l-citrulline-l-arginine-60-softgels-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/07/L-Citrulline-L-Arginine-x-60-Softgels-3.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-l-citrulline-l-arginine-60-softgels-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/07/L-Citrulline-L-Arginine-x-60-Softgels.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-l-citrulline-l-arginine-60-softgels-mns/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "La tienda oficial no publica tabla nutricional ni modo de uso de este producto y no se encontró fuente confiable con la composición; se omitieron cantidades y dosis. Fotos oficiales: frente y 2 fotos ambientadas del x60 (sin foto de etiqueta)."
+}

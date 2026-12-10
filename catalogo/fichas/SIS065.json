@@ -1,0 +1,45 @@
+{
+  "codigo": "SIS065",
+  "nombre": "Omega 3-6-9 Natural Systems x 90 Softgels",
+  "presentacion": "Frasco x 90 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "SD2019-0000625-R1",
+  "descripcion": "Omega 3-6-9 es un suplemento dietario en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 90 cápsulas blandas.\nComposición: ácidos grasos omega 3, 6 y 9 provenientes de aceites naturales. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2019-0000625-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-omega-3-6-9-90-softgels-mns/",
+    "https://secure.carulla.com/omega-3-6-9-x-90-caps-millenium-natural-systems-105549880-mp/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Omega-3-6-9-x-90-Softgels-vista-frontal.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-omega-3-6-9-90-softgels-mns/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Omega-3-6-9-x-90-Softgels-vista-posterior.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-omega-3-6-9-90-softgels-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/27613496/omega-3-6-9-x-90-caps-millenium-natural-systems.jpg",
+      "pagina": "https://secure.carulla.com/omega-3-6-9-x-90-caps-millenium-natural-systems-105549880-mp/p"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/27613497/omega-3-6-9-x-90-caps-millenium-natural-systems.jpg",
+      "pagina": "https://secure.carulla.com/omega-3-6-9-x-90-caps-millenium-natural-systems-105549880-mp/p"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/27613498/omega-3-6-9-x-90-caps-millenium-natural-systems.jpg",
+      "pagina": "https://secure.carulla.com/omega-3-6-9-x-90-caps-millenium-natural-systems-105549880-mp/p"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

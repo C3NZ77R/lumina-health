@@ -1,0 +1,19 @@
+{
+  "codigo": "LIS112",
+  "nombre": "Acondicionador La Bomba 12 Óleos 425ml",
+  "presentacion": "425 ml",
+  "tipo": "cosmético",
+  "registro": "",
+  "descripcion": "Acondicionador La Bomba de Vitaminas de Lissia, en presentación de 425 ml.\nSegún el fabricante, acondiciona la fibra capilar facilitando el peinado y proporciona suavidad, brillo, acondicionamiento y manejabilidad.\nModo de uso: aplicar el acondicionador de medios a puntas, dejar actuar de 3 a 5 minutos como máximo y enjuagar con abundante agua.\nLissia, tienda oficial.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/acondicionador-la-bomba-de-vitaminas-425-ml/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.5,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 19,
+  "estado": "sin_fuente",
+  "nota": "bodega dice 'bálsamo'; la tienda vende el 425 ml como 'Acondicionador La Bomba de Vitaminas' (fuente hallada por búsqueda en el sitio; confirmar que el envase sea ese); omitido 'previniendo su deterioro'; registro bodega sin verificar: no incluido en el texto; imágenes pendientes (otro equipo) | Revisión 2: el código de bodega es BÁLSAMO y la única fuente es un ACONDICIONADOR: regla del controlador, no es fuente del código.",
+  "ficha_corta": false
+}

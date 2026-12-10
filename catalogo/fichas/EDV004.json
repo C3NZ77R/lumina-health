@@ -1,0 +1,18 @@
+{
+  "codigo": "EDV004",
+  "nombre": "Full Mach Jarabe 500 ml Edervit",
+  "presentacion": "Frasco x 500 ml, 33 porciones aprox.",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Full Mach de Edervit, bebida vigorizante 7 en 1 en presentación líquida, sabor natural a fresa.\nPresentación: frasco de 500 ml, aproximadamente 33 porciones.\nFórmula declarada por la fuente: borojó, chontaduro, maca, guaraná, té verde y tomate, enriquecida con vitaminas B1, B6, niacina, además de calcio, hierro y zinc.\nModo de uso: mezclar 1 cucharada o copita (aprox. 15 ml) en un vaso con agua o jugo. Tomar de 1 a 2 porciones al día.",
+  "fuentes_descripcion": [
+    "https://naturistaacosta.com/producto/full-mach-500ml-edervit/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "fuente: tienda que vende el producto; sin tabla nutricional ni advertencias; registro INVIMA sin verificar, no incluido"
+}

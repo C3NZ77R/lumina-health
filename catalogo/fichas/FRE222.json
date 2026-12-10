@@ -1,0 +1,34 @@
+{
+  "codigo": "FRE222",
+  "nombre": "Pocimax Verde Natural Freshly polvo para bebida 200 g",
+  "presentacion": "Tarro x 200 g de mezcla en polvo",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Pocimax Verde, mezcla en polvo de Natural Freshly para preparar bebida a base de frutas y verduras.\nPresentación: 200 g.\nIngredientes: aguacate, pepino, apio, espinaca, linaza, té verde, piña, avena en hojuelas, fresa, kiwi, spirulina, manzana verde y stevia.\nModo de uso: agregar 1 cucharada medidora incluida en el envase (10 g) a un vaso con 200 ml de agua fría o caliente y revolver.\nAdvertencias: almacenar en un lugar fresco y seco. Debido a sus componentes naturales se puede presentar asentamiento.",
+  "fuentes_descripcion": [
+    "https://www.drogueriascolsubsidio.com/freshly-pocimax-verde-mezcla-en-polvo-para-preparar-bebida-7707772810662/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/205827/7707772810662-1.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/freshly-pocimax-verde-mezcla-en-polvo-para-preparar-bebida-7707772810662/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/205828/7707772810662-2.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/freshly-pocimax-verde-mezcla-en-polvo-para-preparar-bebida-7707772810662/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/205829/7707772810662-3.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/freshly-pocimax-verde-mezcla-en-polvo-para-preparar-bebida-7707772810662/p"
+    }
+  ],
+  "peso_kg": 0.3,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

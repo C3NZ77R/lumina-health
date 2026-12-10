@@ -1,0 +1,25 @@
+{
+  "codigo": "FRE172",
+  "nombre": "Activox Pastillas Natural Freshly sobre x 4",
+  "presentacion": "Sobre x 4 pastillas",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Activox es un producto en pastillas de la marca Natural Freshly.\nPresentación: sobre por 4 pastillas.\nComposición: miel de abeja, mentol, propóleo, vitamina C, polen y jengibre.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://molinatural.com/producto/activox-sobre-x-4-pastillas-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/Activox-pastillas.jpg",
+      "pagina": "https://molinatural.com/producto/activox-sobre-x-4-pastillas-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.05,
+  "largo_cm": 10,
+  "ancho_cm": 7,
+  "alto_cm": 2,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

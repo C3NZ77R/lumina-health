@@ -1,0 +1,51 @@
+{
+  "codigo": "HTY015",
+  "nombre": "Capell Healthy America x 60 cápsulas",
+  "presentacion": "60 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Suplemento dietario multivitamínico en cápsulas Capell, con colágeno hidrolizado y biotina, de la marca Healthy America.\nPresentación: 60 cápsulas blandas.\nComposición por cápsula: vitamina A 10.000 UI; vitamina C 70 mg; calcio 200 mg; vitamina D3 400 UI; vitaminas B1, B2, B3 y B6 5 mg de cada una; ácido fólico 400 mcg; vitamina B12 100 mcg; biotina 900 mcg; ácido pantoténico 100 mg; colágeno hidrolizado (de pollo) 500 mg.\nModo de uso: solo adultos. Tomar 1 cápsula al día con las comidas principales. No tomar dentro de la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\nAdvertencias: Mujeres en estado de embarazo no deben consumir suplementos dietarios que contienen vitamina A, excepto con prescripción médica. Nivel de ingesta máximo para personas con dieta alta en retinol, con problemas de metabolismo de calcio o enfermedades de los huesos. No consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://secure.carulla.com/capell-caj-60-cap-100689490-mp/p",
+    "https://healthy-america.com.co/products/capell™-60-capsules",
+    "https://secure.carulla.com/suplemento-healthy-america-capell-100066791-mp/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/16419163/capell-caj-60-cap.jpg",
+      "pagina": "https://secure.carulla.com/capell-caj-60-cap-100689490-mp/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/16419165/capell-caj-60-cap.jpg",
+      "pagina": "https://secure.carulla.com/capell-caj-60-cap-100689490-mp/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/16419167/capell-caj-60-cap.jpg",
+      "pagina": "https://secure.carulla.com/capell-caj-60-cap-100689490-mp/p"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/16419169/capell-caj-60-cap.jpg",
+      "pagina": "https://secure.carulla.com/capell-caj-60-cap-100689490-mp/p"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1982-1_CAPELL_60_CAPSULAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/capell™-60-capsules"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1982-2_CAPELL_60_CAPSULAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/capell™-60-capsules"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

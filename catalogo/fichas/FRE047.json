@@ -1,0 +1,30 @@
+{
+  "codigo": "FRE047",
+  "nombre": "Cre-C Multivitamínico Jarabe Natural Freshly 240 ml",
+  "presentacion": "Jarabe, 240 ml",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Cre-C Multivitamínico Jarabe de la marca Natural Freshly: alimento líquido con miel de abejas, polen y vitaminas, de uso oral.\nPresentación: jarabe de 240 ml.\nComposición: miel de abejas, polen, jalea real, mangostino, zinc y vitaminas B1 y B6, entre otros. Publicado como libre de gluten y de lactosa.\nModo de uso: tomar 1 cucharada (aproximadamente 5 a 10 ml) al día, preferiblemente con alimento. Agitar bien antes de usar. Guardar en lugar fresco y seco, lejos de la luz directa.\nAdvertencias: no usar en caso de alergia a alguno de sus componentes (miel, polen u otros). No exceder la dosis. Consulte a su médico antes de utilizar este producto.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7707232097794-cre-c-alimento-liquido-vitaminas-x240g/p",
+    "https://www.hebevital.com.co/product/cre-c-multivitaminico-jarabe-natural-freshly-240-g-nutricion-infantil-integral/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/178515/7707232097794-1.png",
+      "pagina": "https://www.locatelcolombia.com/7707232097794-cre-c-alimento-liquido-vitaminas-x240g/p"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/CRE-C_MULTIVITAMINICO_JBE_X_240ml-natural-freshly.webp",
+      "pagina": "https://www.hebevital.com.co/product/cre-c-multivitaminico-jarabe-natural-freshly-240-g-nutricion-infantil-integral/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

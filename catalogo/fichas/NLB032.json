@@ -1,0 +1,25 @@
+{
+  "codigo": "NLB032",
+  "nombre": "Colágeno Hidrolizado Cutix NT Labs 700 g",
+  "presentacion": "Envase x 700 g en polvo",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Colágeno Hidrolizado CUTIX de NT Labs, producto en polvo con biotina, resveratrol y citrato de magnesio.\nPresentación: 700 g.\nComposición declarada: colágeno hidrolizado, biotina, resveratrol y citrato de magnesio.\nModo de uso: consumir 2 veces al día, tomando 2 cucharadas soperas disueltas en agua o en la bebida de preferencia.\nAdvertencias: consultar la etiqueta del producto.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/colageno-hidrolizado-cutix-nt-labs-700g/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/CUTIX-F-nt-labs.jpg",
+      "pagina": "https://www.hebevital.com.co/product/colageno-hidrolizado-cutix-nt-labs-700g/"
+    }
+  ],
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

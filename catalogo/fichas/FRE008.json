@@ -1,0 +1,30 @@
+{
+  "codigo": "FRE008",
+  "nombre": "Aceite de Hígado de Bacalao Natural Freshly x60 Cápsulas",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "SD2026-0002205-R1",
+  "descripcion": "Aceite de hígado de bacalao de la marca Natural Freshly, en cápsulas blandas. El aceite de hígado de bacalao es fuente natural de vitaminas A y D.\nPresentación: frasco con 60 cápsulas blandas (softgels).\nComposición: aceite de hígado de bacalao, fuente natural de vitamina A y vitamina D.\nModo de uso: consumir 1 a 2 cápsulas al día, preferiblemente después de las comidas, acompañadas con suficiente agua.\nProducto dirigido a adultos.\n\nRegistro sanitario INVIMA: SD2026-0002205-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://naturistaacosta.com/producto/aceite-higado-de-bacalao-x60-natural-freshly/",
+    "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/suplementos-dietarios/aceite-bacalao-60-sofgel-natural-freslhy/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/09/Aceite-Higado-De-Bacalao-X60-Natural-Freshly.png",
+      "pagina": "https://naturistaacosta.com/producto/aceite-higado-de-bacalao-x60-natural-freshly/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/aceite-higado-bacalao-60-softgels-nf.jpeg",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/suplementos-dietarios/aceite-bacalao-60-sofgel-natural-freslhy/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

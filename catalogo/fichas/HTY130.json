@@ -1,0 +1,36 @@
+{
+  "codigo": "HTY130",
+  "nombre": "B-100 Complex Healthy America x 50 Tabletas",
+  "presentacion": "Frasco x 50 tabletas recubiertas",
+  "tipo": "suplemento",
+  "registro": "SD2021-0001561-R1",
+  "descripcion": "Suplemento dietario en tabletas recubiertas con vitaminas del complejo B, marca Healthy America, línea B-100 Complex.\n\nPresentación: frasco con 50 tabletas recubiertas. Tamaño de la porción: 1 tableta recubierta. Porciones por envase: 50.\n\nInformación nutricional por porción (1 tableta recubierta): tiamina (como mononitrato de tiamina) 100 mg; riboflavina 40 mg; niacinamida 35 mg; vitamina B6 (como clorhidrato de piridoxina) 100 mg; ácido fólico 400 mcg; vitamina B12 (como cianocobalamina) 100 mcg; biotina 100 mcg; ácido pantoténico (como D-pantotenato de calcio) 100 mg; bitartrato de colina 100 mg; inositol 100 mg; ácido p-aminobenzoico 100 mg.\n\nModo de uso: seguir las indicaciones de la etiqueta del envase y no exceder la porción recomendada.\n\nFabricado por Robinson Pharma, Inc. (Estados Unidos). Importado y distribuido en Colombia por Healthy America Colombia S.A.S., titular del registro sanitario.\n\nRegistro sanitario INVIMA: SD2021-0001561-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/146923756/b-100-complex-x-50-tabletas-healthy-america",
+    "https://media.falabella.com/falabellaCO/146923757_02",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20018996"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://mktaddi.vteximg.com.br/arquivos/ids/109653465/image-0.png",
+      "pagina": "https://marketplace.addi.com/producto/4074226"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://mktaddi.vteximg.com.br/arquivos/ids/109653463/image-1.png",
+      "pagina": "https://marketplace.addi.com/producto/4074226"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://mktaddi.vteximg.com.br/arquivos/ids/98349004/image-1.png",
+      "pagina": "https://marketplace.addi.com/producto/4500648"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "Composición leída de la tabla nutricional de la etiqueta (imagen 2; coincide con la tabla publicada en Falabella). Modo de uso no legible en la etiqueta fotografiada; un arte del vendedor dice 1 tableta al día con la comida principal, no se usó por no ser fuente confiable. Imagen 3 es foto real del frasco con banda de seguridad."
+}

@@ -1,0 +1,35 @@
+{
+  "codigo": "MRL025",
+  "nombre": "Té Verde Jengibre y Canela Mineralin 300 g",
+  "presentacion": "Polvo, 300 g",
+  "tipo": "alimento",
+  "registro": "NSA-0018140-2024",
+  "descripcion": "Té Verde Jengibre y Canela de la marca Mineralin, mezcla en polvo lista para preparar bebidas calientes o frías.\nPresentación: 300 g.\nIngredientes: almidón hidrolizado de maíz, extracto de té verde, extracto de canela, ácido cítrico (conservante), extracto de jengibre, ácido ascórbico (antioxidante), dióxido de silicio (antiaglutinante), estevia (edulcorante) y ácido fumárico (acidulante).\nModo de uso: mezclar una cucharadita en agua caliente o fría y consumir una o dos veces al día.\n\nNotificación sanitario INVIMA: NSA-0018140-2024",
+  "fuentes_descripcion": [
+    "https://tu.mineralin.com.co/producto/te-verde-jengibre-y-canela-300gr/",
+    "https://naturistaacosta.com/producto/te-verde-jengibre-y-canela-polvo-x-300g-mineralin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://tu.mineralin.com.co/wp-content/uploads/2025/02/TE-VERDE-JENGIBRE-CANELA_nuevaimagen.png",
+      "pagina": "https://tu.mineralin.com.co/producto/te-verde-jengibre-y-canela-300gr/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://tu.mineralin.com.co/wp-content/uploads/2025/02/TE-VERDE-JENGIBRE-CANELA_nuevaimagen2.png",
+      "pagina": "https://tu.mineralin.com.co/producto/te-verde-jengibre-y-canela-300gr/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2026/04/Te-Verde-Jengibre-Y-Canela-polvo-x-300g-Mineralin-0.png",
+      "pagina": "https://naturistaacosta.com/producto/te-verde-jengibre-y-canela-polvo-x-300g-mineralin/"
+    }
+  ],
+  "peso_kg": 0.35,
+  "largo_cm": 15,
+  "ancho_cm": 8,
+  "alto_cm": 22,
+  "estado": "revisar",
+  "nota": "desde catálogo (workflow) | una foto es del empaque de 500 g; el producto es 300 g"
+}

@@ -1,0 +1,25 @@
+{
+  "codigo": "SIS124",
+  "nombre": "Melena de León (Lion's Mane) 1000 mg Natural Systems x 60",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Lion's Mane 1000 mg (melena de león) de Millenium Natural Systems, producto en cápsulas blandas con extracto orgánico del hongo Hericium erinaceus.\nPresentación: frasco con 60 cápsulas blandas (softgels).\nComposición: extracto orgánico de melena de león (Hericium erinaceus), con beta (1,3)(1,6) glucanos y polisacáridos al 50%.\nModo de uso: adultos, consumir según las indicaciones del fabricante o la recomendación de un profesional de la salud, preferiblemente con las comidas.\nAdvertencias: no exceder la porción diaria recomendada.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.misvitaminas.com.co/lions-mane-1000-mg-60-softgels-millenium-natural-systems",
+    "https://www.hebevital.com.co/product/lions-mane-1000-mg-millenium-natural-systems-60-softgels-memoria-enfoque-y-cerebro/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2026/01/Lions-Mane-1000-mg-60-Softgels-Millenium-Natural-Systems.jpg",
+      "pagina": "https://www.hebevital.com.co/product/lions-mane-1000-mg-millenium-natural-systems-60-softgels-memoria-enfoque-y-cerebro/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

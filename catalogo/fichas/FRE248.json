@@ -1,0 +1,44 @@
+{
+  "codigo": "FRE248",
+  "nombre": "Purante Natural Freshly caja x 8 cápsulas",
+  "presentacion": "Caja x 8 cápsulas",
+  "tipo": "fitoterapeutico",
+  "registro": "PFM2018-0000525-R1",
+  "descripcion": "Purante de la marca Natural Freshly, producto en cápsulas de vía oral.\nPresentación: caja x 8 cápsulas.\nComposición: cáscara sagrada, sen y ruibarbo.\nModo de uso: niños mayores de 12 años y adultos, 1 cápsula 2 veces al día, preferiblemente en la noche, durante 2 días consecutivos.\nContraindicaciones: hipersensibilidad a los componentes, embarazo y lactancia, niños menores de 12 años, obstrucción biliar, estreñimiento crónico y úlcera gastroduodenal.\nAdvertencias: consulte a su médico antes de utilizar este producto y evite automedicarse.\n\nRegistro sanitario INVIMA: PFM2018-0000525-R1\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7707232092522-purante-natural-freshly-x-8capsulas/p",
+    "https://tiendaonline.puntoscolombia.com/purante-natural-freshly-x-8capsulas-431456/p",
+    "https://misnaturales.com/tienda/purante-natural-8-caps-natural-freshly/",
+    "https://molinatural.com/producto/purante-natural-8-cap-natural-freshly/",
+    "https://miproductonatural.com/product/purante-x-8-capsulas-natural-freshly/",
+    "https://naturistavirtual.com/producto/purante-x-8-capsulas-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/240380/7707232092522_1_PURANTE-NATURAL-FRESHLY-X-8CAPSULAS.jpg",
+      "pagina": "https://www.locatelcolombia.com/7707232092522-purante-natural-freshly-x-8capsulas/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/240381/7707232092522_2_PURANTE-NATURAL-FRESHLY-X-8CAPSULAS.jpg",
+      "pagina": "https://www.locatelcolombia.com/7707232092522-purante-natural-freshly-x-8capsulas/p"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://miproductonatural.com/wp-content/uploads/2026/06/purante-8-caps.jpg",
+      "pagina": "https://miproductonatural.com/product/purante-x-8-capsulas-natural-freshly/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0670-purante-8-capsulas-natural-freshly-1-caja-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/purante-natural-8-caps-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow) | fotos: Duda: las fotos 3 y 4 son diseños de caja anteriores, también x 8 cápsulas."
+}

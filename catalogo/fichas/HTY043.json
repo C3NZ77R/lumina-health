@@ -1,0 +1,37 @@
+{
+  "codigo": "HTY043",
+  "nombre": "Ginkgo Biloba 80 mg Healthy America x 60 Softgels",
+  "presentacion": "Frasco x 60 softgels",
+  "tipo": "fitoterapeutico",
+  "registro": "PFM2019-0002640",
+  "descripcion": "Standardized Ginkgo Biloba 80 mg es un producto fitoterapéutico en cápsulas blandas (softgels) de la marca Healthy America.\n\nPresentación: frasco por 60 cápsulas blandas.\n\nComposición: cada cápsula blanda contiene 80 mg de extracto seco estandarizado de Ginkgo biloba al 24 % (equivalente a 19,2 mg de flavonglucósidos).\n\nModo de uso: vía oral. Consumir bajo recomendación médica, en la dosis que indique el profesional de la salud.\n\nContraindicaciones y advertencias: hipersensibilidad a los componentes de la planta. Embarazo y lactancia. Consulte a su médico antes de utilizar este producto y evite automedicarse. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: PFM2019-0002640\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/19962794261-ginkgo-biloba-healthy-american-x-80mg-x-60-capsulas/p",
+    "https://www.falabella.com.co/falabella-co/product/148391103/suplemento-con-flavonoides-x-80-mg-healthy-america-standardizet",
+    "https://drogueriaamericanaexpress.com.co/products/ginkgo-biloba-80-mg-x-60-softgels",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20138472"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/148391104_01/w=1500,h=1500,fit=pad",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/148391103/suplemento-con-flavonoides-x-80-mg-healthy-america-standardizet"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/148391104_02/w=1500,h=1500,fit=pad",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/148391103/suplemento-con-flavonoides-x-80-mg-healthy-america-standardizet"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/Ginkgo-Biloba-80-mg-60-softgels-Healthy-America.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/ginkgo-biloba-80-mg-healthy/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "revisar",
+  "nota": "No está en el sitio oficial. Fitoterapéutico: sin indicaciones de uso (el dato abierto no trae la indicación aprobada); composición del frente de la etiqueta. Locatel lo marca «fórmula médica: sí»: confirmar si Dropi admite venta bajo fórmula. Imagen 2 es una tabla hecha por el vendedor de Falabella (no la etiqueta); imágenes 1 y 3 son dos tomas del frente. | Locatel lo vende con fórmula médica: no subir sin confirmar"
+}

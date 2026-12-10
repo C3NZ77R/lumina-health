@@ -1,0 +1,16 @@
+CÓMO CORREGIR CADA PRODUCTO EN DROPI (el número de foto es el orden en que se ven)
+
+BOT075: borra la foto 1 y sube «BOT075_en_lugar_de_foto_1.jpg».
+FUN066: borra la foto 3 y sube «FUN066_en_lugar_de_foto_3.jpg».
+HTY008: borra la foto 3 y sube «HTY008_en_lugar_de_foto_3.jpg».
+NMD014: borra la foto 2 y sube «NMD014_en_lugar_de_foto_2.jpg» y borra también la foto 3 (no hay reemplazo).
+NMD045: borra la foto 2 y sube «NMD045_en_lugar_de_foto_2.jpg» y borra también la foto 3 (no hay reemplazo).
+SIS078: borra la foto 3 y sube «SIS078_en_lugar_de_foto_3.jpg».
+SIS113: borra la foto 3 y sube «SIS113_en_lugar_de_foto_3.jpg».
+SIS114: borra la foto 3 y sube «SIS114_en_lugar_de_foto_3.jpg».
+SIS118: borra la foto 3 y sube «SIS118_en_lugar_de_foto_3.png».
+SIS129: borra la foto 3 y sube «SIS129_en_lugar_de_foto_3.png».
+NMD009: borra la foto 3 (no hay reemplazo).
+NMD019: borra la foto 3 (no hay reemplazo).
+
+Quedan con 2 fotos: NMD009, NMD014, NMD019 y NMD045. Pide a la bodega la foto que falta.

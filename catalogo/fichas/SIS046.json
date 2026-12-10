@@ -1,0 +1,41 @@
+{
+  "codigo": "SIS046",
+  "nombre": "Radiant Skin Vitamina C 20% Serum Millenium Natural Systems x 30 Twist Caps",
+  "presentacion": "Frasco x 30 twist caps de uso externo",
+  "tipo": "cosmetico",
+  "registro": "NSOC79494-17CO",
+  "descripcion": "Radiant Skin Vit C & Serum es un sérum facial con vitamina C en cápsulas aplicables, de la marca Millenium Natural Systems.\nPresentación: frasco por 30 twist caps de uso individual.\nComposición: sérum con vitamina C al 20 %.\nModo de uso: perforar o girar la cápsula y aplicar el contenido sobre el rostro limpio y seco. Masajear suavemente hasta su total absorción. Usar preferiblemente en la noche.\nAdvertencias: para uso externo solamente. No ingerir.\n\nNotificación sanitario INVIMA: NSOC79494-17CO",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/radiant-skin-vitamina-c-20-serum-natural-systems-30-capsulas-luminosidad-y-antiedad/",
+    "https://misnaturales.com/tienda/radiant-skin-vit-c-serum-externo-30-twist-cap-3/",
+    "https://misnaturales.com/tienda/radiant-skin-vit-c-serum-externo-30-twist-cap/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/05/Radiant-Skin-Vitamin-C-Serum-x-60-Twist-Caps.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-radiant-skin-60-twist-caps-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2026/01/Radiant-Skin-Vitamina-C-30-Capsulas-Natural-Systems.jpg",
+      "pagina": "https://www.hebevital.com.co/product/radiant-skin-vitamina-c-20-serum-natural-systems-30-capsulas-luminosidad-y-antiedad/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0178-Radiant-Skin-Vit-C-Serum-millenium-natural-systems-30-cap-misnaturales-tienda-naturista-medellin-colombia-1.jpg",
+      "pagina": "https://misnaturales.com/tienda/radiant-skin-vit-c-serum-externo-30-twist-cap-3/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0178-1-Radiant-Skin-Vit-C-Serum-millenium-natural-systems-30-cap-misnaturales-tienda-naturista-medellin-colombia-1.jpg",
+      "pagina": "https://misnaturales.com/tienda/radiant-skin-vit-c-serum-externo-30-twist-cap-3/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

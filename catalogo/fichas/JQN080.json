@@ -1,0 +1,25 @@
+{
+  "codigo": "JQN080",
+  "nombre": "Melatonina D3 Jaquin de Francia 60 cápsulas",
+  "presentacion": "Frasco 60 cápsulas",
+  "tipo": "medicamento",
+  "registro": "",
+  "descripcion": "Melatonina D3 de Jaquin de Francia (FBH) es un medicamento homeopático.\nPresentación: frasco por 60 cápsulas.\nComposición: Melatonina D3 (formulación homeopática oficial HPUS).\nModo de uso: tomar 1 cápsula antes de dormir, preferiblemente 30 minutos antes de acostarse, o según indicación médica.\nAntes de consumirlo, consultar en la etiqueta del producto las advertencias.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/melatonina-d3-jaquin-de-francia-60-capsulas/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/MELATONINAH.OX60-capsulas-jaquin-de-francia.webp",
+      "pagina": "https://www.hebevital.com.co/product/melatonina-d3-jaquin-de-francia-60-capsulas/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

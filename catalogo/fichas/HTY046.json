@@ -1,0 +1,54 @@
+{
+  "codigo": "HTY046",
+  "nombre": "Gotu Kola Centella Asiática 400 mg Healthy America x90",
+  "presentacion": "Frasco x 90 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Gotu Kola (Centella asiática) 400 mg de Healthy America, producto de origen vegetal en cápsulas blandas.\nPresentación: frasco por 90 softgels.\nComposición: extracto seco de la parte aérea de Centella asiatica (L.) Urban, 400 mg, estandarizado al 20% de asiaticósidos.\nModo de uso: tomar 1 softgel al día con alimentos.\nPara más información sobre este producto consulte a su médico o especialista.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/gotu-kola-400mg-healthy-america-90-softgels-circulacion-memoria-y-piel/",
+    "https://naturistaacosta.com/producto/gotu-kola-centella-asiatica-400mg-por-90-capsulas-lab-healthy-america/",
+    "https://estarbienonline.com/producto/centella-asiatica-gotu-kola-400-mg-x-90-soft-healthy-america/",
+    "https://vitaintegral.co/product/gotu-kola-centella-asiatica-400mg-x90-capsulas-healthy-america/",
+    "https://drogueriaverdeynatural.com/tienda/centella-asiatica-gotu-kola/",
+    "https://molinatural.com/producto/gotu-kola-centella-asiatica-400-mg-90-sg-healthy-america/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/gotu-kola-400-mg-healthy-america-90-softgels-1.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/gotu-kola-400mg-healthy-america-90-softgels-circulacion-memoria-y-piel/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/gotu-kola-400-mg-healthy-america-90-softgels-2.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/gotu-kola-400mg-healthy-america-90-softgels-circulacion-memoria-y-piel/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2026/04/Gotu-Kola-centella-Asiatica-400mg-por-90-capsulas-Lab-healthy-America-0.png",
+      "pagina": "https://naturistaacosta.com/producto/gotu-kola-centella-asiatica-400mg-por-90-capsulas-lab-healthy-america/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2026/04/Gotu-Kola-centella-Asiatica-400mg-por-90-capsulas-Lab-healthy-America-1.png",
+      "pagina": "https://naturistaacosta.com/producto/gotu-kola-centella-asiatica-400mg-por-90-capsulas-lab-healthy-america/"
+    },
+    {
+      "archivo": "5.png",
+      "url": "https://estarbienonline.com/wp-content/uploads/2023/10/centella-x-90.png",
+      "pagina": "https://estarbienonline.com/producto/centella-asiatica-gotu-kola-400-mg-x-90-soft-healthy-america/"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://vitaintegral.co/wp-content/uploads/2021/02/2049-Gotu-Kola-Centella-Asiatica-400mg-x90-Capsulas-Healthy-America-Frente.jpg",
+      "pagina": "https://vitaintegral.co/product/gotu-kola-centella-asiatica-400mg-x90-capsulas-healthy-america/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

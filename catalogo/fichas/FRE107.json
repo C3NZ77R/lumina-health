@@ -1,0 +1,36 @@
+{
+  "codigo": "FRE107",
+  "nombre": "Jabón en Barra de Azufre Natural Freshly x 90 g",
+  "presentacion": "Barra x 90 g en caja",
+  "tipo": "cosmetico",
+  "registro": "NSOC37357-10CO",
+  "descripcion": "Jabón en barra de azufre de la marca Natural Freshly, de uso cosmético externo. Según el fabricante, es ideal para conservar una piel sana, suave y tersa, protege la piel de los factores ambientales, remueve impurezas y evita la acumulación de grasa. Su fórmula fue desarrollada a partir de las propiedades del azufre, reconocido por su uso tradicional.\n\nPresentación: barra por 90 g en caja.\n\nIngredientes según el empaque: sodium palmate, sodium palmitate, sodium palm kernelate, sodium tallowate, titanium dioxide, glycerin, disodium EDTA, sulfur, parfum, paraffinum liquidum and water.\n\nModo de uso: humedezca la barra de jabón y aplique masajeando con la yema de los dedos hasta obtener abundante espuma; luego enjuague con agua y retire totalmente el jabón.\n\nPrecauciones: uso externo. Si observa alguna reacción desfavorable, suspenda su uso. En caso de contacto con los ojos, enjuague con abundante agua. Este producto puede perder hasta 10 % de su peso.\n\nNotificación sanitaria INVIMA: NSOC37357-10CO",
+  "fuentes_descripcion": [
+    "https://media.falabella.com/falabellaCO/145435894_02/width=1500",
+    "https://www.falabella.com.co/falabella-co/product/145435893/jabon-de-azufre-en-barra-x-90-gr",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20020212"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/145435894_01/width=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/145435893/jabon-de-azufre-en-barra-x-90-gr"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/145435894_02/width=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/145435893/jabon-de-azufre-en-barra-x-90-gr"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://coopidrogas.vteximg.com.br/arquivos/ids/36993255/jabon-de-azufre-freshly-90-gr.jpg",
+      "pagina": "https://www.farmaexpress.com/jabon-natural-freshly-azufre-barra-90-g-200016862/p"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 10,
+  "ancho_cm": 7,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "Ingredientes, uso y precauciones leídos del reverso de la caja (imagen 2). Falabella muestra otra notificación (NSOC46110-25CO); se usa la verificada. Peso y medidas estimados."
+}

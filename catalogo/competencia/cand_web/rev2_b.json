@@ -1,0 +1,262 @@
+{
+ "LED031": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [
+   5
+  ],
+  "fuera": [
+   [
+    2,
+    "no muestra contenido neto"
+   ]
+  ]
+ },
+ "LED032": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    2,
+    "no muestra contenido neto"
+   ]
+  ]
+ },
+ "LED033": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "LED034": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "LED035": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "LIS001": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "LIS010": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "LIS016": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "LIS038": {
+  "frente": [
+   2
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "LIS039": {
+  "frente": [
+   2
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "LIS041": {
+  "frente": [
+   2
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "LIS061": {
+  "frente": [
+   2
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "LIS103": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "LIS124": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "MRL029": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "NLB034": {
+  "frente": [],
+  "angulo": [
+   3
+  ],
+  "poster": [],
+  "fuera": [
+   [
+    2,
+    "reverso sin contenido visible"
+   ]
+  ]
+ },
+ "NMD007": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "PRO002": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    2,
+    "tabla sin marca ni nombre del producto"
+   ]
+  ]
+ },
+ "PRO007": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "PRO014": {
+  "frente": [
+   1,
+   3
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    4,
+    "tabla sin marca ni nombre del producto"
+   ]
+  ]
+ },
+ "PRO016": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [
+   3,
+   4
+  ],
+  "fuera": [
+   [
+    2,
+    "tabla sin marca ni nombre del producto"
+   ]
+  ]
+ },
+ "PRO017": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "PRO018": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    2,
+    "tabla sin marca ni nombre del producto"
+   ],
+   [
+    4,
+    "pieza generica de la linea sin contenido/presentacion"
+   ],
+   [
+    5,
+    "pieza generica de la linea sin contenido/presentacion"
+   ]
+  ]
+ },
+ "PRO019": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    2,
+    "tabla sin marca ni nombre del producto"
+   ],
+   [
+    3,
+    "pieza generica de la linea sin contenido/presentacion"
+   ]
+  ]
+ },
+ "SIS099": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [],
+  "fuera": []
+ }
+}

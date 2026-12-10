@@ -1,0 +1,9 @@
+Guía para las fotos (productos nuevos: Lissia, Herbeats, Ledmar, Edervit y proteínas)
+
+- Por cada código de PEDIR_FOTOS_NUEVOS.xlsx, 3 fotos del producto REAL que llega a bodega:
+  1. Frente del envase (nombre, marca, tamaño y, en tintes, el número del tono bien visibles).
+  2. Donde está el registro / notificación sanitaria INVIMA.
+  3. La composición o tabla nutricional y el modo de uso.
+- Fondo blanco o liso, luz de día, sin reflejos, texto legible, sin dedos tapando la etiqueta.
+- Nombre del archivo: CODIGO_1.jpg, CODIGO_2.jpg, CODIGO_3.jpg (por ejemplo HRB001_1.jpg).
+- Primero los de arriba de la lista: ya tienen registro y se pueden publicar apenas lleguen las fotos.

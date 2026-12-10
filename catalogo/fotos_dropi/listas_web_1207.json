@@ -1,0 +1,157 @@
+{
+ "EDV002": {
+  "foto": "catalogo/fotos_dropi/EDV002/1.jpg",
+  "id": 2365752,
+  "fuente": "https://edervit.com/producto/flexdol-360-g/"
+ },
+ "EDV003": {
+  "foto": "catalogo/fotos_dropi/EDV003/1.jpg",
+  "id": 2365753,
+  "fuente": "https://edervit.com/producto/fucol-500-ml/"
+ },
+ "EDV009": {
+  "foto": "catalogo/fotos_dropi/EDV009/1.jpg",
+  "id": 2365759,
+  "fuente": "https://edervit.com/producto/vita-francesa-kit-contenido-neto-500-ml-contenido-neto-250-m/"
+ },
+ "EDV015": {
+  "foto": "catalogo/fotos_dropi/EDV015/1.jpg",
+  "id": 2365763,
+  "fuente": "https://edervit.com/producto/vit-bin-10-700-g/"
+ },
+ "EDV023": {
+  "foto": "catalogo/fotos_dropi/EDV023/1.jpg",
+  "id": 2365771,
+  "fuente": "https://edervit.com/producto/mevisure-700-g/"
+ },
+ "EDV025": {
+  "foto": "catalogo/fotos_dropi/EDV025/1.jpg",
+  "id": 2365773,
+  "fuente": "https://edervit.com/producto/gr23-700-g/"
+ },
+ "EDV026": {
+  "foto": "catalogo/fotos_dropi/EDV026/1.jpg",
+  "id": 2365774,
+  "fuente": "https://edervit.com/producto/cotrem-700-g/"
+ },
+ "EDV030": {
+  "foto": "catalogo/fotos_dropi/EDV030/1.jpg",
+  "id": 2365778,
+  "fuente": "https://edervit.com/producto/six-plus-caja-150-ml-6-g-10-frascos-de-15-ml-c-u-10-unidades/"
+ },
+ "HRB001": {
+  "foto": "catalogo/fotos_dropi/HRB001/1.jpg",
+  "id": 2365749,
+  "fuente": "https://tienda.naturalsherbeats.co/p/te-verde-y-alcachofa-x-360-ml"
+ },
+ "HRB004": {
+  "foto": "catalogo/fotos_dropi/HRB004/1.jpg",
+  "id": 2365782,
+  "fuente": "https://tienda.naturalsherbeats.co/p/apithos-360g"
+ },
+ "HRB007": {
+  "foto": "catalogo/fotos_dropi/HRB007/1.jpg",
+  "id": 2365785,
+  "fuente": "https://tienda.naturalsherbeats.co/p/biofit-750g"
+ },
+ "HRB009": {
+  "foto": "catalogo/fotos_dropi/HRB009/1.jpg",
+  "id": 2365787,
+  "fuente": "https://tienda.naturalsherbeats.co/p/bioforpat-canadian-750g"
+ },
+ "HRB010": {
+  "foto": "catalogo/fotos_dropi/HRB010/1.jpg",
+  "id": 2365788,
+  "fuente": "https://tienda.naturalsherbeats.co/p/natural-c-brina-x-360-ml"
+ },
+ "HRB011": {
+  "foto": "catalogo/fotos_dropi/HRB011/1.jpg",
+  "id": 2365789,
+  "fuente": "https://tienda.naturalsherbeats.co/p/naturbrina-x-400g"
+ },
+ "HRB013": {
+  "foto": "catalogo/fotos_dropi/HRB013/1.jpg",
+  "id": 2365790,
+  "fuente": "https://tienda.naturalsherbeats.co/p/natural-c-brina-x-500-ml"
+ },
+ "HRB016": {
+  "foto": "catalogo/fotos_dropi/HRB016/1.jpg",
+  "id": 2365792,
+  "fuente": "https://tienda.naturalsherbeats.co/p/colageno-hidrolizado-x-360-ml"
+ },
+ "HRB019": {
+  "foto": "catalogo/fotos_dropi/HRB019/1.jpg",
+  "id": 2365795,
+  "fuente": "https://tienda.naturalsherbeats.co/p/enforms-kids-x-360-ml"
+ },
+ "HRB022": {
+  "foto": "catalogo/fotos_dropi/HRB022/1.jpg",
+  "id": 2365798,
+  "fuente": "https://tienda.naturalsherbeats.co/p/enforms-x-750g"
+ },
+ "HRB030": {
+  "foto": "catalogo/fotos_dropi/HRB030/1.jpg",
+  "id": 2365805,
+  "fuente": "https://tienda.naturalsherbeats.co/p/multibul-x-500ml"
+ },
+ "HRB035": {
+  "foto": "catalogo/fotos_dropi/HRB035/1.jpg",
+  "id": 2365810,
+  "fuente": "https://tienda.naturalsherbeats.co/p/flores-herbales-x-360-ml-nervsan"
+ },
+ "HRB042": {
+  "foto": "catalogo/fotos_dropi/HRB042/1.jpg",
+  "id": 2365816,
+  "fuente": "https://tienda.naturalsherbeats.co/p/totun-prol-x-360-ml"
+ },
+ "HRB044": {
+  "foto": "catalogo/fotos_dropi/HRB044/1.jpg",
+  "id": 2365818,
+  "fuente": "https://tienda.naturalsherbeats.co/p/val-pas-anstress-x-360-ml"
+ },
+ "HRB047": {
+  "foto": "catalogo/fotos_dropi/HRB047/1.jpg",
+  "id": 2365821,
+  "fuente": "https://tienda.naturalsherbeats.co/p/vitakal-d-x-360ml"
+ },
+ "HRB048": {
+  "foto": "catalogo/fotos_dropi/HRB048/1.jpg",
+  "id": 2365822,
+  "fuente": "https://tienda.naturalsherbeats.co/p/vitalkal-d-750g"
+ },
+ "HRB049": {
+  "foto": "catalogo/fotos_dropi/HRB049/1.jpg",
+  "id": 2365823,
+  "fuente": "https://tienda.naturalsherbeats.co/p/moringa-x-500ml"
+ },
+ "HRB051": {
+  "foto": "catalogo/fotos_dropi/HRB051/1.jpg",
+  "id": 2365825,
+  "fuente": "https://tienda.naturalsherbeats.co/p/val-pas-anstress-x-360-ml"
+ },
+ "HRB053": {
+  "foto": "catalogo/fotos_dropi/HRB053/1.jpg",
+  "id": 2365827,
+  "fuente": "https://tienda.naturalsherbeats.co/p/prstnol-x-500-ml-prostrinol"
+ },
+ "HRB054": {
+  "foto": "catalogo/fotos_dropi/HRB054/1.jpg",
+  "id": 2365828,
+  "fuente": "https://tienda.naturalsherbeats.co/p/cholagok-depurcim-x-500ml"
+ },
+ "HRB055": {
+  "foto": "catalogo/fotos_dropi/HRB055/1.jpg",
+  "id": 2365829,
+  "fuente": "https://tienda.naturalsherbeats.co/p/apio-manzanilla-anis-y-semillas-de-chia-x-500-ml-antes-collen"
+ },
+ "HRB059": {
+  "foto": "catalogo/fotos_dropi/HRB059/1.jpg",
+  "id": 2365833,
+  "fuente": "https://tienda.naturalsherbeats.co/p/chankpedra-x-500ml"
+ },
+ "HRB064": {
+  "foto": "catalogo/fotos_dropi/HRB064/1.jpg",
+  "id": 2365837,
+  "fuente": "https://tienda.naturalsherbeats.co/p/enforms-kids-x-750g"
+ }
+}

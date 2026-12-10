@@ -1,0 +1,36 @@
+{
+  "codigo": "HTY005",
+  "nombre": "B-Complex con B12 Healthy America x 90 Tabletas",
+  "presentacion": "Frasco x 90 tabletas",
+  "tipo": "suplemento",
+  "registro": "SD2024-0002163-R1",
+  "descripcion": "B-Complex With B-12 es un suplemento dietario en tabletas de la marca Healthy America, con vitaminas del complejo B.\n\nPresentación: frasco por 90 tabletas (45 porciones de 2 tabletas).\n\nContenido por porción de 2 tabletas, según la tabla de información nutricional: tiamina (como clorhidrato de tiamina) 16 mg; riboflavina 28 mg; niacina 10 mg; vitamina B12 (como cianocobalamina) 50 mcg; papaína (de papaya) 20 mg.\n\nModo de uso: adultos solamente. Tomar dos (2) tabletas al día. No tomar este suplemento durante la primera hora de tomar medicamentos. No exceder la porción recomendada.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2024-0002163-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/b-complex-with-b12-90-tablets",
+    "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/253-3_B-COMPLEX_WITH_B12_90_TABLETAS_COMPLEJO_B.jpg?v=1783113621",
+    "https://www.locatelcolombia.com/751273763252-b-complex-with-b-12-healthy-america-x-90-tabletas/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/253-1_B-COMPLEX_WITH_B12_90_TABLETAS_COMPLEJO_B.jpg?v=1783113621",
+      "pagina": "https://healthy-america.com.co/products/b-complex-with-b12-90-tablets"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/253-2_B-COMPLEX_WITH_B12_90_TABLETAS_COMPLEJO_B.jpg?v=1783113621",
+      "pagina": "https://healthy-america.com.co/products/b-complex-with-b12-90-tablets"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/253-3_B-COMPLEX_WITH_B12_90_TABLETAS_COMPLEJO_B.jpg?v=1783113621",
+      "pagina": "https://healthy-america.com.co/products/b-complex-with-b12-90-tablets"
+    }
+  ],
+  "peso_kg": 0.23,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "Peso y medidas reales tomados de Locatel (227 g, 11x6x6 cm)."
+}

@@ -1,0 +1,311 @@
+{
+ "informe": {
+  "problemas": [
+   {
+    "documento": "docs/auditoria/2026-11-28-informe.md (secciones 1, 2 y 5)",
+    "cita": "Tabla actual: 309 «con», 23 «sin», 797 «sin verificar».",
+    "problema": "Urgencia omitida, la más grave: 22 de las 23 filas «sin» están en Dropi (privadas, stock 300) y su nota en invima.csv dice «registro vencido en el INVIMA», con fechas de 2019 a 2025: HTY079, HTY084, HTY089, HTY118, SIS099, SIS122, JQN003/004/006/028/029/035/041, FUN037, MRL001/014/019/060/063, FRE096/097/232. Se subieron con TANDA_11_sin_INVIMA, aunque excel_dropi.py declara que «sin» no entra. Además hay 129 publicados «sin verificar». El informe solo presenta esos 22 como parte de los 26 con «FOTO PENDIENTE», y SIN_FOTO.csv pide conseguirles foto.",
+    "correccion": "Agregarlo como primera urgencia: retirar o desactivar hoy los 22 en Dropi, sacarlos de las rondas de fotos y exigir constancia de renovación antes de reponerlos. Informar también los 129 publicados sin registro verificado.",
+    "gravedad": "alta"
+   },
+   {
+    "documento": "informe (secciones 1 y 2), CORREGIR_EN_DROPI.html (sección 3) y plan (Task 0, paso 5)",
+    "cita": "2 creados a mano (Melatonina ID 2359297 y Creatina ID 2359288), ambos **públicos**, sin código y con stock 150",
+    "problema": "Los tres documentos solo piden código y stock. La Melatonina 3 mg Healthy America coincide en nombre con HTY056, cuyo registro es INVIMA 2015M-0016375 (medicamento, que las reglas del proyecto obligan a dejar privado; HTY056 está privado). La Creatina tiene el precio exacto de BOT079 (112.000), que está «sin_verificar» y retenido por «Sin registro sanitario hallado»; BOT079 es de 300 g, así que esa coincidencia es solo un indicio. Ninguna tiene descripción auditada. «Ningún público que las reglas actuales obliguen a dejar privado» solo cubre los 313.",
+    "correccion": "Pedir ocultar hoy ambas publicaciones hasta identificar producto, registro y condición de venta; aclarar que la sección 2 no las incluye.",
+    "gravedad": "alta"
+   },
+   {
+    "documento": "informe (secciones 2 y 3)",
+    "cita": "17 descripciones publicadas necesitan corrección / ningún número de registro en el texto público distinto al de la tabla",
+    "problema": "Las descripciones no se leyeron de Dropi. auditoria.py solo extrae id, sku, nombre, precios, stock, privacidad y fotos del conector; el campo descripcion de dropi.json sale de los Excel locales (misma SKU y nombre, o la última versión). Lo mismo pasa con los 26 «FOTO PENDIENTE». El encabezado («listado de Dropi leído con el conector») hace creer que se revisó el texto publicado.",
+    "correccion": "Decir que textos y marcadores de foto se reconstruyeron desde los archivos de carga y que hay que cotejarlos en el panel de Dropi.",
+    "gravedad": "alta"
+   },
+   {
+    "documento": "salida/CORREGIR_EN_DROPI.html (sección 1)",
+    "cita": "Busca cada producto en Dropi por su ID o código. Los textos se armaron con fotos de etiqueta",
+    "problema": "Cada ficha muestra solo la «evidencia» y pierde el campo «accion» de la revisión. Faltan condiciones para pegar: HTY045 (leer la palabra ilegible y agregarla), NTF002 (confirmar 25 frente a 20-30 gotas), FRE203 (si la caja dice NSOC55815-13CO, ocultar; no usar la foto 3), SIS016 (no menciona que vence el 22/12/2026), FRE032 (pedir la cara de advertencias), SIS010 (confirmar las UFC por escrito), FRE090 y FUN032 (cotejar con el envase actual).",
+    "correccion": "Mostrar «accion» junto a cada texto, destacada, y marcar «no publicar hasta confirmar» donde corresponda.",
+    "gravedad": "alta"
+   },
+   {
+    "documento": "salida/CORREGIR_EN_DROPI.html (HTY045)",
+    "cita": "insulina, cafeína, medicamentos hormonales, inhibidores de la MAO y alimentos sazonados con especias. Lea la lista completa en la etiqueta.",
+    "problema": "El texto nuevo sale con una interacción menos que la etiqueta. Entre «insulina» y «cafeína» hay otro fármaco: HTY045/3.jpg corta la palabra y 1.jpg deja ver su final («...mida y cafeína»); la primera revisión la reconstruyó como «furosemida». La ficha del HTML no avisa del hueco y el comprador no puede ver la etiqueta.",
+    "correccion": "Leer el frasco físico, agregar el fármaco (probablemente furosemida) y quitar «Lea la lista completa». Mantener el producto privado hasta entonces.",
+    "gravedad": "alta"
+   },
+   {
+    "documento": "salida/CORREGIR_EN_DROPI.html (NTF002)",
+    "cita": "Posología: 25 gotas 3 veces al día.",
+    "problema": "Cambia la dosis publicada (20 a 30 gotas) por la de una etiqueta del registro anterior R1, cuando el registro vigente en invima.csv es R2 y Bencos publica 20 a 30. En NTF034 la misma auditoría resolvió lo contrario («las 20 gotas son de la etiqueta anterior, así que eso no es error»). La primera revisión conservaba 20 a 30.",
+    "correccion": "Conservar 20 a 30 o dejarlo privado hasta leer el frasco R2; aplicar el mismo criterio que en NTF034.",
+    "gravedad": "alta"
+   },
+   {
+    "documento": "informe (secciones 3 y 4) y CORREGIR_EN_DROPI.html (FRE203)",
+    "cita": "FRE203 (la etiqueta fotografiada muestra otra notificación sanitaria)",
+    "problema": "Se omite que, según la revisión, NSOC55815-13CO corresponde en datos.gov.co a una loción vencida de otra empresa, y que esa foto es la tercera imagen cargada en la publicación pública. El texto nuevo toma «Libre de parabenos y siliconas», modo de uso y advertencias de 2.jpg y 3.jpg, que el propio informe dice que parecen redibujadas y «no sirven como prueba de etiqueta». Tampoco lista ingredientes (incluidos MCI/MIT, en un producto sin enjuague) y quita «mayores de 18 años».",
+    "correccion": "Ocultar FRE203 hasta ver el envase (número de notificación, ingredientes y advertencias), retirar la foto 3 y no publicar afirmaciones sacadas solo de imágenes redibujadas.",
+    "gravedad": "alta"
+   },
+   {
+    "documento": "informe (sección 4) y CORREGIR_EN_DROPI.html (sección 2)",
+    "cita": "52 productos por cambiar o confirmar, 15 públicos",
+    "problema": "Omite BOT029, público: su tercera foto cargada (BOT029/3.jpg) lleva en los laterales la etiqueta de otro producto (levadura 475 mg, 100 porciones). La revisión pidió retirarla y no está en el informe ni en las 52 fichas. También falta SIS013, público, cuya foto 2 cargada muestra un registro anterior (SD2015-0003621) que la revisión pidió no usar.",
+    "correccion": "Agregar BOT029 (quitar foto 3, urgente) y SIS013 (foto 2) a la lista; recalcular totales.",
+    "gravedad": "alta"
+   },
+   {
+    "documento": "informe (sección 4) frente a salida/fotos_publicados_por_corregir.csv",
+    "cita": "Con los 13 señalados el 27/11 y los hallazgos de etiqueta: **52 productos por cambiar o confirmar, 15 públicos**.",
+    "problema": "El CSV del 27/11 tiene 17 productos públicos: 12 «foto equivocada» y 5 «foto repetida» (FRE154, FUN057, FUN067, HTY032, HTY051). Esos 5 no están en los 52 ni en el HTML; fotos.json suma además FRE052 y FRE091 como repetidas. En cambio, las 7 repetidas de privados sí se cuentan.",
+    "correccion": "Incluir las repetidas públicas (con BOT029 y SIS013) o declarar el criterio de exclusión y aplicarlo igual a las privadas.",
+    "gravedad": "media"
+   },
+   {
+    "documento": "informe (sección 5) y CORREGIR_EN_DROPI.html (FRE090)",
+    "cita": "Hay notas que atribuyen el número a una tienda que no lo publica",
+    "problema": "No dice que FRE090, público, es uno de ellos: la auditoría INVIMA halló que la ficha citada de Locatel no contiene ningún registro y pidió pasarlo a «sin_verificar» (el plan lo repite en Task 6). El texto nuevo del HTML publica SD2020-0001200-R1 sin aviso; coincide con invima.csv, pero la caja fotografiada dice SD2009-0001200.",
+    "correccion": "Nombrar FRE090 como urgencia: confirmar el registro en la caja o dejarlo privado antes de pegar el texto.",
+    "gravedad": "media"
+   },
+   {
+    "documento": "informe (secciones 4 y 5)",
+    "cita": "Algunas fotos tomadas de tiendas parecen redibujadas o generadas (BOT012, FRE054, FRE105, FRE203, SIS010).",
+    "problema": "Omite que fotos de productos en Dropi imprimen registros vencidos o inexistentes: FIT002 (RSAV03I1013, vencido 2023-03-19), FUN069 (RSA-0009288-2019, vencido 2024-12-03; el HTML solo la marca como repetida) y BOT012 (SD2018-00000902-R1, no hallado, y texto «fitoterapéutico» en un suplemento). Los tres siguen como «con» en invima.csv.",
+    "correccion": "Reportarlos, retirar esas fotos y confirmar el lote en bodega; incluir en FUN069 el motivo del registro vencido.",
+    "gravedad": "media"
+   },
+   {
+    "documento": "informe (sección 3)",
+    "cita": "En la muestra al azar fallaron 5 de 30.",
+    "problema": "Omite que los fallos se concentran en Natural Freshly (en la muestra fallaron los 4 de 4, sin contar BOT029) y que la revisión pidió priorizar las demás públicas de esa marca. FRE051, FRE052, FRE125, FRE145 y FRE199 siguen públicas y sin revisar.",
+    "correccion": "Decirlo y revisar esas cinco primero entre las 61 pendientes, u ocultarlas mientras tanto.",
+    "gravedad": "media"
+   },
+   {
+    "documento": "plan 2026-11-28 (D3 frente a Task 0) e informe (sección 3)",
+    "cita": "Un asesor regulatorio confirma cómo publicar indicaciones de fitoterapéuticos. Hasta entonces, esos productos van privados.",
+    "problema": "Contradice la Task 0 (pegar los textos y volver a publicar si coinciden con el envase; corregir los 10 restantes) y el informe («texto listo para pegar»), que ponen en público indicaciones con «Tratamiento...» antes del concepto del asesor.",
+    "correccion": "Unificar: o los fitoterapéuticos quedan privados hasta el concepto (indicarlo en informe, HTML y Task 0) o se cambia D3.",
+    "gravedad": "media"
+   },
+   {
+    "documento": "informe (sección 6)",
+    "cita": "Se revisaron 21 hallazgos. Corregidos durante la auditoría: [...] Pendientes, en orden de riesgo",
+    "problema": "La lista de pendientes omite hallazgos abiertos: sincronizar.py aún rescata filas retiradas sin revalidar privados.txt, precio ni texto (solo las fuerza a privadas); registros de tienda aceptados sin comparar el nombre (la auditoría señala baja similitud en SIS082 y JQN087, que están entre las 10 por subir como públicas); pendientes_foto.py valida después de escribir.",
+    "correccion": "Agregar esos pendientes y marcar como parcial el arreglo de los rezagados; confirmar los registros de SIS082 y JQN087 antes de subirlos.",
+    "gravedad": "media"
+   },
+   {
+    "documento": "informe (sección 4)",
+    "cita": "En los archivos por subir con foto (302 más pruebas): 176 filas llegan a 3 con dos acercamientos de una sola foto, 72 con uno y 54 tienen 3 archivos distintos.",
+    "problema": "176+72+54 = 302 ya incluye las 3 filas de TANDA_6a10_PRUEBA_3. Sin pruebas son 299 (175, 71 y 53).",
+    "correccion": "Escribir «302, incluidas 3 de prueba».",
+    "gravedad": "baja"
+   },
+   {
+    "documento": "informe (sección 5)",
+    "cita": "83 filas «con» están a la vez retenidas en `privados.txt` por dudas.",
+    "problema": "Cifra anterior al arreglo de NTF021: con el mismo filtro (registro, invima, etiqueta, fórmula) hoy son 84, y el total de filas «con» presentes en privados.txt es 100.",
+    "correccion": "Actualizar a 84 por esos motivos (100 retenidas en total).",
+    "gravedad": "baja"
+   }
+  ]
+ },
+ "plan": {
+  "problemas": [
+   {
+    "documento": "plan, Tarea 4 (Interfaces y paso 2); afecta Tareas 8, 10 y 13",
+    "cita": "dropi.cubiertos() -> set[str] (publicados ∪ subidos.txt ∪ SKU de salida/TANDA_*.xlsx)",
+    "problema": "Incluye las propias TANDA_11 y todo lo pendiente. Si pendientes_foto.py usa cubiertos() como 'hechos', todas sus filas quedan excluidas: imprime total 0, el assert de la línea 107 pasa y los archivos viejos siguen ahí, aun con --reemplazar. excel_dropi.py:170 tampoco regeneraría nada pendiente. Además, tres_fotos.py solo lee TANDA_0*/TANDA_10*, que ya no existen en salida/, y sincronizar.py no actualiza filas. No hay forma de cumplir 'regenerar' (Tareas 8.3 y 13.2). De las 36 de la Tarea 8, 4 están en TANDA_6a10_foto_pendiente y 4 en Dropi, que pendientes_foto no regenera.",
+    "correccion": "Separar 'publicados' (Dropi ∪ subidos) de 'en otros archivos'. Definir un único comando que reconstruya todas las filas no publicadas desde los datos actuales (incluidas 6a10, rezagados y PRUEBA_3), excluyendo de 'hechos' los archivos que va a reemplazar, con prueba de que el número de filas no baja sin motivo registrado.",
+    "gravedad": "alta"
+   },
+   {
+    "documento": "plan, Tarea 10 paso 1 / scripts/catalogos.py:286",
+    "cita": "python3 scripts/catalogos.py cruzar 45 1",
+    "problema": "El CLI hace cruzar(*map(int, sys.argv[2:3])): solo pasa el tamaño. El '1' se ignora y corre con minimo=3, que descarta las de 1-2 fotos y llama distintas(), con descargas masivas a las tiendas sin pausa. Además, simulado en solo lectura, incluso con minimo=1 solo entrarían unas 75 de las 335: 193 se saltan por 'vistos' (ronda1-3) y 67 por ficha, INVIMA 'sin' o sin precio.",
+    "correccion": "Cambiar a sys.argv[2:4] con prueba. Definir un modo que ignore 'vistos' (pasar solo=códigos de SIN_FOTO vías 2 y 3, hoy no accesible por CLI) y corregir las cifras 274+61 con los excluidos explicados.",
+    "gravedad": "alta"
+   },
+   {
+    "documento": "plan, Tarea 3 (revisar) / pendientes_foto.py:86-96,104; sincronizar.py:20",
+    "cita": "Devuelve la fila de 20 columnas con precio, sugerido, stock, privacidad y leyendas recalculados",
+    "problema": "La lista de privacidad no incluye descripción genérica ni fila retirada o rescatada. Al recalcular privacidad, 33 filas genéricas ('Ficha en construcción...') de productos 'con' no retenidos saldrían públicas en cuanto tengan 3 fotos reales (Tareas 8/10), y los rezagados que hoy se fuerzan a 'SI' podrían volver a 'NO'. Contradice además el assert de pendientes_foto.py:104 (todas r[5]=='SI').",
+    "correccion": "revisar solo puede endurecer la privacidad (SI nunca pasa a NO). Marcar privada toda fila genérica, ficha no 'ficha_lista' o rezagada. Probarlo.",
+    "gravedad": "alta"
+   },
+   {
+    "documento": "plan, Tarea 3 paso 4 / pendientes_foto.py:107; sincronizar.py:25-27",
+    "cita": "Los cuatro generadores pasan cada fila por revisar antes de escribir; las filas con motivos van a salida/rechazadas.csv",
+    "problema": "El assert de cobertura de pendientes_foto.py:107 (hechos ∪ todas ∪ fuera == P) falla en cuanto una fila se rechace. En sincronizar.py, las líneas a modificar (13-22) son repartir(), cuyo assert de módulo (25-27) usa filas falsas sin producto, INVIMA ni ficha: si revisar se llama allí, el import revienta o rechaza 'C'.",
+    "correccion": "Sumar los rechazados a la cobertura. Llamar a revisar en sincronizar.main(), no en repartir(), o inyectarlo como parámetro y actualizar el assert.",
+    "gravedad": "alta"
+   },
+   {
+    "documento": "plan, Tarea 3 (Interfaces)",
+    "cita": "y los motivos que impiden subirla",
+    "problema": "No se enumeran los motivos; las pruebas solo cubren menos de 3 imágenes y promesa de salud. No se sabe si revisar aplica longitud, nombre de 39, precio, estado INVIMA 'sin', NLB040 o sufijo B. Las descripciones genéricas miden 247-299 caracteres antes del registro: con el mínimo de 300 (revisar recibe la ficha real, sin ficha_corta) muchas se rechazan; reutilizando errores() se rechaza además todo el grupo sin_INVIMA, que hoy sí se genera.",
+    "correccion": "Listar en el plan cada motivo, su prueba y qué pasa con filas genéricas y 'sin INVIMA'.",
+    "gravedad": "alta"
+   },
+   {
+    "documento": "plan, Tarea 3 / scripts/aplicar_lotes.py:57-66",
+    "cita": "privacidad y leyendas recalculados",
+    "problema": "descripcion() no elimina la leyenda de medicamento ('no es un medicamento' no coincide con 'Es un medicamento...') y la vuelve a añadir. Comprobado: sobre un texto que ya la tiene quedan 2 copias. Cada pasada por la compuerta (sincronizar repetido) acumula otra hasta superar 2500. También borra líneas enteras que contengan 'invima', incluidas las de un párrafo único.",
+    "correccion": "Quitar LEY_MEDICAMENTO y LEY_SD antes de añadirlas, borrar solo la frase del registro y probar que revisar(revisar(x)) == revisar(x).",
+    "gravedad": "alta"
+   },
+   {
+    "documento": "plan, Tarea 2 paso 3 y Tarea 3",
+    "cita": "Implementar ambas funciones y reemplazar el bucle de PROHIBIDAS en errores()",
+    "problema": "registros_ajenos se crea y se prueba, pero ningún paso la conecta a errores() ni a revisar, y las pruebas de la Tarea 3 no la ejercitan. El hallazgo 'registro sin verificar sin la palabra INVIMA' quedaría abierto con las pruebas en verde.",
+    "correccion": "Exigir su llamada en errores() y revisar (conservando el mensaje 'menciona un registro sin verificar' que pide el assert de la línea 138), con prueba de integración.",
+    "gravedad": "alta"
+   },
+   {
+    "documento": "plan, D3, Tarea 2 y Tarea 7 pasos 3-4",
+    "cita": "Hasta entonces, esos productos van privados.",
+    "problema": "Ninguna regla de privacidad (Global Constraints, es_privado, revisar) contempla indicaciones de fitoterapéuticos: con registro PFM/PFT 'con' e indicacion_aprobada saldrían públicos. Además ningún paso rellena indicacion_aprobada ni indicacion_foto, así que los texto_nuevo con 'tratamiento' (FUN032, FUN054, HTY045, NTF001, NTF002, NTF015, NTF026, NTF034, SIS016) serían rechazados en la Tarea 7.3.",
+    "correccion": "En la Tarea 7, poblar ambos campos desde la foto de etiqueta; en revisar, forzar privado si hay indicacion_aprobada mientras D3 no esté resuelta, con prueba.",
+    "gravedad": "alta"
+   },
+   {
+    "documento": "plan, Tarea 3 paso 5 (antes de la Tarea 5)",
+    "cita": "Generar a una carpeta temporal y comprobar que ninguna fila con registro con queda sin leyenda.",
+    "problema": "pendientes_foto, tres_fotos y sincronizar hacen chdir a la raíz y escriben o mueven en salida/ sin opción de destino. Ejecutarlos para este paso reescribe o mueve los archivos reales antes de las escrituras seguras de la Tarea 5. El git de la Tarea 1 es la única red y excluye catalogo/fuentes/catalogos*.json e imágenes.",
+    "correccion": "Correr sobre una copia completa del proyecto en una carpeta temporal (o añadir antes un parámetro de raíz) y exigir commit limpio antes.",
+    "gravedad": "alta"
+   },
+   {
+    "documento": "plan, Tarea 5 paso 1",
+    "cita": "tres_fotos con descargas fallidas simuladas en más del 5 % → SystemExit y la carpeta queda idéntica",
+    "problema": "Los main() de tres_fotos, precios (código bajo __main__, sin función), invima.aplicar y aplicar_lotes usan chdir o constantes RAIZ/MAESTRO hacia el proyecto real y no reciben rutas. Una prueba escrita según el plan modificaría productos.csv, invima.csv, fichas o salida/ reales y usaría la red. regenerar() es pura, así que no puede producir el SystemExit ni probar la carpeta.",
+    "correccion": "Definir cómo se inyecta la raíz (atributo parcheable en cada script y main() en precios) y el mock de red antes de escribir las pruebas.",
+    "gravedad": "alta"
+   },
+   {
+    "documento": "plan, Tarea 5 paso 2",
+    "cita": "descartadas a salida/TANDA_descartados_<fecha>.xlsx",
+    "problema": "El nombre coincide con salida/TANDA_*.xlsx: sincronizar lo trata como archivo por subir, cubiertos() lo cuenta como cubierto (nunca se regenera) y auditoria y entregables lo ven pendiente. Productos con fotos rotas podrían subirse.",
+    "correccion": "Usar salida/descartados/<fecha>.xlsx o un nombre sin prefijo TANDA_.",
+    "gravedad": "alta"
+   },
+   {
+    "documento": "plan, Tarea 6 paso 1 contra scripts/aplicar_lotes.py:118-120",
+    "cita": "check reporta una fila con nivel marca o tienda cuya fuente sea solo datos.gov.co",
+    "problema": "aplicar_lotes escribe exactamente nivel_prueba='marca' con fuente=datos.gov.co al confirmar un registro. Desde la Tarea 10, cada registro nuevo rompe 'invima.py check' y 'export' se niega (Tareas 6.7 y 14). La Tarea 6 no modifica aplicar_lotes.",
+    "correccion": "En la misma tarea, hacer que aplicar_lotes guarde como fuente la URL del candidato (o deje sin_verificar si no la hay).",
+    "gravedad": "alta"
+   },
+   {
+    "documento": "plan, Tarea 6 paso 5",
+    "cita": "Hoja salida/CONFIRMAR_EN_ETIQUETA.csv (codigo;registro_tabla;motivo) con las 10 dudosas",
+    "problema": "Solo crea una hoja: las dudosas siguen 'con'. NLB004, FRE143, FIT011 y NTF012 no están en privados.txt y están pendientes, así que podrían salir públicas con un registro dudoso. El hallazgo de que las 'con' retenidas se cuentan en con_invima y export tampoco queda cubierto.",
+    "correccion": "Pasarlas a sin_verificar o añadirlas a privados.txt hasta ver la etiqueta, y excluir o marcar en export las 'con' por confirmar.",
+    "gravedad": "alta"
+   },
+   {
+    "documento": "auditoria_codigo_invima_fotos.json (codigo), sin tarea en el plan",
+    "cita": "El registro tomado de tiendas se acepta como 'con' sin comparar el nombre del producto",
+    "problema": "Ninguna tarea cambia registro_probado: la Tarea 10 ejecuta aplicar_lotes y puede asignar a un código el registro de otro producto del mismo laboratorio (probado: melatonina para HTY001) y dejarlo público.",
+    "correccion": "En la Tarea 5 o 6, exigir similitud con producto o variedad oficial; si no llega, sin_verificar y privado.",
+    "gravedad": "alta"
+   },
+   {
+    "documento": "plan, Tarea 10 paso 3",
+    "cita": "si hay más de 1 error en 20, se repite la revisión del lote",
+    "problema": "Para entonces aplicar_lotes ya escribió las fichas (y registros en invima.csv). Al relanzarlo salta toda ficha con estado distinto de sin_imagenes (línea 90), así que la revisión repetida no corrige nada y lo erróneo queda.",
+    "correccion": "Muestrear antes de aplicar, o definir cómo revertir fichas y registros del lote desde respaldo.",
+    "gravedad": "alta"
+   },
+   {
+    "documento": "plan, Tarea 5 paso 3 y Tarea 10 paso 2",
+    "cita": "revisado_NN.json guarda por producto urls: [url elegida…]",
+    "problema": "El esquema de revisado_NN.json y las instrucciones del revisor no están en el plan ni en BRIEF_FICHAS.md (que describe fichas). aplicar_lotes exige incluir, aprobado, candidatos, imagenes_excluir, nombre, descripcion, venta_formula, medidas, retener_privado, etc. Tampoco se dice qué hacer con los revisado antiguos sin 'urls', y la línea 126 (fuera del rango 75-101) sigue indexando candidatos.",
+    "correccion": "Incluir esquema completo y prompt del revisor, el trato de archivos sin 'urls' y la línea 126 en los cambios.",
+    "gravedad": "media"
+   },
+   {
+    "documento": "plan, Tareas 7.4, 8.3 y 10.4 / scripts/entregables.py:29,43,56",
+    "cita": "Volver a generar la página de correcciones.",
+    "problema": "entregables.py exige como argumento el journal de la revisión de fotos, que el plan no nombra (vive en ~/.claude/.../workflows/). Solo lee los veredictos de la clave 'refutados' (el plan no dice dónde guardar los nuevos), da KeyError en porsku si una pública aún no subida sale 'corregir', no admite enlaces añadidos (Tarea 8.3) y SIN_FOTO.csv se calcula de los xlsx, no de fotos_aprobadas.json.",
+    "correccion": "Añadir tarea de código para entregables.py: ruta del journal (copiarlo a catalogo/auditoria/), esquema de salida de la Tarea 7, códigos no publicados y lectura de fotos_aprobadas.json.",
+    "gravedad": "media"
+   },
+   {
+    "documento": "plan, Global Constraints y pruebas de las Tareas 1-9",
+    "cita": "Pruebas: python3 -m unittest discover -s tests -v",
+    "problema": "tests/ no existe y los módulos están en scripts/ con imports planos. Sin tocar sys.path, 'import estado' o 'from reglas import ...' falla siempre y ninguna prueba puede pasar; el plan no lo menciona.",
+    "correccion": "En la Tarea 1, crear tests/__init__.py que inserte scripts/ en sys.path (o fijar PYTHONPATH=scripts en el comando).",
+    "gravedad": "media"
+   },
+   {
+    "documento": "plan, Tarea 2 (Reglas)",
+    "cita": "Se conservan 100%, garantizado, milagro, sin efectos secundarios, sin contraindicaciones.",
+    "problema": "Al reemplazar el bucle desaparecen 'baja de peso', 'bajar de peso' y 'milagroso', que no están entre los verbos ni en la lista conservada: regresión. Tampoco se da la lista de enfermedades. El assert excel_dropi.py:153 exige además que el mensaje contenga 'cura'.",
+    "correccion": "Conservar esas frases, enumerar las enfermedades (o su patrón) y fijar que el motivo incluya la palabra hallada.",
+    "gravedad": "media"
+   },
+   {
+    "documento": "plan, Tarea 2 pasos 3-4 / excel_dropi.py:103; pendientes_foto.py:88",
+    "cita": "Un nombre de bodega rechazado se publica con un nombre neutro escrito en catalogo/nombres_dropi.txt.",
+    "problema": "errores() recibiría f['nombre'], pero lo publicado sale de nombres_dropi.txt; y la descripción genérica se arma con p['nombre'] de bodega (p. ej. FRE021 'ANTIARTRITICO', ESBELT 'REDUCTORA'), así que el nombre neutro no evita el rechazo.",
+    "correccion": "Validar el nombre final de la fila y construir la descripción genérica con ese nombre.",
+    "gravedad": "media"
+   },
+   {
+    "documento": "plan, Tarea 3 Files e Interfaces",
+    "cita": "Consumes: Tarea 2; excel_dropi.es_privado; aplicar_lotes.descripcion.",
+    "problema": "compuerta importa aplicar_lotes, que importa excel_dropi. Un import de compuerta a nivel de módulo en excel_dropi.py antes de definir es_privado y LEY_SD produce import circular al importarlo desde pruebas u otros scripts.",
+    "correccion": "Importar compuerta dentro del bloque principal de excel_dropi, o mover leyendas y es_privado a reglas.py.",
+    "gravedad": "baja"
+   },
+   {
+    "documento": "plan, Tarea 6 paso 6",
+    "cita": "todo código con cuya condicion_venta contenga «FORMULA»",
+    "problema": "Una coincidencia por subcadena también capturaría valores negativos del tipo 'sin fórmula' y privatizaría productos de venta libre. El volcado local no trae la columna, así que los valores no están comprobados.",
+    "correccion": "Listar los valores distintos descargados y comparar con los exactos (p. ej. 'CON FORMULA ...').",
+    "gravedad": "media"
+   },
+   {
+    "documento": "auditoria (invima/fotos): fotos redibujadas o con otro registro; sin tarea",
+    "cita": "retirar BOT012/1-3 y las fotos con registro vencido",
+    "problema": "La Tarea 0 solo corrige en Dropi. Las fichas de BOT012, FRE054, FRE105, FRE203, SIS010, FIT002, FUN069 y JQN079 conservan esas imágenes; la compuerta no las detecta y cualquier regeneración o la Tarea 8 las vuelve a usar, contra la prohibición de imágenes alteradas.",
+    "correccion": "Paso que las quite de las fichas (con respaldo) o una lista de exclusión que compuerta e imagenes() apliquen.",
+    "gravedad": "media"
+   },
+   {
+    "documento": "auditoria (codigo): pendientes_foto, sincronizar, aplicar_lotes; cubiertos a medias",
+    "cita": "pendientes_foto valida todo en memoria (con if, no assert) y solo entonces escribe.",
+    "problema": "Sin tarea: pendientes_foto mueve *sitios_problema antes de leer (líneas 61-62) y no retira partes TANDA_11 sobrantes (se subirían duplicadas o viejas); sincronizar sigue rescatando lo retirado a propósito (dudosos, pruebas); aplicar_lotes guarda invima.csv solo al final y, tras un corte, las fichas quedan con registro no anotado y se saltan.",
+    "correccion": "Añadir a la Tarea 5 esos tres arreglos con prueba (lista de retirados para sincronizar; guardar el maestro antes o de forma incremental).",
+    "gravedad": "media"
+   },
+   {
+    "documento": "auditoria (invima/fotos): hallazgos sin tarea",
+    "cita": "Fichas que llaman «suplemento dietario» a un producto cuyo registro asignado es de alimento",
+    "problema": "No cubiertos: BIO004/BIO020 con registro RSA dicen suplemento dietario y ninguna regla lo rechaza; notas de prueba falsas (HTY032, HTY051, HTY053, HTY104, BOT005, FRE037, FRE065; solo se tratan FRE019 y FRE090); fichas sin_fuente que sí aparecen (BOT054, FUN008), que cruzar excluye por tener ficha; aviso en check de vencimientos próximos (la Tarea 0 omite FRE018 y BOT025); dudas de versión o presentación para bodega (FRE149, FUN008, FIT027, NLB042, JQN090) ausentes de la Tarea 14.",
+    "correccion": "Añadir pasos: regla tipo/registro en reglas.py, corregir notas, reprocesar sin_fuente, aviso a 60 días y ampliar las preguntas a bodega.",
+    "gravedad": "media"
+   },
+   {
+    "documento": "plan, Global Constraints y Tareas 10-11 / catalogos.get, catalogos.distintas, aplicar_lotes.bajar",
+    "cita": "ante 429 se detiene esa tienda hasta otro día",
+    "problema": "El código hace lo contrario: get() reintenta ante 429 (30 s y 60 s); aplicar_lotes.bajar reintenta sin pausa de 0,8 s y se llama con 6 a 12 hilos. Ninguna tarea lo cambia y las Tareas 10 y 11 lo ejecutan. catalogos.bajar sobrescribe además catalogos.json (línea 184) sin estado.guardar y fuera de git.",
+    "correccion": "Tarea previa a la 10: limitador por dominio, corte en 429 y escritura de catalogos.json con respaldo.",
+    "gravedad": "media"
+   },
+   {
+    "documento": "plan, Tareas 1, 4 y 5 (detalles de interfaz)",
+    "cita": "csv.DictWriter(..., extrasaction='ignore') conservando columnas desconocidas",
+    "problema": "extrasaction='ignore' descarta las columnas desconocidas; para conservarlas hay que añadirlas a fieldnames. estado.guardar escribe str en UTF-8 sin BOM y invima.escribir usa utf-8-sig (Excel). precios.entero debe rechazar '12' sin que se defina el mínimo. publicados() no dice de dónde sale la fecha del listado (dropi.json es una lista; el mtime cambia al copiar o restaurar).",
+    "correccion": "fieldnames = CAMPOS + extras; pasar bytes codificados en utf-8-sig; fijar el umbral (el precio real mínimo es 1500) y guardar la fecha de lectura de Dropi explícitamente.",
+    "gravedad": "baja"
+   }
+  ]
+ }
+}

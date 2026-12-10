@@ -1,0 +1,30 @@
+{
+  "codigo": "FRE128",
+  "nombre": "Mieltertos Día Panela Naranja Freshly x 24 sobres",
+  "presentacion": "Caja x 24 sobres de 15 g",
+  "tipo": "alimento",
+  "registro": "NSA-0014069-2023",
+  "descripcion": "Mieltertos Día de Natural Freshly, mezcla en polvo con panela y naranja para preparar una bebida.\nPresentación: caja con 24 sobres; cada sobre contiene 15 g.\nComposición: panela, naranja, jengibre, té verde, canela, miel, mentol y vitamina C.\nModo de uso: añadir el contenido de un sobre a una taza de agua caliente o fría, remover bien y consumir. Se recomienda de 1 a 2 sobres al día. Ajuste la cantidad de agua según la intensidad de sabor que prefiera.\n\nNotificación sanitario INVIMA: NSA-0014069-2023",
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/mieltertos-dia-sobres-natural-freshly/",
+    "https://ecofarma.co/producto/mieltertos-dia-panela-naranja-cx24-sobresnatural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0663-mieltertos-dia-natural-freshly-sobres-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/mieltertos-dia-sobres-natural-freshly/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://ecofarma.co/wp-content/uploads/2024/11/MIELTERTOS-DIA-PANELA-NARANJA-CX24-SOBRESNATURAL-FRESHLY-1.webp",
+      "pagina": "https://ecofarma.co/producto/mieltertos-dia-panela-naranja-cx24-sobresnatural-freshly/"
+    }
+  ],
+  "peso_kg": 0.45,
+  "largo_cm": 15,
+  "ancho_cm": 10,
+  "alto_cm": 12,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,36 @@
+{
+  "codigo": "HTY108",
+  "nombre": "Selenium 200 mcg Healthy America x 100 Tabletas",
+  "presentacion": "Frasco x 100 tabletas",
+  "tipo": "suplemento",
+  "registro": "SD2021-0001510-R1",
+  "descripcion": "Suplemento dietario en tabletas a base de selenio (levadura de selenio), de la marca Healthy America (Selenium 200 mcg).\n\nPresentación: frasco por 100 tabletas (100 porciones de 1 tableta).\n\nCada tableta contiene: selenio (como levadura de selenio) 200 mcg.\n\nModo de uso según el fabricante: adultos solamente. Tomar una (1) tableta al día, preferiblemente con la comida. Consumir una hora después de tomar medicamentos. No exceder la porción recomendada.\n\nAdvertencias de la etiqueta: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2021-0001510-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/selenium-200mcg-selenium-yeast-100-tablets",
+    "https://www.locatelcolombia.com/751273762897-selenium-healthy-america-200mcg-x-100-tabletas/p",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20019440"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/211-1_SELENIUM_200_MCG_100_TABLETAS-SELENIO.jpg?v=1783113725",
+      "pagina": "https://healthy-america.com.co/products/selenium-200mcg-selenium-yeast-100-tablets"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/211-2_SELENIUM_200_MCG_100_TABLETAS-SELENIO.jpg?v=1783113725",
+      "pagina": "https://healthy-america.com.co/products/selenium-200mcg-selenium-yeast-100-tablets"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/211-3_SELENIUM_200_MCG_100_TABLETAS-SELENIO.jpg?v=1783113725",
+      "pagina": "https://healthy-america.com.co/products/selenium-200mcg-selenium-yeast-100-tablets"
+    }
+  ],
+  "peso_kg": 0.1,
+  "largo_cm": 5,
+  "ancho_cm": 5,
+  "alto_cm": 9,
+  "estado": "ficha_lista",
+  "nota": "Peso y medidas reales según Locatel (78 g, 9×5×5 cm)."
+}

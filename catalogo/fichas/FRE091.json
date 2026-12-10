@@ -1,0 +1,49 @@
+{
+  "codigo": "FRE091",
+  "nombre": "FreshlyPausia Max Forte Natural Freshly 50 cápsulas",
+  "presentacion": "Frasco con 50 cápsulas",
+  "tipo": "suplemento",
+  "registro": "SD2026-0002296-R1",
+  "descripcion": "FreshlyPausia Max Forte de la marca Natural Freshly, suplemento dietario en cápsulas.\nPresentación: frasco con 50 cápsulas.\nComposición: isoflavonas de soya, calcio coral, vitamina D3, vitamina E, colágeno, biotina y zinc.\nModo de venta: venta libre.\nModo de uso: consumir según recomendación médica o nutricional.\nAdvertencias: no consumir en estado de embarazo y lactancia. No exceder la dosis diaria indicada.\n\nRegistro sanitario INVIMA: SD2026-0002296-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/freshlypausia-max-forte-natural-freshly-50-capsulas/",
+    "https://misnaturales.com/tienda/freshlypausia-max-forte-50-caps-natural-freshly/",
+    "https://molinatural.com/producto/freshlypausia-max-forte-50-cap-natural-freshly/",
+    "https://miproductonatural.com/product/freshlypausia-max-forte-50-capsulas/",
+    "https://naturistavirtual.com/producto/freshlypausia-max-forte-50-capsulas/",
+    "https://www.drogueriasanjorge.com/tienda/naturales/otros/freshlypausia-max-forte-50-capsulas-500mg/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/FRESLIPAUSIA_X_50_MAX_FORTE-natural-freshly.webp",
+      "pagina": "https://www.hebevital.com.co/product/freshlypausia-max-forte-natural-freshly-50-capsulas/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0635-freshlypausia-max-forte-50-capsulas-natural-freshly-1-frasco-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/freshlypausia-max-forte-50-caps-natural-freshly/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/Diseno-sin-titulo-67.png",
+      "pagina": "https://molinatural.com/producto/freshlypausia-max-forte-50-cap-natural-freshly/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://miproductonatural.com/wp-content/uploads/2026/06/Freshlypausia-Max-Forte-por-560-mg.jpg",
+      "pagina": "https://miproductonatural.com/product/freshlypausia-max-forte-50-capsulas/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/2024/04/7707232091365-1.jpg",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/naturales/otros/freshlypausia-max-forte-50-capsulas-500mg/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow) | fotos: Todas 50 cápsulas, pero varían tapa (roja o blanca) y la leyenda 560 mg."
+}

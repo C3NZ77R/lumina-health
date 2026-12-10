@@ -1,0 +1,42 @@
+{
+  "codigo": "SIS045",
+  "nombre": "Pros Formula Natural Systems x 60 Cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "suplemento",
+  "registro": "SD2018-0004319",
+  "descripcion": "Pros Formula de Millenium Natural Systems es un suplemento dietario en cápsulas con vitamina E, selenio, zinc y fruto de saw palmetto.\n\nPresentación: frasco por 60 cápsulas (60 porciones).\n\nCada cápsula contiene, según la tabla Supplement Facts: vitamina E (dl-alfa tocoferil acetato) 300 UI; selenio (selenito de sodio) 50 mcg; zinc (gluconato de zinc) 10 mg; saw palmetto (Serenoa repens, fruto en polvo) 100 mg. Otros ingredientes: estearato de magnesio vegetal.\n\nModo de uso: adultos, tomar una (1) cápsula al día con las comidas, como suplemento dietario.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños. No usar si el sello protector falta o está roto. Almacenar en su envase original a temperatura inferior a 30 °C.\n\nRegistro sanitario INVIMA: SD2018-0004319\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-pros-formula-60-capsulas-mns/",
+    "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/PROS-FORMULA-X-60-CAPSULAS-VISTA-POSTERIO-SUPPLEMENT-FACT-scaled.webp",
+    "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/PROS-FORMULA-X-60-CAPSULAS-VISTA-POSTERIOR-REGISTRO-SANITARIO-scaled.webp",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20138424"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/PROS-FORMULA-X-60-CAPSULAS-VISTA-FRONTAL-1-scaled.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-pros-formula-60-capsulas-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/PROS-FORMULA-X-60-CAPSULAS-VISTA-POSTERIO-SUPPLEMENT-FACT-scaled.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-pros-formula-60-capsulas-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/PROS-FORMULA-X-60-CAPSULAS-VISTA-POSTERIOR-REGISTRO-SANITARIO-scaled.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-pros-formula-60-capsulas-mns/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/05/Pros-Formula-x-60-Capsulas.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-pros-formula-60-capsulas-mns/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "Fotos 1-3 (frente y dos vistas posteriores x60) están en la biblioteca de medios del sitio oficial, no en la galería de la página; foto 4 sí está en la página."
+}

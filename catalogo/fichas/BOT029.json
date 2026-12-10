@@ -1,0 +1,41 @@
+{
+  "codigo": "BOT029",
+  "nombre": "Vitamina D3 2000 UI Botanitas x 90 Tabletas",
+  "presentacion": "Frasco x 90 tabletas",
+  "tipo": "suplemento",
+  "registro": "SD2021-0004611",
+  "descripcion": "Vitamina D3 2000 UI Botanitas es un suplemento dietario en tabletas masticables con sabor a frutos rojos, elaborado por Laboratorios Medick. Aporta vitamina D3 (colecalciferol).\n\nPresentación: frasco por 90 tabletas.\n\nComposición: cada tableta contiene vitamina D3 2000 UI. Otros ingredientes: almidón de maíz parcialmente pregelatinizado, dióxido de silicio coloidal, estearato de magnesio, sucralosa, sabor frutos rojos y propionato de calcio.\n\nModo de uso: adultos, tomar 1 tableta una vez al día.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Ingestas superiores a 50 microgramos al día de vitamina D pueden causar hipervitaminosis. Manténgase fuera del alcance de los niños. Almacenar a temperatura inferior a 30 °C.\n\nRegistro sanitario INVIMA: SD2021-0004611\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://botanitas.com/products/vitamina-d3-2000-ui-x-90-tabletas",
+    "https://www.drogueriascolsubsidio.com/vitamina-d3-2000-ui-tabletas-botanitas-7703286119857/p",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20175027"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/7_97b6f2e4-7907-4333-b035-1a999565c795.jpg?v=1783625302",
+      "pagina": "https://botanitas.com/products/vitamina-d3-2000-ui-x-90-tabletas"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/8_76a90389-d43f-4612-8224-83f448ed7947.jpg?v=1783625302",
+      "pagina": "https://botanitas.com/products/vitamina-d3-2000-ui-x-90-tabletas"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/183703/7703286119857.jpg?v=638015298932430000",
+      "pagina": "https://www.drogueriascolsubsidio.com/vitamina-d3-2000-ui-tabletas-botanitas-7703286119857/p"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/393927/7703286119857_1_VITAMINA_D3_BOTANITAS_2000UI_CAP.X901.jpg.jpg?v=638798269792370000",
+      "pagina": "https://www.locatelcolombia.com/7703286119857-vitamina-d3-botanitas-2000ui-capsulas-x-90und/p"
+    }
+  ],
+  "peso_kg": 0.05,
+  "largo_cm": 6,
+  "ancho_cm": 5,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "Composición del sitio oficial; modo de uso, advertencias, medidas y peso bruto (48 g) de Droguerías Colsubsidio. No se incluyeron las proclamas de salud que trae Colsubsidio."
+}

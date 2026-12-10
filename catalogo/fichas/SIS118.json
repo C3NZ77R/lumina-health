@@ -1,0 +1,36 @@
+{
+  "codigo": "SIS118",
+  "nombre": "Colostrum + C + C Sabor Vainilla Millenium Natural Systems Polvo x 300 g",
+  "presentacion": "Tarro x 300 g (20 porciones)",
+  "tipo": "alimento",
+  "registro": "RSA-0035159-2024",
+  "descripcion": "Colostrum + C + C es un alimento en polvo a base de coco en polvo, colágeno, calostro, betaglucanos de ganoderma, minerales y vitaminas para preparar bebida, de la marca Millenium Natural Systems. Sabor vainilla.\n\nPresentación: tarro por 300 g, 20 porciones de 15 g.\n\nIngredientes según la etiqueta: coco en polvo (Cocos nucifera), calostro bovino, colágeno hidrolizado, citrato de magnesio, betaglucanos de Ganoderma lucidum, fosfato tribásico de calcio, goma guar, ácido ascórbico (vitamina C), gluconato ferroso, sabor natural a vainilla, ácido cítrico, vitamina B3 (niacina), vitamina B6, vitamina B2, vitamina B1, vitamina D3 y vitamina B12. Por porción preparada (15 g en 240 ml): 43 kcal, 1,1 g de grasa total, 7,9 g de carbohidratos, 1,8 g de fibra dietaria, 0 g de azúcares añadidos y 3,7 g de proteína.\n\nModo de uso: adultos y niños mayores de 4 años, diluir una cucharada dosificadora (15 g) en 240 ml de agua y mezclar bien antes de consumir.\n\nAlmacenamiento: consérvese en lugar seco, a temperatura no mayor a 30 °C. No usar si el sello protector falta o está roto.\n\nRegistro sanitario INVIMA: RSA-0035159-2024",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/alimentos-colostrum-cc-sabor-vainilla-300-g-mns/",
+    "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Colostrum-CC-Sabor-Vainilla-300-g-vista-posterior.webp",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20297771"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Colostrum-CC-Sabor-Vainilla-300-g-vista-frontal-.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/alimentos-colostrum-cc-sabor-vainilla-300-g-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Colostrum-CC-Sabor-Vainilla-300-g-vista-posterior.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/alimentos-colostrum-cc-sabor-vainilla-300-g-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Colostrum-CC-Sabor-Vainilla-300-g-infografia.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/alimentos-colostrum-cc-sabor-vainilla-300-g-mns/"
+    }
+  ],
+  "peso_kg": 0.45,
+  "largo_cm": 11,
+  "ancho_cm": 11,
+  "alto_cm": 12,
+  "estado": "ficha_lista",
+  "nota": "Fotos y datos de la tienda oficial (300 g, sabor vainilla). Cantidades de vitaminas y minerales no legibles en la foto, se omitieron. Peso/medidas estimados para tarro de 300 g."
+}

@@ -1,0 +1,35 @@
+{
+  "codigo": "FUN054",
+  "nombre": "Fibrafrut Psyllium en Polvo Funat x 200 g",
+  "presentacion": "Pote x 200 g",
+  "tipo": "medicamento",
+  "registro": "PFM2020-000229-R2",
+  "descripcion": "Fibrafrut es un producto fitoterapéutico de Funat en polvo para reconstituir a suspensión oral, a base de psyllium, con sabor a frutas.\n\nPresentación: pote por 200 g.\n\nComposición: cada 100 g contiene cascarilla de semillas de psyllium (Plantago psyllium L.) 97 g.\n\nPosología: adicionar una cucharada (15 g) en un vaso (250 mL) de agua o su bebida de preferencia, dos veces al día después de las comidas. Tomar abundante agua después de su administración. Usar por 2 semanas. Uso aprobado: coadyuvante en la reducción de los niveles de colesterol.\n\nAdvertencias de la etiqueta: hipersensibilidad a los componentes de la planta. Embarazo y lactancia. Estados inflamatorios u obstructivos del tracto digestivo. Obstrucción biliar. Precaución en pacientes diabéticos.\n\nRegistro sanitario INVIMA: PFM2020-000229-R2\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://funat.co/producto/fibrafrut-200-g/",
+    "https://funat.co/wp-content/uploads/2021/07/fibrafrut-2.jpg"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/FIBRAFRUT-200GR-1200X1200.jpg",
+      "pagina": "https://funat.co/producto/fibrafrut-200-g/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/fibrafrut-2.jpg",
+      "pagina": "https://funat.co/producto/fibrafrut-200-g/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/25264811/Fibra-Frut-319480_b.jpg?v=639162213759270000",
+      "pagina": "https://secure.carulla.com/fibra-frut-293276/p"
+    }
+  ],
+  "peso_kg": 0.3,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "Se omitió la indicación sobre estreñimiento crónico porque su texto usa una palabra vetada."
+}

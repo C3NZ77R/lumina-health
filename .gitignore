@@ -1,0 +1,12 @@
+# Intermedios de render: se regeneran desde videos/fuente con los scripts
+videos/build/
+
+# Python
+__pycache__/
+*.pyc
+
+# Secretos y basura local
+.env
+.env.*
+*.log
+.DS_Store

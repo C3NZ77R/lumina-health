@@ -1,0 +1,35 @@
+{
+  "codigo": "BOT017",
+  "nombre": "Castaño de Indias Gotas Botanitas 60 ml",
+  "presentacion": "Frasco x 60 ml en gotas",
+  "tipo": "fitoterapeutico",
+  "registro": "PFT2026-0002383-R1",
+  "descripcion": "Castaño de Indias en gotas de la marca Botanitas.\nPresentación: frasco por 60 ml.\nComposición: cada 100 ml contienen 25,0 g de polvo de semillas de castaño de Indias (Aesculus hippocastanum).\nModo de uso: agitar bien antes de usar y consultar a un profesional de la salud.\nAdvertencias: no se recomienda en personas con hipersensibilidad al castaño de Indias, mujeres embarazadas o lactantes ni niños menores de 12 años. Almacenar en un lugar fresco y seco.\n\nRegistro sanitario INVIMA: PFT2026-0002383-R1\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://ecofarma.co/producto/botanitas-castano-de-indias-gt-fx60ml/",
+    "https://botanitas.com/products/castano-de-indias-en-gotas"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/16_11f81a7a-d0d6-494a-ac24-e5d63b1463a0.jpg",
+      "pagina": "https://botanitas.com/products/castano-de-indias-en-gotas"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/17_3a52bcfe-2614-455f-9570-f7ecd45a7f1f.jpg",
+      "pagina": "https://botanitas.com/products/castano-de-indias-en-gotas"
+    },
+    {
+      "archivo": "3.webp",
+      "url": "https://ecofarma.co/wp-content/uploads/2024/11/BOTANITAS-CASTANO-DE-INDIAS-GT-FX60ML-1.webp",
+      "pagina": "https://ecofarma.co/producto/botanitas-castano-de-indias-gt-fx60ml/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

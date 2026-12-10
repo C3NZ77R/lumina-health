@@ -1,0 +1,25 @@
+{
+  "codigo": "FRE174",
+  "nombre": "Jabón Íntimo Urovital Natural Freshly 280 ml",
+  "presentacion": "Frasco x 280 ml",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Jabón Íntimo Urovital es un jabón de higiene íntima de la marca Natural Freshly, de fórmula suave y pH balanceado.\nPresentación: 280 ml.\nComposición: formulado con extracto de cranberry, caléndula y vinagre de manzana.\nModo de uso: aplicar una pequeña cantidad en la zona íntima externa, masajear suavemente y enjuagar con abundante agua. Puede usarse diariamente.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/jabon-intimo-urovital-280ml-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/jabon-intimo-urovital-natural-freshly.webp",
+      "pagina": "https://www.hebevital.com.co/product/jabon-intimo-urovital-280ml-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.4,
+  "largo_cm": 7,
+  "ancho_cm": 5,
+  "alto_cm": 19,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

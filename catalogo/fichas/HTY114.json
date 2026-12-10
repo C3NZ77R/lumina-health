@@ -1,0 +1,53 @@
+{
+  "codigo": "HTY114",
+  "nombre": "Nastrogen Isoflavonas de Soya 800 mg H. America x60",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Nastrogen 800 mg de Healthy America, producto fitoterapéutico a base de isoflavonas de soya.\nPresentación: frasco por 60 cápsulas blandas (softgels).\nComposición: isoflavonas de soya (origen vegetal). Concentración declarada: 800 mg.\nLaboratorio: Healthy America.\nCondición de venta indicada por un distribuidor: producto fitoterapéutico bajo criterio médico.\nPara más información sobre este producto consulte a su médico o especialista.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/nastrogen-800mg-healthy-america-60-softgels/",
+    "https://secure.carulla.com/nastrogen-800-mg-60-softgels-healthy-america-100049004-mp/p",
+    "https://estarbienonline.com/producto/nastrogen-800mg-x-60-softgels-healthy-america/",
+    "https://drogueriaverdeynatural.com/tienda/nastrogen-isoflavones-healthy-am/",
+    "https://secure.carulla.com/nastrogen-healthy-america-800-mg-100013691-mp/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/nastrogen-800-mg-healthy-america-60-softgels-1.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/nastrogen-800mg-healthy-america-60-softgels/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/nastrogen-800-mg-healthy-america-60-softgels-2.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/nastrogen-800mg-healthy-america-60-softgels/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/nastrogen-800-mg-healthy-america-60-softgels-3.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/nastrogen-800mg-healthy-america-60-softgels/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/16379735/nastrogen-800-mg-60-softgels-healthy-america.jpg",
+      "pagina": "https://secure.carulla.com/nastrogen-800-mg-60-softgels-healthy-america-100049004-mp/p"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://estarbienonline.com/wp-content/uploads/2023/09/NASTROGEN.jpg",
+      "pagina": "https://estarbienonline.com/producto/nastrogen-800mg-x-60-softgels-healthy-america/"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/16404965/nastrogen-healthy-america-800-mg.jpg",
+      "pagina": "https://secure.carulla.com/nastrogen-healthy-america-800-mg-100013691-mp/p"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "venta_bajo_formula",
+  "nota": "desde catálogo (workflow)"
+}

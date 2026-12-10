@@ -1,0 +1,43 @@
+{
+  "codigo": "BOT016",
+  "nombre": "Colágeno Hidrolizado + Biotina Botanitas x 60 cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "suplemento",
+  "registro": "SD2018-0004321",
+  "descripcion": "Colágeno Hidrolizado + Biotina con vitamina C, en cápsulas, de la marca Botanitas.\nPresentación: frasco con 60 cápsulas.\nComposición por cápsula: colágeno 500 mg, vitamina C 30 mg y biotina 0,25 mg.\nOtros ingredientes: almidón de maíz, celulosa microcristalina, estearato de magnesio, propilparabeno sódico y metilparabeno sódico.\nModo de uso: adultos, tomar 2 cápsulas en la mañana.\nAdvertencias: no consumir en estado de embarazo y lactancia.\n\nRegistro sanitario INVIMA: SD2018-0004321\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://secure.carulla.com/botanitas-colageno-biotina-vitamina-c-60-capsulas-invima-100341038-mp/p",
+    "https://www.locatelcolombia.com/7703286118508-colageno-hidrolizado---biotina-botanitas-x-60-capsulas/p",
+    "https://misnaturales.com/tienda/colageno-biotina-60-caps-botanitas/",
+    "https://molinatural.com/producto/colageno-con-biotina-60-cap-botanitas/",
+    "https://tiendaonline.puntoscolombia.com/colageno-hidrolizado---biotina-botanitas-x-60-capsulas-848634/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/393944/7703286118508_1_Colageno-Hidrolizado---Biotina-Botanitas-X-60-Capsulas.jpg.jpg",
+      "pagina": "https://www.locatelcolombia.com/7703286118508-colageno-hidrolizado---biotina-botanitas-x-60-capsulas/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/16404873/botanitas-colageno-biotina-vitamina-c-60-capsulas-invima.jpg",
+      "pagina": "https://secure.carulla.com/botanitas-colageno-biotina-vitamina-c-60-capsulas-invima-100341038-mp/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0580-colageno-con-biotina-60-gramos-botanitas-1-frasco-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/colageno-biotina-60-caps-botanitas/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/Diseno-sin-titulo-36-1.png",
+      "pagina": "https://molinatural.com/producto/colageno-con-biotina-60-cap-botanitas/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

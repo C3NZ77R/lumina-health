@@ -1,0 +1,33 @@
+{%- paginate collection.products by 24 -%}
+<div data-section="catalogo">
+  <div class="cat-cab">
+    <div class="wrap">
+      <h1 data-anim>{% if collection.handle == 'all' %}Todos los productos{% else %}{{ collection.title }}{% endif %}</h1>
+      <p class="lede" data-anim>{% if collection.description != blank %}{{ collection.description | strip_html }}{% else %}{{ section.settings.texto }}{% endif %}</p>
+    </div>
+  </div>
+  {% render 'filtros', collection: collection, q: '' %}
+  <div class="cat-lista">
+    <div class="wrap">
+      <p class="card-pre" data-cuenta aria-live="polite" style="margin-bottom:14px">{% if collection.products_count == 1 %}1 producto{% else %}{{ collection.products_count }} productos{% endif %}</p>
+      <div class="rejilla" data-catalogo data-batch>
+        {%- for product in collection.products -%}
+          {%- render 'product-card', product: product -%}
+        {%- endfor -%}
+      </div>
+      {%- if paginate.next -%}
+        <p class="mas" style="text-align:center;margin-top:28px"><a class="btn" href="{{ paginate.next.url }}" data-mas>Ver más</a></p>
+      {%- endif -%}
+      {%- if collection.products_count == 0 -%}
+        <p class="vacio">Todavía no hay productos aquí.</p>
+      {%- endif -%}
+    </div>
+  </div>
+</div>
+{%- endpaginate -%}
+{% schema %}
+{
+  "name": "Catálogo",
+  "settings": [ { "type": "text", "id": "texto", "label": "Texto bajo el título", "default": "Precio final por unidad, con envío incluido. Pagas cuando recibes." } ]
+}
+{% endschema %}

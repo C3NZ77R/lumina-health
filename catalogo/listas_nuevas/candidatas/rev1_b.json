@@ -1,0 +1,1086 @@
+{
+ "LIS021": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "Ancestral Cebolla&Romero 730ml, otra línea/tamaño"
+   ],
+   [
+    2,
+    "Cebolla 425ml, otro tamaño"
+   ]
+  ]
+ },
+ "LIS024": {
+  "ok": [
+   1
+  ],
+  "fuera": [
+   [
+    2,
+    "Ancestral Romero&Miel 730ml"
+   ],
+   [
+    3,
+    "Ancestral Romero&Keratina 730ml"
+   ],
+   [
+    4,
+    "Ancestral Cebolla 730ml"
+   ],
+   [
+    5,
+    "Romero&Quina"
+   ],
+   [
+    6,
+    "Hidroxidil"
+   ],
+   [
+    7,
+    "Ajo y Biotina"
+   ],
+   [
+    8,
+    "Ácido hialurónico"
+   ]
+  ]
+ },
+ "LIS025": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "otro producto, no es cannabis"
+   ],
+   [
+    2,
+    "otro producto"
+   ],
+   [
+    3,
+    "otro producto"
+   ],
+   [
+    4,
+    "otro producto"
+   ],
+   [
+    5,
+    "otro producto"
+   ],
+   [
+    6,
+    "otro producto"
+   ],
+   [
+    7,
+    "otro producto"
+   ],
+   [
+    8,
+    "crema cannabis, no shampoo"
+   ]
+  ]
+ },
+ "LIS026": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "Ancestral 730ml, otra línea/tamaño"
+   ]
+  ]
+ },
+ "LIS027": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "Anticaspa 2en1, otro producto"
+   ]
+  ]
+ },
+ "LIS028": {
+  "ok": [
+   1
+  ],
+  "fuera": [
+   [
+    2,
+    "ampolletas"
+   ],
+   [
+    3,
+    "display de ampolletas"
+   ],
+   [
+    4,
+    "display de ampolletas"
+   ]
+  ]
+ },
+ "LIS029": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "versión For Men negra, otra variante"
+   ],
+   [
+    3,
+    "loción crema"
+   ],
+   [
+    4,
+    "loción crema"
+   ],
+   [
+    5,
+    "tratamiento tarro"
+   ]
+  ]
+ },
+ "LIS030": {
+  "ok": [
+   1
+  ],
+  "fuera": [
+   [
+    2,
+    "Ancestral 730ml"
+   ],
+   [
+    3,
+    "Ancestral 730ml"
+   ],
+   [
+    4,
+    "Ancestral 730ml"
+   ],
+   [
+    5,
+    "Romero&Quina"
+   ],
+   [
+    6,
+    "Hidroxidil"
+   ],
+   [
+    7,
+    "Ajo y Biotina"
+   ],
+   [
+    8,
+    "Ácido hialurónico"
+   ]
+  ]
+ },
+ "LIS031": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "Ancestral Romero&Miel 730ml, otro tamaño"
+   ]
+  ]
+ },
+ "LIS032": {
+  "ok": [
+   4
+  ],
+  "fuera": [
+   [
+    1,
+    "Ancestral 730ml"
+   ],
+   [
+    2,
+    "Hialurónico 425ml"
+   ],
+   [
+    3,
+    "Hialurónico 850ml"
+   ],
+   [
+    5,
+    "Sábila 425ml"
+   ]
+  ]
+ },
+ "LIS033": {
+  "ok": [
+   1
+  ],
+  "fuera": [
+   [
+    2,
+    "spray/otro producto"
+   ],
+   [
+    3,
+    "tratamiento tarro"
+   ]
+  ]
+ },
+ "LIS034": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "no es shampoo petróleo"
+   ],
+   [
+    2,
+    "no es shampoo petróleo"
+   ],
+   [
+    3,
+    "no es shampoo petróleo"
+   ],
+   [
+    4,
+    "no es shampoo petróleo"
+   ],
+   [
+    5,
+    "no es shampoo petróleo"
+   ],
+   [
+    6,
+    "no es shampoo petróleo"
+   ],
+   [
+    7,
+    "no es shampoo petróleo"
+   ],
+   [
+    8,
+    "no es shampoo petróleo"
+   ]
+  ]
+ },
+ "LIS035": {
+  "ok": [
+   2,
+   6,
+   7
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello, no producto"
+   ],
+   [
+    3,
+    "sobres de crema/emulsión"
+   ],
+   [
+    4,
+    "muestra de cabello, no producto"
+   ],
+   [
+    5,
+    "tono 9-1"
+   ],
+   [
+    8,
+    "sobres de emulsión"
+   ]
+  ]
+ },
+ "LIS036": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello, no producto"
+   ],
+   [
+    2,
+    "tono 9-1"
+   ],
+   [
+    3,
+    "sobres"
+   ],
+   [
+    4,
+    "tono 8-1"
+   ],
+   [
+    5,
+    "tono 8-1"
+   ],
+   [
+    6,
+    "sobres"
+   ],
+   [
+    7,
+    "muestra de cabello, no producto"
+   ],
+   [
+    8,
+    "tono 1-11, no 1-1"
+   ]
+  ]
+ },
+ "LIS037": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello, no producto"
+   ],
+   [
+    3,
+    "sobres"
+   ],
+   [
+    4,
+    "muestra de cabello, no producto"
+   ],
+   [
+    5,
+    "tono 9-1"
+   ],
+   [
+    6,
+    "muestra de cabello, no producto"
+   ],
+   [
+    7,
+    "tono 6-68"
+   ],
+   [
+    8,
+    "tono 6-68"
+   ]
+  ]
+ },
+ "LIS038": {
+  "ok": [
+   2,
+   3
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello, no producto"
+   ],
+   [
+    4,
+    "sobres"
+   ],
+   [
+    5,
+    "sobres"
+   ],
+   [
+    6,
+    "muestra de cabello, no producto"
+   ],
+   [
+    7,
+    "tono 3-64"
+   ],
+   [
+    8,
+    "tono 1-0"
+   ]
+  ]
+ },
+ "LIS039": {
+  "ok": [
+   2,
+   3
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello, no producto"
+   ],
+   [
+    4,
+    "sobres"
+   ],
+   [
+    5,
+    "sobres"
+   ],
+   [
+    6,
+    "muestra de cabello, no producto"
+   ],
+   [
+    7,
+    "tono 1-0"
+   ],
+   [
+    8,
+    "tono 1-0"
+   ]
+  ]
+ },
+ "LIS040": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello, no producto"
+   ],
+   [
+    3,
+    "sobres"
+   ],
+   [
+    4,
+    "muestra de cabello, no producto"
+   ],
+   [
+    5,
+    "tono 3-64"
+   ],
+   [
+    6,
+    "muestra de cabello, no producto"
+   ],
+   [
+    7,
+    "tono 4-0"
+   ],
+   [
+    8,
+    "tono 4-0"
+   ]
+  ]
+ },
+ "LIS041": {
+  "ok": [
+   2,
+   3
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello, no producto"
+   ],
+   [
+    4,
+    "sobres"
+   ],
+   [
+    5,
+    "sobres"
+   ],
+   [
+    6,
+    "tinte 5 minutos chocolate"
+   ],
+   [
+    7,
+    "tinte 5 minutos"
+   ],
+   [
+    8,
+    "caja 5 minutos"
+   ]
+  ]
+ },
+ "LIS042": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello, no producto"
+   ],
+   [
+    3,
+    "sobres"
+   ],
+   [
+    4,
+    "tinte 5 minutos"
+   ],
+   [
+    5,
+    "tinte 5 minutos"
+   ],
+   [
+    6,
+    "caja 5 minutos"
+   ],
+   [
+    7,
+    "tinte 5 minutos"
+   ],
+   [
+    8,
+    "muestra de cabello, no producto"
+   ]
+  ]
+ },
+ "LIS043": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "tinte 5 minutos chocolate"
+   ],
+   [
+    2,
+    "tinte 5 minutos"
+   ],
+   [
+    3,
+    "caja 5 minutos"
+   ],
+   [
+    4,
+    "tinte 5 minutos"
+   ],
+   [
+    5,
+    "muestra de cabello, no producto"
+   ],
+   [
+    6,
+    "tono 5-7"
+   ],
+   [
+    7,
+    "tono 5-7"
+   ],
+   [
+    8,
+    "sobres"
+   ]
+  ]
+ },
+ "LIS044": {
+  "ok": [
+   2,
+   3,
+   5
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello, no producto"
+   ],
+   [
+    4,
+    "sobres"
+   ],
+   [
+    6,
+    "sobres"
+   ],
+   [
+    7,
+    "muestra de cabello, no producto"
+   ],
+   [
+    8,
+    "tono 7-43"
+   ]
+  ]
+ },
+ "LIS045": {
+  "ok": [
+   2,
+   3,
+   5
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello, no producto"
+   ],
+   [
+    4,
+    "sobres"
+   ],
+   [
+    6,
+    "sobres"
+   ],
+   [
+    7,
+    "muestra de cabello, no producto"
+   ],
+   [
+    8,
+    "tono 1-0"
+   ]
+  ]
+ },
+ "LIS046": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello, no producto"
+   ],
+   [
+    2,
+    "tono 1-6"
+   ],
+   [
+    3,
+    "sobres"
+   ],
+   [
+    4,
+    "muestra de cabello, no producto"
+   ],
+   [
+    5,
+    "tono 9-1"
+   ],
+   [
+    6,
+    "muestra de cabello, no producto"
+   ],
+   [
+    7,
+    "tono 6-68"
+   ],
+   [
+    8,
+    "tono 6-68"
+   ]
+  ]
+ },
+ "LIS047": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello, no producto"
+   ],
+   [
+    2,
+    "muestra de cabello, no producto"
+   ],
+   [
+    3,
+    "tono 6-68"
+   ],
+   [
+    4,
+    "tono 6-68"
+   ],
+   [
+    5,
+    "sobres"
+   ],
+   [
+    6,
+    "muestra de cabello, no producto"
+   ],
+   [
+    7,
+    "tono 8-2"
+   ],
+   [
+    8,
+    "tono 8-2"
+   ]
+  ]
+ },
+ "LIS048": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello, no producto"
+   ],
+   [
+    3,
+    "sobres"
+   ],
+   [
+    4,
+    "muestra de cabello, no producto"
+   ],
+   [
+    5,
+    "tono 3-64"
+   ],
+   [
+    6,
+    "muestra de cabello, no producto"
+   ],
+   [
+    7,
+    "tono 6-68"
+   ],
+   [
+    8,
+    "tono 6-68"
+   ]
+  ]
+ },
+ "LIS049": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello, no producto"
+   ],
+   [
+    3,
+    "sobres"
+   ],
+   [
+    4,
+    "muestra de cabello, no producto"
+   ],
+   [
+    5,
+    "tono 6-68"
+   ],
+   [
+    6,
+    "tono 6-68"
+   ],
+   [
+    7,
+    "sobres"
+   ],
+   [
+    8,
+    "muestra de cabello, no producto"
+   ]
+  ]
+ },
+ "LIS050": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello, no producto"
+   ],
+   [
+    3,
+    "sobres"
+   ],
+   [
+    4,
+    "muestra de cabello, no producto"
+   ],
+   [
+    5,
+    "tono 6-68"
+   ],
+   [
+    6,
+    "tono 6-68"
+   ],
+   [
+    7,
+    "sobres"
+   ],
+   [
+    8,
+    "muestra de cabello, no producto"
+   ]
+  ]
+ },
+ "LIS051": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello, no producto"
+   ],
+   [
+    3,
+    "sobres"
+   ],
+   [
+    4,
+    "tinte 5 minutos"
+   ],
+   [
+    5,
+    "tinte 5 minutos"
+   ],
+   [
+    6,
+    "caja 5 minutos"
+   ],
+   [
+    7,
+    "tinte 5 minutos"
+   ],
+   [
+    8,
+    "muestra de cabello, no producto"
+   ]
+  ]
+ },
+ "LIS052": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello, no producto"
+   ],
+   [
+    3,
+    "sobres"
+   ],
+   [
+    4,
+    "muestra de cabello, no producto"
+   ],
+   [
+    5,
+    "tono 7-43"
+   ],
+   [
+    6,
+    "tono 7-0"
+   ],
+   [
+    7,
+    "tono 7-0"
+   ],
+   [
+    8,
+    "sobres"
+   ]
+  ]
+ },
+ "LIS053": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello, no producto"
+   ],
+   [
+    2,
+    "tono 6-68"
+   ],
+   [
+    3,
+    "tono 6-68"
+   ],
+   [
+    4,
+    "sobres"
+   ],
+   [
+    5,
+    "muestra de cabello, no producto"
+   ],
+   [
+    6,
+    "tono 6-0"
+   ],
+   [
+    7,
+    "tono 6-0"
+   ],
+   [
+    8,
+    "muestra de cabello, no producto"
+   ]
+  ]
+ },
+ "LIS054": {
+  "ok": [
+   2,
+   3,
+   5
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello, no producto"
+   ],
+   [
+    4,
+    "sobres"
+   ],
+   [
+    6,
+    "sobres"
+   ],
+   [
+    7,
+    "tono 7-43"
+   ],
+   [
+    8,
+    "muestra de cabello, no producto"
+   ]
+  ]
+ },
+ "LIS055": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello, no producto"
+   ],
+   [
+    3,
+    "sobres"
+   ],
+   [
+    4,
+    "muestra de cabello, no producto"
+   ],
+   [
+    5,
+    "tono 7-43"
+   ],
+   [
+    6,
+    "muestra de cabello, no producto"
+   ],
+   [
+    7,
+    "tono 9-1"
+   ],
+   [
+    8,
+    "tono 7-0"
+   ]
+  ]
+ },
+ "LIS056": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello, no producto"
+   ],
+   [
+    3,
+    "sobres"
+   ],
+   [
+    4,
+    "tono 7-43"
+   ],
+   [
+    5,
+    "muestra de cabello, no producto"
+   ],
+   [
+    6,
+    "tono 7-0"
+   ],
+   [
+    7,
+    "tono 7-0"
+   ],
+   [
+    8,
+    "sobres"
+   ]
+  ]
+ },
+ "LIS057": {
+  "ok": [
+   2,
+   3
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello, no producto"
+   ],
+   [
+    4,
+    "sobres"
+   ],
+   [
+    5,
+    "sobres"
+   ],
+   [
+    6,
+    "tono 7-43"
+   ],
+   [
+    7,
+    "muestra de cabello, no producto"
+   ],
+   [
+    8,
+    "tono 3-64"
+   ]
+  ]
+ },
+ "LIS058": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello, no producto"
+   ],
+   [
+    2,
+    "tono 7-43"
+   ],
+   [
+    3,
+    "sobres"
+   ],
+   [
+    4,
+    "tono 7-0"
+   ],
+   [
+    5,
+    "tono 7-0"
+   ],
+   [
+    6,
+    "sobres"
+   ],
+   [
+    7,
+    "muestra de cabello, no producto"
+   ],
+   [
+    8,
+    "tono 7-44"
+   ]
+  ]
+ }
+}

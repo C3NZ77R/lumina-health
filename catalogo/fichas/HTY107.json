@@ -1,0 +1,40 @@
+{
+  "codigo": "HTY107",
+  "nombre": "Triple Omega 3-6-9 1200 mg Healthy America x 120 Softgels",
+  "presentacion": "Frasco x 120 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "SD2019-0004485",
+  "descripcion": "Suplemento dietario en cápsulas blandas (softgels) con aceite de pescado, aceite de linaza, aceite de borraja y vitamina E, de la marca Healthy America (Triple Omega 3-6-9 1200 mg).\n\nPresentación: frasco por 120 cápsulas blandas (40 porciones de 3 cápsulas).\n\nCada porción de 3 cápsulas blandas contiene: aceite de pescado (55% omega 3) 1.200 mg, que aporta EPA 396 mg y DHA 264 mg; aceite de semilla de lino 1.200 mg, que aporta ácido alfa-linolénico (omega 3) 600 mg, ácido linoleico (omega 6) 168 mg y ácido oleico (omega 9) 240 mg; aceite de borraja (20% GLA) 1.200 mg; vitamina E (D-alfa tocoferol) 20 UI.\n\nModo de uso según el fabricante: adultos solamente. Tomar una (1) cápsula blanda 3 veces al día con las comidas principales. No consumir dentro de la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\n\nAdvertencias de la etiqueta: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños. Contiene pescado.\n\nRegistro sanitario INVIMA: SD2019-0004485\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/triple-omega-3-6-9-1200-mg-vitamin-e-flaxseed-oil-borage-seed-oil-fish-oil-120-softgels",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20154692"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1022-1_TRIPLE_OMEGA_3-6-9_1200_MG_120_CAPSULAS_BLANDAS-TRIPLE_OMEGA.jpg?v=1783113733",
+      "pagina": "https://healthy-america.com.co/products/triple-omega-3-6-9-1200-mg-vitamin-e-flaxseed-oil-borage-seed-oil-fish-oil-120-softgels"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1022-2_TRIPLE_OMEGA_3-6-9_1200_MG_120_CAPSULAS_BLANDAS-TRIPLE_OMEGA.jpg?v=1783113733",
+      "pagina": "https://healthy-america.com.co/products/triple-omega-3-6-9-1200-mg-vitamin-e-flaxseed-oil-borage-seed-oil-fish-oil-120-softgels"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1022-3_TRIPLE_OMEGA_3-6-9_1200_MG_120_CAPSULAS_BLANDAS-TRIPLE_OMEGA_3.jpg?v=1783113733",
+      "pagina": "https://healthy-america.com.co/products/triple-omega-3-6-9-1200-mg-vitamin-e-flaxseed-oil-borage-seed-oil-fish-oil-120-softgels"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://olimpica.vteximg.com.br/arquivos/ids/622373/751273770403.jpg",
+      "pagina": "https://www.olimpica.com/triple-omega-3-6-9-frasco-x-120-softgels-751273770403-752936/p"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": ""
+}

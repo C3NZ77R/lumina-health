@@ -1,0 +1,24 @@
+{
+  "codigo": "FUN049",
+  "nombre": "Pure Hydrolyzed proteína whey Funat 5.2 lb",
+  "presentacion": "Envase x 5.2 lb en polvo",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Pure Hydrolyzed de Funat, proteína en polvo elaborada con proteína de suero de leche, que incluye proteína whey hidrolizada.\nPresentación: 5.2 lb, rinde para 67 porciones.\nComposición: contiene naturalmente BCAA y arginina, y está adicionada con glutamina. Sin azúcar añadida.\nModo de uso: agregar un scoop en un shaker con 250 a 300 ml de agua, agitar con fuerza y consumir. Se recomienda prepararla en agua y no en leche.\nAdvertencias: no consumir en caso de alergia a la proteína de suero de leche, intolerancia severa a la lactosa o enfermedades renales; tampoco mujeres lactantes ni niños menores de 8 años.",
+  "fuentes_descripcion": [
+    "https://funat.co/producto/pure-hydrolyzed-5-2-lb/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/pure_hydrolyzed_5-lb-2.jpg",
+      "pagina": "https://funat.co/producto/pure-hydrolyzed-5-2-lb/"
+    }
+  ],
+  "peso_kg": 2.7,
+  "largo_cm": 22,
+  "ancho_cm": 22,
+  "alto_cm": 32,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

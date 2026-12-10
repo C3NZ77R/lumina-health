@@ -1,0 +1,25 @@
+{
+  "codigo": "FRE187",
+  "nombre": "Esencia Floral Alergias Natural Freshly 25 ml",
+  "presentacion": "Frasco x 25 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Esencia Floral Alergias es una esencia floral de la marca Natural Freshly.\nPresentación: envase por 25 ml.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://naturistaacosta.com/producto/esencia-floral-alergias-25ml-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/11/Esencia-Floral-Alergias-25ml-Natural-Freshly.png",
+      "pagina": "https://naturistaacosta.com/producto/esencia-floral-alergias-25ml-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,36 @@
+{
+  "codigo": "FRE001",
+  "nombre": "Aceite para Masajes Cannabis y Árnica Natural Freshly 240ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "cosmetico",
+  "registro": "NSOC76055-16CO",
+  "descripcion": "Aceite para masajes Bio Pronnabis Cannabis Árnica, de la marca Natural Freshly, con aceite de semilla de Cannabis sativa y tocoferol (vitamina E).\nPresentación: frasco de 240 ml.\nIngredientes: Paraffinum Liquidum, Triticum Vulgare Germ Oil, Cannabis Sativa Seed Oil, Tocopherol, BHT, Parfum.\nModo de uso: masajear en la zona deseada hasta su absorción. Usar 2 veces al día.\nAdvertencias: manténgase fuera del alcance de los niños. Consérvese en un lugar seco y fresco.\n\nNotificación sanitario INVIMA: NSOC76055-16CO",
+  "fuentes_descripcion": [
+    "https://www.drogueriascolsubsidio.com/aceite-biopronnabis-canabis-arnica-7707232092584/p",
+    "https://www.locatelcolombia.com/7707232092584-aceite-natural-freshly-arnica-x-240ml/p",
+    "https://tiendaonline.puntoscolombia.com/aceite-natural-freshly-arnica-x-240ml-431092/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/205722/7707232092584-1.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/aceite-biopronnabis-canabis-arnica-7707232092584/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/205723/7707232092584-2.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/aceite-biopronnabis-canabis-arnica-7707232092584/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/224585/7707232092584_1_ACEITE-NATURAL-FRESHLY-CANNABIS-ARNICA-X-240ML.jpg",
+      "pagina": "https://www.locatelcolombia.com/7707232092584-aceite-natural-freshly-arnica-x-240ml/p"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow) | fotos: Foto 3 muestra envase con atomizador y fotos 1-2 con tapa (todas 240 ml): confirmar envase real."
+}

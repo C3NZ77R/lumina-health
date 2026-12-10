@@ -1,0 +1,41 @@
+{
+  "codigo": "HTY104",
+  "nombre": "Zinc Quelado 40 mg Healthy America x 100 tabletas",
+  "presentacion": "100 tabletas",
+  "tipo": "suplemento",
+  "registro": "SD2026-0002047-R1",
+  "descripcion": "Suplemento dietario en tabletas de zinc quelado 40 mg (Chelated Zinc) de la marca Healthy America.\nPresentación: 100 tabletas.\nComposición por tableta: gluconato de zinc 278,7 mg (equivalente a 40 mg de zinc); carbonato de calcio 270 mg (equivalente a 108,1 mg de calcio).\nModo de uso: solo adultos. Tomar 1 tableta al día, preferiblemente con las comidas. No tomar dentro de la hora siguiente al consumo de medicamentos. No exceder la dosis recomendada.\nAdvertencias: No consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2026-0002047-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/751273769070-zinc-healthy-america-40mg-x-100-tabletas/p",
+    "https://healthy-america.com.co/products/chelated-zinc-40-mg-as-zinc-gluconate-278mg-100-tablets",
+    "https://secure.carulla.com/chelated-zinc-healthy-america-40-mg-100145547-mp/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/277962/751273769070_1_ZINC-HEALTHY-AMERICA-40MG-X-100-TABLETAS.jpg",
+      "pagina": "https://www.locatelcolombia.com/751273769070-zinc-healthy-america-40mg-x-100-tabletas/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/881-1_CHELATED_ZINC_40_MG_100_TABLETAS_GLUCONATO_DE_ZINC.jpg",
+      "pagina": "https://healthy-america.com.co/products/chelated-zinc-40-mg-as-zinc-gluconate-278mg-100-tablets"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/881-2_CHELATED_ZINC_40_MG_100_TABLETAS_GLUCONATO_DE_ZINC.jpg",
+      "pagina": "https://healthy-america.com.co/products/chelated-zinc-40-mg-as-zinc-gluconate-278mg-100-tablets"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/881-3_CHELATED_ZINC_40_MG_100_TABLETAS_GLUCONATO_DE_ZINC.jpg",
+      "pagina": "https://healthy-america.com.co/products/chelated-zinc-40-mg-as-zinc-gluconate-278mg-100-tablets"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

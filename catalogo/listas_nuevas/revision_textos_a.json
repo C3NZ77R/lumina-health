@@ -1,0 +1,290 @@
+[
+ {
+  "codigo": "EDV004",
+  "veredicto": "ok",
+  "evidencia": "Texto cotejado con la fuente: presentación, ingredientes, modo de uso y advertencias coinciden; sin palabras de PROHIBIDAS/RECLAMOS ni promesas; registro conforme a invima.csv",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "EDV016",
+  "veredicto": "ok",
+  "evidencia": "Texto cotejado con la fuente: presentación, ingredientes, modo de uso y advertencias coinciden; sin palabras de PROHIBIDAS/RECLAMOS ni promesas; registro conforme a invima.csv",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "EDV022",
+  "veredicto": "ok",
+  "evidencia": "Texto cotejado con la fuente: presentación, ingredientes, modo de uso y advertencias coinciden; sin palabras de PROHIBIDAS/RECLAMOS ni promesas; registro conforme a invima.csv",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "EDV027",
+  "veredicto": "ok",
+  "evidencia": "Texto cotejado con la fuente: presentación, ingredientes, modo de uso y advertencias coinciden; sin palabras de PROHIBIDAS/RECLAMOS ni promesas; registro conforme a invima.csv; bodega 500ML y fuente 500 g (misma cifra, se usa g); Kamastron/Kmastron es solo grafía",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LED014",
+  "veredicto": "corregida",
+  "evidencia": "«Vía de administración: oral» no está en Locatel/Carulla (solo «suplemento dietario a base de magnesio, vitamina D3, calcio y fósforo», 30 cápsulas)",
+  "accion": "Quitada la línea y sustituida por la frase de Locatel"
+ },
+ {
+  "codigo": "LED019",
+  "veredicto": "ok",
+  "evidencia": "Texto cotejado con la fuente: presentación, ingredientes, modo de uso y advertencias coinciden; sin palabras de PROHIBIDAS/RECLAMOS ni promesas; registro conforme a invima.csv",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LED025",
+  "veredicto": "ok",
+  "evidencia": "Texto cotejado con la fuente: presentación, ingredientes, modo de uso y advertencias coinciden; sin palabras de PROHIBIDAS/RECLAMOS ni promesas; registro conforme a invima.csv",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LED026",
+  "veredicto": "ok",
+  "evidencia": "Texto cotejado con la fuente: presentación, ingredientes, modo de uso y advertencias coinciden; sin palabras de PROHIBIDAS/RECLAMOS ni promesas; registro conforme a invima.csv",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS001",
+  "veredicto": "ok",
+  "evidencia": "Texto cotejado con la fuente: presentación, ingredientes, modo de uso y advertencias coinciden; sin palabras de PROHIBIDAS/RECLAMOS ni promesas; registro conforme a invima.csv",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS002",
+  "veredicto": "ok",
+  "evidencia": "Texto cotejado con la fuente: presentación, ingredientes, modo de uso y advertencias coinciden; sin palabras de PROHIBIDAS/RECLAMOS ni promesas; registro conforme a invima.csv",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS003",
+  "veredicto": "corregida",
+  "evidencia": "Fuente: «te ayudara a conservar la humedad»; «ayuda» está en RECLAMOS",
+  "accion": "Reescrito sin «ayuda»"
+ },
+ {
+  "codigo": "LIS005",
+  "veredicto": "ok",
+  "evidencia": "Texto cotejado con la fuente: presentación, ingredientes, modo de uso y advertencias coinciden; sin palabras de PROHIBIDAS/RECLAMOS ni promesas; registro conforme a invima.csv; la fuente y el registro INVIMA nombran «Bálsamo Acondicionador», es un bálsamo, no un acondicionador aparte",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS006",
+  "veredicto": "ok",
+  "evidencia": "Texto cotejado con la fuente: presentación, ingredientes, modo de uso y advertencias coinciden; sin palabras de PROHIBIDAS/RECLAMOS ni promesas; registro conforme a invima.csv; la fuente y el registro INVIMA nombran «Bálsamo Acondicionador», es un bálsamo, no un acondicionador aparte",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS007",
+  "veredicto": "ok",
+  "evidencia": "Texto cotejado con la fuente: presentación, ingredientes, modo de uso y advertencias coinciden; sin palabras de PROHIBIDAS/RECLAMOS ni promesas; registro conforme a invima.csv; la fuente y el registro INVIMA nombran «Bálsamo Acondicionador», es un bálsamo, no un acondicionador aparte",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS008",
+  "veredicto": "ok",
+  "evidencia": "Texto cotejado con la fuente: presentación, ingredientes, modo de uso y advertencias coinciden; sin palabras de PROHIBIDAS/RECLAMOS ni promesas; registro conforme a invima.csv; bodega 260ML y fuente 260 Gr (misma cifra, se usa g)",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS010",
+  "veredicto": "ok",
+  "evidencia": "Texto cotejado con la fuente: presentación, ingredientes, modo de uso y advertencias coinciden; sin palabras de PROHIBIDAS/RECLAMOS ni promesas; registro conforme a invima.csv",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS011",
+  "veredicto": "corregida",
+  "evidencia": "Fuente: «suavizar, nutrir, hidratar y proteger»; «proteger» cae en RECLAMOS (protege*)",
+  "accion": "Quitado «proteger»"
+ },
+ {
+  "codigo": "LIS013",
+  "veredicto": "corregida",
+  "evidencia": "Fuente: «ayuda a controlar el friz»; «ayuda» está en RECLAMOS. Registro NSOC22778-23CO = invima.csv (con)",
+  "accion": "Reescrito «controla el frizz y define rizos y ondas»"
+ },
+ {
+  "codigo": "LIS016",
+  "veredicto": "sin_fuente",
+  "evidencia": "Bodega «CREMA Q10 DIOR X410ML»; la variante «Dior» no aparece en lissia.com.co/producto/crema-con-coenzima-q10 (regla fija del controlador)",
+  "accion": "estado = sin_fuente y motivo en nota"
+ },
+ {
+  "codigo": "LIS021",
+  "veredicto": "ok",
+  "evidencia": "Texto cotejado con la fuente: presentación, ingredientes, modo de uso y advertencias coinciden; sin palabras de PROHIBIDAS/RECLAMOS ni promesas; registro conforme a invima.csv",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS024",
+  "veredicto": "ok",
+  "evidencia": "Texto cotejado con la fuente: presentación, ingredientes, modo de uso y advertencias coinciden; sin palabras de PROHIBIDAS/RECLAMOS ni promesas; registro conforme a invima.csv",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS026",
+  "veredicto": "ok",
+  "evidencia": "Texto cotejado con la fuente: presentación, ingredientes, modo de uso y advertencias coinciden; sin palabras de PROHIBIDAS/RECLAMOS ni promesas; registro conforme a invima.csv",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS027",
+  "veredicto": "ok",
+  "evidencia": "Texto cotejado con la fuente: presentación, ingredientes, modo de uso y advertencias coinciden; sin palabras de PROHIBIDAS/RECLAMOS ni promesas; registro conforme a invima.csv",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS028",
+  "veredicto": "ok",
+  "evidencia": "Texto cotejado con la fuente: presentación, ingredientes, modo de uso y advertencias coinciden; sin palabras de PROHIBIDAS/RECLAMOS ni promesas; registro conforme a invima.csv; «Crece» solo en el nombre, marcado privado",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS029",
+  "veredicto": "ok",
+  "evidencia": "Texto cotejado con la fuente: presentación, ingredientes, modo de uso y advertencias coinciden; sin palabras de PROHIBIDAS/RECLAMOS ni promesas; registro conforme a invima.csv",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS030",
+  "veredicto": "ok",
+  "evidencia": "Texto cotejado con la fuente: presentación, ingredientes, modo de uso y advertencias coinciden; sin palabras de PROHIBIDAS/RECLAMOS ni promesas; registro conforme a invima.csv",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS032",
+  "veredicto": "ok",
+  "evidencia": "Texto cotejado con la fuente: presentación, ingredientes, modo de uso y advertencias coinciden; sin palabras de PROHIBIDAS/RECLAMOS ni promesas; registro conforme a invima.csv",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS033",
+  "veredicto": "ok",
+  "evidencia": "Texto cotejado con la fuente: presentación, ingredientes, modo de uso y advertencias coinciden; sin palabras de PROHIBIDAS/RECLAMOS ni promesas; registro conforme a invima.csv",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS045",
+  "veredicto": "ok",
+  "evidencia": "Tono y código coinciden con el título de la fuente y con la bodega; descripción = texto de la ficha del fabricante sin promesas; sin registro (invima.csv no es con)",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS048",
+  "veredicto": "ok",
+  "evidencia": "Tono y código coinciden con el título de la fuente y con la bodega; descripción = texto de la ficha del fabricante sin promesas; sin registro (invima.csv no es con)",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS049",
+  "veredicto": "ok",
+  "evidencia": "Tono y código coinciden con el título de la fuente y con la bodega; descripción = texto de la ficha del fabricante sin promesas; sin registro (invima.csv no es con)",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS050",
+  "veredicto": "ok",
+  "evidencia": "Tono y código coinciden con el título de la fuente y con la bodega; descripción = texto de la ficha del fabricante sin promesas; sin registro (invima.csv no es con)",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS051",
+  "veredicto": "ok",
+  "evidencia": "Tono y código coinciden con el título de la fuente y con la bodega; descripción = texto de la ficha del fabricante sin promesas; sin registro (invima.csv no es con)",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS052",
+  "veredicto": "ok",
+  "evidencia": "Tono y código coinciden con el título de la fuente y con la bodega; descripción = texto de la ficha del fabricante sin promesas; sin registro (invima.csv no es con)",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS054",
+  "veredicto": "ok",
+  "evidencia": "Tono y código coinciden con el título de la fuente y con la bodega; descripción = texto de la ficha del fabricante sin promesas; sin registro (invima.csv no es con)",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS055",
+  "veredicto": "ok",
+  "evidencia": "Tono y código coinciden con el título de la fuente y con la bodega; descripción = texto de la ficha del fabricante sin promesas; sin registro (invima.csv no es con)",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS056",
+  "veredicto": "ok",
+  "evidencia": "Tono y código coinciden con el título de la fuente y con la bodega; descripción = texto de la ficha del fabricante sin promesas; sin registro (invima.csv no es con)",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS057",
+  "veredicto": "ok",
+  "evidencia": "Tono y código coinciden con el título de la fuente y con la bodega; descripción = texto de la ficha del fabricante sin promesas; sin registro (invima.csv no es con)",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS058",
+  "veredicto": "ok",
+  "evidencia": "Tono y código coinciden con el título de la fuente y con la bodega; descripción = texto de la ficha del fabricante sin promesas; sin registro (invima.csv no es con)",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS059",
+  "veredicto": "ok",
+  "evidencia": "Tono y código coinciden con el título de la fuente y con la bodega; descripción = texto de la ficha del fabricante sin promesas; sin registro (invima.csv no es con)",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS060",
+  "veredicto": "ok",
+  "evidencia": "Tono y código coinciden con el título de la fuente y con la bodega; descripción = texto de la ficha del fabricante sin promesas; sin registro (invima.csv no es con)",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS061",
+  "veredicto": "ok",
+  "evidencia": "Tono y código coinciden con el título de la fuente y con la bodega; descripción = texto de la ficha del fabricante sin promesas; sin registro (invima.csv no es con)",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS062",
+  "veredicto": "corregida",
+  "evidencia": "Título de la fuente: «Tinte en Crema Rubio Ceniza Gris Muy Profundo 8-11»; el nombre había perdido «Rubio»",
+  "accion": "Nombre a «Tinte Rubio Ceniza Gris Muy Prof. 8-11» (38 caracteres)"
+ },
+ {
+  "codigo": "LIS063",
+  "veredicto": "ok",
+  "evidencia": "Tono y código coinciden con el título de la fuente y con la bodega; descripción = texto de la ficha del fabricante sin promesas; sin registro (invima.csv no es con)",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS064",
+  "veredicto": "ok",
+  "evidencia": "Tono y código coinciden con el título de la fuente y con la bodega; descripción = texto de la ficha del fabricante sin promesas; sin registro (invima.csv no es con)",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS065",
+  "veredicto": "ok",
+  "evidencia": "Tono y código coinciden con el título de la fuente y con la bodega; descripción = texto de la ficha del fabricante sin promesas; sin registro (invima.csv no es con)",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS066",
+  "veredicto": "ok",
+  "evidencia": "Tono y código coinciden con el título de la fuente y con la bodega; descripción = texto de la ficha del fabricante sin promesas; sin registro (invima.csv no es con)",
+  "accion": "Sin cambios"
+ },
+ {
+  "codigo": "LIS067",
+  "veredicto": "ok",
+  "evidencia": "Tono y código coinciden con el título de la fuente y con la bodega; descripción = texto de la ficha del fabricante sin promesas; sin registro (invima.csv no es con)",
+  "accion": "Sin cambios"
+ }
+]

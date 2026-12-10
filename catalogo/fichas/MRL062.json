@@ -1,0 +1,32 @@
+{
+  "codigo": "MRL062",
+  "nombre": "Rescate esencia floral Mineralin x 60 cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Rescate, esencia floral de la marca Mineralin en cápsulas, a base de Clemátide, Cerasfire, Heliantemo y Estrella de Belén.\nPresentación: 60 cápsulas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.misvitaminas.com.co/rescate-esencia-floral-60-capsulas-mineralin",
+    "https://misnaturales.com/tienda/rescate-capsulas-x60-esencia-floral-mineralin/",
+    "https://molinatural.com/producto/rescate-60-cap-esencia-floral-mineralin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://cdnx.jumpseller.com/mis-vitaminas/image/73280859/Rescate_esencia_floral_mineralin_mis_vitaminas_producto.webp",
+      "pagina": "https://www.misvitaminas.com.co/rescate-esencia-floral-60-capsulas-mineralin"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/08/188202-rescate-60caps-Mineralin-misnaturales-medellin.png",
+      "pagina": "https://misnaturales.com/tienda/rescate-capsulas-x60-esencia-floral-mineralin/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

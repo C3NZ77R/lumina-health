@@ -1,0 +1,25 @@
+{
+  "codigo": "NMD003",
+  "nombre": "Bilogen Jarabe Ginkgo Biloba Natural Medy 360 ml",
+  "presentacion": "Jarabe 360 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Bilogen de Natural Medy es un jarabe a base de Ginkgo biloba.\nPresentación: líquido de 360 ml.\nComposición: formulado con extracto de Ginkgo biloba. Libre de colorantes y conservantes artificiales.\nModo de uso: adultos, 1 a 2 cucharadas al día, preferiblemente en la mañana. Puede tomarse solo o diluido en agua o jugo.\nAdvertencias: producto para consumo adulto. Revisar la etiqueta antes de consumirlo.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://naturistaacosta.com/producto/bilogen-jarabe-ginkgo-biloba-natural-medy-360-ml/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/08/Bilogen-Jarabe-Ginkgo-Biloba-Natural-Medy-360-ml.png",
+      "pagina": "https://naturistaacosta.com/producto/bilogen-jarabe-ginkgo-biloba-natural-medy-360-ml/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

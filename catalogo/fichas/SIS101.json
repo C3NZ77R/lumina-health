@@ -1,0 +1,36 @@
+{
+  "codigo": "SIS101",
+  "nombre": "Shark Cartilage 750 mg Millenium Natural Systems x 90 Cápsulas",
+  "presentacion": "Frasco x 90 cápsulas",
+  "tipo": "suplemento",
+  "registro": "SD2017-0000076-R1",
+  "descripcion": "Shark Cartilage 750 mg es un suplemento dietario en cápsulas de la marca Millenium Natural Systems, a base de polvo de cartílago de tiburón.\n\nPresentación: frasco por 90 cápsulas (90 porciones de 1 cápsula).\n\nCada cápsula contiene, según la etiqueta: polvo de cartílago de tiburón (Galeocerdo cuvier) 750 mg. Otros ingredientes: estearato de magnesio vegetal.\n\nModo de uso: adultos, tomar una (1) cápsula dos (2) veces al día como suplemento dietario.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños. No usar si el sello protector falta o está roto. Almacenar en su envase original a temperatura inferior a 30 °C.\n\nRegistro sanitario INVIMA: SD2017-0000076-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-shark-cartilage-750-mg-90-capsulas-mns/",
+    "https://tienda.sistemanatural.com/wp-content/uploads/2023/07/Shark-Cartilage-750-mg-x-90-Capsulas-etiqueta-MNS.jpg",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19971242"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/01/Shark-Cartilage-750-mg-x-90-Capsulas-producto-natural-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-shark-cartilage-750-mg-90-capsulas-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/07/Shark-Cartilage-750-mg-x-90-Capsulas-etiqueta-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-shark-cartilage-750-mg-90-capsulas-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/05/Shark-Cartilage-750-mg-x-90-Capsulas-2.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-shark-cartilage-750-mg-90-capsulas-mns/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "Fotos y datos de la tienda oficial (x90): frente, etiqueta extendida y foto ambientada."
+}

@@ -1,0 +1,36 @@
+{
+  "codigo": "HTY035",
+  "nombre": "Fibaxil Healthy America x 120 Cápsulas",
+  "presentacion": "Frasco x 120 cápsulas",
+  "tipo": "suplemento",
+  "registro": "SD2026-0002604-R1",
+  "descripcion": "Fibaxil es un suplemento dietario en cápsulas duras de la marca Healthy America, con psyllium, hierbas y Lactobacillus acidophilus.\n\nPresentación: frasco por 120 cápsulas (60 porciones de 2 cápsulas).\n\nContenido por porción de 2 cápsulas, según la tabla de información nutricional: psyllium (Plantago asiatica) 960 mg; hinojo (Foeniculum vulgare) hojas 30 mg; pectina (Citrus paradisi) 30 mg; semillas de trigo germinado (Triticum aestivum) 30 mg; aloe vera (cristales) 30 mg; genciana raíz (Gentiana lutea) 30 mg; Lactobacillus acidophilus 20 mg.\n\nModo de uso: adultos solamente. Tomar dos (2) cápsulas tres veces al día con las comidas. Tomar este suplemento una hora después de tomar medicamentos. No exceder la dosis recomendada.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2026-0002604-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/fibaxil%E2%84%A2-120-capsules",
+    "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/468-3_FIBAXIL_120_CAPSULAS_DURAS.jpg?v=1783113670",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20047798"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/468-1_FIBAXIL_120_CAPSULAS_DURAS.jpg?v=1783113670",
+      "pagina": "https://healthy-america.com.co/products/fibaxil%E2%84%A2-120-capsules"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/468-2_FIBAXIL_120_CAPSULAS_DURAS.jpg?v=1783113670",
+      "pagina": "https://healthy-america.com.co/products/fibaxil%E2%84%A2-120-capsules"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/468-3_FIBAXIL_120_CAPSULAS_DURAS.jpg?v=1783113670",
+      "pagina": "https://healthy-america.com.co/products/fibaxil%E2%84%A2-120-capsules"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "El sitio oficial muestra el registro sin la renovación (-R1)."
+}

@@ -1,0 +1,35 @@
+{
+  "codigo": "FUN057",
+  "nombre": "Passycalm Gotas Funat x 60 mL",
+  "presentacion": "Frasco gotero x 60 mL",
+  "tipo": "medicamento",
+  "registro": "PFT2022-0002839",
+  "descripcion": "Passycalm es un producto fitoterapéutico de Funat en solución oral (gotas): extracto de valeriana, pasiflora y toronjil.\n\nPresentación: frasco por 60 mL.\n\nComposición: cada 1 mL contiene extracto 1:1 de raíces de valeriana (Valeriana officinalis L.) 83,5 mg, extracto 1:1 de hojas de pasiflora (Passiflora incarnata L.) 53,5 mg y extracto 1:1 de hojas de toronjil (Melissa officinalis L.) 75 mg.\n\nPosología: niños mayores de 12 años y adultos, 25 gotas 3 veces al día. Uso tradicional según la etiqueta: sedante.\n\nAdvertencias de la etiqueta: hipersensibilidad a los componentes de las plantas. Embarazo y lactancia. Menores de tres años; niños de 3 a 12 años bajo supervisión médica. No prolongar su uso por más de dos meses, ya que puede causar dependencia. Personas que requieran ánimo vigilante.\n\nRegistro sanitario INVIMA: PFT2022-0002839\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://funat.co/producto/passycalm-x-60-ml/",
+    "https://funat.co/wp-content/uploads/2023/05/passy-calm-etiqueta-abierta.jpg"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://funat.co/wp-content/uploads/2023/05/passy-calm-frontal.jpg",
+      "pagina": "https://funat.co/producto/passycalm-x-60-ml/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://funat.co/wp-content/uploads/2023/05/passy-calm-etiqueta-abierta.jpg",
+      "pagina": "https://funat.co/producto/passycalm-x-60-ml/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/25729798/Valeriana-FUNAT-Passy-Calm-60-ml-3793279_a.jpg?v=639213789186530000",
+      "pagina": "https://secure.carulla.com/valeriana-funat-passy-calm-60-ml-3238452/p"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": ""
+}

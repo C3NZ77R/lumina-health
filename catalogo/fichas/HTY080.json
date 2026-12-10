@@ -1,0 +1,37 @@
+{
+  "codigo": "HTY080",
+  "nombre": "Shark Cartilage 750 mg Healthy America x 100 Cápsulas",
+  "presentacion": "Frasco x 100 cápsulas",
+  "tipo": "suplemento",
+  "registro": "SD2026-0002082-R1",
+  "descripcion": "Shark Cartilage 750 mg es un suplemento dietario en cápsulas de la marca Healthy America, elaborado con cartílago de tiburón en polvo.\n\nPresentación: frasco por 100 cápsulas. Tamaño de la porción: 1 cápsula; 100 porciones por envase.\n\nCantidad por porción (1 cápsula), según la tabla nutricional: cartílago de tiburón en polvo 750 mg, proveniente de aletas dorsal y pectoral secas de tiburón azul (Prionace glauca) y tiburón oscuro (Carcharhinus obscurus).\n\nModo de uso: producto para adultos, de administración oral. Seguir la porción y las indicaciones impresas en la etiqueta del frasco y no exceder la porción recomendada.\n\nAdvertencias: producto de origen marino (pescado); no consumir en caso de alergia a alguno de sus componentes. Manténgase fuera del alcance de los niños. Consulte a su médico antes de consumir este producto, en especial si toma medicamentos.\n\nRegistro sanitario INVIMA: SD2026-0002082-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/147039320/suplemento-shark-cartilage-750-mg-x-100-capsulas",
+    "https://media.falabella.com/falabellaCO/147039321_02/w=1500",
+    "https://www.locatelcolombia.com/751273771103-shark-cartilage-healthy-america-750mg-x-100-capsulas/p",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20034156"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/147039321_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/147039320/suplemento-shark-cartilage-750-mg-x-100-capsulas"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/147039321_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/147039320/suplemento-shark-cartilage-750-mg-x-100-capsulas"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/409606/751273771103_1_Shark%20Cartilage%20Healthy%20America%20750Mg%20X%20100%20Capsulas.jpg",
+      "pagina": "https://www.locatelcolombia.com/751273771103-shark-cartilage-healthy-america-750mg-x-100-capsulas/p"
+    }
+  ],
+  "peso_kg": 0.144,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 14,
+  "estado": "ficha_lista",
+  "nota": "Composición de la tabla nutricional (imagen en Falabella). Dosis diaria omitida: la tabla dice porción 1 cápsula y el vendedor de Falabella dice 2 al día; no hay foto legible del modo de uso de la etiqueta. Advertencias genéricas, no leídas de la etiqueta. Peso y medidas reales de Locatel."
+}

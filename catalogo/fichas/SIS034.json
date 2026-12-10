@@ -1,0 +1,39 @@
+{
+  "codigo": "SIS034",
+  "nombre": "Maca 500 mg + Vitamina C Natural Systems x 60 Cápsulas",
+  "presentacion": "Envase x 60 cápsulas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Maca 500 mg + Vitamin C es un suplemento dietario en cápsulas de la marca Natural Systems.\nPresentación: envase con 60 cápsulas.\nComposición: maca (500 mg según el nombre del producto) y vitamina C. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-maca-500-mg-vitamin-c-60-capsulas-mns/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/01/Maca-500-mg-Vitamin-C-x-60-Capsulas-producto-natural-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-maca-500-mg-vitamin-c-60-capsulas-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/07/Maca-500-mg-Vitamin-C-x-60-Capsulas-etiqueta-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-maca-500-mg-vitamin-c-60-capsulas-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/04/Maca-500-mg-Vitamin-C-x-60-Capsulas.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-maca-500-mg-vitamin-c-60-capsulas-mns/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/04/Maca-500-mg-Vitamin-C-x-60-Capsulas-2-.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-maca-500-mg-vitamin-c-60-capsulas-mns/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

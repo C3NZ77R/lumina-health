@@ -1,0 +1,36 @@
+{
+  "codigo": "FRE182",
+  "nombre": "BHSN Forte con Biotina Natural Freshly x 100 Cápsulas",
+  "presentacion": "Frasco x 100 cápsulas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "BHSN Forte con Biotina es un suplemento dietario en cápsulas de la marca Natural Freshly.\nPresentación: frasco por 100 cápsulas.\nComposición: biotina, ácido fólico, niacina, vitamina B2 y otras vitaminas del complejo B, zinc, hierro y otros micronutrientes.\nModo de uso: tomar 2 cápsulas al día, preferiblemente con una comida.\nAdvertencias y conservación: mantener fuera del alcance de los niños. Guardar en un lugar fresco y seco, a menos de 30 °C.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/bhsn-forte-biotina-natural-freshly/",
+    "https://misnaturales.com/tienda/bhsn-forte-100-caps-natural-freshly/",
+    "https://drogueriaarcoiris.co/producto/natural-freshly-bhsn-forte/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/BHSN_FORTE_X_100_CAP_con-biotina-natural-freshly.webp",
+      "pagina": "https://www.hebevital.com.co/product/bhsn-forte-biotina-natural-freshly/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0767-Bhsn-Forte-100-caps–-Natural-Freshly-misnaturales-tienda-naturista-medellin-colombia-2.jpg",
+      "pagina": "https://misnaturales.com/tienda/bhsn-forte-100-caps-natural-freshly/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://drogueriaarcoiris.co/wp-content/uploads/2023/09/NATURAL-FRESHLY-BHSN-FORTE.jpg",
+      "pagina": "https://drogueriaarcoiris.co/producto/natural-freshly-bhsn-forte/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "venta_bajo_formula",
+  "nota": "desde catálogo (workflow)"
+}

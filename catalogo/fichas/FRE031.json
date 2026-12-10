@@ -1,0 +1,32 @@
+{
+  "codigo": "FRE031",
+  "nombre": "Ciruelfort Jalea Natural Freshly 180 g",
+  "presentacion": "Frasco de jalea x 180 g",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Ciruelfort Jalea de la marca Natural Freshly, jalea con hojas y frutos de sen.\nPresentación: frasco x 180 g.\nComposición por cada 100 g: sen, polvo de hojas (Cassia angustifolia) 4,4 g; frutos de sen de Alejandría (Cassia angustifolia) 4,2 g; excipientes: pulpa de mango, sacarosa y otros, c.s.p. 100 g.\nModo de uso: adultos, 1½ cucharadita (15 g) preferiblemente al acostarse. Niños mayores de 12 años: 1 cucharadita (10 g) preferiblemente antes de acostarse.\nContraindicaciones: hipersensibilidad a los componentes de la planta, embarazo y lactancia, niños menores de 12 años, estados inflamatorios u obstructivos del tracto digestivo, colitis ulcerosa, colon catártico, hemorroides, estreñimiento crónico, apendicitis, obstrucción biliar, cistitis, estados inflamatorios uterinos e insuficiencia hepática, renal y cardíaca.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/ciruelfor-jalea-laxante-natural-freshly-180g/",
+    "https://misnaturales.com/tienda/ciruelfort-jalea-180-gr-natural-freshly/",
+    "https://naturistaacosta.com/producto/ciruelfort-jalea-180-gr-natural-freshly/",
+    "https://molinatural.com/producto/ciruelfort-ciruela180-gr-laxante-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/CIRUELFOR_JALEA_LAXANTE_X_natural-freshly.webp",
+      "pagina": "https://www.hebevital.com.co/product/ciruelfor-jalea-laxante-natural-freshly-180g/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0771-Ciruelfort-Jalea-180-gr–Natural-Freshly-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/ciruelfort-jalea-180-gr-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.3,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 10,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow) | fotos: Foto 3 muestra 300 g en vez de 180 g."
+}

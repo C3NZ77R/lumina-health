@@ -1,0 +1,180 @@
+BIO040	ok	Mercado Libre
+FIT030	ok	Mercado Libre
+FRE027	ok	Mercado Libre
+FRE083	ok	Mercado Libre
+FRE150	ok	Mercado Libre
+LIS021	ok	Mercado Libre
+3QS001	sin_foto	no está en Mercado Libre con misma marca y presentación
+3QS003	sin_foto	ML: solo versión lata (CGNO), no la de plástico
+3QS004	sin_foto	no está en Mercado Libre con misma marca y presentación
+3QS005	sin_foto	no está en Mercado Libre con misma marca y presentación
+3QS007	sin_foto	no está en Mercado Libre con misma marca y presentación
+3QS009	sin_foto	no está en Mercado Libre con misma marca y presentación
+3QS013	sin_foto	no está en Mercado Libre con misma marca y presentación
+3QS014	sin_foto	no está en Mercado Libre con misma marca y presentación
+3QS015	sin_foto	no está en Mercado Libre con misma marca y presentación
+3QS018	sin_foto	no está en Mercado Libre con misma marca y presentación
+3QS019	sin_foto	no está en Mercado Libre con misma marca y presentación
+3QS020	sin_foto	no está en Mercado Libre con misma marca y presentación
+3QS021	sin_foto	no está en Mercado Libre con misma marca y presentación
+3QS023	sin_foto	no está en Mercado Libre con misma marca y presentación
+3QS024	sin_foto	no está en Mercado Libre con misma marca y presentación
+3QS025	sin_foto	no está en Mercado Libre con misma marca y presentación
+3QS026	sin_foto	no está en Mercado Libre con misma marca y presentación
+3QS027	sin_foto	no está en Mercado Libre con misma marca y presentación
+3QS028	sin_foto	no está en Mercado Libre con misma marca y presentación
+BIO031	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT020	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT021	sin_foto	ML: Ansias es marca Medick, no Botanitas
+BOT022	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT023	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT024	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT031	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT033	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT034	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT035	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT036	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT039	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT040	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT041	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT046	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT050	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT051	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT052	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT054	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT060	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT063	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT070	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT071	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT072	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT073	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT074	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT082	sin_foto	no está en Mercado Libre con misma marca y presentación
+BOT084	sin_foto	no está en Mercado Libre con misma marca y presentación
+FIT004	sin_foto	no está en Mercado Libre con misma marca y presentación
+FIT016	sin_foto	no está en Mercado Libre con misma marca y presentación
+FIT018	sin_foto	no está en Mercado Libre con misma marca y presentación
+FIT019	sin_foto	no está en Mercado Libre con misma marca y presentación
+FIT020	sin_foto	no está en Mercado Libre con misma marca y presentación
+FIT023	sin_foto	no está en Mercado Libre con misma marca y presentación
+FIT025	sin_foto	no está en Mercado Libre con misma marca y presentación
+FIT027	sin_foto	ML: foto menor de 600 px
+FIT029	sin_foto	no está en Mercado Libre con misma marca y presentación
+FRE010	sin_foto	no está en Mercado Libre con misma marca y presentación
+FRE025	sin_foto	no está en Mercado Libre con misma marca y presentación
+FRE029	sin_foto	ML: foto de ambiente, sin foto sobre blanco
+FRE036	sin_foto	no está en Mercado Libre con misma marca y presentación
+FRE039	sin_foto	no está en Mercado Libre con misma marca y presentación
+FRE042	sin_foto	no está en Mercado Libre con misma marca y presentación
+FRE044	sin_foto	no está en Mercado Libre con misma marca y presentación
+FRE099	sin_foto	no está en Mercado Libre con misma marca y presentación
+FRE137	sin_foto	no está en Mercado Libre con misma marca y presentación
+FRE140	sin_foto	no está en Mercado Libre con misma marca y presentación
+FRE141	sin_foto	no está en Mercado Libre con misma marca y presentación
+FRE142	sin_foto	no está en Mercado Libre con misma marca y presentación
+FRE143	sin_foto	no está en Mercado Libre con misma marca y presentación
+FRE144	sin_foto	no está en Mercado Libre con misma marca y presentación
+FRE163	sin_foto	no está en Mercado Libre con misma marca y presentación
+FRE164	sin_foto	no está en Mercado Libre con misma marca y presentación
+FRE166	sin_foto	no está en Mercado Libre con misma marca y presentación
+FRE174	sin_foto	no está en Mercado Libre con misma marca y presentación
+FRE214	sin_foto	no está en Mercado Libre con misma marca y presentación
+FUN004	sin_foto	no está en Mercado Libre con misma marca y presentación
+FUN008	sin_foto	no está en Mercado Libre con misma marca y presentación
+FUN014	sin_foto	no está en Mercado Libre con misma marca y presentación
+FUN015	sin_foto	no está en Mercado Libre con misma marca y presentación
+FUN018	sin_foto	no está en Mercado Libre con misma marca y presentación
+FUN019	sin_foto	no está en Mercado Libre con misma marca y presentación
+FUN022	sin_foto	no está en Mercado Libre con misma marca y presentación
+FUN025	sin_foto	no está en Mercado Libre con misma marca y presentación
+FUN029	sin_foto	no está en Mercado Libre con misma marca y presentación
+FUN031	sin_foto	no está en Mercado Libre con misma marca y presentación
+FUN039	sin_foto	no está en Mercado Libre con misma marca y presentación
+FUN042	sin_foto	no está en Mercado Libre con misma marca y presentación
+FUN059	sin_foto	no está en Mercado Libre con misma marca y presentación
+FUN061	sin_foto	no está en Mercado Libre con misma marca y presentación
+FUN065	sin_foto	no está en Mercado Libre con misma marca y presentación
+FUN076	sin_foto	no está en Mercado Libre con misma marca y presentación
+FUN080	sin_foto	no está en Mercado Libre con misma marca y presentación
+HTY002	sin_foto	no está en Mercado Libre con misma marca y presentación
+HTY070	sin_foto	no está en Mercado Libre con misma marca y presentación
+JQN024	sin_foto	no está en Mercado Libre con misma marca y presentación
+JQN039	sin_foto	ML: solo 20 ml, no 30 ml
+JQN044	sin_foto	no está en Mercado Libre con misma marca y presentación
+JQN050	sin_foto	no está en Mercado Libre con misma marca y presentación
+JQN052	sin_foto	ML: solo x60, no x50
+JQN054	sin_foto	ML: solo 20 ml, no 30 ml
+JQN063	sin_foto	no está en Mercado Libre con misma marca y presentación
+JQN065	sin_foto	no está en Mercado Libre con misma marca y presentación
+JQN075	sin_foto	no está en Mercado Libre con misma marca y presentación
+JQN076	sin_foto	no está en Mercado Libre con misma marca y presentación
+JQN077	sin_foto	no está en Mercado Libre con misma marca y presentación
+JQN078	sin_foto	no está en Mercado Libre con misma marca y presentación
+JQN082	sin_foto	no está en Mercado Libre con misma marca y presentación
+JQN093	sin_foto	no está en Mercado Libre con misma marca y presentación
+JQN095	sin_foto	no está en Mercado Libre con misma marca y presentación
+JQN098	sin_foto	no está en Mercado Libre con misma marca y presentación
+JQN102	sin_foto	no está en Mercado Libre con misma marca y presentación
+JQN104	sin_foto	no está en Mercado Libre con misma marca y presentación
+LIS043	sin_foto	no está en Mercado Libre con misma marca y presentación
+LIS046	sin_foto	no está en Mercado Libre con misma marca y presentación
+LIS047	sin_foto	no está en Mercado Libre con misma marca y presentación
+LIS053	sin_foto	no está en Mercado Libre con misma marca y presentación
+LIS057	sin_foto	no está en Mercado Libre con misma marca y presentación
+LIS058	sin_foto	no está en Mercado Libre con misma marca y presentación
+LIS062	sin_foto	no está en Mercado Libre con misma marca y presentación
+LIS072	sin_foto	no está en Mercado Libre con misma marca y presentación
+LIS074	sin_foto	no está en Mercado Libre con misma marca y presentación
+LIS075	sin_foto	no está en Mercado Libre con misma marca y presentación
+LIS078	sin_foto	no está en Mercado Libre con misma marca y presentación
+LIS081	sin_foto	ML: foto menor de 600 px
+LIS092	sin_foto	no está en Mercado Libre con misma marca y presentación
+LIS098	sin_foto	no está en Mercado Libre con misma marca y presentación
+LIS127	sin_foto	no está en Mercado Libre con misma marca y presentación
+MRL002	sin_foto	no está en Mercado Libre con misma marca y presentación
+MRL041	sin_foto	no está en Mercado Libre con misma marca y presentación
+MRL046	sin_foto	no está en Mercado Libre con misma marca y presentación
+MRL068	sin_foto	no está en Mercado Libre con misma marca y presentación
+NLB014	sin_foto	no está en Mercado Libre con misma marca y presentación
+NLB015	sin_foto	no está en Mercado Libre con misma marca y presentación
+NLB016	sin_foto	no está en Mercado Libre con misma marca y presentación
+NLB018	sin_foto	no está en Mercado Libre con misma marca y presentación
+NLB020	sin_foto	no está en Mercado Libre con misma marca y presentación
+NLB022	sin_foto	no está en Mercado Libre con misma marca y presentación
+NLB036	sin_foto	no está en Mercado Libre con misma marca y presentación
+NLB037	sin_foto	no está en Mercado Libre con misma marca y presentación
+NLB038	sin_foto	no está en Mercado Libre con misma marca y presentación
+NLB039	sin_foto	no está en Mercado Libre con misma marca y presentación
+NLB041	sin_foto	no está en Mercado Libre con misma marca y presentación
+NLB042	sin_foto	no está en Mercado Libre con misma marca y presentación
+NLB043	sin_foto	no está en Mercado Libre con misma marca y presentación
+NLB044	sin_foto	no está en Mercado Libre con misma marca y presentación
+NLB048	sin_foto	no está en Mercado Libre con misma marca y presentación
+NLB050	sin_foto	ML: solo bolsa 450 g, no caja de sachets
+NLB052	sin_foto	no está en Mercado Libre con misma marca y presentación
+NLB055	sin_foto	no está en Mercado Libre con misma marca y presentación
+NLB058	sin_foto	no está en Mercado Libre con misma marca y presentación
+NMD004	sin_foto	no está en Mercado Libre con misma marca y presentación
+NMD005	sin_foto	no está en Mercado Libre con misma marca y presentación
+NMD006	sin_foto	ML: solo x800 g, no ampollas
+NMD008	sin_foto	no está en Mercado Libre con misma marca y presentación
+NMD051	sin_foto	no está en Mercado Libre con misma marca y presentación
+NMD052	sin_foto	no está en Mercado Libre con misma marca y presentación
+NTF017	sin_foto	no está en Mercado Libre con misma marca y presentación
+NTF022	sin_foto	no está en Mercado Libre con misma marca y presentación
+NTF025	sin_foto	no está en Mercado Libre con misma marca y presentación
+NTF031	sin_foto	no está en Mercado Libre con misma marca y presentación
+NTF033	sin_foto	ML: solo 60 ml, no 35 ml
+NTF038	sin_foto	no está en Mercado Libre con misma marca y presentación
+SIS003	sin_foto	no está en Mercado Libre con misma marca y presentación
+SIS018	sin_foto	no está en Mercado Libre con misma marca y presentación
+SIS030	sin_foto	no está en Mercado Libre con misma marca y presentación
+SIS039	sin_foto	no está en Mercado Libre con misma marca y presentación
+SIS054	sin_foto	no está en Mercado Libre con misma marca y presentación
+SIS068	sin_foto	no está en Mercado Libre con misma marca y presentación
+SIS069	sin_foto	no está en Mercado Libre con misma marca y presentación
+SIS070	sin_foto	no está en Mercado Libre con misma marca y presentación
+SIS087	sin_foto	no está en Mercado Libre con misma marca y presentación
+SIS094	sin_foto	no está en Mercado Libre con misma marca y presentación
+SIS100	sin_foto	no está en Mercado Libre con misma marca y presentación
+SIS108	sin_foto	no está en Mercado Libre con misma marca y presentación

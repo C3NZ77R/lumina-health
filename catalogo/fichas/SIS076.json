@@ -1,0 +1,41 @@
+{
+  "codigo": "SIS076",
+  "nombre": "Antioxiplus Minerals Millenium Natural Systems x 60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "SD2018-0004235",
+  "descripcion": "Antioxiplus Minerals es un suplemento dietario en cápsulas blandas de la marca Millenium Natural Systems, con vitaminas, minerales, astaxantina, luteína y L-glutatión.\n\nPresentación: frasco por 60 cápsulas blandas (60 porciones).\n\nContenido por cápsula blanda, según la tabla Supplement Facts: vitamina A (acetato) 5.000 UI; vitamina E (dl-alfa tocoferil) 30 UI; vitamina C (ácido ascórbico) 250 mg; zinc (óxido de zinc) 7,5 mg; cobre (óxido cúprico) 1 mg; selenio (selenito de sodio) 15 mcg; manganeso (sulfato de manganeso) 1,5 mg; astaxantina 25 mg; luteína 50 mg; L-glutatión 20 mg. Otros ingredientes: aceite de girasol, cápsula de gelatina vegetal.\n\nModo de uso: adultos, tomar una (1) cápsula blanda al día con una de las comidas.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños. No usar si el sello protector falta o está roto.\n\nRegistro sanitario INVIMA: SD2018-0004235\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-antioxiplus-minerals-60-softgels-mns/",
+    "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Antioxiplus-Minerals-x-60-Softgels-vista-posterior.webp",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20130266"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Antioxiplus-Minerals-x-60-Softgels-Vista-frontal.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-antioxiplus-minerals-60-softgels-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Antioxiplus-Minerals-x-60-Softgels-vista-posterior.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-antioxiplus-minerals-60-softgels-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Antioxiplus-Minerals-x-60-Softgels-foto-ambientada.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-antioxiplus-minerals-60-softgels-mns/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/05/Antioxiplus-Minerals-x-60-Softgels.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-antioxiplus-minerals-60-softgels-mns/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "Fotos de la tienda oficial. Se descartó la infografía oficial porque atribuye efectos sobre enfermedades; se usó en su lugar la foto ambientada y la etiqueta extendida (2023) del mismo x60."
+}

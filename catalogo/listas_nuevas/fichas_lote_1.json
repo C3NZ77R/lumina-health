@@ -1,0 +1,486 @@
+[
+ {
+  "codigo": "EDV004",
+  "bodega": "FULL MACH JRB X500ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular de la marca sin confirmar en etiqueta (ver titulares.json); sin cruce posible; preguntar a la bodega"
+  },
+  "paginas": [
+   "https://naturistaacosta.com/producto/full-mach-500ml-edervit/"
+  ]
+ },
+ {
+  "codigo": "EDV015",
+  "bodega": "VIT BIN X 700GR",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular de la marca sin confirmar en etiqueta (ver titulares.json); sin cruce posible; preguntar a la bodega"
+  },
+  "paginas": [
+   "https://naturistaacosta.com/producto/vitacerebrina-vita-francesa-10ux15-ml-y-20-tabletas-edervit/"
+  ]
+ },
+ {
+  "codigo": "EDV016",
+  "bodega": "COLAGENO EDERCOLAG *700gr EDERVIT",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular de la marca sin confirmar en etiqueta (ver titulares.json); sin cruce posible; preguntar a la bodega"
+  },
+  "paginas": [
+   "https://www.falabella.com.co/falabella-co/product/148063300/Colageno-Hidrolizado-Edercolag-700gr-con-Cloruro-de-Magnesio"
+  ]
+ },
+ {
+  "codigo": "EDV018",
+  "bodega": "FULL 100 X 500ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular de la marca sin confirmar en etiqueta (ver titulares.json); sin cruce posible; preguntar a la bodega"
+  },
+  "paginas": [
+   "https://naturistaacosta.com/producto/full-mach-500ml-edervit/"
+  ]
+ },
+ {
+  "codigo": "EDV019",
+  "bodega": "CALUSTRON EDERVIT X 700GR",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular de la marca sin confirmar en etiqueta (ver titulares.json); sin cruce posible; preguntar a la bodega"
+  },
+  "paginas": [
+   "https://naturistaacosta.com/producto/champiedra-jarabe-400ml-edervit/",
+   "https://naturistaacosta.com/producto/full-mach-500ml-edervit/",
+   "https://naturistaacosta.com/producto/higalax-jarabe-400ml-purgante-edervit/",
+   "https://naturistaacosta.com/producto/vitacerebrina-vita-francesa-10ux15-ml-y-20-tabletas-edervit/"
+  ]
+ },
+ {
+  "codigo": "EDV020",
+  "bodega": "CARICAL X 400GR EDERVIT",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular de la marca sin confirmar en etiqueta (ver titulares.json); sin cruce posible; preguntar a la bodega"
+  },
+  "paginas": [
+   "https://naturistaacosta.com/producto/champiedra-jarabe-400ml-edervit/",
+   "https://naturistaacosta.com/producto/full-mach-500ml-edervit/",
+   "https://naturistaacosta.com/producto/higalax-jarabe-400ml-purgante-edervit/",
+   "https://naturistaacosta.com/producto/vitacerebrina-vita-francesa-10ux15-ml-y-20-tabletas-edervit/"
+  ]
+ },
+ {
+  "codigo": "EDV021",
+  "bodega": "CARICAL X 700GR EDERVIT",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular de la marca sin confirmar en etiqueta (ver titulares.json); sin cruce posible; preguntar a la bodega"
+  },
+  "paginas": [
+   "https://naturistaacosta.com/producto/champiedra-jarabe-400ml-edervit/",
+   "https://naturistaacosta.com/producto/full-mach-500ml-edervit/",
+   "https://naturistaacosta.com/producto/higalax-jarabe-400ml-purgante-edervit/",
+   "https://naturistaacosta.com/producto/vitacerebrina-vita-francesa-10ux15-ml-y-20-tabletas-edervit/"
+  ]
+ },
+ {
+  "codigo": "EDV022",
+  "bodega": "COLAGENO MARINO EDERVIT X 1000GR",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular de la marca sin confirmar en etiqueta (ver titulares.json); sin cruce posible; preguntar a la bodega"
+  },
+  "paginas": [
+   "https://naturistaacosta.com/producto/colageno-hidrolizado-marino-1000g-edervit/",
+   "https://www.falabella.com.co/falabella-co/product/157150993/colageno-hidrolizado-marino-1000g-edervit"
+  ]
+ },
+ {
+  "codigo": "EDV023",
+  "bodega": "MEVISURE EDERVIT X 700GR",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular de la marca sin confirmar en etiqueta (ver titulares.json); sin cruce posible; preguntar a la bodega"
+  },
+  "paginas": [
+   "https://naturistaacosta.com/producto/champiedra-jarabe-400ml-edervit/",
+   "https://naturistaacosta.com/producto/full-mach-500ml-edervit/",
+   "https://naturistaacosta.com/producto/higalax-jarabe-400ml-purgante-edervit/",
+   "https://naturistaacosta.com/producto/vitacerebrina-vita-francesa-10ux15-ml-y-20-tabletas-edervit/"
+  ]
+ },
+ {
+  "codigo": "EDV024",
+  "bodega": "TRIGOSAMINA X 90CAP EDERVIT",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular de la marca sin confirmar en etiqueta (ver titulares.json); sin cruce posible; preguntar a la bodega"
+  },
+  "paginas": [
+   "https://naturistaacosta.com/producto/champiedra-jarabe-400ml-edervit/",
+   "https://naturistaacosta.com/producto/colageno-hidrolizado-marino-1000g-edervit/",
+   "https://naturistaacosta.com/producto/full-mach-500ml-edervit/",
+   "https://naturistaacosta.com/producto/higalax-jarabe-400ml-purgante-edervit/",
+   "https://secure.carulla.com/kmastrong-malteada-edervit-x-500-gramos-100040830-mp/p"
+  ]
+ },
+ {
+  "codigo": "EDV026",
+  "bodega": "COTREM CLORURO MAGNESIO X 700GR",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular de la marca sin confirmar en etiqueta (ver titulares.json); sin cruce posible; preguntar a la bodega"
+  },
+  "paginas": [
+   "https://www.falabella.com.co/falabella-co/product/148063300/Colageno-Hidrolizado-Edercolag-700gr-con-Cloruro-de-Magnesio"
+  ]
+ },
+ {
+  "codigo": "EDV027",
+  "bodega": "KAMASTRON *500ML EDERVIT",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular de la marca sin confirmar en etiqueta (ver titulares.json); sin cruce posible; preguntar a la bodega"
+  },
+  "paginas": [
+   "https://naturistaacosta.com/producto/colageno-hidrolizado-marino-1000g-edervit/",
+   "https://naturistaacosta.com/producto/full-mach-500ml-edervit/",
+   "https://secure.carulla.com/kmastrong-malteada-edervit-x-500-gramos-100040830-mp/p",
+   "https://www.falabella.com.co/falabella-co/product/157769943/kmastron-malteada-edervit-x-500-gramos"
+  ]
+ },
+ {
+  "codigo": "EDV028",
+  "bodega": "ULTRACBRIN EDERVIT *10amp",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular de la marca sin confirmar en etiqueta (ver titulares.json); sin cruce posible; preguntar a la bodega"
+  },
+  "paginas": [
+   "https://naturistaacosta.com/producto/champiedra-jarabe-400ml-edervit/",
+   "https://naturistaacosta.com/producto/colageno-hidrolizado-marino-1000g-edervit/",
+   "https://naturistaacosta.com/producto/full-mach-500ml-edervit/",
+   "https://naturistaacosta.com/producto/higalax-jarabe-400ml-purgante-edervit/",
+   "https://secure.carulla.com/kmastrong-malteada-edervit-x-500-gramos-100040830-mp/p"
+  ]
+ },
+ {
+  "codigo": "EDV029",
+  "bodega": "AGRAKYDS JARABE EDERVIT *400ml",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular de la marca sin confirmar en etiqueta (ver titulares.json); sin cruce posible; preguntar a la bodega"
+  },
+  "paginas": [
+   "https://naturistaacosta.com/producto/champiedra-jarabe-400ml-edervit/",
+   "https://naturistaacosta.com/producto/colageno-hidrolizado-marino-1000g-edervit/",
+   "https://naturistaacosta.com/producto/higalax-jarabe-400ml-purgante-edervit/",
+   "https://secure.carulla.com/kmastrong-malteada-edervit-x-500-gramos-100040830-mp/p"
+  ]
+ },
+ {
+  "codigo": "LED014",
+  "bodega": "CLORURO MAGNESIO LEDMAR X30 CAP",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular de la marca sin confirmar en etiqueta (ver titulares.json); sin cruce posible; preguntar a la bodega"
+  },
+  "paginas": [
+   "https://secure.carulla.com/cloruro-magnesio-ledmar-vit-d-caj-30-un-102689202-mp/p",
+   "https://www.locatelcolombia.com/7707016404251-magnesio-vitamina-d3-calcio-fosforo-ledmar-x-30-capsulas/p"
+  ]
+ },
+ {
+  "codigo": "LED016",
+  "bodega": "CREMA ANTICELULITIS LEDMAR",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular de la marca sin confirmar en etiqueta (ver titulares.json); sin cruce posible; preguntar a la bodega"
+  },
+  "paginas": [
+   "https://secure.carulla.com/bolsa-de-lona-de-algodon-ledmark-outback-color-negro-100979759-mp/p",
+   "https://secure.carulla.com/cloruro-magnesio-ledmar-vit-d-caj-30-un-102689202-mp/p",
+   "https://secure.carulla.com/prosled-ledmar-fra-60-u-100710799-mp/p",
+   "https://www.locatelcolombia.com/7707016404251-magnesio-vitamina-d3-calcio-fosforo-ledmar-x-30-capsulas/p"
+  ]
+ },
+ {
+  "codigo": "LED019",
+  "bodega": "EMULSION LEDMAR X250 ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular de la marca sin confirmar en etiqueta (ver titulares.json); sin cruce posible; preguntar a la bodega"
+  },
+  "paginas": [
+   "https://secure.carulla.com/cloruro-magnesio-ledmar-vit-d-caj-30-un-102689202-mp/p",
+   "https://secure.carulla.com/prosled-ledmar-fra-60-u-100710799-mp/p",
+   "https://vidanut.com/producto/emilsion-250gr/",
+   "https://www.locatelcolombia.com/7707016404251-magnesio-vitamina-d3-calcio-fosforo-ledmar-x-30-capsulas/p"
+  ]
+ },
+ {
+  "codigo": "LED024",
+  "bodega": "LIVERBYL JRB X240 ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular de la marca sin confirmar en etiqueta (ver titulares.json); sin cruce posible; preguntar a la bodega"
+  },
+  "paginas": [
+   "https://vidanut.com/producto/liverbyl-jarabe-240-ml-ledmar/"
+  ]
+ },
+ {
+  "codigo": "LED025",
+  "bodega": "NEUROLIFE JRB X360ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular de la marca sin confirmar en etiqueta (ver titulares.json); sin cruce posible; preguntar a la bodega"
+  },
+  "paginas": [
+   "https://vidanut.com/producto/neurolife-30-capsulas/",
+   "https://vidanut.com/producto/neurolife-x360ml-ledmar/"
+  ]
+ },
+ {
+  "codigo": "LED026",
+  "bodega": "NEUROLIFE X30CAP",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular de la marca sin confirmar en etiqueta (ver titulares.json); sin cruce posible; preguntar a la bodega"
+  },
+  "paginas": [
+   "https://vidanut.com/producto/neurolife-30-capsulas/",
+   "https://vidanut.com/producto/neurolife-x360ml-ledmar/"
+  ]
+ },
+ {
+  "codigo": "LED043",
+  "bodega": "NEW TABS VITAMINA C *30tab LEDMAR",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "titular de la marca sin confirmar en etiqueta (ver titulares.json); sin cruce posible; preguntar a la bodega"
+  },
+  "paginas": [
+   "https://www.locatelcolombia.com/7707016404251-magnesio-vitamina-d3-calcio-fosforo-ledmar-x-30-capsulas/p"
+  ]
+ },
+ {
+  "codigo": "LIS001",
+  "bodega": "ACEITE DE ALMENDRAS LISSIA X115ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "NSOC42389-11CO",
+   "tipo": "cosmetico",
+   "vence": "2028-01-20",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20033663",
+   "nota": "NSO: nombre y variante coinciden con el dato abierto (único candidato); tamaño por confirmar en la foto de la etiqueta (Tarea 7) | controlador 28/11: nombre en INVIMA distinto/más largo que el de la bodega: confirmar con etiqueta"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/aceite-de-almendras-y-semillas-de-uva/"
+  ]
+ },
+ {
+  "codigo": "LIS002",
+  "bodega": "ACEITE DE COCO LISSIA X115ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/aceite-de-coco/"
+  ]
+ },
+ {
+  "codigo": "LIS003",
+  "bodega": "ACEITE MANO DE RES LISSIA X115ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/aceite-mano-de-res-2/",
+   "https://lissia.com.co/producto/balsamo-con-aceite-mano-de-res/",
+   "https://lissia.com.co/producto/tratamiento-con-aceite-mano-de-res/"
+  ]
+ },
+ {
+  "codigo": "LIS004",
+  "bodega": "ACOND KERATINA X560ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "NSOC77865-17CO",
+   "tipo": "cosmetico",
+   "vence": "2030-11-22",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20124876",
+   "nota": "dos candidatos: NSOC77865-17CO (acondicionador con keratina) y NSOC68909-15CO (con keratina y silicona); falta ver la etiqueta"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/ampolla-revitalizante-con-acido-hialuronico-y-keratina/",
+   "https://lissia.com.co/producto/kid-acido-hialuronico-y-keratina/",
+   "https://lissia.com.co/producto/shampoo-con-acido-hialuronico-y-keratina/",
+   "https://lissia.com.co/producto/shampoo-romero-keratina-y-biotina/",
+   "https://lissia.com.co/producto/solucion-capilar-romero-keratina-y-biotina-12-unidades/"
+  ]
+ },
+ {
+  "codigo": "LIS005",
+  "bodega": "BALSAMO EMBRION DE PATO X425ML",
+  "invima": {
+   "estado": "con",
+   "registro": "NSOC07682-02CO",
+   "tipo": "cosmetico",
+   "vence": "2029-09-05",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19933643",
+   "nota": "NSO: nombre y variante coinciden con el dato abierto (único candidato); tamaño por confirmar en la foto de la etiqueta (Tarea 7)"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/balsamo-embrion-de-pato/",
+   "https://lissia.com.co/producto/crema-embrion-de-pato/",
+   "https://lissia.com.co/producto/shampoo-embrion-de-pato-for-men-425-ml/",
+   "https://lissia.com.co/producto/tratamiento-embrion-de-pato/"
+  ]
+ },
+ {
+  "codigo": "LIS006",
+  "bodega": "BALSAMO EQUINO X425ML",
+  "invima": {
+   "estado": "con",
+   "registro": "NSOC10799-03CO",
+   "tipo": "cosmetico",
+   "vence": "2029-08-30",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19941615",
+   "nota": "NSO: nombre y variante coinciden con el dato abierto (único candidato); tamaño por confirmar en la foto de la etiqueta (Tarea 7)"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/acondicionador-equino/",
+   "https://lissia.com.co/producto/kit-equino/",
+   "https://lissia.com.co/producto/tratamiento-equino/"
+  ]
+ },
+ {
+  "codigo": "LIS007",
+  "bodega": "BALSAMO MANO DE RES X425ML",
+  "invima": {
+   "estado": "con",
+   "registro": "NSOC34872-96CO",
+   "tipo": "cosmetico",
+   "vence": "2028-02-04",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=203802",
+   "nota": "NSO: nombre y variante coinciden con el dato abierto (único candidato); tamaño por confirmar en la foto de la etiqueta (Tarea 7)"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/aceite-mano-de-res-2/",
+   "https://lissia.com.co/producto/balsamo-con-aceite-mano-de-res/",
+   "https://lissia.com.co/producto/tratamiento-con-aceite-mano-de-res/"
+  ]
+ },
+ {
+  "codigo": "LIS008",
+  "bodega": "CERA MOLDEADORA POTE 260ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "NSOC24731-23CO",
+   "tipo": "cosmetico",
+   "vence": "2030-08-25",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20261384",
+   "nota": "tres candidatos de cera moldeadora (NSOC24731-23CO, NSOC31844-09CO fijadora, NSOC82718-17CO Don Barbero); falta ver la etiqueta"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/cera-moldeadora-260-ml/"
+  ]
+ }
+]

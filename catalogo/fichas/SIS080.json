@@ -1,0 +1,32 @@
+{
+  "codigo": "SIS080",
+  "nombre": "L-Glutathione 175 mg + Vitamina C Natural Systems x 90",
+  "presentacion": "Frasco x 90 cápsulas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "L-Glutathione 175 mg con vitamina C de Millenium Natural Systems, producto en cápsulas que combina L-glutatión y vitamina C.\nPresentación: frasco con 90 cápsulas, aproximadamente 90 porciones.\nComposición por cápsula: L-glutatión 175 mg y vitamina C (ácido ascórbico) 20 mg.\nAdvertencias: mantener fuera del alcance de los niños. No exceder la porción diaria recomendada. Personas con condiciones médicas, mujeres embarazadas, lactantes o quienes estén tomando medicamentos deben consultar con un profesional de la salud antes de consumirlo.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/l-glutathione-175-mg-90-softgels/",
+    "https://molinatural.com/producto/l-glutathione-175-mg-90-cap-natural-systems/",
+    "https://estarbienonline.com/producto/l-glutathione-175-mg-vit-c-antioxidante-x-90-soft/",
+    "https://www.misvitaminas.com.co/l-glutathione-plus-vitamina-c-90-capsulas-natural-systems"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0134-l-glutathione-175-mg-millenium-natural-systems-90-cap-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/l-glutathione-175-mg-90-softgels/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://molinatural.com/wp-content/uploads/2021/07/Diseno-sin-titulo-7.png",
+      "pagina": "https://molinatural.com/producto/l-glutathione-175-mg-90-cap-natural-systems/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

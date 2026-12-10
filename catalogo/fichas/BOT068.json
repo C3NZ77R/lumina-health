@@ -1,0 +1,33 @@
+{
+  "codigo": "BOT068",
+  "nombre": "Melena de león con magnesio y B6 Botanitas 250 g",
+  "presentacion": "Polvo x 250 g, sabor limón",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Melena de León Botanitas: mezcla en polvo para preparar bebida con melena de león, glicinato de magnesio y vitamina B6, sabor limón.\nPresentación: 250 g, 50 porciones por envase.\nComposición: melena de león, zumo de limón en polvo, glicinato de magnesio, acidulante, fibra prebiótica (inulina) y vitamina B6.\nModo de uso: disolver una porción en agua o leche vegetal y mezclar hasta integrar. Puede tomarse una vez al día; ajuste la porción según la etiqueta.\nAdvertencias: si es sensible a algún componente, inicie con una cantidad menor. En embarazo o con condiciones especiales, consulte a un profesional de la salud.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/melena-de-leon-botanitas-250-gr/",
+    "https://www.misvitaminas.com.co/glicinato-de-magnesio-con-melena-de-leon-y-vitamina-b6-250g-sabor-limon-botanitas",
+    "https://molinatural.com/producto/melena-de-leon-polvo-250-gr-botanitas/",
+    "https://ecofarma.co/producto/botanitas-melena-de-leon-glicinato-de-magnesio-y-vit-b6-mezcla-en-polvo-para-bebida-lata-x-250-gr/",
+    "https://ecofarma.co/producto/botanitas-melena-de-leon-en-polvo-fx250g-glicinato-de-magnesiovitamina-b6-medick-sas-medick/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://molinatural.com/wp-content/uploads/2025/11/Agregar-un-titulo-3-3.png",
+      "pagina": "https://molinatural.com/producto/melena-de-leon-polvo-250-gr-botanitas/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://cdnx.jumpseller.com/mis-vitaminas/image/80268617/Glicinato_20de_20Magnesio_20con_20Melena_20de_20Le_C3_B3n_20y_20Vitamina_20B6_20250g_20Sabor_20Lim_C3_B3n_20Botanitas_20.webp",
+      "pagina": "https://www.misvitaminas.com.co/glicinato-de-magnesio-con-melena-de-leon-y-vitamina-b6-250g-sabor-limon-botanitas"
+    }
+  ],
+  "peso_kg": 0.35,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

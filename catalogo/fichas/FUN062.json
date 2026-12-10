@@ -1,0 +1,37 @@
+{
+  "codigo": "FUN062",
+  "nombre": "Esencia floral Libido Funat gotas 25 ml",
+  "presentacion": "Frasco gotero x 25 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Libido de Funat: esencia floral en gotas, preparada mediante maceración de flores en segunda dilución.\nPresentación: caja con frasco gotero de 25 ml.\nComposición: macerado de flores en vehículo hidroalcohólico.\nModo de uso: tomar de 7 a 13 gotas debajo de la lengua, tres veces al día, o según indicaciones del producto. Agitar suavemente el frasco antes de consumir.\nAdvertencias: no exceder la dosis recomendada.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7706849118427-esencia-floral-funat-libido-x-25ml/p",
+    "https://tiendaonline.puntoscolombia.com/esencia-floral-funat-libido-x-25ml-962145/p",
+    "https://www.misvitaminas.com.co/libido-esencia-floral-25-ml-funat",
+    "https://drogueriaverdeynatural.com/tienda/libido-esencia-floral-funat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/412730/7706849118427_1_Esencia-Floral-Funat-Libido-X-25ml.jpg",
+      "pagina": "https://www.locatelcolombia.com/7706849118427-esencia-floral-funat-libido-x-25ml/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/412731/7706849118427_2_Esencia-Floral-Funat-Libido-X-25ml.jpg",
+      "pagina": "https://www.locatelcolombia.com/7706849118427-esencia-floral-funat-libido-x-25ml/p"
+    },
+    {
+      "archivo": "3.webp",
+      "url": "https://cdnx.jumpseller.com/mis-vitaminas/image/73280928/L_bido_Esencia_Floral_25_ml_Funat_Mis_Vitaminas_Producto.webp",
+      "pagina": "https://www.misvitaminas.com.co/libido-esencia-floral-25-ml-funat"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

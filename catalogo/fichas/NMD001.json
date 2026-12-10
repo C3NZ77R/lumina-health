@@ -1,0 +1,25 @@
+{
+  "codigo": "NMD001",
+  "nombre": "3G Sure Gold Natural Medy 800 g",
+  "presentacion": "800 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "3G Sure Gold de Natural Medy es un alimento a base de proteína con vitaminas, minerales y omega 3.\nPresentación: 800 g.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://vidanut.com/producto/3g-sure/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2019/12/3g.jpg",
+      "pagina": "https://vidanut.com/producto/3g-sure/"
+    }
+  ],
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,25 @@
+{
+  "codigo": "BIO028",
+  "nombre": "FactorVit Advance Biopronat 1000 g",
+  "presentacion": "Tarro x 1000 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "FactorVit Advance de Biopronat: suplemento en polvo con calostro bovino, hongos y colágeno.\nPresentación: tarro x 1000 g.\nPrincipales componentes: calostro bovino, Ganoderma lucidum (betaglucanos), hongo shiitake, colágeno hidrolizado, L-glutamina y omega 3, 6 y 9.\nModo de uso: mezclar una cucharada dosificadora (20 g) en un vaso de leche, agua o jugo durante 1 minuto, en licuadora o batidora. Consumir una o dos veces al día.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/factorvit-advance-biopronat-calostro-bovino-1000g/",
+    "https://naturistaacosta.com/producto/factorvit-advance-biopronat-1000g/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/factorvit-calostro-bovino-biopronat.jpg",
+      "pagina": "https://www.hebevital.com.co/product/factorvit-advance-biopronat-calostro-bovino-1000g/"
+    }
+  ],
+  "peso_kg": 1.2,
+  "largo_cm": 15,
+  "ancho_cm": 15,
+  "alto_cm": 22,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow) | fotos: Fotos 1 y 3 tienen marca de agua tenue de otra tienda (Vital Place)."
+}

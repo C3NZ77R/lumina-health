@@ -1,0 +1,38 @@
+{
+  "codigo": "FRE066",
+  "nombre": "Diuremax Natural Freshly x 50 cápsulas",
+  "presentacion": "Frasco x 50 cápsulas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Diuremax de Natural Freshly, producto de origen vegetal en cápsulas para consumo oral, elaborado con ortiga.\nPresentación: frasco por 50 cápsulas.\nComposición: ortiga 500 mg.\nModo de uso: tomar 1 o 2 cápsulas, de acuerdo con la dosis indicada en el empaque o según la orientación de un profesional de la salud. Siga las instrucciones contenidas en la etiqueta del producto.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/diuremax-natural-freshly-50-capsulas-diuretico-natural-y-depurativo/",
+    "https://misnaturales.com/tienda/diuremax-frasco-50-caps-natural-freshly/",
+    "https://miproductonatural.com/product/diuremax-x-50-capsulas-freshly/",
+    "https://naturistavirtual.com/producto/diuremax-x-50-capsulas-freshly/",
+    "https://naturlinecolombia.com.co/inicio/910-diuremax-envios-a-colombia-fco50-capsulas-natural-freshly.html"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/DIUREMAX_FRASCO_X_50_CAP_diuretico-natural-natural-freshly.webp",
+      "pagina": "https://www.hebevital.com.co/product/diuremax-natural-freshly-50-capsulas-diuretico-natural-y-depurativo/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0788-Diuremax-50-caps-natural-freshly-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/diuremax-frasco-50-caps-natural-freshly/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://naturlinecolombia.com.co/1438-large_default/diuremax-envios-a-colombia-fco50-capsulas-natural-freshly.jpg",
+      "pagina": "https://naturlinecolombia.com.co/inicio/910-diuremax-envios-a-colombia-fco50-capsulas-natural-freshly.html"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

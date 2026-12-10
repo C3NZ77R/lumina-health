@@ -1,0 +1,785 @@
+[
+{
+"codigo": "3QS006",
+"id": "2364927",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/3QS006/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/3QS006/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/3QS006/zoom3.jpg"
+]
+},
+{
+"codigo": "3QS030",
+"id": "2364948",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/3QS030/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/3QS030/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/3QS030/zoom3.jpg"
+]
+},
+{
+"codigo": "3QS037",
+"id": "2364953",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/3QS037/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/3QS037/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/3QS037/zoom3.jpg"
+]
+},
+{
+"codigo": "3QS046",
+"id": "2364957",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/3QS046/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/3QS046/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/3QS046/zoom3.jpg"
+]
+},
+{
+"codigo": "BIO006",
+"id": "2364960",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BIO006/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BIO006/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BIO006/zoom3.jpg"
+]
+},
+{
+"codigo": "BIO012",
+"id": "2364962",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BIO012/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BIO012/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BIO012/zoom3.jpg"
+]
+},
+{
+"codigo": "BIO017",
+"id": "2364965",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BIO017/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BIO017/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BIO017/3.jpg"
+]
+},
+{
+"codigo": "BIO019",
+"id": "2364968",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BIO019/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BIO019/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BIO019/zoom3.jpg"
+]
+},
+{
+"codigo": "BIO023",
+"id": "2364970",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BIO023/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BIO023/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BIO023/3.jpg"
+]
+},
+{
+"codigo": "BIO025",
+"id": "2364972",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BIO025/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BIO025/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BIO025/zoom3.jpg"
+]
+},
+{
+"codigo": "BOT006",
+"id": "2364977",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BOT006/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BOT006/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BOT006/3.jpg"
+]
+},
+{
+"codigo": "BOT069",
+"id": "2365004",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BOT069/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BOT069/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BOT069/zoom3.jpg"
+]
+},
+{
+"codigo": "BOT080",
+"id": "2365018",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BOT080/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BOT080/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BOT080/zoom3.jpg"
+]
+},
+{
+"codigo": "BOT086",
+"id": "2365027",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BOT086/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BOT086/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/BOT086/zoom3.jpg"
+]
+},
+{
+"codigo": "FIT007",
+"id": "2365036",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FIT007/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FIT007/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FIT007/zoom3.jpg"
+]
+},
+{
+"codigo": "FIT011",
+"id": "2365040",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FIT011/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FIT011/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FIT011/zoom3.jpg"
+]
+},
+{
+"codigo": "FRE005",
+"id": "2365053",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE005/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE005/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE005/zoom3.jpg"
+]
+},
+{
+"codigo": "FRE018",
+"id": "2365057",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE018/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE018/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE018/zoom3.jpg"
+]
+},
+{
+"codigo": "FRE033",
+"id": "2365065",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE033/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE033/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE033/zoom3.jpg"
+]
+},
+{
+"codigo": "FRE035",
+"id": "2365067",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE035/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE035/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE035/zoom3.jpg"
+]
+},
+{
+"codigo": "FRE040",
+"id": "2365071",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE040/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE040/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE040/zoom3.jpg"
+]
+},
+{
+"codigo": "FRE048",
+"id": "2365075",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE048/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE048/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE048/3.jpg"
+]
+},
+{
+"codigo": "FRE067",
+"id": "2365078",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE067/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE067/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE067/zoom3.jpg"
+]
+},
+{
+"codigo": "FRE077",
+"id": "2365080",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE077/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE077/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE077/zoom3.jpg"
+]
+},
+{
+"codigo": "FRE100",
+"id": "2365087",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE100/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE100/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE100/zoom3.jpg"
+]
+},
+{
+"codigo": "FRE120",
+"id": "2365090",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE120/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE120/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE120/3.jpg"
+]
+},
+{
+"codigo": "FRE124",
+"id": "2365093",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE124/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE124/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE124/zoom3.jpg"
+]
+},
+{
+"codigo": "FRE148",
+"id": "2365102",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE148/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE148/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE148/3.jpg"
+]
+},
+{
+"codigo": "FRE152",
+"id": "2365106",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE152/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE152/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE152/zoom3.jpg"
+]
+},
+{
+"codigo": "FRE157",
+"id": "2365108",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE157/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE157/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE157/zoom3.jpg"
+]
+},
+{
+"codigo": "FRE169",
+"id": "2365115",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE169/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE169/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE169/zoom3.jpg"
+]
+},
+{
+"codigo": "FRE182",
+"id": "2365124",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE182/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE182/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE182/3.jpg"
+]
+},
+{
+"codigo": "FRE192",
+"id": "2365130",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE192/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE192/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE192/zoom3.jpg"
+]
+},
+{
+"codigo": "FRE195",
+"id": "2365133",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE195/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE195/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE195/zoom3.jpg"
+]
+},
+{
+"codigo": "FRE206",
+"id": "2365140",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE206/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE206/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE206/zoom3.jpg"
+]
+},
+{
+"codigo": "FRE215",
+"id": "2365146",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE215/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE215/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE215/zoom3.jpg"
+]
+},
+{
+"codigo": "FRE233",
+"id": "2365153",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE233/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE233/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE233/zoom3.jpg"
+]
+},
+{
+"codigo": "FRE236",
+"id": "2365156",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE236/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE236/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE236/zoom3.jpg"
+]
+},
+{
+"codigo": "FRE244",
+"id": "2365159",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE244/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE244/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE244/3.jpg"
+]
+},
+{
+"codigo": "FRE251",
+"id": "2365163",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE251/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE251/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FRE251/zoom3.jpg"
+]
+},
+{
+"codigo": "FUN001",
+"id": "2365169",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FUN001/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FUN001/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FUN001/3.jpg"
+]
+},
+{
+"codigo": "FUN028",
+"id": "2365181",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FUN028/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FUN028/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FUN028/zoom3.jpg"
+]
+},
+{
+"codigo": "FUN064",
+"id": "2365190",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FUN064/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FUN064/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FUN064/zoom3.jpg"
+]
+},
+{
+"codigo": "FUN070",
+"id": "2365193",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FUN070/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FUN070/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/FUN070/3.jpg"
+]
+},
+{
+"codigo": "HTY001",
+"id": "2365198",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/HTY001/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/HTY001/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/HTY001/3.jpg"
+]
+},
+{
+"codigo": "HTY027",
+"id": "2365202",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/HTY027/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/HTY027/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/HTY027/3.jpg"
+]
+},
+{
+"codigo": "HTY041",
+"id": "2365204",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/HTY041/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/HTY041/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/HTY041/zoom3.jpg"
+]
+},
+{
+"codigo": "HTY043",
+"id": "2365206",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/HTY043/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/HTY043/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/HTY043/zoom3.jpg"
+]
+},
+{
+"codigo": "HTY082",
+"id": "2365210",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/HTY082/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/HTY082/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/HTY082/3.jpg"
+]
+},
+{
+"codigo": "HTY101",
+"id": "2365212",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/HTY101/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/HTY101/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/HTY101/zoom3.jpg"
+]
+},
+{
+"codigo": "HTY103",
+"id": "2365214",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/HTY103/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/HTY103/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/HTY103/zoom3.jpg"
+]
+},
+{
+"codigo": "HTY114",
+"id": "2365217",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/HTY114/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/HTY114/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/HTY114/3.jpg"
+]
+},
+{
+"codigo": "JQN001",
+"id": "2365222",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN001/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN001/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN001/zoom3.jpg"
+]
+},
+{
+"codigo": "JQN037",
+"id": "2365233",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN037/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN037/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN037/3.jpg"
+]
+},
+{
+"codigo": "JQN064",
+"id": "2364016",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN064/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN064/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN064/3.jpg"
+]
+},
+{
+"codigo": "JQN068",
+"id": "2365248",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN068/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN068/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN068/zoom3.jpg"
+]
+},
+{
+"codigo": "JQN072",
+"id": "2365251",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN072/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN072/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN072/zoom3.jpg"
+]
+},
+{
+"codigo": "JQN080",
+"id": "2365258",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN080/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN080/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN080/zoom3.jpg"
+]
+},
+{
+"codigo": "JQN088",
+"id": "2365262",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN088/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN088/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN088/3.jpg"
+]
+},
+{
+"codigo": "JQN100",
+"id": "2365271",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN100/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN100/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN100/zoom3.jpg"
+]
+},
+{
+"codigo": "JQN105",
+"id": "2365275",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN105/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN105/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/JQN105/zoom3.jpg"
+]
+},
+{
+"codigo": "MRL011",
+"id": "2365281",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/MRL011/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/MRL011/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/MRL011/zoom3.jpg"
+]
+},
+{
+"codigo": "MRL013",
+"id": "2365283",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/MRL013/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/MRL013/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/MRL013/zoom3.jpg"
+]
+},
+{
+"codigo": "MRL024",
+"id": "2365288",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/MRL024/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/MRL024/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/MRL024/zoom3.jpg"
+]
+},
+{
+"codigo": "MRL037",
+"id": "2365295",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/MRL037/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/MRL037/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/MRL037/zoom3.jpg"
+]
+},
+{
+"codigo": "MRL041",
+"id": "2365301",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/MRL041/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/MRL041/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/MRL041/zoom3.jpg"
+]
+},
+{
+"codigo": "MRL056",
+"id": "2365307",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/MRL056/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/MRL056/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/MRL056/zoom3.jpg"
+]
+},
+{
+"codigo": "NLB004",
+"id": "2365322",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NLB004/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NLB004/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NLB004/zoom3.jpg"
+]
+},
+{
+"codigo": "NMD010",
+"id": "2365373",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NMD010/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NMD010/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NMD010/zoom3.jpg"
+]
+},
+{
+"codigo": "NMD016",
+"id": "2365377",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NMD016/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NMD016/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NMD016/zoom3.jpg"
+]
+},
+{
+"codigo": "NMD029",
+"id": "2365385",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NMD029/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NMD029/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NMD029/zoom3.jpg"
+]
+},
+{
+"codigo": "NMD037",
+"id": "2365389",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NMD037/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NMD037/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NMD037/zoom3.jpg"
+]
+},
+{
+"codigo": "NMD042",
+"id": "2365394",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NMD042/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NMD042/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NMD042/zoom3.jpg"
+]
+},
+{
+"codigo": "NMD050",
+"id": "2365401",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NMD050/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NMD050/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NMD050/zoom3.jpg"
+]
+},
+{
+"codigo": "NTF005",
+"id": "2365407",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NTF005/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NTF005/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NTF005/zoom3.jpg"
+]
+},
+{
+"codigo": "NTF009",
+"id": "2365408",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NTF009/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NTF009/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NTF009/zoom3.jpg"
+]
+},
+{
+"codigo": "NTF019",
+"id": "2364011",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NTF019/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NTF019/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/NTF019/zoom3.jpg"
+]
+},
+{
+"codigo": "SIS017",
+"id": "2364017",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS017/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS017/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS017/3.jpg"
+]
+},
+{
+"codigo": "SIS029",
+"id": "2365422",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS029/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS029/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS029/3.jpg"
+]
+},
+{
+"codigo": "SIS038",
+"id": "2365425",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS038/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS038/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS038/zoom3.jpg"
+]
+},
+{
+"codigo": "SIS059",
+"id": "2365430",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS059/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS059/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS059/zoom3.jpg"
+]
+},
+{
+"codigo": "SIS073",
+"id": "2365435",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS073/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS073/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS073/zoom3.jpg"
+]
+},
+{
+"codigo": "SIS079",
+"id": "2365437",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS079/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS079/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS079/zoom3.jpg"
+]
+},
+{
+"codigo": "SIS085",
+"id": "2365440",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS085/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS085/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS085/zoom3.jpg"
+]
+},
+{
+"codigo": "SIS098",
+"id": "2365446",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS098/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS098/zoom2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS098/zoom3.jpg"
+]
+},
+{
+"codigo": "SIS110",
+"id": "2365451",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS110/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS110/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS110/3.jpg"
+]
+},
+{
+"codigo": "SIS121",
+"id": "2365456",
+"fotos": [
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS121/1.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS121/2.jpg",
+"/home/camilo/Escritorio/lumina health/catalogo/fotos_dropi/SIS121/zoom3.jpg"
+]
+}
+]

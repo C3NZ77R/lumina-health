@@ -1,0 +1,48 @@
+{
+  "codigo": "HTY042",
+  "nombre": "Ginkgo Biloba 60 mg Healthy America x60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Ginkgo Biloba 60 mg de Healthy America, producto elaborado con extracto natural de Ginkgo biloba.\nPresentación: envase por 60 cápsulas blandas (softgels).\nComposición: extracto de Ginkgo biloba, 60 mg.\nVía de administración: oral.\nModo de uso: 1 softgel al día con alimentos, según criterio médico.\nAdvertencias: consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/ginkgo-biloba-60mg-healthy-america-60-softgels/",
+    "https://www.locatelcolombia.com/751273777181-ginkgo-biloba-healthy-america-60mg-x60/p",
+    "https://www.apotekanatural.com/product/ginkgo-biloba-60mg-cap-x60-healthy-america/",
+    "https://estarbienonline.com/producto/ginkgo-biloba-60-mg-x-60-soft-healthy-america/",
+    "https://tiendaonline.puntoscolombia.com/ginkgo-biloba-healthy-america-60mg-x60-837181/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/ginkgo-biloba-healthy-america-60-softgels-1.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/ginkgo-biloba-60mg-healthy-america-60-softgels/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/ginkgo-biloba-healthy-america-60-softgels-2.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/ginkgo-biloba-60mg-healthy-america-60-softgels/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/ginkgo-biloba-healthy-america-60-softgels-3.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/ginkgo-biloba-60mg-healthy-america-60-softgels/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/367467/751273777181_1_Ginkgo-Biloba-Healthy-America-60mg-X60.png",
+      "pagina": "https://www.locatelcolombia.com/751273777181-ginkgo-biloba-healthy-america-60mg-x60/p"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://www.apotekanatural.com/wp-content/uploads/2024/12/GINKGO-BILOBA-60MG-CAP-X60-HEALTHY-AMERICA.jpg",
+      "pagina": "https://www.apotekanatural.com/product/ginkgo-biloba-60mg-cap-x60-healthy-america/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "venta_bajo_formula",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,30 @@
+{
+  "codigo": "BOT001",
+  "nombre": "Ajo Botanitas 480 mg x 80 cápsulas",
+  "presentacion": "Frasco x 80 cápsulas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Ajo en cápsulas de la marca Botanitas.\nPresentación: frasco por 80 cápsulas.\nComposición: cada cápsula contiene 480 mg de bulbos secos pulverizados de ajo (Allium sativum L.).\nModo de uso: vía oral, 1 a 2 cápsulas al día.\nAdvertencias: usar con precaución en personas que toman anticoagulantes orales o antiplaquetarios, porque puede aumentar los tiempos de sangrado. No usar junto con saquinavir o ritonavir. No se debe suspender la terapia indicada por el médico.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://vidanut.com/producto/ajo-x-80capsulas-botanitas/",
+    "https://botanitas.com/products/ajo-capsulas"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/1_1b5761c7-2207-481f-a131-42a93a4622ad.jpg",
+      "pagina": "https://botanitas.com/products/ajo-capsulas"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/2_be3e6973-b025-4ab9-b9b5-00780696c220.jpg",
+      "pagina": "https://botanitas.com/products/ajo-capsulas"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

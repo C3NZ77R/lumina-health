@@ -1,0 +1,53 @@
+{
+  "codigo": "JQN079",
+  "nombre": "Citramag Citrato de Magnesio y Potasio Polvo 300 g Jaquin",
+  "presentacion": "Polvo 300 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Citramag de Jaquin de Francia. Mezcla en polvo de frutas con citrato de magnesio y citrato de potasio.\nPresentación: polvo por 300 g (30 porciones).\nComposición: citrato de magnesio 2.646 mg, citrato de potasio 1.567 mg y fruta micropulverizada de mango, papaya y piña.\nModo de uso: consumir 1 cucharada en 1 vaso de agua caliente, 1 vez al día.\nAdvertencias: no consumir en caso de hipersensibilidad a alguno de sus componentes. Mujeres embarazadas o en lactancia deben consultar previamente con un profesional de la salud.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/151828738/citrato-de-magnesio-potasio-citramag-jaquin-300g-en-polvo",
+    "https://jardinencantadopasto.com/producto/citramag-potasio-y-magnesio/",
+    "https://molinatural.com/producto/citramag-citarto-300-gr-jaquin/",
+    "https://farmawell.co/producto/citramag-300-g-jaquin/",
+    "https://drogueriaverdeynatural.com/tienda/citramag-citrato-de-magnesio-y-citrato-de-potasio/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/151828739_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/151828738/citrato-de-magnesio-potasio-citramag-jaquin-300g-en-polvo"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/151828739_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/151828738/citrato-de-magnesio-potasio-citramag-jaquin-300g-en-polvo"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/151828739_03/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/151828738/citrato-de-magnesio-potasio-citramag-jaquin-300g-en-polvo"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://media.falabella.com/falabellaCO/151828739_04/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/151828738/citrato-de-magnesio-potasio-citramag-jaquin-300g-en-polvo"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://media.falabella.com/falabellaCO/151828739_05/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/151828738/citrato-de-magnesio-potasio-citramag-jaquin-300g-en-polvo"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://media.falabella.com/falabellaCO/151828739_06/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/151828738/citrato-de-magnesio-potasio-citramag-jaquin-300g-en-polvo"
+    }
+  ],
+  "peso_kg": 0.45,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 15,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

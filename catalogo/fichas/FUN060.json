@@ -1,0 +1,54 @@
+{
+  "codigo": "FUN060",
+  "nombre": "Esencia Floral Rescate Funat gotas 25 ml",
+  "presentacion": "Frasco x 25 ml en gotas",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Esencia floral Rescate de la marca Funat, solución oral en gotas.\nPresentación: frasco por 25 ml.\nComposición: esencia floral extraída de flores silvestres.\nVía de administración: oral, debajo de la lengua.\nModo de uso: adultos, tomar de 7 a 13 gotas debajo de la lengua.\nCondición de venta: producto de venta libre.\nAdvertencias: recomendado para mayores de 18 años.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7706849119158-esencia-floral-funat-rescate-x-25ml/p",
+    "https://drogueriaverdeynatural.com/tienda/rescate-esencia-floral-funat/",
+    "https://tiendaonline.puntoscolombia.com/esencia-floral-funat-rescate-x-25ml-962617/p",
+    "https://www.falabella.com.co/falabella-co/product/152695839/alimento-esencia-floral-rescate-x-25-ml-funat",
+    "https://www.hebevital.com.co/product/esencia-floral-rescate-funat-25-ml-equilibrio-emocional-y-bienestar-natural/",
+    "https://naturistaacosta.com/producto/esencia-floral-rescate-25ml-funat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/412728/7706849119158_1_Esencia-Floral-Funat-Rescate-X-25ml.jpg",
+      "pagina": "https://www.locatelcolombia.com/7706849119158-esencia-floral-funat-rescate-x-25ml/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/412729/7706849119158_2_Esencia-Floral-Funat-Rescate-X-25ml.jpg",
+      "pagina": "https://www.locatelcolombia.com/7706849119158-esencia-floral-funat-rescate-x-25ml/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/06/Rescate-Esencia-Floral-25-ml-Funat.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/rescate-esencia-floral-funat/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://media.falabella.com/falabellaCO/152695840_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/152695839/alimento-esencia-floral-rescate-x-25-ml-funat"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://media.falabella.com/falabellaCO/152695840_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/152695839/alimento-esencia-floral-rescate-x-25-ml-funat"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/rescate-funat-25-ml-1.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/esencia-floral-rescate-funat-25-ml-equilibrio-emocional-y-bienestar-natural/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

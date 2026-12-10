@@ -1,0 +1,38 @@
+{
+  "codigo": "NTF019",
+  "nombre": "Kadein Castaño de Indias Naturfar 60 Cápsulas",
+  "presentacion": "Frasco con 60 cápsulas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Kadein de la marca Naturfar, producto en cápsulas a base de castaño de indias (Aesculus hippocastanum).\nPresentación: frasco con 60 cápsulas.\nComposición: polvo de semilla de castaño de indias.\nModo de uso: 1 cápsula, 3 veces al día. Venta libre.\nAdvertencias: no consumir en caso de hipersensibilidad a los componentes de la planta, embarazo, lactancia, hipertensión arterial o insuficiencia renal, ni en menores de 10 años. No exceder las dosis indicadas.\nConservación: en lugar fresco y seco, a menos de 30 ºC y fuera del alcance de los niños.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/kadein-capsulas-x-60-naturfar/",
+    "https://www.hebevital.com.co/product/kadein-naturfar-60-capsulas/",
+    "https://lineavital.com.co/producto/kadein-castano-de-indias-60-capsulas-de-naturfar/",
+    "https://naturfar.co/product/kadein-cpsulas-x-60/",
+    "https://www.falabella.com.co/falabella-co/product/129805693/KADEIN-60-Capsulas-LABORATORIOS-NATURFAR"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/07/Kadein-Capsulas-x-60-Naturfar.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/kadein-capsulas-x-60-naturfar/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/KADEIN_X_60_CAP_Naturfar-venas-varices.webp",
+      "pagina": "https://www.hebevital.com.co/product/kadein-naturfar-60-capsulas/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://naturfar.co/wp-content/uploads/2023/05/Kadein-capsulas.png",
+      "pagina": "https://naturfar.co/product/kadein-cpsulas-x-60/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

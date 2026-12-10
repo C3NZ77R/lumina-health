@@ -1,0 +1,25 @@
+{
+  "codigo": "NLB008",
+  "nombre": "RD Berry NT Labs 500 ml sabor arándano",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "RD Berry de NT Labs, bebida con sabor a arándano.\nPresentación: frasco de 500 ml.\nIngredientes mencionados: arándano, açaí, apio, perejil y flor de jamaica.\nModo de uso: 1 copita dosificadora al día, en las mañanas o después de las comidas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/rd-berry-nt-labs-500ml/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/rd-berry-ntlabs-arandano.jpg",
+      "pagina": "https://www.hebevital.com.co/product/rd-berry-nt-labs-500ml/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,47 @@
+{
+  "codigo": "HTY109",
+  "nombre": "Collagen Peptides 1500 mg Healthy America x 60 softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Collagen Peptides 1500 mg de Healthy America, producto en cápsulas blandas con péptidos de colágeno y vitamina C.\nPresentación: frasco por 60 cápsulas blandas (softgels), 30 porciones.\nComposición por porción (2 cápsulas): péptidos de colágeno 1500 mg (fuente porcina), L-alfa-gliceril fosforil colina 200 mg, aceite de salvado de arroz 40 mg, pantetina 100 mg y vitamina C 140 mg.\nModo de uso: según las indicaciones de la etiqueta o de un profesional. No exceder la porción sugerida.\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://supermercadonaturista.com/collagen-peptides-1500-mg-x-60-soft-healthy-america-542.html",
+    "https://healthy-america.com.co/products/collagen-peptides-1-500-mg-and-vitamin-c-complex-60-softgels",
+    "https://www.misvitaminas.com.co/collagen-peptides-1500-mg-60-doftgels-healthy-america",
+    "https://drogueriaverdeynatural.com/tienda/collagen-colageno-con-peptidos/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/2073-1_COLLAGEN_PEPT_WPHYTO_VIT_C_60_CAPSULAS_BLANDAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/collagen-peptides-1-500-mg-and-vitamin-c-complex-60-softgels"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/2073-2_COLLAGEN_PEPT_WPHYTO_VIT_C_60_CAPSULAS_BLANDAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/collagen-peptides-1-500-mg-and-vitamin-c-complex-60-softgels"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://supermercadonaturista.com/2948-large_default/collagen-peptides-1500-mg-x-60-soft-healthy-america.jpg",
+      "pagina": "https://supermercadonaturista.com/collagen-peptides-1500-mg-x-60-soft-healthy-america-542.html"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://supermercadonaturista.com/3284-large_default/collagen-peptides-1500-mg-x-60-soft-healthy-america.jpg",
+      "pagina": "https://supermercadonaturista.com/collagen-peptides-1500-mg-x-60-soft-healthy-america-542.html"
+    },
+    {
+      "archivo": "5.webp",
+      "url": "https://cdnx.jumpseller.com/mis-vitaminas/image/73280968/Collagen_Peptides_1500_mg_60_Doftgels_Healthy_America_Mis_Vitaminas_Producto.webp",
+      "pagina": "https://www.misvitaminas.com.co/collagen-peptides-1500-mg-60-doftgels-healthy-america"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

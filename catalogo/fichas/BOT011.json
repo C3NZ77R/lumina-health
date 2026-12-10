@@ -1,0 +1,43 @@
+{
+  "codigo": "BOT011",
+  "nombre": "Ortiga Botanitas x 80 tabletas",
+  "presentacion": "Frasco x 80 tabletas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Ortiga de Botanitas, producto en tabletas elaborado a base de ortiga (Urtica dioica L.).\nPresentación: frasco por 80 tabletas.\nComposición: polvo de hojas secas de ortiga.\nAdvertencias: no consumir en embarazo ni lactancia, ni en caso de desequilibrio hidroelectrolítico. No usar para infecciones urinarias ni como sustituto de una valoración médica. Ante fiebre, dolor lumbar, ardor intenso o sangre en la orina, consultar a un profesional de la salud.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/ortiga-80-tabs-botanitas/",
+    "https://drogueriaverdeynatural.com/tienda/ortiga-x-80-tabletas-botanitas/",
+    "https://www.misvitaminas.com.co/ortiga-80-tabletas-botanitas",
+    "https://misnaturales.com/tienda/ortiga-80-tab-botanitas/",
+    "https://molinatural.com/producto/ortiga-80-tab-botanitas/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/Ortiga-x-80-Tabletas-Botanitas-e1738880181560.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/ortiga-x-80-tabletas-botanitas/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0588-ortiga-80-tabletas-botanitas-1-frasco-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/ortiga-80-tab-botanitas/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/11/1000335915.jpg",
+      "pagina": "https://jardinencantadopasto.com/producto/ortiga-80-tabs-botanitas/"
+    },
+    {
+      "archivo": "4.webp",
+      "url": "https://cdnx.jumpseller.com/mis-vitaminas/image/73278878/Ortiga_80_Tabletas_Botanitas_Mis_Vitaminas_Producto.webp",
+      "pagina": "https://www.misvitaminas.com.co/ortiga-80-tabletas-botanitas"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

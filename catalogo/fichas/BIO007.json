@@ -1,0 +1,37 @@
+{
+  "codigo": "BIO007",
+  "nombre": "Colágeno Hidrolizado Líquido Biopronat 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Colágeno Hidrolizado Líquido de Biopronat: bebida nutricional concentrada.\nPresentación: frasco de 500 ml, sabor uva.\nComposición: colágeno hidrolizado, adicionado con vitamina E, vitamina D, biotina y calcio. Endulzado con estevia.\nModo de uso: agitar muy bien antes de servir. Disolver 2 cucharadas (30 ml) en un vaso de agua o jugo y consumir una vez al día.\nAdvertencias: producto endulzado con estevia.",
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/colageno-hidrolizado-liquido-500ml-biopronat/",
+    "https://www.hebevital.com.co/product/colageno-hidrolizado-liquido-500ml-biopronat-sabor-uva/",
+    "https://www.variedadesel47.co/colageno-hidrolizado-x-500ml-biopronat/",
+    "https://naturistaacosta.com/producto/colageno-hidrolizado-500-ml-biopronat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/08/WhatsApp-Image-2026-05-14-at-1.21.47-PM-1.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/colageno-hidrolizado-liquido-500ml-biopronat/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/COLAGENO-HIDROLIZADO-500ML-BIOPRONAT.jpg",
+      "pagina": "https://www.hebevital.com.co/product/colageno-hidrolizado-liquido-500ml-biopronat-sabor-uva/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/10/Colageno-Hidrolizado-500-Ml-Biopronat.png",
+      "pagina": "https://naturistaacosta.com/producto/colageno-hidrolizado-500-ml-biopronat/"
+    }
+  ],
+  "peso_kg": 0.65,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 22,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow) | fotos: Mezcla diseños de etiqueta nuevo y antiguo; foto 3 tiene marca de agua de otra tienda."
+}

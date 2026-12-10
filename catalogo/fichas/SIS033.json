@@ -1,0 +1,41 @@
+{
+  "codigo": "SIS033",
+  "nombre": "Liv-C Natural Systems x 60 Cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "suplemento",
+  "registro": "SD2019-0000640-R1",
+  "descripcion": "Liv-C de Millenium Natural Systems es un suplemento dietario en cápsulas que combina vitaminas del complejo B con extractos vegetales.\n\nPresentación: frasco por 60 cápsulas (60 porciones).\n\nCada cápsula contiene, según la tabla Supplement Facts: vitamina B1 (tiamina HCl) 10 mg; vitamina B2 (riboflavina) 10 mg; vitamina B6 (piridoxina HCl) 10 mg; ácido fólico 200 mcg; vitamina B12 25 mcg; cúrcuma (Curcuma longa, raíz) 150 mg; cardo mariano (Silybum marianum, frutos) 100 mg; regaliz (Glycyrrhiza glabra, raíz) 100 mg; alcachofa (Cynara scolymus, hojas) 100 mg. Otros ingredientes: estearato de magnesio vegetal.\n\nModo de uso: adultos, tomar una (1) cápsula al día, como suplemento dietario.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños. No usar si el sello protector falta o está roto. Almacenar en su envase original a temperatura inferior a 30 °C.\n\nRegistro sanitario INVIMA: SD2019-0000640-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-liv-c-60-capsulas-mns/",
+    "https://tienda.sistemanatural.com/wp-content/uploads/2023/07/Liv-%E2%80%93-C-x-60-Capsulas-etiqueta-MNS.jpg",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19974340"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/01/Liv-C-x-60-Capsulas-producto-natural-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-liv-c-60-capsulas-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/07/Liv-%E2%80%93-C-x-60-Capsulas-etiqueta-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-liv-c-60-capsulas-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/07/Liv-C-60-capsulas-2.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-liv-c-60-capsulas-mns/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/07/Liv-C-60-capsulas.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-liv-c-60-capsulas-mns/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "Todo del sitio oficial; composición leída de la etiqueta desplegada (foto 2)."
+}

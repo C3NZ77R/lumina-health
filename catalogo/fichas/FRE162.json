@@ -1,0 +1,24 @@
+{
+  "codigo": "FRE162",
+  "nombre": "Vinagre Plus Natural Freshly x 750 ml",
+  "presentacion": "Botella x 750 ml",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Vinagre Plus de Natural Freshly, vinagre que combina berenjena, alcachofa, manzana y rábano.\nPresentación: botella de 750 ml.\nComposición: berenjena, alcachofa, manzana y rábano, con potasio, fósforo y magnesio. Sin conservantes.\nModo de uso: tomar de 1 a 2 cucharadas diluidas en un vaso de agua, preferiblemente antes de las comidas principales. También puede usarse como aderezo en ensaladas.",
+  "fuentes_descripcion": [
+    "https://naturistaacosta.com/producto/vinagre-plus-con-berenjena-alcachofa-manzana-y-rabano-750ml-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/09/Vinagre-Plus-con-Berenjena-Alcachofa-Manzana-y-Rabano-750ml-Natural-Freshly.png",
+      "pagina": "https://naturistaacosta.com/producto/vinagre-plus-con-berenjena-alcachofa-manzana-y-rabano-750ml-natural-freshly/"
+    }
+  ],
+  "peso_kg": 1.1,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 29,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

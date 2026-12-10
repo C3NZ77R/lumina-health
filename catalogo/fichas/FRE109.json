@@ -1,0 +1,35 @@
+{
+  "codigo": "FRE109",
+  "nombre": "Jabón en Barra Biopronnabis Natural Freshly 90 g",
+  "presentacion": "Barra de 90 g",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Jabón exfoliante en barra Biopronnabis de la marca Natural Freshly, con aceite de semilla de Cannabis sativa y hojas de romero.\nPresentación: barra de 90 g.\nIngredientes: Sodium Palmate, Sodium Palm Kernelate, Cannabis Sativa Seed Oil, Glycerin, Rosmarinus Officinalis Leaf Powder, EDTA, Propylparaben, Parfum, BHT, Water.\nCaracterísticas cosméticas: exfolia, hidrata y suaviza la piel.\nModo de uso: usar 2 a 3 veces por semana sobre piel húmeda, masajeando con la yema de los dedos hasta obtener abundante espuma; luego enjuague.\nAdvertencias: uso externo. Evite el contacto con los ojos. Conservar en un lugar seco y fresco.",
+  "fuentes_descripcion": [
+    "https://www.drogueriascolsubsidio.com/biopronnabis-jabon-exfoliante-7707232092089/p",
+    "https://misnaturales.com/tienda/jabon-barra-biopronnabis-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/217263/7707232092089.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/biopronnabis-jabon-exfoliante-7707232092089/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/217264/7707232092089-2.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/biopronnabis-jabon-exfoliante-7707232092089/p"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0659-jabon-en-barra-pronnabis-1-jabon-natural-freshly-1-jabon-misnaturales-tienda-naturista-medellin-colombia.png",
+      "pagina": "https://misnaturales.com/tienda/jabon-barra-biopronnabis-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 10,
+  "ancho_cm": 8,
+  "alto_cm": 3,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

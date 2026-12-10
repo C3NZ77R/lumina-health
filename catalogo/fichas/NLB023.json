@@ -1,0 +1,31 @@
+{
+  "codigo": "NLB023",
+  "nombre": "Linaza Cranberry Pitahaya Flor de Jamaica NT Labs 450 g",
+  "presentacion": "Bolsa doy pack x 450 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Linaza + Cranberry + Pitahaya + Flor de Jamaica de NT Labs, mezcla en polvo para preparar en agua, jugo o batido.\nPresentación: bolsa doy pack de 450 g.\nComposición: linaza, cranberry (arándano rojo), pitahaya, flor de jamaica y sabor arándano.\nModo de uso: tomar 2 cucharadas soperas en agua, jugo o batido, una vez al día.\nAdvertencias: consultar la etiqueta del producto.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/linaza-cranberry-pitahaya-flor-jamaica-nt-labs-450g/",
+    "https://drogueriaverdeynatural.com/tienda/cranberry-pitahaya-nt-labs/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/linaza-cranberry-pitahaya-flor-de-jamaica-450g.jpg",
+      "pagina": "https://www.hebevital.com.co/product/linaza-cranberry-pitahaya-flor-jamaica-nt-labs-450g/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/CRANBERRYPITAHAYAFLOR-DE-JAMAICA-450GR.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/cranberry-pitahaya-nt-labs/"
+    }
+  ],
+  "peso_kg": 0.55,
+  "largo_cm": 18,
+  "ancho_cm": 8,
+  "alto_cm": 25,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

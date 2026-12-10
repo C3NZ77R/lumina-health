@@ -1,0 +1,35 @@
+{
+  "codigo": "HTY041",
+  "nombre": "Ginkgo Biloba 60 mg Healthy America x100 Softgels",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Ginkgo Biloba 60 mg de Healthy America, producto elaborado con extracto natural de Ginkgo biloba.\nPresentación: frasco por 100 cápsulas blandas (softgels).\nComposición: extracto seco estandarizado de hojas de Ginkgo, que contiene flavonglucósidos (origen vegetal). Concentración: 60 mg.\nCondición de venta indicada por el distribuidor: bajo fórmula médica.\nLaboratorio: Healthy America.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/ginkgo-biloba-60mg-healthy-america-100-softgels/",
+    "https://drogueriaverdeynatural.com/tienda/ginkgo-biloba-healthy-america/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/ginkgo-biloba-60mg-healthy-america-100-softgels-1.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/ginkgo-biloba-60mg-healthy-america-100-softgels/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/ginkgo-biloba-60mg-healthy-america-100-softgels-2.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/ginkgo-biloba-60mg-healthy-america-100-softgels/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/ginkgo-biloba-60mg-healthy-america-100-softgels-3.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/ginkgo-biloba-60mg-healthy-america-100-softgels/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "venta_bajo_formula",
+  "nota": "desde catálogo (workflow)"
+}

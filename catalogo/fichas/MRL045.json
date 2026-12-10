@@ -1,0 +1,25 @@
+{
+  "codigo": "MRL045",
+  "nombre": "Fibramin Psyllium Mineralin Sabor Naranja 200 g",
+  "presentacion": "Bolsa x 200 g, sabor naranja",
+  "tipo": "alimento",
+  "registro": "NSA-003673-2017",
+  "descripcion": "Fibramin Psyllium de Mineralin: alimento en polvo a base de chía y psyllium, elaborado por Laboratorios Mineralin.\nPresentación: bolsa x 200 g, sabor naranja.\nIngredientes: chía, psyllium, carbonato de magnesio, cúrcuma, tomillo, sabor naranja idéntico al natural, ácido cítrico (acidulante) y estevia (edulcorante).\nModo de uso: consumo por vía oral.\n\nNotificación sanitario INVIMA: NSA-003673-2017",
+  "fuentes_descripcion": [
+    "https://tu.mineralin.com.co/producto/fibramin-psyllium-200-g/",
+    "https://misnaturales.com/tienda/fibramin-psyllium-200-gramos-mineralin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "3.png",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0298-fibramin-psyllium-200-gramos-mineralin-1-bolsa-misnaturales-tienda-naturista-medellin-colombia.png",
+      "pagina": "https://misnaturales.com/tienda/fibramin-psyllium-200-gramos-mineralin/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 14,
+  "ancho_cm": 6,
+  "alto_cm": 20,
+  "estado": "revisar",
+  "nota": "desde catálogo (workflow) | fotos: Bodega no indica sabor: 1 y 2 son la versión sin naranja (cúrcuma, tomillo) y 3 es sabor naranja (como dice la ficha). Confirmar cuál hay."
+}

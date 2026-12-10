@@ -1,0 +1,34 @@
+{
+  "codigo": "HTY028",
+  "nombre": "EnerC Vitamina C 1000 mg Zinc Healthy America x 10 eferv.",
+  "presentacion": "10 tabletas efervescentes",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Suplemento dietario en tabletas efervescentes EnerC, vitamina C 1.000 mg con zinc, de la marca Healthy America.\nPresentación: 10 tabletas efervescentes.\nComposición por tableta: vitamina C 1.000 mg; vitamina A 1.250 UI; vitamina D 100 UI; tiamina 0,38 mg; riboflavina 0,4 mg; niacina 5 mg; vitamina B6 10 mg; folato 13 mcg; vitamina B12 25 mcg; ácido pantoténico 2,5 mg; calcio 50 mg; fósforo 38 mg; magnesio 60 mg; zinc 15 mg; manganeso 0,5 mg; cromo 10 mcg; sodio 60 mg; potasio 200 mg.\nModo de uso: solo adultos. Disolver 1 tableta efervescente en un vaso de agua, esperar a que se disuelva y beber.\nAdvertencias: No consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/enerc™-vitamina-c-1000mg-with-zinc-10-efferves"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/2003-1_ENERC_VITAMINA_C_1000_MG_WITH_ZINC_10_TABLETAS_EFERVECENTE_VITAMINA_C.jpg",
+      "pagina": "https://healthy-america.com.co/products/enerc™-vitamina-c-1000mg-with-zinc-10-efferves"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/2003-2_ENERC_VITAMINA_C_1000_MG_WITH_ZINC_10_TABLETAS_EFERVECENTE_VITAMINA_C.jpg",
+      "pagina": "https://healthy-america.com.co/products/enerc™-vitamina-c-1000mg-with-zinc-10-efferves"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/2003-3_ENERC_VITAMINA_C_1000_MG_WITH_ZINC_10_TABLETAS_EFERVECENTE_VITAMINA_C.jpg",
+      "pagina": "https://healthy-america.com.co/products/enerc™-vitamina-c-1000mg-with-zinc-10-efferves"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

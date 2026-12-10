@@ -1,0 +1,25 @@
+{
+  "codigo": "NTF006",
+  "nombre": "Caléndula Naturfar x 100 Tabletas",
+  "presentacion": "Frasco x 100 tabletas",
+  "tipo": "medicamento",
+  "registro": "PFM2016-0000344-R1",
+  "descripcion": "Caléndula de Laboratorios Naturfar es un producto fitoterapéutico en tabletas, de venta libre.\n\nPresentación: frasco por 100 tabletas.\n\nComposición: cada tableta contiene caléndula (flores secas) 500 mg y excipientes c.s.p.\n\nModo de uso: seguir la posología indicada en la etiqueta del producto.\n\nAdvertencias: no consumir dosis superiores a las indicadas. Manténgase fuera del alcance de los niños. Leer las contraindicaciones del empaque antes de usar.\n\nRegistro sanitario INVIMA: PFM2016-0000344-R1\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/calendula-tabletas-x-100-natufar/",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19955375"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/07/Diseno-sin-titulo-1.png",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/calendula-tabletas-x-100-natufar/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "No está en el catálogo del sitio oficial; composición de Droguería Verde y Natural. Sin uso terapéutico ni posología en fuente confiable. Solo 1 imagen válida."
+}

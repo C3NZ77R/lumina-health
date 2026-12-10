@@ -1,0 +1,54 @@
+{
+  "codigo": "BOT018",
+  "nombre": "Boldo, Ruibarbo y Cáscara Sagrada Gotas Botanitas 60 ml",
+  "presentacion": "Frasco x 60 ml en gotas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Gotas de Boldo, Ruibarbo y Cáscara Sagrada de la marca Botanitas, de Laboratorios Medick. Solución oral con extractos vegetales.\nPresentación: frasco por 60 ml.\nComposición por cada 100 ml: extracto de boldo (Peumus boldus) al 20 %, 30 ml; extracto de ruibarbo (Rheum palmatum) al 20 %, 6 ml; extracto de cáscara sagrada (Rhamnus purshiana) al 20 %, 38 ml.\nModo de uso: 50 gotas tres veces al día antes de las comidas, mezcladas con jugo o agua.\nAdvertencias: no usar en caso de hipersensibilidad a los componentes, embarazo, lactancia, menores de 12 años, mayores de 60 años, estados inflamatorios u obstructivos del tracto digestivo, obstrucción biliar, enfermedades del colon, úlcera gastroduodenal o estreñimiento crónico. No exceder la dosis indicada y tomar máximo por una semana. Si los síntomas persisten, consultar al médico. Mantener fuera del alcance de los niños. Almacenar a menos de 30 °C.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/boldo-ruibarbo-cascara-sagrada-gotas-60-ml-botanitas/",
+    "https://molinatural.com/producto/boldo-ruibarbo-y-cascara-sagrada-gotas-60-ml-botanitas/",
+    "https://vidanut.com/producto/boldo-ruibarbo-y-cascara-sagrada-x-60ml-botanitas/",
+    "https://ecofarma.co/producto/botanitas-boldo-ruibardo-cascara-sagrada-fx60ml-gt/",
+    "https://botanitas.com/products/gotas-de-boldo-ruibarbo-y-cascara-sagrada",
+    "https://www.drogueriascolsubsidio.com/gotas-de-boldo-ruibarbo-y-cascara-sagrada-botanitas-7703286103504/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0574-boldo-ruibardo-y-cascara-sagrada-gotas-60-ml-1-frasco-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/boldo-ruibarbo-cascara-sagrada-gotas-60-ml-botanitas/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-21-at-10.35.10-AM.jpeg",
+      "pagina": "https://vidanut.com/producto/boldo-ruibarbo-y-cascara-sagrada-x-60ml-botanitas/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://ecofarma.co/wp-content/uploads/2024/11/BOTANITAS-BOLDO-RUIBARDO-CASCARA-SAGRADA-FX60ML-GT-1.jpg",
+      "pagina": "https://ecofarma.co/producto/botanitas-boldo-ruibardo-cascara-sagrada-fx60ml-gt/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/20_1e890230-f819-4abf-a94d-8f806930e0d0.jpg",
+      "pagina": "https://botanitas.com/products/gotas-de-boldo-ruibarbo-y-cascara-sagrada"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/21_12c14a95-83cd-431a-9360-1e52fba61166.jpg",
+      "pagina": "https://botanitas.com/products/gotas-de-boldo-ruibarbo-y-cascara-sagrada"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/190020/7703286103504.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/gotas-de-boldo-ruibarbo-y-cascara-sagrada-botanitas-7703286103504/p"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

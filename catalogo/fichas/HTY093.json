@@ -1,0 +1,40 @@
+{
+  "codigo": "HTY093",
+  "nombre": "Vitamina C 1000 mg con Zinc Healthy America x 100 Tabletas",
+  "presentacion": "Frasco x 100 tabletas",
+  "tipo": "suplemento",
+  "registro": "SD2019-0004482",
+  "descripcion": "Suplemento dietario en tabletas a base de vitamina C, zinc y rosa canina, de la marca Healthy America (Vita C - Vitamin C 1.000 Plus Zinc).\n\nPresentación: frasco por 100 tabletas (100 porciones de 1 tableta).\n\nCada tableta contiene: vitamina C (como ácido ascórbico) 1.000 mg; zinc (como óxido de zinc) 15 mg; rosa canina (frutos, en polvo) 10 mg.\n\nModo de uso según la etiqueta: adultos solamente. Tomar una (1) tableta al día con la comida principal. No tome este suplemento dentro de la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\n\nAdvertencias de la etiqueta: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2019-0004482\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/vita-c-vitamin-c-1-000-plus-zinc-and-rosehips-100-tablets",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20154697"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1577-1_VITAMIN-C_1000_MG_W_ZINC_100_TABLETAS_VITAMINA_C_CON_ZINC.jpg?v=1783113739",
+      "pagina": "https://healthy-america.com.co/products/vita-c-vitamin-c-1-000-plus-zinc-and-rosehips-100-tablets"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1577-2_VITAMIN-C_1000_MG_W_ZINC_100_TABLETAS_VITAMINA_C_CON_ZINC.jpg?v=1783113739",
+      "pagina": "https://healthy-america.com.co/products/vita-c-vitamin-c-1-000-plus-zinc-and-rosehips-100-tablets"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1577-3_VITAMIN-C_1000_MG_W_ZINC_100_TABLETAS_VITAMINA_C_CON_ZINC.jpg?v=1783113740",
+      "pagina": "https://healthy-america.com.co/products/vita-c-vitamin-c-1-000-plus-zinc-and-rosehips-100-tablets"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://media.falabella.com/falabellaCO/146721160_01/public",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/146721159/vitamina-c-plus-zinc-x-100-unidades"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": ""
+}

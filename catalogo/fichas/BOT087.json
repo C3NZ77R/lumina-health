@@ -1,0 +1,36 @@
+{
+  "codigo": "BOT087",
+  "nombre": "Citrato de Potasio + Vitamina B6 Botanitas x 60",
+  "presentacion": "Frasco x 60 cápsulas duras",
+  "tipo": "suplemento",
+  "registro": "SD2025-0004872",
+  "descripcion": "Citrato de Potasio con Vitamina B6 de Botanitas, suplemento dietario en cápsulas.\nPresentación: frasco por 60 cápsulas duras.\nComposición declarada: potasio 229 mg (como citrato de potasio 633,6 mg) y vitamina B6 1 mg (como piridoxina clorhidrato 1,22 mg).\nModo de uso: tomar 2 cápsulas duras al día. Respetar la cantidad diaria indicada.\nAdvertencias: mantener fuera del alcance de los niños. Almacenar a temperaturas inferiores a 30 °C.\n\nRegistro sanitario INVIMA: SD2025-0004872\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/citrato-de-potasio-botanitas/",
+    "https://molinatural.com/producto/citrato-de-potasio-vit-b6-60-capsulas-botanitas/",
+    "https://tiendaonline.puntoscolombia.com/citrato-potasio---vitamina-b6-botanitas-x-60-capsulas-958286/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/411670/7703286122352_1_Citrato-Potasio---Vitamina-B6-Botanitas-X-60-Capsulas.jpg",
+      "pagina": "https://www.locatelcolombia.com/7703286122352-citrato-potasio---vitamina-b6-botanitas-x-60-capsulas-1/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/41_8f9d7346-6836-45e7-8aac-c5f932803d45.jpg",
+      "pagina": "https://botanitas.com/products/citrato-de-potasio"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://molinatural.com/wp-content/uploads/2025/11/Agregar-un-titulo-1-4.png",
+      "pagina": "https://molinatural.com/producto/citrato-de-potasio-vit-b6-60-capsulas-botanitas/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,32 @@
+{
+  "codigo": "FRE011",
+  "nombre": "Aceite Mano de Res Natural Freshly 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Aceite Mano de Res de la marca Natural Freshly, hidratante de la piel.\nPresentación: 240 ml.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7707232091259-aceite-mano-de-res-natural-freshly-240ml/p",
+    "https://misnaturales.com/tienda/aceite-mano-res-240-ml-natural-freshly/",
+    "https://tiendaonline.puntoscolombia.com/aceite-mano-de-res-natural-freshly-240ml-491739/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/178441/7707232091259-1.png",
+      "pagina": "https://www.locatelcolombia.com/7707232091259-aceite-mano-de-res-natural-freshly-240ml/p"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0941-Aceite-de-Mano-De-Res-240-ml-Natural-Freshly-misnaturales-tienda-naturista-medellin-colombia.png",
+      "pagina": "https://misnaturales.com/tienda/aceite-mano-res-240-ml-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

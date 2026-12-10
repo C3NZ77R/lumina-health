@@ -1,0 +1,30 @@
+{
+  "codigo": "BIO036",
+  "nombre": "Omega 3 1000 mg Biopronat 60 Cápsulas Blandas",
+  "presentacion": "60 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Omega 3 1000 mg de la marca Biopronat: aceite de pescado en cápsulas blandas.\nPresentación: 60 cápsulas blandas.\nComposición: aceite de pescado (arenque del Pacífico) 1000 mg, gelatina, glicerina y agua purificada.\nLos ácidos grasos omega 3 son un tipo de grasa poliinsaturada que se obtiene de la alimentación; algunos pescados son sus mejores fuentes y también se encuentran en alimentos vegetales.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://naturistaacosta.com/producto/omega-3-1000mg-biopronat-60-capsulas-blandas/",
+    "https://www.hebevital.com.co/product/omega-3-biopronat-1000mg-x60-capsulas/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/07/Omega-3-1000mg-Biopronat-60-Capsulas-Blandas.png",
+      "pagina": "https://naturistaacosta.com/producto/omega-3-1000mg-biopronat-60-capsulas-blandas/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/Omega-3-biopronat-.jpg",
+      "pagina": "https://www.hebevital.com.co/product/omega-3-biopronat-1000mg-x60-capsulas/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

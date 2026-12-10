@@ -1,0 +1,41 @@
+{
+  "codigo": "FRE136",
+  "nombre": "Milivit Mamás Vainilla Natural Freshly 400 g",
+  "presentacion": "Lata de 400 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Milivit Mamás de la marca Natural Freshly, alimento en polvo sabor a vainilla, presentado para la etapa antes y después del embarazo.\nPresentación: lata de 400 g.\nComposición: mezcla en polvo a base de leche descremada, maltodextrina, proteína aislada de soya, lecitina de soya y sabor artificial a vainilla.\nNutrientes declarados: ácido fólico, biotina, hierro, calcio, magnesio, zinc, nicotinamida, vitaminas y minerales.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/milivit-mamas-natural-freshly/",
+    "https://www.falabella.com.co/falabella-co/product/148025133/multivitaminico-con-magnesio-zinc-milivit-mamas-x400g",
+    "https://molinatural.com/producto/milivit-mamas-400-gr-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/10/Milivit-mamas-NATURAL-FRESHLY-400-g-2.png",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/milivit-mamas-natural-freshly/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/148025136_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/148025133/multivitaminico-con-magnesio-zinc-milivit-mamas-x400g"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/148025136_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/148025133/multivitaminico-con-magnesio-zinc-milivit-mamas-x400g"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://molinatural.com/wp-content/uploads/2022/04/Diseno-sin-titulo-9.png",
+      "pagina": "https://molinatural.com/producto/milivit-mamas-400-gr-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.55,
+  "largo_cm": 11,
+  "ancho_cm": 11,
+  "alto_cm": 15,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

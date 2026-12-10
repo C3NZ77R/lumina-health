@@ -1,0 +1,48 @@
+{
+  "codigo": "FRE074",
+  "nombre": "Esencia Floral Bon Rescate Natural Freshly 25 ml",
+  "presentacion": "Gotas, frasco de 25 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Bon Rescate de la marca Natural Freshly, esencia floral en gotas basada en las esencias florales europeas.\nPresentación: frasco gotero de 25 ml.\nComposición: extractos de esencias florales.\nModo de uso: de 7 a 13 gotas debajo de la lengua, 3 veces al día.\nAdvertencias: recomendado para mayores de 12 años. Conservar en un lugar seco y fresco. Mantener fuera del alcance de los niños.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/135767035/alimento-esencia-bon-rescate-x-25-ml-esencias-florales",
+    "https://www.locatelcolombia.com/7707232090313-esencia-floral-bon-rescate-frasco-x-25ml-1/p",
+    "https://naturistaacosta.com/producto/esencia-floral-bon-rescate-25ml-natural-freshly/",
+    "https://www.drogueriascolsubsidio.com/esencia-floral-bon-rescate-7707232090313/p",
+    "https://www.hebevital.com.co/product/esencia-bon-rescate-natural-freshly-25-ml-equilibrio-emocional/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/135767037_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/135767035/alimento-esencia-bon-rescate-x-25-ml-esencias-florales"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/205641/7707232090313-1.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/esencia-floral-bon-rescate-7707232090313/p"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/10/Esencia-Floral-Bon-Rescate-25ml-Natural-Freshly.png",
+      "pagina": "https://naturistaacosta.com/producto/esencia-floral-bon-rescate-25ml-natural-freshly/"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/205642/7707232090313-2.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/esencia-floral-bon-rescate-7707232090313/p"
+    },
+    {
+      "archivo": "1.png",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/186588/7707232090313.png",
+      "pagina": "https://www.locatelcolombia.com/7707232090313-esencia-floral-bon-rescate-frasco-x-25ml-1/p"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow) | fotos: Foto 3 es una tabla de solo texto, no el empaque; foto 1 tiene tono lila distinto."
+}

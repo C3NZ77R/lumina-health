@@ -1,0 +1,131 @@
+[
+ {
+  "codigo": "BIO033",
+  "nombre": "Vitamina C y Zinc Iltraforce Biopronat, tarro de 500 g en polvo",
+  "foto": "/home/camilo/Escritorio/lumina health/salida/fotos_v2/BIO033_1.jpg",
+  "ambiente": "cocina",
+  "acompanantes": "naranjas frescas y rodajas de naranja"
+ },
+ {
+  "codigo": "FUN051",
+  "nombre": "Té Matcha Funat en polvo, tubo de cartón de 100 g",
+  "foto": "/home/camilo/Escritorio/lumina health/catalogo/imagenes/FUN051/1.jpg",
+  "ambiente": "cocina",
+  "acompanantes": "un cuenco pequeño con matcha en polvo, un batidor de bambú y una taza de té matcha"
+ },
+ {
+  "codigo": "NLB032",
+  "nombre": "Colágeno hidrolizado Cutix NT Labs, tarro de 700 g sabor mora",
+  "foto": "/home/camilo/Escritorio/lumina health/catalogo/imagenes/NLB032/1.jpg",
+  "ambiente": "cocina",
+  "acompanantes": "moras frescas y un vaso con bebida de mora",
+  "textos": "«Cutix», «COLÁGENO HIDROLIZADO», «Biotina | Magnesio | Resveratrol», «30g Per Serving», «23 Servings», «Sabor a: Mora», «Contenido Neto.», «700g», «OPTIMIZED FORMULA», «FÓRMULA OPTIMIZADA»"
+ },
+ {
+  "codigo": "MRL042",
+  "nombre": "Ansiedad Mineralin, frasco transparente de 60 cápsulas",
+  "foto": "/home/camilo/Escritorio/lumina health/salida/estaticos_whatsapp/refs/MRL042.jpg",
+  "ambiente": "bienestar",
+  "acompanantes": "ramitos de lavanda y flores de manzanilla"
+ },
+ {
+  "codigo": "BOT048",
+  "nombre": "Citrato de Potasio K-Citrate Botanitas en polvo sabor limón, tarro de 250 g",
+  "foto": "salida/estaticos_whatsapp/refs/BOT048.jpg",
+  "ambiente": "cocina",
+  "acompanantes": "limones frescos y rodajas de limón"
+ },
+ {
+  "codigo": "NLB019",
+  "nombre": "Vitator VTR NT Labs, botella negra de 500 ml",
+  "foto": "salida/estaticos_whatsapp/refs/NLB019.jpg",
+  "ambiente": "gimnasio",
+  "acompanantes": "una botella de agua"
+ },
+ {
+  "codigo": "FUN046",
+  "nombre": "Gomitas Goomii Vitamina C y Zinc Funat, frasco de 45 gomitas",
+  "foto": "salida/estaticos_whatsapp/refs/FUN046.jpg",
+  "ambiente": "cocina",
+  "acompanantes": "naranjas y mandarinas frescas"
+ },
+ {
+  "codigo": "FUN045",
+  "nombre": "Gomitas Goomii Colágeno y Biotina Funat, frasco de 45 gomitas",
+  "foto": "salida/estaticos_whatsapp/refs/FUN045.jpg",
+  "ambiente": "bano",
+  "acompanantes": "frutos rojos frescos y flores rosadas pequeñas",
+  "textos": "«Goomii», «Gomas de gelatina con Colágeno, Biotina y vitamina E. Sabor frutos rojos.», «Contenido neto: 45 gomitas», «Peso neto: 135g / 23 porciones por envase aprox.»"
+ },
+ {
+  "codigo": "FRE194",
+  "nombre": "Té Rojo Esbelt con arándano Natural Freshly, lata roja de 300 g",
+  "foto": "salida/estaticos_whatsapp/refs/FRE194.jpg",
+  "ambiente": "cocina",
+  "acompanantes": "una taza de té rojo y arándanos y moras frescas"
+ },
+ {
+  "codigo": "FUN060",
+  "nombre": "Esencia Floral Rescate Funat: frasco gotero ámbar de 25 ml con su caja amarilla",
+  "foto": "salida/estaticos_whatsapp/refs/FUN060.jpg",
+  "ambiente": "bienestar",
+  "acompanantes": "flores silvestres amarillas y blancas"
+ },
+ {
+  "codigo": "SIS001",
+  "nombre": "Aloe Vera y Vitamina E Natural Systems, frasco de 60 perlas",
+  "foto": "salida/estaticos_whatsapp/refs/SIS001.jpg",
+  "ambiente": "bano",
+  "acompanantes": "hojas de aloe vera cortadas"
+ },
+ {
+  "codigo": "FUN078",
+  "nombre": "Esencia Floral Echinacea Funat: frasco gotero ámbar de 25 ml con su caja",
+  "foto": "salida/estaticos_whatsapp/refs/FUN078.jpg",
+  "ambiente": "bienestar",
+  "acompanantes": "flores de equinácea rosadas"
+ },
+ {
+  "codigo": "JQN080",
+  "nombre": "Melatonina D3 Jaquin, frasco blanco de 60 cápsulas",
+  "foto": "salida/estaticos_whatsapp/refs/JQN080.jpg",
+  "ambiente": "bienestar",
+  "acompanantes": "un antifaz de dormir y ramitos de lavanda"
+ },
+ {
+  "codigo": "FUN057",
+  "nombre": "Passy Calm gotas Funat, frasco gotero ámbar de 60 ml",
+  "foto": "salida/estaticos_whatsapp/refs/FUN057.jpg",
+  "ambiente": "bienestar",
+  "acompanantes": "flores de manzanilla y hojas verdes"
+ },
+ {
+  "codigo": "FIT030",
+  "nombre": "Vitagel colágeno hidrolizado Fitocol sabor mango, tarro de 100 g",
+  "foto": "salida/estaticos_whatsapp/refs/FIT030.jpg",
+  "ambiente": "cocina",
+  "acompanantes": "mangos frescos y trozos de mango"
+ },
+ {
+  "codigo": "FUN072",
+  "nombre": "Melena de León Funat en polvo, tarro de 60 g",
+  "foto": "salida/estaticos_whatsapp/refs/FUN072.jpg",
+  "ambiente": "cocina",
+  "acompanantes": "hongos melena de león frescos y una taza de café"
+ },
+ {
+  "codigo": "FRE238",
+  "nombre": "Fungi Reishi Ganoderma Natural Freshly, frasco de 120 g",
+  "foto": "salida/estaticos_whatsapp/refs/FRE238.jpg",
+  "ambiente": "cocina",
+  "acompanantes": "hongos reishi secos y almendras"
+ },
+ {
+  "codigo": "FUN058",
+  "nombre": "MacaSource Maca Funat, frasco ámbar de 60 cápsulas cerrado con su tapa oscura puesta",
+  "foto": "salida/estaticos_whatsapp/refs/FUN058.jpg",
+  "ambiente": "cocina",
+  "acompanantes": "raíces de maca y un cuenco con maca en polvo",
+  "textos": "«FUNAT», «de Fuente Natural», «Macasource», «Maca + Vitamina C + Vitaminas del complejo B», «Suplemento Dietario», «60 cápsulas»"
+ }
+]

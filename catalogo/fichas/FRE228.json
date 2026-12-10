@@ -1,0 +1,29 @@
+{
+  "codigo": "FRE228",
+  "nombre": "Aceite de Ricino Castor Oil Natural Freshly 50 ml",
+  "presentacion": "Frasco x 50 ml",
+  "tipo": "cosmetico",
+  "registro": "NSOC40679-25CO",
+  "descripcion": "Aceite de ricino (Castor Oil) de la marca Natural Freshly, un biohidratante para el cuidado del cabello, pensado para cabello dañado.\nPresentación: producto líquido de 50 ml.\nHidrata el cabello desde la raíz hasta las puntas y lo deja suave y radiante.\nModo de uso: aplicar una vez al día como parte de la rutina de cuidado capilar.\nAdvertencias: uso indicado para mayores de 18 años.\n\nNotificación sanitario INVIMA: NSOC40679-25CO",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/156202472/aceite-de-ricino-x-50-ml-castor-oil-natural-freshly"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/156202473_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/156202472/aceite-de-ricino-x-50-ml-castor-oil-natural-freshly"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/156202473_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/156202472/aceite-de-ricino-x-50-ml-castor-oil-natural-freshly"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

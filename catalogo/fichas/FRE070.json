@@ -1,0 +1,24 @@
+{
+  "codigo": "FRE070",
+  "nombre": "Esencia Bon Feliz Natural Freshly 25 ml",
+  "presentacion": "Gotas, frasco de 25 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Esencia Bon Feliz de la marca Natural Freshly, producto en gotas con extractos herbales.\nPresentación: frasco de 25 ml en gotas.\nComposición: extractos herbales.\nModo de uso: diluir las gotas en un poco de agua o jugo, siguiendo la dosis indicada en la etiqueta o la recomendación de un profesional.\nAdvertencias: no exceder la dosis sugerida. No usar en embarazo o lactancia sin supervisión médica. Mantener fuera del alcance de los niños.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/esencia-bon-feliz-natural-freshly-25ml/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/esencia-bon-feliz-25ml-natural-freshly.webp",
+      "pagina": "https://www.hebevital.com.co/product/esencia-bon-feliz-natural-freshly-25ml/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

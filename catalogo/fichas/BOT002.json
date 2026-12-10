@@ -1,0 +1,35 @@
+{
+  "codigo": "BOT002",
+  "nombre": "Canela + Magnesio Botanitas x 100 tabletas",
+  "presentacion": "100 tabletas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Canela + Magnesio es un producto en tabletas de la marca Botanitas, de Laboratorios Medick, diseñado para complementar la alimentación.\nPresentación: 100 tabletas.\nComposición por tableta: canela (Cinnamomum zeylanicum) 100 mg; vitamina E al 50 % (alfa tocoferol) 10 mg; óxido de magnesio 66,3 mg, equivalentes a 40 mg de magnesio.\nOtros ingredientes de la tableta: almidón de maíz, CMC, propionato de calcio y estearato de magnesio.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://vidanut.com/producto/canela-magnesio-botanitas-x-100-tabletas/",
+    "https://botanitas.com/products/canela-magnesio"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/44_f5366970-fb51-4344-a020-8c62178d293e.jpg",
+      "pagina": "https://botanitas.com/products/canela-magnesio"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/45.jpg",
+      "pagina": "https://botanitas.com/products/canela-magnesio"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-1.20.12-PM.jpeg",
+      "pagina": "https://vidanut.com/producto/canela-magnesio-botanitas-x-100-tabletas/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

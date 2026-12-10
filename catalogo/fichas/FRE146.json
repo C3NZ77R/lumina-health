@@ -1,0 +1,25 @@
+{
+  "codigo": "FRE146",
+  "nombre": "Peristop Natural Freshly x 30 cápsulas",
+  "presentacion": "30 cápsulas",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Peristop es un producto en cápsulas de la marca Natural Freshly.\nPresentación: 30 cápsulas.\nComposición: combinación de extractos vegetales y minerales; ver el detalle en la etiqueta.\nModo de uso: tomar la dosis indicada en la etiqueta o la recomendada por un profesional de la salud.\nAdvertencias: no exceder la dosis sugerida. Mantener fuera del alcance de los niños. No usar en embarazo o lactancia sin supervisión médica.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/peristop-antidiarreico-natural-freshly-30-capsulas/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/Peristop-Antidiarreico-Natural-Freshly-30-Capsulas.webp",
+      "pagina": "https://www.hebevital.com.co/product/peristop-antidiarreico-natural-freshly-30-capsulas/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

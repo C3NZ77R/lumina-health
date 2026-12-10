@@ -1,0 +1,31 @@
+{
+  "codigo": "BIO001",
+  "nombre": "Binergy Biopronat x 700 g",
+  "presentacion": "Polvo x 700 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Binergy de la marca Biopronat, complemento nutricional en polvo.\nPresentación: x 700 g.\nComposición: contiene maca, chontaduro, borojó, noni, jalea real, guaraná, polen, vitaminas A, B1, B2, B6, niacina, hierro, magnesio y zinc.\nModo de uso: en licuadora o batidora, mezclar 2 cucharadas dosificadoras en un vaso de leche, agua o jugo durante 3 minutos. Si prefiere, agregue 6 cubos de hielo.\nAdvertencias: consultar la etiqueta del producto.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/binergy-x-700gr-biopronat/",
+    "https://naturistaacosta.com/producto/binergy-biopronat-700g/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/08/binergy.png",
+      "pagina": "https://jardinencantadopasto.com/producto/binergy-x-700gr-biopronat/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/07/Binergy-Biopronat-700g.png",
+      "pagina": "https://naturistaacosta.com/producto/binergy-biopronat-700g/"
+    }
+  ],
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

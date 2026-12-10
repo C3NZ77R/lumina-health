@@ -1,0 +1,36 @@
+{
+  "codigo": "FRE154",
+  "nombre": "Urovital Cranberry Natural Freshly Caja Blíster x 60 Cápsulas",
+  "presentacion": "Caja blíster x 60 cápsulas",
+  "tipo": "fitoterapeutico",
+  "registro": "PFT2026-0002514-R1",
+  "descripcion": "Urovital Cranberry es un producto fitoterapéutico en cápsulas de la marca Natural Freshly, elaborado con extracto seco del fruto de arándano (Vaccinium macrocarpon).\n\nPresentación: caja blíster por 60 cápsulas.\n\nComposición: cada cápsula contiene extracto seco del fruto de arándano (Vaccinium macrocarpon) cranberry 140000 mcg, equivalente a 35 mg de antocianidinas; excipientes c.s.\n\nUso terapéutico según el empaque: coadyuvante en el manejo de las recidivas de infecciones urinarias.\n\nPosología: adultos, tomar 1 cápsula al día.\n\nContraindicaciones y advertencias: hipersensibilidad a los componentes de la planta. Embarazo, lactancia y menores de 12 años. Puede aumentar la formación de cálculos renales y la incidencia de infecciones vaginales por levaduras. Potencial riesgo de sepsis. No consumir dosis superiores a las indicadas. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: PFT2026-0002514-R1\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://colsubsidio.vteximg.com.br/arquivos/ids/205681/7707232091600-2.jpg",
+    "https://www.drogueriascolsubsidio.com/urovital-cranberry-capsula-7707232091600/p",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20098556"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://coopidrogas.vteximg.com.br/arquivos/ids/36778153/urovital-cramberry-blister-60-capsulas.jpg",
+      "pagina": "https://www.farmaexpress.com/urovital-infecciones-cranberry-60-capsulas-200036146/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/205680/7707232091600-1.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/urovital-cranberry-capsula-7707232091600/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/205681/7707232091600-2.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/urovital-cranberry-capsula-7707232091600/p"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "Composición, uso y advertencias leídos del reverso de la caja blíster (imagen 3). El empaque fotografiado muestra el registro anterior PFM2016-0002514 (mismo número, hoy renovado como PFT2026-0002514-R1). El frasco x60 de Falabella es otra línea (suplemento NSA) y no se usó. Colsubsidio agrega la imagen 2 con texto legal al pie."
+}

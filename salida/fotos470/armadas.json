@@ -1,0 +1,756 @@
+{
+ "BIO033": {
+  "archivos": [
+   "BIO033_1.jpg",
+   "BIO033_2.jpg",
+   "BIO033_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "FRE021": {
+  "archivos": [
+   "FRE021_1.jpg",
+   "FRE021_2.jpg",
+   "FRE021_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "FRE081": {
+  "archivos": [
+   "FRE081_1.jpg",
+   "FRE081_2.jpg",
+   "FRE081_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "FRE098": {
+  "archivos": [
+   "FRE098_1.jpg",
+   "FRE098_2.jpg",
+   "FRE098_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "FRE151": {
+  "archivos": [
+   "FRE151_1.jpg",
+   "FRE151_2.jpg",
+   "FRE151_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "acercamiento",
+   "acercamiento"
+  ],
+  "reales": 1
+ },
+ "FRE162": {
+  "archivos": [
+   "FRE162_1.jpg",
+   "FRE162_2.jpg",
+   "FRE162_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "FRE186": {
+  "archivos": [
+   "FRE186_1.jpg",
+   "FRE186_2.jpg",
+   "FRE186_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "real",
+   "real"
+  ],
+  "reales": 3
+ },
+ "FRE204": {
+  "archivos": [
+   "FRE204_1.jpg",
+   "FRE204_2.jpg",
+   "FRE204_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "real",
+   "acercamiento"
+  ],
+  "reales": 2
+ },
+ "FRE238": {
+  "archivos": [
+   "FRE238_1.jpg",
+   "FRE238_2.jpg",
+   "FRE238_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "real",
+   "fondo_amarillo"
+  ],
+  "reales": 2
+ },
+ "FUN005": {
+  "archivos": [
+   "FUN005_1.jpg",
+   "FUN005_2.jpg",
+   "FUN005_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "FUN037": {
+  "archivos": [
+   "FUN037_1.jpg",
+   "FUN037_2.jpg",
+   "FUN037_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "real",
+   "real"
+  ],
+  "reales": 3
+ },
+ "FUN050": {
+  "archivos": [
+   "FUN050_1.jpg",
+   "FUN050_2.jpg",
+   "FUN050_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "real",
+   "fondo_amarillo"
+  ],
+  "reales": 2
+ },
+ "FUN073": {
+  "archivos": [
+   "FUN073_1.jpg",
+   "FUN073_2.jpg",
+   "FUN073_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "real",
+   "fondo_amarillo"
+  ],
+  "reales": 2
+ },
+ "HTY079": {
+  "archivos": [
+   "HTY079_1.jpg",
+   "HTY079_2.jpg",
+   "HTY079_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "real",
+   "real"
+  ],
+  "reales": 3
+ },
+ "HTY089": {
+  "archivos": [
+   "HTY089_1.jpg",
+   "HTY089_2.jpg",
+   "HTY089_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "JQN003": {
+  "archivos": [
+   "JQN003_1.jpg",
+   "JQN003_2.jpg",
+   "JQN003_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "real",
+   "real"
+  ],
+  "reales": 3
+ },
+ "JQN004": {
+  "archivos": [
+   "JQN004_1.jpg",
+   "JQN004_2.jpg",
+   "JQN004_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "real",
+   "real"
+  ],
+  "reales": 3
+ },
+ "JQN006": {
+  "archivos": [
+   "JQN006_1.jpg",
+   "JQN006_2.jpg",
+   "JQN006_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "acercamiento",
+   "acercamiento"
+  ],
+  "reales": 1
+ },
+ "JQN028": {
+  "archivos": [
+   "JQN028_1.jpg",
+   "JQN028_2.jpg",
+   "JQN028_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "real",
+   "real"
+  ],
+  "reales": 3
+ },
+ "JQN029": {
+  "archivos": [
+   "JQN029_1.jpg",
+   "JQN029_2.jpg",
+   "JQN029_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "real",
+   "real"
+  ],
+  "reales": 3
+ },
+ "JQN035": {
+  "archivos": [
+   "JQN035_1.jpg",
+   "JQN035_2.jpg",
+   "JQN035_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "real",
+   "real"
+  ],
+  "reales": 3
+ },
+ "JQN041": {
+  "archivos": [
+   "JQN041_1.jpg",
+   "JQN041_2.jpg",
+   "JQN041_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "real",
+   "real"
+  ],
+  "reales": 3
+ },
+ "LED005": {
+  "archivos": [
+   "LED005_1.jpg",
+   "LED005_2.jpg",
+   "LED005_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "LED030": {
+  "archivos": [
+   "LED030_1.jpg",
+   "LED030_2.jpg",
+   "LED030_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "LED031": {
+  "archivos": [
+   "LED031_1.jpg",
+   "LED031_2.jpg",
+   "LED031_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "poster"
+  ],
+  "reales": 1
+ },
+ "LED032": {
+  "archivos": [
+   "LED032_1.jpg",
+   "LED032_2.jpg",
+   "LED032_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "LED033": {
+  "archivos": [
+   "LED033_1.jpg",
+   "LED033_2.jpg",
+   "LED033_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "LED034": {
+  "archivos": [
+   "LED034_1.jpg",
+   "LED034_2.jpg",
+   "LED034_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "LED035": {
+  "archivos": [
+   "LED035_1.jpg",
+   "LED035_2.jpg",
+   "LED035_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "LIS001": {
+  "archivos": [
+   "LIS001_1.jpg",
+   "LIS001_2.jpg",
+   "LIS001_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "LIS010": {
+  "archivos": [
+   "LIS010_1.jpg",
+   "LIS010_2.jpg",
+   "LIS010_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "LIS016": {
+  "archivos": [
+   "LIS016_1.jpg",
+   "LIS016_2.jpg",
+   "LIS016_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "LIS038": {
+  "archivos": [
+   "LIS038_1.jpg",
+   "LIS038_2.jpg",
+   "LIS038_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "LIS039": {
+  "archivos": [
+   "LIS039_1.jpg",
+   "LIS039_2.jpg",
+   "LIS039_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "LIS041": {
+  "archivos": [
+   "LIS041_1.jpg",
+   "LIS041_2.jpg",
+   "LIS041_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "LIS061": {
+  "archivos": [
+   "LIS061_1.jpg",
+   "LIS061_2.jpg",
+   "LIS061_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "LIS103": {
+  "archivos": [
+   "LIS103_1.jpg",
+   "LIS103_2.jpg",
+   "LIS103_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "LIS124": {
+  "archivos": [
+   "LIS124_1.jpg",
+   "LIS124_2.jpg",
+   "LIS124_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "MRL001": {
+  "archivos": [
+   "MRL001_1.jpg",
+   "MRL001_2.jpg",
+   "MRL001_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "acercamiento",
+   "acercamiento"
+  ],
+  "reales": 1
+ },
+ "MRL010": {
+  "archivos": [
+   "MRL010_1.jpg",
+   "MRL010_2.jpg",
+   "MRL010_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "MRL014": {
+  "archivos": [
+   "MRL014_1.jpg",
+   "MRL014_2.jpg",
+   "MRL014_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "acercamiento",
+   "acercamiento"
+  ],
+  "reales": 1
+ },
+ "MRL019": {
+  "archivos": [
+   "MRL019_1.jpg",
+   "MRL019_2.jpg",
+   "MRL019_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "acercamiento",
+   "acercamiento"
+  ],
+  "reales": 1
+ },
+ "MRL022": {
+  "archivos": [
+   "MRL022_1.jpg",
+   "MRL022_2.jpg",
+   "MRL022_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "acercamiento",
+   "acercamiento"
+  ],
+  "reales": 1
+ },
+ "MRL029": {
+  "archivos": [
+   "MRL029_1.jpg",
+   "MRL029_2.jpg",
+   "MRL029_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "real",
+   "acercamiento"
+  ],
+  "reales": 2
+ },
+ "MRL058": {
+  "archivos": [
+   "MRL058_1.jpg",
+   "MRL058_2.jpg",
+   "MRL058_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "real",
+   "acercamiento"
+  ],
+  "reales": 2
+ },
+ "MRL060": {
+  "archivos": [
+   "MRL060_1.jpg",
+   "MRL060_2.jpg",
+   "MRL060_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "real",
+   "acercamiento"
+  ],
+  "reales": 2
+ },
+ "MRL063": {
+  "archivos": [
+   "MRL063_1.jpg",
+   "MRL063_2.jpg",
+   "MRL063_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "acercamiento",
+   "acercamiento"
+  ],
+  "reales": 1
+ },
+ "NLB034": {
+  "archivos": [
+   "NLB034_1.jpg",
+   "NLB034_2.jpg",
+   "NLB034_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "NMD007": {
+  "archivos": [
+   "NMD007_1.jpg",
+   "NMD007_2.jpg",
+   "NMD007_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "PRO002": {
+  "archivos": [
+   "PRO002_1.jpg",
+   "PRO002_2.jpg",
+   "PRO002_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "PRO007": {
+  "archivos": [
+   "PRO007_1.jpg",
+   "PRO007_2.jpg",
+   "PRO007_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "PRO014": {
+  "archivos": [
+   "PRO014_1.jpg",
+   "PRO014_2.jpg",
+   "PRO014_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "real",
+   "real"
+  ],
+  "reales": 3
+ },
+ "PRO016": {
+  "archivos": [
+   "PRO016_1.jpg",
+   "PRO016_2.jpg",
+   "PRO016_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "poster"
+  ],
+  "reales": 1
+ },
+ "PRO017": {
+  "archivos": [
+   "PRO017_1.jpg",
+   "PRO017_2.jpg",
+   "PRO017_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ },
+ "PRO018": {
+  "archivos": [
+   "PRO018_1.jpg",
+   "PRO018_2.jpg",
+   "PRO018_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "acercamiento",
+   "acercamiento"
+  ],
+  "reales": 1
+ },
+ "PRO019": {
+  "archivos": [
+   "PRO019_1.jpg",
+   "PRO019_2.jpg",
+   "PRO019_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "acercamiento",
+   "acercamiento"
+  ],
+  "reales": 1
+ },
+ "SIS099": {
+  "archivos": [
+   "SIS099_1.jpg",
+   "SIS099_2.jpg",
+   "SIS099_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "real",
+   "real"
+  ],
+  "reales": 3
+ },
+ "SIS115": {
+  "archivos": [
+   "SIS115_1.jpg",
+   "SIS115_2.jpg",
+   "SIS115_3.jpg"
+  ],
+  "tipos": [
+   "real",
+   "fondo_rojo",
+   "fondo_amarillo"
+  ],
+  "reales": 1
+ }
+}

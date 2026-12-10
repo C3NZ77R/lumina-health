@@ -1,0 +1,705 @@
+[
+ {
+  "codigo": "HTY018",
+  "incluir": false,
+  "motivo": "Solo una publicación nombra Juvenal x100 y no trae composición, uso ni advertencias; las demás no declaran la línea Juvenal."
+ },
+ {
+  "codigo": "HTY019",
+  "incluir": false,
+  "motivo": "Solo una publicación es Juvenal x60 y no tiene datos suficientes; las demás son otros productos."
+ },
+ {
+  "codigo": "HTY021",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Colostrum 650 mg Healthy America x 60 tabletas",
+  "nombre_corto": "Colostrum 650mg Healthy America x60",
+  "presentacion": "Frasco x 60 tabletas",
+  "tipo": "suplemento",
+  "descripcion": "Colostrum 650 mg de Healthy America, producto en tabletas a base de calostro bovino.\nPresentación: frasco por 60 tabletas.\nComposición: calostro bovino, 650 mg. Otros ingredientes: fosfato dicálcico, celulosa microcristalina, ácido esteárico, croscarmelosa sódica, dióxido de silicio y estearato de magnesio.\nModo de uso: adultos, tomar 2 tabletas al día, preferiblemente con las comidas.\nAdvertencias: no consumir en estado de embarazo o lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "HTY024",
+  "incluir": false,
+  "motivo": "Datos insuficientes para una descripción honesta; presentación dudosa (blíster/frasco) y una imagen rotulada 50 mg."
+ },
+ {
+  "codigo": "HTY025",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Dyphlamin Harpagofito 480 mg Healthy America x 30 softgels",
+  "nombre_corto": "Dyphlamin 480mg Healthy America x30",
+  "presentacion": "30 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Dyphlamin de Healthy America, producto fitoterapéutico en cápsulas blandas a base de harpagofito (Harpagophytum procumbens).\nPresentación: 30 cápsulas blandas (softgels).\nComposición por cápsula blanda: extracto seco estandarizado de raíz secundaria de harpagofito, 480 mg, equivalente a 5,76 mg de harpagósido.\nAdvertencias: no exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico. Manténgase fuera del alcance de los niños. No consumir en caso de hipersensibilidad a alguno de sus componentes.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "HTY036",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Floraphilus Lactobacillus 10 mg Healthy America x 100",
+  "nombre_corto": "Floraphilus 10mg Healthy America x100",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Floraphilus de Healthy America, producto en cápsulas blandas con el probiótico Lactobacillus acidophilus.\nPresentación: frasco por 100 cápsulas blandas (softgels) de 10 mg.\nComposición: Lactobacillus acidophilus (probiótico), equivalente a 100.000 UFC (unidades formadoras de colonias), y carbonato de calcio como componente secundario.\nModo de uso: tomar 1 cápsula dos veces al día con las comidas.\nAdvertencias: solo para adultos. No exceder la dosis recomendada. No tomar dentro de la hora siguiente al consumo de medicamentos.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "HTY037",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Floraphilus Lactobacillus 10 mg Healthy America x 60",
+  "nombre_corto": "Floraphilus 10mg Healthy America x60",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Floraphilus de Healthy America, producto en cápsulas blandas formulado con Lactobacillus acidophilus.\nPresentación: frasco con 60 cápsulas blandas (softgels) de 10 mg.\nComposición: Lactobacillus acidophilus, equivalente a 100.000 UFC (unidades formadoras de colonias); gelatina (softgel), glicerina, agua purificada y excipientes.\nModo de uso: consumir según las indicaciones del fabricante o la recomendación de un profesional de la salud.\nAdvertencias: no exceder la dosis recomendada. Mantener fuera del alcance de los niños. No consumir en caso de hipersensibilidad a alguno de sus componentes. En embarazo o lactancia, consultar al médico antes de usarlo.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "HTY109",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "630",
+   "Healthy-America-Logo-1.webp"
+  ],
+  "nombre": "Collagen Peptides 1500 mg Healthy America x 60 softgels",
+  "nombre_corto": "Collagen Peptides 1500mg H.America x60",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Collagen Peptides 1500 mg de Healthy America, producto en cápsulas blandas con péptidos de colágeno y vitamina C.\nPresentación: frasco por 60 cápsulas blandas (softgels), 30 porciones.\nComposición por porción (2 cápsulas): péptidos de colágeno 1500 mg (fuente porcina), L-alfa-gliceril fosforil colina 200 mg, aceite de salvado de arroz 40 mg, pantetina 100 mg y vitamina C 140 mg.\nModo de uso: según las indicaciones de la etiqueta o de un profesional. No exceder la porción sugerida.\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "HTY111",
+  "incluir": false,
+  "motivo": "El nombre de bodega no indica producto exacto ni cantidad (Ener-C x10, x30 o kit)."
+ },
+ {
+  "codigo": "HTY112",
+  "incluir": false,
+  "motivo": "La bodega lista cápsula y las fichas con datos son tableta; la única de cápsula no tiene texto."
+ },
+ {
+  "codigo": "HTY120",
+  "incluir": false,
+  "motivo": "Datos insuficientes (textos truncados, sin uso ni advertencias); imágenes rotuladas x30 en la ficha x60."
+ },
+ {
+  "codigo": "SIS002",
+  "incluir": false,
+  "motivo": "Composición contradictoria entre tiendas y datos insuficientes; único registro conocido vencido."
+ },
+ {
+  "codigo": "SIS006",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Biotina 10.000 mcg Natural Systems x 100 softgels",
+  "nombre_corto": "Biotina 10000mcg Natural Systems x100",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Biotina 10.000 mcg de Millenium Natural Systems, producto en cápsulas blandas formulado con biotina, también conocida como vitamina B7.\nPresentación: frasco con 100 cápsulas blandas (softgels).\nComposición: cada cápsula blanda aporta 10.000 mcg de biotina.\nModo de uso: adultos, tomar 1 cápsula blanda al día con una de las comidas, o según la recomendación de un profesional de la salud.\nAdvertencias: no exceder la porción diaria recomendada.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS012",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "Cal-Mag-Zinc-Plus-Vitamin-D-x-60-Softgels-infografia.webp",
+   "0104-Cal-Mag-Zinc-Vit-C-Vit-D-millenium-natural-systems-60-cap-misnaturales-tien"
+  ],
+  "nombre": "Cal Mag Zinc Plus Vitamina D Natural Systems x 60 softgels",
+  "nombre_corto": "Cal Mag Zinc Vit D Natural Systems x60",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Cal Mag Zinc Plus Vitamina D de Millenium Natural Systems, producto en cápsulas blandas con calcio, magnesio, zinc y vitamina D.\nPresentación: frasco por 60 cápsulas blandas (softgels).\nComposición declarada: calcio 500 mg, magnesio 250 mg, zinc 25 mg y vitamina D 100 UI.\nModo de uso: tomar 1 cápsula blanda al día con una comida.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "SIS021",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Collagen Plus Vitamin C Natural Systems x 100 softgels",
+  "nombre_corto": "Collagen Plus Vit C Nat. Systems x100",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Collagen Plus Vitamin C de Millenium Natural Systems (MNS), producto en cápsulas blandas formulado con colágeno y vitamina C.\nPresentación: frasco por 100 cápsulas blandas (softgels).\nComposición: colágeno y vitamina C.\nModo de uso: tomar la dosis recomendada en el envase, preferiblemente con alimentos.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS036",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Melatonina 10 mg + Vitamina B6 Natural Systems x 100",
+  "nombre_corto": "Melatonina 10mg+B6 Nat. Systems x100",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "desconocido",
+  "descripcion": "Melatonina 10 mg + Vitamina B6 de Millenium Natural Systems, producto en cápsulas blandas.\nPresentación: frasco con 100 cápsulas blandas (softgels).\nComposición por cápsula blanda: melatonina 10 mg y vitamina B6 3 mg.\nModo de uso: adultos, consumir 1 cápsula blanda al día, preferiblemente en la noche, o según las indicaciones del fabricante o la recomendación de un profesional de la salud.\nAdvertencias: no exceder la porción diaria recomendada.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS053",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "logo-7.jpg",
+   "2.png",
+   "630"
+  ],
+  "nombre": "Top Collagen Plus líquido Natural Systems 960 ml",
+  "nombre_corto": "Top Collagen Plus Nat. Systems 960ml",
+  "presentacion": "Frasco x 960 ml (32 oz)",
+  "tipo": "suplemento",
+  "descripcion": "Top Collagen Plus de Millenium Natural Systems, bebida líquida con colágeno hidrolizado, biotina y vitaminas.\nPresentación: frasco de 960 ml (32 oz), aproximadamente 32 porciones.\nComposición declarada: colágeno hidrolizado 10 g, biotina 300 mcg, ácido fólico 400 mcg y vitamina C 100 mcg. Enriquecido con vitaminas B1, B3, B5, B6 y B12.\nModo de uso: tomar la dosis recomendada en el envase (porción aproximada de 30 ml). Puede consumirse solo o diluido en agua o jugo.\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 1.2,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 25
+ },
+ {
+  "codigo": "SIS056",
+  "incluir": false,
+  "motivo": "No hay publicación exclusiva de Vitamina E 1000 x60: la que coincide mezcla 60 y 100, incluye zinc y muestra foto x100."
+ },
+ {
+  "codigo": "SIS059",
+  "incluir": false,
+  "motivo": "Ningún candidato es Vitamina C 500 mg x100."
+ },
+ {
+  "codigo": "SIS070",
+  "incluir": false,
+  "motivo": "Nombre de bodega ambiguo (Formula x60): corresponde a varios productos distintos."
+ },
+ {
+  "codigo": "SIS080",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "L-Glutathione 175 mg + Vitamina C Natural Systems x 90",
+  "nombre_corto": "L-Glutathione 175mg+Vit C MNS x90",
+  "presentacion": "Frasco x 90 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "L-Glutathione 175 mg con vitamina C de Millenium Natural Systems, producto en cápsulas que combina L-glutatión y vitamina C.\nPresentación: frasco con 90 cápsulas, aproximadamente 90 porciones.\nComposición por cápsula: L-glutatión 175 mg y vitamina C (ácido ascórbico) 20 mg.\nModo de uso: adultos, tomar 1 cápsula dos veces al día, según las indicaciones publicadas; se sugiere consumirlo con las comidas.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS083",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Ginseng + Ginkgo Biloba Natural Systems x 60 tabletas",
+  "nombre_corto": "Ginseng+Ginkgo Natural Systems x60",
+  "presentacion": "Frasco x 60 tabletas",
+  "tipo": "desconocido",
+  "descripcion": "Ginseng + Ginkgo Biloba de Millenium Natural Systems, producto para adultos en tabletas.\nPresentación: frasco por 60 tabletas.\nComposición declarada: Ginkgo biloba 38 mg, ginseng coreano 50 mg, Schizandra 10 mg, bioflavonoides cítricos 38 mg y acerola concentrada 8 mg.\nModo de uso: la dosis recomendada publicada es de 120 a 240 mg diarios, repartidos en 2 a 3 tomas.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "SIS088",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "logo-7.jpg"
+  ],
+  "nombre": "Vitamin A Plus Vitamin E Natural Systems x 100 softgels",
+  "nombre_corto": "Vitamina A + E Natural Systems x100",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Vitamin A Plus Vitamin E de Millenium Natural Systems, producto en cápsulas blandas con vitamina A y vitamina E.\nPresentación: frasco por 100 cápsulas.\nComposición por cápsula: vitamina A 3 mg (10.000 UI), vitamina E 66,66 mg (100 UI) y aceite de cártamo 50 mg.\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS098",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Alphalip Ácido Alfa Lipoico 500 mg Natural Systems x 60",
+  "nombre_corto": "Alphalip 500mg Natural Systems x60",
+  "presentacion": "60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Alphalip de Millenium Natural Systems, producto en cápsulas blandas formulado con ácido alfa lipoico.\nPresentación: 60 cápsulas blandas (softgels).\nComposición por porción: cada porción corresponde a 1 cápsula blanda y aporta 500 mg de ácido alfa lipoico.\nFormato de consumo: cápsulas blandas de consumo diario, sin necesidad de mezclas y sin sabores, fáciles de llevar.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "SIS106",
+  "incluir": false,
+  "motivo": "Los candidatos son Face Lift cosmético de uso externo; no consta que sea el Hyaluronic Acid en softgel de bodega."
+ },
+ {
+  "codigo": "SIS124",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Melena de León (Lion's Mane) 1000 mg Natural Systems x 60",
+  "nombre_corto": "Lion's Mane 1000mg Nat. Systems x60",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Lion's Mane 1000 mg (melena de león) de Millenium Natural Systems, producto en cápsulas blandas con extracto orgánico del hongo Hericium erinaceus.\nPresentación: frasco con 60 cápsulas blandas (softgels).\nComposición: extracto orgánico de melena de león (Hericium erinaceus), con beta (1,3)(1,6) glucanos y polisacáridos al 50%.\nModo de uso: adultos, consumir según las indicaciones del fabricante o la recomendación de un profesional de la salud, preferiblemente con las comidas.\nAdvertencias: no exceder la porción diaria recomendada.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "JQN007",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "WhatsApp-Image-2026-08-14-at-4.45.24-PM.jpeg"
+  ],
+  "nombre": "Brontostique Jarabe Jaquin de Francia 120 ml",
+  "nombre_corto": "Brontostique Jarabe Jaquin 120ml",
+  "presentacion": "Frasco x 120 ml",
+  "tipo": "desconocido",
+  "descripcion": "Brontostique de Jaquin de Francia, jarabe elaborado con extractos vegetales.\nPresentación: jarabe en frasco de 120 ml.\nModo de uso: 1 cucharadita 3 veces al día.\nConservación: consérvese en ambiente fresco y seco, sin exponerlo a temperaturas superiores a 30 °C. Manténgase alejado de equipos electrónicos.\nAdvertencias: manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "JQN008",
+  "incluir": false,
+  "motivo": "Es una promoción de dos productos; ningún candidato es ese combo."
+ },
+ {
+  "codigo": "JQN014",
+  "incluir": false,
+  "motivo": "Datos insuficientes y contradictorios (composición solo de excipientes, registros distintos)."
+ },
+ {
+  "codigo": "JQN018",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "desintoxicar.png"
+  ],
+  "nombre": "Kit Desintoxaquin Jaquin de Francia 3 sprays x 30 ml",
+  "nombre_corto": "Kit Desintoxaquin Jaquin 3x30ml",
+  "presentacion": "Kit de 3 sprays x 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Kit Desintoxaquin de Jaquin de Francia, compuesto por tres productos: Uropatique, Hepatoquin y Gastropatique.\nPresentación: kit de 3 frascos en spray de 30 ml cada uno (90 ml en total).\nComposición declarada: esencia floral con silimarina, alcachofa, caléndula, aloe vera y Berberis vulgaris.\nModo de uso: mezclar 8 atomizaciones de cada producto en una botella con 500 ml de agua y consumir durante el día. Antes de usar, agitar cada envase golpeándolo contra la palma de la mano.\nAdvertencias: manténgase fuera del alcance de los niños. No usar en caso de hipersensibilidad a las plantas que lo componen. No consumir en estado de embarazo y lactancia.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.36,
+  "largo_cm": 13,
+  "ancho_cm": 5,
+  "alto_cm": 12
+ },
+ {
+  "codigo": "JQN025",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "1000236032-1.png"
+  ],
+  "nombre": "Glandutiroxquin Spray Jaquin de Francia 30 ml",
+  "nombre_corto": "Glandutiroxquin Spray Jaquin 30ml",
+  "presentacion": "Spray x 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Glandutiroxquin de Jaquin de Francia, producto de origen botánico en spray.\nPresentación: frasco en spray de 30 ml.\nModo de uso: 3 atomizaciones sublinguales, 3 veces al día. El formato en spray permite una aplicación controlada. Seguir las indicaciones del empaque y consultar con un profesional de la salud en caso de dudas.\nConservación: consérvese en ambiente fresco y seco, sin exponerlo a temperaturas superiores a 30 °C. Manténgase alejado de equipos electrónicos.\nAdvertencias: manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "JQN036",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Kit Kardioproterquin Jaquin de Francia 3 sprays x 30 ml",
+  "nombre_corto": "Kit Kardioproterquin Jaquin 3x30ml",
+  "presentacion": "Kit de 3 sprays x 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Kit Kardioproterquin de Jaquin de Francia, compuesto por tres esencias florales y vegetales en spray sublingual.\nPresentación: kit de 3 sprays de 30 ml cada uno (90 ml en total).\nComponentes: Kardiohome Essence, Hepatoquin Essence y Lipidostique Essence.\nModo de uso: aplicar de 2 a 4 pulverizaciones de cada esencia directamente en la boca, dos veces al día, o según la indicación del especialista.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.36,
+  "largo_cm": 13,
+  "ancho_cm": 5,
+  "alto_cm": 12
+ },
+ {
+  "codigo": "JQN037",
+  "incluir": false,
+  "motivo": "Vía de uso contradictoria (tópica o sublingual) y presentación dudosa spray/gotero."
+ },
+ {
+  "codigo": "JQN042",
+  "incluir": false,
+  "motivo": "Datos insuficientes: modo de uso truncado, sin composición ni advertencias."
+ },
+ {
+  "codigo": "JQN045",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "image-42-scaled-4.jpg",
+   "image-43-scaled-3.jpg",
+   "image-44-scaled-3.jpg"
+  ],
+  "nombre": "Pediatroquin Spray Jaquin de Francia 30 ml",
+  "nombre_corto": "Pediatroquin Spray Jaquin 30ml",
+  "presentacion": "Spray x 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Pediatroquin de Jaquin de Francia, producto de medicina biológica en spray, dirigido a niños a partir del primer año de edad.\nPresentación: frasco en spray de 30 ml.\nModo de uso: aplicar 4 atomizaciones debajo de la lengua 3 veces al día (mañana, tarde y noche), preferiblemente con el estómago vacío o antes de cada comida.\nConservación: consérvese en ambiente fresco y seco, sin exponerlo a temperaturas superiores a 30 °C. Manténgase alejado de equipos electrónicos.\nAdvertencias: manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "JQN053",
+  "incluir": false,
+  "motivo": "Datos insuficientes y contradicción cápsulas/tabletas; composición truncada."
+ },
+ {
+  "codigo": "JQN056",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Retarquin Spray Jaquin de Francia 30 ml",
+  "nombre_corto": "Retarquin Spray Jaquin 30ml",
+  "presentacion": "Spray x 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Retarquin de Jaquin de Francia, producto en spray de uso sublingual.\nPresentación: frasco en spray de 30 ml.\nModo de uso: aplicar 4 atomizaciones debajo de la lengua 3 veces al día (mañana, tarde y noche), preferiblemente con el estómago vacío o antes de cada comida.\nConservación: consérvese en ambiente fresco y seco, sin exponerlo a temperaturas superiores a 30 °C. Manténgase alejado de equipos electrónicos.\nAdvertencias: manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "JQN061",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "image-12-scaled-3.jpg",
+   "image-13-scaled-6.jpg",
+   "image-14-scaled-6.jpg",
+   "jaquin-de-francia-productos.png"
+  ],
+  "nombre": "Tranquiloquin Jarabe Jaquin de Francia 120 ml",
+  "nombre_corto": "Tranquiloquin Jarabe Jaquin 120ml",
+  "presentacion": "Frasco x 120 ml",
+  "tipo": "desconocido",
+  "descripcion": "Tranquiloquin de Jaquin de Francia, jarabe de origen natural.\nPresentación: jarabe en frasco de 120 ml.\nComposición declarada: Aconitum napellus, Datura stramonium, Impatiens glandulifera y Matricaria chamomilla.\nModo de uso: seguir las indicaciones del empaque.\nConservación: consérvese en ambiente fresco y seco, sin exponerlo a temperaturas superiores a 30 °C. Manténgase alejado de equipos electrónicos.\nAdvertencias: manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "JQN062",
+  "incluir": true,
+  "candidatos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "jaquin-de-francia-productos.png"
+  ],
+  "nombre": "Traumatoquin Spray Jaquin de Francia 30 ml",
+  "nombre_corto": "Traumatoquin Spray Jaquin 30ml",
+  "presentacion": "Spray x 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Traumatoquin de Jaquin de Francia, esencia floral en spray.\nPresentación: frasco en spray de 30 ml.\nComposición declarada: Aconitum napellus, Arnica montana, Bellis perennis, Calendula officinalis, Hypericum perforatum y Matricaria chamomilla.\nConservación: consérvese en ambiente fresco y seco, sin exponerlo a temperaturas superiores a 30 °C. Manténgase alejado de equipos electrónicos.\nAdvertencias: manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "JQN072",
+  "incluir": false,
+  "motivo": "Ninguna publicación confirma la presentación en gotas ni da datos suficientes."
+ },
+ {
+  "codigo": "JQN077",
+  "incluir": false,
+  "motivo": "Los candidatos son Citramag en polvo, no cápsulas x60."
+ },
+ {
+  "codigo": "JQN091",
+  "incluir": true,
+  "candidatos": [
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "GelynaQuin ADV Colágeno Hidrolizado Jaquin 200 g",
+  "nombre_corto": "GelynaQuin ADV Colágeno Jaquin 200g",
+  "presentacion": "Tarro x 200 g",
+  "tipo": "alimento",
+  "descripcion": "GelynaQuin ADV de Jaquin de Francia, alimento en polvo con colágeno hidrolizado, sabor a cereza.\nPresentación: tarro de 200 g, aproximadamente 13 porciones.\nComposición destacada: colágeno hidrolizado, extracto de cereza acerola, uva, semillas de uva, cúrcuma y pimienta negra.\nModo de uso: disolver una porción (1 medida o 2 cucharadas) en un vaso de agua o jugo natural. Consumir una o dos veces al día, preferiblemente en ayunas o antes de dormir.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.3,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 14
+ },
+ {
+  "codigo": "BOT006",
+  "incluir": false,
+  "motivo": "La bodega lista cápsula y todas las publicaciones son tabletas."
+ },
+ {
+  "codigo": "BOT011",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "1000335917.jpg",
+   "1000335916.jpg",
+   "LOGO-BOTANITAS.png",
+   "630"
+  ],
+  "nombre": "Ortiga Botanitas x 80 tabletas",
+  "nombre_corto": "Ortiga Botanitas x80 tabletas",
+  "presentacion": "Frasco x 80 tabletas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Ortiga de Botanitas, producto en tabletas elaborado a base de ortiga (Urtica dioica L.).\nPresentación: frasco por 80 tabletas.\nComposición: polvo de hojas secas de ortiga. Cada tableta aporta 500 mg.\nAdvertencias: no consumir en embarazo ni lactancia, ni en caso de desequilibrio hidroelectrolítico. No usar para infecciones urinarias ni como sustituto de una valoración médica. Ante fiebre, dolor lumbar, ardor intenso o sangre en la orina, consultar a un profesional de la salud.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "BOT013",
+  "incluir": true,
+  "candidatos": [
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Multivitamínico con Minerales Botanitas x 30 cápsulas",
+  "nombre_corto": "Multivitamínico Botanitas x30 cápsulas",
+  "presentacion": "30 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Multivitamínico con Minerales de Botanitas (Medick), producto en cápsulas con vitaminas y minerales.\nPresentación: 30 cápsulas.\nComposición declarada: vitamina B6 (4 mg), vitamina D, vitamina B12, vitamina C y zinc, entre otras vitaminas y minerales.\nModo de uso: seguir las indicaciones de la etiqueta del producto o de un profesional de la salud.\nAdvertencias: no exceder la dosis indicada. Si tiene condiciones médicas específicas, consume otros suplementos o presenta alergias a componentes de la fórmula, consulte antes de iniciar su uso.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ }
+]

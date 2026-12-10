@@ -1,0 +1,36 @@
+{
+  "codigo": "HTY016",
+  "nombre": "Chlophyll 100 mg Healthy America x 100 Softgels",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "suplemento",
+  "registro": "SD2026-0002605-R1",
+  "descripcion": "Chlophyll es un suplemento dietario en cápsulas blandas (softgels) de la marca Healthy America, a base de gluconato de cobre y ácido linoleico.\n\nPresentación: frasco por 100 cápsulas blandas (50 porciones de 2 cápsulas).\n\nContenido por porción de 2 cápsulas blandas, según la tabla de información nutricional: cobre (como gluconato de cobre 21,42 mg) 3 mg; aceite de soya 300 mg (con un contenido de ácido linoleico del 54 %, 162 mg).\n\nModo de uso: adultos solamente. Tomar dos (2) cápsulas blandas, de una a dos veces al día, con el estómago vacío. No tomar este suplemento dentro de la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2026-0002605-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/chlophyll-100mg-sodium-copper-chlorophyllin-100-softgels",
+    "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1568-3_CHLOPHYLL_100_MG_100_CAPSULAS_BLANDAS_CLOROFILA.jpg?v=1783113638",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20047799"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1568-1_CHLOPHYLL_100_MG_100_CAPSULAS_BLANDAS_CLOROFILA.jpg?v=1783113637",
+      "pagina": "https://healthy-america.com.co/products/chlophyll-100mg-sodium-copper-chlorophyllin-100-softgels"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1568-2_CHLOPHYLL_100_MG_100_CAPSULAS_BLANDAS_CLOROFILA.jpg?v=1783113638",
+      "pagina": "https://healthy-america.com.co/products/chlophyll-100mg-sodium-copper-chlorophyllin-100-softgels"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1568-3_CHLOPHYLL_100_MG_100_CAPSULAS_BLANDAS_CLOROFILA.jpg?v=1783113638",
+      "pagina": "https://healthy-america.com.co/products/chlophyll-100mg-sodium-copper-chlorophyllin-100-softgels"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "La etiqueta y el registro declaran cobre y ácido linoleico, no clorofila; por eso la descripción no menciona clorofila ni los «100 mg» del nombre comercial. El sitio muestra el registro sin la renovación (-R1)."
+}

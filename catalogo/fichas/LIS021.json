@@ -1,0 +1,18 @@
+{
+  "codigo": "LIS021",
+  "nombre": "Shampoo Cebolla y Biotina x 850 ml",
+  "presentacion": "Frasco x 850 ml",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Shampoo libre de sal con cebolla y biotina, línea Cebolla y Biotina. Cosmético de la marca Lissia (Beauty Line from Lissia, Laboratorios Lissia).\nPresentación: 850 ml.\nSegún el fabricante, retira suavemente las impurezas del cuero cabelludo y de la fibra capilar. Su principal efecto es antioxidante e hidratante, y aporta brillo y un agradable aroma. Menciona contenido de aminoácidos esenciales, omega 3, proteínas, vitaminas A, B y F, hierro y zinc.\nModo de uso: colócalo en la mano, aplícalo sobre el cabello húmedo, masajea suavemente y luego enjuaga. Repite si es necesario.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/shampoo-cebolla-y-biotina/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.95,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 24,
+  "estado": "ficha_lista",
+  "nota": "Nombre en la fuente: Shampoo Cebolla y Biotina (bodega: Cebolla Lissia). Registro sin_verificar: no se incluye número."
+}

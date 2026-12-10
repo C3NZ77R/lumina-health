@@ -1,0 +1,923 @@
+[
+ {
+  "codigo": "HTY001",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "Healthy-America-Logo-1.webp"
+  ],
+  "nombre": "Alive Ginseng con Ginkgo Biloba Healthy America x60",
+  "nombre_corto": "Alive Ginseng Ginkgo H.America x60",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Alive Ginseng estandarizado con Ginkgo biloba, un producto de la marca Healthy America.\nPresentación: frasco por 60 cápsulas blandas (softgels).\nComposición: extracto estandarizado de Panax ginseng, al 4% de ginsenósidos, y extracto estandarizado de Ginkgo biloba, al 24% de ginkgo-flavonglucósidos.\nCondición de venta indicada por el distribuidor: bajo fórmula médica.\nPara más información consulte a su médico o especialista.",
+  "registro": null,
+  "venta_formula": true,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "posible venta bajo fórmula médica (según tiendas); no publicar; tiendas se contradicen y registro sin verificar"
+ },
+ {
+  "codigo": "HTY011",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "imagenes_excluir": [
+   "Healthy-America-Logo-1.webp"
+  ],
+  "nombre": "Brainy Healthy America x60 Softgels",
+  "nombre_corto": "Brainy Healthy America x60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Brainy de Healthy America, suplemento dietario en cápsulas blandas.\nPresentación: frasco por 60 softgels.\nIngredientes: fosfatidilserina (de lecitina de soya), L-cisteína HCl, ácido linoleico (como aceite de soya), acetil L-carnitina HCl, L-fenilalanina, L-tirosina, ácido L-glutámico, L-glutamina, colina, ácido pantoténico, ácido fólico, niacinamida, riboflavina, tiamina y vitaminas B6, B12, C y E.\nCantidades declaradas por cápsula, entre otras: fosfatidilserina 25 mg, L-cisteína HCl 1,50 mg, ácido linoleico 312 mg y acetil L-carnitina HCl 16 mg.\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "registro sanitario sin verificar: confirmar con foto de etiqueta"
+ },
+ {
+  "codigo": "HTY017",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "Healthy-America-Logo-1.webp"
+  ],
+  "nombre": "Climaterix Healthy America x60 Softgels",
+  "nombre_corto": "Climaterix Healthy America x60 Sg",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Climaterix de Healthy America, suplemento dietario para mujeres en cápsulas blandas.\nPresentación: 60 softgels.\nIngredientes: extracto de flores de trébol rojo, raíz de Angelica archangelica, fruto de frambuesa ártica, aceite de salvado de arroz, extracto seco de soja (5 mg de isoflavonas), raíz de ñame silvestre, raíz de regaliz, óxido de magnesio y calcio.\nModo de uso: consumir 1 cápsula dos veces al día.\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "registro sin verificar: el registro vigente declara blíster y las tiendas frasco; confirmar etiqueta"
+ },
+ {
+  "codigo": "HTY018",
+  "incluir": false,
+  "motivo": "Solo un candidato nombra Juvenal x100 y su texto está truncado (sin composición ni uso); los de Hydrolyzed Collagen no declaran Juvenal.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "HTY019",
+  "incluir": false,
+  "motivo": "Solo un candidato es Juvenal x60 y su texto está truncado; los demás son otras fórmulas.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "HTY023",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "Healthy-America-Logo-1.webp"
+  ],
+  "nombre": "Defense Healthy America x60 Cápsulas",
+  "nombre_corto": "Defense Healthy America x60 Cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Defense de Healthy America, suplemento a base de calostro bovino, hongos y extractos vegetales.\nPresentación: frasco por 60 cápsulas.\nComposición declarada: calostro bovino seco 200 mg, Ganoderma lucidum (reishi) 50 mg, ashwagandha (Withania somnifera) 60 mg, cordyceps 15 mg, hongo shiitake 50 mg y hongo maitake 50 mg.\nModo de uso: consumir 1 cápsula 2 veces al día, junto con las comidas principales.\nAdvertencias: no consumir en caso de hipersensibilidad a alguno de sus componentes. Si está embarazada o en período de lactancia, consulte con un profesional de la salud antes de consumirlo.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "registro sanitario sin verificar: confirmar con foto de etiqueta"
+ },
+ {
+  "codigo": "HTY024",
+  "incluir": false,
+  "motivo": "Sin composición ni modo de uso; además hay conflicto entre blíster y frasco.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "HTY025",
+  "incluir": false,
+  "motivo": "Ningún candidato declara composición; datos insuficientes para una descripción honesta.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "HTY027",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "Healthy-America-Logo-1.webp"
+  ],
+  "nombre": "Echinacea Purpurea 250 mg Healthy America x100 Cápsulas",
+  "nombre_corto": "Echinacea 250mg H.America x100 Cap",
+  "presentacion": "Frasco x 100 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Echinacea (equinácea) 250 mg de Healthy America, producto fitoterapéutico elaborado a base de extracto natural de equinácea en cápsulas.\nPresentación: frasco por 100 cápsulas.\nComposición: extracto estandarizado de raíz de Echinacea purpurea L. con un contenido de 4% de fenoles (origen vegetal). Concentración declarada: 250 mg.\nPara más información sobre este producto consulte a su médico o especialista.",
+  "registro": null,
+  "venta_formula": true,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "posible venta bajo fórmula médica (según tiendas); no publicar; registro sin verificar"
+ },
+ {
+  "codigo": "HTY034",
+  "incluir": false,
+  "motivo": "Solo composición básica (isoflavonas de soya y aceite de onagra), sin cantidades ni uso: no alcanza 350 caracteres honestos.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "HTY036",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Floraphilus 10 mg Healthy America x100 Softgels",
+  "nombre_corto": "Floraphilus 10mg H.America x100 Sg",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Floraphilus 10 mg de Healthy America, suplemento con el probiótico Lactobacillus acidophilus.\nPresentación: frasco por 100 cápsulas blandas (softgels).\nComposición: Lactobacillus acidophilus (probiótico) y carbonato de calcio (mineral). El distribuidor declara un equivalente a 100.000 UFC (unidades formadoras de colonias).\nModo de uso: tomar una cápsula dos veces al día con las comidas.\nPrecauciones: solo para adultos. No exceder la dosis recomendada. No tomar dentro de la hora siguiente al consumo de medicamentos.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "registro sanitario sin verificar: confirmar con foto de etiqueta"
+ },
+ {
+  "codigo": "HTY038",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2,
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Garcinia Mangostana Healthy America x60 Softgels",
+  "nombre_corto": "Garcinia Mangostana H.America x60 Sg",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Garcinia Mangostana de Healthy America, suplemento elaborado con extracto estandarizado de Garcinia mangostana, la fruta tropical conocida como mangostán.\nPresentación: 60 cápsulas blandas (softgels).\nComposición: extracto estandarizado de Garcinia mangostana con un contenido de 60% de ácido hidroxicítrico (HCA).\nModo de uso en adultos: tomar una (1) cápsula blanda dos veces al día, con el estómago vacío.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "las fuentes atribuyen ácido hidroxicítrico a mangostana (propio de G. cambogia): confirmar etiqueta y registro"
+ },
+ {
+  "codigo": "HTY039",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Garlic Oil Aceite de Ajo 1500 mg Healthy America x100",
+  "nombre_corto": "Aceite Ajo 1500mg H.America x100 Sg",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Garlic Oil 1500 mg de Healthy America, producto a base de aceite de ajo en cápsulas blandas.\nPresentación: envase por 100 softgels.\nComposición: aceite de ajo estandarizado, 1500 mg. Principio activo declarado: extracto de ajo (Allium sativum).\nVía de administración: oral.\nModo de uso: tomar 1 softgel diario con alimentos.\nAdvertencias: consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+  "registro": null,
+  "venta_formula": true,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "posible venta bajo fórmula médica (según tiendas); no publicar; registros contradictorios entre tiendas"
+ },
+ {
+  "codigo": "HTY040",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   4
+  ],
+  "imagenes_excluir": [
+   "Healthy-America-Logo-1.webp"
+  ],
+  "nombre": "Geriavital Multivitamínico Healthy America x100 Softgels",
+  "nombre_corto": "Geriavital H.America x100 Softgels",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Geriavital de Healthy America, multivitamínico con minerales pensado para adultos.\nPresentación: frasco por 100 softgels (cápsulas blandas).\nComposición: contiene, entre otros nutrientes, calcio, magnesio, selenio, zinc, vitamina B1 (tiamina), vitamina B2 (riboflavina), vitamina B12 (cianocobalamina), vitamina C, vitamina D y vitamina E.\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\nPara más información sobre este producto consulte a su médico o especialista.",
+  "registro": "SD2026-0002402-R1",
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "confirmar etiqueta: las fuentes usadas no declaran la versión 50+ ni cantidades de la composición"
+ },
+ {
+  "codigo": "HTY041",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2
+  ],
+  "imagenes_excluir": [
+   "Ginkgo-Biloba-60-mg-60-softgels-Healthy-America.jpg",
+   "Healthy-America-Logo-1.webp"
+  ],
+  "nombre": "Ginkgo Biloba 60 mg Healthy America x100 Softgels",
+  "nombre_corto": "Ginkgo Biloba 60mg H.America x100 Sg",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Ginkgo Biloba 60 mg de Healthy America, producto elaborado con extracto natural de Ginkgo biloba.\nPresentación: frasco por 100 cápsulas blandas (softgels).\nComposición: extracto seco estandarizado de hojas de Ginkgo, que contiene flavonglucósidos (origen vegetal). Concentración: 60 mg.\nCondición de venta indicada por el distribuidor: bajo fórmula médica.\nLaboratorio: Healthy America.",
+  "registro": null,
+  "venta_formula": true,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "posible venta bajo fórmula médica (según tiendas); no publicar; registro sin verificar"
+ },
+ {
+  "codigo": "HTY042",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Ginkgo Biloba 60 mg Healthy America x60 Softgels",
+  "nombre_corto": "Ginkgo Biloba 60mg H.America x60 Sg",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Ginkgo Biloba 60 mg de Healthy America, producto elaborado con extracto natural de Ginkgo biloba.\nPresentación: envase por 60 cápsulas blandas (softgels).\nComposición: extracto de Ginkgo biloba, 60 mg.\nVía de administración: oral.\nModo de uso: 1 softgel al día con alimentos, según criterio médico.\nAdvertencias: consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+  "registro": null,
+  "venta_formula": true,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "posible venta bajo fórmula médica (según tiendas); no publicar; registros contradictorios entre tiendas"
+ },
+ {
+  "codigo": "HTY044",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   3
+  ],
+  "imagenes_excluir": [
+   "Ginkgo-Biloba-80-mg-60-softgels-Healthy-America.jpg",
+   "Healthy-America-Logo-1.webp"
+  ],
+  "nombre": "Ginkgo Biloba 80 mg Healthy America x90 Softgels",
+  "nombre_corto": "Ginkgo Biloba 80mg H.America x90 Sg",
+  "presentacion": "Frasco x 90 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Ginkgo Biloba 80 mg de Healthy America, producto elaborado a partir de extracto de hojas de Ginkgo biloba.\nPresentación: frasco por 90 cápsulas blandas (softgels).\nComposición: extracto seco estandarizado de hojas de Ginkgo, que contiene flavonglucósidos (origen vegetal). Concentración: 80 mg.\nCondición de venta indicada por el distribuidor: bajo fórmula médica.\nLaboratorio: Healthy America.",
+  "registro": "PFM2019-0002640",
+  "venta_formula": true,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "posible venta bajo fórmula médica (según tiendas); no publicar"
+ },
+ {
+  "codigo": "HTY046",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "Healthy-America-Logo-1.webp",
+   "Centella-Asiatica-Gotu-Kola-400-mg-Healthy-America.png"
+  ],
+  "nombre": "Gotu Kola Centella Asiática 400 mg Healthy America x90",
+  "nombre_corto": "Gotu Kola 400mg H.America x90 Sg",
+  "presentacion": "Frasco x 90 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Gotu Kola (Centella asiática) 400 mg de Healthy America, producto de origen vegetal en cápsulas blandas.\nPresentación: frasco por 90 softgels.\nComposición: extracto seco de la parte aérea de Centella asiatica (L.) Urban, 400 mg, estandarizado al 20% de asiaticósidos.\nModo de uso: tomar 1 softgel al día con alimentos.\nPara más información sobre este producto consulte a su médico o especialista.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "registro sanitario sin verificar: confirmar con foto de etiqueta"
+ },
+ {
+  "codigo": "HTY047",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Advance HGH Healthy America x60 Softgels",
+  "nombre_corto": "Advance HGH H.America x60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Advance HGH de Healthy America, suplemento dietario con aminoácidos, zinc y vitamina B12.\nPresentación: 60 cápsulas blandas.\nCada cápsula contiene: polvo de cuerno de ciervo 200 mg, fenogreco 50 mg, grano de café (cafeína natural 1%) 25 mg, acetilcisteína 50 mg, L-glutamina 50 mg, L-arginina HCl 50 mg, L-ornitina HCl 50 mg, L-lisina HCl 50 mg, L-isoleucina 25 mg, L-valina 25 mg, L-leucina 25 mg, zinc aminoquelado 100 mg (20 mg de zinc) y vitamina B12 50 mcg.\nModo de uso: solo adultos, 2 cápsulas blandas al día con las comidas. No tomar dentro de la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\nAdvertencias: no consumir en embarazo y lactancia. Puede causar hipersensibilidad. Una ingesta prolongada de más de 25 mg de zinc puede producir anemia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "registro sanitario sin verificar: confirmar con foto de etiqueta"
+ },
+ {
+  "codigo": "HTY058",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "imagenes_excluir": [
+   "Healthy-America-Logo-1.webp"
+  ],
+  "nombre": "Milk Thistle 300 mg Healthy America x60 Softgels",
+  "nombre_corto": "Milk Thistle 300mg H.America x60 Sg",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Milk Thistle 300 mg de Healthy America, producto a base de cardo mariano (Silybum marianum) en cápsulas blandas.\nPresentación: frasco por 60 softgels.\nComposición: extracto estandarizado del fruto de Silybum marianum al 80% de silimarina (origen vegetal). Concentración: 300 mg.\nCondición de venta indicada por el distribuidor: venta libre.\nPara más información sobre este producto consulte a su médico o especialista.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "registro sanitario sin verificar: confirmar con foto de etiqueta"
+ },
+ {
+  "codigo": "HTY059",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "MILK-THISTLE-60-SOFTGELS-300MG-HEALTHY-AMERICA.png",
+   "Healthy-America-Logo-1.webp"
+  ],
+  "nombre": "Milk Thistle 300 mg Healthy America x90 Softgels",
+  "nombre_corto": "Milk Thistle 300mg H.America x90 Sg",
+  "presentacion": "Frasco x 90 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Milk Thistle 300 mg de Healthy America, producto a base de cardo mariano (Silybum marianum) en cápsulas blandas.\nPresentación: frasco por 90 softgels.\nComposición: extracto estandarizado del fruto de Silybum marianum al 80% de silimarina (origen vegetal). Concentración: 300 mg.\nCondición de venta indicada por el distribuidor: venta libre.\nPara más información sobre este producto consulte a su médico o especialista.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "registro sanitario sin verificar: confirmar con foto de etiqueta"
+ },
+ {
+  "codigo": "HTY065",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "Healthy-America-Logo-1.webp"
+  ],
+  "nombre": "Nutralax Healthy America x30 Softgels",
+  "nombre_corto": "Nutralax Healthy America x30 Softgels",
+  "presentacion": "Caja x 30 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Nutralax de Healthy America, suplemento dietario con ingredientes de origen vegetal.\nPresentación: caja por 30 cápsulas blandas (softgels).\nCada cápsula contiene: polvo del fruto de uva roja (Vitis vinifera) 80 mg, cristal de sábila (libre de aloína) 200 mg, pectina de manzana 150 mg, polvo de raíz de regaliz 50 mg, aceite esencial de hinojo dulce 100 mg y lecitina de soya 200 mg.\nModo de uso: solo adultos, tomar una (1) cápsula blanda al día con una comida.\nAdvertencias: suspenda su uso si sufre o desarrolla diarrea, deposiciones sueltas o dolor abdominal. No consumir en embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "aprobado": true,
+  "retener_privado": "registro sin verificar: el registro vigente declara blíster x10 y una tienda frasco/caja; confirmar etiqueta"
+ },
+ {
+  "codigo": "HTY082",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "Healthy-America-Logo-1.webp"
+  ],
+  "nombre": "St. John's Wort 300 mg Healthy America x100 Cápsulas",
+  "nombre_corto": "St Johns Wort 300mg H.America x100 Cap",
+  "presentacion": "Frasco x 100 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "St. John's Wort 300 mg de Healthy America, conocido como hierba de San Juan o hipérico. Es un producto fitoterapéutico.\nPresentación: frasco por 100 cápsulas.\nComposición: extracto seco estandarizado de las partes aéreas de St. John's Wort (Hypericum perforatum), 300 mg, con un contenido de 0,3% de hipericina.\nLaboratorio: Healthy America.\nCondición de venta indicada por un distribuidor: bajo fórmula médica.",
+  "registro": null,
+  "venta_formula": true,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "posible venta bajo fórmula médica (según tiendas); no publicar; registro sin verificar"
+ },
+ {
+  "codigo": "HTY088",
+  "incluir": false,
+  "motivo": "El único candidato que dice Pro Move casi no trae composición; el otro UC-II no nombra Pro Move.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "HTY109",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2
+  ],
+  "imagenes_excluir": [
+   "Healthy-America-Logo-1.webp"
+  ],
+  "nombre": "Collagen Peptides 1500 mg + Vitamina C H. America x60",
+  "nombre_corto": "Colágeno Pept 1500mg H.America x60 Sg",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Collagen Peptides 1500 mg con vitamina C de Healthy America, suplemento dietario en cápsulas blandas.\nPresentación: frasco por 60 softgels.\nCada cápsula contiene: péptidos de colágeno (fuente porcina) 750 mg, L-alfa-gliceril fosforil colina 100 mg, aceite de salvado de arroz 20 mg, pantetina 50 mg y vitamina C 70 mg.\nModo de uso: solo adultos, tomar dos (2) cápsulas blandas al día con la comida principal. No tomar dentro de la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "registro sanitario sin verificar: confirmar con foto de etiqueta"
+ },
+ {
+  "codigo": "HTY111",
+  "incluir": false,
+  "motivo": "El nombre de bodega no define presentación (Ener-C se vende x10 y x30).",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "HTY114",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "Healthy-America-Logo-1.webp"
+  ],
+  "nombre": "Nastrogen Isoflavonas de Soya 800 mg H. America x60",
+  "nombre_corto": "Nastrogen 800mg H.America x60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Nastrogen 800 mg de Healthy America, producto fitoterapéutico a base de isoflavonas de soya.\nPresentación: frasco por 60 cápsulas blandas (softgels).\nComposición: isoflavonas de soya (origen vegetal). Concentración declarada: 800 mg.\nLaboratorio: Healthy America.\nCondición de venta indicada por un distribuidor: producto fitoterapéutico bajo criterio médico.\nPara más información sobre este producto consulte a su médico o especialista.",
+  "registro": null,
+  "venta_formula": true,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "posible venta bajo fórmula médica (según tiendas); no publicar; tiendas discrepan en uso y condición de venta, composición sin cantidades por ingrediente"
+ },
+ {
+  "codigo": "HTY117",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   3,
+   5
+  ],
+  "imagenes_excluir": [
+   "L-GLUTATHION-500-MG-HEALTHY-AMERICA.png",
+   "logo-3.jpg"
+  ],
+  "nombre": "Whitone L-Glutathione 500 mg Healthy America x30",
+  "nombre_corto": "Whitone L-Glutation 500mg H.A. x30",
+  "presentacion": "Frasco x 30 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Whitone con L-Glutathione 500 mg de Healthy America, suplemento dietario en cápsulas.\nPresentación: frasco por 30 cápsulas.\nComposición: L-glutatión (GSH) 500 mg, acompañado de N-acetil cisteína, L-metionina, lecitina de girasol y seleniometionina.\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\nPara más información sobre este producto consulte a su médico o especialista.",
+  "registro": "SD2021-0004601",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": null
+ },
+ {
+  "codigo": "HTY120",
+  "incluir": false,
+  "motivo": "La bodega dice cápsula x60; los candidatos son softgels, con imágenes de x30, o no declaran cantidad.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "HTY128",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2,
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "High T Healthy America x30 Cápsulas en Blíster",
+  "nombre_corto": "High T H.America x30 Cápsulas Blíster",
+  "presentacion": "Caja x 30 cápsulas en blíster",
+  "tipo": "suplemento",
+  "descripcion": "High T de Healthy America, suplemento en cápsulas duras.\nPresentación: caja por 30 cápsulas en blíster.\nFórmula con vitamina E, vitamina B6, vitamina B12, zinc, frambuesa, guaraná, maca, Citrullus lanatus, L-arginina y beta-alanina, entre otros ingredientes.\nCantidades declaradas por cápsula, entre otras: vitamina E (alfa tocoferil succinato) 15 UI, vitamina B6 (piridoxina HCl) 4 mg y vitamina B12 (cianocobalamina) 24 mcg.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "aprobado": true,
+  "retener_privado": "registro sanitario sin verificar: confirmar con foto de etiqueta"
+ },
+ {
+  "codigo": "SIS002",
+  "incluir": false,
+  "motivo": "El texto x100 trae una composición contradictoria (polen y vitaminas) y el resto no da datos suficientes.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "SIS004",
+  "incluir": false,
+  "motivo": "Una sola fuente, sin composición por cápsula, modo de uso ni advertencias.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "SIS005",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "Balanced-B-Super-Complex-x-100-Softgels-Infografia.webp",
+   "logo-7.jpg"
+  ],
+  "nombre": "Balanced B Super Complex Natural Systems x100 Softgels",
+  "nombre_corto": "Balanced B Complex MNS x100 Softgels",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Balanced B Super Complex de Millenium Natural Systems, suplemento con vitaminas del complejo B.\nPresentación: frasco por 100 softgels (cápsulas blandas).\nComposición: vitamina B1 (tiamina), vitamina B2 (riboflavina), vitamina B5 (ácido pantoténico), vitamina B6, vitamina B12, ácido fólico y biotina.\nModo de uso: adultos, tomar un (1) softgel al día, preferiblemente con las comidas.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "registro sin verificar y composición distinta entre tiendas (niacina, vitamina C); confirmar etiqueta"
+ },
+ {
+  "codigo": "SIS006",
+  "incluir": false,
+  "motivo": "Una sola fuente con nombre, cantidad y uso genérico: no alcanza 350 caracteres honestos.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "SIS007",
+  "incluir": false,
+  "motivo": "Los candidatos no son confiables o no declaran la concentración 5000 mcg de Natural Systems con datos suficientes.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "SIS008",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "Biotin-900-mcg-x-100-Softgels-infografia.webp"
+  ],
+  "nombre": "Biotina 900 mcg Millenium Natural Systems x100 Softgels",
+  "nombre_corto": "Biotina 900mcg MNS x100 Softgels",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Biotina (Biotin) 900 mcg de Millenium Natural Systems, suplemento dietario en cápsulas blandas.\nPresentación: frasco por 100 softgels.\nComposición: biotina, también conocida como vitamina B7, 900 mcg.\nModo de uso: adultos, tomar 1 softgel al día con una de las comidas.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "el registro publicado por las tiendas no está en los datos abiertos INVIMA; pedir etiqueta"
+ },
+ {
+  "codigo": "SIS012",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "Cal-Mag-Zinc-Plus-Vitamin-D-x-60-Softgels-infografia.webp",
+   "Cal-Mag-Zinc-Vit-C-Vit-D-100-CAP-Millenium-Natural-Systems.jpg",
+   "logo-7.jpg",
+   "0104-Cal-Mag-Zinc-Vit-C-Vit-D-millenium-natural-systems-60-cap-misnaturales-tien"
+  ],
+  "nombre": "Cal Mag Zinc Plus Vitamina D Natural Systems x60 Softgels",
+  "nombre_corto": "Cal Mag Zinc + Vit D MNS x60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Cal Mag Zinc Plus Vitamina D de Millenium Natural Systems, suplemento de minerales con vitamina D.\nPresentación: frasco por 60 softgels (cápsulas blandas).\nComposición declarada: calcio 500 mg, magnesio 250 mg, zinc 25 mg y vitamina D 100 UI.\nModo de uso: tomar un softgel al día sobre una comida.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "tiendas titulan con vitamina C que la composición no declara y el registro no se verifica; pedir etiqueta"
+ },
+ {
+  "codigo": "SIS015",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "imagenes_excluir": [
+   "Castano-De-Indias-500-mg-60-capsulas-infografia.webp",
+   "logo-7.jpg"
+  ],
+  "nombre": "Castaño de Indias 500 mg Natural Systems x60 Cápsulas",
+  "nombre_corto": "Castaño Indias 500mg MNS x60 Cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Castaño de Indias 500 mg de Millenium Natural Systems, producto fitoterapéutico en cápsulas.\nPresentación: frasco por 60 cápsulas.\nComposición: castaño de Indias (Aesculus hippocastanum), 500 mg.\nModo de uso: tomar una cápsula dos veces al día.\nCondición de venta indicada por el distribuidor: venta libre.\nPara más información sobre este producto consulte a su médico o especialista.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "registros contradictorios y no verificados; pedir etiqueta"
+ },
+ {
+  "codigo": "SIS017",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "Calcium-600-Vitamin-D-x-100-Softgels-vista-posterior.webp",
+   "CLA-1000-mg-x-90-Softgels-infografia.webp"
+  ],
+  "nombre": "CLA 1000 mg Millenium Natural Systems x90 Softgels",
+  "nombre_corto": "CLA 1000mg MNS x90 Softgels",
+  "presentacion": "Frasco x 90 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "CLA 1000 mg de Millenium Natural Systems, suplemento dietario de ácido linoleico conjugado.\nPresentación: frasco por 90 softgels (cápsulas blandas).\nComposición: ácido linoleico conjugado (CLA), 1000 mg. Es un ácido graso omega-6.\nModo de uso: adultos, tomar 1 softgel dos veces al día.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "registro sanitario sin verificar: confirmar con foto de etiqueta"
+ },
+ {
+  "codigo": "SIS021",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Collagen Plus Vitamina C Natural Systems x100 Softgels",
+  "nombre_corto": "Collagen Plus Vit C MNS x100 Softgels",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Collagen Plus Vitamin C de Millenium Natural Systems, suplemento dietario de colágeno con vitamina C.\nPresentación: frasco por 100 softgels (cápsulas blandas).\nComposición: colágeno y vitamina C.\nModo de uso: tomar la dosis recomendada en el envase, preferiblemente con alimentos.\nCondición de venta indicada por el distribuidor: venta libre.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "sin composición cuantificada y registro sin verificar"
+ },
+ {
+  "codigo": "SIS025",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "logo-7.jpg"
+  ],
+  "nombre": "Echinacea 250 mg Natural Systems x60 Softgels",
+  "nombre_corto": "Echinacea 250mg MNS x60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Echinacea 250 mg de Millenium Natural Systems, producto fitoterapéutico de prescripción médica.\nPresentación: frasco por 60 softgels (cápsulas blandas).\nComposición: extracto seco de raíz de Echinacea purpurea L., 250 mg, con no menos de 4% de fenoles totales expresados como ácido chicórico y no menos de 0,025% de isobutilamidas del ácido dodecatetraenoico.\nModo de uso: adultos, una (1) cápsula blanda dos (2) veces al día.\nAdvertencias: por su seguridad, no se automedique.",
+  "registro": null,
+  "venta_formula": true,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "posible venta bajo fórmula médica (según tiendas); no publicar; registros contradictorios entre tiendas"
+ },
+ {
+  "codigo": "SIS029",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "Ginkgo-Biloba-60-Mg-100-Sg-Natural-Systems.png",
+   "logo-7.jpg"
+  ],
+  "nombre": "Ginkgo Biloba 60 mg Natural Systems x60 Softgels",
+  "nombre_corto": "Ginkgo Biloba 60mg MNS x60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Ginkgo Biloba 60 mg de Millenium Natural Systems, producto fitoterapéutico de prescripción médica.\nPresentación: frasco por 60 softgels (cápsulas blandas).\nComposición: extracto estandarizado de polvo de hojas secas de Ginkgo biloba, 60 mg.\nModo de uso: tomar la dosis recomendada en el envase, preferiblemente con alimentos.\nAdvertencias: por su seguridad, no se automedique.",
+  "registro": "PFM2018-0000766-R1",
+  "venta_formula": true,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "producto de prescripción médica según la tienda oficial; no publicar"
+ },
+ {
+  "codigo": "SIS030",
+  "incluir": false,
+  "motivo": "Ningún candidato es Glucosamina Fusion en softgel.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "SIS031",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "Glucosamine-750-Mg-100-Cap-Millenium-Natural-Systems.jpg",
+   "logo-7.jpg"
+  ],
+  "nombre": "Glucosamina 500 mg + Condroitina 400 mg MNS x60 Cápsulas",
+  "nombre_corto": "Glucosamina+Condroitina MNS x60 Cap",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "medicamento",
+  "descripcion": "Glucosamine & Chondroitin 500/400 mg de Millenium Natural Systems, medicamento en cápsulas que requiere fórmula médica.\nPresentación: frasco por 60 cápsulas.\nComposición: glucosamina 500 mg y condroitina 400 mg.\nModo de uso: vía oral, según prescripción médica.\nContraindicaciones: hipersensibilidad a cualquiera de los componentes. En pacientes que toman anticoagulantes orales se recomienda mantener vigilancia.\nAdvertencias: por su seguridad, no se automedique.",
+  "registro": "INVIMA 2022M-0016981-R1",
+  "venta_formula": true,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "medicamento de venta bajo fórmula médica; no publicar"
+ },
+ {
+  "codigo": "SIS032",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "L-Arginina 1000 mg Natural Systems x60 Softgels",
+  "nombre_corto": "L-Arginina 1000mg MNS x60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "L-Arginina 1000 mg de Millenium Natural Systems, suplemento dietario a base del aminoácido L-arginina.\nPresentación: frasco por 60 softgels (cápsulas blandas).\nComposición: cada cápsula blanda contiene L-arginina 1000 mg.\nModo de uso: adultos, tomar una (1) cápsula blanda al día.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "registro sanitario sin verificar: confirmar con foto de etiqueta"
+ }
+]

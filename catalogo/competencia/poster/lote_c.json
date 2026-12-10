@@ -1,0 +1,207 @@
+[
+{
+"codigo": "MRL014",
+"bodega": "HAMAMELIS GOTAS X30 ML",
+"laboratorio": "Mineralin",
+"invima": "sin",
+"registro": "",
+"paginas": [
+"https://tu.mineralin.com.co/producto/hamamelis-virginica-30-ml/"
+],
+"ficha": "catalogo/fichas/MRL014.json"
+},
+{
+"codigo": "MRL019",
+"bodega": "NUX VOMICA MRL GOTAS X30 ML",
+"laboratorio": "Mineralin",
+"invima": "sin",
+"registro": "",
+"paginas": [
+"https://tu.mineralin.com.co/producto/nux-vomica-30-ml/"
+],
+"ficha": "catalogo/fichas/MRL019.json"
+},
+{
+"codigo": "MRL022",
+"bodega": "SALISBURIA GINGO BILOBA X30 ML GOTAS",
+"laboratorio": "Mineralin",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://tu.mineralin.com.co/producto/ginkgo-biloba-30-ml/"
+],
+"ficha": "catalogo/fichas/MRL022.json"
+},
+{
+"codigo": "MRL029",
+"bodega": "APIUM GOTAS MRL X30 ML",
+"laboratorio": "Mineralin",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://misnaturales.com/tienda/apium-apium-3d-30-ml-mineralin-2/",
+"https://www.falabella.com.co/falabella-co/product/150292333/alimento-con-vitaminas-minerales-x-30-ml-apium-mineralin"
+],
+"ficha": "catalogo/fichas/MRL029.json"
+},
+{
+"codigo": "MRL058",
+"bodega": "TILO EUROPEA *30ML GOTAS MINERALIM",
+"laboratorio": "Mineralin",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://drogueriaverdeynatural.com/tienda/tilia-europaea-gotas-x-30-ml-tilo-mineralin/",
+"https://misnaturales.com/tienda/tilo-tilia-europaea-3d-30-ml-mineralin/"
+],
+"ficha": "catalogo/fichas/MRL058.json"
+},
+{
+"codigo": "MRL060",
+"bodega": "ORCUPLAMIN GOTAS *30 ML",
+"laboratorio": "Mineralin",
+"invima": "sin",
+"registro": "",
+"paginas": [
+"https://drogueriaverdeynatural.com/tienda/orcuplamin-esencia-mineralin/",
+"https://misnaturales.com/tienda/orcuplamin-30-ml-mineralin/"
+],
+"ficha": "catalogo/fichas/MRL060.json"
+},
+{
+"codigo": "MRL063",
+"bodega": "SAW PALMETO GOTAS MINERALIM *30ml",
+"laboratorio": "Mineralin",
+"invima": "sin",
+"registro": "",
+"paginas": [
+"https://tu.mineralin.com.co/producto/saw-palmeto-30-ml-3/"
+],
+"ficha": "catalogo/fichas/MRL063.json"
+},
+{
+"codigo": "NLB034",
+"bodega": "BIONIX LACTOBACILUS *60 NT LABS",
+"laboratorio": "NT Labs",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://www.mercadolibre.com.co/bionix-probioticos-nt-labs-60-und/up/MCOU3785746993"
+],
+"ficha": "catalogo/fichas/NLB034.json"
+},
+{
+"codigo": "NMD007",
+"bodega": "BIO PAT X800GR",
+"laboratorio": "Natural Medy",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://www.mercadolibre.com.co/bio-pat-x800g-natural-medy/up/MCOU3806129282"
+],
+"ficha": "catalogo/fichas/NMD007.json"
+},
+{
+"codigo": "PRO002",
+"bodega": "MEGA PLEX CREATIN X2 LB",
+"laboratorio": "Proteínas (varias marcas)",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://www.farmatodo.com.co/producto/500001581-megaplex-creatine-power-2-lb-proteina-hipercalorica---creatina-nutramericanpharma-bolsa-x-2-lb--908g-"
+],
+"ficha": "catalogo/fichas/PRO002.json"
+},
+{
+"codigo": "PRO007",
+"bodega": "CREA STACK X 600GR",
+"laboratorio": "Proteínas (varias marcas)",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://www.farmatodo.com.co/producto/251500026-crea-stack-megaplex-nutramerican-sabor-frutos-rojos-tarro-x-600-gr"
+],
+"ficha": "catalogo/fichas/PRO007.json"
+},
+{
+"codigo": "PRO014",
+"bodega": "BI PRO *3 LB BOLSA COOKIES CREM",
+"laboratorio": "Proteínas (varias marcas)",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://www.falabella.com.co/falabella-co/product/124528084/Bipro-classic-3-libras-Sabor-Cookies-Cream-Proteina-limpia/124528085",
+"https://www.farmatodo.com.co/producto/500001596-bipro-cookies-and-cream-3-lb-proteina-nutramericanpharma-tarro-x-3-lb--1362g-",
+"https://secure.carulla.com/bipro-cookies-and-cream-3-lb-proteina-103497386-mp/p"
+],
+"ficha": "catalogo/fichas/PRO014.json"
+},
+{
+"codigo": "PRO016",
+"bodega": "BI PRO CAJA *18 SACHETS",
+"laboratorio": "Proteínas (varias marcas)",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://www.falabella.com.co/falabella-co/product/135670191/Bipro-Classic-Vainilla-468-g-18-sobres-Proteina/135670192"
+],
+"ficha": "catalogo/fichas/PRO016.json"
+},
+{
+"codigo": "PRO017",
+"bodega": "BI PRO SACHET UNIDAD * 26GR",
+"laboratorio": "Proteínas (varias marcas)",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://www.farmatodo.com.co/producto/240000202-proteina-bipro-classic-sabor-vainilla-sobre-x-1-und"
+],
+"ficha": "catalogo/fichas/PRO017.json"
+},
+{
+"codigo": "PRO018",
+"bodega": "MEGA PLEX CREATIN * 10 libras",
+"laboratorio": "Proteínas (varias marcas)",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://www.farmatodo.com.co/producto/500001582-proteina-hipercalorica-con-creatina-megaplex-creatine-power-vainilla-10-lb-4545-g-nutramericanpharma-bolsa-x-10-lb--4545g-"
+],
+"ficha": "catalogo/fichas/PRO018.json"
+},
+{
+"codigo": "PRO019",
+"bodega": "PROTEIN PANCAKE TRADICIONAL 1.65 LB",
+"laboratorio": "Proteínas (varias marcas)",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://www.farmatodo.com.co/producto/269800625-mezcla-pancakes-whey--protein-doypack-x-750-gr"
+],
+"ficha": "catalogo/fichas/PRO019.json"
+},
+{
+"codigo": "SIS099",
+"bodega": "RESVERATROL COMPLEX 325MG X100 CAP N.S",
+"laboratorio": "Natural System",
+"invima": "sin",
+"registro": "",
+"paginas": [
+"https://molinatural.com/producto/resvertroll-complex-325-mg-x-100-capsulas/",
+"https://www.falabella.com.co/falabella-co/product/147442697/suplemento-resveratrol-complex-x-100-unidades",
+"https://www.falabella.com.co/falabella-co/product/158969748/resveratrol-complex-325mg-100-caps-natural-systems"
+],
+"ficha": "catalogo/fichas/SIS099.json"
+},
+{
+"codigo": "SIS115",
+"bodega": "KIDS DAILY SHAKE X900GR",
+"laboratorio": "Natural System",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://www.misvitaminas.com.co/daily-shake-900-gramos-natural-system"
+],
+"ficha": "catalogo/fichas/SIS115.json"
+}
+]

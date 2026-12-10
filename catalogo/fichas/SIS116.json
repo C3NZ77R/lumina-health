@@ -1,0 +1,54 @@
+{
+  "codigo": "SIS116",
+  "nombre": "VI Formula With Lutein Natural Systems x 60 Softgels",
+  "presentacion": "Frasco x 60 softgels",
+  "tipo": "suplemento",
+  "registro": "SD2017-0004129",
+  "descripcion": "VI Formula With Lutein es un suplemento dietario en cápsulas blandas de la marca Millenium Natural Systems, con vitaminas, minerales y luteína.\nPresentación: frasco por 60 softgels.\nComposición: vitamina C, vitamina A, vitamina E, niacina, zinc, selenio, arándano, luteína, zeaxantina y mezcla en polvo de brócoli, zanahoria y espinaca.\nModo de uso: adultos, seguir la dosis indicada en la etiqueta, con una comida.\nAdvertencias: puede causar hipersensibilidad. No consumir en estado de embarazo y lactancia. Mantener fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2017-0004129\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-vi-formula-with-lutein-60-softgels-mns/",
+    "https://drogueriaverdeynatural.com/tienda/vi-formula-natural-systems/",
+    "https://www.falabella.com.co/falabella-co/product/147445385/VI-FORMULA-WITH-LUTEIN-X-60-CAPSULAS-BLANDAS",
+    "https://misnaturales.com/tienda/vi-formula-luteina-zeaxantina-60-softgels-3/",
+    "https://misnaturales.com/tienda/vi-formula-luteina-zeaxantina-60-softgels/",
+    "https://molinatural.com/producto/vi-formula-60-sg-natural-systems/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/01/VI-Formula-With-Lutein-x-60-Softgels-producto-natural-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-vi-formula-with-lutein-60-softgels-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/07/VI-Formula-With-Lutein-x-60-Softgels-etiqueta-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-vi-formula-with-lutein-60-softgels-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/147445386_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/147445385/VI-FORMULA-WITH-LUTEIN-X-60-CAPSULAS-BLANDAS"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://media.falabella.com/falabellaCO/147445386_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/147445385/VI-FORMULA-WITH-LUTEIN-X-60-CAPSULAS-BLANDAS"
+    },
+    {
+      "archivo": "5.png",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0161-Vi-Formula-Luteina-y-Zeaxantina-millenium-natural-systems-60-cap-misnaturales-tienda-naturista-medellin-colombia-1.png",
+      "pagina": "https://misnaturales.com/tienda/vi-formula-luteina-zeaxantina-60-softgels-3/"
+    },
+    {
+      "archivo": "6.png",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/Diseno-sin-titulo-24-1.png",
+      "pagina": "https://molinatural.com/producto/vi-formula-60-sg-natural-systems/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

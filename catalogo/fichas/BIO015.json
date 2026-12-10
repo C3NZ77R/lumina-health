@@ -1,0 +1,31 @@
+{
+  "codigo": "BIO015",
+  "nombre": "Proslan Biopronat jarabe 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Proslan de Biopronat, suplemento en jarabe.\nPresentación: frasco x 500 ml.\nIngredientes: tomate de árbol, níspero, licopeno, vitaminas C y E, y zinc.\nModo de consumo: agitar bien antes de usar. Tomar 2 cucharadas disueltas en un vaso de agua o jugo, una o dos veces al día.\nConservación: en lugar fresco, protegido de la luz directa; refrigerar una vez abierto.\nLeer las indicaciones del empaque y consultar a un profesional de la salud si es necesario.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/proslan-500ml-biopronat/",
+    "https://www.variedadesel47.co/proslan-x-500ml-biopronat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/PROSLAN-X-500ML-BIOPRONAT.webp",
+      "pagina": "https://www.hebevital.com.co/product/proslan-500ml-biopronat/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.variedadesel47.co/wp-content/uploads/2025/12/PROSLAN-X-500ML-BIOPRONAT.jpg",
+      "pagina": "https://www.variedadesel47.co/proslan-x-500ml-biopronat/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

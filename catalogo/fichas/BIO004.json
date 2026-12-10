@@ -1,0 +1,25 @@
+{
+  "codigo": "BIO004",
+  "nombre": "Bioprovit Biopronat suplemento líquido 500 ml",
+  "presentacion": "Líquido, 500 ml",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Bioprovit de Biopronat, suplemento líquido para complementar la alimentación diaria.\nPresentación: 500 ml.\nSegún la fuente, la fórmula combina ingredientes de origen natural con vitaminas y compuestos bioactivos.\nModo de uso: consumir 1 copa al día.\nAdvertencias: no usar en caso de hipersensibilidad a alguno de sus componentes. No exceder la dosis recomendada. Contraindicado en mujeres embarazadas o en período de lactancia.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/bioprovit-500ml-biopronat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/02/06e057ba-37b8-45c8-8375-f92949c75dc7.png",
+      "pagina": "https://jardinencantadopasto.com/producto/bioprovit-500ml-biopronat/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

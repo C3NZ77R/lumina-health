@@ -1,0 +1,36 @@
+{
+  "codigo": "JQN016",
+  "nombre": "Damianax Esencia Floral Spray 30 ml Jaquin",
+  "presentacion": "Spray 30 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Damianax de Jaquin de Francia. Esencia floral en spray oral.\nPresentación: frasco en spray por 30 ml.\nComponentes: Agnus castus, Yohimbe, Damiana, Cimicifuga, Epimedium sagittatum y Panax ginseng.\nConsérvese en ambiente fresco y seco, sin exponerlo a temperaturas superiores a 30 °C. Manténgase alejado de equipos eléctricos.\nLaboratorio: Jaquin de Francia.\nPara más información consulte a su médico o especialista.",
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/damianax-esencia-spray-30-ml-jaquin/",
+    "https://www.apotekanatural.com/product/damianax-spray-oral-x30ml-jaquin/",
+    "https://drogueriaverdeynatural.com/tienda/damianax-jaquin-de-francia/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0872-Damianax-Esencia-spray-30-mL-Jaquin-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/damianax-esencia-spray-30-ml-jaquin/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.apotekanatural.com/wp-content/uploads/2024/12/DAMIANAX-SPRAY-ORAL-X30ML-JAQUIN.jpg",
+      "pagina": "https://www.apotekanatural.com/product/damianax-spray-oral-x30ml-jaquin/"
+    },
+    {
+      "archivo": "3.webp",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/06/Damianax-jaquin-de-francia.webp",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/damianax-jaquin-de-francia/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,31 @@
+{
+  "codigo": "FRE041",
+  "nombre": "CRE-C Gomitas Masticables Natural Freshly x60",
+  "presentacion": "60 gomitas masticables",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "CRE-C Gomitas de la marca Natural Freshly: suplemento vitamínico en gomitas masticables.\nPresentación: 60 gomitas.\nComposición declarada: vitamina B12, vitamina C, vitamina D, vitamina E y ácido fólico.\nModo de uso: masticar dos gomitas al día, preferiblemente durante el desayuno.\nAdvertencias: consulte a su médico si está en embarazo, en periodo de lactancia o si toma otros suplementos. Si se presenta malestar estomacal o una reacción alérgica, suspenda el uso y consulte a un médico.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/cre-c-gomitas-masticables-natural-freshly/",
+    "https://ecofarma.co/producto/gomitas-cre-c-tx60-gomas-masticablesvitamina-b12-c-d-e-acido-folico-natural-freshly/",
+    "https://www.olimpica.com/cre-c-gomas-masticable-sobres-x-60-gomas-7707232099361-1537275/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/CRE-C_GOMITAS_MASTICABLES_X_60_UNID-natural-freshly.webp",
+      "pagina": "https://www.hebevital.com.co/product/cre-c-gomitas-masticables-natural-freshly/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://olimpica.vteximg.com.br/arquivos/ids/642915/7707232099361.jpg",
+      "pagina": "https://www.olimpica.com/cre-c-gomas-masticable-sobres-x-60-gomas-7707232099361-1537275/p"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

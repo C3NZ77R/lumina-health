@@ -1,0 +1,29 @@
+{
+  "codigo": "FRE219",
+  "nombre": "Milivit Calcio + Vitamina D3 Natural Freshly x50 gomas",
+  "presentacion": "Empaque x 50 gomas",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Milivit Calcio + Vitamina D3 en gomitas, un producto de la marca Natural Freshly con sabor agradable y presentación práctica en forma de goma.\nPresentación: empaque con 50 gomas.\nComposición: cada porción aporta calcio y vitamina D3.\nModo de uso: 2 gomas al día, como complemento de una dieta equilibrada.\nAdvertencias: uso indicado para personas a partir de los 12 años.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/149836749/alimento-con-calcio-vitamina-d3-x-50gomas-milivit"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/149836750_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/149836749/alimento-con-calcio-vitamina-d3-x-50gomas-milivit"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/149836750_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/149836749/alimento-con-calcio-vitamina-d3-x-50gomas-milivit"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

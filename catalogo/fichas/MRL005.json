@@ -1,0 +1,27 @@
+{
+  "codigo": "MRL005",
+  "nombre": "Silimarina Carduus Marianus Mineralin gotas x 30 ml",
+  "presentacion": "Gotas x 30 ml",
+  "tipo": "medicamento",
+  "registro": "",
+  "descripcion": "Silimarina (Carduus Marianus) en gotas de la marca Mineralin, publicada también como esencia floral.\nPresentación: gotas en frasco por 30 ml.\nComposición: Carduus Marianus sp.\nModo de uso: 10 gotas en agua, 3 veces al día.\nAdvertencias: manténgase fuera del alcance de los niños. Conservar el producto protegido del calor, la luz y la humedad. Para más información, consulte a su médico o especialista.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/silimarina-cardus-marianus-30-ml-mineralin/",
+    "https://vidanut.com/producto/silimarina-carduus-marianus-30ml-mineralin/",
+    "https://drogueriaverdeynatural.com/tienda/cardio-mariano-silimarina/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0282-silimarina-cardus-marianus-30-ml-mineralin-gotas-misnaturales-tienda-naturista-medellin-colombia.png",
+      "pagina": "https://misnaturales.com/tienda/silimarina-cardus-marianus-30-ml-mineralin/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,30 @@
+{
+  "codigo": "FRE247",
+  "nombre": "Té Matcha Natural Freshly sabor Lulo 200 g",
+  "presentacion": "Envase x 200 g en polvo, sabor lulo",
+  "tipo": "alimento",
+  "registro": "RSA-0021572-2022",
+  "descripcion": "Té Matcha de la marca Natural Freshly, producto en polvo con sabor a lulo para preparar una bebida de toque frutal y refrescante.\nPresentación: 200 g en polvo, sabor lulo.\nModo de uso: mezclar la cantidad deseada según la preparación indicada en el empaque. Puede disfrutarse frío o caliente.\nRecomendaciones: conservar en un lugar fresco y seco. Mantener el empaque cerrado para preservar sus características. Revisar las instrucciones de preparación del producto antes de consumir.\n\nRegistro sanitario INVIMA: RSA-0021572-2022",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7707772811607-te-matcha-natural-freshly-sabor-lulo-x-200g/p",
+    "https://tiendaonline.puntoscolombia.com/te-matcha-natural-freshly-sabor-lulo-x-200g-946184/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/410706/7707772811607_1_Te-Matcha-Natural-Freshly-Sabor-Lulo-X-200g.png",
+      "pagina": "https://www.locatelcolombia.com/7707772811607-te-matcha-natural-freshly-sabor-lulo-x-200g/p"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/410707/7707772811607_2_Te-Matcha-Natural-Freshly-Sabor-Lulo-X-200g.png",
+      "pagina": "https://www.locatelcolombia.com/7707772811607-te-matcha-natural-freshly-sabor-lulo-x-200g/p"
+    }
+  ],
+  "peso_kg": 0.3,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

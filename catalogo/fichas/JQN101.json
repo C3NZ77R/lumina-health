@@ -1,0 +1,30 @@
+{
+  "codigo": "JQN101",
+  "nombre": "Bisgly Bisglicinato de Magnesio Polvo 300 g Jaquin",
+  "presentacion": "Polvo 300 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Bisgly, bisglicinato de magnesio de Jaquin de Francia. Producto alimenticio en polvo sabor piña.\nPresentación: envase por 300 g (30 porciones).\nComposición: bisglicinato de magnesio, vitamina C e ingredientes frutales como mango, papaya y piña.\nCada porción de 10 g aporta 309 mg de magnesio y 84 mg de vitamina C, según la información nutricional del envase.\nEl bisglicinato de magnesio es una forma de magnesio unido al aminoácido glicina.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/bisglicinato-de-magnesio-bisgly-jaquin-300-g-musculos-sistema-nervioso-y-huesos/",
+    "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/alimento-endulzantes/blisgy-bisglicinato-de-magnesio-300-g-jaquin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2026/10/bisglicinato-de-magnesio-en-polvo-jaquin-de-francia-x-300-g-sabor-a-pina.jpg",
+      "pagina": "https://www.hebevital.com.co/product/bisglicinato-de-magnesio-bisgly-jaquin-300-g-musculos-sistema-nervioso-y-huesos/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/Blisgy-Bisglicinato-de-Magnesio-300-g-Jaquin.webp",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/alimento-endulzantes/blisgy-bisglicinato-de-magnesio-300-g-jaquin/"
+    }
+  ],
+  "peso_kg": 0.45,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 15,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

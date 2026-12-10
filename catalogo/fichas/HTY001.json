@@ -1,0 +1,37 @@
+{
+  "codigo": "HTY001",
+  "nombre": "Alive Ginseng con Ginkgo Biloba Healthy America x60",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Alive Ginseng estandarizado con Ginkgo biloba, un producto de la marca Healthy America.\nPresentación: frasco por 60 cápsulas blandas (softgels).\nComposición: extracto estandarizado de Panax ginseng, al 4% de ginsenósidos, y extracto estandarizado de Ginkgo biloba, al 24% de ginkgo-flavonglucósidos.\nCondición de venta indicada por el distribuidor: bajo fórmula médica.\nPara más información consulte a su médico o especialista.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/alive-panax-ginseng-healthy-america-60-softgels-energia-vitalidad-y-bienestar/",
+    "https://estarbienonline.com/producto/alive-ginseng-with-ginkgo-biloba-complex-x-60-soft-healthy-america/",
+    "https://www.olimpica.com/alive-frasco-x-60-softgels-751273774913-1153456/p",
+    "https://drogueriaverdeynatural.com/tienda/alive-healthy-america/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/alive-ginseg-ginkgo-complex-healthy-america-60-softgels-1.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/alive-panax-ginseng-healthy-america-60-softgels-energia-vitalidad-y-bienestar/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/alive-ginseg-ginkgo-complex-healthy-america-60-softgels-2.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/alive-panax-ginseng-healthy-america-60-softgels-energia-vitalidad-y-bienestar/"
+    },
+    {
+      "archivo": "3.webp",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/06/Alive-standardized-ginseng-con-ginkgo-biloba-Healthy-America.webp",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/alive-healthy-america/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "venta_bajo_formula",
+  "nota": "desde catálogo (workflow)"
+}

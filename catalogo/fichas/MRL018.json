@@ -1,0 +1,32 @@
+{
+  "codigo": "MRL018",
+  "nombre": "Nueve Gemas Mineralin gotas x 30 ml",
+  "presentacion": "Solución oral x 30 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Nueve Gemas, esencia mineral de la marca Mineralin.\nPresentación: solución oral en frasco por 30 ml.\nComposición: ojo de gato, rubí, perla, coral, esmeralda, topacio azul, diamante, zafiro y ónix, preparadas en forma homeopática.\nModo de uso: se empieza con 2 a 3 gotas con agua al día, hasta llegar a 10 gotas en el día.\nAdvertencias: para más información, consulte a su médico o especialista.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://tu.mineralin.com.co/producto/nueve-gemas-30ml/",
+    "https://misnaturales.com/tienda/nueve-gemas-escencia-floral-30-ml-mineralin/",
+    "https://drogueriaverdeynatural.com/tienda/nueve-gemas-esencia-mineralin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://tu.mineralin.com.co/wp-content/uploads/2022/01/NUEVEGEMAS.png",
+      "pagina": "https://tu.mineralin.com.co/producto/nueve-gemas-30ml/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0500-nueve-gemas-30-ml-mineralin-esencias-florales-frasco-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/nueve-gemas-escencia-floral-30-ml-mineralin/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,36 @@
+{
+  "codigo": "HTY128",
+  "nombre": "High T Healthy America x30 Cápsulas en Blíster",
+  "presentacion": "Caja x 30 cápsulas en blíster",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "High T de Healthy America, suplemento en cápsulas duras.\nPresentación: caja por 30 cápsulas en blíster.\nFórmula con vitamina E, vitamina B6, vitamina B12, zinc, frambuesa, guaraná, maca, Citrullus lanatus, L-arginina y beta-alanina, entre otros ingredientes.\nCantidades declaradas por cápsula, entre otras: vitamina E (alfa tocoferil succinato) 15 UI, vitamina B6 (piridoxina HCl) 4 mg y vitamina B12 (cianocobalamina) 24 mcg.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/high-t-healthy-america-30-capsules-blister/",
+    "https://healthy-america.com.co/products/high-t-30-capsules",
+    "https://biobazar.com.co/product/high-t-blister-healthy-america-capsulas/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/high-t-healthy-america-30-capsules-1.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/high-t-healthy-america-30-capsules-blister/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/high-t-healthy-america-30-capsules-2.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/high-t-healthy-america-30-capsules-blister/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1685_1_HIGHT_30_CAPSULAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/high-t-30-capsules"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,24 @@
+{
+  "codigo": "NLB027",
+  "nombre": "Fibra Linaza, Té Matcha y Espirulina NT Labs 450 g",
+  "presentacion": "Bolsa doy pack de 450 g",
+  "tipo": "alimento",
+  "registro": "NSA-0011031-2021",
+  "descripcion": "Fibra de Linaza + Té Matcha + Espirulina + Uva Verde + Moringa de la marca NT Labs: mezcla en polvo que combina cinco ingredientes, para preparar en agua o jugo.\nPresentación: bolsa doy pack de 450 g.\nComposición: linaza, té matcha, espirulina, uva verde y moringa.\nModo de uso: disolver 2 cucharadas en agua o jugo, 2 veces al día, como parte de la rutina diaria.\n\nNotificación sanitario INVIMA: NSA-0011031-2021",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/fibra-linaza-te-matcha-espirulina-uva-moringa-nt-labs-450g/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/linaza-te-matcha-espirulina-moringa-en-polvo-nt-labs.jpg",
+      "pagina": "https://www.hebevital.com.co/product/fibra-linaza-te-matcha-espirulina-uva-moringa-nt-labs-450g/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

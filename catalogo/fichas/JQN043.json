@@ -1,0 +1,53 @@
+{
+  "codigo": "JQN043",
+  "nombre": "Nutricerboquin 50 Cápsulas Jaquin",
+  "presentacion": "Frasco por 50 cápsulas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Nutricerboquin de Jaquin de Francia. Suplemento dietario en cápsulas.\nPresentación: frasco por 50 cápsulas.\nComposición: Vitis vinifera (concentrado de uva equivalente a polifenoles 15 mg), lecitina de soya en polvo, omega 6, palmitato de ascorbilo, pantotenato de calcio, vitamina B3, polinicotinato de cromo y L-carnitina.\nModo de uso: 2 cápsulas con el desayuno y 2 cápsulas con el almuerzo.\nAdvertencias: manténgase fuera del alcance de los niños. Puede causar hipersensibilidad. No consumir en estado de embarazo y lactancia.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/nutricerboquin/",
+    "https://drogueriaverdeynatural.com/tienda/nutricerboquin-jaquin-de-francia/",
+    "https://nutricioncali.com/product/nutricerboquin-x-50-capsulas-nutricion-cerebral-jaquin-de-francia/",
+    "https://misnaturales.com/tienda/7722/",
+    "https://molinatural.com/producto/nutricerboquin-50-cap-jaquin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2024/03/WhatsApp-Image-2026-06-04-at-8.21.59-AM-1.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/nutricerboquin/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/05/IMG_1633-scaled-1.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/nutricerboquin/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/05/IMG_1634-scaled-1.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/nutricerboquin/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/05/IMG_1635-scaled-1.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/nutricerboquin/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/NUTRICERBOQUIN-50-CAPSULAS-JAQUIN.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/nutricerboquin-jaquin-de-francia/"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0831-Nutricerboquin-50-caps-Jaquin-misnaturales-tienda-naturista-medellin-colombia-2.jpg",
+      "pagina": "https://misnaturales.com/tienda/7722/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

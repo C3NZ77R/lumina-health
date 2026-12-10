@@ -1,0 +1,1090 @@
+{
+ "BOT089": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentacion (jarabe, lata)"
+   ],
+   [
+    2,
+    "otro producto/presentacion (jarabe, lata)"
+   ],
+   [
+    3,
+    "otro producto/presentacion (jarabe, lata)"
+   ],
+   [
+    4,
+    "otro producto/presentacion (jarabe, lata)"
+   ],
+   [
+    5,
+    "otro producto/presentacion (jarabe, lata)"
+   ],
+   [
+    6,
+    "otro producto/presentacion (jarabe, lata)"
+   ],
+   [
+    7,
+    "otro producto/presentacion (jarabe, lata)"
+   ]
+  ]
+ },
+ "FRE127": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otra presentacion (sobre, caja x6)"
+   ],
+   [
+    2,
+    "otra presentacion (sobre, caja x6)"
+   ],
+   [
+    3,
+    "otra presentacion (sobre, caja x6)"
+   ],
+   [
+    4,
+    "otra presentacion (sobre, caja x6)"
+   ],
+   [
+    5,
+    "otra presentacion (sobre, caja x6)"
+   ],
+   [
+    6,
+    "otra presentacion (sobre, caja x6)"
+   ]
+  ]
+ },
+ "FRE140": {
+  "frente": [
+   3
+  ],
+  "angulo": [
+   4
+  ],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    2,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    5,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    6,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    7,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    8,
+    "no coincide producto/presentacion o no confirmable"
+   ]
+  ]
+ },
+ "FRE141": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto / promo 2x1"
+   ],
+   [
+    2,
+    "otro producto / promo 2x1"
+   ],
+   [
+    3,
+    "otro producto / promo 2x1"
+   ],
+   [
+    4,
+    "otro producto / promo 2x1"
+   ],
+   [
+    5,
+    "otro producto / promo 2x1"
+   ],
+   [
+    6,
+    "otro producto / promo 2x1"
+   ],
+   [
+    7,
+    "otro producto / promo 2x1"
+   ],
+   [
+    8,
+    "otro producto / promo 2x1"
+   ]
+  ]
+ },
+ "FRE142": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "promo 2x1, producto no confirmado"
+   ],
+   [
+    2,
+    "promo 2x1, producto no confirmado"
+   ],
+   [
+    3,
+    "promo 2x1, producto no confirmado"
+   ],
+   [
+    4,
+    "promo 2x1, producto no confirmado"
+   ],
+   [
+    5,
+    "promo 2x1, producto no confirmado"
+   ],
+   [
+    6,
+    "promo 2x1, producto no confirmado"
+   ],
+   [
+    7,
+    "promo 2x1, producto no confirmado"
+   ],
+   [
+    8,
+    "promo 2x1, producto no confirmado"
+   ]
+  ]
+ },
+ "FRE143": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "promo 2x1, omega no confirmado"
+   ],
+   [
+    2,
+    "promo 2x1, omega no confirmado"
+   ],
+   [
+    3,
+    "promo 2x1, omega no confirmado"
+   ],
+   [
+    4,
+    "promo 2x1, omega no confirmado"
+   ],
+   [
+    5,
+    "promo 2x1, omega no confirmado"
+   ],
+   [
+    6,
+    "promo 2x1, omega no confirmado"
+   ],
+   [
+    7,
+    "promo 2x1, omega no confirmado"
+   ],
+   [
+    8,
+    "promo 2x1, omega no confirmado"
+   ]
+  ]
+ },
+ "FRE150": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "spray, no gotas; sin contenido"
+   ],
+   [
+    2,
+    "spray, no gotas; sin contenido"
+   ],
+   [
+    3,
+    "spray, no gotas; sin contenido"
+   ],
+   [
+    4,
+    "spray, no gotas; sin contenido"
+   ],
+   [
+    5,
+    "spray, no gotas; sin contenido"
+   ],
+   [
+    6,
+    "spray, no gotas; sin contenido"
+   ],
+   [
+    7,
+    "spray, no gotas; sin contenido"
+   ],
+   [
+    8,
+    "spray, no gotas; sin contenido"
+   ]
+  ]
+ },
+ "FRE186": {
+  "frente": [
+   4
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "frasco x50, no blister x30"
+   ],
+   [
+    2,
+    "frasco x50, no blister x30"
+   ],
+   [
+    3,
+    "frasco x50, no blister x30"
+   ],
+   [
+    5,
+    "frasco x50, no blister x30"
+   ],
+   [
+    6,
+    "frasco x50, no blister x30"
+   ],
+   [
+    7,
+    "frasco x50, no blister x30"
+   ],
+   [
+    8,
+    "frasco x50, no blister x30"
+   ]
+  ]
+ },
+ "FRE204": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    2,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    3,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    4,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    5,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    6,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    7,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    8,
+    "no coincide producto/presentacion o no confirmable"
+   ]
+  ]
+ },
+ "FRE254": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    2,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    3,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    4,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    5,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    6,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    7,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    8,
+    "no coincide producto/presentacion o no confirmable"
+   ]
+  ]
+ },
+ "FUN008": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "es crema 70g, no gel"
+   ],
+   [
+    2,
+    "es crema 70g, no gel"
+   ],
+   [
+    3,
+    "es crema 70g, no gel"
+   ],
+   [
+    4,
+    "es crema 70g, no gel"
+   ],
+   [
+    5,
+    "es crema 70g, no gel"
+   ],
+   [
+    6,
+    "es crema 70g, no gel"
+   ],
+   [
+    7,
+    "es crema 70g, no gel"
+   ],
+   [
+    8,
+    "es crema 70g, no gel"
+   ]
+  ]
+ },
+ "FUN042": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "caja x30 / frasco x80, no x60"
+   ],
+   [
+    2,
+    "caja x30 / frasco x80, no x60"
+   ],
+   [
+    3,
+    "caja x30 / frasco x80, no x60"
+   ],
+   [
+    4,
+    "caja x30 / frasco x80, no x60"
+   ],
+   [
+    5,
+    "caja x30 / frasco x80, no x60"
+   ],
+   [
+    6,
+    "caja x30 / frasco x80, no x60"
+   ],
+   [
+    7,
+    "caja x30 / frasco x80, no x60"
+   ],
+   [
+    8,
+    "caja x30 / frasco x80, no x60"
+   ]
+  ]
+ },
+ "LIS034": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no hay shampoo petroleo"
+   ],
+   [
+    2,
+    "no hay shampoo petroleo"
+   ],
+   [
+    3,
+    "no hay shampoo petroleo"
+   ],
+   [
+    4,
+    "no hay shampoo petroleo"
+   ],
+   [
+    5,
+    "no hay shampoo petroleo"
+   ],
+   [
+    6,
+    "no hay shampoo petroleo"
+   ],
+   [
+    7,
+    "no hay shampoo petroleo"
+   ],
+   [
+    8,
+    "no hay shampoo petroleo"
+   ]
+  ]
+ },
+ "LIS075": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "490g, otro producto"
+   ],
+   [
+    2,
+    "490g, otro producto"
+   ],
+   [
+    3,
+    "490g, otro producto"
+   ],
+   [
+    4,
+    "490g, otro producto"
+   ]
+  ]
+ },
+ "MRL010": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    2,
+    "texto suelto"
+   ],
+   [
+    3,
+    "duplicado"
+   ]
+  ]
+ },
+ "NTF025": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "60 mL, no 35"
+   ],
+   [
+    2,
+    "60 mL, no 35"
+   ],
+   [
+    3,
+    "60 mL, no 35"
+   ]
+  ]
+ },
+ "NTF033": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "60 mL, no 35"
+   ],
+   [
+    2,
+    "60 mL, no 35"
+   ],
+   [
+    3,
+    "60 mL, no 35"
+   ],
+   [
+    4,
+    "60 mL, no 35"
+   ],
+   [
+    5,
+    "60 mL, no 35"
+   ]
+  ]
+ },
+ "3QS003": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    2,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    3,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    4,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    5,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    6,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    7,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    8,
+    "no coincide producto/presentacion o no confirmable"
+   ]
+  ]
+ },
+ "3QS013": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    2,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    3,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    4,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    5,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    6,
+    "no coincide producto/presentacion o no confirmable"
+   ]
+  ]
+ },
+ "3QS025": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    2,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    3,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    4,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    5,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    6,
+    "no coincide producto/presentacion o no confirmable"
+   ]
+  ]
+ },
+ "3QS026": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    2,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    3,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    4,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    5,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    6,
+    "no coincide producto/presentacion o no confirmable"
+   ]
+  ]
+ },
+ "3QS027": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    2,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    3,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    4,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    5,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    6,
+    "no coincide producto/presentacion o no confirmable"
+   ]
+  ]
+ },
+ "3QS028": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "contenido no se lee"
+   ],
+   [
+    2,
+    "contenido no se lee"
+   ],
+   [
+    3,
+    "contenido no se lee"
+   ]
+  ]
+ },
+ "3QS029": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    2,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    3,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    4,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    5,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    6,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    7,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    8,
+    "no coincide producto/presentacion o no confirmable"
+   ]
+  ]
+ },
+ "3QS036": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    2,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    3,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    4,
+    "no coincide producto/presentacion o no confirmable"
+   ]
+  ]
+ },
+ "BIO033": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "BOT031": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no coincide producto/presentacion o no confirmable"
+   ]
+  ]
+ },
+ "BOT035": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no coincide producto/presentacion o no confirmable"
+   ]
+  ]
+ },
+ "BOT041": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    2,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    3,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    4,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    5,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    6,
+    "no coincide producto/presentacion o no confirmable"
+   ]
+  ]
+ },
+ "BOT046": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no coincide producto/presentacion o no confirmable"
+   ]
+  ]
+ },
+ "BOT063": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    2,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    3,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    4,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    5,
+    "no coincide producto/presentacion o no confirmable"
+   ]
+  ]
+ },
+ "BOT070": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    2,
+    "no coincide producto/presentacion o no confirmable"
+   ]
+  ]
+ },
+ "BOT071": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no coincide producto/presentacion o no confirmable"
+   ]
+  ]
+ },
+ "BOT072": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    2,
+    "no coincide producto/presentacion o no confirmable"
+   ]
+  ]
+ },
+ "BOT074": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "BOT082": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    2,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    3,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    4,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    5,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    6,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    7,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    8,
+    "no coincide producto/presentacion o no confirmable"
+   ]
+  ]
+ },
+ "BOT084": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    2,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    3,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    4,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    5,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    6,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    7,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    8,
+    "no coincide producto/presentacion o no confirmable"
+   ]
+  ]
+ },
+ "EDV015": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no coincide producto/presentacion o no confirmable"
+   ]
+  ]
+ },
+ "EDV018": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no coincide producto/presentacion o no confirmable"
+   ]
+  ]
+ },
+ "EDV019": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    2,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    3,
+    "no coincide producto/presentacion o no confirmable"
+   ],
+   [
+    4,
+    "no coincide producto/presentacion o no confirmable"
+   ]
+  ]
+ }
+}

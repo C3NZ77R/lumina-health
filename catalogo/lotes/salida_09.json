@@ -1,0 +1,104 @@
+[
+ {
+  "codigo": "FRE235",
+  "incluir": false,
+  "motivo": "El único candidato x60 es un caramelo y no declara forma softgel; los demás son vinagre líquido."
+ },
+ {
+  "codigo": "FRE236",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Zinc + Hierro Caramelo Blando Natural Freshly x60",
+  "nombre_corto": "Zinc + Hierro N. Freshly x60",
+  "presentacion": "60 unidades",
+  "tipo": "alimento",
+  "descripcion": "Alimento caramelo blando con zinc + hierro de la marca Natural Freshly.\nPresentación: 60 unidades.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE242",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Esencia Floral Valeriana Natural Freshly 25 ml",
+  "nombre_corto": "Esencia Floral Valeriana NF 25 ml",
+  "presentacion": "Frasco de 25 ml",
+  "tipo": "desconocido",
+  "descripcion": "Esencia Floral Europea Valeriana de la marca Natural Freshly.\nPresentación: frasco por 25 ml.\nModo de uso: niños y adultos, de 7 a 13 gotas debajo de la lengua 3 veces al día.\nAdvertencias: consérvese en un lugar seco y fresco. Manténgase fuera del alcance de los niños.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE244",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Diente de León Natural Freshly x 100 Cápsulas",
+  "nombre_corto": "Diente de León N. Freshly 400mg x100",
+  "presentacion": "Frasco x 100 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Diente de León en cápsulas de la marca Natural Freshly.\nPresentación: 100 cápsulas.\nComposición: cada cápsula contiene hojas pulverizadas de diente de león (Taraxacum officinale W.) 400 mg.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": "PFT2020-0002702",
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE249",
+  "incluir": false,
+  "motivo": "El candidato x100 es una oferta pague 50 lleve 100; el otro es de 50 cápsulas."
+ },
+ {
+  "codigo": "FRE250",
+  "incluir": true,
+  "candidatos": [
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Pilopront Freshly For Woman x 60 Cápsulas",
+  "nombre_corto": "Pilopront For Woman Freshly x60 Cáps",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Pilopront For Woman de la marca Freshly, clasificado por la fuente como suplemento dietario.\nPresentación: frasco por 60 cápsulas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE251",
+  "incluir": false,
+  "motivo": "El único candidato es la versión For Men; el nombre de bodega no indica para quién es."
+ },
+ {
+  "codigo": "FRE255",
+  "incluir": false,
+  "motivo": "Ningún candidato declara Zin-Cal-Mag Max Forte x50: el de 50 softgels no dice Max Forte y los demás son otro producto o presentación."
+ }
+]

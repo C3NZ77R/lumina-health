@@ -1,0 +1,49 @@
+{
+  "codigo": "FUN078",
+  "nombre": "Esencia floral Echinacea Funat gotas 25 ml",
+  "presentacion": "Frasco gotero x 25 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Echinacea de Funat: esencia floral en gotas elaborada bajo procesos de maceración natural, parte de la línea de esencias florales de la marca.\nPresentación: frasco con gotero de 25 ml.\nComposición: esencia floral de echinacea, macerado de flores en segunda dilución.\nModo de uso: aplicar de 7 a 13 gotas debajo de la lengua, tres veces al día, o según indicación del profesional de salud.",
+  "fuentes_descripcion": [
+    "https://www.misvitaminas.com.co/echinacea-esencia-floral-funat-25ml",
+    "https://secure.carulla.com/esencia-funat-floral-echinacea-25-ml-3195879/p",
+    "https://www.drogueriasanjorge.com/tienda/naturales/otros/esencia-floral-echinacea-25-ml-funat/",
+    "https://vidanut.com/producto/echinacea-25ml-funat/",
+    "https://www.drogueriascolsubsidio.com/esencia-floral-echinacea-solucion-gotas-7706849119233/p",
+    "https://drogueriaverdeynatural.com/tienda/echinaea-gotas-esencia-floral/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/25083056/Esencia-FUNAT-Floral-Echinacea-25-ml-3635332_a.jpg",
+      "pagina": "https://secure.carulla.com/esencia-funat-floral-echinacea-25-ml-3195879/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-03-at-3.52.15-PM-1.jpeg",
+      "pagina": "https://vidanut.com/producto/echinacea-25ml-funat/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/202946/esenciafloralechinacea25ml_7706849119233_2_1200x1200_HOGARYBIENESTAR_funat_col -1-.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/esencia-floral-echinacea-solucion-gotas-7706849119233/p"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/202948/esenciafloralechinacea25ml_7706849119233_3_1200x1200_HOGARYBIENESTAR_funat_col.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/esencia-floral-echinacea-solucion-gotas-7706849119233/p"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/202949/esenciafloralechinacea25ml_7706849119233_4_1200x1200_HOGARYBIENESTAR_funat_col.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/esencia-floral-echinacea-solucion-gotas-7706849119233/p"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

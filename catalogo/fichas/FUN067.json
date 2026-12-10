@@ -1,0 +1,35 @@
+{
+  "codigo": "FUN067",
+  "nombre": "Turmeric Cúrcuma 1100 mg Funat x 60 Cápsulas",
+  "presentacion": "Frasco x 60 cápsulas duras",
+  "tipo": "suplemento",
+  "registro": "SD2024-0004724",
+  "descripcion": "Turmeric de Funat es un suplemento dietario en cápsulas duras a base de cúrcuma.\n\nPresentación: frasco por 60 cápsulas duras (30 porciones de 2 cápsulas).\n\nContenido por porción de 2 cápsulas, según la tabla de información nutricional: cúrcuma (Curcuma longa L.) raíz en polvo 1100 mg. Otros ingredientes: dióxido de silicio.\n\nModo de uso: adultos, tomar dos (2) cápsulas duras al día, preferiblemente con las comidas.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños. Conservar en su empaque original, protegido de la luz, a temperatura no mayor de 30 °C.\n\nRegistro sanitario INVIMA: SD2024-0004724\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://funat.co/wp-content/uploads/2024/05/curcuma-montaje-abierto.jpg",
+    "https://www.locatelcolombia.com/7706849115488-curcuma-funat-1100mg-x-60-capsulas/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://funat.co/wp-content/uploads/2024/05/curcuma-montaje.jpg",
+      "pagina": "https://funat.co/curcuma-montaje/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://funat.co/wp-content/uploads/2024/05/curcuma-montaje-abierto.jpg",
+      "pagina": "https://funat.co/curcuma-montaje-abierto/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/25729631/Suplemento-FUNAT-Curcuma-60-und-3763606_a.jpg?v=639213788058370000",
+      "pagina": "https://secure.carulla.com/suplemento-funat-curcuma-60-und-3228826/p"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "No hay página de producto en funat.co; datos leídos de la etiqueta abierta publicada en la biblioteca de medios de funat.co."
+}

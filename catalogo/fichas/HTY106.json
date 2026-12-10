@@ -1,0 +1,31 @@
+{
+  "codigo": "HTY106",
+  "nombre": "Coenzima Q10 200 mg Healthy America x30 softgels",
+  "presentacion": "Frasco x 30 softgels",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Coenzima Q10 200 mg de Healthy America.\nPresentación: 30 softgels (perlas).\nComposición: 200 mg de coenzima Q10 por porción.\nModo de uso: 1 softgel al día con alimentos.\nAdvertencias: no consumir en estado de embarazo y lactancia.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/coq10-200mg-healthy-america-30-softgels/",
+    "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/suplementos-dietarios/coenzima-q10-200-mg-30-perlas-healthy-america/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/coq10-200mg-healthy-america-30-softgels-1.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/coq10-200mg-healthy-america-30-softgels/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/coq10-200mg-healthy-america-30-softgels-2.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/coq10-200mg-healthy-america-30-softgels/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

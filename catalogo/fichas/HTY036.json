@@ -1,0 +1,42 @@
+{
+  "codigo": "HTY036",
+  "nombre": "Floraphilus Lactobacillus 10 mg Healthy America x 100",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Floraphilus de Healthy America, producto en cápsulas blandas con el probiótico Lactobacillus acidophilus.\nPresentación: frasco por 100 cápsulas blandas (softgels) de 10 mg.\nComposición: Lactobacillus acidophilus (probiótico), equivalente a 100.000 UFC (unidades formadoras de colonias), y carbonato de calcio como componente secundario.\nModo de uso: tomar 1 cápsula dos veces al día con las comidas.\nAdvertencias: solo para adultos. No exceder la dosis recomendada. No tomar dentro de la hora siguiente al consumo de medicamentos.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://supermercadonaturista.com/floraphilus-lactobacillus-acidophilus-10-mg-x-100-soft-healthy-america--20.html",
+    "https://armonianaturaldietshop.com/product/floraphilus-10mg-x100-softgels-healthy-america/",
+    "https://secure.carulla.com/floraphilus-lactobacillus-acidophilus-healthy-america-10-mg-100112760-mp/p",
+    "https://estarbienonline.com/producto/floraphilus-x-100-soft-healthy-america/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/16404959/floraphilus-lactobacillus-acidophilus-healthy-america-10-mg.jpg",
+      "pagina": "https://secure.carulla.com/floraphilus-lactobacillus-acidophilus-healthy-america-10-mg-100112760-mp/p"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://supermercadonaturista.com/1827-large_default/floraphilus-lactobacillus-acidophilus-10-mg-x-100-soft-healthy-america-.jpg",
+      "pagina": "https://supermercadonaturista.com/floraphilus-lactobacillus-acidophilus-10-mg-x-100-soft-healthy-america--20.html"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://supermercadonaturista.com/3240-large_default/floraphilus-lactobacillus-acidophilus-10-mg-x-100-soft-healthy-america-.jpg",
+      "pagina": "https://supermercadonaturista.com/floraphilus-lactobacillus-acidophilus-10-mg-x-100-soft-healthy-america--20.html"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://estarbienonline.com/wp-content/uploads/2023/10/floraphilus.png",
+      "pagina": "https://estarbienonline.com/producto/floraphilus-x-100-soft-healthy-america/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

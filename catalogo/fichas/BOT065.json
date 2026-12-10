@@ -1,0 +1,53 @@
+{
+  "codigo": "BOT065",
+  "nombre": "Vinagre de Manzana Botanitas 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Vinagre de manzana de la marca Botanitas (Laboratorios Medick), para uso en la cocina.\nPresentación: frasco de 500 ml.\nIngredientes: jugo, zumo y sidra de manzana, agua.\nModo de uso: se utiliza en la preparación de aderezos, vinagretas, ensaladas y diferentes recetas. Su sabor ácido y característico lo convierte en un ingrediente versátil para la cocina, que puede incorporarse como parte de una alimentación variada para dar sabor a las comidas.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/vinagre-de-manzana-botanitas/",
+    "https://misnaturales.com/tienda/vinagre-manzana-500-ml-botanitas/",
+    "https://molinatural.com/producto/vinagre-de-manzana-500-ml-botanitas/",
+    "https://vidanut.com/producto/vinagre-de-manzana-botanitas-500ml/",
+    "https://botanitas.com/products/vinagre-de-manzana-500ml"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/Vinagre-de-Manzana-500-ml-Botanitas-e1738881414850.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/vinagre-de-manzana-botanitas/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0590-vinagre-de-manzana-500-ml-botanitas-1-frasco-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/vinagre-manzana-500-ml-botanitas/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/Diseno-sin-titulo-53.png",
+      "pagina": "https://molinatural.com/producto/vinagre-de-manzana-500-ml-botanitas/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-05-at-12.37.15-PM-1.jpeg",
+      "pagina": "https://vidanut.com/producto/vinagre-de-manzana-botanitas-500ml/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/16_df6d2ce0-e83a-44ee-aaf2-5e22dba2efb9.jpg",
+      "pagina": "https://botanitas.com/products/vinagre-de-manzana-500ml"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/vinagre-de-manzana-3.jpg",
+      "pagina": "https://botanitas.com/products/vinagre-de-manzana-500ml"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

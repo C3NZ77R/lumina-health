@@ -1,0 +1,514 @@
+[
+ {
+  "codigo": "LIS010",
+  "bodega": "CREMA AVENA LISSIA X410ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "NSOC19172-06CO",
+   "tipo": "cosmetico",
+   "vence": "2029-08-17",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19966619",
+   "nota": "NSO: nombre y variante coinciden con el dato abierto (único candidato); tamaño por confirmar en la foto de la etiqueta (Tarea 7) | controlador 28/11: nombre en INVIMA distinto/más largo que el de la bodega: confirmar con etiqueta"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/crema-con-avena/",
+   "https://lissia.com.co/producto/desodorante-en-crema-lissia/",
+   "https://lissia.com.co/producto/desodorante-en-roll-on-lissia-70-g/",
+   "https://lissia.com.co/producto/desodorante-roll-on-hombre-lissia/",
+   "https://secure.carulla.com/dtedama-70g-surtido-lissia-70-gr-3121542/p"
+  ]
+ },
+ {
+  "codigo": "LIS011",
+  "bodega": "CREMA EMBRION PATO CORPORAL X410ml",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "NSOC07681-02CO",
+   "tipo": "cosmetico",
+   "vence": "2029-09-05",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19933642",
+   "nota": "candidato «loción crema embrión de pato»; no se confirma que sea la crema corporal x410"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/balsamo-embrion-de-pato/",
+   "https://lissia.com.co/producto/crema-embrion-de-pato/",
+   "https://lissia.com.co/producto/tratamiento-embrion-de-pato/"
+  ]
+ },
+ {
+  "codigo": "LIS012",
+  "bodega": "CREMA PEINAR ACIDO HIALURONICO *260ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/ampolla-revitalizante-con-acido-hialuronico-y-keratina/",
+   "https://lissia.com.co/producto/crema-con-acido-hialuronico/",
+   "https://lissia.com.co/producto/crema-para-peinar-acido-hialuronico/",
+   "https://lissia.com.co/producto/kid-acido-hialuronico-y-keratina/",
+   "https://lissia.com.co/producto/shampoo-con-acido-hialuronico-y-keratina/",
+   "https://lissia.com.co/producto/tratamiento-con-acido-hialuronico-y-keratina/"
+  ]
+ },
+ {
+  "codigo": "LIS013",
+  "bodega": "CREMA PEINAR AJO BIOTINA 290ML",
+  "invima": {
+   "estado": "con",
+   "registro": "NSOC22778-23CO",
+   "tipo": "cosmetico",
+   "vence": "2030-06-02",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20256218",
+   "nota": "NSO: nombre y variante coinciden con el dato abierto (único candidato); tamaño por confirmar en la foto de la etiqueta (Tarea 7)"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/acondicionador-ajo-y-biotina/",
+   "https://lissia.com.co/producto/ampolleta-capilar-ajo-y-biotina/",
+   "https://lissia.com.co/producto/crema-para-peinar-ajo-y-biotina/",
+   "https://lissia.com.co/producto/kit-ajo-y-biotina/",
+   "https://lissia.com.co/producto/mascarilla-ajo-y-biotina/"
+  ]
+ },
+ {
+  "codigo": "LIS016",
+  "bodega": "CREMA Q10 DIOR X410ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "NSOC19196-06CO",
+   "tipo": "cosmetico",
+   "vence": "2029-09-23",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19966699",
+   "nota": "coincide Q10 (crema manos y cuerpo); la variante «Dior» no se confirma"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/crema-con-coenzima-q10/"
+  ]
+ },
+ {
+  "codigo": "LIS017",
+  "bodega": "DESODORANTE ROLL-ON DM ROSA X70ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "NSOC40869-98CO",
+   "tipo": "cosmetico",
+   "vence": "2032-08-25",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=211297",
+   "nota": "único registro vigente «desodorante roll on»; no se confirma la variante DM (dama) ni el aroma rosa"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/desodorante-azzwan-70-g/",
+   "https://lissia.com.co/producto/desodorante-en-roll-on-lissia-70-g/",
+   "https://lissia.com.co/producto/desodorante-indira-70-g/",
+   "https://lissia.com.co/producto/desodorante-roll-on-hombre-lissia/",
+   "https://lissia.com.co/producto/desodorante-rose-mery-70-g/"
+  ]
+ },
+ {
+  "codigo": "LIS018",
+  "bodega": "DESODORANTE ROLL-ON HM X70ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "NSOC40869-98CO",
+   "tipo": "cosmetico",
+   "vence": "2032-08-25",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=211297",
+   "nota": "único registro vigente «desodorante roll on»; no se confirma la variante HM (hombre)"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/desodorante-azzwan-70-g/",
+   "https://lissia.com.co/producto/desodorante-en-roll-on-lissia-70-g/",
+   "https://lissia.com.co/producto/desodorante-indira-70-g/",
+   "https://lissia.com.co/producto/desodorante-roll-on-hombre-lissia/",
+   "https://lissia.com.co/producto/desodorante-rose-mery-70-g/"
+  ]
+ },
+ {
+  "codigo": "LIS021",
+  "bodega": "SHAMPO CEBOLLA LISSIA X850ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "NSOC79860-17CO",
+   "tipo": "cosmetico",
+   "vence": "2031-02-14",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20130124",
+   "nota": "dos candidatos: NSOC79860-17CO (cebolla y biotina) y NSOC51986-26CO (cebolla, aminoácidos y romero); falta ver la etiqueta"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/shampoo-cebolla-y-biotina/",
+   "https://lissia.com.co/producto/shampoo-romero-y-cebolla/"
+  ]
+ },
+ {
+  "codigo": "LIS024",
+  "bodega": "SHAMPO ARGAN X425ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "NSOC87506-18CO",
+   "tipo": "cosmetico",
+   "vence": "2032-08-28",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20150159",
+   "nota": "dos candidatos: NSOC87506-18CO (argán y sábila) y NSOC56647-13CO (argán y jalea real); falta ver la etiqueta"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/shampoo-ajo-y-biotina/",
+   "https://lissia.com.co/producto/shampoo-argan-y-sabila/",
+   "https://lissia.com.co/producto/shampoo-con-acido-hialuronico-y-keratina/",
+   "https://lissia.com.co/producto/shampoo-hidroxidil-liposomas-unisex-425ml/",
+   "https://lissia.com.co/producto/shampoo-romero-keratina-y-biotina/",
+   "https://lissia.com.co/producto/shampoo-romero-y-cebolla/"
+  ]
+ },
+ {
+  "codigo": "LIS025",
+  "bodega": "SHAMPO CANNABIS X850ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/crema-cannabis/",
+   "https://lissia.com.co/producto/shampoo-ajo-y-biotina/",
+   "https://lissia.com.co/producto/shampoo-con-acido-hialuronico-y-keratina/",
+   "https://lissia.com.co/producto/shampoo-romero-keratina-y-biotina/",
+   "https://lissia.com.co/producto/shampoo-romero-y-cebolla/",
+   "https://lissia.com.co/producto/shampoo-romero-y-miel/"
+  ]
+ },
+ {
+  "codigo": "LIS026",
+  "bodega": "SHAMPO CEBOLLA LISSIA X425ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "NSOC79860-17CO",
+   "tipo": "cosmetico",
+   "vence": "2031-02-14",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20130124",
+   "nota": "dos candidatos: NSOC79860-17CO (cebolla y biotina) y NSOC51986-26CO (cebolla, aminoácidos y romero); falta ver la etiqueta"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/shampoo-cebolla-y-biotina/",
+   "https://lissia.com.co/producto/shampoo-romero-y-cebolla/"
+  ]
+ },
+ {
+  "codigo": "LIS027",
+  "bodega": "SHAMPO CONTROL CASPA X425ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "cosmetico",
+   "vence": "",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19982046",
+   "nota": "los registros de control caspa (NSOC25064-07CO vencido 2023-12-20, NSC2008CO29946 vencido 2018) están vencidos; los vigentes son «control caída»; confirmar con la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/control-caspa-for-men-425-ml/",
+   "https://lissia.com.co/producto/shampoo-control-caspa/"
+  ]
+ },
+ {
+  "codigo": "LIS028",
+  "bodega": "SHAMPO CRECE PELO X425ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/revitalizante-capilar-crece-pelo-12-und/",
+   "https://lissia.com.co/producto/shampoo-crece-pelo/"
+  ]
+ },
+ {
+  "codigo": "LIS029",
+  "bodega": "SHAMPO EMBRION DE PATO X425ML",
+  "invima": {
+   "estado": "con",
+   "registro": "NSOC07679-02CO",
+   "tipo": "cosmetico",
+   "vence": "2029-08-17",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19933640",
+   "nota": "NSO: nombre y variante coinciden con el dato abierto (único candidato); tamaño por confirmar en la foto de la etiqueta (Tarea 7)"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/crema-embrion-de-pato/",
+   "https://lissia.com.co/producto/shampoo-embrion-de-pato-for-men-425-ml/",
+   "https://lissia.com.co/producto/shampoo-embrion-de-pato/",
+   "https://lissia.com.co/producto/tratamiento-embrion-de-pato/"
+  ]
+ },
+ {
+  "codigo": "LIS030",
+  "bodega": "SHAMPO EQUINO X425ML",
+  "invima": {
+   "estado": "con",
+   "registro": "NSOC10802-03CO",
+   "tipo": "cosmetico",
+   "vence": "2029-12-06",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19941617",
+   "nota": "NSO: nombre y variante coinciden con el dato abierto (único candidato); tamaño por confirmar en la foto de la etiqueta (Tarea 7)"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/shampoo-ajo-y-biotina/",
+   "https://lissia.com.co/producto/shampoo-con-acido-hialuronico-y-keratina/",
+   "https://lissia.com.co/producto/shampoo-equino/",
+   "https://lissia.com.co/producto/shampoo-hidroxidil-liposomas-unisex-425ml/",
+   "https://lissia.com.co/producto/shampoo-romero-keratina-y-biotina/",
+   "https://lissia.com.co/producto/shampoo-romero-y-cebolla/"
+  ]
+ },
+ {
+  "codigo": "LIS031",
+  "bodega": "SHAMPO JENGIBRE&MIEL X425ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "NSOC93533-19CO",
+   "tipo": "cosmetico",
+   "vence": "2026-06-13",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20164667",
+   "nota": "único registro con ese nombre y variante, vencido; confirmar con la bodega si renovó | controlador 28/11: único registro con esa variante vencido, pero hay «SHAMPOO» genéricos vigentes sin descartar"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/shampoo-romero-y-miel/"
+  ]
+ },
+ {
+  "codigo": "LIS032",
+  "bodega": "SHAMPO KERATINA LISSIA X560ML",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "NSOC77864-17CO",
+   "tipo": "cosmetico",
+   "vence": "2030-11-23",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20124874",
+   "nota": "varios shampoo de keratina (NSOC77864-17CO, NSOC12677-04CO con silicona, NSOC87502-18CO colágeno y sábila, NSOC51876-26CO romero y biotina); falta ver la etiqueta"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/shampoo-con-acido-hialuronico-y-keratina/",
+   "https://lissia.com.co/producto/shampoo-keratina-colageno-y-sabila/",
+   "https://lissia.com.co/producto/shampoo-keratina-y-silicona-560-ml/",
+   "https://lissia.com.co/producto/shampoo-romero-keratina-y-biotina/"
+  ]
+ },
+ {
+  "codigo": "LIS033",
+  "bodega": "SHAMPOO MANO DE RES X425ML",
+  "invima": {
+   "estado": "con",
+   "registro": "NSOC36202-97CO",
+   "tipo": "cosmetico",
+   "vence": "2028-02-04",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=204428",
+   "nota": "NSO: nombre y variante coinciden con el dato abierto (único candidato); tamaño por confirmar en la foto de la etiqueta (Tarea 7)"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/aceite-mano-de-res-2/",
+   "https://lissia.com.co/producto/shampoo-con-aceite-mano-de-res/",
+   "https://lissia.com.co/producto/tratamiento-con-aceite-mano-de-res/"
+  ]
+ },
+ {
+  "codigo": "LIS034",
+  "bodega": "SHAMPOO PETROLEO X425ML",
+  "invima": {
+   "estado": "con",
+   "registro": "NSOC33155-96CO",
+   "tipo": "cosmetico",
+   "vence": "2029-08-30",
+   "fuente": "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=41980",
+   "nota": "NSO: nombre y variante coinciden con el dato abierto (único candidato); tamaño por confirmar en la foto de la etiqueta (Tarea 7)"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/shampoo-ajo-y-biotina/",
+   "https://lissia.com.co/producto/shampoo-con-acido-hialuronico-y-keratina/",
+   "https://lissia.com.co/producto/shampoo-hidroxidil-liposomas-unisex-425ml/",
+   "https://lissia.com.co/producto/shampoo-romero-keratina-y-biotina/",
+   "https://lissia.com.co/producto/shampoo-romero-y-cebolla/",
+   "https://lissia.com.co/producto/shampoo-romero-y-miel/"
+  ]
+ },
+ {
+  "codigo": "LIS035",
+  "bodega": "TINTES LISSIA 1-0",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-negro-natural-1-0/",
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-extra-claro-gris-9-1-2/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-onix-1-0/"
+  ]
+ },
+ {
+  "codigo": "LIS036",
+  "bodega": "TINTES LISSIA 1-1",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-extra-claro-gris-9-1-2/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-negro-azul-1-11/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-rubio-claro-cenizo-8-1/"
+  ]
+ },
+ {
+  "codigo": "LIS037",
+  "bodega": "TINTES LISSIA 1-6",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-negro-violeta-1-6/",
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-extra-claro-gris-9-1-2/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-violeta-purpura-6-68/"
+  ]
+ },
+ {
+  "codigo": "LIS038",
+  "bodega": "TINTES LISSIA 3-0",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-castano-oscuro-natural-3-0/",
+   "https://lissia.com.co/producto/tinte-en-crema-castano-oscuro-violeta-rojizo-gris-3-64/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-castano-oscuro-natural-esencia-3-0/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-onix-1-0/"
+  ]
+ },
+ {
+  "codigo": "LIS039",
+  "bodega": "TINTES LISSIA 4-0",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-castano-medio-natural-4-0/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-castano-medio-natural-esencia-4-0/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-onix-1-0/"
+  ]
+ },
+ {
+  "codigo": "LIS040",
+  "bodega": "TINTES LISSIA 4-64",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-castano-oscuro-violeta-rojizo-gris-3-64/",
+   "https://lissia.com.co/producto/tinte-en-crema-rojo-berenjena-4-64/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-castano-medio-natural-esencia-4-0/"
+  ]
+ },
+ {
+  "codigo": "LIS041",
+  "bodega": "TINTES LISSIA 5-0",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-5-minutos-chocolate/",
+   "https://lissia.com.co/producto/tinte-en-crema-castano-claro-natural-5-0/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-castano-claro-natural-esencia-5-0/"
+  ]
+ },
+ {
+  "codigo": "LIS042",
+  "bodega": "TINTES LISSIA 5-4",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-5-minutos-chocolate/",
+   "https://lissia.com.co/producto/tinte-5-minutos-negro/",
+   "https://lissia.com.co/producto/tinte-en-crema-rubi-5-4/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-chocolate-malva-5-7/"
+  ]
+ },
+ {
+  "codigo": "LIS043",
+  "bodega": "TINTES LISSIA 5-5",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-5-minutos-chocolate/",
+   "https://lissia.com.co/producto/tinte-5-minutos-negro/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-chocolate-malva-5-7/"
+  ]
+ },
+ {
+  "codigo": "LIS044",
+  "bodega": "TINTES LISSIA 5-7",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "vence": "",
+   "fuente": "",
+   "nota": "sin registro en datos.gov.co con ese nombre y variante (cruce 2026-11-28); preguntar a la bodega"
+  },
+  "paginas": [
+   "https://lissia.com.co/producto/tinte-en-crema-chocolate-5-7/",
+   "https://lissia.com.co/producto/tinte-en-crema-rubio-medio-rojizo-dorado-7-43/",
+   "https://lissia.com.co/producto/tinte-sin-amoniaco-chocolate-malva-5-7/"
+  ]
+ }
+]

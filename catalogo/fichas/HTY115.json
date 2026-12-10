@@ -1,0 +1,36 @@
+{
+  "codigo": "HTY115",
+  "nombre": "Rejuvicare Colágeno Healthy America x 30 Sobres",
+  "presentacion": "Caja x 30 sobres de polvo",
+  "tipo": "suplemento",
+  "registro": "SD2026-0002807-R1",
+  "descripcion": "Rejuvicare es un suplemento dietario en polvo con colágeno hidrolizado, de la marca Healthy America.\nPresentación: caja con 30 sobres (sachets) de polvo.\nComposición: colágeno hidrolizado (tipos I y III). Consulta en la etiqueta la cantidad por porción.\nModo de uso: solo adultos. El fabricante indica disolver 6,6 g en un vaso de agua (200 a 240 ml) y agitar vigorosamente; también se puede usar licuadora.\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2026-0002807-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/rejuvicare™-6-600mg-each-30-sachets-unit-box-6-6g-30-powder",
+    "https://www.locatelcolombia.com/644216123209-colageno-hidrolizado-rejuvicare-6-6mg-x-30-sobres/p",
+    "https://secure.carulla.com/suplemento-dietario-colageno-healthy-america-9918-3008785/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/2002_1_REJUVICARE_X_30_SACHETS_UNIT_BOX.jpg",
+      "pagina": "https://healthy-america.com.co/products/rejuvicare™-6-600mg-each-30-sachets-unit-box-6-6g-30-powder"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/2002_2_REJUVICARE_X_30_SACHETS_UNIT_BOX_2.jpg",
+      "pagina": "https://healthy-america.com.co/products/rejuvicare™-6-600mg-each-30-sachets-unit-box-6-6g-30-powder"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/277945/644216123209_1_COLAGENO-HIDROLIZADO-REJUVICARE-6.6MG-X-30-SOBRES.jpg",
+      "pagina": "https://www.locatelcolombia.com/644216123209-colageno-hidrolizado-rejuvicare-6-6mg-x-30-sobres/p"
+    }
+  ],
+  "peso_kg": 0.3,
+  "largo_cm": 15,
+  "ancho_cm": 10,
+  "alto_cm": 10,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

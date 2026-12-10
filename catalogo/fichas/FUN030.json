@@ -1,0 +1,35 @@
+{
+  "codigo": "FUN030",
+  "nombre": "Extracto de Passiflora Funat gotas 60 ml",
+  "presentacion": "Frasco x 60 ml en gotas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Extracto de passiflora de la marca Funat, producto en presentación líquida para tomar en gotas.\nPresentación: frasco por 60 ml.\nComposición: cada ml contiene polvo de hojas secas de Passiflora incarnata 200 mg; vehículo c.s.p. 1,0 ml.\nModo de uso: la dosis recomendada es de 20 gotas 3 veces al día.\nAdvertencias: producto recomendado para personas mayores de 18 años.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://funat.co/producto/extracto-de-passiflora-60-ml/",
+    "https://www.falabella.com.co/falabella-co/product/158894586/suplemento-con-vitaminas-y-minerales-x-60-ml-passiflora"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/passiflora-vidrio.jpg",
+      "pagina": "https://funat.co/producto/extracto-de-passiflora-60-ml/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/158894587_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/158894586/suplemento-con-vitaminas-y-minerales-x-60-ml-passiflora"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/158894587_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/158894586/suplemento-con-vitaminas-y-minerales-x-60-ml-passiflora"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,35 @@
+{
+  "codigo": "HTY032",
+  "nombre": "Enterophylus 25 billones Healthy America x 30 cápsulas",
+  "presentacion": "30 cápsulas",
+  "tipo": "suplemento",
+  "registro": "SD2026-0002822-R1",
+  "descripcion": "Suplemento dietario en cápsulas Enterophylus, con mezcla de probióticos, de la marca Healthy America.\nPresentación: 30 cápsulas.\nComposición por cápsula: mezcla de probióticos 215 mg (25 billones CFU) con Lactobacillus acidophilus, plantarum, salivarius, casei, paracasei y rhamnosus, Bifidobacterium bifidum, breve y longum, y Streptococcus thermophilus; fructooligosacáridos 100 mg; ácido ascórbico 60 mg; polvo de harina de arroz 80 mg.\nModo de uso: solo adultos. Tomar 1 cápsula al día, preferiblemente con los alimentos. Tomar este suplemento una hora después de tomar medicamentos. No exceder la porción recomendada.\nAdvertencias: No consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2026-0002822-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/enterophylus™-25-billion-30-capsules-blister-30-capsules",
+    "https://secure.carulla.com/enterophylus-215-mg-30-cap-blister-942929/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1694-1_ENTEROPHYLUS_30_CAPSULAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/enterophylus™-25-billion-30-capsules-blister-30-capsules"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1694-2_ENTEROPHYLUS_30_CAPSULAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/enterophylus™-25-billion-30-capsules-blister-30-capsules"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/25083425/EnteroPhylus-215-mg-30-Cap-Blister-1325114_a.jpg",
+      "pagina": "https://secure.carulla.com/enterophylus-215-mg-30-cap-blister-942929/p"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

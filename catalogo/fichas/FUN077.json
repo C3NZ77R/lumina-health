@@ -1,0 +1,35 @@
+{
+  "codigo": "FUN077",
+  "nombre": "Aceite Esencial Puro de Orégano Funat x 10 mL",
+  "presentacion": "Frasco x 10 mL",
+  "tipo": "cosmetico",
+  "registro": "NSOC31750-24CO",
+  "descripcion": "Aceite esencial puro de orégano de la línea de dermocosméticos naturales de Funat.\n\nPresentación: frasco por 10 mL.\n\nIngrediente: Lippia origanoides leaf/flower/stem oil. Según el empaque, es un aceite que protege y perfuma.\n\nModo de uso: aplicar sobre la zona deseada con masajes circulares, o añadir en su cosmético de preferencia. Dejar aplicado sin remover o limpiar con una toalla seca según necesidad y estado de la piel.\n\nPrecauciones: no aplicar en mucosas, ojos ni zonas sensibles. Hipersensibilidad a alguno de sus componentes. Uso externo únicamente. Si nota irritación, ardor, enrojecimiento, picor u otra reacción, retire el producto y consulte a un profesional. Mantener en su envase original, protegido de la luz y del calor, y fuera del alcance de los niños.\n\nNotificación sanitaria INVIMA: NSOC31750-24CO",
+  "fuentes_descripcion": [
+    "https://funat.co/wp-content/uploads/2024/05/TARRO_ACEITE_OREGANO_ETQ_AB.png",
+    "https://funat.co/wp-content/uploads/2024/05/MONTAJE_ACEITE_OREGANO.png"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://funat.co/wp-content/uploads/2024/05/TARRO_ACEITE_OREGANO.png",
+      "pagina": "https://funat.co/tarro_aceite_oregano/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://funat.co/wp-content/uploads/2024/05/TARRO_ACEITE_OREGANO_ETQ_AB.png",
+      "pagina": "https://funat.co/tarro_aceite_oregano_etq_ab/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://funat.co/wp-content/uploads/2024/05/MONTAJE_ACEITE_OREGANO.png",
+      "pagina": "https://funat.co/montaje_aceite_oregano/"
+    }
+  ],
+  "peso_kg": 0.06,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 9,
+  "estado": "ficha_lista",
+  "nota": "No hay página de producto en funat.co; textos leídos de la etiqueta abierta de la biblioteca de medios del fabricante."
+}

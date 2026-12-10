@@ -1,0 +1,30 @@
+{
+  "codigo": "NMD015",
+  "nombre": "Ferrociton Jarabe 360 ml Natural Medy",
+  "presentacion": "Jarabe 360 ml",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Ferrociton de Natural Medy. Suplemento líquido en jarabe que aporta hierro.\nPresentación: frasco por 360 ml.\nEntre sus componentes declarados: uva (fruto), espinaca (hojas y tallo), sulfato ferroso monohidrato, vitamina C, vitamina B1 y vitamina B2 (riboflavina).\nModo de uso:\nAdultos: 1 a 2 cucharadas al día.\nNiños: 1 cucharadita al día o según indicación médica.\nTomar preferiblemente con el estómago vacío o junto a una fuente de vitamina C.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://naturistaacosta.com/producto/ferrociton-jarabe-360-ml-natural-medy/",
+    "https://vidanut.com/producto/ferrociton/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/08/Ferrociton-Jarabe-360-ml-Natural-Medy.png",
+      "pagina": "https://naturistaacosta.com/producto/ferrociton-jarabe-360-ml-natural-medy/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2019/12/WhatsApp-Image-2019-12-09-at-10.14.00-AM.jpeg",
+      "pagina": "https://vidanut.com/producto/ferrociton/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

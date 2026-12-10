@@ -1,0 +1,19 @@
+{
+  "codigo": "LIS098",
+  "nombre": "Aceite de Cebolla y Biotina 115 ml",
+  "presentacion": "115 ml",
+  "tipo": "cosmético",
+  "registro": "",
+  "descripcion": "Aceite capilar de Lissia enriquecido con cebolla y biotina, en presentación de 115 ml.\nSegún el fabricante, devuelve el brillo y la suavidad del cabello, es antioxidante y aporta elasticidad.\nModo de uso: aplicar sobre el cabello limpio y seco, masajeando de manera circular con la yema de los dedos, y dejar aplicado hasta la siguiente lavada. En cabello graso, aplicar una pequeña cantidad solo de medios a puntas, considerando la longitud del cabello.\nLissia, tienda oficial.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/aceite-de-cebolla-y-biotina/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.2,
+  "largo_cm": 5,
+  "ancho_cm": 5,
+  "alto_cm": 14,
+  "estado": "ficha_lista",
+  "nota": "bodega dice 'Aceite de Cebolla'; la tienda lo nombra 'Aceite de Cebolla y biotina' (único aceite de cebolla); registro bodega sin verificar: no incluido en el texto; imágenes pendientes (otro equipo) | Revisión 2: quitado «filtro solar para proteger» (alegación de protección solar sin registro verificado).",
+  "ficha_corta": false
+}

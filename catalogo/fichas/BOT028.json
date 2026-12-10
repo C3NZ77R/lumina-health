@@ -1,0 +1,35 @@
+{
+  "codigo": "BOT028",
+  "nombre": "Enjuague bucal de salvia Botanitas 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Enjuague bucal de salvia Botanitas, con aceite esencial de menta y extracto de cardamomo. Sin alcohol y sin parabenos. Deja sensación de frescura, limpieza y aliento fresco.\nPresentación: 240 ml.\nIngredientes: Salvia officinalis extract, Mentha piperita oil, Elettaria cardamomum seed extract, citric acid, glycerin, sodium benzoate, potassium sorbate, sorbitol, polysorbate 80, sodium saccharin, aqua, CI19140, CI42090.\nModo de uso: después del cepillado, enjuagar la boca con una pequeña cantidad durante 20 a 30 segundos y escupir.\nAdvertencias: no ingerir.",
+  "fuentes_descripcion": [
+    "https://botanitas.com/products/enjuague-bucal-de-salvia",
+    "https://www.misvitaminas.com.co/enjuague-bucal-de-salvia-240-ml-botanitas"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/Diseno_sin_titulo_eb6cb67a-9c62-469a-b4d5-7614fd8270fc.jpg",
+      "pagina": "https://botanitas.com/products/enjuague-bucal-de-salvia"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/12.jpg",
+      "pagina": "https://botanitas.com/products/enjuague-bucal-de-salvia"
+    },
+    {
+      "archivo": "3.webp",
+      "url": "https://cdnx.jumpseller.com/mis-vitaminas/image/73280079/Enjuague_Bucal_de_Salvia_240_ml_Botanitas_Mis_Vitaminas_Producto.webp",
+      "pagina": "https://www.misvitaminas.com.co/enjuague-bucal-de-salvia-240-ml-botanitas"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

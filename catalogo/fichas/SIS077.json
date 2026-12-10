@@ -1,0 +1,47 @@
+{
+  "codigo": "SIS077",
+  "nombre": "Glucosamine & Chondroitin 750/600 mg MNS x 100 Cápsulas",
+  "presentacion": "Frasco x 100 cápsulas",
+  "tipo": "medicamento",
+  "registro": "",
+  "descripcion": "Glucosamine & Chondroitin 750/600 mg es un medicamento en cápsulas de la marca Millenium Natural Systems.\nPresentación: frasco por 100 cápsulas.\nComposición: cada cápsula contiene glucosamina 750 mg y condroitina 600 mg.\nModo de uso: según la fórmula médica. No consumir dosis superiores a las indicadas.\nAdvertencias: venta bajo fórmula médica; no se automedique. Leer indicaciones, contraindicaciones y advertencias en la etiqueta.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://secure.carulla.com/glucosamina-condroitina-x-100-cap-natural-systems-105543889-mp/p",
+    "https://tienda.sistemanatural.com/producto/medicamentos-glucosamine-chondroitin-750-600-mg-x-100-capsules/",
+    "https://misnaturales.com/tienda/glucosamine-chondroitin-750-mg-x-100-capsulas-millenium-natural-systems/",
+    "https://molinatural.com/producto/glucosamine-750-mg-100-cap-natural-systems/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/27589165/glucosamina-condroitina-x-100-cap-natural-systems.jpg",
+      "pagina": "https://secure.carulla.com/glucosamina-condroitina-x-100-cap-natural-systems-105543889-mp/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/27589166/glucosamina-condroitina-x-100-cap-natural-systems.jpg",
+      "pagina": "https://secure.carulla.com/glucosamina-condroitina-x-100-cap-natural-systems-105543889-mp/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2025/05/Glucosamine-Chondroitin-100-capsules-producto-natural-MNS-1.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/medicamentos-glucosamine-chondroitin-750-600-mg-x-100-capsules/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0002-glucosamine-chondroitin-750-mg-x-100-capsulas-millenium-pastilla-marca-natural-systems-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/glucosamine-chondroitin-750-mg-x-100-capsulas-millenium-natural-systems/"
+    },
+    {
+      "archivo": "5.png",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/Agregar-un-titulo-12.png",
+      "pagina": "https://molinatural.com/producto/glucosamine-750-mg-100-cap-natural-systems/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "venta_bajo_formula",
+  "nota": "desde catálogo (workflow)"
+}

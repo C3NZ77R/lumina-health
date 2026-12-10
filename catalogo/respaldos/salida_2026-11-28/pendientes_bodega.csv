@@ -1,0 +1,798 @@
+﻿codigo;descripcion;laboratorio;registro;nota
+HTY001;ALIVE X60 SOF H.A;Healthy America;;
+HTY002;ALLUREN X60 SOF;Healthy America;;
+HTY003;AM-PM X30 Y 30 TAB H.A;Healthy America;;
+HTY012;CAL MAG ZINC X90 SOF H.A;Healthy America;;"locatelcolombia.com publica SD2014-0003260 (no existe en datos abiertos INVIMA); pedir etiqueta"
+HTY013;CALCITRATE X120 TAB H.A;Healthy America;SD2025-0002155-R1;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: TABLETA; cantidades: 30 60 90 100). Pedir foto de etiqueta."
+HTY015;CAPELL X60 CAP H.A;Healthy America;;"locatelcolombia.com publica SD2015-0003659 (no existe en datos abiertos INVIMA); pedir etiqueta"
+HTY018;COLAGEN JUVENAL X100 CAP H.A;Healthy America;;
+HTY019;COLAGEN JUVENAL X60 CAP H.A;Healthy America;;
+HTY020;COLAGEN Y BIOTIN X60 SOF H.A;Healthy America;;"locatelcolombia.com publica SD2015-0003667 (no existe en datos abiertos INVIMA); pedir etiqueta"
+HTY021;COLOSTRUM 650MG X60 TAB H.A;Healthy America;;
+HTY022;CROMIUN PICOLINATE 500MCG X100 SOF H.A;Healthy America;;
+HTY023;DEFENSE X60 CAP H.A;Healthy America;;
+HTY024;DEMZENIL 80MG X60 SOF H.A;Healthy America;;
+HTY025;DYPHLAMIN 480MG X30 SOF H.A;Healthy America;;
+HTY026;DYROID FORMULA X60 CAP;Healthy America;;
+HTY027;ECHINACEA 250MG X100 CAP H.A;Healthy America;;
+HTY028;ENER C 1000MG X10 EFERV H.A;Healthy America;;
+HTY029;ENERGYTON X100 SOF;Healthy America;;
+HTY030;ENERGYTON X30 SOF H.A;Healthy America;;
+HTY031;ENERGYTON X60 SOF;Healthy America;;
+HTY034;EPO PLUS X60 SOF H.A;Healthy America;;
+HTY036;FLORAPHILUS 10MG X100 SOF H.A;Healthy America;;
+HTY037;FLORAPHILUS 10MG X60 SOF H.A;Healthy America;;
+HTY038;GARCINIA MANGOSTANA X60 SOF H.A;Healthy America;;
+HTY039;GARLIC 1500MG X100 SOF H.A;Healthy America;;
+HTY041;GINKGO BILOBA 60MG X100 SOF H.A;Healthy America;PFM2018-0002629;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: CAPSULA BLANDA; cantidades: 30). Pedir foto de etiqueta."
+HTY042;GINKGO BILOBA 60MG X60 SOF H.A;Healthy America;PFM2018-0002629;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: CAPSULA BLANDA; cantidades: 30). Pedir foto de etiqueta."
+HTY046;GOTU KOLA 400MG X90 SOF H.A;Healthy America;;
+HTY047;HGH X60 SOF H.A;Healthy America;;
+HTY052;MAX FOR MEN X60 TAB H.A;Healthy America;;"locatelcolombia.com publica SD2013-0002695 (no existe en datos abiertos INVIMA); pedir etiqueta"
+HTY057;METHYL B12 2000MCG X100 PAST H.A;Healthy America;;
+HTY058;MILK THISTLE 300MG X60 SOF H.A;Healthy America;;
+HTY059;MILK THISTLE 300MG X90 SOF H.A;Healthy America;;
+HTY064;NOVA BELA X60 CAP H.A;Healthy America;;
+HTY070;POLYPEP COLOSTRUM 100MG X60 SOF H.A;Healthy America;;
+HTY073;PROVER X60 CAP;Healthy America;;
+HTY077;REJUVICARE POLVO X198GR H.A;Healthy America;SD2026-0002807-R1;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: POLVO PARA RECONSTITUIR A SUSPENSION ORAL; cantidades: no publicadas). Pedir foto de etiqueta."
+HTY078;RESWINE 260MG X60 CAP;Healthy America;;
+HTY082;ST JOHNS WORT 300MG X100 CAP H.A;Healthy America;;
+HTY083;SUPER MAGNESIO X100 SOF H.A;Healthy America;;"farmatodo publica SD2015-0003666 (no existe en datos abiertos INVIMA); pedir etiqueta"
+HTY085;SYLBIN X60 SOF H.A;Healthy America;;"locatelcolombia.com publica PFM2012-0001884 (vencido en datos abiertos INVIMA); pedir etiqueta"
+HTY087;TURBO X60 TAB H.A;Healthy America;;
+HTY088;PRO MOVE UC II X30 CAP H.A;Healthy America;;
+HTY091;VITAMINA A Y D X100 SOF H.A;Healthy America;;
+HTY092;VITAMIN C 1000MG BIOFLAV X100 CAP H.A;Healthy America;;
+HTY096;VITAMIN D3 2000UI X100 SOF H.A;Healthy America;;
+HTY097;VITAMIN E 1000UI X100 SOF H.A;Healthy America;SD2021-0001285-R1;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: CAPSULA BLANDA; cantidades: 10 15 12). Pedir foto de etiqueta."
+HTY098;VITAMIN E 1000UI X50 SOF H.A;Healthy America;SD2021-0001285-R1;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: CAPSULA BLANDA; cantidades: 10 15 12). Pedir foto de etiqueta."
+HTY105;ENZYMAX X60 CAP H.A;Healthy America;;"locatelcolombia.com publica SD2015-0003438 (no existe en datos abiertos INVIMA); pedir etiqueta"
+HTY109;COLAGEN PEPTIDES 1500MG X60 SOF H.A;Healthy America;;
+HTY111;ENER;Healthy America;;
+HTY112;BEAUTONIC SHN X60 CAP;Healthy America;SD2021-0004582;"registro vigente de la marca Beautonic SHN pero en tableta recubierta; la bodega lo lista como cápsula. Pedir foto de etiqueta."
+HTY114;NASTROGEN X60 SOF H.A;Healthy America;;
+HTY120;GOT K 400MG X60 CAP;Healthy America;;
+HTY123;DEVAGRASS X30 CAP H.A;Healthy America;;
+HTY127;BIOXIN X60 SOF H.A;Healthy America;;
+HTY131;SUCANON X60 SOF H.A;Healthy America;;
+SIS002;FOLIC 400MCG X100 SOF N.S;Natural System;;"único registro hallado en el INVIMA para este nombre está vencido (SD2008-0000768, 2015-04-11, TABLETA); confirmar con la bodega si hay uno nuevo."
+SIS003;ASTAXANTHIN 25000MCG X60 SOF N.S;Natural System;;
+SIS004;ASTAXANTHIN 250MG X30 SOF N.S;Natural System;;
+SIS005;BALANCED B COMPLEX X100 SOF N.S;Natural System;;"único registro hallado en el INVIMA para este nombre está vencido (SD2007-0000472, 2018-01-14, TABLETA); confirmar con la bodega si hay uno nuevo."
+SIS006;BIOTINA 10000MCG X100 SOF N.S;Natural System;;
+SIS007;BIOTINA 5000MCG X100 SOF N.S;Natural System;;
+SIS008;BIOTINA 900MCG X100 SOF N.S;Natural System;;"único registro hallado en el INVIMA para este nombre está vencido (SD2009-0001105, 2019-06-05, CAPSULA DURA); confirmar con la bodega si hay uno nuevo. | larebajavirtual.com publica SD2013-0002919 (no existe en datos abiertos INVIMA); pedir etiqueta"
+SIS011;CAL MAG ZINC PLUS X100 SOF N.S;Natural System;;"farmatodo publica SD2014-0003152 (no existe en datos abiertos INVIMA); pedir etiqueta"
+SIS012;CAL MAG ZINC PLUS X60 SOF N.S;Natural System;;"farmatodo publica SD2014-0003152 (no existe en datos abiertos INVIMA); pedir etiqueta"
+SIS014;CASCARA SAGRADA 500MG X60 SOF N.S;Natural System;;"farmatodo publica PFM2015-0002481 (no existe en datos abiertos INVIMA); pedir etiqueta"
+SIS015;CASTANO DE INDIAS 500MG X60 CAP N.S;Natural System;;"farmatodo publica PFM2021-0001732-R1 (no existe en datos abiertos INVIMA); pedir etiqueta"
+SIS017;CLA 1000MG X90 SOF N.S;Natural System;;
+SIS018;COENZIMA Q10 100MG + RED YEAST X30 SOF N.S;Natural System;;
+SIS021;COLAGEN PLUS X100 SOF N.S;Natural System;;
+SIS022;COLAGEN PLUS X60 SOF N.S;Natural System;;
+SIS023;CALOSTRUM 100MG X90 SOF N.S;Natural System;;
+SIS024;DHEA 50MG X60 SOF N.S;Natural System;;
+SIS025;ECHINACEA 250MG X60 SOF N.S;Natural System;;"único registro hallado en el INVIMA para este nombre está vencido (PFM2008-0000830, 2018-08-05, CAPSULA DURA); confirmar con la bodega si hay uno nuevo."
+SIS026;EVENING PRIMROSE X100 SOF N.S;Natural System;;
+SIS028;GARLIC 1500MG X100 SOF N.S;Natural System;;"único registro hallado en el INVIMA para este nombre está vencido (PFM2005-0000293, 2015-06-03, CAPSULA BLANDA); confirmar con la bodega si hay uno nuevo. | farmatodo publica PFM2015-0002467 (no existe en datos abiertos INVIMA); pedir etiqueta"
+SIS030;GLUCOSAMINA FUSION X60 SOF N.S;Natural System;;
+SIS031;GLUCOSAMINA + CHONDRO X60 CAP N.S;Natural System;;
+SIS032;L ARGININA 1000MG X60 SOF N.S;Natural System;;
+SIS034;MACA 500MG X60 CAP N.S;Natural System;;"farmatodo publica SD2012-0002597 (no existe en datos abiertos INVIMA); pedir etiqueta"
+SIS036;MELATONIN 10MG X100 SOF N.S;Natural System;;
+SIS038;MELATONIN 5MG X100 SOF N.S;Natural System;;
+SIS039;MELATONIN SUBLINGUAL 5MG X100 TAB N.S;Natural System;;
+SIS041;MITRUM VIT X120 SOF N.S;Natural System;;"larebajavirtual.com publica SD2014-0003156 (no existe en datos abiertos INVIMA); pedir etiqueta"
+SIS042;OMEGA 3 1300MG X100 SOF N.S;Natural System;;
+SIS043;PAPAY ENZYM X100 SOF N.S;Natural System;;
+SIS051;SAW PALMETTO 320MG X60 SOF N.S;Natural System;;"farmatodo publica PFM2014-0002312 (no existe en datos abiertos INVIMA); pedir etiqueta"
+SIS052;SOY ISOFLAVONES 80MG X60 SOF N.S;Natural System;;"único registro hallado en el INVIMA para este nombre está vencido (PFM2009-0001220, 2019-07-16, CAPSULA DURA); confirmar con la bodega si hay uno nuevo."
+SIS053;TOP COLAGEN LIQ X960 ML;Natural System;;
+SIS054;URINE FLOW 450MG X60 CAP N.S;Natural System;;
+SIS055;VITAMIN E 1000 X100 SOF N.S;Natural System;;
+SIS056;VITAMIN E 1000 X60 SOF N.S;Natural System;;
+SIS057;VITAMIN C 1000 X100 SOF N.S;Natural System;;
+SIS058;VITAMIN C 1000 X60 SOF N.S;Natural System;;
+SIS059;VITAMIN C 500 X100 SOF N.S;Natural System;;
+SIS060;VITAMIN C 500 X60 SOF N.S;Natural System;;
+SIS061;VITAMIN D3 5000UI X100 SOF N.S;Natural System;;
+SIS062;VITAMIN E400 + ZINC X100 SOF N.S;Natural System;;
+SIS063;VITAMIN E400 + ZINC X60 SOF N.S;Natural System;;
+SIS066;SPIRULINA 800MG X100 TAB N.S;Natural System;;"farmatodo publica SD2014-0003157 (no existe en datos abiertos INVIMA); pedir etiqueta"
+SIS067;GLUCOSAMINA + CHONDRO X30 SOBRES N.S;Natural System;;
+SIS068;MAXI MALE X60 CAP N.S;Natural System;;
+SIS069;MAXI FEMALE X60 CAP N.S;Natural System;;
+SIS070;FORMULA X60 SOF N.S;Natural System;;
+SIS071;SAW PALMETTO 320MG X100 SOF N.S;Natural System;;"farmatodo publica PFM2014-0002312 (no existe en datos abiertos INVIMA); pedir etiqueta"
+SIS072;KRILL OIL X30 SOF N.S;Natural System;;
+SIS075;POTASSIUM 120MG X100 SOF N.S;Natural System;;
+SIS077;GLUCOSAMINA + CHONDRO X100 CAP N.S;Natural System;;
+SIS079;TRIBULUS TERRESTRIS X60 CAP N.S;Natural System;;
+SIS080;L GLUTATHIONE 175MG X90 CAP N.S;Natural System;;
+SIS083;GINSENG + GINKGO X60 TAB N.S;Natural System;;
+SIS084;COLOSTRUM 1000MG X90 SOF N.S;Natural System;;
+SIS085;CARDO MARIANO 2D X250 ML N.S;Natural System;;
+SIS086;L GLUTAMINA 1000MG X60 SOF N.S;Natural System;;
+SIS087;ARTRISOLUCION COLAGEN + MSM X32 OZ N.S;Natural System;;
+SIS088;VITAMIN A PLUS VITAMIN E X100 SOF N.S;Natural System;;
+SIS089;ASHWAGANDHA X60 SOF N.S;Natural System;;
+SIS090;BCAA 750MG X120 SOF N.S;Natural System;;
+SIS094;KLB6 VINAGRE MANZANA X100 SOF;Natural System;;
+SIS095;VITAMIN B12 + B6 X100 SOF N.S;Natural System;;
+SIS096;FLEX BON X60 SOF N.S;Natural System;;
+SIS098;ALPHALIP 500MG X60 SOF N.S;Natural System;;
+SIS100;ALEVITOR X60 CAP N.S;Natural System;;
+SIS105;NEURO FORMULA X60 SOF N.S;Natural System;;
+SIS106;ACID HYALURONIC X60 SOF N.S;Natural System;;
+SIS107;RENEWH X100 SOF;Natural System;;
+SIS108;SIL;Natural System;;
+SIS109;KRILL OIL X60 SOF N.S;Natural System;;
+SIS110;ST JOHNS WORT 300MG X60 CAP N.S;Natural System;;
+SIS112;SOFTY Y YOUNG X60 APLICACIONES N.S;Natural System;;
+SIS115;KIDS DAILY SHAKE X900GR;Natural System;RSA-0035186-2024;"el registro nombra «Daily Shake» sin la variedad Kids; confirmar con etiqueta."
+SIS117;IMMUNE BOOSTER CAJA X30 SOB N.S;Natural System;;
+SIS119;CROMIUN PICOLINATE 400MCG X100 SOF N.S;Natural System;;
+SIS120;NAC N-ACETILCISTEINA X60 SOF N.S;Natural System;;
+SIS124;MELENA DE LEON LIONS MANE X60 CAP SYSTEM;Natural System;;
+SIS125;SHILAJIT X60 SOF N.S;Natural System;;
+SIS126;LECITINA SYSTEM X100 SOF N.S;Natural System;;"farmatodo publica SD2016-0000008-R1 (no existe en datos abiertos INVIMA); pedir etiqueta"
+SIS128;KOREAN GINSENG 820MG X60 SOF;Natural System;;
+JQN001;ADICCIONES JAQUIN X30ML SPRAY;Jaquin;;
+JQN002;AGRESIVIDAD X20ML SPRAY;Jaquin;;
+JQN005;ARTRHO PATIQUE X30 CAP;Jaquin;;
+JQN007;BRONTOSTIQUE X120ML JRB;Jaquin;;
+JQN008;STOMATIQUE + GASTROPATIQUE PROM;Jaquin;;
+JQN009;STOMATIQUE X360ML;Jaquin;;
+JQN010;CANTABIS ACEITE;Jaquin;;
+JQN011;CANTABIS + TRAUMATOQUIN;Jaquin;;
+JQN012;CARDOMARIN X30 CAP;Jaquin;;
+JQN013;CELOS X30ML SPRAY;Jaquin;;
+JQN014;CLORURO DE MAGNESIO X25 SOBRES;Jaquin;;
+JQN015;CRANBIOTIC X20 SACHETS JAQUIN;Jaquin;;
+JQN016;DAMIANAX X30ML SPRAY;Jaquin;;
+JQN017;DEPRESION Y DUELOS X30ML;Jaquin;;
+JQN018;DESINTOXAQUIN KIT;Jaquin;;
+JQN019;DISNEHOME X30ML SPRAY;Jaquin;;
+JQN020;ECHINACOCCIDOS X7 SOBRES;Jaquin;;
+JQN021;ENZYDOPHILUS X50 CAP;Jaquin;;
+JQN022;FEMINSWISS X30GR GEL;Jaquin;;
+JQN023;GASTROPATIQUE X30ML SPRAY;Jaquin;;
+JQN024;GELY X25 SOBRES;Jaquin;;
+JQN025;GLANDUTIROXQUIN X30ML SPRAY;Jaquin;;
+JQN026;GLUCOPATIQUE X30ML SPRAY;Jaquin;;
+JQN027;GRIFATOPATIQUE X20 CAP;Jaquin;;
+JQN030;HOMELMIN X30ML SPRAY;Jaquin;;
+JQN031;HOMEOCOKSINUM PAG1 LLEV2;Jaquin;;
+JQN032;HOMEOCOKSINUM X3;Jaquin;;
+JQN033;HOMEOCOKSINUM X6;Jaquin;;
+JQN034;INMUNO PROTERQUIN X50 CAP;Jaquin;;
+JQN036;KARDIOPROTERQUIN KIT;Jaquin;;
+JQN037;LE CUTIQUE X30ML SPRAY;Jaquin;;
+JQN038;LIPIDOSTIQUE X30ML SPRAY;Jaquin;;
+JQN039;MALGENIO X30ML SPRAY;Jaquin;;
+JQN040;MIEDOS X20ML SPRAY;Jaquin;;
+JQN042;NEUTRANEURAQUIN KIT;Jaquin;;
+JQN043;NUTRICERBOQUIN X50 CAP;Jaquin;;
+JQN044;SAW PALMETTO D3 JAQUIN X60 CAP;Jaquin;;
+JQN045;PEDIATROQUIN X30ML SPRAY;Jaquin;;
+JQN046;PROM ARTHROPATIQUE + ARTRIHOME;Jaquin;;
+JQN047;PROM INMUNOPROTERQUIN;Jaquin;;
+JQN048;PROMOCION ALEROVITA;Jaquin;;
+JQN049;PROTERGONIUM X30ML GOTAS;Jaquin;;
+JQN050;PROXAQUIN LIQ;Jaquin;;
+JQN051;QUINA GOTAS X30ML;Jaquin;;
+JQN052;QUISMIOQUIN X50 CAP;Jaquin;;
+JQN053;RECUTIQUE X60 CAP;Jaquin;;
+JQN054;RESCATE RQ7 X30ML;Jaquin;;
+JQN055;RESCATE X30ML SPRAY JAQUIN;Jaquin;;
+JQN056;RETARQUIN X30ML SPRAY;Jaquin;;
+JQN057;REUTAQUIN X20 CAP;Jaquin;;
+JQN058;SINUSTIQUE X30ML SPRAY;Jaquin;;
+JQN059;SOGNOVITA X30ML;Jaquin;;
+JQN060;SOMNIAQUIN X30ML SPRAY;Jaquin;;
+JQN061;TRANQUILOQUIN X120ML JRB;Jaquin;;
+JQN062;TRAUMATOQUIN X30ML SPRAY;Jaquin;;
+JQN063;TUSA X30ML SPRAY;Jaquin;;
+JQN064;UROPATIQUE X30ML SPRAY;Jaquin;;
+JQN065;VIRION VITAL X30ML SPRAY;Jaquin;;
+JQN066;VEINOQUIN X50 CAP;Jaquin;;
+JQN067;PROPOLEO JRB X120ML JQN;Jaquin;;
+JQN068;ALEROVITA SPRAY NASAL 30ML;Jaquin;;
+JQN069;APETIQUE CONTROL X30ML SPRAY;Jaquin;;
+JQN070;ANAS BARBARIE X15GR;Jaquin;;
+JQN071;COLANOQUIN X15 SOB;Jaquin;;
+JQN072;EMOTIVE KIT X3 GOT;Jaquin;;
+JQN073;CASTANO DE INDIAS JAQUIN X60 CAP;Jaquin;;
+JQN074;CHANCAPIEDRA JAQUIN X60 CAP;Jaquin;;
+JQN075;FEMIN HARMONY KIT;Jaquin;;
+JQN076;ECHINACEA JAQUIN X60 CAP;Jaquin;;
+JQN077;CITRATO MAGNESIO JAQUIN X60 CAP;Jaquin;;
+JQN078;CENTELLA ASIATICA JAQUIN X60 CAP;Jaquin;;
+JQN080;MELATONINA JAQUIN X60 CAP;Jaquin;;
+JQN081;PLENAX INTIMO GEL X120GR;Jaquin;;
+JQN082;INTERFERON GOTAS X30ML;Jaquin;;
+JQN084;GINKGO BILOBA H.O JAQUIN X60 CAP;Jaquin;;
+JQN085;FECAQUIN FIBRA X300GR JAQUIN;Jaquin;;
+JQN086;PROVEGAN X300GR BOLSA JAQUIN;Jaquin;;
+JQN088;ASHWAGANDHA D3 JAQUIN X60 CAP;Jaquin;;
+JQN089;CITRA SOAVE X300GR JAQUIN;Jaquin;;
+JQN090;PROTEC AL X360ML JARABE JAQUIN;Jaquin;;
+JQN091;GELYNAQUIN ADVANCE X200GR;Jaquin;;
+JQN093;QUILOSTASIN X60 TAB JAQUIN;Jaquin;;
+JQN094;PROACTIV@ SLIM KIT JAQUIN;Jaquin;;
+JQN095;VALERIANA JAQUIN GOTAS X30ML;Jaquin;;
+JQN096;ENZOPRO X25 SACHETS;Jaquin;;
+JQN097;NAD + GLUTATION X150GR JAQUIN;Jaquin;;
+JQN098;OMEGA 3 JARABE JAQUIN X240ML;Jaquin;;
+JQN099;INMORQUIN CAJA X20 SACHETS JAQUIN;Jaquin;;
+JQN100;INMORQUIN FRASCO X200GR JAQUIN;Jaquin;;
+JQN101;BISGLY BISGLICINATO MAGNESIO FRASCO X300GR JAQUIN;Jaquin;;
+JQN102;GIONOVA RESVERATROL POLVO X300GR JAQUIN;Jaquin;;
+JQN103;BIOTINA COMPUESTA X50 SOF JAQUIN;Jaquin;;
+JQN104;OMEGA FISH OIL X50 SOF JAQUIN;Jaquin;;
+JQN105;VITAMINA E400 JAQUIN X50 SOF;Jaquin;;
+NMD002;ALOVAY JRB X360ML;Natural Medy;;
+NMD003;BILOGEN JRB X360ML;Natural Medy;;
+NMD004;BILOGEN X12 AMP;Natural Medy;;
+NMD005;BIOFULL X800GR;Natural Medy;;
+NMD006;BIO PAT X12 AMP;Natural Medy;;
+NMD007;BIO PAT X800GR;Natural Medy;;
+NMD008;BIOFULL X20 AMP;Natural Medy;;
+NMD010;CALENDULA MEDY JRB X360ML;Natural Medy;PFT2026-0003119;"registro vigente de «extracto de flores de caléndula» de Natural Medy; falta confirmar que es este jarabe."
+NMD011;CINRAY JRB X360ML;Natural Medy;;
+NMD012;CINRRAN JRB X360ML;Natural Medy;SD2025-0002468-R1;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: SOLUCION ORAL; cantidades: no publicadas). Pedir foto de etiqueta."
+NMD013;CLOROMED JRB X360ML;Natural Medy;;
+NMD016;FOSGEN JRB X360ML;Natural Medy;;
+NMD017;GIN GIN X800GR;Natural Medy;;
+NMD018;G-STAR X500GR;Natural Medy;;
+NMD020;HEPATOGEN JRB X360ML;Natural Medy;SD2026-0002875-R1;"el registro lista la marca «He-Patogn», no «Hepatogen»; confirmar con etiqueta."
+NMD021;N-FITIN KIDS JRB X360ML;Natural Medy;;
+NMD022;LIM CHIN FEN JRB X360ML;Natural Medy;;
+NMD023;MORINGA MEDY JRB X360ML;Natural Medy;;
+NMD024;NUTRI GIN GIN BLANCO X12 AMP;Natural Medy;;
+NMD025;NUTRI GIN GIN JRB X360ML;Natural Medy;;
+NMD026;NUTRI GIN GIN ROJO X12 AMP;Natural Medy;;
+NMD027;NUTRICER JRB X360ML;Natural Medy;;
+NMD029;SALFEM JRB X360ML;Natural Medy;;
+NMD030;SANGRETOR JRB X360ML;Natural Medy;;
+NMD031;SANGRETOR X12 AMP;Natural Medy;;
+NMD032;SH100 BIOTINA X800GR;Natural Medy;;
+NMD033;SHAR SIN AZUCAR X800GR;Natural Medy;;
+NMD035;SHAR + COLAGENO X800GR;Natural Medy;;
+NMD036;SHAR + D3 X800GR;Natural Medy;;
+NMD038;TE 100 X800GR;Natural Medy;;
+NMD039;TOTUMEL JRB X240ML;Natural Medy;;
+NMD040;UCALIZAN JRB X120ML;Natural Medy;;
+NMD041;UROGAN JRB X360ML;Natural Medy;;
+NMD042;VITALCERBINA VITCERBY JRB X360ML MEDY;Natural Medy;;
+NMD043;VITALCERBINA VITCER POLVO X800GR MEDY;Natural Medy;;
+NMD044;VTL 100 X700GR;Natural Medy;;
+NMD046;WAN POOL JRB X360ML;Natural Medy;;
+NMD047;MEGAVITAL MAMA X800GR;Natural Medy;;
+NMD048;KINDER VITAL X800GR MEDY;Natural Medy;;
+NMD049;VITALCERBINA X12 AMP;Natural Medy;;
+NMD050;VITACALZIN X800GR MEDY;Natural Medy;;
+NMD051;COLAVITAL X700GR;Natural Medy;;
+NMD052;CASCABEL X30 CAP;Natural Medy;;
+NMD053;3G SURE SILVER X500GR;Natural Medy;;
+NMD054;SH100 COLAGENO X800GR;Natural Medy;;
+NMD055;CLG-100 COLAGENO MEDY X360ML;Natural Medy;;
+NMD057;PROPOLIZAN JALEA MEDY X240ML;Natural Medy;;
+BOT001;AJO BOTANIT X80 CAP;Botanitas;SD2025-0004975;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT002;CANELA + MAGNESIO X100 TAB;Botanitas;SD2019-0001150-R1;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT004;VALERIANA + PASIFLORA BOTANIT GOTAS X60ML;Botanitas;;"locatelcolombia.com publica PFM2022-0001888-R1 (no existe en datos abiertos INVIMA); pedir etiqueta"
+BOT006;LEVADURA CERVEZA BOTANIT X100 CAP;Botanitas;SD2018-0000389-R1;"registro vigente de levadura de cerveza en tableta; la bodega lo lista en cápsula y la marca no está publicada. Confirmar con etiqueta."
+BOT009;COMPLEJO B BOTANIT X80 TAB;Botanitas;SD2019-0001055-R1;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT011;ORTIGA BOTANIT X80 TAB;Botanitas;;"único registro hallado en el INVIMA para este nombre está vencido (INVIMA N-000274, 2010-06-07, TABLETA); confirmar con la bodega si hay uno nuevo."
+BOT013;MULTIVITAMINICO BOTANIT X30 SOF;Botanitas;;
+BOT014;OMEGA 3 BOTANIT X50 SOF;Botanitas;SD2019-0000588-R1;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta. | locatelcolombia.com publica SD2015-0003622 (no existe en datos abiertos INVIMA); pedir etiqueta"
+BOT015;OMEGA 3 BOTANIT X100 SOF;Botanitas;SD2019-0000588-R1;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta. | locatelcolombia.com publica SD2015-0003622 (no existe en datos abiertos INVIMA); pedir etiqueta"
+BOT018;BOLDO RUIBARBO CASCARA GOTAS BOTANIT X60ML;Botanitas;;
+BOT019;ORTIGA BOTANIT GOTAS X60ML;Botanitas;;
+BOT020;ADICCIONES BOTANIT GOTAS X20ML;Botanitas;;
+BOT021;ANSIAS BOTANIT GOTAS X20ML;Botanitas;;
+BOT022;AUTOESTIMA BOTANIT GOTAS X60ML;Botanitas;;
+BOT023;DUELOS BOTANIT GOTAS X20ML;Botanitas;;
+BOT024;RESCATE BOTANIT GOTAS X60ML;Botanitas;;
+BOT026;SEN BOLDO BOTANIT X30 TAB;Botanitas;;"único registro hallado en el INVIMA para este nombre está vencido (M-014663, 2005-01-11, forma no publicada); confirmar con la bodega si hay uno nuevo."
+BOT028;ENJUAGUE BUCAL SALVIA BOTANIT X240ML;Botanitas;NSOC03646-20CO;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT031;PROTECTOR SOLAR SPF61 X50GR;Botanitas;;
+BOT032;COMPLEJO B + VITAMINAS BOTANIT X100 TAB;Botanitas;SD2021-0001490-R1;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT033;DES X60ML;Botanitas;;
+BOT034;DESOD X60ML;Botanitas;;
+BOT035;APLICACION BOTANIT VIT E + ALOE X15;Botanitas;;
+BOT036;APLICACION BOTANIT ACIDO HIALURONICO X15;Botanitas;;
+BOT037;APLICACION BOTANIT COLAGENO + VIT E X15;Botanitas;;
+BOT039;CREMA UREA POTE X120GR;Botanitas;;
+BOT040;CREMA UREA CAJA X24 SACHET;Botanitas;;
+BOT041;CREMA UREA SACHET X10GR;Botanitas;;
+BOT042;MINOXIDIL 5% + PROCAPIL 60ML;Botanitas;;
+BOT043;SAUCO JARABE BOTANITAS X240ML;Botanitas;;
+BOT044;WHEY PROTEIN X250GR BOTANITAS;Botanitas;;
+BOT045;CITRATO MAGNESIO POLVO X250GR BOTANITAS;Botanitas;;
+BOT046;PROTECTOR SOLAR SPF40 SPRAY X100GR;Botanitas;;
+BOT047;CALENDULA GOTAS BOTANITAS X60ML;Botanitas;;"locatelcolombia.com publica PFT2022-0001854-R1 (no existe en datos abiertos INVIMA); pedir etiqueta"
+BOT048;CITRATO K POTASIO POLVO X250GR BOTANITAS;Botanitas;;
+BOT049;DESIDROL SOLUCION ANTISUDORAL X60ML BOTANITAS;Botanitas;;
+BOT050;TONICO REGENERADOR CAPILAR X100ML;Botanitas;NSOC22130-23CO;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT051;SHAMPOO ESTIMULANTE REFORCE X400ML;Botanitas;NSOC08287-21CO;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT052;CREMA SIN VARIC CENTELLA ASIATICA X60GR;Botanitas;;
+BOT053;CASTANO INDIAS BLISTER X30 SOF BOTANITAS;Botanitas;PFT2025-0003093;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT057;REISHI GANODERMA X240ML BOTANITAS;Botanitas;;
+BOT058;GOCE 100 X60 CAP BOTANITAS;Botanitas;;
+BOT059;HIERRO AB FORTIS X30 CAP BOTANITAS;Botanitas;;
+BOT060;ACIDO GLICOLICO DESMANCHADORA X30ML BOTANITAS;Botanitas;;
+BOT061;CREMA AZUCENA X30GR BOTANITAS;Botanitas;;
+BOT062;LOCION FACIAL TEA TREE X30ML BOTANITAS;Botanitas;NSOC99256-20CO;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT063;ACEITE M;Botanitas;;
+BOT064;CREMA CALENDULA BOTANITAS X60GR;Botanitas;;"locatelcolombia.com publica PFT2022-0001854-R1 (no existe en datos abiertos INVIMA); pedir etiqueta"
+BOT065;VINAGRE MANZANA BOTANITAS X500ML;Botanitas;;
+BOT066;JENGIBRE BOTANITAS JARABE X240ML;Botanitas;;
+BOT067;BIOTINA BOTANITAS X30 SOF;Botanitas;;
+BOT068;MELENA DE LEON POLVO BOTANITAS X250GR;Botanitas;RSA-0035989-2025;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT069;DESODORANTE NATURAL AZUL X60ML BOTANITAS;Botanitas;;
+BOT070;ACEITE ESENCIAL MENTA BOTANITAS X10ML;Botanitas;;
+BOT071;PROTECTOR SOLAR SPF+50 X50G BOTANITAS;Botanitas;NSOC41178-25CO;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT072;DESODORANTE ANTITRANSPIRANTE X60ML BOTANITAS;Botanitas;NSOC36352-24CO;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT073;MEI;Botanitas;;
+BOT074;SIESTA EN PAZ BOTANIT GOTAS X30ML;Botanitas;;
+BOT077;CASTANO INDIAS X100 CAP BOTANITAS;Botanitas;PFT2025-0003093;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+BOT078;REMINERAL CAJA X30 SACHETS BOTANITAS;Botanitas;;
+BOT079;CREATINA BOTANITAS X300GR;Botanitas;;
+BOT080;SOBRE REMINERAL X10GR BOTANITAS;Botanitas;;
+BOT081;PROBIOTICOS Y PREBIOTICOS BOTANITAS X30 SACHETS;Botanitas;;
+BOT082;BIOCOLAGENO X240ML BOTANITAS;Botanitas;;
+BOT083;CALENDULA SOLUCION BOTANITAS X360ML;Botanitas;PFT2024-0003003;"registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta. | locatelcolombia.com publica PFT2022-0001854-R1 (no existe en datos abiertos INVIMA); pedir etiqueta"
+BOT084;MULTIVITAMINICO JARABE BOTANITAS X240ML;Botanitas;;
+BOT088;SOBRE PROBIOTICOS Y PREBIOTICOS BOTANITAS;Botanitas;;
+FIT001;BOROCHON X500 ML;Fitocol;;
+FIT003;PFULL *360 ML FITOCOL;Fitocol;;
+FIT004;DRETOX VITA X3;Fitocol;;
+FIT005;RESCATE FITOCOL GOT;Fitocol;;
+FIT006;NERVIUX PANICUSS GOT;Fitocol;;
+FIT007;PARASMITTA FITOCOL GOT;Fitocol;;
+FIT012;L CARCHITE X60 CAP FITOCOL;Fitocol;;
+FIT014;PASIFLORA FITOCOL X 60ML GOTAS;Fitocol;;
+FIT015;VALERIANA COMPUESTA FITOCOL X 60ML GOTAS;Fitocol;PFT2024-0002994;"el registro de «valeriana compuesta» venció en 2024; hay uno vigente de valeriana + toronjil + pasiflora en solución oral que puede ser su reemplazo. Confirmar con etiqueta."
+FIT016;CITRATO MAGNESIO FITOCOL *60 CAP;Fitocol;;
+FIT017;HARPAGOFITO FITOCOL *30 CAP;Fitocol;;
+FIT018;ALCACHOFA FITOCOL *60 CAP;Fitocol;;
+FIT019;SAW PALMETO FITOCOL *60 CAP;Fitocol;;
+FIT020;MELATONINA FITOCOL *60 CAP;Fitocol;;
+FIT021;CHANCAPIEDRA FITOCOL *60 CAP;Fitocol;;
+FIT022;MAGYCOL SPRAY *120ml FITOCOL;Fitocol;;
+FIT023;PLATA COLOIDAL FITOCOL *500ML;Fitocol;;
+FIT024;CURCUMA FITOCOL *60cap;Fitocol;;
+FIT025;RESVERATROL FITOCOL *60cap;Fitocol;;
+FIT026;RAPIFIBER *500gr FITICOL;Fitocol;;
+FIT027;RAPIFIBER *100GR FITOCOL;Fitocol;;
+FIT028;VITAGEL *400gr FITOCOL;Fitocol;;
+FIT029;ASHAWANDA FITOCOL *60cap;Fitocol;;
+FIT030;VITAGEL *100gr FITOCOL;Fitocol;;
+FUN001;ALCACHOFA COMPUESTA X100TAB;Funat;PFT2023-0002939;"registro vigente de alcachofa compuesta en cápsula; la bodega lo lista en tableta. Confirmar con etiqueta. | locatelcolombia.com publica PFM2013-0002117 (vencido en datos abiertos INVIMA); pedir etiqueta"
+FUN004;ALCACHOFA+BOLDO X60ML;Funat;;
+FUN005;ANTAX PROMOCION 360+170ML;Funat;;
+FUN009;B COMPLEX HIERRO ZINC X30SOF;Funat;;
+FUN014;CASCARA SAGRADA X100TAB;Funat;PFM2025-0003041;"registro vigente de cáscara sagrada en cápsula; la bodega lo lista en tableta. Confirmar con etiqueta."
+FUN015;CASCARA SAGRADA GOT X60ML;Funat;PFM2026-0003128;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: no publicada; cantidades: no publicadas). Pedir foto de etiqueta."
+FUN016;CASTAÑO DE INDIAS GOT X60ML;Funat;PFT2026-0003132;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: no publicada; cantidades: no publicadas). Pedir foto de etiqueta."
+FUN017;CASTAÑO DE INDIAS *80tab FUNAT;Funat;PFM2018-0000795-R1;"registro vigente de castaño de Indias Funat en cápsula; la bodega lo lista en tableta x80. Confirmar con etiqueta."
+FUN018;DESODORANTE FUNAT ANTIBAC X60GR;Funat;;
+FUN019;DIENTE LEON GOTAS X60ML FUN;Funat;;"único registro hallado en el INVIMA para este nombre está vencido (PFM2013-0002185, 2023-10-07, SOLUCION ORAL); confirmar con la bodega si hay uno nuevo."
+FUN020;FUN-AGE CONTORNO DE OJOS;Funat;;
+FUN022;GINGO BILOBA FUNAT *60sof;Funat;PFM2016-0000370-R1;"registro vigente de ginkgo biloba en tableta; la bodega lo lista en cápsula blanda. Confirmar con etiqueta."
+FUN023;HEPANAT X30CAP;Funat;;"el registro PFT2024-0002998 es de cápsulas de 300 mg; este x30 declara 167 mg (revisión 27/11)"
+FUN025;LECITINA POLVO X 300GR;Funat;;
+FUN027;LEVADURA CERVEZA FUNAT X100TAB;Funat;;
+FUN028;ORTIGA X100TAB FUNAT;Funat;;
+FUN029;ORTIGA GOT X60ML FUN;Funat;;
+FUN030;PASIFLORA GOT X60ML FUN;Funat;;
+FUN031;PROMOCION CASTAÑO+GEL INDIAS;Funat;;
+FUN035;TE BLANCO TIZANAS;Funat;;
+FUN039;VINa X 200ML;Funat;;
+FUN040;TE AMARILLO X30 TIZ;Funat;;
+FUN041;ZINC PLUS X30TAB FUNAT;Funat;;
+FUN043;VINAGRE MANZANA FUNAT X 500ML;Funat;NSA-0009384-2020;"notificación vigente de vinagre de sidra de manzana de Funat; falta confirmar variedad y presentación."
+FUN045;GOMITAS COLAGENO-BIOTINA X45;Funat;;
+FUN046;GOMITAS VITAMINA C ZINC X45;Funat;;
+FUN047;ANTAX MASTICABLE CALENDULA X100 TAB;Funat;PFM2017-0002567;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: TABLETA; cantidades: 10 12 16 20). Pedir foto de etiqueta."
+FUN048;ESTEVIA FUNAT GOTAS ENDULNAT *25ml;Funat;NSA-0011683-2021;"notificación vigente de endulzante líquido con stevia de Funat; falta confirmar que es Endulnat."
+FUN049;PURE HYDROLIZED X5.2LB;Funat;;
+FUN050;COLAGMIN X300 GR FUNAT;Funat;;
+FUN051;TE MATCHA FUNAT X 100GR;Funat;;"locatelcolombia.com publica NSA-0008985-2020 (vigente en datos abiertos INVIMA); pedir etiqueta"
+FUN052;SIN VERTIGO GOTAS FUNAT X25;Funat;;
+FUN053;GOMITAS PROBIOTICOS X 45 UNI;Funat;;
+FUN055;ESTEVIA FUNAT X 200 GR;Funat;;
+FUN056;DULCES SUEÑOS GOTAS *25ML;Funat;;
+FUN059;PAS.;Funat;;
+FUN060;RESCATE FUNAT *25 ML GOTAS;Funat;;
+FUN061;AUTOESTIMA FUNAT *25 ML GOTAS;Funat;;
+FUN062;LIBIDO FUNAT *25 ML GOTAS;Funat;;
+FUN064;WHEY PROTEIN HARDCORE FUNAT BOLSA *2 lb;Funat;;
+FUN065;ESTEVIA FUNAT *250 TABLETAS;Funat;;
+FUN070;ACEITE COCO FUNAT *200gr;Funat;;
+FUN072;MELENA LEON HONGO POLVO *60gr;Funat;;
+FUN073;ANTAX BID *240ml FUNAT;Funat;;
+FUN075;FUNASURE REISHI *400gr FUNAT;Funat;;
+FUN076;COLAGMIN BLISTER *10tab FUNAT;Funat;;
+FUN078;ECHINACEA FUNAT GOTAS *25ml;Funat;;
+FUN080;BISGLICINATO MAGNESIO FUNAT;Funat;;
+FUN081;VINAGRE ALCACHOFA FUNAT *500ML;Funat;;
+FUN082;GOMITAS CITRATO MAGNESIO FUNAT;Funat;;
+FUN083;OMEGA3 FUNAT *60sof;Funat;SD2019-0000632-R1;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: CAPSULA BLANDA; cantidades: 45). Pedir foto de etiqueta. | locatelcolombia.com publica SD2019-0004443 (vigente en datos abiertos INVIMA); pedir etiqueta"
+FUN084;MELENA LEON POLVO FUNAT *60gr;Funat;;"locatelcolombia.com publica RSA-1287-2025 (no existe en datos abiertos INVIMA); pedir etiqueta"
+NLB001;ALOE GRENN X500ML;NT Labs;;
+NLB002;A17 JARABE *300 ML;NT Labs;;
+NLB003;GRUPO B NT LABS X500ML;NT Labs;;
+NLB005;COLAGENO NT LABS X500ML;NT Labs;;
+NLB006;COLONAX NT LABS X500ML;NT Labs;;
+NLB007;CRX CEREBREX NT LABS X500ML;NT Labs;;
+NLB008;CRANBERRY RD BERRY NT LABS *500ml;NT Labs;;
+NLB009;FIBRA CIRUELA-PIÑA *450GR NT LABS;NT Labs;NSA-001954-2016;"linaza molida con ciruela, piña y papaya: coincide con una variedad de un registro vigente del laboratorio, pero el registro no nombra la marca ni la presentación; confirmar el número en la etiqueta."
+NLB010;FIBRA CIRUELA-PIÑA *700GR NT LABS;NT Labs;NSA-001954-2016;"linaza molida con ciruela, piña y papaya: coincide con una variedad de un registro vigente del laboratorio, pero el registro no nombra la marca ni la presentación; confirmar el número en la etiqueta."
+NLB013;FORCE FRC NT LABS X500ML;NT Labs;;
+NLB014;RED C + ZINC X400GR;NT Labs;;
+NLB015;TOROVITAE NT LABS X500ML;NT Labs;;
+NLB016;COLAGMIX BOLSA X 450GR;NT Labs;;
+NLB018;CALCIO MAG-ZINC NT LABS X700 GR;NT Labs;;
+NLB019;VITATOR VTR X 500ML NT LABS;NT Labs;;
+NLB020;COLAGENO NT LABS X 1000ML;NT Labs;;
+NLB021;CALOS X 700GR;NT Labs;;
+NLB022;FIBRA AZUL X 400 GR;NT Labs;;
+NLB024;AJO CEBOLLA NT LABS X 500ML;NT Labs;;
+NLB025;BGEL BIO GEL JRB X 300ML;NT Labs;;
+NLB026;PROXTEX TOMATE ARBOL ARNDANO JRBE * 500ML NT LABS;NT Labs;;
+NLB029;100P CLOROFILA NT LABS * 500 ML;NT Labs;;
+NLB031;CALOSTREM NT LABS POLVO *700gr;NT Labs;;
+NLB033;COLAGEN-O NT LABS POLVO *700gr;NT Labs;;
+NLB034;BIONIX LACTOBACILUS *60 NT LABS;NT Labs;;
+NLB035;OPTIUM *700gr POLVO NT LABS;NT Labs;;
+NLB036;ORIGEN *30tab NT LABS;NT Labs;;
+NLB037;BIO RESVERATROL NT LABS *500ml;NT Labs;;
+NLB038;ASHAWANDA ULTRATECK *60sof;NT Labs;;
+NLB039;NAD+RESVERATROL ULTRATECK *100sof;NT Labs;;
+NLB041;BISGLICINATO MAGNESIO ULTRATECK *100sof;NT Labs;;
+NLB042;MELATONINA ULTRATECK *100sof;NT Labs;;
+NLB043;CREATECH ULTRATECK *480gr;NT Labs;;
+NLB044;ORIGEN *15tab NT LABS;NT Labs;;
+NLB045;GOMITAS CREATINA *150 unid;NT Labs;;
+NLB046;GOMITAS ASHAWANDA *90 NT LABS;NT Labs;;
+NLB047;RESVERATROL NICOTINAMIDA *90sof NT LABS;NT Labs;;
+NLB048;PSYLLIUM NT LABS FRASCO *200gr;NT Labs;;
+NLB049;CREATINA NT BLABS FRASCO *300gr;NT Labs;;
+NLB050;FIBRA TE VERDE CAJA *20sachets;NT Labs;;
+NLB052;VITAMINA E1000 *90sof NT LABS;NT Labs;;
+NLB053;BIOTINA NT LABS *90sof;NT Labs;;
+NLB054;OMEGA 3 NT LABS *90sof;NT Labs;;
+NLB055;GOMITAS ACEITE OREGANO *90 NT LABS;NT Labs;;
+NLB056;NT SURE *700gr NT LABS;NT Labs;;
+NLB057;GOMITAS MELATONINA *90 NT LABS;NT Labs;;
+NLB058;OSTEO FLEX JRBE *400ml NT LABS;NT Labs;;
+NLB059;H-GLOBINA UVA MORA ESP *500ml NT LABS;NT Labs;;
+NTF003;ALFALFA X 100TAB;Naturfar;;
+NTF005;BIOTINA+ZINC X60SOF NATURFAR;Naturfar;SD2017-0004022;"registro vigente de «biotina + zinc + selenio» en cápsula dura (marca Biozin-C); la bodega lo lista en cápsula blanda. Confirmar con etiqueta."
+NTF007;CALENDULA X60ML GOTAS NF;Naturfar;;
+NTF008;CARBON ACTIVADO X100TAB;Naturfar;;"único registro hallado en el INVIMA para este nombre está vencido (INVIMA M-14422, 2010-06-07, forma no publicada); confirmar con la bodega si hay uno nuevo."
+NTF009;CARBON ACTIVO X60TAB;Naturfar;;"único registro hallado en el INVIMA para este nombre está vencido (INVIMA M-14422, 2010-06-07, forma no publicada); confirmar con la bodega si hay uno nuevo."
+NTF014;DIENTE DE LEON X100TAB NF;Naturfar;;
+NTF017;KADEIN GEL X60GR;Naturfar;;"locatelcolombia.com publica PFT2026-0000276-R2 (no existe en datos abiertos INVIMA); pedir etiqueta"
+NTF018;KADEIN X30CAP;Naturfar;;"locatelcolombia.com publica PFT2026-0000276-R2 (no existe en datos abiertos INVIMA); pedir etiqueta"
+NTF019;KADEIN X60CAP;Naturfar;;"locatelcolombia.com publica PFT2026-0000276-R2 (no existe en datos abiertos INVIMA); pedir etiqueta"
+NTF020;KADEIN X60ML GOTAS;Naturfar;PFT2026-0000249-R2;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: SOLUCION ORAL; cantidades: 10 15 35 70 120). Pedir foto de etiqueta. | locatelcolombia.com publica PFT2026-0000276-R2 (no existe en datos abiertos INVIMA); pedir etiqueta"
+NTF022;NATURFIBRA X200 GR;Naturfar;;
+NTF028;POMADA CALENDULA NATURFAR *10gr;Naturfar;;
+NTF029;POMADA CALENDULA NATURFAR *25gr;Naturfar;;
+NTF030;POMADA CALENDULA NATURFAR *50gr;Naturfar;;
+NTF031;SAGRAX X100TAB;Naturfar;PFM2016-0000319-R1;"registro vigente de Sagrax en cápsula; la bodega lo lista en tableta x100. Confirmar con etiqueta."
+NTF032;VALEPASS FORTE X60ML GOTAS;Naturfar;;
+NTF035;VALESAN X60ML GOTAS NF;Naturfar;;"el INVIMA publica el registro de Valesan (PFT2026-0000310-R2) como vencido y sin fecha aunque el número es una renovación de 2026; verificar con la bodega."
+NTF036;VIRA VIRA X60ML GOTAS NF;Naturfar;;
+NTF038;PROPOLEO + MIEL NFAR X 240ML;Naturfar;;
+NTF039;KADEIN GEL X120GR;Naturfar;;"locatelcolombia.com publica PFT2026-0000276-R2 (no existe en datos abiertos INVIMA); pedir etiqueta"
+MRL002;APITOXINA GOTAS X30ML;Mineralin;;
+MRL003;ARNICA GOTAS X30 ML;Mineralin;;
+MRL004;BELLADONA GOTAS X30 ML;Mineralin;;
+MRL005;SILIMARINA CARDUS MARIANO GOTAS X30 ML;Mineralin;;
+MRL006;CARTILAGO 3D X60 CAP MNR;Mineralin;;
+MRL007;CARTILAGO POLVO X130 GR MNR;Mineralin;;
+MRL008;CITRATO MAGNESIO MINERALIM X90 CAP;Mineralin;;"locatelcolombia.com publica SD2015-0003478 (no existe en datos abiertos INVIMA); pedir etiqueta"
+MRL011;DROSERA GOTAS X30 ML;Mineralin;;
+MRL012;ECHINACEA MINERALIM GOTAS X30 ML;Mineralin;;
+MRL013;ECHINACEA POLVO X130 GR;Mineralin;;
+MRL015;HI GOT X30ML;Mineralin;;
+MRL016;LYCOPODIUM GOTAS *30ml MINERALIM;Mineralin;;
+MRL017;LITIO GOTAS X30 ML;Mineralin;;
+MRL018;NUEVE GEMAS X30ML;Mineralin;;
+MRL020;SALES SHULER POLVO X130 GR;Mineralin;;
+MRL021;SALES SHULER X60 CAP;Mineralin;;
+MRL022;SALISBURIA GINGO BILOBA X30 ML GOTAS;Mineralin;;
+MRL023;SILIMARINA X100 CAP;Mineralin;;
+MRL024;TABACUM GOTAS X30 ML;Mineralin;;
+MRL027;MELATONINA GOT X30ML;Mineralin;;
+MRL028;F G MRL X30ML;Mineralin;;
+MRL029;APIUM GOTAS MRL X30 ML;Mineralin;;
+MRL030;SAW PALMETO 3D X100 CAP MRL;Mineralin;;
+MRL031;CASTAÑO DE INDIAS 3D MINR X100CAP;Mineralin;;
+MRL032;FUCUS GOTAS X30 ML;Mineralin;;
+MRL033;VITAMIN D3 X60 CAP MINRL;Mineralin;;
+MRL034;EQUISETUM GOTAS X30ML MRL;Mineralin;;
+MRL035;ANSIEDAD MINRALIM GOTAS X30ML;Mineralin;;
+MRL036;RESCATE MINERALIM GOT X30ML;Mineralin;;
+MRL037;ADICCIONES MINERALIN GOTAS X30ML;Mineralin;;
+MRL038;ACTEA GOTAS X30ML;Mineralin;;
+MRL039;SAUCO MINER GOTAS X30ML;Mineralin;;
+MRL040;TE RORO;Mineralin;;
+MRL041;SUEÑO X60CAP MINERAL;Mineralin;;
+MRL042;ANSIEDAD X60CAP MINERAL;Mineralin;;
+MRL043;SULPHUR GOTAS X30ML MRL;Mineralin;;
+MRL044;ESPINO ALBAR GOTAS X30 ML;Mineralin;;
+MRL046;HEPAR SUIS X130 GR;Mineralin;;
+MRL047;ECHINACEA CAP MINERALIM X100;Mineralin;;
+MRL048;ALCACHOFA CAP MINERALIM X100;Mineralin;;
+MRL050;HYPERICUM GOTAS X30ML MRL;Mineralin;;
+MRL051;SELLO DORADO GOTAS X30ML MRL;Mineralin;;
+MRL055;CITRATO POTASIO MINERALIN *60 CAP;Mineralin;;
+MRL056;PULSATILLA GOTAS *30 ML MINERALIM;Mineralin;;
+MRL057;HIERBA SAN JUAN GOTAS *30 ML MINERALIM;Mineralin;;
+MRL058;TILO EUROPEA *30ML GOTAS MINERALIM;Mineralin;;
+MRL059;MAGNESIO GOTAS MINERALIN *30ML;Mineralin;;"locatelcolombia.com publica SD2015-0003478 (no existe en datos abiertos INVIMA); pedir etiqueta"
+MRL061;SIZIGIUM GOTAS *30ML MIRERALIM;Mineralin;;
+MRL062;RESCATE MINERALIM *60cap;Mineralin;;
+MRL064;COLAGENO MARINO BOLSA ROMI *500gr mineralim;Mineralin;;
+MRL065;COLAGENO MARINI BOLSA ROMI *250gr mineralim;Mineralin;;
+MRL066;MACA ROJA NEGRA *500gr MINERALIM;Mineralin;;
+MRL067;COLAGENO MARINO ROMI *1000gr;Mineralin;;
+MRL068;SILIMARINA BLISTER *30cap;Mineralin;;
+BIO002;BIOPROSURE ADU BIOPRONAT X700GR;Biopronat;;
+BIO003;BIOPROSURE NIÑOS BIOPRONAT X700GR;Biopronat;;
+BIO006;COLAGENO BIOPRONAT X700GR;Biopronat;;
+BIO007;COLAGENO BIOPRONAT X500ML;Biopronat;;
+BIO008;COLAGENO PEPTIDOS BIOPRONAT X700GR;Biopronat;;
+BIO013;MORINGA BIORONAT X500ML;Biopronat;;
+BIO014;MORINGA BIORONAT X700GR;Biopronat;;
+BIO015;PROSLAN BIOPRONAT X500ML;Biopronat;;
+BIO016;ALOEFIT X500ML BIOPRONAT;Biopronat;;
+BIO017;COLAGENO MARINO X800GR BIOPRONAT;Biopronat;;
+BIO018;COLAGENO MARINO BOLSA*450gr BIOPRON;Biopronat;;
+BIO019;FIMICOL FIBRA X450G;Biopronat;;
+BIO021;NATRUNMAX x700 GR;Biopronat;;
+BIO022;COLASTIV COLAGENO X800GR BIOPRO;Biopronat;;
+BIO023;GELICOL COLAGENO X1000GR BIOPRONAT;Biopronat;;
+BIO024;BIO XL-S X700GR BIOPRONAT;Biopronat;;
+BIO025;COLASTIV COLAGENO BOLSA X450GR BIOPRO;Biopronat;;
+BIO026;HIGZAR BIOPRONAT X500ML;Biopronat;;
+BIO027;COLAGENO MARINO X500ML BIOPRONAT;Biopronat;;
+BIO028;FACTORVIT ADVANCE X1000G BIOPRONAT;Biopronat;;
+BIO029;MAKAPLUS X700GR BIOPRONAT;Biopronat;;
+BIO030;BIOMAK BIOPRONAT X500ML;Biopronat;;
+BIO031;BIOPROMIEL X250ML BIOPRONAT;Biopronat;;
+BIO032;BIOMAK X700GR BIOPRONAT;Biopronat;;
+BIO033;ILTRAFORCE VITAMIN C *500gr BIOPRONAT;Biopronat;;
+BIO034;BIOPROSUR +50 BIOPRONAT *1000gr;Biopronat;;
+BIO035;COMPLEJO B BIOPRONAT *60sof;Biopronat;;
+BIO036;OMEGA 3 BIOPRONAT *60sof;Biopronat;;
+BIO037;COLAGENO BIOPRONAT *60sof;Biopronat;;
+BIO038;BIOTINA BIOPRONAT *60sof;Biopronat;;
+BIO039;VITAMINA E1000 *60sof BIOPRONAT;Biopronat;;
+BIO040;BIOPROFIT WHEY ISOLATE 2 LB;Biopronat;;
+3QS001;ALMEND VID 3Q X900 GR;3Q;;
+3QS002;CALOSTRUM 3Q PLASTICO *1000 GR;3Q;;
+3QS003;COLAGENO 3Q PLASTICO *1000 GR;3Q;;
+3QS004;AMP COLG X10 3Q;3Q;;
+3QS005;COLG SOBRES X30 3Q;3Q;;
+3QS006;COLAGENO 3Q HOJALATA *1000 GR;3Q;;
+3QS007;EGOCAL 3Q X900 GR;3Q;;
+3QS008;GINK 3Q PLASTICO *1000 GR;3Q;;
+3QS009;FOC3 3Q *1000 GR;3Q;;
+3QS010;NUTRIX JR 3Q PLASTICO *1000gr;3Q;;
+3QS011;OK SURE X1000 GR VAINILLA HOJALATA;3Q;;
+3QS012;OK SURE X1000 GR FRESA HOJALATA;3Q;;
+3QS013;SURE MAX 3Q X900 GR;3Q;;
+3QS014;VIPROCAL 3Q X900 GR;3Q;;
+3QS015;VITA C MAXX X600 GR;3Q;;
+3QS016;REGUF X360ML 3Q;3Q;;
+3QS017;COLAGENO MARINO 3Q HOJALATA *1000G;3Q;;
+3QS018;FOS 3Q;3Q;;
+3QS019;COL m;3Q;;
+3QS020;COL *500ML;3Q;;
+3QS021;JAR X 500 ML;3Q;;
+3QS022;FACTOR JR 3Q HOJALATA *1000gr;3Q;;
+3QS023;PSY 500ML;3Q;;
+3QS024;SPIR X 500ML;3Q;;
+3QS025;COLAGENO MARINO BOLSA *500gr 3Q;3Q;;
+3QS026;CO ORGAN X 900GR 3Q;3Q;;
+3QS027;CAL ORGAN X 900GR 3Q;3Q;;
+3QS028;OK SURE BOLSA 3Q *500gr;3Q;;
+3QS029;COLAGENO BOLSA 500gr 3Q;3Q;;
+3QS030;OK X400 GR VAL;3Q;;
+3QS031;OK S400 GR FRE;3Q;;
+3QS032;COLAGENO MARINO 3Q PLASTICO *1000gr;3Q;;
+3QS033;PROSURE 3Q PLASTICO *1000gr;3Q;;
+3QS034;FOSFORO JRB *1000ml 3Q;3Q;;
+3QS035;COLAGENO MARINO JRB *1000ml 3Q;3Q;;
+3QS036;CITRATO POTASIO JRB *1000ml 3Q;3Q;;
+3QS037;CITRATO MAGNESIO JRB *1000ml 3Q;3Q;;
+3QS038;GRIP JENGIBRE MARAÑON JRB *240ml 3Q;3Q;;
+3QS039;RESVERATROL JRB *1000ml 3Q;3Q;;
+3QS040;COLAGENO LIQUIDO JRBE *1000ml 3Q;3Q;;
+3QS041;PSYLLIUM JRB *1000ml 3Q;3Q;;
+3QS042;SPIRULINA JRB *1000ml 3Q;3Q;;
+3QS043;GOMITAS RESVERATROL 3Q *;3Q;;
+3QS044;C BRIDEL 3Q HOJALATA *1000gr;3Q;;
+3QS045;CLO3Q JRB *1000m;3Q;;
+3QS046;GOMITAS VINAGRE 3Q *60;3Q;;
+3QS047;GOMITAS COLAGENO 3Q *60;3Q;RSA-0032583-2024;"gomas de gelatina con colágeno hidrolizado: coincide con una variedad de un registro vigente del laboratorio, pero el registro no nombra la marca ni la presentación; confirmar el número en la etiqueta."
+3QS048;GOMITAS TORONJIL CIDRON 3Q *60;3Q;;
+3QS049;ALOE VERA + CLOROFILA JRBE *1000ml 3Q;3Q;;
+FRE003;ACEITE BIOPRONNABIS CORP Fcox240ml;Natural Freshly;;
+FRE004;ACEITE COCO CORPORAL FCO X 240 ML;Natural Freshly;;
+FRE005;ACEITE COCO VIRGEN FRESLY *180gr;Natural Freshly;PSA-000671-2016;"permiso sanitario vigente de «aceite de coco» (alimento) de Natural Freshly; falta confirmar que cubre el aceite virgen de esta presentación."
+FRE006;ACEITE COCO VIRGEN FRRESLY *300gr;Natural Freshly;;
+FRE007;ACEITE GERMEN DE TRIGO Fco x 240ml;Natural Freshly;;
+FRE010;ACEITE LINAZA FCO x 240 ML;Natural Freshly;;
+FRE011;ACEITE MANO DE RES Fco x 240ml;Natural Freshly;;
+FRE013;ACTIVOX JENGIBRE-DURAZNO x 6 SOB;Natural Freshly;;
+FRE014;ACTIVOX JENGIBRE-LIMON x 6 SOB;Natural Freshly;;
+FRE015;ACTIVOX JENGIBRE-UVA-MORA x 6 SOB;Natural Freshly;;
+FRE016;ACTIVOX MASTIC CAJA X 12 SOB;Natural Freshly;;
+FRE021;ARTRISAN ANTIARTRITICO-BLIST X20;Natural Freshly;;
+FRE023;B H S N BIOTINA COMPLEX X50SOF USA;Natural Freshly;;
+FRE024;BHSN CREMA 100g;Natural Freshly;;
+FRE025;BON SLEEP TISANAS X20;Natural Freshly;;
+FRE026;BUCOCARE CAL-ECH-SALV-MENT 250ml;Natural Freshly;;
+FRE027;BUCOCARE MENTHOLYPTUS X 250 ML;Natural Freshly;;
+FRE028;CALCI SOYA LIGHT 400 GR;Natural Freshly;;
+FRE029;CICATRIFORT CREMA X 80 gr;Natural Freshly;;
+FRE030;CICATRIFORT SOLUCION TOPICO X80GR;Natural Freshly;;
+FRE031;CIRUELFORT JALEA X 180GR;Natural Freshly;;"larebajavirtual.com publica PFM2023-0002206-R1 (no existe en datos abiertos INVIMA); pedir etiqueta"
+FRE033;COLAGENO CAJA X 12 Sobres;Natural Freshly;;
+FRE035;COLAGENO FRESLY POLVO X500 GR;Natural Freshly;;
+FRE036;COLAGENO+BIOT+ZINC FRES LIQ X500ml;Natural Freshly;;
+FRE039;CONTORNO OJOS NOCHE x30g;Natural Freshly;;
+FRE040;CORTILIP BLISTER X60SOF;Natural Freshly;;
+FRE041;CRE-C Gomitas x 60;Natural Freshly;;
+FRE042;CRE-C COLITA X60GR;Natural Freshly;;
+FRE043;CRE-C GOMAS CAJA x 12 SOBRES;Natural Freshly;;
+FRE044;CRE-C GOMAS X 25 SOBRES + BOMB;Natural Freshly;;
+FRE045;CRE-C POLVO x 400 GR;Natural Freshly;;
+FRE046;CRE-C JALEA x 300 G;Natural Freshly;;
+FRE047;CRE-C JARABE x 240 ML;Natural Freshly;;
+FRE048;CREMA ANTIHEMORROIDAL x 80g;Natural Freshly;;
+FRE049;CREMA ARNICA X 60g FRES;Natural Freshly;;
+FRE050;CREMA AZUCENA x 60g FRES;Natural Freshly;;
+FRE053;CREMA COLAGENO ELASTINA x60g FRES;Natural Freshly;;
+FRE057;DIGESTAR CAJA x 12 SOBRES;Natural Freshly;;
+FRE058;DIGESTAR JALEA Fco x 190g;Natural Freshly;;"locatelcolombia.com publica N2005-0000372 (vencido en datos abiertos INVIMA); pedir etiqueta"
+FRE059;DIGESTAR JALEA Fco X 300gr.;Natural Freshly;;"locatelcolombia.com publica N2005-0000372 (vencido en datos abiertos INVIMA); pedir etiqueta"
+FRE060;DIGESTAR MAX FORTE BLISTER *20CAP;Natural Freshly;PFT2020-0002695;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: CAPSULA DURA; cantidades: 30 50 60 70 75 80 90 100 120 240). Pedir foto de etiqueta."
+FRE067;ESENCIA FLORAL ADICCIONES FCOX25 ML;Natural Freshly;;
+FRE068;ESENCIA FLORAL ANSIEPAZ Fco x 25ml;Natural Freshly;;
+FRE069;ESENCIA FLORAL APETIT CONTROL Fcox25ml;Natural Freshly;;
+FRE070;ESENCIA FLORAL BON FELIZ Fco x 25ml;Natural Freshly;;
+FRE071;ESENCIA FLORAL BON MEMORIX Fco x 25 ml;Natural Freshly;;
+FRE072;ESENCIA FLORAL BON NERVIN Fco x 25ml;Natural Freshly;;
+FRE073;ESENCIA FLORAL BON RELAX Fco x 25ml;Natural Freshly;;
+FRE074;ESENCIA FLORAL BON RESCATE Fco x 25ml;Natural Freshly;;
+FRE075;ESENCIA FLORAL BON SLEEP Fco x 25ml;Natural Freshly;;
+FRE076;ESENCIA FLORAL BON SLEEP RELAX x 25 ML;Natural Freshly;;
+FRE077;ESENCIA FLORAL BUEN GENIO Fco x 25ml;Natural Freshly;;
+FRE078;ESENCIA FLORAL ECHINACEA Fco x 25ml;Natural Freshly;;
+FRE079;ESENCIA FLORAL ESTRELLA DE BELEN fco 25ml;Natural Freshly;;
+FRE080;ESENCIA FLORAL ESTRESS OUT Fco x 25ml;Natural Freshly;;
+FRE081;ESENCIA FLORAL EXAMEN ESTUDIANTE Fco25ml;Natural Freshly;;
+FRE082;ESENCIA FLORAL FRESLYPAUSIA Fco x 25ml;Natural Freshly;;
+FRE083;ESENCIA FLORAL GRIP OUT Fco 25ml;Natural Freshly;;
+FRE084;FINACID REFLUJ X180 ML;Natural Freshly;;
+FRE085;FINACID REFLUJ X360 ML;Natural Freshly;;
+FRE093;FRESLYPAUSIA GEL INTIMO X 30g;Natural Freshly;;
+FRE095;GAX OFF BLISTER X 30 CAPSULAS;Natural Freshly;;"único registro hallado en el INVIMA para este nombre está vencido (PFM2010-0001504, 2021-10-01, SOLUCION ORAL); confirmar con la bodega si hay uno nuevo."
+FRE098;GEL ANTI ACNE Tubo x 30g;Natural Freshly;;
+FRE099;GLUCOSAMINA 1500mg + CHOND x15 SOB;Natural Freshly;;
+FRE100;GOTAS GREGORIANAS Fco x 30 ml;Natural Freshly;;
+FRE103;JABON ALOE VERA Barra 90 gr;Natural Freshly;;
+FRE104;JABON ANTI ACNE X 90GR;Natural Freshly;;
+FRE108;JABON BICARBONATO x90g;Natural Freshly;;"locatelcolombia.com publica NSOC90392-19CO (vigente en datos abiertos INVIMA); pedir etiqueta"
+FRE109;JABON BIOPRONNABIS x90g;Natural Freshly;;
+FRE111;JABON CANELA Barra 90 gr;Natural Freshly;;
+FRE112;JABON CARBON ACTIVADO x90g;Natural Freshly;;
+FRE113;JABON COCO BARRA 90 GR;Natural Freshly;;
+FRE114;JABON CONCHA DE NACAR x 90 g;Natural Freshly;;
+FRE116;JABON MIEL 90gr;Natural Freshly;;
+FRE117;JABON ORTIGA Barra 90 gr;Natural Freshly;;
+FRE118;JABON PAPAYA BARRA X 90 G;Natural Freshly;;
+FRE120;JABON RUDA Barra 90 gr;Natural Freshly;;
+FRE121;JABON SABILA - Barra x 90g;Natural Freshly;;
+FRE123;JABON TIERRA Barra 90 gr;Natural Freshly;;
+FRE124;LECITINA DE SOYA (2X1) x 50 SOF;Natural Freshly;;
+FRE129;MIELTERTOS MASTICABLE BOMBONERA *25sob;Natural Freshly;;
+FRE130;MIELTERTOS MASTICABLE CAJA *12sob;Natural Freshly;;
+FRE136;MILIVIT MAMAS FCO X400G;Natural Freshly;;
+FRE137;MILIVIT NIÑOS x400gr;Natural Freshly;;
+FRE138;NUTREFORT AMINOASIDOS X50CAP;Natural Freshly;SD2017-0004068;"registro vigente de Nutrefort aminoácidos en tableta; la bodega lo lista en cápsula. Confirmar con etiqueta."
+FRE139;NUTREFORT COMPLE X50CAP;Natural Freshly;;
+FRE144;PARATOS BLISTER X 50 CAPS;Natural Freshly;;
+FRE146;PERISTOP BLISTER x 30 CAP;Natural Freshly;;
+FRE148;PROPOLEO FRESLY Fco x 350g;Natural Freshly;;
+FRE149;PROPOMIELITO FRESLY x 350g;Natural Freshly;;
+FRE151;PSYLLIUM FRESLY TARRO x 200 G;Natural Freshly;;
+FRE152;ESTEVIA FRESLY Caja x 50 Sobres;Natural Freshly;;
+FRE153;ESTEVIA FRESLY Fco x 200g;Natural Freshly;NSA-0020637-2025;"notificación vigente de edulcorante con stevia en polvo y tableta; falta confirmar presentación."
+FRE156;UROVITAL LIQ X500ML;Natural Freshly;;
+FRE157;VENASFULL CAJA BLISTER X 30 CAP;Natural Freshly;;"locatelcolombia.com publica PFM2011-0001839 (no existe en datos abiertos INVIMA); pedir etiqueta"
+FRE158;VENASFULL CREMA X420g;Natural Freshly;;"locatelcolombia.com publica PFM2011-0001839 (no existe en datos abiertos INVIMA); pedir etiqueta"
+FRE159;VENASFULL TONICO PIERNAS X60GR;Natural Freshly;;
+FRE160;VINAGRE MANZANA Y CIDRA x 750 ML;Natural Freshly;;
+FRE161;VINAGRE MANZANA x 750ml;Natural Freshly;;
+FRE162;VINAGRE PLUS * 750ml;Natural Freshly;;
+FRE163;VITAMINA A PAGUE 50 lleve 100 Cap;Natural Freshly;;
+FRE164;VITAMIN E1000 UI N. MEDICINE x 50 SOF;Natural Freshly;;
+FRE166;ZIN CAL MAG max forte BLISTER FRESLY *30sof;Natural Freshly;;
+FRE167;ZI FORTE Blister x 30 Sof;Natural Freshly;;
+FRE168;SOBRE MIELTERTOS MASTIC X4 PAST;Natural Freshly;;
+FRE172;SOBRE ACTIVOX MAST X4;Natural Freshly;;
+FRE173;ARTRISAN CREMA MSM+GLCOS X80GR;Natural Freshly;;
+FRE173B;PAZYDOL 500MG X30 CAP;Natural Freshly;;
+FRE174;UROVITAL JABON INTIMO X 280ML;Natural Freshly;;
+FRE174B;VINAGRE MANZANA Y CIDRA * 375ML;Natural Freshly;;
+FRE175;ESENCIA FLORAL ST JOHNS WORT;Natural Freshly;;
+FRE176;VINAGRE PLUS X 375ML;Natural Freshly;;
+FRE177;ACEITE PALO SANTO X 240ML;Natural Freshly;;
+FRE178;VINAGRE MANZANA X 375ML;Natural Freshly;;
+FRE179;COLAGEN;Natural Freshly;;
+FRE180;ESENCIA FLORAL PRODEFENS X 25ML;Natural Freshly;;
+FRE181;PERISTOP BLISTER X 10CAP;Natural Freshly;;
+FRE182;BHSN FORTE X 100 CAP FRESLY;Natural Freshly;;
+FRE184;VITA VIDA X 400GR FRES;Natural Freshly;;
+FRE185;ESTEVIA GOTAS FRESLY X 60ML;Natural Freshly;;
+FRE187;ESENCIA FLORAL ALERGIAS FCO X25ML;Natural Freshly;;
+FRE188;FYBOFORT PYRUS JARABE X 360ML;Natural Freshly;;
+FRE189;JABON MANZANILLA Barra x 90gr;Natural Freshly;;
+FRE190;JABON SANDALO Barra x 90gr;Natural Freshly;;
+FRE192;JABON COCO Barra X90 GR;Natural Freshly;;
+FRE193;CIRUELFORT JALEA X 300GR;Natural Freshly;;"larebajavirtual.com publica PFM2023-0002206-R1 (no existe en datos abiertos INVIMA); pedir etiqueta"
+FRE194;TE ROJO ARANDANO X 300GR FRESLY;Natural Freshly;NSA-0010071-2021;"notificación vigente de mezclas en polvo para té (incluye té rojo); falta confirmar la variedad con arándano."
+FRE195;TE VERDE FRESLY LIMON X 300GR;Natural Freshly;NSA-0010071-2021;"notificación vigente de mezclas en polvo para té (incluye té verde); falta confirmar la variedad con limón."
+FRE197;MIELTERTOS ZERO MASTIC CAJA X 12SOB;Natural Freshly;;
+FRE198;SWEAT CLINICAL ANTITRANSPIRANTE 50ML;Natural Freshly;;
+FRE200;ORTIGA FRESLY *100CAP;Natural Freshly;PFT2023-0002084-R1;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: CAPSULA DURA; cantidades: 10 12). Pedir foto de etiqueta."
+FRE201;DE *50ML;Natural Freshly;;
+FRE202;PILOPRONT FOR WOMEN *60 ML;Natural Freshly;;
+FRE206;COLAGENO MARINO FRESLY *500GR;Natural Freshly;;
+FRE207;ESBELT ALFA CREMA REDUCTORA *250gr;Natural Freshly;;
+FRE209;BON SLEEP BLISTER *30cap FRESLY;Natural Freshly;;
+FRE211;CIRUELFORT MAX FORTE *20 cap;Natural Freshly;PFT2024-0001633-R1;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: CAPSULA DURA; cantidades: 30 50 60 70 75 80 90 100 120 200). Pedir foto de etiqueta."
+FRE212;ESENCIA FLORAL BON-STAR *25ml;Natural Freshly;;
+FRE213;CLOROFILA FRESLY BEBEDA FUNCIONAL *500ml;Natural Freshly;;
+FRE214;SERUM FACIAL BIOPRONABIS ANTI AGE *50gr;Natural Freshly;;
+FRE215;MILIVIT GOMITAS COLAGENO-BIOTINA FRESLY *50;Natural Freshly;;
+FRE216;MILIVIT GOMITAS VINAGRE MANZANA FRESLY *50;Natural Freshly;;
+FRE217;CORTILIP FRASCO *60cap;Natural Freshly;;
+FRE219;MILIVIT GOMITAS CALCIO+D3 *50;Natural Freshly;;
+FRE220;MILIVIT GOMITAS MULTIVITAMINICO *50;Natural Freshly;;
+FRE221;POCIMAX REINO FUNGI FRESLY *200gr POLVO;Natural Freshly;;
+FRE222;POCIMAX VERDE DETOX FRESLY *200gr;Natural Freshly;;
+FRE223;POCIMAX ROJA MIX 9 *200gr;Natural Freshly;;
+FRE224;VALERIANA FRESLY GOTAS *50ml;Natural Freshly;PFT2025-0003047;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: no publicada; cantidades: no publicadas). Pedir foto de etiqueta."
+FRE225;MILIVIT GOMITAS VITAMINA C + ZINC FRESLY *50;Natural Freshly;;
+FRE226;PAPICHULO VIGORIZANTE CAJA *10sobres;Natural Freshly;;
+FRE227;SOBRE PAPICHULO VIGOTIZANTE *UNIDAD;Natural Freshly;;
+FRE229;ACEITE HIGADO BACALAO *200sof;Natural Freshly;SD2026-0002205-R1;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: CAPSULA BLANDA; cantidades: 10 15 20 30 40 50 60 75 80 90 100). Pedir foto de etiqueta."
+FRE230;ESENCIA FLORAL SANGRE DRAGO *25ML FRESLY;Natural Freshly;;
+FRE231;BIOPRONABIS TRIPLE ACCION CREMA POTE *50gr;Natural Freshly;;
+FRE233;CITRATO MAGNESIO FRESLY *60sof;Natural Freshly;;
+FRE234;PENTAMAGNESIO POLVO FRESLY *400gr;Natural Freshly;;
+FRE235;VINAGRE MANZANA SOFGEL FRESLY *60;Natural Freshly;;
+FRE236;ZINC + HIERRO FRESLY *60sof;Natural Freshly;;
+FRE238;FUNGI REISHI GANODERMA *120gr FRESLY;Natural Freshly;;
+FRE239;FUNGI SHITAKE *120gr FRESLY;Natural Freshly;;
+FRE240;FUNGI MELENA DE LEON FRESLY *120gr;Natural Freshly;;
+FRE242;ESENCIA FLORAL VALERIANA Fco *25ml;Natural Freshly;;
+FRE243;CURCUMA FRESLY POLVO *50gr;Natural Freshly;NSA-0013664-2023;"notificación vigente de «colorante natural cúrcuma»; falta confirmar que es este producto."
+FRE245;ELECTROFORT HIDRATANTE *12 sobres FRESLY;Natural Freshly;;
+FRE246;CARDO MARIANO FRESLY CAJA *30CAP;Natural Freshly;PFT2026-0003120;"registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: no publicada; cantidades: no publicadas). Pedir foto de etiqueta."
+FRE250;PILOPRONT WOMEN FRESLY *60cap;Natural Freshly;;
+FRE251;PILOPRONT HERBAL TONICO FRESLY *150ml;Natural Freshly;;
+FRE252;POCIMAX MORADA FRESLY *200gr;Natural Freshly;;
+FRE253;COLAGEN PLUSVIT MEDICINE *60cap;Natural Freshly;SD2026-0003106-R1;"registro vigente de colágeno + vitamina C en cápsula (marca Natural Medicine); falta confirmar que «Plusvit» es este producto."
+FRE255;ZIN CAL MAG max forte FRASCO *50 FRESLY;Natural Freshly;;

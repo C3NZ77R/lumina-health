@@ -1,0 +1,35 @@
+{
+  "codigo": "FRE014",
+  "nombre": "Activox Jengibre Limón Natural Freshly x 6 Sobres",
+  "presentacion": "Caja x 6 sobres",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Activox Jengibre Limón de la marca Natural Freshly: bebida en polvo con jengibre, limón, miel, propóleo y vitamina C, de sabor fresco.\nPresentación: 6 sobres individuales, prácticos y fáciles de preparar.\nComposición declarada: jengibre, limón, miel, propóleo y vitamina C.\nModo de uso: disolver el contenido de un sobre en agua caliente o fría, mezclar bien y disfrutar. Puede tomarse en cualquier momento del día.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/activox-jengibre-limon-natural-freshly-6-sobres-para-garganta-y-defensas/",
+    "https://www.drogueriascolsubsidio.com/activox-jengibre-limon-7707232091488/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "2.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/205676/7707232091488-1.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/activox-jengibre-limon-7707232091488/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/205677/7707232091488-2.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/activox-jengibre-limon-7707232091488/p"
+    },
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/ACTIVOX_JENGIBRE-LIMON_X_6_SOBRES-natural-freshly-1.jpg",
+      "pagina": "https://www.hebevital.com.co/product/activox-jengibre-limon-natural-freshly-6-sobres-para-garganta-y-defensas/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow) | fotos: Foto 2 trae sello 'Exceso en azúcares' y las otras no (empaques de distinta época)."
+}

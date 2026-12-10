@@ -1,0 +1,18 @@
+{
+  "codigo": "EDV016",
+  "nombre": "Colágeno Edercolag Edervit 700 g",
+  "presentacion": "Polvo x 700 g",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Colágeno hidrolizado Edercolag de Edervit, con cloruro de magnesio, en polvo.\nPresentación: 700 g.\nDosis recomendada según la ficha del producto: 2 cucharadas dosificadoras (30 g).\nProducto de la marca Edervit.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/148063300/Colageno-Hidrolizado-Edercolag-700gr-con-Cloruro-de-Magnesio"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "estado": "ficha_lista",
+  "nota": "fuente delgada (Falabella): sin tabla nutricional ni advertencias; registro RSA visible en la tienda pero INVIMA sin verificar, no incluido"
+}

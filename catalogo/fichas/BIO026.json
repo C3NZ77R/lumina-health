@@ -1,0 +1,25 @@
+{
+  "codigo": "BIO026",
+  "nombre": "Higzar jarabe Biopronat 500 ml",
+  "presentacion": "Líquido, 500 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Higzar de Biopronat, producto de origen natural en jarabe.\nPresentación: 500 ml.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.variedadesel47.co/higzar-jbe-x-500-ml-biopronat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://www.variedadesel47.co/wp-content/uploads/2026/02/HIGZAR-JBE-X-500-ML-BIOPRONAT.png",
+      "pagina": "https://www.variedadesel47.co/higzar-jbe-x-500-ml-biopronat/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

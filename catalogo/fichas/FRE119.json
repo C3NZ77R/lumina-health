@@ -1,0 +1,25 @@
+{
+  "codigo": "FRE119",
+  "nombre": "Jabón en Barra Petróleo Natural Freshly 90 g",
+  "presentacion": "Barra x 90 g",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Jabón en barra Petróleo de la marca Natural Freshly, de uso cosmético para el cabello.\nPresentación: barra de 90 g.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/jabon-barra-petroleo-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0645-jabon-en-barra-petroleo-1-jabon-natural-freshly-1-jabon-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/jabon-barra-petroleo-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 9,
+  "ancho_cm": 6,
+  "alto_cm": 4,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

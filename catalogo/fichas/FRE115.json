@@ -1,0 +1,30 @@
+{
+  "codigo": "FRE115",
+  "nombre": "Jabón Antigné Árbol de Té Natural Freshly Barra 90 g",
+  "presentacion": "Barra x 90 g",
+  "tipo": "cosmetico",
+  "registro": "NSOC90905-19CO",
+  "descripcion": "Jabón en barra Antigné de Natural Freshly para el cuidado de la piel grasa.\nPresentación: barra de 90 g.\nComposición destacada: aceite de árbol de té.\nEfectos cosméticos: es un jabón biohidratante que limpia profundamente la piel sin resecarla y brinda una higiene completa.\nModo de uso: para el uso diario en la higiene de la piel.\nTipo de piel: formulado para piel grasa.\n\nNotificación sanitario INVIMA: NSOC90905-19CO",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/jabon-antigne-natural-freshly/",
+    "https://misnaturales.com/tienda/jabon-barra-antigne-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/JABON_ANTIGNE_X_90_GR_natural-freshly-control-grasa.webp",
+      "pagina": "https://www.hebevital.com.co/product/jabon-antigne-natural-freshly/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0643-jabon-en-barra-antigne-1-jabon-natural-freshly-1-jabon-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/jabon-barra-antigne-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.11,
+  "largo_cm": 9,
+  "ancho_cm": 6,
+  "alto_cm": 3,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

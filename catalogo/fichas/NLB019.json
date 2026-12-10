@@ -1,0 +1,31 @@
+{
+  "codigo": "NLB019",
+  "nombre": "Vitator VTR NT Labs 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Vitator (VTR) de NT Labs, bebida con chontaduro y borojó, sabor a frutos rojos.\nPresentación: envase de 500 ml.\nModo de uso: 1 copita, 1 vez al día después de las comidas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/vitator-nt-labs-500ml/",
+    "https://www.variedadesel47.co/vtator-jbe-x-500-ml-nt-labs/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/vtator-ntlabs.jpg",
+      "pagina": "https://www.hebevital.com.co/product/vitator-nt-labs-500ml/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://www.variedadesel47.co/wp-content/uploads/2025/12/VTATOR-JBE-X-500-ML-NT-LABS-2.png",
+      "pagina": "https://www.variedadesel47.co/vtator-jbe-x-500-ml-nt-labs/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

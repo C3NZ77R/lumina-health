@@ -1,0 +1,733 @@
+[
+ {
+  "codigo": "SIS036",
+  "incluir": false,
+  "motivo": "El único candidato con 10 mg y x100 es una fórmula con vitamina B6, que bodega no menciona; el otro no declara los 10 mg."
+ },
+ {
+  "codigo": "SIS041",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "Mitrumvit-x-120-Softgels-infografia.webp",
+   "logo-7.jpg"
+  ],
+  "nombre": "Mitrum Vit Millenium Natural Systems x 120 Softgels",
+  "nombre_corto": "Mitrum Vit MNS x120 Softgels",
+  "presentacion": "Frasco x 120 softgels",
+  "tipo": "suplemento",
+  "descripcion": "Mitrum Vit es un suplemento dietario multivitamínico y multimineral en cápsulas blandas, de la marca Millenium Natural Systems.\nPresentación: frasco por 120 softgels.\nComposición: fórmula de multivitaminas y minerales, formulada para complementar la alimentación diaria.\nModo de uso: tomar la dosis recomendada en el envase, preferiblemente con alimentos.\nAdvertencias: No consumir en estado de embarazo y lactancia. Mantener fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS042",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "Omega-3-EPA-DHA-1300-mg-x-100-Softgels-infografia.webp"
+  ],
+  "nombre": "Omega 3 1300 mg EPA + DHA Natural Systems x 100 Softgels",
+  "nombre_corto": "Omega 3 1300mg Natural Sys x100",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "suplemento",
+  "descripcion": "Omega 3 EPA + DHA en cápsulas blandas, suplemento dietario de la marca Natural Systems.\nPresentación: frasco por 100 softgels.\nComposición: aceite de pescado salmón 1300 mg, que aporta 234 mg de EPA y 156 mg de DHA.\nModo de uso: tomar 1 softgel al día.\nAdvertencias: No consumir en estado de embarazo y lactancia. Mantener fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS043",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "logo-7.jpg"
+  ],
+  "nombre": "Papayenz Enzimas de Papaya Natural Systems x 100 Softgels",
+  "nombre_corto": "Papayenz Natural Sys x100 Softgels",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "suplemento",
+  "descripcion": "Papayenz es un suplemento a base de enzimas de papaya en cápsulas blandas, de la marca Millenium Natural Systems.\nPresentación: frasco por 100 softgels.\nComposición: papaya (Carica papaya, fruto en polvo), papaína, bromelia e inulina (Cichorium intybus, raíz en polvo).\nModo de uso: tomar una cápsula diaria antes de las comidas.\nAdvertencias: puede causar hipersensibilidad. No consumir en estado de embarazo y lactancia. Mantener fuera del alcance de los niños.",
+  "registro": "SD2018-0004251",
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS046",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   2,
+   4
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Radiant Skin Vitamina C 20% Serum x 30 Twist Caps",
+  "nombre_corto": "Radiant Skin Vit C 20% MNS x30 Caps",
+  "presentacion": "Frasco x 30 twist caps de uso externo",
+  "tipo": "cosmetico",
+  "descripcion": "Radiant Skin Vit C & Serum es un sérum facial con vitamina C en cápsulas aplicables, de la marca Millenium Natural Systems.\nPresentación: frasco por 30 twist caps de uso individual.\nComposición: sérum con vitamina C al 20 %.\nModo de uso: perforar o girar la cápsula y aplicar el contenido sobre el rostro limpio y seco. Masajear suavemente hasta su total absorción. Usar preferiblemente en la noche.\nAdvertencias: para uso externo solamente. No ingerir.",
+  "registro": "NSOC79494-17CO",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "SIS051",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "imagenes_excluir": [
+   "logo-7.jpg",
+   "Saw-Palmetto-320-mg-x-100-softgels-producto-natural-MNS-1.jpg"
+  ],
+  "nombre": "Saw Palmetto 320 mg Natural Systems x 60 Softgels",
+  "nombre_corto": "Saw Palmetto 320mg MNS x60 Softgels",
+  "presentacion": "Frasco x 60 softgels",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Saw Palmetto 320 mg es un producto fitoterapéutico en cápsulas blandas de la marca Millenium Natural Systems, elaborado con saw palmetto.\nPresentación: frasco por 60 softgels.\nComposición: saw palmetto 320 mg por cápsula.\nModo de uso: tomar la dosis recomendada en el envase o indicada por el médico, preferiblemente con alimentos.\nAdvertencias: venta bajo fórmula médica; no se automedique. No exceder su consumo. Leer indicaciones, contraindicaciones y advertencias en la etiqueta.",
+  "registro": null,
+  "venta_formula": true,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "SIS053",
+  "incluir": false,
+  "motivo": "Los candidatos solo publican para este producto un registro que figura Vencido (2022); confirmar registro vigente en la etiqueta antes de publicar."
+ },
+ {
+  "codigo": "SIS056",
+  "incluir": false,
+  "motivo": "Bodega pide Vitamin E 1000 x60 sin mencionar zinc; las publicaciones son E 1000 + Zinc, E 400 o x100."
+ },
+ {
+  "codigo": "SIS057",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   1,
+   3,
+   4
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Vitamina C 1000 mg Rose Hips Natural Systems x 100 Softgels",
+  "nombre_corto": "Vit C 1000mg Rose Hips MNS x100",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "suplemento",
+  "descripcion": "Vitamina C 1000 mg with Rose Hips es un suplemento en cápsulas blandas de la marca Millenium Natural Systems, que combina vitamina C con rose hips (escaramujo).\nPresentación: frasco por 100 softgels (cápsulas blandas).\nComposición: vitamina C (ácido ascórbico) 1000 mg, rose hips (fruto en polvo) 20 mg y aceite de cártamo (safflower oil) 50 mg.\nCondición de venta: venta libre.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS058",
+  "incluir": false,
+  "motivo": "No hay candidato de Vitamina C 1000 mg en presentación x60; todos son x100 u otro producto."
+ },
+ {
+  "codigo": "SIS059",
+  "incluir": false,
+  "motivo": "Ningún candidato es la Vitamina C 500 mg x100 sola; son de 1000 mg, maca, hierro o colágeno."
+ },
+ {
+  "codigo": "SIS061",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Vitamina D3 5000 IU Natural Systems x 100 Softgels",
+  "nombre_corto": "Vitamina D3 5000IU Natural Sys x100",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "suplemento",
+  "descripcion": "Vitamina D3 5000 IU es un suplemento en cápsulas blandas de la marca Natural Systems, con vitamina D3 en forma de colecalciferol.\nPresentación: frasco por 100 softgels.\nComposición: cada cápsula contiene 5000 UI de vitamina D3 (colecalciferol).\nModo de uso: tomar la dosis recomendada en el envase, preferiblemente con alimentos que contengan grasa.\nAdvertencias: se recomienda seguimiento profesional en consumos prolongados de altas dosis.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS062",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   3,
+   5
+  ],
+  "imagenes_excluir": [
+   "Vitamin-E-400-UI-Zinc-x-100-Softgels-infografia.webp"
+  ],
+  "nombre": "Vitamina E 400 UI + Zinc Natural Systems x 100 Softgels",
+  "nombre_corto": "Vit E 400UI + Zinc MNS x100 Softgels",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "suplemento",
+  "descripcion": "Vitamina E 400 UI + Zinc es un suplemento dietario en cápsulas blandas de la marca Natural Systems.\nPresentación: frasco por 100 softgels.\nComposición: vitamina E 400 UI y zinc.\nModo de uso: adultos, tomar una (1) cápsula blanda al día como suplemento dietario.\nAdvertencias: No consumir en estado de embarazo y lactancia. Mantener fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS063",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   1,
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Vitamina E 400 UI + Zinc Natural Systems x 60 Softgels",
+  "nombre_corto": "Vit E 400UI + Zinc MNS x60 Softgels",
+  "presentacion": "Frasco x 60 softgels",
+  "tipo": "suplemento",
+  "descripcion": "Vitamina E 400 UI + Zinc (Vitamin E 400 UI + Zinc) es un suplemento dietario en cápsulas blandas de la marca Natural Systems (Millenium Natural Systems).\nPresentación: frasco por 60 softgels (cápsulas blandas).\nComposición: vitamina E 400 UI y zinc 15 mg.\nAdvertencias: no consumir en estado de embarazo y lactancia. Mantener el producto fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "SIS064",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "Zinc-Gluconate-120-mg-x-100-Softgels-infografia.webp",
+   "logo-7.jpg"
+  ],
+  "nombre": "Zinc Gluconate 120 mg Natural Systems x 100 Softgels",
+  "nombre_corto": "Zinc Gluconate 120mg MNS x100",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "suplemento",
+  "descripcion": "Zinc Gluconate 120 mg es un suplemento dietario de zinc en forma de gluconato, en cápsulas blandas, de la marca Millenium Natural Systems.\nPresentación: frasco por 100 softgels.\nComposición: zinc 120 mg (gluconato de zinc).\nModo de uso: adultos, tomar 1 softgel al día como suplemento nutricional.\nAdvertencias: No consumir en estado de embarazo y lactancia. Mantener fuera del alcance de los niños.",
+  "registro": "SD2026-0003103-R1",
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS066",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Spirulina 800 mg Natural Systems x 100 Tabletas",
+  "nombre_corto": "Spirulina 800mg Natural Sys x100 Tab",
+  "presentacion": "Frasco x 100 tabletas",
+  "tipo": "suplemento",
+  "descripcion": "Spirulina 800 mg es un suplemento dietario en tabletas de la marca Millenium Natural Systems, elaborado a partir de la microalga espirulina.\nPresentación: frasco por 100 tabletas.\nComposición: spirulina 800 mg por tableta.\nModo de uso: tomar la dosis recomendada en el envase, preferiblemente con las comidas.\nAdvertencias: No consumir en estado de embarazo y lactancia. Mantener fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS067",
+  "incluir": false,
+  "motivo": "Solo una publicación coincide (sobres x30), con texto cortado; no alcanza para 350 caracteres honestos y los demás son cápsulas, crema o sin cantidad."
+ },
+ {
+  "codigo": "SIS070",
+  "incluir": false,
+  "motivo": "Nombre de bodega ambiguo (FORMULA x60): hay Neur, Thermogenesis, Menop, Pros y VI Formula."
+ },
+ {
+  "codigo": "SIS071",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "logo-7.jpg",
+   "SAW-PALMETO-320-MG-x-60-CAP-MILLENIUM-NATURAL-SYSTEMS.jpg"
+  ],
+  "nombre": "Saw Palmetto 320 mg Natural Systems x 100 Softgels",
+  "nombre_corto": "Saw Palmetto 320mg MNS x100 Softgels",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Saw Palmetto 320 mg es un producto fitoterapéutico en cápsulas blandas de la marca Millenium Natural Systems, elaborado con saw palmetto.\nPresentación: frasco por 100 softgels.\nComposición: saw palmetto 320 mg por cápsula.\nModo de uso: vía oral, tomar dos cápsulas al día, preferiblemente con las comidas, según indicación médica.\nAdvertencias: venta bajo fórmula médica. No usar en caso de hipersensibilidad a Serenoa repens, en menores de 18 años, embarazo, lactancia o enfermedades hepáticas. No está diseñado para uso en mujeres.",
+  "registro": null,
+  "venta_formula": true,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS075",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "logo-7.jpg"
+  ],
+  "nombre": "Potassium 120 mg Natural Systems x 100 Softgels",
+  "nombre_corto": "Potassium 120mg Natural Sys x100",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "suplemento",
+  "descripcion": "Potassium (potasio) 120 mg es un suplemento dietario en cápsulas blandas de la marca Millenium Natural Systems.\nPresentación: frasco por 100 softgels.\nComposición: gluconato de potasio 120 mg.\nModo de uso: tomar la dosis recomendada en el envase, preferiblemente con alimentos.\nAdvertencias: No consumir en estado de embarazo y lactancia. Mantener fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS077",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   2,
+   4,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Glucosamine & Chondroitin 750/600 mg MNS x 100 Cápsulas",
+  "nombre_corto": "Glucosam+Condroit 750/600 MNS x100",
+  "presentacion": "Frasco x 100 cápsulas",
+  "tipo": "medicamento",
+  "descripcion": "Glucosamine & Chondroitin 750/600 mg es un medicamento en cápsulas de la marca Millenium Natural Systems.\nPresentación: frasco por 100 cápsulas.\nComposición: cada cápsula contiene glucosamina 750 mg y condroitina 600 mg.\nModo de uso: según la fórmula médica. No consumir dosis superiores a las indicadas.\nAdvertencias: venta bajo fórmula médica; no se automedique. Leer indicaciones, contraindicaciones y advertencias en la etiqueta.",
+  "registro": null,
+  "venta_formula": true,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS080",
+  "incluir": false,
+  "motivo": "Dos productos posibles con registros distintos (L-Glutathione 175 y L-Glutathione plus Vitamina C); no se puede saber cuál es el de bodega."
+ },
+ {
+  "codigo": "SIS082",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "logo-7.jpg",
+   "Trypto-Essen-x-100-Capsulas-etiqueta.jpg",
+   "Trypto-Essen-x-100-Capsulas-Millenium-Natural-Systems.jpg"
+  ],
+  "nombre": "Trypto Essen Millenium Natural Systems x 60 Cápsulas",
+  "nombre_corto": "Trypto Essen MNS x60 Cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Trypto Essen es un suplemento dietario en cápsulas de la marca Millenium Natural Systems, con L-triptófano, vitamina B6 y magnesio.\nPresentación: frasco por 60 cápsulas.\nComposición: L-triptófano 100 mg, vitamina B6 10 mg y óxido de magnesio 50 mg.\nModo de uso: adultos, tomar una (1) cápsula al día con una de las comidas.\nAdvertencias: puede causar hipersensibilidad. No consumir en estado de embarazo y lactancia. Mantener fuera del alcance de los niños.",
+  "registro": "SD2017-0004139",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "SIS083",
+  "incluir": false,
+  "motivo": "Una sola publicación, con registro fitoterapéutico sin ficha oficial, rotulada como suplemento y con dosis confusa; texto sin advertencias."
+ },
+ {
+  "codigo": "SIS085",
+  "incluir": false,
+  "motivo": "No hay coincidencia: bodega pide Cardo Mariano 2D x250 ml y los candidatos son una esencia floral con boldo y cápsulas Liv C."
+ },
+ {
+  "codigo": "SIS088",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "logo-7.jpg"
+  ],
+  "nombre": "Vitamin A Plus Vitamin E Natural Systems x 100 Softgels",
+  "nombre_corto": "Vitamina A + E Natural Sys x100",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "suplemento",
+  "descripcion": "Vitamin A Plus Vitamin E es un suplemento dietario en cápsulas blandas de la marca Millenium Natural Systems.\nPresentación: frasco por 100 cápsulas.\nComposición por cápsula: vitamina A 3 mg (10.000 UI), vitamina E 66,66 mg (100 UI) y aceite de cártamo 50 mg.\nAdvertencias: puede causar hipersensibilidad. No consumir en estado de embarazo y lactancia. Mantener fuera del alcance de los niños. Para más información, consultar a su médico o especialista.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS090",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "BCAA-750-mg-x-120-Softgels-infografia.webp"
+  ],
+  "nombre": "BCAA 750 mg Millenium Natural Systems x 120 Softgels",
+  "nombre_corto": "BCAA 750mg MNS x120 Softgels",
+  "presentacion": "Frasco x 120 softgels",
+  "tipo": "suplemento",
+  "descripcion": "BCAA 750 mg es un suplemento dietario de aminoácidos en cápsulas blandas de la marca Millenium Natural Systems.\nPresentación: frasco por 120 softgels.\nComposición: L-leucina, L-isoleucina, L-valina, vitamina C, vitamina B6 y pimienta (fruto en polvo).\nModo de uso: vía oral, antes de las comidas o del entrenamiento, en la dosis indicada en la etiqueta. No consumir dosis superiores a las indicadas.\nAdvertencias: no usar en caso de hipersensibilidad a alguno de sus componentes. Mantener fuera del alcance de los niños, en lugar fresco y seco. No consumir en estado de embarazo y lactancia.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS093",
+  "incluir": false,
+  "motivo": "Bodega no indica sabor y hay vainilla, chocolate y café; riesgo de foto de otra presentación."
+ },
+ {
+  "codigo": "SIS095",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   1,
+   2,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Vitamina B12 + B6 Natural Systems x 100 Softgels",
+  "nombre_corto": "Vitamina B12 + B6 MNS x100 Softgels",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "suplemento",
+  "descripcion": "Vitamin B12 Plus Vitamin B6 (vitamina B12 + vitamina B6) es un suplemento en cápsulas blandas de la marca Natural Systems (Millenium Natural Systems), con vitaminas del complejo B.\nPresentación: frasco por 100 softgels.\nComposición: vitamina B12 y vitamina B6.\nModo de uso: adultos, tomar una cápsula al día con una comida, o la dosis recomendada en el envase.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS098",
+  "incluir": false,
+  "motivo": "Ningún candidato es ácido alfa lipoico (Alphalip)."
+ },
+ {
+  "codigo": "SIS106",
+  "incluir": false,
+  "motivo": "Bodega dice Acid Hyaluronic x60 softgels; las publicaciones son la crema Face Lift en twist caps u otro producto, sin certeza de que sea el mismo."
+ },
+ {
+  "codigo": "SIS107",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "logo-7.jpg"
+  ],
+  "nombre": "Renewh Hair Millenium Natural Systems x 100 Softgels",
+  "nombre_corto": "Renewh Hair MNS x100 Softgels",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "suplemento",
+  "descripcion": "Renewh Hair es un suplemento dietario en cápsulas blandas de la marca Millenium Natural Systems, con biotina, vitamina B6, zinc y selenio.\nPresentación: frasco por 100 softgels.\nComposición: biotina 900 mcg, vitamina B6 50 mg, zinc 40 mg y selenio 50 mcg.\nModo de uso: adultos, tomar 1 cápsula una vez al día.\nAdvertencias: puede causar hipersensibilidad. No consumir en estado de embarazo y lactancia. Mantener fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS108",
+  "incluir": false,
+  "motivo": "Nombre de bodega 'SIL' sin cantidad ni producto identificable."
+ },
+ {
+  "codigo": "SIS110",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "logo-7.jpg"
+  ],
+  "nombre": "St. John's Wort 300 mg Natural Systems x 60 Cápsulas",
+  "nombre_corto": "St John's Wort 300mg MNS x60 Caps",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "St. John's Wort (hierba de San Juan) 300 mg es un producto fitoterapéutico en cápsulas de la marca Millenium Natural Systems.\nPresentación: frasco por 60 cápsulas.\nComposición: extracto seco estandarizado en hipericina de hierba de San Juan, 300 mg.\nModo de uso: según criterio médico.\nAdvertencias: venta bajo fórmula médica. No usar en caso de hipersensibilidad a los componentes, embarazo, lactancia ni en menores de 16 años. Puede producir fotosensibilización; evitar la exposición excesiva al sol. No combinar con medicamentos psiquiátricos. En personas con esquizofrenia puede incitar estados psicóticos.",
+  "registro": null,
+  "venta_formula": true,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "SIS116",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "logo-7.jpg"
+  ],
+  "nombre": "VI Formula With Lutein Natural Systems x 60 Softgels",
+  "nombre_corto": "VI Formula Lutein MNS x60 Softgels",
+  "presentacion": "Frasco x 60 softgels",
+  "tipo": "suplemento",
+  "descripcion": "VI Formula With Lutein es un suplemento dietario en cápsulas blandas de la marca Millenium Natural Systems, con vitaminas, minerales y luteína.\nPresentación: frasco por 60 softgels.\nComposición: vitamina C, vitamina A, vitamina E, niacina, zinc, selenio, arándano, luteína, zeaxantina y mezcla en polvo de brócoli, zanahoria y espinaca.\nModo de uso: adultos, seguir la dosis indicada en la etiqueta, con una comida.\nAdvertencias: puede causar hipersensibilidad. No consumir en estado de embarazo y lactancia. Mantener fuera del alcance de los niños.",
+  "registro": "SD2017-0004129",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "SIS121",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "logo-7.jpg"
+  ],
+  "nombre": "Ginkgo Biloba 120 mg Natural Systems x 100 Softgels",
+  "nombre_corto": "Ginkgo Biloba 120mg MNS x100",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Ginkgo Biloba 120 mg es un producto fitoterapéutico en cápsulas blandas de la marca Millenium Natural Systems.\nPresentación: frasco por 100 softgels.\nComposición: extracto estandarizado de polvo de hojas secas de Ginkgo biloba, 120 mg.\nModo de uso: según indicación médica. No exceder la dosis recomendada.\nAdvertencias: venta bajo fórmula médica; no se automedique. Leer indicaciones, contraindicaciones y advertencias en la etiqueta.",
+  "registro": null,
+  "venta_formula": true,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS125",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "Shilajit-1000-mg-Millenium-Natural-Systems-60-softgels-energia.png"
+  ],
+  "nombre": "Shilajit 1000 mg Natural Systems x 60 Softgels",
+  "nombre_corto": "Shilajit 1000mg Natural Sys x60",
+  "presentacion": "Frasco x 60 softgels",
+  "tipo": "suplemento",
+  "descripcion": "Shilajit 1000 mg es un suplemento en cápsulas blandas de la marca Millenium Natural Systems. El shilajit es una sustancia mineral natural con ácido fúlvico y oligoelementos.\nPresentación: envase con 60 softgels.\nComposición: shilajit 1000 mg por cápsula.\nModo de uso: una cápsula al día, preferiblemente con alimentos, siguiendo la dosis del envase.\nAdvertencias: restringido a mayores de 18 años.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "SIS127",
+  "incluir": false,
+  "motivo": "Bodega pide 1050 g y las publicaciones solo declaran 2,3 lb, sin gramos; confirmar presentación en la etiqueta."
+ },
+ {
+  "codigo": "SIS130",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Silinat Plus Silicio Gotas Natural Systems 60 ml",
+  "nombre_corto": "Silinat Plus Silicio MNS Gotas 60ml",
+  "presentacion": "Frasco gotero x 60 ml",
+  "tipo": "suplemento",
+  "descripcion": "Silinat Plus (Sili Nat Plus) es un suplemento dietario de silicio en gotas, que además declara boro, selenio, zinc y potasio, de la marca Millenium Natural Systems.\nPresentación: frasco por 60 ml.\nComposición por porción de 20 gotas (1 ml): silicio 8,00 mg, boro 1,64 mg, selenio 140,00 mcg, zinc 16,00 mg y potasio 8,60 mg.\nAdvertencias: no consumir en estado de embarazo y lactancia. Mantener el producto fuera del alcance de los niños.",
+  "registro": "SD2018-0004284",
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "JQN005",
+  "incluir": false,
+  "motivo": "La única publicación solo da el extracto de harpagofito y beneficios; no alcanza para 350 caracteres honestos."
+ },
+ {
+  "codigo": "JQN007",
+  "incluir": false,
+  "motivo": "Ninguna publicación declara la composición; el resto son afirmaciones de salud, sin datos para una descripción honesta."
+ },
+ {
+  "codigo": "JQN008",
+  "incluir": false,
+  "motivo": "Es un combo promocional Stomatique + Gastropatique; no hay candidato del combo."
+ },
+ {
+  "codigo": "JQN012",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "jaquin-de-francia-productos.png"
+  ],
+  "nombre": "Cardomarin Jaquin de Francia x 30 Cápsulas",
+  "nombre_corto": "Cardomarin Jaquin 300mg x30 Cápsulas",
+  "presentacion": "Caja blíster x 30 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Cardomarin es un producto fitoterapéutico en cápsulas del laboratorio Jaquin de Francia, elaborado con extracto de cardo mariano.\nPresentación: caja blíster por 30 cápsulas.\nComposición por cápsula: extracto seco estandarizado de cardo mariano (Silybum marianum L.) 300 mg, equivalente a 80 % de silimarina (240 mg), y excipientes c.s.\nModo de uso: tomar 1 cápsula 2 veces al día, preferiblemente antes de las comidas principales, o según indicación médica.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4
+ },
+ {
+  "codigo": "JQN014",
+  "incluir": false,
+  "motivo": "Dos formulaciones distintas bajo el mismo nombre (suplemento con vitamina D y alimento sabor piña) con registros diferentes."
+ },
+ {
+  "codigo": "JQN015",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "CRANBIOTIC-NF-x-100-g-20-porciones-jaquin-de-francia-informacion-nutricional.jpg",
+   "CRANBIOTIC-NF-x-100-g-20-porciones-jaquin-de-francia-ingredientes.jpg"
+  ],
+  "nombre": "Cranbiotic NF Jaquin de Francia x 20 Sobres 100 g",
+  "nombre_corto": "Cranbiotic NF Jaquin x20 Sobres 100g",
+  "presentacion": "Caja x 20 sobres de 5 g (100 g)",
+  "tipo": "alimento",
+  "descripcion": "Cranbiotic NF de Jaquin de Francia es un alimento en polvo con probióticos, prebióticos FOS, frutos rojos y semillas de calabaza.\nPresentación: caja de 100 g con 20 sobres individuales de 5 g, sabor blueberry.\nComposición: 13 tipos de bacterias probióticas con 2.000 millones de UFC por sobre de 5 g, 500 mg de fructooligosacáridos (FOS), arándano, açaí, mora, fresa, uva, cereza acerola, mango y semillas de calabaza.\nModo de uso: preparar el contenido de un sobre en agua o en otra bebida.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4
+ }
+]

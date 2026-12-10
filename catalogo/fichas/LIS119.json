@@ -1,0 +1,18 @@
+{
+  "codigo": "LIS119",
+  "nombre": "Shampoo Ajo y Biotina Lissia x 425 ml",
+  "presentacion": "Frasco x 425 ml",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Shampoo Ajo y Biotina de Lissia, shampoo capilar con ajo y biotina.\nPresentación: 425 ml.\nSegún el fabricante, combina ajo y biotina para hidratar el cabello en cada lavado.\nModo de uso según el fabricante: aplicar sobre el cabello húmedo, masajear el cuero cabelludo de manera circular con la yema de los dedos, enjuagar con abundante agua y repetir cuantas veces sea necesario. Puede complementarse con el acondicionador, la mascarilla y la crema para peinar de la misma línea.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/shampoo-ajo-y-biotina/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.5,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "Registro NSOC22777-23CO sin verificar contra la etiqueta (no es estado con): no incluido."
+}

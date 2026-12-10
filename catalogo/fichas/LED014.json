@@ -1,0 +1,19 @@
+{
+  "codigo": "LED014",
+  "nombre": "Cloruro Magnesio Vit D Ledmar x 30 cap",
+  "presentacion": "Caja x 30 cápsulas",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Cloruro de magnesio con vitamina D3, calcio y fósforo de Ledmar, en cápsulas.\nPresentación: caja x 30 cápsulas.\nComponentes declarados por la fuente: magnesio (cloruro de magnesio), vitamina D3, calcio y fósforo.\nSegún la tienda, es un suplemento dietario a base de magnesio, vitamina D3, calcio y fósforo.\nProducto de la marca Ledmar.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7707016404251-magnesio-vitamina-d3-calcio-fosforo-ledmar-x-30-capsulas/p",
+    "https://secure.carulla.com/cloruro-magnesio-ledmar-vit-d-caj-30-un-102689202-mp/p"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.1,
+  "largo_cm": 14,
+  "ancho_cm": 3,
+  "alto_cm": 10,
+  "estado": "ficha_lista",
+  "nota": "sin dosis ni modo de uso en la fuente; registro INVIMA sin verificar, no incluido; Carulla solo confirma nombre/30 cap; revisión 2: quitada «vía oral» (no está en la fuente)"
+}

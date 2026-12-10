@@ -1,0 +1,36 @@
+{
+  "codigo": "SIS040",
+  "nombre": "Menop Formula Natural Systems x 60 Cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "suplemento",
+  "registro": "SD2019-0000757-R1",
+  "descripcion": "Menop Formula de Millenium Natural Systems es un suplemento dietario en cápsulas con vitaminas A, E y B6, extractos vegetales e isoflavonas de soya.\n\nPresentación: frasco por 60 cápsulas (60 porciones).\n\nCada cápsula contiene, según la tabla Supplement Facts: vitamina A (acetato) 2.500 UI; vitamina E (dl-alfa tocoferil acetato) 6 mg; vitamina B6 (piridoxina HCl) 3 mg; dong quai (Angelica sinensis, raíz en polvo) 75 mg; salvia (Salvia officinalis, hojas en polvo) 50 mg; borraja (Borago officinalis, aceite de semillas) 75 mg; prímula (Oenothera biennis, aceite de semillas) 75 mg; isoflavonas de soya 20 mg (equivalente a 50 mg de proteína de soya al 40 %); uva (Vitis vinifera, extracto seco de fruto) 50 mg. Otros ingredientes: dióxido de silicio, estearato de magnesio vegetal.\n\nModo de uso: adultos, tomar una (1) cápsula al día con una de las comidas principales, como suplemento dietario.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2019-0000757-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-menop-formula-60-capsulas-mns/",
+    "https://tienda.sistemanatural.com/wp-content/uploads/2023/07/Menop-Formula-x-60-Capsulas-etiquets-MNS.jpg",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19981344"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/01/Menop-Formula-x-60-Capsulas-producto-natural-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-menop-formula-60-capsulas-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/07/Menop-Formula-x-60-Capsulas-etiquets-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-menop-formula-60-capsulas-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/04/Menop-Formula-x-60-Capsulas-2.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-menop-formula-60-capsulas-mns/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "Modo de uso tomado de la etiqueta (1 cápsula al día); el texto del sitio oficial dice 1 cápsula dos veces al día. Confirmar con el empaque físico."
+}

@@ -1,0 +1,36 @@
+{
+  "codigo": "HTY121",
+  "nombre": "Coconut Oil 3000 mg Healthy America x 90 Softgels",
+  "presentacion": "Frasco x 90 softgels (cápsulas blandas)",
+  "tipo": "suplemento",
+  "registro": "SD2018-0004153",
+  "descripcion": "Suplemento dietario en cápsulas blandas (softgels) de aceite de coco extra virgen orgánico, marca Healthy America.\n\nPresentación: frasco con 90 cápsulas blandas. Tamaño de la porción: 3 cápsulas blandas. Porciones por envase: 30.\n\nInformación nutricional por porción (3 cápsulas blandas): aceite de coco extra virgen orgánico (Cocos nucifera) (nuez) 3000 mg, es decir 1000 mg por cápsula blanda.\n\nModo de uso: seguir las indicaciones de la etiqueta del envase y no exceder la porción recomendada.\n\nAdvertencia: contiene coco (nuez), según la etiqueta.\n\nFabricado por Robinson Pharma, Inc. (Estados Unidos). Importado y distribuido en Colombia por Healthy America Colombia S.A.S., titular del registro sanitario.\n\nRegistro sanitario INVIMA: SD2018-0004153\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/144829562/ACEITE-DE-COCO-3000MG-X-90-CAPSULAS-BLANDAS",
+    "https://media.falabella.com/falabellaCO/144829564_02",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20127780"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://mktaddi.vteximg.com.br/arquivos/ids/94331301/image-0.png",
+      "pagina": "https://marketplace.addi.com/producto/4070493"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://mktaddi.vteximg.com.br/arquivos/ids/94331298/image-1.png",
+      "pagina": "https://marketplace.addi.com/producto/4070493"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/144829564_02",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/144829562/ACEITE-DE-COCO-3000MG-X-90-CAPSULAS-BLANDAS"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "Composición leída de la etiqueta (imágenes 2 y 3). Modo de uso no legible en las fuentes, se omitió la frecuencia; la porción de etiqueta es 3 cápsulas blandas (3000 mg)."
+}

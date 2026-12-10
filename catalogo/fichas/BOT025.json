@@ -1,0 +1,29 @@
+{
+  "codigo": "BOT025",
+  "nombre": "Osteocalcio con Magnesio y Vit. D3 Botanitas x 90 cáps",
+  "presentacion": "90 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "SD2016-0003960",
+  "descripcion": "Osteocalcio con Magnesio y Vitamina D3 en cápsulas blandas de la marca Botanitas.\nPresentación: 90 cápsulas blandas.\nComposición por cápsula: carbonato de calcio 489,53 mg, equivalente a 195,7 mg de calcio; vitamina D3 0,133 mg, equivalente a 66,5 UI; citrato de magnesio anhidro 36 mg, equivalente a 4,1 mg de magnesio.\nOtros ingredientes: almidón de maíz y gelatina.\n\nRegistro sanitario INVIMA: SD2016-0003960\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://botanitas.com/products/osteocalcio-con-magnesio-y-vitamina-d3-90-capsulas"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/12_0282fa14-7962-4cda-adda-82190f6fa395.jpg?v=1783626085",
+      "pagina": "https://botanitas.com/products/osteocalcio-con-magnesio-y-vitamina-d3-90-capsulas"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/13_2a160b61-3106-4875-b3da-d5de899f5b23.jpg?v=1783626084",
+      "pagina": "https://botanitas.com/products/osteocalcio-con-magnesio-y-vitamina-d3-90-capsulas"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,32 @@
+{
+  "codigo": "BOT055",
+  "nombre": "Jabón Líquido Piel Delicada Botanitas 240 ml",
+  "presentacion": "Frasco x 240 ml con dispensador",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Jabón para piel sensible o delicada de la marca Botanitas, para la limpieza suave de la piel.\nPresentación: frasco de 240 ml con dispensador.\nComposición: aloe vera, hamamelis, manzanilla y caléndula.\nModo de uso: aplicar sobre la piel húmeda durante el baño, masajear suavemente para formar espuma y enjuagar con abundante agua.\nAdvertencias: no usar en caso de hipersensibilidad a los componentes. Evitar el contacto con los ojos; si ocurre, enjuagar con abundante agua.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/jabon-para-piel-sensible/",
+    "https://ecofarma.co/producto/botanitas-jabon-piel-delicada-valvula-fx240gr-vitamina-emielaloe-veramanzanillacalendula/",
+    "https://misnaturales.com/tienda/jabon-piel-sensible-240-gr-botanitas/",
+    "https://molinatural.com/producto/jabon-piel-sensible-240-gr-botanitas/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0584-jabon-piel-sensible-240-gramos-botanitas-1-jabon-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/jabon-piel-sensible-240-gr-botanitas/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/Diseno-sin-titulo-45.png",
+      "pagina": "https://molinatural.com/producto/jabon-piel-sensible-240-gr-botanitas/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

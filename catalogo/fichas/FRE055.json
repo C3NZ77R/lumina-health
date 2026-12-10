@@ -1,0 +1,36 @@
+{
+  "codigo": "FRE055",
+  "nombre": "Crema de Ortiga Natural Freshly x 60 g",
+  "presentacion": "Envase x 60 g",
+  "tipo": "cosmetico",
+  "registro": "NSOC37990-10CO",
+  "descripcion": "Crema de ortiga de Natural Freshly, un cosmético para el cuidado de la piel del rostro, las manos y el cuerpo.\nPresentación: envase de 60 g.\nComposición destacada: extractos de ortiga.\nEfectos cosméticos: hidrata la piel y la deja suave y tersa. Su textura es ligera y de rápida absorción.\nModo de uso: aplicar una pequeña cantidad de crema en la zona deseada y masajear suavemente hasta su total absorción. Usar de 1 a 2 veces al día.\n\nNotificación sanitario INVIMA: NSOC37990-10CO",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/crema-de-ortiga-60-g-natural-freshly-hidratante-y-regeneradora-de-piel/",
+    "https://misnaturales.com/tienda/crema-ortiga-60-gr-natural-freshly/",
+    "https://naturlinecolombia.com.co/inicio/1169-crema-de-ortiga-envios-a-colombia-fco60gr-natural-freshly.html"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/CREMA_DE_ORTIGA_X_60_GR_natural-freshly-cuidado-de-la-piel.webp",
+      "pagina": "https://www.hebevital.com.co/product/crema-de-ortiga-60-g-natural-freshly-hidratante-y-regeneradora-de-piel/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0783-Crema-de-Ortiga-60-gr-Natural-Freshly-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/crema-ortiga-60-gr-natural-freshly/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://naturlinecolombia.com.co/1696-large_default/crema-de-ortiga-envios-a-colombia-fco60gr-natural-freshly.jpg",
+      "pagina": "https://naturlinecolombia.com.co/inicio/1169-crema-de-ortiga-envios-a-colombia-fco60gr-natural-freshly.html"
+    }
+  ],
+  "peso_kg": 0.1,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 8,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

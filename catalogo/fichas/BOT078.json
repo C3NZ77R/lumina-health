@@ -1,0 +1,24 @@
+{
+  "codigo": "BOT078",
+  "nombre": "Remineral con iones Botanitas x 30 sachets",
+  "presentacion": "Caja x 30 sachets, sabor maracuyá",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Remineral con Iones de la marca Botanitas: bebida en polvo de preparación instantánea con sabor a maracuyá, con minerales y electrolitos.\nPresentación: caja x 30 sachets individuales.\nComposición: la fórmula combina sodio, potasio, magnesio y calcio.\nModo de uso: mezclar el contenido de un sobre en agua. Su formato en sobres permite llevarlo al trabajo, al gimnasio o de viaje, sin necesidad de medir cantidades.",
+  "fuentes_descripcion": [
+    "https://www.misvitaminas.com.co/remineral-con-iones-30-sachets-botanitas"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://cdnx.jumpseller.com/mis-vitaminas/image/78484630/Remineral_20Con_20Iones_20botanitas_20mis_20vitaminas.webp",
+      "pagina": "https://www.misvitaminas.com.co/remineral-con-iones-30-sachets-botanitas"
+    }
+  ],
+  "peso_kg": 0.4,
+  "largo_cm": 15,
+  "ancho_cm": 10,
+  "alto_cm": 10,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

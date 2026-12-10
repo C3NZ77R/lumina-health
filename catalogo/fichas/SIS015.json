@@ -1,0 +1,47 @@
+{
+  "codigo": "SIS015",
+  "nombre": "Castaño de Indias 500 mg Natural Systems x60 Cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Castaño de Indias 500 mg de Millenium Natural Systems, producto fitoterapéutico en cápsulas.\nPresentación: frasco por 60 cápsulas.\nComposición: castaño de Indias (Aesculus hippocastanum), 500 mg.\nModo de uso: tomar una cápsula dos veces al día.\nCondición de venta indicada por el distribuidor: venta libre.\nPara más información sobre este producto consulte a su médico o especialista.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/fitoterapeuticos-castano-de-indias-500-mg-60-capsulas-mns/",
+    "https://misnaturales.com/tienda/castano-indias-500-mg-60-capsulas/",
+    "https://molinatural.com/producto/castano-de-indias-500-mg-60-cap-natural-systems/",
+    "https://drogueriaverdeynatural.com/tienda/castano-de-indias-systems/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Castano-De-Indias-500-mg-60-Capsulas.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/fitoterapeuticos-castano-de-indias-500-mg-60-capsulas-mns/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Castano-De-Indias-500-mg-60-capsulas-vista-posteriorwebp.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/fitoterapeuticos-castano-de-indias-500-mg-60-capsulas-mns/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0108-Castano-de-indias-500-mg-millenium-natural-systems-60-cap-misnaturales-tienda-naturista-medellin-colombia.png",
+      "pagina": "https://misnaturales.com/tienda/castano-indias-500-mg-60-capsulas/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/Agregar-un-titulo-23.png",
+      "pagina": "https://molinatural.com/producto/castano-de-indias-500-mg-60-cap-natural-systems/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/Castano-de-Indias-x60Cap-Millenium.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/castano-de-indias-systems/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

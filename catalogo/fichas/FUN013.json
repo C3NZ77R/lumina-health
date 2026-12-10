@@ -1,0 +1,53 @@
+{
+  "codigo": "FUN013",
+  "nombre": "Extracto de Caléndula Gotas Funat 60 ml",
+  "presentacion": "Frasco gotero x 60 ml",
+  "tipo": "fitoterapeutico",
+  "registro": "PFM2021-000148-R2",
+  "descripcion": "Extracto de caléndula en gotas de Funat, solución oral elaborada con flores de caléndula (Calendula officinalis L.).\nPresentación: frasco de gotas por 60 ml.\nComposición: cada ml contiene flores de caléndula (Calendula officinalis L.) 0,20 g, vehículo c.s.p. 1,0 ml.\nModo de uso: adultos, tomar 20 gotas 3 veces al día.\nContraindicaciones y advertencias: hipersensibilidad a los componentes, embarazo y lactancia.\n\nRegistro sanitario INVIMA: PFM2021-000148-R2\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7706849110193-calendula-funat-solucion-oral-gotas-x-60ml/p",
+    "https://funat.co/producto/extracto-de-calendula-60-ml/",
+    "https://misnaturales.com/tienda/calendula-gotas-60-ml-funat/",
+    "https://molinatural.com/producto/calendula-gotas-60-ml-funat/",
+    "https://www.drogueriasanjorge.com/tienda/naturales/otros/extracto-de-calendula-60-ml-funat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/397342/7706849110193_1_Calendula Funat Solucion Oral Gotas X 60ml.jpg.jpg",
+      "pagina": "https://www.locatelcolombia.com/7706849110193-calendula-funat-solucion-oral-gotas-x-60ml/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/397343/7706849110193_2_Calendula Funat Solucion Oral Gotas X 60ml.jpg.jpg",
+      "pagina": "https://www.locatelcolombia.com/7706849110193-calendula-funat-solucion-oral-gotas-x-60ml/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/extractodecalendula60ml_7706849110193_1_1200x1200_MEDICINANATURAL_funat_col.jpg",
+      "pagina": "https://funat.co/producto/extracto-de-calendula-60-ml/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/calendula-extracto-2.jpg",
+      "pagina": "https://funat.co/producto/extracto-de-calendula-60-ml/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0598-calendula-gotas-jarabe-60-ml-funat-1-frasco-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/calendula-gotas-60-ml-funat/"
+    },
+    {
+      "archivo": "6.png",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/Diseno-sin-titulo-2022-12-30T121103.571.png",
+      "pagina": "https://molinatural.com/producto/calendula-gotas-60-ml-funat/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

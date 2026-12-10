@@ -1,0 +1,229 @@
+[
+{
+"codigo": "JQN035",
+"bodega": "KARDIOHOME X30ML SPRAY",
+"laboratorio": "Jaquin",
+"invima": "sin",
+"registro": "",
+"paginas": [
+"https://misnaturales.com/tienda/kardiohome-spray-30-ml-jaquin/",
+"https://www.variedadesel47.co/kardiohome-frasco-x-30-ml-jaquin/",
+"https://farmawell.co/producto/kardiohome-spray-30-ml-jaquin/",
+"https://www.drogueriasanjorge.com/tienda/naturales/kardiohome-gotas-30-ml/"
+],
+"ficha": "catalogo/fichas/JQN035.json"
+},
+{
+"codigo": "JQN041",
+"bodega": "MUJER PLENA X30ML SPRAY",
+"laboratorio": "Jaquin",
+"invima": "sin",
+"registro": "",
+"paginas": [
+"https://misnaturales.com/tienda/mujer-plena-spray-30-ml-jaquin/",
+"https://www.variedadesel47.co/mujer-plena-frasco-x-30-ml-jaquin/",
+"https://molinatural.com/producto/mujer-plena-spray-30-ml-jaquin/",
+"https://farmawell.co/producto/mujer-plena-spray-30-ml-jaquin/"
+],
+"ficha": "catalogo/fichas/JQN041.json"
+},
+{
+"codigo": "LED005",
+"bodega": "ARAWAK ANTIEDAD POTE X60 GR",
+"laboratorio": "Ledmar",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://www.locatelcolombia.com/7707016433589-crema-facial-arawak-antiedad-filtro-solar-x-60g/p"
+],
+"ficha": "catalogo/fichas/LED005.json"
+},
+{
+"codigo": "LED030",
+"bodega": "SUNDARK ADULTOS X12 SACHET",
+"laboratorio": "Ledmar",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://www.drogueriascafam.com.co/gel-facial-y-corporal--1292355/p"
+],
+"ficha": "catalogo/fichas/LED030.json"
+},
+{
+"codigo": "LED031",
+"bodega": "SUNDARK ADULTOS POTE X120 GR",
+"laboratorio": "Ledmar",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://www.locatelcolombia.com/7707016403940-protector-solar-spf60--sundark-adultos-x-120g-1/p",
+"https://www.farmatodo.com.co/producto/211700314-bloaqueador-arawak"
+],
+"ficha": "catalogo/fichas/LED031.json"
+},
+{
+"codigo": "LED032",
+"bodega": "SUNDARK NIÑOS POTE X120 GR",
+"laboratorio": "Ledmar",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://www.locatelcolombia.com/7707016404596-protector-solar-sundark-kids-gel-fps-60-120g/p"
+],
+"ficha": "catalogo/fichas/LED032.json"
+},
+{
+"codigo": "LED033",
+"bodega": "SUNDARK NIÑOS X12 SACHET",
+"laboratorio": "Ledmar",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://www.drogueriascafam.com.co/gel-facial-y-corporal-sundark-1292359/p"
+],
+"ficha": "catalogo/fichas/LED033.json"
+},
+{
+"codigo": "LED034",
+"bodega": "TOSILED FORTE JRB X120 ML",
+"laboratorio": "Ledmar",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://www.farmatodo.com.co/producto/105461938-tosiled-forte-ledmar"
+],
+"ficha": "catalogo/fichas/LED034.json"
+},
+{
+"codigo": "LED035",
+"bodega": "TOSILED JRB X120 ML",
+"laboratorio": "Ledmar",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://www.farmatodo.com.co/producto/105361742-tosiled-jarabe-ledmar"
+],
+"ficha": "catalogo/fichas/LED035.json"
+},
+{
+"codigo": "LIS001",
+"bodega": "ACEITE DE ALMENDRAS LISSIA X115ML",
+"laboratorio": "Lissia",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://lissia.com.co/producto/aceite-de-almendras-y-semillas-de-uva/"
+],
+"ficha": "catalogo/fichas/LIS001.json"
+},
+{
+"codigo": "LIS010",
+"bodega": "CREMA AVENA LISSIA X410ML",
+"laboratorio": "Lissia",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://lissia.com.co/producto/crema-con-avena/"
+],
+"ficha": "catalogo/fichas/LIS010.json"
+},
+{
+"codigo": "LIS016",
+"bodega": "CREMA Q10 DIOR X410ML",
+"laboratorio": "Lissia",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://lissia.com.co/producto/crema-con-coenzima-q10/"
+],
+"ficha": "catalogo/fichas/LIS016.json"
+},
+{
+"codigo": "LIS038",
+"bodega": "TINTES LISSIA 3-0",
+"laboratorio": "Lissia",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://lissia.com.co/producto/tinte-en-crema-castano-oscuro-natural-3-0/"
+],
+"ficha": "catalogo/fichas/LIS038.json"
+},
+{
+"codigo": "LIS039",
+"bodega": "TINTES LISSIA 4-0",
+"laboratorio": "Lissia",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://lissia.com.co/producto/tinte-en-crema-castano-medio-natural-4-0/"
+],
+"ficha": "catalogo/fichas/LIS039.json"
+},
+{
+"codigo": "LIS041",
+"bodega": "TINTES LISSIA 5-0",
+"laboratorio": "Lissia",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://lissia.com.co/producto/tinte-en-crema-castano-claro-natural-5-0/"
+],
+"ficha": "catalogo/fichas/LIS041.json"
+},
+{
+"codigo": "LIS061",
+"bodega": "TINTES LISSIA 8-1",
+"laboratorio": "Lissia",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://lissia.com.co/producto/tinte-en-crema-rubio-claro-gris-8-1/"
+],
+"ficha": "catalogo/fichas/LIS061.json"
+},
+{
+"codigo": "LIS103",
+"bodega": "CREMA PIERNAS CANSADAS X 410ML",
+"laboratorio": "Lissia",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://lissia.com.co/producto/crema-piernas-cansadas/"
+],
+"ficha": "catalogo/fichas/LIS103.json"
+},
+{
+"codigo": "LIS124",
+"bodega": "CREMA ACIDO HIALURONICO *410GR",
+"laboratorio": "Lissia",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://lissia.com.co/producto/crema-con-acido-hialuronico/"
+],
+"ficha": "catalogo/fichas/LIS124.json"
+},
+{
+"codigo": "MRL001",
+"bodega": "AGNUS GOTAS X30 ML",
+"laboratorio": "Mineralin",
+"invima": "sin",
+"registro": "",
+"paginas": [
+"https://tu.mineralin.com.co/producto/oficinal-agnus-castus-30-ml/"
+],
+"ficha": "catalogo/fichas/MRL001.json"
+},
+{
+"codigo": "MRL010",
+"bodega": "CURCUMA X60GR",
+"laboratorio": "Mineralin",
+"invima": "con",
+"registro": "NSA-005172-2018",
+"paginas": [
+"https://tu.mineralin.com.co/producto/curcuma-60-g/"
+],
+"ficha": "catalogo/fichas/MRL010.json"
+}
+]

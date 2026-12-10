@@ -1,0 +1,591 @@
+[
+ {
+  "codigo": "MRL037",
+  "incluir": false,
+  "motivo": "El nombre del producto (Adicciones) y las fichas anuncian uso contra adicciones: publicarlo implica una promesa de salud."
+ },
+ {
+  "codigo": "MRL038",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "Actaea-racemosa-x-60-ml-mineralin-e1734544713829.jpg",
+   "Logo-Laboratorio-Mineralin.png",
+   "Actaea-Racemosa-3D-Medicamento-Homeopatico-simple-x-30ml-Mineralin-1.png"
+  ],
+  "nombre": "Actea Racemosa 3D Mineralin Gotas 30 ml",
+  "nombre_corto": "Actea Racemosa 3D Mineralin Gotas 30ml",
+  "presentacion": "Frasco en gotas x 30 ml",
+  "tipo": "medicamento",
+  "descripcion": "Actea (Actaea racemosa 3D) de Mineralin: medicamento homeopático simple en gotas.\nPresentación: frasco en gotas de 30 ml.\nComposición: extracto de Actaea racemosa, planta conocida también como Cimicifuga racemosa o black cohosh.\nModo de uso: tomar 10 gotas en un pocillo con agua, 3 veces al día, preferiblemente antes de las comidas o según indicación profesional.\nCondición de venta indicada por el laboratorio: venta libre.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "MRL039",
+  "incluir": false,
+  "motivo": "Sin modo de uso ni advertencias para 350 caracteres honestos, y las tiendas publican composiciones distintas (simple frente a compuesta)."
+ },
+ {
+  "codigo": "MRL040",
+  "incluir": false,
+  "motivo": "Ningún candidato se llama Té Roro; son tés verdes de otros sabores."
+ },
+ {
+  "codigo": "MRL041",
+  "incluir": false,
+  "motivo": "Ningún candidato es Sueño en cápsulas x60; solo esencia líquida y otros productos."
+ },
+ {
+  "codigo": "MRL042",
+  "incluir": false,
+  "motivo": "Ningún candidato es Ansiedad en cápsulas x60; solo esencia líquida y otros productos."
+ },
+ {
+  "codigo": "MRL044",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Espino Albar (Crataegus) Mineralin Gotas 30 ml",
+  "nombre_corto": "Espino Albar Crataegus Mineralin 30ml",
+  "presentacion": "Frasco en gotas x 30 ml",
+  "tipo": "medicamento",
+  "descripcion": "Espino Albar (Crataegus) de la marca Mineralin, en gotas para tomar por vía oral.\nPresentación: frasco en gotas por 30 ml.\nComposición: Crataegus oxyacanthoides (espino albar) 3D.\nModo de uso: tomar 10 gotas en agua, 3 veces al día. El laboratorio sugiere tomarlas media hora antes de las comidas.\nCondición de venta indicada por el laboratorio: venta libre.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "MRL045",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Fibramin Psyllium Mineralin Sabor Naranja 200 g",
+  "nombre_corto": "Fibramin Psyllium Mineralin 200g",
+  "presentacion": "Bolsa x 200 g, sabor naranja",
+  "tipo": "alimento",
+  "descripcion": "Fibramin Psyllium de Mineralin: alimento en polvo a base de chía y psyllium, elaborado por Laboratorios Mineralin.\nPresentación: bolsa x 200 g, sabor naranja.\nIngredientes: chía, psyllium, carbonato de magnesio, cúrcuma, tomillo, sabor naranja idéntico al natural, ácido cítrico (acidulante) y estevia (edulcorante).\nModo de uso: consumo por vía oral.",
+  "registro": "NSA-003673-2017",
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 14,
+  "ancho_cm": 6,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "MRL047",
+  "incluir": false,
+  "motivo": "Único candidato de cápsulas x100 sin composición con cantidades ni modo de uso completo; no alcanza para una descripción honesta."
+ },
+ {
+  "codigo": "MRL048",
+  "incluir": false,
+  "motivo": "Único candidato casi solo con promesas de salud; sin composición ni modo de uso."
+ },
+ {
+  "codigo": "MRL049",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "Te-Verde-Limon-Y-Te-Matcha-polvo-x-300g-Mineralin-1.png"
+  ],
+  "nombre": "Té Verde Limón y Té Matcha Mineralin 300 g",
+  "nombre_corto": "Té Verde Matcha Limón Mineralin 300g",
+  "presentacion": "Polvo x 300 g, sabor limón",
+  "tipo": "alimento",
+  "descripcion": "Té Verde Limón y Té Matcha de Mineralin: mezcla en polvo lista para preparar.\nPresentación: 300 g en polvo.\nIngredientes principales: almidón hidrolizado de maíz, aroma limón (idéntico al natural), extracto de té verde, extracto de té matcha, ácido cítrico (conservante) y ácido ascórbico (antioxidante).\nModo de uso: mezclar una cucharadita en agua caliente o fría y consumir una o dos veces al día, preferiblemente en la mañana.",
+  "registro": "NSA-0018140-2024",
+  "venta_formula": false,
+  "peso_kg": 0.4,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 15
+ },
+ {
+  "codigo": "MRL050",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "Logo-Laboratorio-Mineralin.png"
+  ],
+  "nombre": "Hierba de San Juan Hypericum Mineralin 30 ml",
+  "nombre_corto": "Hypericum San Juan Mineralin Gotas 30ml",
+  "presentacion": "Frasco en gotas x 30 ml",
+  "tipo": "medicamento",
+  "descripcion": "Hierba de San Juan (Hypericum) de la marca Mineralin, en gotas.\nPresentación: frasco por 30 ml.\nComposición: Hypericum perforatum sp.\nModo de uso: tomar 10 gotas 3 veces al día, media hora antes de las comidas.\nCondición de venta indicada por el laboratorio: venta libre.\nAdvertencias: la hierba de San Juan puede causar muchas interacciones graves con medicamentos de venta bajo prescripción, otras hierbas o suplementos. Si usa cualquier medicamento, consulte con un profesional de la salud o farmaceuta antes de tomarla.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "MRL052",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "Logo-Laboratorio-Mineralin.png"
+  ],
+  "nombre": "Gel Árnica y Apitoxina Mineralin 60 g",
+  "nombre_corto": "Gel Árnica y Apitoxina Mineralin 60g",
+  "presentacion": "Gel x 60 g",
+  "tipo": "cosmetico",
+  "descripcion": "Gel corporal hidratante de árnica y apitoxina de la marca Mineralin, elaborado por Laboratorios Mineralin.\nPresentación: gel de 60 g.\nComposición: árnica y apitoxina. El veneno de abeja contiene sustancias como melitina, fosfolipasa y apamina.\nModo de uso: aplicación tópica, directamente sobre la piel.\nAdvertencias: la apitoxina es un derivado del veneno de abeja.",
+  "registro": "NSOC40268-25CO",
+  "venta_formula": false,
+  "peso_kg": 0.1,
+  "largo_cm": 5,
+  "ancho_cm": 5,
+  "alto_cm": 16
+ },
+ {
+  "codigo": "MRL053",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "Arnica-apitoxina-gel-Mineralin.jpg"
+  ],
+  "nombre": "Gel Árnica y Apitoxina Mineralin 120 g",
+  "nombre_corto": "Gel Árnica y Apitoxina Mineralin 120g",
+  "presentacion": "Gel x 120 g",
+  "tipo": "cosmetico",
+  "descripcion": "Gel corporal hidratante de árnica y apitoxina de la marca Mineralin, elaborado por Laboratorios Mineralin.\nPresentación: gel de 120 g.\nComposición: árnica y apitoxina. El veneno de abeja contiene sustancias como melitina, fosfolipasa y apamina.\nModo de uso: aplicar cantidad suficiente sobre la piel después del baño o a cualquier hora del día, con movimientos circulares suaves hasta que se absorba completamente.\nAdvertencias: la apitoxina es un derivado del veneno de abeja.",
+  "registro": "NSOC40268-25CO",
+  "venta_formula": false,
+  "peso_kg": 0.18,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 18
+ },
+ {
+  "codigo": "MRL055",
+  "incluir": false,
+  "motivo": "Los candidatos de la cantidad exacta solo declaran el nombre de la sal; sin datos para 350 caracteres."
+ },
+ {
+  "codigo": "MRL056",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "Logo-Laboratorio-Mineralin.png"
+  ],
+  "nombre": "Pulsatilla 3D Mineralin Gotas 30 ml",
+  "nombre_corto": "Pulsatilla 3D Mineralin Gotas 30ml",
+  "presentacion": "Frasco en gotas x 30 ml",
+  "tipo": "medicamento",
+  "descripcion": "Pulsatilla 3D de la marca Mineralin, en gotas para tomar por vía oral.\nPresentación: gotas en frasco de 30 ml.\nComposición: Pulsatilla sp., en dilución 3D.\nModo de uso: tomar 10 gotas 3 veces al día, media hora antes de las comidas.\nCondición de venta indicada por el laboratorio: venta libre.\nAdvertencias: para más información consulte a su médico o especialista.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "MRL057",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Hierba de San Juan Hypericum Mineralin 30 ml",
+  "nombre_corto": "Hypericum San Juan Mineralin Gotas 30ml",
+  "presentacion": "Frasco en gotas x 30 ml",
+  "tipo": "medicamento",
+  "descripcion": "Hierba de San Juan (Hypericum) de la marca Mineralin, en gotas.\nPresentación: frasco por 30 ml.\nComposición: Hypericum perforatum sp.\nModo de uso: tomar 10 gotas 3 veces al día, media hora antes de las comidas.\nCondición de venta indicada por el laboratorio: venta libre.\nAdvertencias: la hierba de San Juan puede causar muchas interacciones graves con medicamentos de venta bajo prescripción, otras hierbas o suplementos. Si usa cualquier medicamento, consulte con un profesional de la salud o farmaceuta antes de tomarla.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "MRL058",
+  "incluir": false,
+  "motivo": "Condición de venta contradictoria: una tienda indica venta bajo fórmula médica y el laboratorio venta libre."
+ },
+ {
+  "codigo": "MRL059",
+  "incluir": false,
+  "motivo": "Único candidato de gotas x30 ml solo declara cloruro de magnesio; los demás son cápsulas. Datos insuficientes."
+ },
+ {
+  "codigo": "MRL062",
+  "incluir": false,
+  "motivo": "Candidatos de cápsulas x60 sin modo de uso ni advertencias; no alcanza para 350 caracteres honestos."
+ },
+ {
+  "codigo": "MRL068",
+  "incluir": false,
+  "motivo": "Ningún candidato es Silimarina en blíster de 30 cápsulas; solo gotas."
+ },
+ {
+  "codigo": "BIO002",
+  "incluir": false,
+  "motivo": "Ningún candidato identifica con composición la versión Adultos: hay genérico, con calostro y Kids."
+ },
+ {
+  "codigo": "BIO003",
+  "incluir": false,
+  "motivo": "Candidatos Kids sin composición ni modo de uso concretos."
+ },
+ {
+  "codigo": "BIO005",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Clorofila Líquida Biopronat 500 ml",
+  "nombre_corto": "Clorofila Líquida Biopronat 500ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "descripcion": "Clorofila Líquida de Biopronat: bebida en presentación líquida.\nPresentación: frasco de 500 ml.\nIngredientes declarados: té verde, espinaca, spirulina y vitaminas B1, B6 y B12. Endulzada con stevia, sin azúcar añadida. Sabor a clorofila.\nModo de uso: agitar antes de usar. Tomar 1 o 2 cucharadas (15 ml) disueltas en un vaso de agua (200 ml), una o dos veces al día. Se puede tomar fría o al tiempo.\nConservación: mantener refrigerada una vez abierta.",
+  "registro": "RSA-003386-2017",
+  "venta_formula": false,
+  "peso_kg": 0.65,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 22
+ },
+ {
+  "codigo": "BIO006",
+  "incluir": false,
+  "motivo": "Las tiendas publican fórmulas distintas para Colágeno 700 g (soya, arroz y suero, maltodextrina); no se sabe cuál es."
+ },
+ {
+  "codigo": "BIO007",
+  "incluir": true,
+  "candidatos": [
+   0,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "image-3-scaled-11.jpg",
+   "image-2-scaled-9.jpg",
+   "image-1-scaled-10.jpg"
+  ],
+  "nombre": "Colágeno Hidrolizado Líquido Biopronat 500 ml",
+  "nombre_corto": "Colágeno Líquido Biopronat 500ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "descripcion": "Colágeno Hidrolizado Líquido de Biopronat: bebida nutricional concentrada.\nPresentación: frasco de 500 ml, sabor uva.\nComposición: colágeno hidrolizado, adicionado con vitamina E, vitamina D, biotina y calcio. Endulzado con estevia.\nModo de uso: agitar muy bien antes de servir. Disolver 2 cucharadas (30 ml) en un vaso de agua o jugo y consumir una vez al día.\nAdvertencias: producto endulzado con estevia.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.65,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 22
+ },
+ {
+  "codigo": "BIO008",
+  "incluir": false,
+  "motivo": "Composiciones contradictorias entre tiendas (base de proteína de soya frente a base de maltodextrina)."
+ },
+ {
+  "codigo": "BIO009",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Cranberry Líquido Biopronat 500 ml",
+  "nombre_corto": "Cranberry Líquido Biopronat 500ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "descripcion": "Cranberry de Biopronat: bebida concentrada en jarabe a base de arándano rojo (cranberry).\nPresentación: jarabe líquido x 500 ml.\nComposición: arándano rojo (cranberry), vitamina C y zinc.\nModo de uso: agitar bien antes de usar. Tomar una copa dosificadora (30 ml) una o dos veces al día, sola o disuelta en agua o jugo.\nConservación: mantener refrigerado.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.65,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 22
+ },
+ {
+  "codigo": "BIO010",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Factorvit Biopronat Sabor Vainilla 700 g",
+  "nombre_corto": "Factorvit Biopronat Vainilla 700g",
+  "presentacion": "Polvo x 700 g, sabor vainilla",
+  "tipo": "alimento",
+  "descripcion": "Factorvit de Laboratorios Biopronat: alimento en polvo con proteína de suero y calostro bovino.\nPresentación: 700 g, sabor vainilla.\nComposición: harina de arroz, proteína de suero concentrada, calostro bovino, vitaminas A, D3, E, C y complejo B, minerales como calcio, fósforo, hierro, zinc y selenio, betaglucanos de Ganoderma lucidum, hongo shiitake y amalaki en polvo. Edulcorado con stevia.\nModo de uso: agregar 2 cucharadas (30 g aprox.) a un vaso de agua o leche y mezclar en licuadora o batidora hasta disolver. Tomar 1 a 2 veces al día.",
+  "registro": "RSA-0032379-2024",
+  "venta_formula": false,
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18
+ },
+ {
+  "codigo": "BIO013",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "WhatsApp-Image-2024-02-06-at-6.13.20-PM.jpeg",
+   "WhatsApp-Image-2024-02-06-at-11.08.55-AM.jpeg"
+  ],
+  "nombre": "Moringa Líquida Biopronat 500 ml",
+  "nombre_corto": "Moringa Líquida Biopronat 500ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "descripcion": "Moringa Líquida de Biopronat: suplemento alimenticio líquido elaborado con extracto de moringa.\nPresentación: frasco de 500 ml.\nIngredientes declarados: moringa, hierro y zinc.\nModo de uso: agitar bien antes de usar. Tomar una copa dosificadora (aprox. 30 ml) una o dos veces al día, sola o disuelta en agua o jugo. También se puede agregar a bebidas o comidas.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.65,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 22
+ },
+ {
+  "codigo": "BIO014",
+  "incluir": false,
+  "motivo": "Candidatos de 700 g con texto cortado: sin composición completa ni modo de uso."
+ },
+ {
+  "codigo": "BIO017",
+  "incluir": false,
+  "motivo": "Composiciones contradictorias entre tiendas (vitamina C; biotina y niacina; Colafish con suero, aloe y cúrcuma)."
+ },
+ {
+  "codigo": "BIO018",
+  "incluir": false,
+  "motivo": "Única composición viene de una tienda y contradice lo publicado para la misma línea; la otra publicación no describe la fórmula."
+ },
+ {
+  "codigo": "BIO019",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Bio Fimicol Fibra con Estevia Biopronat 450 g",
+  "nombre_corto": "Fimicol Fibra Estevia Biopronat 450g",
+  "presentacion": "Bolsa doypack x 450 g, sabor limón",
+  "tipo": "alimento",
+  "descripcion": "Bio Fimicol con Estevia de Biopronat: producto alimenticio en polvo para adultos y niños mayores de 5 años.\nPresentación: bolsa doypack x 450 g.\nComposición: linaza en polvo, spirulina en polvo, semilla de chía en polvo, germen de trigo, konjac en polvo, psyllium, limón, fibra de manzana verde, probióticos, sabor a limón idéntico al natural, té verde en polvo, sulfato de magnesio y benzoato de sodio.\nModo de uso: mezclar 2 cucharadas en un vaso de agua o jugo y consumir inmediatamente.\nAdvertencias: mantener fuera del alcance de los niños. No consumir en caso de hipersensibilidad a alguno de sus componentes. Consumir antes de la fecha de vencimiento. Una vez abierto, conservar bien cerrado en lugar fresco, seco y sin exposición a la luz.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.55,
+  "largo_cm": 18,
+  "ancho_cm": 8,
+  "alto_cm": 25
+ },
+ {
+  "codigo": "BIO020",
+  "incluir": false,
+  "motivo": "Sin composición ni modo de uso completo en el único candidato."
+ },
+ {
+  "codigo": "BIO021",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Natrunmax Biopronat Polvo 700 g",
+  "nombre_corto": "Natrunmax Biopronat 700g",
+  "presentacion": "Polvo x 700 g",
+  "tipo": "alimento",
+  "descripcion": "NatrunMax de Biopronat: suplemento alimenticio en polvo para preparar como malteada.\nPresentación: tarro x 700 g.\nComposición declarada: jalea real, noni, polen, omega 3-6-9 (EPA y DHA), vitaminas y minerales.\nModo de uso: disolver 1 medida (aproximadamente 30 g) en un vaso de agua, leche o la bebida de su preferencia. Consumir 1 vez al día o según la recomendación de un profesional de la salud.\nAdvertencias: no consumir en caso de hipersensibilidad a alguno de sus componentes.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18
+ },
+ {
+  "codigo": "BIO023",
+  "incluir": false,
+  "motivo": "Sin modo de uso ni advertencias; no alcanza para 350 caracteres honestos."
+ },
+ {
+  "codigo": "BIO024",
+  "incluir": true,
+  "candidatos": [
+   0,
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "XL-S Spirulina y Té Verde Biopronat 700 g",
+  "nombre_corto": "XL-S Spirulina Té Verde Biopronat 700g",
+  "presentacion": "Polvo x 700 g",
+  "tipo": "alimento",
+  "descripcion": "XL-S Spirulina y Té Verde de Biopronat: suplemento alimenticio en polvo.\nPresentación: 700 g.\nComposición: proteína de suero, harina de konjac, spirulina, té verde y picolinato de cromo, con un complejo de 12 vitaminas y 6 minerales.\nModo de uso: disolver una porción, según la indicación del envase, en un vaso con agua o bebida vegetal. Consumir según la indicación del envase o de un profesional de la salud.",
+  "registro": "RSA-0032379-2024",
+  "venta_formula": false,
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18
+ },
+ {
+  "codigo": "BIO027",
+  "incluir": false,
+  "motivo": "Los textos de 500 ml están cortados: sin composición completa ni modo de uso."
+ },
+ {
+  "codigo": "BIO028",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "FactorVit Advance Biopronat 1000 g",
+  "nombre_corto": "FactorVit Advance Biopronat 1000g",
+  "presentacion": "Tarro x 1000 g",
+  "tipo": "alimento",
+  "descripcion": "FactorVit Advance de Biopronat: suplemento en polvo con calostro bovino, hongos y colágeno.\nPresentación: tarro x 1000 g.\nPrincipales componentes: calostro bovino, Ganoderma lucidum (betaglucanos), hongo shiitake, colágeno hidrolizado, L-glutamina y omega 3, 6 y 9.\nModo de uso: mezclar una cucharada dosificadora (20 g) en un vaso de leche, agua o jugo durante 1 minuto, en licuadora o batidora. Consumir una o dos veces al día.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 1.2,
+  "largo_cm": 15,
+  "ancho_cm": 15,
+  "alto_cm": 22
+ },
+ {
+  "codigo": "BIO034",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "image-12-scaled-5.jpg",
+   "image-14-scaled-8.jpg",
+   "image-13-scaled-8.jpg"
+  ],
+  "nombre": "Bioprosure +50 Biopronat Adulto Mayor 1000 g",
+  "nombre_corto": "Bioprosure +50 Biopronat 1000g",
+  "presentacion": "Frasco x 1000 g",
+  "tipo": "alimento",
+  "descripcion": "Bioprosure +50 de Biopronat: suplemento nutricional en polvo formulado para complementar la alimentación de adultos mayores de 50 años.\nPresentación: frasco x 1000 g.\nComponentes principales: calostro bovino, moringa, maca, yacón y vitamina C. Aporta además proteínas, vitaminas y minerales.\nModo de uso: disolver 2 cucharadas (aprox. 20 g) en agua, leche o batido. Consumir una o dos veces al día según necesidad o recomendación profesional.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 1.2,
+  "largo_cm": 15,
+  "ancho_cm": 15,
+  "alto_cm": 22
+ },
+ {
+  "codigo": "BIO035",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Complejo B + Zinc Biopronat 60 Cápsulas Blandas",
+  "nombre_corto": "Complejo B + Zinc Biopronat x60 Softgel",
+  "presentacion": "60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Complejo B + Zinc de Biopronat: suplemento dietario con vitaminas del complejo B y zinc.\nPresentación: 60 cápsulas blandas.\nComposición declarada: tiamina (vitamina B1) 50 mg, riboflavina (vitamina B2) 20 mg, piridoxina (vitamina B6) 100 mg, niacinamida 30 mg, ácido fólico 800 mcg, cianocobalamina (vitamina B12) 6 mcg y zinc 30 mg.\nModo de uso: vía de administración oral. Tomar 2 cápsulas al día.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "BIO036",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Omega 3 1000 mg Biopronat 60 Cápsulas Blandas",
+  "nombre_corto": "Omega 3 1000mg Biopronat x60 Softgel",
+  "presentacion": "60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Omega 3 1000 mg de la marca Biopronat: aceite de pescado en cápsulas blandas.\nPresentación: 60 cápsulas blandas.\nComposición: aceite de pescado (arenque del Pacífico) 1000 mg, gelatina, glicerina y agua purificada.\nLos ácidos grasos omega 3 son un tipo de grasa poliinsaturada que se obtiene de la alimentación; algunos pescados son sus mejores fuentes y también se encuentran en alimentos vegetales.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "BIO037",
+  "incluir": false,
+  "motivo": "Texto cortado: sin composición, cantidades ni modo de uso."
+ },
+ {
+  "codigo": "BIO038",
+  "incluir": false,
+  "motivo": "Texto cortado: sin composición completa ni modo de uso."
+ }
+]

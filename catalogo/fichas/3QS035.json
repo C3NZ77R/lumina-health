@@ -1,0 +1,24 @@
+{
+  "codigo": "3QS035",
+  "nombre": "Colágeno Hidrolizado Marino Líquido 3Q 1000 ml",
+  "presentacion": "Líquido x 1000 ml, sabor frutos rojos",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Colágeno hidrolizado de origen marino de la marca 3Q, en presentación líquida. La fórmula incluye además péptidos de colágeno bovino.\nPresentación: 1000 ml, 50 porciones. Sabor artificial a frutos rojos.\nComposición declarada: péptidos de colágeno bovino (3.200 mg), colágeno hidrolizado de origen marino (3.200 mg), cúrcuma en polvo (2.900 mg), fruto de uva, Vitis vinifera (2,5 ml), semillas de chía en polvo (1.000 mg), resveratrol (9 mg) y biotina (295 μg).\nLa fórmula también incluye vitaminas E y C, ácido fólico, niacina y cloruro de magnesio.",
+  "fuentes_descripcion": [
+    "https://alimenticios3q.com/producto/colageno-hidrolizado-de-origen-marino/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://alimenticios3q.com/wp-content/uploads/2025/08/DSC1994.jpg",
+      "pagina": "https://alimenticios3q.com/producto/colageno-hidrolizado-de-origen-marino/"
+    }
+  ],
+  "peso_kg": 1.2,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 26,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

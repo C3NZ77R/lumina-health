@@ -1,0 +1,20 @@
+{
+  "codigo": "FUN065",
+  "nombre": "Estevia Funat 250 Tabletas",
+  "presentacion": "Envase x 250 tabletas",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Estevia Funat en tabletas, endulzante natural a base de stevia que reemplaza el azúcar.\nPresentación: 250 tabletas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.misvitaminas.com.co/estevia-endulzante-natural-funat-250-tabletas",
+    "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/alimento-endulzantes/estevia-250-tabletas-funat/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

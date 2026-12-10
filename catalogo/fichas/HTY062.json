@@ -1,0 +1,34 @@
+{
+  "codigo": "HTY062",
+  "nombre": "Neuro Serine Elite Healthy America x 30 softgels",
+  "presentacion": "30 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "SD2014-0001864-R1",
+  "descripcion": "Suplemento dietario en cápsulas blandas Neuro Serine Elite, con fosfatidilserina, de la marca Healthy America.\nPresentación: 30 cápsulas blandas.\nComposición por cápsula: extracto estandarizado de lecitina de soya (25% de fosfatidilserina) 400 mg, equivalente a 100 mg de fosfatidilserina; vitamina E 0,67 mg.\nModo de uso: solo adultos. Tomar 1 cápsula blanda dos veces al día. Tomar este suplemento una hora después de tomar medicamentos. No exceder la porción recomendada.\nAdvertencias: No consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2014-0001864-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/neuro-serine-elite™-phosphatidylserine-100mg-30-softgels"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/835-1_NEURO_SERINE_ELITE_30_CAPSULAS_BLANDAS1.jpg",
+      "pagina": "https://healthy-america.com.co/products/neuro-serine-elite™-phosphatidylserine-100mg-30-softgels"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/835-2_NEURO_SERINE_ELITE_30_CAPSULAS_BLANDAS2.jpg",
+      "pagina": "https://healthy-america.com.co/products/neuro-serine-elite™-phosphatidylserine-100mg-30-softgels"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/835-3_NEURO_SERINE_ELITE_30_CAPSULAS_BLANDAS3.jpg",
+      "pagina": "https://healthy-america.com.co/products/neuro-serine-elite™-phosphatidylserine-100mg-30-softgels"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

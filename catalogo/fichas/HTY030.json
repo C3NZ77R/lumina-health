@@ -1,0 +1,34 @@
+{
+  "codigo": "HTY030",
+  "nombre": "Energyton Healthy America x 30 cápsulas blandas",
+  "presentacion": "30 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Suplemento dietario en cápsulas blandas Energyton de la marca Healthy America.\nPresentación: 30 cápsulas blandas.\nComposición por cápsula: betacaroteno 3 mg; vitamina C 100 mg; vitamina D3 200 UI; vitamina E 150 mg; tiamina 25 mg; riboflavina 20 mg; niacinamida 17,5 mg; vitamina B6 25 mg; ácido fólico 0,2 mg; vitamina B12 25 mcg; biotina 25 mcg; pantotenato de calcio 25 mg; carbonato de calcio 94 mg; fumarato ferroso 22,8 mg; gluconato de cobre 7,1 mg; fosfato dicálcico 109,8 mg; óxido de magnesio 41,4 mg; gluconato de manganeso 40 mg; citrato de potasio 39,2 mg; levadura de selenio 6,25 mcg; citrato de zinc 23,45 mg; bitartrato de colina 22,7 mg; inositol 25 mcg; ácido paraaminobenzoico 12,5 mg; bioflavonoides cítricos 15 mg; boro quelado 10 mg.\nModo de uso: solo adultos. Tomar 2 cápsulas blandas al día con los alimentos. No tomar durante la primera hora de tomar medicamentos. No exceder la porción recomendada.\nAdvertencias: No usar si sufre de convulsiones. No consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/energyton™-enhance-physical-and-mental-performance-30-softgels"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1979-1_ENERGYTON_30_CAPSULAS_BLANDAS_ENERGIZANTE.jpg",
+      "pagina": "https://healthy-america.com.co/products/energyton™-enhance-physical-and-mental-performance-30-softgels"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1979-2_ENERGYTON_30_CAPSULAS_BLANDAS_ENERGIZANTE.jpg",
+      "pagina": "https://healthy-america.com.co/products/energyton™-enhance-physical-and-mental-performance-30-softgels"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1979-3_ENERGYTON_30_CAPSULAS_BLANDAS_ENERGIZANTE.jpg",
+      "pagina": "https://healthy-america.com.co/products/energyton™-enhance-physical-and-mental-performance-30-softgels"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

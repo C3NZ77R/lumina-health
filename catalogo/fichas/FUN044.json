@@ -1,0 +1,41 @@
+{
+  "codigo": "FUN044",
+  "nombre": "Antax Caléndula masticable Funat blíster x 10 tabletas",
+  "presentacion": "Blíster x 10 tabletas masticables",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Antax caléndula masticable de la marca Funat, producto fitoterapéutico en tabletas.\nPresentación: blíster por 10 tabletas masticables.\nComposición: cada tableta contiene 100 mg de extracto hidroalcohólico de flores de caléndula 5:1, equivalente a 500 mg de flor de caléndula.\nModo de uso: la dosis recomendada es tomar 1 tableta 3 veces al día, masticada.\nCondición de venta: producto de venta libre.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/antax-masticable-tabletas-funat/",
+    "https://funat.co/producto/antax-calendula-masticable-10-tabletas/",
+    "https://www.drogueriasanjorge.com/tienda/naturales/antax-calendula-masticable-10-tabletas-funat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/04/Antax-calendula-masticable-10-tabletas-e1734548185781.webp",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/antax-masticable-tabletas-funat/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://funat.co/wp-content/uploads/2021/07/antax-masticable.png",
+      "pagina": "https://funat.co/producto/antax-calendula-masticable-10-tabletas/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/antax-calendula-blister-2.jpg",
+      "pagina": "https://funat.co/producto/antax-calendula-masticable-10-tabletas/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/2024/04/ANTAX-CALENDULA-MASTICABLE-10-TABLETAS-FUNAT-2.png",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/naturales/antax-calendula-masticable-10-tabletas-funat/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

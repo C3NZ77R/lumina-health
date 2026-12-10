@@ -1,0 +1,41 @@
+{
+  "codigo": "FRE116",
+  "nombre": "Jabón en Barra Miel de Abeja Natural Freshly 90 g",
+  "presentacion": "Barra de 90 g",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Jabón en barra de miel de abeja de la marca Natural Freshly, para rostro y cuerpo.\nPresentación: barra de 90 g.\nComposición destacada: miel de abejas.\nCaracterísticas cosméticas: limpia sin resecar, remueve impurezas, hidrata y suaviza la piel. Es biohidratante, de fragancia frutal y libre de alcohol. No testeado en animales.\nModo de uso: humedezca la piel con agua tibia, frote el jabón hasta generar espuma, masajee suavemente y enjuague con abundante agua. De uso diario.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/145444256/jabon-en-barra-miel-de-abejas-x-90-gr",
+    "https://www.hebevital.com.co/product/jabon-miel-abeja-natural-freshly/",
+    "https://misnaturales.com/tienda/jabon-barra-miel-abeja-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "4.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0661-jabon-en-barra-miel-de-abeja-1-jabon-natural-freshly-1-jabon-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/jabon-barra-miel-abeja-natural-freshly/"
+    },
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/145444257_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/145444256/jabon-en-barra-miel-de-abejas-x-90-gr"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/145444257_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/145444256/jabon-en-barra-miel-de-abejas-x-90-gr"
+    },
+    {
+      "archivo": "3.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/JABON_DE_MIEL_DE_ABEJA-natural-freshly.webp",
+      "pagina": "https://www.hebevital.com.co/product/jabon-miel-abeja-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 10,
+  "ancho_cm": 8,
+  "alto_cm": 3,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow) | fotos: Duda: el color del jabón varía entre fotos (vinotinto en 1, café oliva en 4)."
+}

@@ -1,0 +1,25 @@
+{
+  "codigo": "NLB003",
+  "nombre": "Grupo B NT Labs 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Grupo B de NT Labs, bebida con complejo B, malta y vitaminas.\nPresentación: 500 ml.\nIngredientes mencionados: malta y vitaminas B2 (riboflavina), B3 (niacina) y B6 (piridoxina).\nModo de uso: 2 copas dosificadoras, dos veces al día.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/grupo-b-nt-labs-500ml/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/grupo-b-nt-labs-bienestar-jarabe.jpg",
+      "pagina": "https://www.hebevital.com.co/product/grupo-b-nt-labs-500ml/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

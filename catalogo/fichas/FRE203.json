@@ -1,0 +1,35 @@
+{
+  "codigo": "FRE203",
+  "nombre": "Agua Micelar Natural Freshly 80 ml",
+  "presentacion": "Frasco x 80 ml",
+  "tipo": "cosmetico",
+  "registro": "NSOC11116-21CO",
+  "descripcion": "Agua micelar de la marca Natural Freshly para la limpieza y el aseo de la piel del rostro.\nPresentación: frasco por 80 ml.\nComposición: contiene aloe vera, rosas, caléndula, salvia y pepino.\nCaracterísticas: humectante, con fragancia floral y fresca, sin alcohol, para todo tipo de piel. De uso unisex.\nModo de uso: uso diario en el rostro, una vez al día.\nRecomendado para mayores de 18 años.\n\nNotificación sanitario INVIMA: NSOC11116-21CO",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/agua-micelar-natural-freshly/",
+    "https://www.falabella.com.co/falabella-co/product/156344054/agua-micelar-para-limpieza-y-aseo-de-la-piel-x-80ml-n-f"
+  ],
+  "imagenes": [
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/156344055_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/156344054/agua-micelar-para-limpieza-y-aseo-de-la-piel-x-80ml-n-f"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/156344055_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/156344054/agua-micelar-para-limpieza-y-aseo-de-la-piel-x-80ml-n-f"
+    },
+    {
+      "archivo": "1.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/10/AGUA-MICELAR-NATURAL-FRESHLY-X-80-ML-2.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/agua-micelar-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 5,
+  "ancho_cm": 5,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

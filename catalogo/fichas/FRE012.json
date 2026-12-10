@@ -1,0 +1,32 @@
+{
+  "codigo": "FRE012",
+  "nombre": "Aceite Masajes Naranja Amarga y Caléndula 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "cosmetico",
+  "registro": "NSOC35174-24CO",
+  "descripcion": "Aceite para masajes de naranja amarga y caléndula con vitamina E, de la marca Natural Freshly.\nPresentación: 240 ml.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.\n\nNotificación sanitario INVIMA: NSOC35174-24CO",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://supermercadonaturista.com/aceite-de-naranja-y-calendula-natural-freshly-370.html",
+    "https://www.locatelcolombia.com/7707232091792-aceite-masajes-natural-freshly-naranja-amarga-y-calendula-x-240ml-1/p",
+    "https://tiendaonline.puntoscolombia.com/aceite-masajes-natural-freshly-naranja-amarga-y-calendula-x-240ml-491812/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://supermercadonaturista.com/2016-large_default/aceite-de-naranja-y-calendula-natural-freshly.jpg",
+      "pagina": "https://supermercadonaturista.com/aceite-de-naranja-y-calendula-natural-freshly-370.html"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/230298/7707232091792_1_ACEITE-MASAJES-NATURAL-FRESHLY-NARANJA-AMARGA-Y-CALENDULA-X-240ML.jpg",
+      "pagina": "https://www.locatelcolombia.com/7707232091792-aceite-masajes-natural-freshly-naranja-amarga-y-calendula-x-240ml-1/p"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

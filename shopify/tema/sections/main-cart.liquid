@@ -1,0 +1,48 @@
+<div class="pag carrito" data-section="carrito">
+  <div class="wrap">
+    <h1>Tu pedido</h1>
+    {%- if cart.item_count == 0 -%}
+      <p class="lede" style="margin-block:14px 22px">Tu carrito está vacío.</p>
+      <a class="btn" href="{{ routes.all_products_collection_url }}">Ver el catálogo</a>
+    {%- else -%}
+      <form action="{{ routes.cart_url }}" method="post" class="carro-form">
+        <ul class="carro-lista">
+          {%- for item in cart.items -%}
+            <li>
+              <a class="carro-img" href="{{ item.url }}" tabindex="-1" aria-hidden="true">
+                {%- if item.image -%}<img src="{{ item.image | image_url: width: 168 }}" alt="" width="84" height="84" loading="lazy">{%- endif -%}
+              </a>
+              <div class="carro-txt">
+                <span class="card-lab">{{ item.vendor }}</span>
+                <a class="card-nom" href="{{ item.url }}">{{ item.product.title }}{% unless item.product.has_only_default_variant %} · {{ item.variant.title }}{% endunless %}</a>
+                <span class="card-pre">{{ item.final_price | money_without_trailing_zeros }} cada uno</span>
+              </div>
+              <input class="campo cant-in" type="number" name="updates[]" value="{{ item.quantity }}" min="0" inputmode="numeric" aria-label="Cantidad de {{ item.product.title | escape }}">
+              <span class="precio">{{ item.final_line_price | money_without_trailing_zeros }}</span>
+              <a class="quitar" href="{{ item.url_to_remove }}" aria-label="Quitar {{ item.product.title | escape }}">×</a>
+            </li>
+          {%- endfor -%}
+        </ul>
+        <div class="carro-pie">
+          <div>
+            <span class="card-pre">{{ section.settings.nota }}</span>
+            <div class="precio grande">{{ cart.total_price | money_without_trailing_zeros }}</div>
+          </div>
+          <div class="carro-botones">
+            <button class="btn claro" type="submit" name="update">Actualizar cantidades</button>
+            <button class="btn" type="submit" name="checkout">{{ section.settings.boton }}</button>
+          </div>
+        </div>
+      </form>
+    {%- endif -%}
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Carrito",
+  "settings": [
+    { "type": "text", "id": "nota", "label": "Nota sobre el total", "default": "Total con envío incluido. Pagas en efectivo al recibir." },
+    { "type": "text", "id": "boton", "label": "Botón", "default": "Finalizar pedido" }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,25 @@
+{
+  "codigo": "SIS120",
+  "nombre": "NAC N-Acetil Cisteína 300 mg Natural Systems x60 softgels",
+  "presentacion": "Frasco x 60 softgels",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "NAC Natural Systems (N-Acetyl Cysteine) 300 mg, de la marca Millenium Natural Systems. Es un suplemento dietario en cápsulas blandas formulado con N-acetil cisteína.\nPresentación: 60 cápsulas blandas (softgels), para consumo diario.\nComposición por porción: N-acetil cisteína 300 mg.\nTamaño de porción: 1 cápsula blanda.\nPorciones por envase: 60 aproximadamente.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://www.misvitaminas.com.co/nac-n-acetyl-cisteine-60-softgels-millenium-natural-system"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://cdnx.jumpseller.com/mis-vitaminas/image/76520636/resize/1200/630",
+      "pagina": "https://www.misvitaminas.com.co/nac-n-acetyl-cisteine-60-softgels-millenium-natural-system"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

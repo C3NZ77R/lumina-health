@@ -1,0 +1,41 @@
+{
+  "codigo": "FRE126",
+  "nombre": "Mieltertos Día Panela Naranja Freshly x 6 Sobres",
+  "presentacion": "Caja x 6 sobres",
+  "tipo": "alimento",
+  "registro": "NSA-0014069-2023",
+  "descripcion": "Mieltertos Día sabor panela-naranja de la marca Natural Freshly, granulado en sobres para preparar una bebida.\nPresentación: caja por 6 sobres.\nComposición: panela 83 %, canela 3,6 %, limón 0,5 %, vitamina C 0,36 %, té verde 0,3 %, mentol 0,2 %, jengibre 0,05 % y mentholyptus.\nModo de uso: disuelva el contenido de un sobre en una taza de agua bien caliente o, si lo prefiere, en agua al clima.\nAdvertencias: no consumir en caso de hipersensibilidad a las plantas que lo componen, durante el embarazo o la lactancia, ni en menores de 12 años.\n\nNotificación sanitario INVIMA: NSA-0014069-2023",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/mieltertos-gripa-dia-natural-freshly-caja-x-6-sobres/",
+    "https://www.olimpica.com/mieltertos-gripa-dia-naranj-caja-x-6-sobres-7707232098050-1027211/p",
+    "https://www.drogueriascolsubsidio.com/mieltertos-dia-panela-naranja-granulado-7707232098050/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "3.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/205813/7707232098050-1.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/mieltertos-dia-panela-naranja-granulado-7707232098050/p"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/205814/7707232098050-2.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/mieltertos-dia-panela-naranja-granulado-7707232098050/p"
+    },
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/MIELTERTOS_GRIPA_DIA_CAJA_X_6_SOBRES-natural-freshly.webp",
+      "pagina": "https://www.hebevital.com.co/product/mieltertos-gripa-dia-natural-freshly-caja-x-6-sobres/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://olimpica.vteximg.com.br/arquivos/ids/631082/7707232098050.jpg",
+      "pagina": "https://www.olimpica.com/mieltertos-gripa-dia-naranj-caja-x-6-sobres-7707232098050-1027211/p"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow) | fotos: Duda: la foto 1 es el empaque anterior (sin sellos, otro texto), misma caja x 6 sobres."
+}

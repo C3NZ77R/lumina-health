@@ -1,0 +1,43 @@
+{
+  "codigo": "FRE059",
+  "nombre": "Digestar Jalea Natural Freshly 300 g",
+  "presentacion": "Frasco x 300 g",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Digestar Jalea de la marca Natural Freshly, producto de venta libre.\nPresentación: frasco de 300 g.\nComposición: ciruela, hojas de sen, Cassia y mango.\nModo de uso: adultos, 1 1/2 cucharadita al acostarse. Niños mayores de 12 años, 1 cucharadita antes de acostarse.\nAdvertencias: no usar en caso de hipersensibilidad a los componentes, embarazo, lactancia, niños menores de 12 años ni estados inflamatorios u obstructivos del tracto digestivo. No exceder su consumo. Si los síntomas persisten, consultar al médico.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/digestar-jalea-natural-freshly/",
+    "https://misnaturales.com/tienda/digestar-jalea-300-gr-natural-freshly/",
+    "https://molinatural.com/producto/digestar-jalea-300-gr-natural-freshly/",
+    "https://www.drogueriasanjorge.com/tienda/naturales/digestivos/digestar-jalea-300-gr-freslhy/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/Digestar-Jalea-300-gr-Natural-Freshly.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/digestar-jalea-natural-freshly/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0631-digestar-halea-300-gramos-natural-freshly-1-frasco-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/digestar-jalea-300-gr-natural-freshly/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/Diseno-sin-titulo-61.png",
+      "pagina": "https://molinatural.com/producto/digestar-jalea-300-gr-natural-freshly/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/2024/04/DIGESTAR-JALEA-300-GR-FRESLHY-e1691010527127.jpg",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/naturales/digestivos/digestar-jalea-300-gr-freslhy/"
+    }
+  ],
+  "peso_kg": 0.45,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

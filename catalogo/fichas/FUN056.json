@@ -1,0 +1,44 @@
+{
+  "codigo": "FUN056",
+  "nombre": "Esencia floral Dulces Sueños Funat 25 ml",
+  "presentacion": "Frasco gotero x 25 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Dulces Sueños de Funat: esencia floral en gotas, preparada a partir de macerados de flores silvestres en segunda dilución.\nPresentación: frasco con gotero de 25 ml.\nComposición: esencia extraída de flores silvestres.\nProducto de venta libre del laboratorio Funat.\nModo de uso: niños y adultos, de 7 a 13 gotas debajo de la lengua antes de dormir, o según recomendación del fabricante.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7706849119172-esencia-floral-funat-dulces-sueños-x-25ml/p",
+    "https://drogueriaverdeynatural.com/tienda/dulces-suenos-esencia-funat/",
+    "https://www.misvitaminas.com.co/esencia-floral-dulces-suenos-25-ml-funat",
+    "https://secure.carulla.com/dulces-suenos-esencial-floral-funat-190115-3065975/p",
+    "https://www.drogueriasanjorge.com/tienda/naturales/sueno-y-descanso/esencia-floral-dulces-suenos-25-ml-funat/",
+    "https://vidanut.com/producto/dulces-suenos-25ml-funat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/412724/7706849119172_1_Esencia-Floral-Funat-Dulces-Suenos-X-25ml.jpg",
+      "pagina": "https://www.locatelcolombia.com/7706849119172-esencia-floral-funat-dulces-sueños-x-25ml/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/412725/7706849119172_2_Esencia-Floral-Funat-Dulces-Suenos-X-25ml.jpg",
+      "pagina": "https://www.locatelcolombia.com/7706849119172-esencia-floral-funat-dulces-sueños-x-25ml/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/26371854/Dulces-suenos-esencial-floral-FUNAT-190115-3189801_a.jpg",
+      "pagina": "https://secure.carulla.com/dulces-suenos-esencial-floral-funat-190115-3065975/p"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-03-at-3.52.14-PM.jpeg",
+      "pagina": "https://vidanut.com/producto/dulces-suenos-25ml-funat/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

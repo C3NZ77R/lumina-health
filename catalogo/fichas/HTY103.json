@@ -1,0 +1,47 @@
+{
+  "codigo": "HTY103",
+  "nombre": "Wellflex Healthy America x 60 Tabletas Recubiertas",
+  "presentacion": "Caja con frasco x 60 tabletas con cubierta entérica",
+  "tipo": "medicamento",
+  "registro": "INVIMA 2015M-0016722",
+  "descripcion": "Wellflex es un medicamento en tabletas con cubierta entérica, de Healthy America Colombia S.A.S., fabricado por Robinson Pharma, Inc.\n\nPresentación: caja con 1 frasco por 60 tabletas con cubierta entérica.\n\nCada tableta con cubierta entérica contiene: sulfato de glucosamina 2KCl 750 mg; sulfato de condroitina 600 mg; metilsulfonilmetano (MSM) 250 mg. Vía de administración: oral.\n\nModo de uso: venta bajo fórmula médica. Usar únicamente según la dosis y la duración indicadas por el médico; la etiqueta recomienda tomarlo con las comidas principales.\n\nAdvertencias de la etiqueta: puede presentarse intolerancia gástrica transitoria. No usar en menores de 18 años. Manténgase fuera del alcance de los niños. Almacenar a temperatura no mayor a 30 °C en su envase original.\n\nRegistro sanitario INVIMA: INVIMA 2015M-0016722\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.datos.gov.co/resource/i7cb-raxc.json?expediente=20086892",
+    "https://www.larebajavirtual.com/wellflex-tabl-recubierta-healthy-america-156719/p",
+    "https://www.drogueriascolsubsidio.com/wellflex-tableta-con-cubierta-enterica-751273776474/p",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20086892"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://copservir.vteximg.com.br/arquivos/ids/1939533/GLUCOSAMINA_F.png",
+      "pagina": "https://www.larebajavirtual.com/wellflex-tabl-recubierta-healthy-america-156719/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://copservir.vteximg.com.br/arquivos/ids/1939534/GLUCOSAMINA_P.png",
+      "pagina": "https://www.larebajavirtual.com/wellflex-tabl-recubierta-healthy-america-156719/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://exitocol.vteximg.com.br/arquivos/ids/23478977/wellflex-glucosamina-750mg-tab-rec-oral-caj-60-tab-1-u.jpg",
+      "pagina": "https://www.exito.com/wellflex-glucosamina-750mg-tab-rec-oral-caj-60-tab-1-u-100686493-mp/p"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://media.falabella.com/falabellaCO/132515854_01/public",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/132515853/WellFlex-Glucosamina-60-Caplets-Healthy-America"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://media.falabella.com/falabellaCO/132515854_02/public",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/132515853/WellFlex-Glucosamina-60-Caplets-Healthy-America"
+    }
+  ],
+  "peso_kg": 0.2,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 12,
+  "estado": "venta_bajo_formula",
+  "nota": "NO PUBLICAR sin revisar: la etiqueta dice «Venta bajo fórmula médica» (también Colsubsidio y Cafam lo marcan como de prescripción). Se deja estado distinto de ficha_lista a propósito para que no entre al Excel. No está en la tienda oficial; composición tomada del CUM de INVIMA y de la etiqueta. No se incluye indicación terapéutica. Peso y medidas reales según Colsubsidio (174 g, 11,8×6,5×6,5 cm)."
+}

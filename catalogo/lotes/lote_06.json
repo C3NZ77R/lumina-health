@@ -1,0 +1,1571 @@
+[
+ {
+  "codigo": "BIO004",
+  "bodega": "BIOPROVIT BIOPRONAT X500ML",
+  "laboratorio": "Biopronat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Bioprovit 500 ml – Biopronat",
+    "url": "https://jardinencantadopasto.com/producto/bioprovit-500ml-biopronat/",
+    "n_imagenes": 1,
+    "archivos": [
+     "06e057ba-37b8-45c8-8375-f92949c75dc7.png"
+    ],
+    "texto": "Bioprovit es un suplemento líquido diseñado para complementar la alimentación diaria mediante el aporte de nutrientes que favorecen la vitalidad, el funcionamiento del sistema inmunológico y el equilibrio general del organismo. Su fórmula combina ingredientes de origen natural con vitaminas y compuestos bioactivos que apoyan la producción de energía, la circulación sanguínea y el adecuado funcionamiento de diferentes sistemas del cuerpo.\n Beneficios principales \n • Fortalece el sistema inmunológico y las defensas naturales.\n• Favorece la producción de energía y ayuda a disminuir el cansancio y la fatiga.\n• Contribuye al adecuado funcionamiento cognitivo, la memoria y la concentración.\n• Apoya la circulación sanguínea y la oxigenación de los tejidos.\n• Favorece la recuperación física después del esfuerzo.\n• Aporta antioxidantes que ayudan a proteger las células frente al estrés oxidativo.\n• Contribuye al metabolismo energético normal.\n• Favorece el bienestar general y la vitalidad diaria.\n• Complementa la alimentación en personas con alta demanda física o mental.\n• Ayuda a mantener un adecuado estado nutricional.\n ¿Para quién está recomendado? \n • Personas con cansancio o fatiga frecuente.\n• Adultos mayores.\n• Estudiantes y profesionales con alta exigencia mental.\n• Personas en procesos de recuperación física.\n• Personas que desean fortalecer sus defensas y mantener una buena vitalidad.\n Modo de uso \n • Consumir 1 copa al dia\n Contraindicaciones \n • Hipersensibilidad a alguno de sus componentes.\n• No exceder la dosis recomendada.\n• Mujeres embarazadas o en período de lactanc",
+    "registros": [
+     {
+      "registro": "RSA-003386-2017",
+      "oficial": {
+       "producto": "VARIEDAD 3: BEBIDA DE AGUA CON CONCENTRADO DE GUARANÁ (PAULLINIA                            CUPANA), BOROJÓ (BOROJOA PATINOI), MACA, VITAMINAS B1, B6 Y B12                            VARIEDAD 4: BEBIDA DE AGUA CON CONCENTRADO DE COLÁGENO, UVA   (VITIS VINIFERA),   VITAMINAS E, D, BIOTINA VARIEDAD 5: BEBIDA DE AGUA CON CONCENTRADO DE FLOR DE JAMAICA (HIBISCUS SABDARIFFA), MINERALES (MANGANESO Y MAGNESIO) VARIEDAD 6: BEBIDA DE AGUA CON CONCENTRADO DE TÉ VERDE (CAMELIA SINESIS),  ESPINACA (SPINACIA OLERACEA), ESPIRULINA, VITAMINAS B1, B6 Y B12 VARIEDAD 7: BEBIDA DE AGUA CON CONCENTRADO DE ALOE, NONI (MORINDA CITRIFOLIA) Y JENGIBRE VARIEDAD 8: BEBIDA DE AGUA CON CONCENTRADO DE PAPAYA, CIRUELA (SPONDIAS PURPUREA), PITAHAYA Y CHÍA VARIEDAD 9: BEBIDA DE AGUA CON CONCENTRADO DE ARÁNDANOS, MORAS, AGRAS, VITAMINAS B1, B6, B12 Y SELENITO DE SODIO VARIEDAD 10: BEBIDA DE AGUA CON CONCENTRADO DE GOJI Y AMALAKI, VITAMINA C, VITAMINA E Y SULFATO DE ZINC.  VARIEDAD 11: BEBIDA DE AGUA CON CONCENTRADO DE NONI (MORINDA CITRIFOLIA),  GOJI (LYCIUM BARBARUM), UVA (VITIS VINIFERA), CRANBERRY (VACCINIUM OXYCOCCUS), SEMILLAS DE CHÍA (SALVIA HISPANICA). CÚRCUMA (CÚRCUMA LONGA) Y MALTA; ADICIONADA CON VITAMINAS (C, NIACINA, E, A, D3, A. PANTOTENICO, B1, B2, B6,  A. FOLICO, K) Y MINERALES (SULFATO DE ZINC, OXIDO DE MAGNESIO, CITRATO DE ALCIO, FOSFATO MONOPOTÁSICO, SULFATO FERROSO, YODURO DE POTASIO, SELENITO DE SODIO)  VARIEDAD 12: BEBIDA DE AGUA CON CONCENTRADO DE PIÑA (ANANÁS COMOSUS),  JENGIBRE (ZINGIBER OFFICINALE), LIMÓN (CITRUS SINENSIS), APIO (APIUM  GRAVEOLENS), ADICIONADO CON VITAMINAS (B1, B6, B12).  VARIEDAD 13: BEBIDA DE AGUA CON CONCENTRADO DE FLOR DE JAMAICA (HIBISCUS  SABDARIFFA, MINERALES (MANGANESO Y MAGNESIO).  VARIEDAD 14: BEBIDA DE AGUA CON CONCENTRADO DE TÉ VERDE (CAMELIA SINESIS),  ESPINACA (SPINACIA OLERACEA), ESPIRULINA, VITAMINAS (B1, B6 Y B12).  VARIEDAD 15: BEBIDA DE AGUA CON CONCENTRADO DE GOJI, AMALAKI, VITAMINA C,  VITAMINA E Y ZINC.  VARIEDAD 16: BEBIDA DE AGUA CON CONCENTRADO DE MANZANILLA, ALBAHACA,  HIERBABUENA, VITAMINA C, VITAMINA E Y ZINC VARIEDAD 17: BEBIDA DE AGUA CON CONCENTRADO DE GRAVIOLA, MORINGA, GOJI,  AMALAKI, VITAMINA C, VITAMINA E Y ZINC.  VARIEDAD 18: BEBIDA DE AGUA CON CONCENTRADO DE MORINGA, CÚRCUMA, RESVERATROL, VITAMINA C, VITAMINA E Y ZINC. VARIEDAD 19: BEBIDA DE AGUA CON CONCENTRADO DE TÉ VERDE, ESPINACA,  MORINGA, CÚRCUMA, RESVERATROL, VITAMINA C, VITAMINA E  VARIEDAD 20: BEBIDA DE AGUA CON CONCENTRADO DE POLEN, MIEL, MARAÑÓN, PROPÓLEO, LIMÓN, NARANJA, JENGIBRE, VITAMINA (C, E) Y MINERALES (SULFATO FERROSO, CLORURO DE MG). VARIEDAD 21: BEBIDA DE AGUA CON CONCENTRADO DE MANZANILLA, ALOE VERA, HIERBABUENA, TOMILLO, JENGIBRE, VITAMINA (C, E) Y MINERALES (SULFATO FERROSO, CLORURO DE MG)",
+       "titular": "LABORATORIOS BIOPRONAT S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2027-05-06",
+       "presentacion": "",
+       "expediente": "20126812"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "BIO011",
+  "bodega": "FINICOL BIOPRONAT X500ML",
+  "laboratorio": "Biopronat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Finicol Jarabe Biopronat 500 ml | Salud digestiva y detox",
+    "url": "https://www.hebevital.com.co/product/finicol-jarabe-biopronat-500ml/",
+    "n_imagenes": 1,
+    "archivos": [
+     "FINICOL-JARABE-X-500-ML-BIPRONAT.webp"
+    ],
+    "texto": "Finicol Jarabe Biopronat 500 ml mejora la digestión y ayuda a prevenir el estreñimiento gracias a su combinación natural de papaya, ciruela y pitahaya. \n Finicol Jarabe Biopronat 500 ml es un suplemento natural diseñado para promover una digestión saludable y prevenir el estreñimiento. \n Su fórmula combina papaya, ciruela, pitahaya y semilla de chía , ingredientes ricos en fibra, enzimas y antioxidantes que favorecen el tránsito intestinal y ayudan a eliminar toxinas del organismo. \n El Finicol Biopronat no solo apoya el correcto funcionamiento del sistema digestivo, sino que también contribuye a la limpieza del colon , promoviendo una sensación de bienestar, ligereza y energía. \n Beneficios principales: \n Estimula el tránsito intestinal y combate el estreñimiento. \n Favorece la digestión y la eliminación de toxinas. \n Contribuye a la desintoxicación del colon y del organismo. \n Aporta fibra y enzimas naturales de la papaya y la pitahaya. \n Contiene chía, fuente natural de omega 3 y antioxidantes. \n Ideal para acompañar dietas de control de peso o depuración. \n Presentación: Frasco x 500 ml \n Registro Invima: RSA-003386-2017 \n Ingredientes principales: Papaya, ciruela, pitahaya, semilla de chía, sabor natural a ciruela. \n Modo de consumo: \n Tomar 2 cucharadas (30 mL) al día, preferiblemente en ayunas o antes de dormir. Puede diluirse en agua o jugo. \n Conservar en un lugar fresco, protegido de la luz solar directa. Una vez abierto, mantener refrigerado. \n Finicol Jarabe Biopronat es la opción natural para cuidar tu digestión, limpiar tu organismo y mantener un colon saludab",
+    "registros": [
+     {
+      "registro": "RSA-003386-2017",
+      "oficial": {
+       "producto": "VARIEDAD 3: BEBIDA DE AGUA CON CONCENTRADO DE GUARANÁ (PAULLINIA                            CUPANA), BOROJÓ (BOROJOA PATINOI), MACA, VITAMINAS B1, B6 Y B12                            VARIEDAD 4: BEBIDA DE AGUA CON CONCENTRADO DE COLÁGENO, UVA   (VITIS VINIFERA),   VITAMINAS E, D, BIOTINA VARIEDAD 5: BEBIDA DE AGUA CON CONCENTRADO DE FLOR DE JAMAICA (HIBISCUS SABDARIFFA), MINERALES (MANGANESO Y MAGNESIO) VARIEDAD 6: BEBIDA DE AGUA CON CONCENTRADO DE TÉ VERDE (CAMELIA SINESIS),  ESPINACA (SPINACIA OLERACEA), ESPIRULINA, VITAMINAS B1, B6 Y B12 VARIEDAD 7: BEBIDA DE AGUA CON CONCENTRADO DE ALOE, NONI (MORINDA CITRIFOLIA) Y JENGIBRE VARIEDAD 8: BEBIDA DE AGUA CON CONCENTRADO DE PAPAYA, CIRUELA (SPONDIAS PURPUREA), PITAHAYA Y CHÍA VARIEDAD 9: BEBIDA DE AGUA CON CONCENTRADO DE ARÁNDANOS, MORAS, AGRAS, VITAMINAS B1, B6, B12 Y SELENITO DE SODIO VARIEDAD 10: BEBIDA DE AGUA CON CONCENTRADO DE GOJI Y AMALAKI, VITAMINA C, VITAMINA E Y SULFATO DE ZINC.  VARIEDAD 11: BEBIDA DE AGUA CON CONCENTRADO DE NONI (MORINDA CITRIFOLIA),  GOJI (LYCIUM BARBARUM), UVA (VITIS VINIFERA), CRANBERRY (VACCINIUM OXYCOCCUS), SEMILLAS DE CHÍA (SALVIA HISPANICA). CÚRCUMA (CÚRCUMA LONGA) Y MALTA; ADICIONADA CON VITAMINAS (C, NIACINA, E, A, D3, A. PANTOTENICO, B1, B2, B6,  A. FOLICO, K) Y MINERALES (SULFATO DE ZINC, OXIDO DE MAGNESIO, CITRATO DE ALCIO, FOSFATO MONOPOTÁSICO, SULFATO FERROSO, YODURO DE POTASIO, SELENITO DE SODIO)  VARIEDAD 12: BEBIDA DE AGUA CON CONCENTRADO DE PIÑA (ANANÁS COMOSUS),  JENGIBRE (ZINGIBER OFFICINALE), LIMÓN (CITRUS SINENSIS), APIO (APIUM  GRAVEOLENS), ADICIONADO CON VITAMINAS (B1, B6, B12).  VARIEDAD 13: BEBIDA DE AGUA CON CONCENTRADO DE FLOR DE JAMAICA (HIBISCUS  SABDARIFFA, MINERALES (MANGANESO Y MAGNESIO).  VARIEDAD 14: BEBIDA DE AGUA CON CONCENTRADO DE TÉ VERDE (CAMELIA SINESIS),  ESPINACA (SPINACIA OLERACEA), ESPIRULINA, VITAMINAS (B1, B6 Y B12).  VARIEDAD 15: BEBIDA DE AGUA CON CONCENTRADO DE GOJI, AMALAKI, VITAMINA C,  VITAMINA E Y ZINC.  VARIEDAD 16: BEBIDA DE AGUA CON CONCENTRADO DE MANZANILLA, ALBAHACA,  HIERBABUENA, VITAMINA C, VITAMINA E Y ZINC VARIEDAD 17: BEBIDA DE AGUA CON CONCENTRADO DE GRAVIOLA, MORINGA, GOJI,  AMALAKI, VITAMINA C, VITAMINA E Y ZINC.  VARIEDAD 18: BEBIDA DE AGUA CON CONCENTRADO DE MORINGA, CÚRCUMA, RESVERATROL, VITAMINA C, VITAMINA E Y ZINC. VARIEDAD 19: BEBIDA DE AGUA CON CONCENTRADO DE TÉ VERDE, ESPINACA,  MORINGA, CÚRCUMA, RESVERATROL, VITAMINA C, VITAMINA E  VARIEDAD 20: BEBIDA DE AGUA CON CONCENTRADO DE POLEN, MIEL, MARAÑÓN, PROPÓLEO, LIMÓN, NARANJA, JENGIBRE, VITAMINA (C, E) Y MINERALES (SULFATO FERROSO, CLORURO DE MG). VARIEDAD 21: BEBIDA DE AGUA CON CONCENTRADO DE MANZANILLA, ALOE VERA, HIERBABUENA, TOMILLO, JENGIBRE, VITAMINA (C, E) Y MINERALES (SULFATO FERROSO, CLORURO DE MG)",
+       "titular": "LABORATORIOS BIOPRONAT S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2027-05-06",
+       "presentacion": "",
+       "expediente": "20126812"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Bio Fimicol Con Estevia X 450 Gr – Biopronat",
+    "url": "https://supermercadonaturista.com/bio-fimicol-con-estevia-x-450-gr-biopronat-1248.html",
+    "n_imagenes": 2,
+    "archivos": [
+     "bio-fimicol-con-estevia-x-450-gr-biopronat.jpg",
+     "bio-fimicol-con-estevia-x-450-gr-biopronat.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Bio Fimicol Con Estevia X 450 Gr –",
+    "url": "https://www.falabella.com.co/falabella-co/product/132920305/Bio-Fimicol-Con-Estevia-X-450-Gr-%E2%80%93-Biopronat",
+    "n_imagenes": 1,
+    "archivos": [
+     "w=1500"
+    ],
+    "texto": "A Quien va Dirigida Bio Fimicol Con Estevia X 450 Gr – Biopronat:\nProducto Alimenticio para Adultos y Niños Mayores de 5 años.\nPresentación de Bio Fimicol Con Estevia X 450 Gr – Biopronat:\nBolsa Doypack x 450 Gr\nComposición Bio Fimicol Con Estevia X 450 Gr – Biopronat:\nLinaza en polvo spirulina en polvo semilla de chia en polvo germen de trigo, konjac en polvo psyllium limón fibra de manzana verde probioticos sabor a limón idéntico al natural te verde en polvo sulfato de magnesio benzoato de sodio \nModo de Uso de Bio Fimicol Con Estevia X 450 Gr – Biopronat:\nMezcle 2 cucharadas en un vaso de agua o jugo una vez preparado consumase inmediatamente \nRecomendaciones de Bio Fimicol Con Estevia X 450 Gr – Biopronat:\nManténgase fuera del alcance de los niños.\nHipersensibilidad a alguno de sus componentes.\nConsumir antes de la fecha de vencimiento.\nUna vez abierto consérvese bien cerrado en un lugar fresco, seco y protegido de la luz.\nNota Importante\nLa información facilitada por Supermercado Naturista acerca de Bio Fimicol Con Estevia X 450 Gr – Biopronat es sólo y exclusivamente para el conocimiento de modo general del producto. \nEste producto es un complemento alimenticio, no es un medicamento y no suple una alimentación equilibrada. \nEn ningún caso se debe utilizar para el diagnóstico, tratamiento, curación o prevención de ninguna enfermedad. \nDel mismo modo, tampoco sustituye al consejo o tratamiento médico profesional.\nPara más información consulte a su médico o especialista.\nCantidad contenida en el empaque: 450 Gramos\nModelo: Modelo1\nCondición de venta: Venta libre\nCondicio",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BIO012",
+  "bodega": "JAMAICA BIOPRONAT X500ML",
+  "laboratorio": "Biopronat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Flor De Jamaica 500 ml – Biopronat",
+    "url": "https://jardinencantadopasto.com/producto/flor-de-jamaica-500-ml-%f0%9f%8c%ba-biopronat/",
+    "n_imagenes": 2,
+    "archivos": [
+     "WhatsApp-Image-2026-08-20-at-4.46.24-PM-2.jpeg",
+     "WhatsApp-Image-2026-08-20-at-4.46.24-PM-3.jpeg"
+    ],
+    "texto": "Flor de Jamaica es una bebida concentrada formulada para apoyar el bienestar cardiovascular, favorecer la eliminación natural de líquidos y contribuir al equilibrio del organismo. Su contenido de antioxidantes y minerales esenciales complementa una alimentación saludable y promueve el bienestar general.\n Flor de Jamaica es una bebida concentrada elaborada con ingredientes de origen natural que contribuyen al bienestar del organismo y favorecen una adecuada hidratación. Su fórmula aporta compuestos antioxidantes propios de la flor de Jamaica, además de minerales esenciales que apoyan diversas funciones fisiológicas relacionadas con la salud cardiovascular, muscular y metabólica.\n Beneficios principales \n • Favorece la eliminación natural de líquidos retenidos.\n• Contribuye al bienestar cardiovascular como parte de una alimentación saludable.\n• Apoya el mantenimiento de niveles normales de presión arterial dentro de hábitos saludables.\n• Aporta antioxidantes que ayudan a proteger las células frente al estrés oxidativo.\n• Favorece el funcionamiento normal del sistema muscular y nervioso.\n• Contribuye al metabolismo energético y ayuda a disminuir el cansancio y la fatiga.\n ¿Para quién está recomendado? \n • Personas que desean favorecer la eliminación de líquidos.\n• Quienes buscan apoyar su bienestar cardiovascular.\n• Personas interesadas en complementar su alimentación con antioxidantes naturales.\n• Adultos que desean mantener una adecuada hidratación y bienestar general.\n• Personas que buscan una bebida funcional para complementar hábitos saludables.\n Modo de uso \n Consumir 1 ",
+    "registros": [
+     {
+      "registro": "RSA-003386-2017",
+      "oficial": {
+       "producto": "VARIEDAD 3: BEBIDA DE AGUA CON CONCENTRADO DE GUARANÁ (PAULLINIA                            CUPANA), BOROJÓ (BOROJOA PATINOI), MACA, VITAMINAS B1, B6 Y B12                            VARIEDAD 4: BEBIDA DE AGUA CON CONCENTRADO DE COLÁGENO, UVA   (VITIS VINIFERA),   VITAMINAS E, D, BIOTINA VARIEDAD 5: BEBIDA DE AGUA CON CONCENTRADO DE FLOR DE JAMAICA (HIBISCUS SABDARIFFA), MINERALES (MANGANESO Y MAGNESIO) VARIEDAD 6: BEBIDA DE AGUA CON CONCENTRADO DE TÉ VERDE (CAMELIA SINESIS),  ESPINACA (SPINACIA OLERACEA), ESPIRULINA, VITAMINAS B1, B6 Y B12 VARIEDAD 7: BEBIDA DE AGUA CON CONCENTRADO DE ALOE, NONI (MORINDA CITRIFOLIA) Y JENGIBRE VARIEDAD 8: BEBIDA DE AGUA CON CONCENTRADO DE PAPAYA, CIRUELA (SPONDIAS PURPUREA), PITAHAYA Y CHÍA VARIEDAD 9: BEBIDA DE AGUA CON CONCENTRADO DE ARÁNDANOS, MORAS, AGRAS, VITAMINAS B1, B6, B12 Y SELENITO DE SODIO VARIEDAD 10: BEBIDA DE AGUA CON CONCENTRADO DE GOJI Y AMALAKI, VITAMINA C, VITAMINA E Y SULFATO DE ZINC.  VARIEDAD 11: BEBIDA DE AGUA CON CONCENTRADO DE NONI (MORINDA CITRIFOLIA),  GOJI (LYCIUM BARBARUM), UVA (VITIS VINIFERA), CRANBERRY (VACCINIUM OXYCOCCUS), SEMILLAS DE CHÍA (SALVIA HISPANICA). CÚRCUMA (CÚRCUMA LONGA) Y MALTA; ADICIONADA CON VITAMINAS (C, NIACINA, E, A, D3, A. PANTOTENICO, B1, B2, B6,  A. FOLICO, K) Y MINERALES (SULFATO DE ZINC, OXIDO DE MAGNESIO, CITRATO DE ALCIO, FOSFATO MONOPOTÁSICO, SULFATO FERROSO, YODURO DE POTASIO, SELENITO DE SODIO)  VARIEDAD 12: BEBIDA DE AGUA CON CONCENTRADO DE PIÑA (ANANÁS COMOSUS),  JENGIBRE (ZINGIBER OFFICINALE), LIMÓN (CITRUS SINENSIS), APIO (APIUM  GRAVEOLENS), ADICIONADO CON VITAMINAS (B1, B6, B12).  VARIEDAD 13: BEBIDA DE AGUA CON CONCENTRADO DE FLOR DE JAMAICA (HIBISCUS  SABDARIFFA, MINERALES (MANGANESO Y MAGNESIO).  VARIEDAD 14: BEBIDA DE AGUA CON CONCENTRADO DE TÉ VERDE (CAMELIA SINESIS),  ESPINACA (SPINACIA OLERACEA), ESPIRULINA, VITAMINAS (B1, B6 Y B12).  VARIEDAD 15: BEBIDA DE AGUA CON CONCENTRADO DE GOJI, AMALAKI, VITAMINA C,  VITAMINA E Y ZINC.  VARIEDAD 16: BEBIDA DE AGUA CON CONCENTRADO DE MANZANILLA, ALBAHACA,  HIERBABUENA, VITAMINA C, VITAMINA E Y ZINC VARIEDAD 17: BEBIDA DE AGUA CON CONCENTRADO DE GRAVIOLA, MORINGA, GOJI,  AMALAKI, VITAMINA C, VITAMINA E Y ZINC.  VARIEDAD 18: BEBIDA DE AGUA CON CONCENTRADO DE MORINGA, CÚRCUMA, RESVERATROL, VITAMINA C, VITAMINA E Y ZINC. VARIEDAD 19: BEBIDA DE AGUA CON CONCENTRADO DE TÉ VERDE, ESPINACA,  MORINGA, CÚRCUMA, RESVERATROL, VITAMINA C, VITAMINA E  VARIEDAD 20: BEBIDA DE AGUA CON CONCENTRADO DE POLEN, MIEL, MARAÑÓN, PROPÓLEO, LIMÓN, NARANJA, JENGIBRE, VITAMINA (C, E) Y MINERALES (SULFATO FERROSO, CLORURO DE MG). VARIEDAD 21: BEBIDA DE AGUA CON CONCENTRADO DE MANZANILLA, ALOE VERA, HIERBABUENA, TOMILLO, JENGIBRE, VITAMINA (C, E) Y MINERALES (SULFATO FERROSO, CLORURO DE MG)",
+       "titular": "LABORATORIOS BIOPRONAT S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2027-05-06",
+       "presentacion": "",
+       "expediente": "20126812"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "BIO014",
+  "bodega": "MORINGA BIORONAT X700GR",
+  "laboratorio": "Biopronat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Moringa Biopronat 700 g | Energía, defensas y bienestar",
+    "url": "https://www.hebevital.com.co/product/moringa-biopronat-700g/",
+    "n_imagenes": 1,
+    "archivos": [
+     "MORINGA-700G-BIOPRONAT.webp"
+    ],
+    "texto": "Moringa Biopronat 700 g es un suplemento natural que fortalece el sistema inmune, mejora la digestión y aporta energía con su rico perfil nutricional. \n Moringa Biopronat 700 g es un suplemento en polvo 100% natural rico en vitaminas, minerales, prot",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Moringa Biopronat X 700 Gramos",
+    "url": "https://naturistaacosta.com/producto/moringa-biopronat-x-700-gramos/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Moringa-Biopronat-X-700-Gramos.png"
+    ],
+    "texto": "¿Por qué Tomar Moringa Biopronat X 700 Gramos?\n La Moringa Biopronat es un suplemento natural en polvo diseñado para aportar energía, vitalidad y nutrición completa. Gracias a su combinación con maca, harina de yacón y un poderoso mix de vitaminas y ",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Moringa Biopronat",
+    "url": "https://armonianaturaldietshop.com/product/moringa-biopronat/",
+    "n_imagenes": 3,
+    "archivos": [
+     "WhatsApp-Image-2024-02-06-at-10.57.54-AM.jpeg",
+     "WhatsApp-Image-2024-02-06-at-6.13.20-PM.jpeg",
+     "WhatsApp-Image-2024-02-06-at-11.08.55-AM.jpeg"
+    ],
+    "texto": "MORINGA BIOPRONAT 500ML \n Moringa Biopronat Jarabe de 500ml se ha creado para que puedas aprovechar los beneficios de la Moringa de manera práctica. Puedes tomarlo directamente o agregarlo a tus bebidas o comidas favoritas. Ya sea que busques un impulso de energía, refuerzo inmunológico o simplemente mejorar tu salud en general, este jarabe de Moringa es una opción conveniente y poderosa.\n La Moringa de Biopronat es una fuente de nutrición y bienestar en una botella. Este superalimento líquido es un extracto concentrado de Moringa, una planta conocida por su impresionante perfil nutricional y beneficios para la salud.\n La Moringa Biopronat es rica en vitaminas, minerales, antioxidantes y otros compuestos beneficiosos. Es una excelente fuente de vitamina C, vitamina A, hierro, calcio y muchas otras vitaminas y minerales esenciales. También es reconocida por su capacidad para combatir la inflamación y su potencial para apoyar la salud del sistema inmunológico.\n La Moringa Biopronat también tiene estos beneficios: \n *Fortalece el sistema inmunológico: Es rica en fitonutrientes.\n *Controla el azúcar en la sangre: El ácido clorogénico puede reducir los niveles de azúcar en sangre después de las comidas.\n *Protege y nutre la piel y el cabello: El aceite de semillas de moringa aporta nutrientes y vitaminas al cabello y la piel.\n *Previene la anemia: Contiene hierro, que contribuye a la creación de glóbulos rojos y hemoglobina.\n *Protege el hígado: Acelera su reparación cuando este sufre alguna afección.\n *La moringa es un alimento muy completo que aporta muchos beneficios:\n *Antio",
+    "registros": [
+     {
+      "registro": "RSA-003386-2017",
+      "oficial": {
+       "producto": "VARIEDAD 3: BEBIDA DE AGUA CON CONCENTRADO DE GUARANÁ (PAULLINIA                            CUPANA), BOROJÓ (BOROJOA PATINOI), MACA, VITAMINAS B1, B6 Y B12                            VARIEDAD 4: BEBIDA DE AGUA CON CONCENTRADO DE COLÁGENO, UVA   (VITIS VINIFERA),   VITAMINAS E, D, BIOTINA VARIEDAD 5: BEBIDA DE AGUA CON CONCENTRADO DE FLOR DE JAMAICA (HIBISCUS SABDARIFFA), MINERALES (MANGANESO Y MAGNESIO) VARIEDAD 6: BEBIDA DE AGUA CON CONCENTRADO DE TÉ VERDE (CAMELIA SINESIS),  ESPINACA (SPINACIA OLERACEA), ESPIRULINA, VITAMINAS B1, B6 Y B12 VARIEDAD 7: BEBIDA DE AGUA CON CONCENTRADO DE ALOE, NONI (MORINDA CITRIFOLIA) Y JENGIBRE VARIEDAD 8: BEBIDA DE AGUA CON CONCENTRADO DE PAPAYA, CIRUELA (SPONDIAS PURPUREA), PITAHAYA Y CHÍA VARIEDAD 9: BEBIDA DE AGUA CON CONCENTRADO DE ARÁNDANOS, MORAS, AGRAS, VITAMINAS B1, B6, B12 Y SELENITO DE SODIO VARIEDAD 10: BEBIDA DE AGUA CON CONCENTRADO DE GOJI Y AMALAKI, VITAMINA C, VITAMINA E Y SULFATO DE ZINC.  VARIEDAD 11: BEBIDA DE AGUA CON CONCENTRADO DE NONI (MORINDA CITRIFOLIA),  GOJI (LYCIUM BARBARUM), UVA (VITIS VINIFERA), CRANBERRY (VACCINIUM OXYCOCCUS), SEMILLAS DE CHÍA (SALVIA HISPANICA). CÚRCUMA (CÚRCUMA LONGA) Y MALTA; ADICIONADA CON VITAMINAS (C, NIACINA, E, A, D3, A. PANTOTENICO, B1, B2, B6,  A. FOLICO, K) Y MINERALES (SULFATO DE ZINC, OXIDO DE MAGNESIO, CITRATO DE ALCIO, FOSFATO MONOPOTÁSICO, SULFATO FERROSO, YODURO DE POTASIO, SELENITO DE SODIO)  VARIEDAD 12: BEBIDA DE AGUA CON CONCENTRADO DE PIÑA (ANANÁS COMOSUS),  JENGIBRE (ZINGIBER OFFICINALE), LIMÓN (CITRUS SINENSIS), APIO (APIUM  GRAVEOLENS), ADICIONADO CON VITAMINAS (B1, B6, B12).  VARIEDAD 13: BEBIDA DE AGUA CON CONCENTRADO DE FLOR DE JAMAICA (HIBISCUS  SABDARIFFA, MINERALES (MANGANESO Y MAGNESIO).  VARIEDAD 14: BEBIDA DE AGUA CON CONCENTRADO DE TÉ VERDE (CAMELIA SINESIS),  ESPINACA (SPINACIA OLERACEA), ESPIRULINA, VITAMINAS (B1, B6 Y B12).  VARIEDAD 15: BEBIDA DE AGUA CON CONCENTRADO DE GOJI, AMALAKI, VITAMINA C,  VITAMINA E Y ZINC.  VARIEDAD 16: BEBIDA DE AGUA CON CONCENTRADO DE MANZANILLA, ALBAHACA,  HIERBABUENA, VITAMINA C, VITAMINA E Y ZINC VARIEDAD 17: BEBIDA DE AGUA CON CONCENTRADO DE GRAVIOLA, MORINGA, GOJI,  AMALAKI, VITAMINA C, VITAMINA E Y ZINC.  VARIEDAD 18: BEBIDA DE AGUA CON CONCENTRADO DE MORINGA, CÚRCUMA, RESVERATROL, VITAMINA C, VITAMINA E Y ZINC. VARIEDAD 19: BEBIDA DE AGUA CON CONCENTRADO DE TÉ VERDE, ESPINACA,  MORINGA, CÚRCUMA, RESVERATROL, VITAMINA C, VITAMINA E  VARIEDAD 20: BEBIDA DE AGUA CON CONCENTRADO DE POLEN, MIEL, MARAÑÓN, PROPÓLEO, LIMÓN, NARANJA, JENGIBRE, VITAMINA (C, E) Y MINERALES (SULFATO FERROSO, CLORURO DE MG). VARIEDAD 21: BEBIDA DE AGUA CON CONCENTRADO DE MANZANILLA, ALOE VERA, HIERBABUENA, TOMILLO, JENGIBRE, VITAMINA (C, E) Y MINERALES (SULFATO FERROSO, CLORURO DE MG)",
+       "titular": "LABORATORIOS BIOPRONAT S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2027-05-06",
+       "presentacion": "",
+       "expediente": "20126812"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Moringa 500 ml – Biopronat",
+    "url": "https://jardinencantadopasto.com/producto/moringa-500-ml-%f0%9f%92%9a/",
+    "n_imagenes": 2,
+    "archivos": [
+     "WhatsApp-Image-2026-08-29-at-11.30.50-AM.jpeg",
+     "WhatsApp-Image-2026-08-29-at-11.30.50-AM-1.jpeg"
+    ],
+    "texto": "Moringa es un suplemento alimenticio líquido elaborado con extracto de moringa, una planta reconocida por su alto contenido de vitaminas, minerales, antioxidantes y compuestos bioactivos. Su fórmula ayuda a complementar la alimentación, favorece el b",
+    "registros": []
+   },
+   {
+    "i": 4,
+    "puntaje": 0.5,
+    "titulo": "Moringa Líquida 500ml Biopronat | Energía natural, defensas fuertes y bienestar diario",
+    "url": "https://www.hebevital.com.co/product/moringa-liquida-biopronat-500ml/",
+    "n_imagenes": 1,
+    "archivos": [
+     "moringa-bipronat.jpg"
+    ],
+    "texto": "Moringa Líquida Biopronat 500ml , suplemento natural con moringa, hierro y zinc. Aporta energía, fortalece defensas, combate la fatiga y mejora el bienestar general. \n Descubre el poder revitalizante de la Moringa Líquida 500ml Biopronat , un suplemento natural con múltiples beneficios para tu salud y energía diaria. \n La Moringa es conocida como el “árbol de la vida” por su alto contenido en nutrientes esenciales, vitaminas, minerales y antioxidantes. Su fórmula líquida facilita una rápida absorción, ayudando a combatir la fatiga, reducir el colesterol, fortalecer el sistema inmunológico y prevenir infecciones . \n Además, su contenido de hierro y zinc apoya la producción de energía, mejora la oxigenación celular y favorece el funcionamiento del sistema nervioso y cognitivo. \n Ideal para personas que buscan más vitalidad, mejor digestión y un estilo de vida saludable , la Moringa Líquida Biopronat es un aliado diario para mantener el cuerpo en equilibrio y lleno de energía. \n Beneficios principales: \n Aumenta la energía natural y combate el cansancio. \n Fortalece el sistema inmunológico. \n Ayuda a reducir el colesterol y mejorar la circulación. \n Contribuye a combatir procesos inflamatorios. \n Favorece la salud metabólica y digestiva. \n Promueve el bienestar general y la vitalidad diaria. \n Modo de consumo: \n Agita bien antes de usar. \n Tomar una copa dosificadora (aprox. 30 ml) una o dos veces al día, sola o disuelta en agua o jugo. \n Contenido: Frasco de 500 ml. \n Ingredientes: Moringa, hierro y zinc. \n Registro INVIMA: RSA-003386-2017. \n Moringa Líquida Biopronat: nutric",
+    "registros": [
+     {
+      "registro": "RSA-003386-2017",
+      "oficial": {
+       "producto": "VARIEDAD 3: BEBIDA DE AGUA CON CONCENTRADO DE GUARANÁ (PAULLINIA                            CUPANA), BOROJÓ (BOROJOA PATINOI), MACA, VITAMINAS B1, B6 Y B12                            VARIEDAD 4: BEBIDA DE AGUA CON CONCENTRADO DE COLÁGENO, UVA   (VITIS VINIFERA),   VITAMINAS E, D, BIOTINA VARIEDAD 5: BEBIDA DE AGUA CON CONCENTRADO DE FLOR DE JAMAICA (HIBISCUS SABDARIFFA), MINERALES (MANGANESO Y MAGNESIO) VARIEDAD 6: BEBIDA DE AGUA CON CONCENTRADO DE TÉ VERDE (CAMELIA SINESIS),  ESPINACA (SPINACIA OLERACEA), ESPIRULINA, VITAMINAS B1, B6 Y B12 VARIEDAD 7: BEBIDA DE AGUA CON CONCENTRADO DE ALOE, NONI (MORINDA CITRIFOLIA) Y JENGIBRE VARIEDAD 8: BEBIDA DE AGUA CON CONCENTRADO DE PAPAYA, CIRUELA (SPONDIAS PURPUREA), PITAHAYA Y CHÍA VARIEDAD 9: BEBIDA DE AGUA CON CONCENTRADO DE ARÁNDANOS, MORAS, AGRAS, VITAMINAS B1, B6, B12 Y SELENITO DE SODIO VARIEDAD 10: BEBIDA DE AGUA CON CONCENTRADO DE GOJI Y AMALAKI, VITAMINA C, VITAMINA E Y SULFATO DE ZINC.  VARIEDAD 11: BEBIDA DE AGUA CON CONCENTRADO DE NONI (MORINDA CITRIFOLIA),  GOJI (LYCIUM BARBARUM), UVA (VITIS VINIFERA), CRANBERRY (VACCINIUM OXYCOCCUS), SEMILLAS DE CHÍA (SALVIA HISPANICA). CÚRCUMA (CÚRCUMA LONGA) Y MALTA; ADICIONADA CON VITAMINAS (C, NIACINA, E, A, D3, A. PANTOTENICO, B1, B2, B6,  A. FOLICO, K) Y MINERALES (SULFATO DE ZINC, OXIDO DE MAGNESIO, CITRATO DE ALCIO, FOSFATO MONOPOTÁSICO, SULFATO FERROSO, YODURO DE POTASIO, SELENITO DE SODIO)  VARIEDAD 12: BEBIDA DE AGUA CON CONCENTRADO DE PIÑA (ANANÁS COMOSUS),  JENGIBRE (ZINGIBER OFFICINALE), LIMÓN (CITRUS SINENSIS), APIO (APIUM  GRAVEOLENS), ADICIONADO CON VITAMINAS (B1, B6, B12).  VARIEDAD 13: BEBIDA DE AGUA CON CONCENTRADO DE FLOR DE JAMAICA (HIBISCUS  SABDARIFFA, MINERALES (MANGANESO Y MAGNESIO).  VARIEDAD 14: BEBIDA DE AGUA CON CONCENTRADO DE TÉ VERDE (CAMELIA SINESIS),  ESPINACA (SPINACIA OLERACEA), ESPIRULINA, VITAMINAS (B1, B6 Y B12).  VARIEDAD 15: BEBIDA DE AGUA CON CONCENTRADO DE GOJI, AMALAKI, VITAMINA C,  VITAMINA E Y ZINC.  VARIEDAD 16: BEBIDA DE AGUA CON CONCENTRADO DE MANZANILLA, ALBAHACA,  HIERBABUENA, VITAMINA C, VITAMINA E Y ZINC VARIEDAD 17: BEBIDA DE AGUA CON CONCENTRADO DE GRAVIOLA, MORINGA, GOJI,  AMALAKI, VITAMINA C, VITAMINA E Y ZINC.  VARIEDAD 18: BEBIDA DE AGUA CON CONCENTRADO DE MORINGA, CÚRCUMA, RESVERATROL, VITAMINA C, VITAMINA E Y ZINC. VARIEDAD 19: BEBIDA DE AGUA CON CONCENTRADO DE TÉ VERDE, ESPINACA,  MORINGA, CÚRCUMA, RESVERATROL, VITAMINA C, VITAMINA E  VARIEDAD 20: BEBIDA DE AGUA CON CONCENTRADO DE POLEN, MIEL, MARAÑÓN, PROPÓLEO, LIMÓN, NARANJA, JENGIBRE, VITAMINA (C, E) Y MINERALES (SULFATO FERROSO, CLORURO DE MG). VARIEDAD 21: BEBIDA DE AGUA CON CONCENTRADO DE MANZANILLA, ALOE VERA, HIERBABUENA, TOMILLO, JENGIBRE, VITAMINA (C, E) Y MINERALES (SULFATO FERROSO, CLORURO DE MG)",
+       "titular": "LABORATORIOS BIOPRONAT S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2027-05-06",
+       "presentacion": "",
+       "expediente": "20126812"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "BIO015",
+  "bodega": "PROSLAN BIOPRONAT X500ML",
+  "laboratorio": "Biopronat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Proslan 500ml Biopronat | Cuidado natural de la próstata y salud cardiovascular",
+    "url": "https://www.hebevital.com.co/product/proslan-500ml-biopronat/",
+    "n_imagenes": 1,
+    "archivos": [
+     "PROSLAN-X-500ML-BIOPRONAT.webp"
+    ],
+    "texto": "Proslan 500ml Biopronat , suplemento natural con tomate de árbol, níspero, licopeno, vitaminas C y E, y zinc. Cuida la próstata, el corazón y ayuda a controlar el colesterol. \n Proslan 500ml Biopronat es un suplemento natural en jarabe formulado para cuidar la salud prostática, cardiovascular y metabólica del hombre , ayudando a prevenir dolencias comunes con el paso de los años. \n Su fórmula avanzada combina ingredientes naturales como tomate de árbol, níspero y licopeno , enriquecidos con vitaminas C, E y zinc , potentes antioxidantes que protegen las células del daño oxidativo y favorecen el equilibrio hormonal masculino. \n El licopeno , presente en el tomate de árbol, ayuda a disminuir el riesgo de dolencias prostáticas y cardiovasculares , mientras que el níspero actúa como un agente depurativo y diurético natural , contribuyendo a reducir el colesterol y controlar la hipertensión. \n Este jarabe es ideal para hombres que buscan prevenir molestias urinarias, cuidar su corazón y mantener una buena circulación y vitalidad. \n Beneficios principales: \n Disminuye el riesgo de dolencias prostáticas. \n Favorece la salud cardiovascular. \n Ayuda a controlar la presión arterial. \n Contribuye a reducir los niveles de colesterol en sangre. \n Refuerza el sistema inmunológico con vitaminas C, E y zinc. \n Acción antioxidante y depurativa natural. \n Modo de consumo: \n Agitar bien antes de usar. \n Tomar 2 cucharadas disueltas en un vaso de agua o jugo, una o dos veces al día. \n Conservar en lugar fresco, protegido de la luz directa, y refrigerar una vez abierto. \n Contenido: Frasco de 5",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "PROSLAN X 500ML BIOPRONAT",
+    "url": "https://www.variedadesel47.co/proslan-x-500ml-biopronat/",
+    "n_imagenes": 1,
+    "archivos": [
+     "PROSLAN-X-500ML-BIOPRONAT.jpg"
+    ],
+    "texto": "Es un producto de origen natural, elaborado para acompañar una rutina orientada al bienestar diario. Resulta ideal para quienes buscan mantener una rutina de cuidado de forma constante. Como con cualquier producto de este tipo, se aconseja leer las indicaciones del empaque y consultar a un profesional de la salud si es necesario.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BIO017",
+  "bodega": "COLAGENO MARINO X800GR BIOPRONAT",
+  "laboratorio": "Biopronat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Colafish Colageno Marino Tarro X 800 Gr - Biopronat",
+    "url": "https://supermercadonaturista.com/colafish-colageno-marino-tarro-x-800-gr-biopronat-1270.html",
+    "n_imagenes": 2,
+    "archivos": [
+     "colafish-colageno-marino-tarro-x-800-gr-biopronat.jpg",
+     "colafish-colageno-marino-tarro-x-800-gr-biopronat.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Colágeno Marino Hidrolizado en Polvo 800 g – Biopronat | Fortalece articulaciones, piel y cabello",
+    "url": "https://www.hebevital.com.co/product/colageno-marino-hidrolizado-biopronat-800g/",
+    "n_imagenes": 1,
+    "archivos": [
+     "colageno-marino-hidrolizado-biopronat.jpg"
+    ],
+    "texto": "El Colágeno Marino Hidrolizado Biopronat 800g es un suplemento natural de alta pureza que apoya la regeneración del tejido articular, mejora la elasticidad de la piel y fortalece el cabello y las uñas. \n El Colágeno Marino Hidrolizado en Polvo 800 g de Biopronat es un suplemento avanzado elaborado con péptidos de colágeno marino de alta biodisponibilidad , diseñados para una absorción óptima por el organismo. Gracias a su origen marino, este colágeno ofrece una estructura molecular más fina que facilita su asimilación y potencia sus efectos regeneradores sobre huesos, articulaciones, piel y cabello. \n Su fórmula está enriquecida con vitamina C , esencial para estimular la formación natural de colágeno y proteger las células frente al estrés oxidativo. Es un producto ideal para quienes buscan mantener la movilidad articular, prevenir el envejecimiento cutáneo y mejorar el aspecto general del cabello y las uñas. \n Beneficios principales: \n Refuerza la salud de articulaciones, tendones y huesos . \n Mejora la elasticidad, firmeza e hidratación de la piel . \n Estimula el crecimiento saludable del cabello y las uñas . \n Favorece la recuperación muscular tras la actividad física. \n Contiene colágeno marino hidrolizado de rápida absorción. \n Fortificado con vitamina C para potenciar su efectividad. \n De sabor agradable y fácil disolución en líquidos fríos o calientes. \n Modo de uso: \n Disolver una cucharada (10 g) en un vaso con agua, jugo o bebida preferida, una o dos veces al día. \n Se recomienda consumir de manera continua durante mínimo tres meses para obtener resultados visibl",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "COLAGENO MARINO POLVO X 800 GR BIOPRONAT",
+    "url": "https://www.variedadesel47.co/colageno-marino-polvo-x-800-gr-biopronat/",
+    "n_imagenes": 1,
+    "archivos": [
+     "COLAGENO-MARINO-POLVO-X-800-GR-BIOPRONAT.jpg"
+    ],
+    "texto": "Producto a base de colágeno marino, un aporte proteico usado habitualmente para apoyar la piel, el cabello y las articulaciones en polvo. Es una opción sencilla de incorporar dentro de una rutina orientada al bienestar general. Al venir en polvo, es ",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 1.0,
+    "titulo": "Colágeno Hidrolizado Marino Biopronat    800g",
+    "url": "https://naturistaacosta.com/producto/colageno-hidrolizado-marino-biopronat-800g/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Colageno-Hidrolizado-Marino-Biopronat-800g.png"
+    ],
+    "texto": "¿Por qué tomar COLÁGENO HIDROLIZADO MARINO BIOPRONAT (800 g)?\n El Colágeno Marino Biopronat es un suplemento dietario enriquecido con Biotina, Niacina y todas las vitaminas que tu cuerpo necesita para ayudar a mejorar la elasticidad y firmeza de la p",
+    "registros": []
+   },
+   {
+    "i": 4,
+    "puntaje": 1.0,
+    "titulo": "Colafish Colageno Marino Tarro X 800 Gr -",
+    "url": "https://www.falabella.com.co/falabella-co/product/132920112/Colafish-Colageno-Marino-Tarro-X-800-Gr-Biopronat",
+    "n_imagenes": 1,
+    "archivos": [
+     "w=1500"
+    ],
+    "texto": "A Quien va Dirigida Colafish Colageno Marino Tarro X 800 Gr - Biopronat:\nProducto Alimenticio.\nPresentación de Colafish Colageno Marino Tarro X 800 Gr - Biopronat:\nTarro por 800 Grs.\nComposición de Colafish Colageno Marino Tarro X 800 Gr - Biopronat:\nEste producto contiene: proteína concentrad a de suero 80% Colágeno Marino Hidrolizado, Peptidos De colageno, aloe vera cúrcuma resveratrol en polvo Cloruro de Magnesio,Biotina y Vitamina E. endulzado con stevia \nModo de Uso de Colafish Colageno Marino Tarro X 800 Gr - Biopronat:\nAdultos y niños mayores de 4 años: 2 cucharadas al día preferiblemente antes de acostarse.\nMezclar en un vaso de agua leche o bebida deseada \nNo exceder su consumo.\nRecomendaciones de Colafish Colageno Marino Tarro X 800 Gr - Biopronat:\nManténgase fuera del alcance de los niños.\nHipersensibilidad a alguno de sus componentes.\nNo utilizar en estado de embarazo y lactancia.\nNo lo use si el sello externo del empaque, está roto o dañado de alguna manera.\nAlmacénese en un lugar fresco y seco, a una temperatura ambiente no mayor a 30°C y una H.R. del 65% protegido de la luz solar directa.\nNota Importante\nLa información facilitada por Supermercado Naturista acerca de Colafish Colageno Marino Tarro X 800 Gr - Biopronat es sólo y exclusivamente para el conocimiento de modo general del producto. \nEste producto es un complemento alimenticio, no es un medicamento y no suple una alimentación equilibrada. \nEn ningún caso se debe utilizar para el diagnóstico, tratamiento, curación o prevención de ninguna enfermedad. \nDel mismo modo, tampoco sustituye al consejo o trat",
+    "registros": []
+   },
+   {
+    "i": 5,
+    "puntaje": 1.0,
+    "titulo": "Colágeno Marino Hidrolizado Biopronat 500 ml | Piel y articulaciones",
+    "url": "https://www.hebevital.com.co/product/colageno-marino-hidrolizado-biopronat-500-ml/",
+    "n_imagenes": 1,
+    "archivos": [
+     "COLAGENO-MARINO-JBE-X-500ML-biopronat.webp"
+    ],
+    "texto": "Colágeno Marino Hidrolizado Biopronat 500 ml fortalece articulaciones, huesos, piel y cabello. Contiene péptidos marinos de alta absorción y vitaminas. \n Colágeno Marino Hidrolizado Jarabe Biopronat 500 ml es un suplemento líquido formulado con colág",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BIO018",
+  "bodega": "COLAGENO MARINO BOLSA*450gr BIOPRON",
+  "laboratorio": "Biopronat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Colágeno Marino Hidrolizado en Polvo 450 g – Biopronat | Fortalece articulaciones, piel y cabello",
+    "url": "https://www.hebevital.com.co/product/colageno-marino-hidrolizado-en-polvo-450-g-biopronat-fortalece-articulaciones-piel-y-cabello/",
+    "n_imagenes": 1,
+    "archivos": [
+     "COLAGENO-MARINO-POLVO-X-450-GR-biopronat.webp"
+    ],
+    "texto": "El Colágeno Marino Hidrolizado Biopronat 450g es un suplemento natural de alta pureza que apoya la regeneración del tejido articular, mejora la elasticidad de la piel y fortalece el cabello y las uñas. \n El Colágeno Marino Hidrolizado en Polvo 450 g de Biopronat es un suplemento avanzado elaborado con péptidos de colágeno marino de alta biodisponibilidad , diseñados para una absorción óptima por el organismo. Gracias a su origen marino, este colágeno ofrece una estructura molecular más fina que facilita su asimilación y potencia sus efectos regeneradores sobre huesos, articulaciones, piel y cabello. \n Su fórmula está enriquecida con vitamina C , esencial para estimular la formación natural de colágeno y proteger las células frente al estrés oxidativo. Es un producto ideal para quienes buscan mantener la movilidad articular, prevenir el envejecimiento cutáneo y mejorar el aspecto general del cabello y las uñas. \n Beneficios principales: \n Refuerza la salud de articulaciones, tendones y huesos . \n Mejora la elasticidad, firmeza e hidratación de la piel . \n Estimula el crecimiento saludable del cabello y las uñas . \n Favorece la recuperación muscular tras la actividad física. \n Contiene colágeno marino hidrolizado de rápida absorción. \n Fortificado con vitamina C para potenciar su efectividad. \n De sabor agradable y fácil disolución en líquidos fríos o calientes. \n Modo de uso: \n Disolver una cucharada (10 g) en un vaso con agua, jugo o bebida preferida, una o dos veces al día. \n Se recomienda consumir de manera continua durante mínimo tres meses para obtener resultados visibl",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "COLAGENO MARINO POLVO X 450 GR BIOPRONAT",
+    "url": "https://www.variedadesel47.co/colageno-marino-polvo-x-450-gr-biopronat/",
+    "n_imagenes": 1,
+    "archivos": [
+     "COLAGENO-MARINO-POLVO-X-450-GR-BIOPRONAT.jpg"
+    ],
+    "texto": "Producto a base de colágeno marino, un aporte proteico usado habitualmente para apoyar la piel, el cabello y las articulaciones en polvo. Es una opción sencilla de incorporar dentro de una rutina orientada al bienestar general. Esta presentación en p",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Colágeno Marino Hidrolizado Biopronat 500 ml | Piel y articulaciones",
+    "url": "https://www.hebevital.com.co/product/colageno-marino-hidrolizado-biopronat-500-ml/",
+    "n_imagenes": 1,
+    "archivos": [
+     "COLAGENO-MARINO-JBE-X-500ML-biopronat.webp"
+    ],
+    "texto": "Colágeno Marino Hidrolizado Biopronat 500 ml fortalece articulaciones, huesos, piel y cabello. Contiene péptidos marinos de alta absorción y vitaminas. \n Colágeno Marino Hidrolizado Jarabe Biopronat 500 ml es un suplemento líquido formulado con colágeno marino de alta pureza , ideal para fortalecer articulaciones, huesos y tejidos, al tiempo que mejora la elasticidad y apariencia de la piel. \n Su fórmula líquida facilita una absorción rápida y efectiva, permitiendo que los péptidos de colágeno actúen directamente sobre los tejidos conectivos. \n El colágeno marino se caracteriza por tener una biodisponibilidad superior , ayudando a estimular la producción natural de colágeno en el cuerpo, reducir el desgaste articular y promover una piel más firme, luminosa y saludable. \n Beneficios principales: \n Mejora la firmeza y elasticidad de la piel. \n Fortalece huesos, articulaciones, uñas y cabello. \n Favorece la regeneración del colágeno natural del cuerpo. \n Ayuda a mantener la movilidad y flexibilidad articular. \n Promueve la salud ósea y la apariencia juvenil. \n De rápida absorción y agradable sabor. \n Presentación: Frasco x 500 ml \n Componentes principales: Colágeno marino hidrolizado, péptidos bioactivos, vitaminas y minerales esenciales. \n Modo de consumo: \n Agitar antes de usar. Tomar dos cucharadas (30 mL) al día, preferiblemente en ayunas o después del desayuno. \n Puede mezclarse con agua, jugo o batido natural. \n Colágeno Marino Hidrolizado Biopronat es tu aliado natural para mantener una piel joven, articulaciones saludables y huesos fuertes, con la pureza y efectividad ",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "COLAGENO MARINO X 1000 ML BIOPRONAT",
+    "url": "https://www.variedadesel47.co/colageno-marino-x-1000-ml-biopronat/",
+    "n_imagenes": 1,
+    "archivos": [
+     "COLAGENO-MARINO-X-1000-ML-BIOPRONAT-scaled.png"
+    ],
+    "texto": "Producto a base de colágeno marino en presentación líquida de 1000 mL, pensado para complementar rutinas de cuidado personal y bienestar general. Es una opción práctica para quienes buscan incorporar colágeno dentro de sus hábitos diarios. Se sugiere",
+    "registros": []
+   },
+   {
+    "i": 4,
+    "puntaje": 0.5,
+    "titulo": "Colágeno Marino Biopronat Jarabe  1000ml",
+    "url": "https://naturistaacosta.com/producto/colageno-marino-biopronat-jarabe-1000ml/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Colageno-Marino-Biopronat-Jarabe-1000ml.png"
+    ],
+    "texto": "¿Por qué tomar COLÁGEO MARINO BIOPRONAT JARABE (1000 ml)?\n A partir de los 25 años, cuando el organismo produce menos colágeno, su consumo es importante para mantener flexibles las articulaciones. Una ingesta diaria de colágeno, con colágeno marino, ",
+    "registros": []
+   },
+   {
+    "i": 5,
+    "puntaje": 0.5,
+    "titulo": "Colágeno Marino Biopronat Jarabe   500ml",
+    "url": "https://naturistaacosta.com/producto/colageno-marino-biopronat-jarabe-500ml/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Colageno-Marino-Biopronat-Jarabe-500ml.png"
+    ],
+    "texto": "¿Por qué tomar COLÁGEO MARINO BIOPRONAT JARABE (500 ml)?\n A partir de los 25 años, cuando el organismo produce menos colágeno, su consumo es importante para mantener flexibles las articulaciones. Una ingesta diaria de colágeno, con colágeno marino, p",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BIO020",
+  "bodega": "MAXTOR X600GR",
+  "laboratorio": "Biopronat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Maxtor (Vitaminas) 600 gr – Biopronat",
+    "url": "https://jardinencantadopasto.com/producto/max-tor-vitaminas/",
+    "n_imagenes": 4,
+    "archivos": [
+     "MAXTOR.png",
+     "image-34-scaled-5.jpg",
+     "image-35-scaled-5.jpg",
+     "image-36-scaled-5.jpg"
+    ],
+    "texto": "Maxtor es un suplemento alimenticio en polvo formulado con ingredientes de origen natural para complementar la alimentación y apoyar la energía, el rendimiento físico y el bienestar integral. Su fórmula contribuye a mejorar la vitalidad, favorecer el equilibrio hormonal y apoyar el desempeño físico y mental en personas con un estilo de vida activo.\n Maxtor es un suplemento alimenticio en polvo desarrollado para complementar la nutrición diaria de personas que buscan aumentar su energía, mejorar su rendimiento físico y favorecer su bienestar integral. Su combinación de ingredientes de origen natural aporta nutrientes que contribuyen al metabolismo energético y ayudan a disminuir la sensación de cansancio y fatiga.\n Beneficios principales\nFavorece el aumento de energía y vitalidad.\nAyuda a disminuir el cansancio y la fatiga física y mental.\nContribuye al rendimiento físico y la resistencia durante las actividades diarias.\nFavorece el metabolismo energético normal.\nApoya el bienestar emocional y la adaptación al estrés.\nContribuye al equilibrio hormonal como parte de una alimentación saludable.\nFavorece la libido y el bienestar en la vida íntima.\n ¿Para quién está recomendado?\nPersonas con alta demanda física o mental.\nDeportistas y personas físicamente activas.\nAdultos que desean aumentar su energía y vitalidad.\nPersonas que buscan apoyar su rendimiento físico y mental.\nQuienes desean complementar su alimentación con un suplemento nutricional de origen natural.\nPersonas que buscan favorecer su bienestar integral y desempeño diario.\n Modo de uso \n Consumir 1 scoop en 1 vaso de",
+    "registros": [
+     {
+      "registro": "RSA-0013064-2021",
+      "oficial": {
+       "producto": "MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON: VARIEDAD 1: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON MORINGA EN POLVO, CALOSTRO BOVINO, OMEGA 3, 6 Y 9 Y BETAGLUCANOS DE GANODERMA. FORTIFICADO CON HIERRO, ZINC, MANGANESO, YODO, VITAMINAS C, A, E, B6, B1, B2, D3, ÁCIDO FÓLICO, NIACINA, ACIDO PANTOTENICO, BIOTINA Y B12. VARIEDAD 2: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON COLÁGENO HIDROLIZADO, PÉPTIDOS DE COLÁGENO, UVA, FORTIFICADO CON HIEROO, CALCIO, MAGNESIO, MANGANESO, ZINC, YODO, SELENIO, VITAMINA C. BIOTINA, NIACINA, VITAMINA E, VITAMINA D3, VITAMINA A, VITAMINA B6, A. PANTOTENICO, VITAMINA B1, VITAMINA B2, A. FOLICO, VITAMINA B12. VARIEDAD 3: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON MACA, GUARANÁ, BOROJÓ, CHONTADURO. FORTIFICADO CON FOSFORO, HIERRO, CALCIO, ZINC Y VITAMINAS C, A, B6, B1, B2, B12, NIACINA, A. PANTOTENICO. VARIEDAD 4: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON COLÁGENO HIDROLIZADO, PÉPTIDOS DE COLÁGENO, ALOE VERA, CÚRCUMA LONGA, RESVERATROL, FORTIFICADO CON MAGNESIO, VITAMINA C. NIACINA, VITAMINA E, VITAMINA A Y BIOTINA. VARIEDAD 5: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON ACEITE DE ALMENDRAS, NONI, ACIDO GRASOS OMEGA 3, 6 Y 9, DHA + EPA, POLEN, JALEA REAL, FORTIFICADO CON HIERRO, ZINC, CALCIO, VITAMINAS C, A, E, B6, B1, B2, D3, ÁCIDO FÓLICO, NIACINA, ACIDO PANTOTENICO, BIOTINA Y B12. VARIEDAD 6: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON SUERO DE LECHE, CREMA DE COCO, DHA+ EPA, FRUCTOOLIGOSACÁRIDOS FORTIFICADO CON HIERRO, ZINC, CALCIO, SELENIO, MANGANESO, VITAMINAS C, A, E, B6, B1, B2, D3, ÁCIDO FÓLICO, NIACINA, ACIDO PANTOTENICO, BIOTINA Y B12. VARIEDAD 7: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON COLÁGENO HIDROLIZADO, PÉPTIDOS DE COLÁGENO, YACÓN, OMEGA 3, 6, Y 9, CÚRCUMA LONGA. FORTIFICADO CON CALCIO, MAGNESIO, VITAMINA E Y VITAMINA D3. VARIEDAD 8: ALIMENTO EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON ACEITE DE GIRASOL, CASEINATO DE CALCIO Y ACEITE DE SOYA, FORTIFICADO CON HIERRO, ZINC, MANGANESO, YODO, SELENIO, CROMO, COBRE Y VITAMINAS C, A, E, B6, B1, B2, D3, ÁCIDO FÓLICO, NIACINA, ACIDO PANTOTENICO, BIOTINA Y B12. CARRERA 57 # 5 A – 46 BOGOTÁ, COLOMBIA TEL: 752 2160 WWW.LABORATORIOSBIOPRONAT.COM 16 VARIEDAD 9: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON LIMÓN, MIEL, NARANJA, TORONJIL, HIERBABUENA, JENGIBRE Y PANELA, FORTIFICADO CON HIERRO, ZINC, YODO, SELENIO, VITAMINAS C, A, E, B1, B2, D3, NIACINA, ACIDO PANTOTENICO Y B12. VARIEDAD 10: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON SUERO DE LECHE, CAFÉ LIOFILIZADO, HONGO SHITAKE EN POLVO, EXTRACTO DE MALTA Y TÉ VERDE, FORTIFICADO CON HIERRO ZINC, VITAMINAS C, E, A, D3. VARIEDAD 11, MEZCLA EN POLVO A BASE DE PROTEINA CONCENTRADA DE SUERO CON SUERO DE LECHE, CAFÉ LIOFILIZADO, HONGO SHITAKE EN POLVO, EXTRACTO DE MALTA Y TE VERE; FORTIFICADO CON CALCIO, MAGNESIO, ZINC, HIERRO, COBRE VITAMINAS C, E, A, D3, A. PANTOTENICO, A. FOLICO. VARIEDAD 12: MEZCLA EN POLVO A BASE DE PROTEINA CONCENTRADA DE SUERO CON HARINA DE KONJAK, ESPIRULINA, OMEGA 3,6, 9 Y ALCACHOFA, FORTIFICADO CON HIERRO, CALCIO, COBRE, CROMO, VITAMINAS C, E, A. VARIEDAD 13: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON CALOSTRO BOVINO, DHA + EPA, OMEGA 3, 6 Y 9, EXTRACTO DE MALTA, FORTIFICADO CON HIERRO, ZINC, MANGANESO, YODO, SELENIO, CROMO, COBRE, VITAMINAS C, A. PANTOTÉNICO, E, A, B6, B1, B2, D3, BIOTINA, A. FÓLICO, B12. VARIEDAD 14: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON HARINA DE AVENA, ACEITE DE ALMENDRAS, ACEITE DE GIRASOL, TE MATCHA EN POLVO, BETAGLUCANOS DE GANODERMA LUCIDUM, HONGO SHITAKE, FORTIFICADO CON HIERRO, ZINC, MANGANESO, YODO, SELENIO, CROMO, COBRE, MOLIBDENO, VITAMINAS C, A, E, B6, B1, B2, D3, ÁCIDO FÓLICO, NIACINA, ACIDO PANTOTENICO, BIOTINA Y B12. VARIEDAD 15: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON HARINA DE KONJAK, ALCACHOFA EN POLVO, MANZANILLA EN POLVO, ESPIRULINA Y TÉ VERDE, FORTIFICADO CON HIERRO, ZINC, MANGANESO, YODO, SELENIO, CROMO, COBRE, MOLIBDENO, VITAMINAS C, A, E, B6, B1, B2, D3, ÁCIDO FÓLICO, NIACINA, ACIDO PANTOTENICO, BIOTINA Y B12. VARIEDAD 16: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON COLÁGENO HIDROLIZADO, PÉPTIDOS DE COLÁGENO. FORTIFICADO CON ZINC, CALCIO, MAGNESIO, MANGANESO, COBRE, VITAMINAS C, A Y D3 VARIEDAD 17: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON COLÁGENO HIDROLIZADO, PÉPTIDOS DE COLÁGENO, CÚRCUMA LONGA, RESVERATROL, FORTIFICADO CON MAGNESIO, VITAMINA C, A, E, NIACINA Y BIOTINA. VARIEDAD 18: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON COLÁGENO HIDROLIZADO, PÉPTIDOS DE COLÁGENO, UVA FORTIFICADO CON HIERRO, CALCIO, CARRERA 57 # 5 A – 46 BOGOTÁ, COLOMBIA TEL: 752 2160 WWW.LABORATORIOSBIOPRONAT.COM 17 ZINC, MANGANESO, YODO, MAGNESIO, SELENIO, VITAMINAS C, A, E, B6, B1, B2, D3, ÁCIDO FÓLICO, NIACINA, ACIDO PANTOTENICO, BIOTINA Y B12.",
+       "titular": "LABORATORIOS BIOPRONAT S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2031-04-24",
+       "presentacion": "",
+       "expediente": "20206048"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "BIO022",
+  "bodega": "COLASTIV COLAGENO X800GR BIOPRO",
+  "laboratorio": "Biopronat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.67,
+    "titulo": "Colastiv Biopronat 800 g | Colágeno Hidrolizado y Péptidos",
+    "url": "https://www.hebevital.com.co/product/colastiv-biopronat-800-g-colageno-hidrolizado/",
+    "n_imagenes": 1,
+    "archivos": [
+     "colastiv-colageno-hidrolizado-bipronat.jpg"
+    ],
+    "texto": "Colastiv Biopronat 800 g con colágeno hidrolizado, péptidos bioactivos y Body Balance fortalece articulaciones, huesos y piel, mejorando la movilidad. \n Colastiv Biopronat 800 g es un suplemento avanzado a base de colágeno hidrolizado con péptidos bioactivos , formulado para fortalecer articulaciones, huesos, tendones y ligamentos, y mejorar la salud de la piel. \n A partir de los 25 años, el cuerpo reduce la producción natural de colágeno, por lo que su consumo se vuelve esencial para mantener la flexibilidad y firmeza de los tejidos. \n Su fórmula contiene Tendoforte®, Peptiplus® y Body Balance® , tres ingredientes de última generación que apoyan la regeneración articular, la elasticidad de los tendones y el aumento de masa muscular magra. Además, su principio activo facilita la absorción de nutrientes y ayuda a reponer la energía utilizada tras la actividad física. \n Beneficios principales: \n Fortalece articulaciones, huesos, piel, cabello y uñas. \n Aumenta la flexibilidad de tendones y ligamentos. \n Favorece la regeneración articular y muscular. \n Aporta péptidos bioactivos de alta absorción. \n Apoya procesos antiinflamatorios naturales. \n Contribuye a la recuperación tras el ejercicio físico. \n Presentación: Tarro x 800 g \n Componentes principales: Tendoforte, Peptiplus, Body Balance, colágeno hidrolizado y péptidos bioactivos. \n Modo de consumo: \n Disolver 2 cucharadas (aprox. 20 g) en agua, jugo o bebida de preferencia. Consumir una o dos veces al día, preferiblemente en ayunas o después del ejercicio. \n Colastiv Biopronat es el aliado perfecto para mantener articulaci",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.67,
+    "titulo": "Colastiv Colágeno Hidrolizado Biopronat  800g",
+    "url": "https://naturistaacosta.com/producto/colastiv-colageno-hidrolizado-biopronat-800g/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Colastiv-Colageno-Hidrolizado-Biopronat-800g.png"
+    ],
+    "texto": "¿Por qué tomar COLASTIV COLÁGENO HIDROLIZADO BIOPRONAT (800 g)?\n Es un colágeno premium sin maltodextrina, sin soya, su base es proteína de suero, con colágeno hidrolizado, péptidos de colágeno, cúrcuma longa, resveratrol, magnesio, vitamina C, niacina, vitamina E, vitamina A y biotina. Este tipo de colágeno se caracteriza por tener una alta pureza y biodisponibilidad, lo que significa que el cuerpo lo puede asimilar y utilizar de forma más efectiva que otros tipos de colágeno. Los Péptidos de Colágeno presentes en este producto son importantes para mantener la piel hidratada, suave y mejorar la producción de colágeno para restablecer los cartílagos y tejidos óseos.\nTambién incrementa la masa muscular, aporta vitaminas para darle más energía al cuerpo, reduce los niveles de estrés y ansiedad para garantizar un buen descanso nocturno y favorece la buena digestión.\n Beneficios:\n✔ Ayuda a prevenir enfermedades del corazón.\n✔ Estimula la circulación de la sangre\n✔ Previene hemorroides y mejora la salud intestinal.\n✔ Previene problemas de próstata.\n✔ Fortalece el sistema inmunológico.\n✔ Previene la osteoporosis.\n Características destacadas:\n ✔ Colágeno Hidrolizado\n✔ Péptidos bioactivos de colágeno\n✔ Cúrcuma Longa\n✔ Resveratrol\n✔ Vitamina E\n Modo de Uso:\nUtilice su licuadora o batidora, mezcle dos cucharadas (30gr) del producto en un vaso con agua, leche o jugo según lo prefiera, mezcle durante un periodo no mayor a 3 minutos y disfrute de su delicioso sabor a Vainilla Francesa. Tómese al clima o frio como mejor prefiera.\nPorciones por tarro 27 aproximadamente o un mes según su d",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BIO023",
+  "bodega": "GELICOL COLAGENO X1000GR BIOPRONAT",
+  "laboratorio": "Biopronat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Colágeno Hidrolizado Gelicol 1000G – Biopronat",
+    "url": "https://jardinencantadopasto.com/producto/colageno-gelicol/",
+    "n_imagenes": 4,
+    "archivos": [
+     "GELICOL.png",
+     "img_1613-scaled-1.jpeg",
+     "img_1615-scaled-1.jpeg",
+     "img_1614-scaled-1.jpeg"
+    ],
+    "texto": "Gelicol Colágeno Hidrolizado es un alimento en polvo formulado para complementar la nutrición diaria con colágeno hidrolizado, vitaminas, minerales y otros nutrientes que apoyan el bienestar integral. Su fórmula contribuye al mantenimiento de la piel, las articulaciones, los huesos y la masa muscular, convirtiéndose en una excelente opción para quienes desean cuidar su cuerpo desde el interior.\n Gelicol Colágeno Hidrolizado de Biopronat es una fórmula nutricional desarrollada para aportar nutrientes que participan en el mantenimiento del tejido conectivo y el bienestar general. Gracias a su contenido de colágeno hidrolizado, vitaminas, minerales y otros componentes funcionales, complementa la alimentación diaria favoreciendo el cuidado de la piel, las articulaciones, los huesos y la masa muscular. El colágeno hidrolizado aporta aminoácidos que participan en la formación y mantenimiento del tejido conectivo, favoreciendo la elasticidad, firmeza e hidratación de la piel. Además, contribuye al mantenimiento normal de cartílagos, tendones y ligamentos, apoyando la movilidad y el bienestar articular como parte de un estilo de vida saludable.\n Beneficios principales \n Aporta colágeno hidrolizado que contribuye al mantenimiento de la piel y del tejido conectivo.\nFavorece el bienestar y la movilidad de las articulaciones como parte de un estilo de vida saludable.\nContribuye al mantenimiento normal de los huesos y la estructura corporal.\nApoya el mantenimiento y desarrollo de la masa muscular gracias a su aporte de proteínas y aminoácidos.\nFavorece el metabolismo energético y el fun",
+    "registros": [
+     {
+      "registro": "RSAD05I27915",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Gelicol Biopronat 1000 g | Colágeno Hidrolizado y Péptidos",
+    "url": "https://www.hebevital.com.co/product/gelicol-biopronat-colageno-hidrolizado-1000g/",
+    "n_imagenes": 2,
+    "archivos": [
+     "gelicol-colageno-hidrolizado.jpg",
+     "gelicol-colageno-hidrolizado-biopronat.jpg"
+    ],
+    "texto": "Gelicol Biopronat 1000 g aporta colágeno hidrolizado y péptidos que fortalecen huesos, articulaciones y piel. Contiene biotina, niacina y magnesio. \n Gelicol Biopronat 1000 g es un suplemento en polvo formulado con colágeno hidrolizado y péptidos bio",
+    "registros": [
+     {
+      "registro": "RSAD05I27915",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "GELICOL COLÁGENO HIDROLIZADO BIOPRONAT 1000g",
+    "url": "https://naturistaacosta.com/producto/gelicol-colageno-hidrolizado-biopronat-1000g/",
+    "n_imagenes": 1,
+    "archivos": [
+     "GELICOL-COLAGENO-HIDROLIZADO-BIOPRONAT-1000g.png"
+    ],
+    "texto": "¿Por qué tomar GELICOL COLÁGENO HIDROLIZADO BIOPRONAT (1000 g)?\n Los péptidos de colágeno estimulan al organismo a generar mas colágeno en el cuerpo con su fuente versátil de proteínas, propiedades nutricionales y fisiológicas especiales promueven la",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Colágeno Marino + Citrato De Magnesio 1000G – Biopronat",
+    "url": "https://jardinencantadopasto.com/producto/colageno-marino-con-citrato-de-magnesio-1000g-biopronat/",
+    "n_imagenes": 3,
+    "archivos": [
+     "WhatsApp-Image-2026-08-21-at-9.56.04-AM.jpeg",
+     "WhatsApp-Image-2026-08-21-at-9.56.04-AM-1.jpeg",
+     "WhatsApp-Image-2026-08-21-at-9.56.04-AM-2.jpeg"
+    ],
+    "texto": "El Colágeno Marino + Citrato de Magnesio Biopronat es un suplemento nutricional en polvo formulado para apoyar la salud de las articulaciones, músculos, huesos y tejidos conectivos. Su combinación de colágeno marino y citrato de magnesio contribuye al bienestar integral, favoreciendo la movilidad, la recuperación física y el cuidado de la piel, el cabello y las uñas.\n El Colágeno Marino + Citrato de Magnesio Biopronat es un suplemento nutricional diseñado para complementar la alimentación con proteínas de alta calidad y minerales esenciales. Su contenido de colágeno marino aporta los aminoácidos necesarios para el mantenimiento de la piel, las articulaciones, los cartílagos y otros tejidos conectivos, mientras que el citrato de magnesio, reconocido por su alta biodisponibilidad, contribuye al funcionamiento normal de los músculos, el sistema nervioso y el metabolismo energético.\n Beneficios principales \n Favorece el mantenimiento y la regeneración de articulaciones, cartílagos y tejidos conectivos.\nContribuye a la elasticidad, firmeza e hidratación de la piel.\nFavorece el fortalecimiento del cabello y las uñas.\nApoya el funcionamiento normal del sistema muscular y nervioso.\nContribuye al mantenimiento de huesos en condiciones normales.\nFavorece la recuperación muscular después de la actividad física.\nAyuda a disminuir el cansancio y la fatiga gracias al aporte de magnesio.\nParticipa en el metabolismo energético y favorece la producción normal de energía.\nContribuye al bienestar articular y a una adecuada movilidad.\nIdeal para complementar rutinas de bienestar, actividad fís",
+    "registros": [
+     {
+      "registro": "RSA-0032379-2024",
+      "oficial": {
+       "producto": "ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, VITAMINAS Y MINERALES, SABORES: VAINILLA, CHOCOLATE,\nFRESA, COOKIE´S AND CREAM, FRUTOS VERDES, ARANDANOS, FRUTOS ROJOS, AREQUIPE, NARANJA, MARACUYA VARIEDADES: 1. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, PROTEÍNA\nDE SUERO, CALOSTRO BOVINO, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A.\nFÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 2. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, CALOSTRO\nBOVINO, GRAVIOLA, FOS, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO,\nVITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 3. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, BOROJÓ, NONI,\nGUARANÁ, MACA, POLEN, JALEA REAL, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6,\nBIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 4. ALIMENTO EN POLVOS A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO,\nCOLÁGENO HIDROLIZADO, CLORURO DE MAGNESIO, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO,\nVITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 5. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, HARINA DE\nALMENDRA, PROTEÍNA DE SUERO, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA,\nA. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 6. ALIMENTO EN POLVOS A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, SPIRULINA,\nTÉ VERDE, HARINA DE KONJACK, PICOLINATO DE CROMO, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A.\nPANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 7. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ,\nPROTEÍNA DE SUERO, MORINGA, HARINA DE MACA, HARINA DE YACON, GANODERMA LUCIDIUM, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA\nB1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 8. ALIMENTO EN POLVO A BASE\nDE HARINA DE ARROZ, HARINA DE AVENA, FIBRA DE TRIGO, PAPAYA, PITAHAYA, MANZANA, PSYLLIUM, ALCACHOFA, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA\nE, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 9.\nALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, CHONTADURO, BOROJÓ, MACA, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E,\nTIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 10. ALIMENTO\nEN POLVO A BASE DE HARINA DE ARROZ CON PROTEÍNA DE SUERO, CÚRCUMA, HARINA DE YACON, COLÁGENO HIDROLIZADO, CALCIO, CITRATO DE MAGNESIO, PREMEZCLA DE VITAMINAS Y\nMINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO,\nMANGANESO, ZINC, SELENIO, MALTODEXTRINA). 11. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, CALOSTRO BOVINO, HONGO SHITAKE, GANODERMA LUCIDIUM, AMALAKI,\nPREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C,\nCALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 12. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, COLÁGENO HIDROLIZADO, CLORURO DE\nMAGNESIO, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12,\nVITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 13. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, MACA AMARILLA, MACA NEGRA,\nCHONTADURO Y BOROJÓ, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO,\nVITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 14. ALIMENTO EN POLVOS A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, COLÁGENO\nHIDROLIZADO DE ORIGEN MARINO, CITRATO DE MAGNENSIO, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A.\nPANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 15. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ,\nPROTEÍNA DE SUERO, COLÁGENO HIDROLIZADO, PÉPTIDOS DE COLÁGENO, CLORURO DE MAGNESIO, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA\n(VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA).\nSABORES: VAINILLA, CHOCOLATE, FRESA, COOKIE´S AND CREAM, FRUTOS VERDES, ARANDANOS, FRUTOS ROJOS, AREQUIPE, NARANJA, MARACUYA",
+       "titular": "LABORATORIOS BIOPRONAT S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2029-07-10",
+       "presentacion": "",
+       "expediente": "20283820"
+      }
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "puntaje": 0.5,
+    "titulo": "Colágeno Hidrolizado 500 ml – Biopronat",
+    "url": "https://jardinencantadopasto.com/producto/colageno-hidrolizado-liquido-500ml-biopronat/",
+    "n_imagenes": 4,
+    "archivos": [
+     "WhatsApp-Image-2026-05-14-at-1.21.47-PM-1.jpeg",
+     "image-3-scaled-11.jpg",
+     "image-2-scaled-9.jpg",
+     "image-1-scaled-10.jpg"
+    ],
+    "texto": "Colágeno Hidrolizado Líquido de Bioprofit / Biopronat (500 ml) es una bebida nutricional concentrada adicionada con Vitaminas E, D, Biotina y Calcio. Formulado para una asimilación rápida, ofrece un soporte nutricional integral para el cuidado de la ",
+    "registros": []
+   },
+   {
+    "i": 5,
+    "puntaje": 0.5,
+    "titulo": "Colágeno Marino Hidrolizado Biopronat 500 ml | Piel y articulaciones",
+    "url": "https://www.hebevital.com.co/product/colageno-marino-hidrolizado-biopronat-500-ml/",
+    "n_imagenes": 1,
+    "archivos": [
+     "COLAGENO-MARINO-JBE-X-500ML-biopronat.webp"
+    ],
+    "texto": "Colágeno Marino Hidrolizado Biopronat 500 ml fortalece articulaciones, huesos, piel y cabello. Contiene péptidos marinos de alta absorción y vitaminas. \n Colágeno Marino Hidrolizado Jarabe Biopronat 500 ml es un suplemento líquido formulado con colág",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BIO025",
+  "bodega": "COLASTIV COLAGENO BOLSA X450GR BIOPRO",
+  "laboratorio": "Biopronat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Colastiv Biopronat 450 g | Colágeno Hidrolizado y Péptidos",
+    "url": "https://www.hebevital.com.co/product/colastiv-biopronat-450-g-colageno-hidrolizado-y-peptidos/",
+    "n_imagenes": 1,
+    "archivos": [
+     "COLASTIV-X-450-GRAMOS-BIOPRONAT.webp"
+    ],
+    "texto": "Colastiv Biopronat 450 g con colágeno hidrolizado, péptidos bioactivos y Body Balance fortalece articulaciones, huesos y piel, mejorando la movilidad. \n Colastiv Biopronat 450 g es un suplemento avanzado a base de colágeno hidrolizado con péptidos bioactivos , formulado para fortalecer articulaciones, huesos, tendones y ligamentos, y mejorar la salud de la piel. \n A partir de los 25 años, el cuerpo reduce la producción natural de colágeno, por lo que su consumo se vuelve esencial para mantener la flexibilidad y firmeza de los tejidos. \n Su fórmula contiene Tendoforte®, Peptiplus® y Body Balance® , tres ingredientes de última generación que apoyan la regeneración articular, la elasticidad de los tendones y el aumento de masa muscular magra. Además, su principio activo facilita la absorción de nutrientes y ayuda a reponer la energía utilizada tras la actividad física. \n Beneficios principales: \n Fortalece articulaciones, huesos, piel, cabello y uñas. \n Aumenta la flexibilidad de tendones y ligamentos. \n Favorece la regeneración articular y muscular. \n Aporta péptidos bioactivos de alta absorción. \n Apoya procesos antiinflamatorios naturales. \n Contribuye a la recuperación tras el ejercicio físico. \n Presentación: Tarro x 450 g \n Componentes principales: Tendoforte, Peptiplus, Body Balance, colágeno hidrolizado y péptidos bioactivos. \n Modo de consumo: \n Disolver 2 cucharadas (aprox. 20 g) en agua, jugo o bebida de preferencia. Consumir una o dos veces al día, preferiblemente en ayunas o después del ejercicio. \n Colastiv Biopronat es el aliado perfecto para mantener articulaci",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BIO026",
+  "bodega": "HIGZAR BIOPRONAT X500ML",
+  "laboratorio": "Biopronat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "HIGZAR JBE X 500 ML BIOPRONAT",
+    "url": "https://www.variedadesel47.co/higzar-jbe-x-500-ml-biopronat/",
+    "n_imagenes": 1,
+    "archivos": [
+     "HIGZAR-JBE-X-500-ML-BIOPRONAT.png"
+    ],
+    "texto": "Este es un producto natural, pensado como complemento dentro de una rutina de cuidado y bienestar. Es una opción pensada para quienes buscan mantener hábitos de bienestar de forma constante y sencilla. Esta presentación líquida está pensada para un consumo sencillo, respetando siempre las indicaciones del rótulo. Para un mejor resultado, se sugiere seguir las instrucciones de uso del empaque y, ante cualquier duda, consultar con un profesional de la salud.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BIO027",
+  "bodega": "COLAGENO MARINO X500ML BIOPRONAT",
+  "laboratorio": "Biopronat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Colágeno Marino Hidrolizado Biopronat 500 ml | Piel y articulaciones",
+    "url": "https://www.hebevital.com.co/product/colageno-marino-hidrolizado-biopronat-500-ml/",
+    "n_imagenes": 1,
+    "archivos": [
+     "COLAGENO-MARINO-JBE-X-500ML-biopronat.webp"
+    ],
+    "texto": "Colágeno Marino Hidrolizado Biopronat 500 ml fortalece articulaciones, huesos, piel y cabello. Contiene péptidos marinos de alta absorción y vitaminas. \n Colágeno Marino Hidrolizado Jarabe Biopronat 500 ml es un suplemento líquido formulado con colág",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Colágeno Marino Biopronat Jarabe   500ml",
+    "url": "https://naturistaacosta.com/producto/colageno-marino-biopronat-jarabe-500ml/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Colageno-Marino-Biopronat-Jarabe-500ml.png"
+    ],
+    "texto": "¿Por qué tomar COLÁGEO MARINO BIOPRONAT JARABE (500 ml)?\n A partir de los 25 años, cuando el organismo produce menos colágeno, su consumo es importante para mantener flexibles las articulaciones. Una ingesta diaria de colágeno, con colágeno marino, p",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Colágeno Marino + Citrato De Magnesio 1000G – Biopronat",
+    "url": "https://jardinencantadopasto.com/producto/colageno-marino-con-citrato-de-magnesio-1000g-biopronat/",
+    "n_imagenes": 3,
+    "archivos": [
+     "WhatsApp-Image-2026-08-21-at-9.56.04-AM.jpeg",
+     "WhatsApp-Image-2026-08-21-at-9.56.04-AM-1.jpeg",
+     "WhatsApp-Image-2026-08-21-at-9.56.04-AM-2.jpeg"
+    ],
+    "texto": "El Colágeno Marino + Citrato de Magnesio Biopronat es un suplemento nutricional en polvo formulado para apoyar la salud de las articulaciones, músculos, huesos y tejidos conectivos. Su combinación de colágeno marino y citrato de magnesio contribuye al bienestar integral, favoreciendo la movilidad, la recuperación física y el cuidado de la piel, el cabello y las uñas.\n El Colágeno Marino + Citrato de Magnesio Biopronat es un suplemento nutricional diseñado para complementar la alimentación con proteínas de alta calidad y minerales esenciales. Su contenido de colágeno marino aporta los aminoácidos necesarios para el mantenimiento de la piel, las articulaciones, los cartílagos y otros tejidos conectivos, mientras que el citrato de magnesio, reconocido por su alta biodisponibilidad, contribuye al funcionamiento normal de los músculos, el sistema nervioso y el metabolismo energético.\n Beneficios principales \n Favorece el mantenimiento y la regeneración de articulaciones, cartílagos y tejidos conectivos.\nContribuye a la elasticidad, firmeza e hidratación de la piel.\nFavorece el fortalecimiento del cabello y las uñas.\nApoya el funcionamiento normal del sistema muscular y nervioso.\nContribuye al mantenimiento de huesos en condiciones normales.\nFavorece la recuperación muscular después de la actividad física.\nAyuda a disminuir el cansancio y la fatiga gracias al aporte de magnesio.\nParticipa en el metabolismo energético y favorece la producción normal de energía.\nContribuye al bienestar articular y a una adecuada movilidad.\nIdeal para complementar rutinas de bienestar, actividad fís",
+    "registros": [
+     {
+      "registro": "RSA-0032379-2024",
+      "oficial": {
+       "producto": "ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, VITAMINAS Y MINERALES, SABORES: VAINILLA, CHOCOLATE,\nFRESA, COOKIE´S AND CREAM, FRUTOS VERDES, ARANDANOS, FRUTOS ROJOS, AREQUIPE, NARANJA, MARACUYA VARIEDADES: 1. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, PROTEÍNA\nDE SUERO, CALOSTRO BOVINO, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A.\nFÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 2. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, CALOSTRO\nBOVINO, GRAVIOLA, FOS, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO,\nVITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 3. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, BOROJÓ, NONI,\nGUARANÁ, MACA, POLEN, JALEA REAL, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6,\nBIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 4. ALIMENTO EN POLVOS A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO,\nCOLÁGENO HIDROLIZADO, CLORURO DE MAGNESIO, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO,\nVITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 5. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, HARINA DE\nALMENDRA, PROTEÍNA DE SUERO, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA,\nA. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 6. ALIMENTO EN POLVOS A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, SPIRULINA,\nTÉ VERDE, HARINA DE KONJACK, PICOLINATO DE CROMO, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A.\nPANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 7. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ,\nPROTEÍNA DE SUERO, MORINGA, HARINA DE MACA, HARINA DE YACON, GANODERMA LUCIDIUM, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA\nB1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 8. ALIMENTO EN POLVO A BASE\nDE HARINA DE ARROZ, HARINA DE AVENA, FIBRA DE TRIGO, PAPAYA, PITAHAYA, MANZANA, PSYLLIUM, ALCACHOFA, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA\nE, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 9.\nALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, CHONTADURO, BOROJÓ, MACA, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E,\nTIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 10. ALIMENTO\nEN POLVO A BASE DE HARINA DE ARROZ CON PROTEÍNA DE SUERO, CÚRCUMA, HARINA DE YACON, COLÁGENO HIDROLIZADO, CALCIO, CITRATO DE MAGNESIO, PREMEZCLA DE VITAMINAS Y\nMINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO,\nMANGANESO, ZINC, SELENIO, MALTODEXTRINA). 11. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, CALOSTRO BOVINO, HONGO SHITAKE, GANODERMA LUCIDIUM, AMALAKI,\nPREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C,\nCALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 12. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, COLÁGENO HIDROLIZADO, CLORURO DE\nMAGNESIO, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12,\nVITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 13. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, MACA AMARILLA, MACA NEGRA,\nCHONTADURO Y BOROJÓ, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO,\nVITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 14. ALIMENTO EN POLVOS A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, COLÁGENO\nHIDROLIZADO DE ORIGEN MARINO, CITRATO DE MAGNENSIO, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A.\nPANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 15. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ,\nPROTEÍNA DE SUERO, COLÁGENO HIDROLIZADO, PÉPTIDOS DE COLÁGENO, CLORURO DE MAGNESIO, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA\n(VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA).\nSABORES: VAINILLA, CHOCOLATE, FRESA, COOKIE´S AND CREAM, FRUTOS VERDES, ARANDANOS, FRUTOS ROJOS, AREQUIPE, NARANJA, MARACUYA",
+       "titular": "LABORATORIOS BIOPRONAT S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2029-07-10",
+       "presentacion": "",
+       "expediente": "20283820"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 1.0,
+    "titulo": "Colafish Colageno Marino Tarro X 800 Gr - Biopronat",
+    "url": "https://supermercadonaturista.com/colafish-colageno-marino-tarro-x-800-gr-biopronat-1270.html",
+    "n_imagenes": 2,
+    "archivos": [
+     "colafish-colageno-marino-tarro-x-800-gr-biopronat.jpg",
+     "colafish-colageno-marino-tarro-x-800-gr-biopronat.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   },
+   {
+    "i": 4,
+    "puntaje": 1.0,
+    "titulo": "Colágeno Marino Hidrolizado en Polvo 450 g – Biopronat | Fortalece articulaciones, piel y cabello",
+    "url": "https://www.hebevital.com.co/product/colageno-marino-hidrolizado-en-polvo-450-g-biopronat-fortalece-articulaciones-piel-y-cabello/",
+    "n_imagenes": 1,
+    "archivos": [
+     "COLAGENO-MARINO-POLVO-X-450-GR-biopronat.webp"
+    ],
+    "texto": "El Colágeno Marino Hidrolizado Biopronat 450g es un suplemento natural de alta pureza que apoya la regeneración del tejido articular, mejora la elasticidad de la piel y fortalece el cabello y las uñas. \n El Colágeno Marino Hidrolizado en Polvo 450 g de Biopronat es un suplemento avanzado elaborado con péptidos de colágeno marino de alta biodisponibilidad , diseñados para una absorción óptima por el organismo. Gracias a su origen marino, este colágeno ofrece una estructura molecular más fina que facilita su asimilación y potencia sus efectos regeneradores sobre huesos, articulaciones, piel y cabello. \n Su fórmula está enriquecida con vitamina C , esencial para estimular la formación natural de colágeno y proteger las células frente al estrés oxidativo. Es un producto ideal para quienes buscan mantener la movilidad articular, prevenir el envejecimiento cutáneo y mejorar el aspecto general del cabello y las uñas. \n Beneficios principales: \n Refuerza la salud de articulaciones, tendones y huesos . \n Mejora la elasticidad, firmeza e hidratación de la piel . \n Estimula el crecimiento saludable del cabello y las uñas . \n Favorece la recuperación muscular tras la actividad física. \n Contiene colágeno marino hidrolizado de rápida absorción. \n Fortificado con vitamina C para potenciar su efectividad. \n De sabor agradable y fácil disolución en líquidos fríos o calientes. \n Modo de uso: \n Disolver una cucharada (10 g) en un vaso con agua, jugo o bebida preferida, una o dos veces al día. \n Se recomienda consumir de manera continua durante mínimo tres meses para obtener resultados visibl",
+    "registros": []
+   },
+   {
+    "i": 5,
+    "puntaje": 1.0,
+    "titulo": "Colágeno Marino Hidrolizado en Polvo 800 g – Biopronat | Fortalece articulaciones, piel y cabello",
+    "url": "https://www.hebevital.com.co/product/colageno-marino-hidrolizado-biopronat-800g/",
+    "n_imagenes": 1,
+    "archivos": [
+     "colageno-marino-hidrolizado-biopronat.jpg"
+    ],
+    "texto": "El Colágeno Marino Hidrolizado Biopronat 800g es un suplemento natural de alta pureza que apoya la regeneración del tejido articular, mejora la elasticidad de la piel y fortalece el cabello y las uñas. \n El Colágeno Marino Hidrolizado en Polvo 800 g ",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BIO029",
+  "bodega": "MAKAPLUS X700GR BIOPRONAT",
+  "laboratorio": "Biopronat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Makaplus – Biopronat 700g",
+    "url": "https://naturistaacosta.com/producto/makaplus-biopronat-700g/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Makaplus-Biopronat-700g.png"
+    ],
+    "texto": "¿Por qué tomar MAKAPLUS BIOPRONAT (700 g)?\n Por su amplia gama de componentes es un suplemento ideal para suplir vitaminas y minerales, llenarte de energía y estimular tu salud mental. Gracias a ingredientes como la maca, el borojó, hierro y el chontaduro, aportan antioxidante, ayudan a incrementar la energía, fortalece el sistema inmunológico, reduciendo la fatiga y la debilidad.\n Este producto contiene: Maca, Chontaduro, Borojó, Vitaminas A, B1, B2, B6, Niacina, Hierro, Magnesio y Zinc.\n Beneficios:\n✔ Te aporta energía para esas jornadas largas de trabajo o para momentos especiales.\n✔ Reduce la fatiga y la debilidad.\n✔ Fortalece tu sistema inmunológico.\n✔ Estimulará tu salud mental.\n Características destacadas:\n ✔ Maca Amarilla\n✔ Chontaduro\n✔ Borojó\n✔ Vitaminas y Minerales\n✔ Maca Negra\n Modo de Uso:\nUtilice su licuadora o batidora, mezcle 2cucharadas dosificadoras en un vaso de leche, agua o jugo por (3) minutos. Si prefieres agrega (6) cubos de hielo.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BIO030",
+  "bodega": "BIOMAK BIOPRONAT X500ML",
+  "laboratorio": "Biopronat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Biomak – Biopronat Jarabe 500ml",
+    "url": "https://naturistaacosta.com/producto/biomak-biopronat-jarabe-500ml/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Biomak-Biopronat-Jarabe-500ml.png"
+    ],
+    "texto": "¿Por qué tomar BIOMAK BIOPRONAT JARABE (500 ml)?\n El Biomak líquido es un suplemento que gracias a componentes como la maca y la guaraná tiene propiedades energizantes y afrodisíacas, viendo un aumento de energía en hombres y mujeres para desarrollar actividades que requieran esfuerzo físico. También es fuente de importantes proteínas, fósforo y vitamina B. Ayuda a mantener el funcionamiento adecuado de los músculos y órganos.\nsabor: frutos rojos\nEste producto contiene: Guaraná, Borojó y Maca.\n Beneficios:\n✔ Te brinda energía para soportar largas jornadas o esfuerzo prolongado.\n✔ Mejora el rendimiento deportivo.\n✔ Estimula tu salud mental.\n✔ Mejora el rendimiento sexual\n Características destacadas:\n ✔ Maca.\n✔ Guaraná.\n✔ Vitaminas y minerales.\n✔ Borojó.\n Modo de Uso:\nUtilice su licuadora o batidora. Mezcle (1) copas dosificadoras en un vaso de agua o jugo por (3) minutos.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Biomak – Biopronat 700g",
+    "url": "https://naturistaacosta.com/producto/biomak-biopronat-700g/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Biomak-Biopronat-700g.png"
+    ],
+    "texto": "¿Por qué tomar BIOMAK BIOPRONAT (700 g)?\n Experimenta un cambio a otro nivel con este excelente suplemento. BIOMAK es ideal para Estudiantes universitarios, adultos con alto esfuerzo físico, deportistas y Adultos mayores que desean mejorar su calidad de vida.\nMantén la energía que necesitas para soportar las largas jornadas. Órganos y músculos sanos.\n Beneficios:\n✔ Vitamina A: vitamina liposoluble que el cuerpo adquiere a través de la comida y ayuda a mantener en buen estado la vista, el sistema inmunitario y la capacidad de reproducción.\n✔ Vitamina B1: Es la encargada de ayudar a las células a transformar los hidratos de carbono en energía.\n✔ Vitamina B6: También se usa para tratar las cardiopatías, el síndrome premenstrual (SPM), la depresión y muchas otras afecciones.\n✔ Vitamina B2: Es importante para el crecimiento del cuerpo. Ayuda en la producción de glóbulos rojos. También ayuda en la liberación de energía de las proteínas.\n✔ Niacina: La niacina se usa comúnmente para el colesterol alto y para aumentar los valores de un tipo específico de colesterol conocido como HDL.\n✔ Hierro: El hierro se considera, por tanto, un elemento fundamental en el desarrollo del niño.\n✔ Magnesio: Ayuda a mantener el funcionamiento normal de músculos y nervios, mantiene constantes los latidos del corazón y ayuda a que los huesos permanezcan fuertes.\n✔ Zinc: Es necesario para que el sistema de defensa del cuerpo (sistema inmunitario) funcione apropiadamente.\n Características destacadas:\n ✔ Maca\n✔ Chontaduro\n✔ Borojó\n✔ Vitaminas\n✔ Minerales\n Modo de Uso:\nUtilice su licuadora o batidora, mezcl",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BIO032",
+  "bodega": "BIOMAK X700GR BIOPRONAT",
+  "laboratorio": "Biopronat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Biomak – Biopronat 700g",
+    "url": "https://naturistaacosta.com/producto/biomak-biopronat-700g/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Biomak-Biopronat-700g.png"
+    ],
+    "texto": "¿Por qué tomar BIOMAK BIOPRONAT (700 g)?\n Experimenta un cambio a otro nivel con este excelente suplemento. BIOMAK es ideal para Estudiantes universitarios, adultos con alto esfuerzo físico, deportistas y Adultos mayores que desean mejorar su calidad de vida.\nMantén la energía que necesitas para soportar las largas jornadas. Órganos y músculos sanos.\n Beneficios:\n✔ Vitamina A: vitamina liposoluble que el cuerpo adquiere a través de la comida y ayuda a mantener en buen estado la vista, el sistema inmunitario y la capacidad de reproducción.\n✔ Vitamina B1: Es la encargada de ayudar a las células a transformar los hidratos de carbono en energía.\n✔ Vitamina B6: También se usa para tratar las cardiopatías, el síndrome premenstrual (SPM), la depresión y muchas otras afecciones.\n✔ Vitamina B2: Es importante para el crecimiento del cuerpo. Ayuda en la producción de glóbulos rojos. También ayuda en la liberación de energía de las proteínas.\n✔ Niacina: La niacina se usa comúnmente para el colesterol alto y para aumentar los valores de un tipo específico de colesterol conocido como HDL.\n✔ Hierro: El hierro se considera, por tanto, un elemento fundamental en el desarrollo del niño.\n✔ Magnesio: Ayuda a mantener el funcionamiento normal de músculos y nervios, mantiene constantes los latidos del corazón y ayuda a que los huesos permanezcan fuertes.\n✔ Zinc: Es necesario para que el sistema de defensa del cuerpo (sistema inmunitario) funcione apropiadamente.\n Características destacadas:\n ✔ Maca\n✔ Chontaduro\n✔ Borojó\n✔ Vitaminas\n✔ Minerales\n Modo de Uso:\nUtilice su licuadora o batidora, mezcl",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Biomak – Biopronat Jarabe 500ml",
+    "url": "https://naturistaacosta.com/producto/biomak-biopronat-jarabe-500ml/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Biomak-Biopronat-Jarabe-500ml.png"
+    ],
+    "texto": "¿Por qué tomar BIOMAK BIOPRONAT JARABE (500 ml)?\n El Biomak líquido es un suplemento que gracias a componentes como la maca y la guaraná tiene propiedades energizantes y afrodisíacas, viendo un aumento de energía en hombres y mujeres para desarrollar",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Biomak – Biopronat Jarabe 1000ml",
+    "url": "https://naturistaacosta.com/producto/biomak-biopronat-jarabe-1000ml/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Biomak-Biopronat-Jarabe-1000ml.png"
+    ],
+    "texto": "¿Por qué tomar BIOMAK BIOPRONAT JARABE (1000 ml)?\n El Biomak líquido es un suplemento que gracias a componentes como la maca y la guaraná tiene propiedades energizantes y afrodisíacas, viendo un aumento de energía en hombres y mujeres para desarrollar actividades que requieran esfuerzo físico. También es fuente de importantes proteínas, fósforo y vitamina B. Ayuda a mantener el funcionamiento adecuado de los músculos y órganos.\nsabor: frutos rojos\nEste producto contiene: Guaraná, Borojó y Maca.\n Beneficios:\n✔ Te brinda energía para soportar largas jornadas o esfuerzo prolongado.\n✔ Mejora el rendimiento deportivo.\n✔ Estimula tu salud mental.\n✔ Mejora el rendimiento sexual\n Características destacadas:\n ✔ Maca.\n✔ Guaraná.\n✔ Vitaminas y minerales.\n✔ Borojó.\n Modo de Uso:\nUtilice su licuadora o batidora. Mezcle (1) copas dosificadoras en un vaso de agua o jugo por (3) minutos.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BIO033",
+  "bodega": "ILTRAFORCE VITAMIN C *500gr BIOPRONAT",
+  "laboratorio": "Biopronat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.67,
+    "titulo": "Vitamina C + Zinc Biopronat 500 g | Refuerza defensas y energía",
+    "url": "https://www.hebevital.com.co/product/vitamina-c-zinc-biopronat-500g/",
+    "n_imagenes": 1,
+    "archivos": [
+     "VITAMINA-C-_-ZINC-POLVO-X-500-GR_.webp"
+    ],
+    "texto": "Vitamina C + Zinc Biopronat 500 g es un suplemento en polvo que fortalece las defensas, protege contra radicales libres y mejora la energía diaria. \n Vitamina C + Zinc Biopronat 500 g es un suplemento en polvo formulado para fortalecer el sistema inmunológico y proteger las células del daño oxidativo. \n Su combinación de vitamina C y zinc ayuda a reforzar las defensas naturales, aumentar la energía y favorecer la regeneración de tejidos, piel y mucosas. \n La vitamina C actúa como antioxidante y mejora la absorción del hierro, mientras que el zinc participa en más de 300 reacciones enzimáticas del cuerpo, apoyando el metabolismo, la cicatrización y el bienestar general. \n Beneficios principales: \n Refuerza el sistema inmunológico. \n Favorece la producción natural de colágeno. \n Protege las células del estrés oxidativo. \n Contribuye a la cicatrización y regeneración de tejidos. \n Aumenta la energía y la vitalidad diaria. \n Ideal para épocas de gripa, cansancio o baja inmunidad. \n Presentación: Tarro x 500 g \n Ingredientes principales: Vitamina C (Ácido ascórbico) y Zinc. \n Registro Invima: (verificar número en el envase para incluirlo) \n Modo de consumo: \n Disolver una cucharada (aprox. 10 g) en un vaso de agua o jugo natural. Consumir una o dos veces al día, preferiblemente después del desayuno o el almuerzo. \n Refuerza tus defensas y tu energía con Vitamina C + Zinc Biopronat , el aliado ideal para mantener tu cuerpo protegido y activo cada día.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BIO037",
+  "bodega": "COLAGENO BIOPRONAT *60sof",
+  "laboratorio": "Biopronat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Colágeno Hidrolizado Biopronat  60 Cápsulas Blandas",
+    "url": "https://naturistaacosta.com/producto/colageno-hidrolizado-biopronat-60-capsulas-blandas/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Colageno-Hidrolizado-Biopronat-60-Capsulas-Blandas.png"
+    ],
+    "texto": "¿Por qué tomar COLAGENO HIDROLIZADO BIOPRONAT EN CAPSULAS?\n Porque es Ideal para mantener articulaciones fuertes, uñas, piel y cabello. Acompaña tu alimentación con Colágeno Hidrolizado para evitar el envejecimiento prematuro. El consumo de colágeno ",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Colágeno Hidrolizado 500 ml – Biopronat",
+    "url": "https://jardinencantadopasto.com/producto/colageno-hidrolizado-liquido-500ml-biopronat/",
+    "n_imagenes": 4,
+    "archivos": [
+     "WhatsApp-Image-2026-05-14-at-1.21.47-PM-1.jpeg",
+     "image-3-scaled-11.jpg",
+     "image-2-scaled-9.jpg",
+     "image-1-scaled-10.jpg"
+    ],
+    "texto": "Colágeno Hidrolizado Líquido de Bioprofit / Biopronat (500 ml) es una bebida nutricional concentrada adicionada con Vitaminas E, D, Biotina y Calcio. Formulado para una asimilación rápida, ofrece un soporte nutricional integral para el cuidado de la ",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Colágeno Hidrolizado Gelicol 1000G – Biopronat",
+    "url": "https://jardinencantadopasto.com/producto/colageno-gelicol/",
+    "n_imagenes": 4,
+    "archivos": [
+     "GELICOL.png",
+     "img_1613-scaled-1.jpeg",
+     "img_1615-scaled-1.jpeg",
+     "img_1614-scaled-1.jpeg"
+    ],
+    "texto": "Gelicol Colágeno Hidrolizado es un alimento en polvo formulado para complementar la nutrición diaria con colágeno hidrolizado, vitaminas, minerales y otros nutrientes que apoyan el bienestar integral. Su fórmula contribuye al mantenimiento de la piel, las articulaciones, los huesos y la masa muscular, convirtiéndose en una excelente opción para quienes desean cuidar su cuerpo desde el interior.\n Gelicol Colágeno Hidrolizado de Biopronat es una fórmula nutricional desarrollada para aportar nutrientes que participan en el mantenimiento del tejido conectivo y el bienestar general. Gracias a su contenido de colágeno hidrolizado, vitaminas, minerales y otros componentes funcionales, complementa la alimentación diaria favoreciendo el cuidado de la piel, las articulaciones, los huesos y la masa muscular. El colágeno hidrolizado aporta aminoácidos que participan en la formación y mantenimiento del tejido conectivo, favoreciendo la elasticidad, firmeza e hidratación de la piel. Además, contribuye al mantenimiento normal de cartílagos, tendones y ligamentos, apoyando la movilidad y el bienestar articular como parte de un estilo de vida saludable.\n Beneficios principales \n Aporta colágeno hidrolizado que contribuye al mantenimiento de la piel y del tejido conectivo.\nFavorece el bienestar y la movilidad de las articulaciones como parte de un estilo de vida saludable.\nContribuye al mantenimiento normal de los huesos y la estructura corporal.\nApoya el mantenimiento y desarrollo de la masa muscular gracias a su aporte de proteínas y aminoácidos.\nFavorece el metabolismo energético y el fun",
+    "registros": [
+     {
+      "registro": "RSAD05I27915",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 1.0,
+    "titulo": "Bio Colageno x 700 Grs - Biopronat",
+    "url": "https://supermercadonaturista.com/bio-colageno-x-700-grs-biopronat-934.html",
+    "n_imagenes": 4,
+    "archivos": [
+     "bio-colageno-x-700-grs-biopronat.jpg",
+     "bio-colageno-x-700-grs-biopronat.jpg",
+     "bio-colageno-x-700-grs-biopronat.jpg",
+     "bio-colageno-x-700-grs-biopronat.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   },
+   {
+    "i": 4,
+    "puntaje": 1.0,
+    "titulo": "Colágeno Marino + Citrato De Magnesio 1000G – Biopronat",
+    "url": "https://jardinencantadopasto.com/producto/colageno-marino-con-citrato-de-magnesio-1000g-biopronat/",
+    "n_imagenes": 3,
+    "archivos": [
+     "WhatsApp-Image-2026-08-21-at-9.56.04-AM.jpeg",
+     "WhatsApp-Image-2026-08-21-at-9.56.04-AM-1.jpeg",
+     "WhatsApp-Image-2026-08-21-at-9.56.04-AM-2.jpeg"
+    ],
+    "texto": "El Colágeno Marino + Citrato de Magnesio Biopronat es un suplemento nutricional en polvo formulado para apoyar la salud de las articulaciones, músculos, huesos y tejidos conectivos. Su combinación de colágeno marino y citrato de magnesio contribuye al bienestar integral, favoreciendo la movilidad, la recuperación física y el cuidado de la piel, el cabello y las uñas.\n El Colágeno Marino + Citrato de Magnesio Biopronat es un suplemento nutricional diseñado para complementar la alimentación con proteínas de alta calidad y minerales esenciales. Su contenido de colágeno marino aporta los aminoácidos necesarios para el mantenimiento de la piel, las articulaciones, los cartílagos y otros tejidos conectivos, mientras que el citrato de magnesio, reconocido por su alta biodisponibilidad, contribuye al funcionamiento normal de los músculos, el sistema nervioso y el metabolismo energético.\n Beneficios principales \n Favorece el mantenimiento y la regeneración de articulaciones, cartílagos y tejidos conectivos.\nContribuye a la elasticidad, firmeza e hidratación de la piel.\nFavorece el fortalecimiento del cabello y las uñas.\nApoya el funcionamiento normal del sistema muscular y nervioso.\nContribuye al mantenimiento de huesos en condiciones normales.\nFavorece la recuperación muscular después de la actividad física.\nAyuda a disminuir el cansancio y la fatiga gracias al aporte de magnesio.\nParticipa en el metabolismo energético y favorece la producción normal de energía.\nContribuye al bienestar articular y a una adecuada movilidad.\nIdeal para complementar rutinas de bienestar, actividad fís",
+    "registros": [
+     {
+      "registro": "RSA-0032379-2024",
+      "oficial": {
+       "producto": "ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, VITAMINAS Y MINERALES, SABORES: VAINILLA, CHOCOLATE,\nFRESA, COOKIE´S AND CREAM, FRUTOS VERDES, ARANDANOS, FRUTOS ROJOS, AREQUIPE, NARANJA, MARACUYA VARIEDADES: 1. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, PROTEÍNA\nDE SUERO, CALOSTRO BOVINO, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A.\nFÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 2. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, CALOSTRO\nBOVINO, GRAVIOLA, FOS, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO,\nVITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 3. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, BOROJÓ, NONI,\nGUARANÁ, MACA, POLEN, JALEA REAL, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6,\nBIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 4. ALIMENTO EN POLVOS A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO,\nCOLÁGENO HIDROLIZADO, CLORURO DE MAGNESIO, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO,\nVITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 5. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, HARINA DE\nALMENDRA, PROTEÍNA DE SUERO, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA,\nA. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 6. ALIMENTO EN POLVOS A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, SPIRULINA,\nTÉ VERDE, HARINA DE KONJACK, PICOLINATO DE CROMO, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A.\nPANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 7. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ,\nPROTEÍNA DE SUERO, MORINGA, HARINA DE MACA, HARINA DE YACON, GANODERMA LUCIDIUM, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA\nB1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 8. ALIMENTO EN POLVO A BASE\nDE HARINA DE ARROZ, HARINA DE AVENA, FIBRA DE TRIGO, PAPAYA, PITAHAYA, MANZANA, PSYLLIUM, ALCACHOFA, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA\nE, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 9.\nALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, CHONTADURO, BOROJÓ, MACA, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E,\nTIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 10. ALIMENTO\nEN POLVO A BASE DE HARINA DE ARROZ CON PROTEÍNA DE SUERO, CÚRCUMA, HARINA DE YACON, COLÁGENO HIDROLIZADO, CALCIO, CITRATO DE MAGNESIO, PREMEZCLA DE VITAMINAS Y\nMINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO,\nMANGANESO, ZINC, SELENIO, MALTODEXTRINA). 11. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, CALOSTRO BOVINO, HONGO SHITAKE, GANODERMA LUCIDIUM, AMALAKI,\nPREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C,\nCALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 12. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, COLÁGENO HIDROLIZADO, CLORURO DE\nMAGNESIO, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12,\nVITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 13. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, MACA AMARILLA, MACA NEGRA,\nCHONTADURO Y BOROJÓ, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO,\nVITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 14. ALIMENTO EN POLVOS A BASE DE HARINA DE ARROZ, PROTEÍNA DE SUERO, COLÁGENO\nHIDROLIZADO DE ORIGEN MARINO, CITRATO DE MAGNENSIO, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA (VITAMINA B1), VITAMINA B2, NIACINA, A.\nPANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA). 15. ALIMENTO EN POLVO A BASE DE HARINA DE ARROZ,\nPROTEÍNA DE SUERO, COLÁGENO HIDROLIZADO, PÉPTIDOS DE COLÁGENO, CLORURO DE MAGNESIO, PREMEZCLA DE VITAMINAS Y MINERALES (VITAMINA A (ER), VITAMINA D3, VITAMINA E, TIAMINA\n(VITAMINA B1), VITAMINA B2, NIACINA, A. PANTOTÉNICO, VITAMINA B6, BIOTINA, A. FÓLICO, VITAMINA B12, VITAMINA C, CALCIO, FÓSFORO, YODO, HIERRO, MANGANESO, ZINC, SELENIO, MALTODEXTRINA).\nSABORES: VAINILLA, CHOCOLATE, FRESA, COOKIE´S AND CREAM, FRUTOS VERDES, ARANDANOS, FRUTOS ROJOS, AREQUIPE, NARANJA, MARACUYA",
+       "titular": "LABORATORIOS BIOPRONAT S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2029-07-10",
+       "presentacion": "",
+       "expediente": "20283820"
+      }
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "puntaje": 1.0,
+    "titulo": "Colágeno Hidrolizado 700 gr – Biopronat",
+    "url": "https://jardinencantadopasto.com/producto/colageno-hidrolizado-biopronat/",
+    "n_imagenes": 3,
+    "archivos": [
+     "COLAGENO-POLVO.png",
+     "img_1617-scaled-1.jpeg",
+     "img_1618-scaled-1.jpeg"
+    ],
+    "texto": "Colágeno Hidrolizado es un suplemento alimenticio formulado para complementar la nutrición diaria y apoyar el mantenimiento de la piel, el cabello, las uñas y las articulaciones. Su aporte de colágeno hidrolizado contribuye a la salud del tejido cone",
+    "registros": [
+     {
+      "registro": "RSA-0038074-2025",
+      "oficial": {
+       "producto": "NOMBRE DEL PRODUCTO: MEZCLA EN POLVO A BASE DE PROTEINA AISLADA DE SOYA PARA PREPARAR BEBIDA, ADICIONADO CON VITAMINAS Y MINERALES, VARIEDADES: 1) ALIMENTO EN POLVO A BASE DE PROTEINA DE SOYA, PROTEINA AISLADA DE SUERO, MALTODEXTRINA, QUINUA, FOS (FRUTOOLIGOSACARIDOS), MALTA, OMEGA 3 6,9, ADICIONADO CON VITAMINAS (A, C, E, B1, B2, NIACINA, A. PANTOTENICO, BIOTINA, B6, B12, A. FOLICO, D3 Y MINERALES (CA, FE, ZN, MG, K, SE); 2) ALIMENTO EN POLVO A BASE DE PROTEINA DE SOYA, PROTEINA AISLADA DE SUERO, MALTODEXTRINA, QUINUA, CALOSTRO, MORINGA, (MORINGA OLEIFERA), MALTA, FOS (FRUTOOLIGOSACARIDOS), OMEGA 3 6, 9, ADICIONADO CON VITAMINAS (A, C, E, B1, B2, NIACINA, A. PANTOTENICO, BIOTINA, B6, B12, A. FOLICO, D3, K) Y MINERALES (CA, FE, ZN, MG, SE); 3) ALIMENTO EN POLVO A BASE DE PROTEINA DE SOYA, PROTEINA AISLADA DE SUERO, MALTODEXTRINA, QUINUA, NONI (MORINDA CITRIFOLIA), GOJI, MALTA, OMEGA 3 6, 9, ADICIONADO CON VITAMINAS (A, C, E, B1, B2, NIACINA, A. PANTOTENICO, BIOTINA, B6, B12, A. FOLICO, D3, K) Y MINERALES (CA, FE, ZN, MG, SE); 4) ALIMENTO EN POLVO A BASE DE PROTEINA DE SOYA, MALTODEXTRINA, AVENA, LINAZA, PSYLLIUM, INULINA, GERMEN DE TRIGO, ALCACHOFA, PIÑA. FIBRA DE PITHAYA, FIBRA DE MANZANA, OMEGA 3 ,6 9, PROBIOTICOS, ADICIONADO CON VITAMINA C Y MINERALES (FE, ZN, MG); 5) ALIMENTO EN POLVO A BASE DE PROTEINA DE SOYA, PROTEINA AISLADA DE SUERO, COLAGENO HIDROLIZADO, UVA DESHIDRATADA EN POLVO, MALTODEXTRINA, FECULA DE MAIZ, RESVERATROL, QUINUA, MALTA, OMEGA 3 ,6, 9, ADICIONADO CON VITAMINAS, (A, C, E, B1, B2, NIACINA, A. PANTOTENICO, B6, B12, A. FOLICO, D3, K, BIOTINA) Y MINERALES (CA, FE, ZN, MG, K, SE); 6) ALIMENTO EN POLVO A BASE DE PROTEINA DE SOYA, PROTEINA AISLADA DE SUERO, MALTODEXTRINA, CURCUMA, YACON, QUINUA, BROCOLI, MALTA, COLAGENO HIDROLIZADO, OMEGA 3, 6, 9, ADICIONADO CON VITAMINAS (A, C, E, D3, B1, B2, NIACINA, B12, A. FOLICO, BIOTINA) Y MINERALES (CA, FE, ZN, SE, CU); 7) ALIMENTO EN POLVO A BASE DE PROTEINA DE SOYA, PROTEINA AISLADA DE SUERO, MALTODEXTRINA, SIDRA, ALCACHOFA, TE VERDE, BERENJENA (SOLANUM MELONGENA), ESPINACA (SPINACIA OLERACEA), SPIRULINA, HARINA DE KONJAK, LIMON, ADICIONADO CON VITAMINAS (C, E, A, D3, B1, B2, B12, NIACINA, BIOTINA, A. FOLICO) Y MINERALES (CA, FE, ZN, SE, CU); 8) ALIMENTO EN POLVO A BASE DE PROTEINA DE SOYA, PROTEINA AISLADA DE SUERO, MALTODEXTRINA, PEPTIDOS DE COLAGENO, NONI, ARANDANOS, ACAI, BROCOLI, OMEGA 3,6 9, ADICIONADO CON VITAMINAS (A, C, E, B1, B2, NIACINA, A. PANTOTENICO, B6, B12, A. FOLICO, D3, K, BIOTINA) Y MINERALES (CA, FE, ZN, MG, SE); 17 9) ALIMENTO EN POLVO A BASE DE PROTEINA DE SOYA, PROTEINA AISLADA DE SUERO, MALTODEXTRINA, COLAGENO, HARINA DE YACON, CEBOLLA EN POLVO, AJO EN POLVO, CURCUMA, JENGIBRE, OMEGA 3 (DHA + EPA), ADICIONADO CON VITAMINA C, D3, ZN, MG, CA; 10) ALIMENTO EN POLVO A BASE DE PROTEINA DE SOYA, PROTEINA AISLADA DE SUERO, MALTODEXTRINA, AVENA, MORINGA, MACA, HARINA DE YACON, CALOSTRO BOVINO, HONGO SHITAKE, ARANDANOS, ADICIONADO CON VITAMINA D3, MAGNESIO Y CALCIO; 11) ALIMENTO EN POLVO A BASE DE PROTEINA DE SOYA, PROTEINA AISLADA DE SUERO, MALTODEXTRINA, JALEA REAL, POLEN, HARINA DE CHONTADURO, BOROJO DESHIDRATADO, HARINA DE MACA, GUARANA, ADICIONADO CON VITAMINA E, VITAMINA C, A. PANTOTENICO Y NIACINA, ENDULZADO CON SUCRALOSA Y/O STEVIA; 12) ALIMENTO EN POLVO A BASE DE PROTEINA DE SOYA, PROTEINA AISLADA DE SUERO, MALTODEXTRINA, HARINA DE MACA, MORINGA (MORINGA OLEÍFERA - HOJAS Y TALLO), HARINA DE YACON, CALOSTRO BOVINO, ADICIONADO CON VITAMINAS (A, C, E, B1, B2, NIACINA, A. PANTOTENICO, BIOTINA, B6, B12, K, A. FOLICO) Y MINERALES (CA, FE, ZN, MG, I, SE).; 13) ALIMENTO EN POLVO A BASE DE PROTEINA DE SOYA, PROTEINA AISLADA DE SUERO, MALTODEXTRINA, FIBRA DE TRIGO, FIBRA DE PAPAYA, FIBRA DE MANZANA, FIBRA DE AVENA, INULINA, FIBRA DE PITAHAYA, PSYLLIUM, CIRUELA, PIÑA, TE VERDE (CAMELIA SINENSIS), PROBIOTICOS (BACILLUS CUAGULANS), VITAMINA C, E Y MG; 14) ALIMENTO EN POLVO A BASE DE PROTEINA DE SOYA, PROTEINA AISLADA DE SUERO, MALTODEXTRINA, COLAGENO HIDROLIZADO, HARINA DE AVENA, OMEGA 3, 6, 9, FRUTOLIGOSACARIDOS, ANIS EN POLVO, PROBIOTICOS (BACILLUS CUAGULANS), ADICIONADO CON VITAMINAS (A, C, E, B1, B2, NIACINA, A. PANTOTENICO, BIOTINA, B6, B12, K, A. FOLICO) Y MINERALES (CA, FE, ZN, MG, I, SE); 15) ALIMENTO EN POLVO A BASE DE PROTEINA DE SOYA, PROTEINA AISLADA DE SUERO, MALTODEXTRINA, CAFÉ (COFFEA ARÁBICA), TE VERDE (CAMELLIA SINENSIS), ZANAHORIA EN POLVO, BROCOLI DESHIDRATADO (BRASSICA OLERACEA), ARANDANOS, UVA DESHIDRATADA EN POLVO, ADICIONADO CON VITAMINAS C Y E, Y ZINC Y SELENIO. 16) ALIMENTO EN POLVO A BASE DE PROTEINA DE SOYA, PROTEINA AISLADA DE SUERO, PEPTIDOS DE COLAGENO, NONI, ARANDANOS, ACAI, BROCOLI, OMEGA 6, ADICIONADO CON VITAMINAS (A, C, E, B1, B2, NIACINA, A. PANTOTENICO, B6, B12, A. FOLICO, D3, K, BIOTINA) Y MINERALES (CA, FE, ZN, MG, SE); 17) ALIMENTO EN POLVO A BASE DE PROTEINA DE SOYA, PROTEINA AISLADA DE SUERO, SIDRA, ALCACHOFA, TE VERDE, BERENJENA (SOLANUM MELONGENA), ESPINACA (SPINACIA OLERACEA), SPIRULINA, HARINA DE KONJAK, LIMON, ADICIONADO CON VITAMINAS (C, E, A, D3, B1, B2, B12, NIACINA, BIOTINA, A. FOLICO) Y MINERALES (CA, FE, ZN, SE, CU); 18 18) ALIMENTO EN POLVO A BASE DE PROTEINA DE SOYA, PROTEINA AISLADA DE SUERO, ALBUMINA DE HUEVO, AMINOACIDOS DE CADENA ABIERTA (L- LEUSINA; LISOLEUCINA; L-VALINA;), L-GLUTAMINA, MEZCLA DE ENZIMAS DIGESTIVAS (PROTEASA, AMILASA, LIPASA, LACTASA, CELULASA), ADICIONADO DE VITAMINAS (B1, B2, B6, B12, NIACINA), HIERRO, CALCIO, MAGNESIO Y ZINC; 19) ALIMENTO EN POLVO A BASE DE PROTEINA DE SOYA, AVENA, LINAZA, PSYLLIUM, INULINA, GERMEN DE TRIGO, ALCACHOFA, PIÑA. FIBRA DE PITHAYA, FIBRA DE MANZANA, OMEGA 6, PROBIOTICOS, ADICIONADO CON VITAMINA C Y MINERALES (FE, ZN, MG); 20) ALIMENTO EN POLVO A BASE DE PROTEINA DE SOYA, PROTEINA AISLADA DE SUERO, COLAGENO HIDROLIZADO, PEPTIDOS DE COLAGENO, UVA DESHIDRATADA EN POLVO, MALTODEXTRINA, RESVERATROL, QUINUA, MALTA, OMEGA 6, ADICIONADO CON VITAMINAS, (A, C, E, B1, B2, NIACINA, A. PANTOTENICO, B6, B12, A. FOLICO, D3, K, BIOTINA) Y MINERALES (CA, FE, ZN, MG, SE); 21) ALIMENTO EN POLVO A BASE DE PROTEINA DE SOYA, PROTEINA AISLADA DE SUERO, CURCUMA, YACON, MALTA, COLAGENO HIDROLIZADO, OMEGA 6, ADICIONADO CON VITAMINAS (A, C, E, D3, B1, B2, NIACINA, B12, A. FOLICO, K) Y MINERALES (CA, FE, ZN, SE, CU); 22) ALIMENTO EN POLVO A BASE DE PROTEINA DE SOYA, PROTEINA AISLADA DE SUERO, QUINUA, NONI (MORINDA CITRIFOLIA), GOJI, MALTA, OMEGA 6, ADICIONADO CON VITAMINAS (A, C, E, B1, B2, NIACINA, A. PANTOTENICO, B6, B12, A. FOLICO, D3, K) Y MINERALES (CA, FE, ZN, MG, K, SE, FOSFORO); 23) ALIMENTO EN POLVO A BASE DE PROTEINA DE SOYA, PROTEINA AISLADA DE SUERO, COLAGENO HIDROLIZADO, UVA DESHIDRATADA EN POLVO, MALTA, OMEGA 6, ADICIONADO CON VITAMINAS, (A, C, E, B1, B2, NIACINA, A. PANTOTENICO, B6, B12, A. FOLICO, D3, K, BIOTINA) Y MINERALES (CA, FE, ZN, MG, K, SE); 24) ALIMENTO EN POLVO A BASE DE PROTEINA DE SOYA, PROTEINA AISLADA DE SUERO, MALTODEXTRINA, COLAGENO, AMINOACIDOS DE CADENA ABIERTA (LLEUSINA; L-ISOLEUCINA; L-VALINA;), MALTA, RESVERATROL, FRUTOOLIGOSACARIDOS (FOS), OMEGA 3, ADICIONADO CON VITAMINAS, (C, D3, E, BIOTINA) Y MINERALES ZN, MG). TODAS LAS VARIEDADES CON SABOR A: VAINILLA; FRESA, COOKIES AND CREAM, FRESA, FRUTOS ROJOS, LIMÓN, COCO. NARANJA, MARACUYA, CHOCOLATE, CARAMELO, LECHE CONDENSADA, MANZANA, TUTIFRUTI, FRUTOS TROPICALES, FLOR DE JAMAICA, MANDARINA, MANGO, DURAZNO, MIEL. CREMA WISKY, BANANO, VAINILLA FRANCESA, ALGODÓN DE AZUCAR, HELADO. MEZCLA EN POLVO A BASE DE PROTEINA AISLADA DE SOYA PARA PREPARAR BEBIDA SABORES VAINILLA, FRESA, MARACUYA, MORA, CHOCOLATE, COOKIES AND CREAM, FRUTOS ROJOS, FRUTOS AMARILLOS, CARAMELO, MANDARINA, LIMOS, LULO, CAPUCHINO, MOCACHINO, COFFEE D´LIGHT, TIRAMISU, HELADO VAINILLA, CHOCOLATE BLANCO, PALETA NARANJA, BIRTHAY CAKE, PONQUÉ DE CUMPLEAÑOS, PONQUÉ, UVA, CREMA DE AVELLANA, PISTACHO, NUTELLA, FRAMBUESA, CEREZA, MACADAMIA; ALIMENTO EN POLVO A BASE DE PROTEÍNA DE SOYA, PROTEÍNA AISLADA DE SUERO, MALTODEXTRINA, QUINUA, MALTA, COLÁGENO HIDROLIZADO, CALOSTRO BOVINO, HONGO SHIITAKE (LENTINULA EDODES), BETAGLUCANOS DE GANODERMA LUCIDUM, FOS (FRUCTOOLIGOSACÁRIDOS), OMEGA 3, 6, 9, L-GLUTAMINA, CON PREMEZCLA DE VITAMINAS Y MINERALES; SABORES: VAINILLA; FRESA, COOKIES AND CREAM, FRUTOS ROJOS, LIMÓN, COCO. NARANJA, MARACUYA, CHOCOLATE, CARAMELO, LECHE CONDENSADA, MANZANA, TUTIFRUTI, FRUTOS TROPICALES, FLOR DE JAMAICA, MANDARINA, MANGO, DURAZNO, MIEL. CREMA WISKY, BANANO, VAINILLA FRANCESA, ALGODÓN DE AZUCAR, HELADO, MORA, FRUTOS AMARILLOS, LULO, CAPUCHINO, MOCACHINO, COFFEE D´LIGHT, TIRAMISU, HELADO VAINILLA, CHOCOLATE BLANCO, PALETA NARANJA, BIRTHAY CAKE, PONQUÉ DE CUMPLEAÑOS, UVA, CREMA DE AVELLANA, PISTACHO, NUTELLA, FRAMBUESA, CEREZA, MACADAMIA, VAINILLA CARAMELO, AREQUIPE,",
+       "titular": "LABORATORIOS BIOPRONAT S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2030-09-05",
+       "presentacion": "",
+       "expediente": "20315401"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "BIO038",
+  "bodega": "BIOTINA BIOPRONAT *60sof",
+  "laboratorio": "Biopronat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "BIOTINA 900 MCG BIOPRONAT  60 Cápsulas BLANDAS",
+    "url": "https://naturistaacosta.com/producto/biotina-900-mcg-biopronat-60-capsulas-blandas/",
+    "n_imagenes": 1,
+    "archivos": [
+     "BIOTINA-900-MCG-BIOPRONAT-60-Capsulas-BLANDAS.png"
+    ],
+    "texto": "¿Por qué tomar BIOTINA 900 MCG BIOPRONAT 60 CAPSULAS BLANDAS?\n Porque es un suplemento en Cápsulas blandas diseñado para apoyar el metabolismo energético y promover la salud de la piel, el cabello y las uñas. Cada cápsula contiene una dosis óptima de",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Colágeno Hidrolizado con biotina, niacina y vitaminas Biopronat 700gr",
+    "url": "https://nutricioncali.com/product/colageno-hidrolizado-biopronat/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Colageno-Hidrolizado-Biopronat-700gr.jpg"
+    ],
+    "texto": "Es un alimento en polvo a base de Maltodextrina con Colágeno Hidrolizado, adicionado con Vitaminas: A, E, C, B6, Niacina, Biotina, Selenio, Zinc y Hierro.\n Es un alimento en polvo a base de Maltodextrina con Colágeno Hidrolizado, adicionado con Vitaminas: A, E, C, B6, Niacina, Biotina, Selenio, Zinc y Hierro.\nBeneficios:\nFortalece y repara uñas enfermas y quebradizas.\n– Evita la caída excesiva del cabello porque lo hidrata y lo fortalece, logrando que se vea más brillante y saludable\n– Mantiene la piel más hidratada, suave y con una textura firme.\n– Ayuda a disminuir líneas de expresión, arrugas, manchas, cicatrices, celulitis y estrías.\n– Revierte el envejecimiento del cuerpo por malas costumbres como el alcohol, cigarrillo, estrés, falta de sueño.\n– Fortalece las articulaciones ya que es un auxiliar en la regeneración de músculos, reduciendo dolores de rodillas, espalda y caderas.\nModo de uso:\nMezcle (2) cucharadas dosificadoras en un vaso de leche, agua o jugo por (3) minutos.\nContraindicaciones:\nManténgase fuera del alcance de los niños.\nNo consumir en estado de embarazo y lactancia.\nHipersensibilidad a alguno de sus componentes.",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Péptidos de colágeno hidrolizado con biotina, niacina y magnesio 700 gr Biopronat.",
+    "url": "https://nutricioncali.com/product/peptidos-de-colageno/",
+    "n_imagenes": 1,
+    "archivos": [
+     "colageno-peptidos.jpg"
+    ],
+    "texto": "Cuando Realizamos una actividad física provocamos un desgaste del tejido cartilaginoso afectando articulaciones donde podemos tener lesiones como tendinitis artrosis es allí donde las propiedades del Colágeno evitan esas lesiones, sino que también consigue una rápida Recuperación.\n Cuando Realizamos una actividad física provocamos un desgaste del tejido cartilaginoso afectando articulaciones donde podemos tener lesiones como tendinitis artrosis es allí donde las propiedades del Colágeno evitan esas lesiones, sino que también consigue una rápida Recuperación.\nBeneficios:\n– Previene la Caída, Hidrata y Fortalece el cabello logrando un estilo Brillante y Saludable.\n– Fortalece las Articulaciones, Ligamentos y tendones\n– Brinda una mejor Resistencia y mantiene la densidad de nuestros Huesos.\n– Mejora la Salud de la Piel manteniéndola bien Hidratada y una textura firme.\n– Fortalece tus uñas evitando que se quebranten con facilidad.\n– Disminuye líneas de expresión en la piel.\n Modo de uso:\nMezcle (2) cucharadas dosificadoras en un vaso de leche, agua o jugo por (3) minutos.\n Contraindicaciones:\nManténgase fuera del alcance de los niños.\nNo consumir en estado de embarazo y lactancia.\nHipersensibilidad a alguno de sus componentes.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BIO039",
+  "bodega": "VITAMINA E1000 *60sof BIOPRONAT",
+  "laboratorio": "Biopronat",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Vitamina E 1000 IU + Selenio 35 mcg Biopronat x60 cápsulas | Potente antioxidante para salud celular y bienestar",
+    "url": "https://www.hebevital.com.co/product/vitamina-e-1000-iu-selenio-biopronat-60-capsulas/",
+    "n_imagenes": 1,
+    "archivos": [
+     "VITAMINA-E-X-60-CAPS-BIOPRONAT.webp"
+    ],
+    "texto": "Vitamina E 1000 IU + Selenio 35 mcg Biopronat x60 cápsulas , fórmula antioxidante que protege las células, fortalece el sistema inmune y apoya la salud cardiovascular. \n Fortalece tu organismo desde adentro con la Vitamina E 1000 IU + Selenio 35 mcg ",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "VITAMINA E X 60 CAPS BIOPRONAT*",
+    "url": "https://www.variedadesel47.co/vitamina-e-x-60-caps-biopronat/",
+    "n_imagenes": 1,
+    "archivos": [
+     "VITAMINA-E-X-60-CAPS-BIOPRONAT_.jpg"
+    ],
+    "texto": "Producto a base de vitamina E, un antioxidante que ayuda a proteger las células en cápsulas. Puede integrarse con facilidad a una rutina diaria orientada al cuidado personal. El formato en cápsulas permite un consumo rápido, respetando la cantidad di",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Vitamina E – Biopronat 60 Cápsulas Blandas",
+    "url": "https://naturistaacosta.com/producto/vitamina-e-biopronat-60-capsulas-blandas/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Vitamina-E-Biopronat-60-Capsulas-Blandas.png"
+    ],
+    "texto": "¿Por qué tomar VITAMINA E BIOPRONAT 60 CAPSULAS BLANDAS?\n Porque es un suplemento que combina vitamina E y selenio en Cápsulas blandas para mejorar su absorción y eficacia. Ambos nutrientes actúan de forma complementaria como potentes antioxidantes y",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Vitamina E + Selenio – Biopronat",
+    "url": "https://jardinencantadopasto.com/producto/vitamina-e-con-selenio-biopronat/",
+    "n_imagenes": 4,
+    "archivos": [
+     "VITAMIAN-E-1.png",
+     "image-44-scaled-4.jpg",
+     "image-45-scaled-3.jpg",
+     "image-46-scaled-3.jpg"
+    ],
+    "texto": "Vitamina E + Selenio es un suplemento alimenticio formulado para complementar la nutrición diaria con dos potentes antioxidantes que ayudan a proteger las células frente al estrés oxidativo. Su combinación contribuye al mantenimiento de la salud de la piel, el sistema inmunológico y el bienestar cardiovascular, favoreciendo el equilibrio y la protección del organismo.\n Vitamina E + Selenio es un suplemento alimenticio desarrollado para aportar dos nutrientes esenciales con reconocida actividad antioxidante. La combinación de vitamina E y selenio ayuda a proteger las células frente al estrés oxidativo ocasionado por los radicales libres, favoreciendo el funcionamiento normal de diferentes sistemas del organismo y contribuyendo al bienestar integral.\n Beneficios principales\nAporta antioxidantes que ayudan a proteger las células frente al estrés oxidativo.\nFavorece el mantenimiento de una piel saludable.\nContribuye al funcionamiento normal del sistema inmunológico.\nApoya el bienestar cardiovascular como parte de un estilo de vida saludable.\nFavorece el funcionamiento normal del sistema nervioso y muscular.\nContribuye a la protección de las membranas celulares frente al daño oxidativo.\nApoya el mantenimiento del cabello y las uñas en condiciones normales.\nContribuye al bienestar general y al equilibrio del organismo.\n ¿Para quién está recomendado?\nPersonas que desean complementar su protección antioxidante.\nAdultos interesados en cuidar la salud de la piel.\nPersonas que buscan fortalecer el funcionamiento del sistema inmunológico.\nQuienes desean complementar el bienestar cardio",
+    "registros": [
+     {
+      "registro": "SD2014-0003099",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "puntaje": 0.5,
+    "titulo": "Maxtor (Vitaminas) 600 gr – Biopronat",
+    "url": "https://jardinencantadopasto.com/producto/max-tor-vitaminas/",
+    "n_imagenes": 4,
+    "archivos": [
+     "MAXTOR.png",
+     "image-34-scaled-5.jpg",
+     "image-35-scaled-5.jpg",
+     "image-36-scaled-5.jpg"
+    ],
+    "texto": "Maxtor es un suplemento alimenticio en polvo formulado con ingredientes de origen natural para complementar la alimentación y apoyar la energía, el rendimiento físico y el bienestar integral. Su fórmula contribuye a mejorar la vitalidad, favorecer el equilibrio hormonal y apoyar el desempeño físico y mental en personas con un estilo de vida activo.\n Maxtor es un suplemento alimenticio en polvo desarrollado para complementar la nutrición diaria de personas que buscan aumentar su energía, mejorar su rendimiento físico y favorecer su bienestar integral. Su combinación de ingredientes de origen natural aporta nutrientes que contribuyen al metabolismo energético y ayudan a disminuir la sensación de cansancio y fatiga.\n Beneficios principales\nFavorece el aumento de energía y vitalidad.\nAyuda a disminuir el cansancio y la fatiga física y mental.\nContribuye al rendimiento físico y la resistencia durante las actividades diarias.\nFavorece el metabolismo energético normal.\nApoya el bienestar emocional y la adaptación al estrés.\nContribuye al equilibrio hormonal como parte de una alimentación saludable.\nFavorece la libido y el bienestar en la vida íntima.\n ¿Para quién está recomendado?\nPersonas con alta demanda física o mental.\nDeportistas y personas físicamente activas.\nAdultos que desean aumentar su energía y vitalidad.\nPersonas que buscan apoyar su rendimiento físico y mental.\nQuienes desean complementar su alimentación con un suplemento nutricional de origen natural.\nPersonas que buscan favorecer su bienestar integral y desempeño diario.\n Modo de uso \n Consumir 1 scoop en 1 vaso de",
+    "registros": [
+     {
+      "registro": "RSA-0013064-2021",
+      "oficial": {
+       "producto": "MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON: VARIEDAD 1: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON MORINGA EN POLVO, CALOSTRO BOVINO, OMEGA 3, 6 Y 9 Y BETAGLUCANOS DE GANODERMA. FORTIFICADO CON HIERRO, ZINC, MANGANESO, YODO, VITAMINAS C, A, E, B6, B1, B2, D3, ÁCIDO FÓLICO, NIACINA, ACIDO PANTOTENICO, BIOTINA Y B12. VARIEDAD 2: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON COLÁGENO HIDROLIZADO, PÉPTIDOS DE COLÁGENO, UVA, FORTIFICADO CON HIEROO, CALCIO, MAGNESIO, MANGANESO, ZINC, YODO, SELENIO, VITAMINA C. BIOTINA, NIACINA, VITAMINA E, VITAMINA D3, VITAMINA A, VITAMINA B6, A. PANTOTENICO, VITAMINA B1, VITAMINA B2, A. FOLICO, VITAMINA B12. VARIEDAD 3: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON MACA, GUARANÁ, BOROJÓ, CHONTADURO. FORTIFICADO CON FOSFORO, HIERRO, CALCIO, ZINC Y VITAMINAS C, A, B6, B1, B2, B12, NIACINA, A. PANTOTENICO. VARIEDAD 4: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON COLÁGENO HIDROLIZADO, PÉPTIDOS DE COLÁGENO, ALOE VERA, CÚRCUMA LONGA, RESVERATROL, FORTIFICADO CON MAGNESIO, VITAMINA C. NIACINA, VITAMINA E, VITAMINA A Y BIOTINA. VARIEDAD 5: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON ACEITE DE ALMENDRAS, NONI, ACIDO GRASOS OMEGA 3, 6 Y 9, DHA + EPA, POLEN, JALEA REAL, FORTIFICADO CON HIERRO, ZINC, CALCIO, VITAMINAS C, A, E, B6, B1, B2, D3, ÁCIDO FÓLICO, NIACINA, ACIDO PANTOTENICO, BIOTINA Y B12. VARIEDAD 6: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON SUERO DE LECHE, CREMA DE COCO, DHA+ EPA, FRUCTOOLIGOSACÁRIDOS FORTIFICADO CON HIERRO, ZINC, CALCIO, SELENIO, MANGANESO, VITAMINAS C, A, E, B6, B1, B2, D3, ÁCIDO FÓLICO, NIACINA, ACIDO PANTOTENICO, BIOTINA Y B12. VARIEDAD 7: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON COLÁGENO HIDROLIZADO, PÉPTIDOS DE COLÁGENO, YACÓN, OMEGA 3, 6, Y 9, CÚRCUMA LONGA. FORTIFICADO CON CALCIO, MAGNESIO, VITAMINA E Y VITAMINA D3. VARIEDAD 8: ALIMENTO EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON ACEITE DE GIRASOL, CASEINATO DE CALCIO Y ACEITE DE SOYA, FORTIFICADO CON HIERRO, ZINC, MANGANESO, YODO, SELENIO, CROMO, COBRE Y VITAMINAS C, A, E, B6, B1, B2, D3, ÁCIDO FÓLICO, NIACINA, ACIDO PANTOTENICO, BIOTINA Y B12. CARRERA 57 # 5 A – 46 BOGOTÁ, COLOMBIA TEL: 752 2160 WWW.LABORATORIOSBIOPRONAT.COM 16 VARIEDAD 9: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON LIMÓN, MIEL, NARANJA, TORONJIL, HIERBABUENA, JENGIBRE Y PANELA, FORTIFICADO CON HIERRO, ZINC, YODO, SELENIO, VITAMINAS C, A, E, B1, B2, D3, NIACINA, ACIDO PANTOTENICO Y B12. VARIEDAD 10: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON SUERO DE LECHE, CAFÉ LIOFILIZADO, HONGO SHITAKE EN POLVO, EXTRACTO DE MALTA Y TÉ VERDE, FORTIFICADO CON HIERRO ZINC, VITAMINAS C, E, A, D3. VARIEDAD 11, MEZCLA EN POLVO A BASE DE PROTEINA CONCENTRADA DE SUERO CON SUERO DE LECHE, CAFÉ LIOFILIZADO, HONGO SHITAKE EN POLVO, EXTRACTO DE MALTA Y TE VERE; FORTIFICADO CON CALCIO, MAGNESIO, ZINC, HIERRO, COBRE VITAMINAS C, E, A, D3, A. PANTOTENICO, A. FOLICO. VARIEDAD 12: MEZCLA EN POLVO A BASE DE PROTEINA CONCENTRADA DE SUERO CON HARINA DE KONJAK, ESPIRULINA, OMEGA 3,6, 9 Y ALCACHOFA, FORTIFICADO CON HIERRO, CALCIO, COBRE, CROMO, VITAMINAS C, E, A. VARIEDAD 13: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON CALOSTRO BOVINO, DHA + EPA, OMEGA 3, 6 Y 9, EXTRACTO DE MALTA, FORTIFICADO CON HIERRO, ZINC, MANGANESO, YODO, SELENIO, CROMO, COBRE, VITAMINAS C, A. PANTOTÉNICO, E, A, B6, B1, B2, D3, BIOTINA, A. FÓLICO, B12. VARIEDAD 14: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON HARINA DE AVENA, ACEITE DE ALMENDRAS, ACEITE DE GIRASOL, TE MATCHA EN POLVO, BETAGLUCANOS DE GANODERMA LUCIDUM, HONGO SHITAKE, FORTIFICADO CON HIERRO, ZINC, MANGANESO, YODO, SELENIO, CROMO, COBRE, MOLIBDENO, VITAMINAS C, A, E, B6, B1, B2, D3, ÁCIDO FÓLICO, NIACINA, ACIDO PANTOTENICO, BIOTINA Y B12. VARIEDAD 15: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON HARINA DE KONJAK, ALCACHOFA EN POLVO, MANZANILLA EN POLVO, ESPIRULINA Y TÉ VERDE, FORTIFICADO CON HIERRO, ZINC, MANGANESO, YODO, SELENIO, CROMO, COBRE, MOLIBDENO, VITAMINAS C, A, E, B6, B1, B2, D3, ÁCIDO FÓLICO, NIACINA, ACIDO PANTOTENICO, BIOTINA Y B12. VARIEDAD 16: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON COLÁGENO HIDROLIZADO, PÉPTIDOS DE COLÁGENO. FORTIFICADO CON ZINC, CALCIO, MAGNESIO, MANGANESO, COBRE, VITAMINAS C, A Y D3 VARIEDAD 17: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON COLÁGENO HIDROLIZADO, PÉPTIDOS DE COLÁGENO, CÚRCUMA LONGA, RESVERATROL, FORTIFICADO CON MAGNESIO, VITAMINA C, A, E, NIACINA Y BIOTINA. VARIEDAD 18: MEZCLA EN POLVO A BASE DE PROTEÍNA CONCENTRADA DE SUERO CON COLÁGENO HIDROLIZADO, PÉPTIDOS DE COLÁGENO, UVA FORTIFICADO CON HIERRO, CALCIO, CARRERA 57 # 5 A – 46 BOGOTÁ, COLOMBIA TEL: 752 2160 WWW.LABORATORIOSBIOPRONAT.COM 17 ZINC, MANGANESO, YODO, MAGNESIO, SELENIO, VITAMINAS C, A, E, B6, B1, B2, D3, ÁCIDO FÓLICO, NIACINA, ACIDO PANTOTENICO, BIOTINA Y B12.",
+       "titular": "LABORATORIOS BIOPRONAT S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2031-04-24",
+       "presentacion": "",
+       "expediente": "20206048"
+      }
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "puntaje": 0.5,
+    "titulo": "FactorVit Advance Biopronat 1000 g | Calostro y Ganoderma",
+    "url": "https://www.hebevital.com.co/product/factorvit-advance-biopronat-calostro-bovino-1000g/",
+    "n_imagenes": 2,
+    "archivos": [
+     "FACTORVIT-advance-biopronat.jpg",
+     "factorvit-calostro-bovino-biopronat.jpg"
+    ],
+    "texto": "FactorVit Advance Biopronat 1000 g con calostro bovino, ganoderma, shiitake y colágeno hidrolizado. Refuerza defensas, energía y vitalidad. \n FactorVit Advance Biopronat 1000 g \n es un suplemento integral formulado con calostro bovino , hongo shiitak",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "3QS002",
+  "bodega": "CALOSTRUM 3Q PLASTICO *1000 GR",
+  "laboratorio": "3Q",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Calostrum (calostro bovino) + Hongo shitake",
+    "url": "https://alimenticios3q.com/producto/calostrum-calostro-bovino-hongo-shitake/",
+    "n_imagenes": 1,
+    "archivos": [
+     "calostrum-2.png"
+    ],
+    "texto": "El hongo Shitake combate bacterias y virus mientras que ganoderma fortalece el sistema inmunológico y ayuda a prevenir enfermedades\n La combinación de calostro bovino y hongo shiitake refuerza las defensas, mejora la digestión y aporta energía natural. Una fórmula ideal para fortalecer el cuerpo, combatir la inflamación y mantener el bienestar diario.\n 1000 Gramos \n 50 porciones\n Sabor artificial a Vainilla \n Calostro bovino (4,1 mg)\n Proteina suero de leche (1 g)\n Betaglucanos de ganoderma lucidum (1 g)\n Frutooligosagarios (1.000mg)\n Avena en hojuelas (60mg)\n Hongo shitake en polvo (40 mg)\n cepa de lactobacillus acidophilus (24 mg)\n El hongo Shitake combate bacterias y virus mientras que ganoderma fortalece el sistema inmunológico y ayuda a prevenir enfermedades\n La combinación de calostro bovino y hongo shiitake refuerza las defensas, mejora la digestión y aporta energía natural. Una fórmula ideal para fortalecer el cuerpo, combatir la inflamación y mantener el bienestar diario.\n 1000 Gramos \n 50 porciones\n Sabor artificial a Vainilla \n Calostro bovino (4,1 mg)\n Proteina suero de leche (1 g)\n Betaglucanos de ganoderma lucidum (1 g)\n Frutooligosagarios (1.000mg)\n Avena en hojuelas (60mg)\n Hongo shitake en polvo (40 mg)\n cepa de lactobacillus acidophilus (24 mg)",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "3QS008",
+  "bodega": "GINK 3Q PLASTICO *1000 GR",
+  "laboratorio": "3Q",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Gink Max",
+    "url": "https://alimenticios3q.com/producto/gink-max/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Gink-max-1.png"
+    ],
+    "texto": "Energía , vitalidad y enfoque en una sola fórmula con maca roja y negra, maltodextrina, borojó, guaraná, fósforo y hongo shiitake . Esta mezcla apoya el rendimiento físico y mental , mejora la resistencia, fortalece el sistema inmune y combate el cansancio de forma natural .\n 1000 gramos \n 50 porciones\n Sabor artificial a vainilla caramelo \n Guaraná en polvo (paullina cupana) (2.5g)\n Maca roja en polvo (2g)\n Maca negra en polvo (2g)\n Borojo en polvo (1g)\n L-arginina (1g)\n Malta en polvo (800 mg)\n 1000 gramos \n 50 porciones\n Sabor artificial a vainilla caramelo \n Guaraná en polvo (paullina cupana) (2.5g)\n Maca roja en polvo (2g)\n Maca negra en polvo (2g)\n Borojo en polvo (1g)\n L-arginina (1g)\n Malta en polvo (800 mg)",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "3QS010",
+  "bodega": "NUTRIX JR 3Q PLASTICO *1000gr",
+  "laboratorio": "3Q",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Nutrix Jr",
+    "url": "https://alimenticios3q.com/producto/nutrix-jr/",
+    "n_imagenes": 1,
+    "archivos": [
+     "nutrix-1.png"
+    ],
+    "texto": "La yema de huevo aporta nutrientes clave para la memoria y cerebro. La proteína de suero promueve el crecimiento y fortalece con aminoácidos esenciales.\n 1000 gramos \n 50 porciones\n Sabor artificial a vainilla \n Banano en polvo (3g)\n albunina de huevo (2g)\n L-leucina (1g)\n L-valina (1g)\n L-arginina (500mg)\n 1000 gramos \n 50 porciones\n Sabor artificial a vainilla \n Banano en polvo (3g)\n albunina de huevo (2g)\n L-leucina (1g)\n L-valina (1g)\n L-arginina (500mg)",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Factor Jr (Calostro bovino)",
+    "url": "https://alimenticios3q.com/producto/factor-jr-calostro-bovino/",
+    "n_imagenes": 1,
+    "archivos": [
+     "factor-jr.png"
+    ],
+    "texto": "Factor Jr – Calostro Bovino \nSuplemento completo formulado con calostro bovino , reconocido por fortalecer las defensas y apoyar el crecimiento, enriquecido con hongos medicinales como shiitake y ganoderma que contribuyen al bienestar general y la vitalidad. Contiene vitamina C para reforzar el sistema inmune, avena en hojuelas como fuente de fibra y energía, y maltodextrina para un aporte calórico saludable. Ideal para promover el desarrollo, mejorar la digestión y mantener una buena salud de manera natural.\n 1000 Gramos \n 50 porciones\n Sabor artificial a vainilla \n Sin azúcar añadida \n Hongo shitake (40mg)\n Calostro bovino (4.1g)\n Avena en hojuelas (60mg)\n 1000 Gramos \n 50 porciones\n Sabor artificial a vainilla \n Sin azúcar añadida \n Hongo shitake (40mg)\n Calostro bovino (4.1g)\n Avena en hojuelas (60mg)",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "3QS016",
+  "bodega": "REGUF X360ML 3Q",
+  "laboratorio": "3Q",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Reguf ( Hierbabuena, romero, cardamomo)",
+    "url": "https://alimenticios3q.com/producto/reguf-hierbabuena-romero-cardamomo/",
+    "n_imagenes": 1,
+    "archivos": [
+     "REguf.png"
+    ],
+    "texto": "Reguf combina vitamina B12, magnesio, zinc, fósforo, hojas de romero, albahaca y semillas de cardamomo para favorecer la digestión , reducir la acidez y mantener el equilibrio estomacal . Además, aporta energía, fortalece el sistema inmune y apoya la salud de músculos y huesos, ofreciendo bienestar integral desde adentro.\n 400ml \n 20 porciones\n Sabor artificial a menta \n Vitamina B12 (0.95μg)\n Acido folico (200 μg)\n Fosforo (250mg)\n Zinc (3.8mg)\n 400ml \n 20 porciones\n Sabor artificial a menta \n Vitamina B12 (0.95μg)\n Acido folico (200 μg)\n Fosforo (250mg)\n Zinc (3.8mg)",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "3QS022",
+  "bodega": "FACTOR JR 3Q HOJALATA *1000gr",
+  "laboratorio": "3Q",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Factor Jr (Calostro bovino)",
+    "url": "https://alimenticios3q.com/producto/factor-jr-calostro-bovino/",
+    "n_imagenes": 1,
+    "archivos": [
+     "factor-jr.png"
+    ],
+    "texto": "Factor Jr – Calostro Bovino \nSuplemento completo formulado con calostro bovino , reconocido por fortalecer las defensas y apoyar el crecimiento, enriquecido con hongos medicinales como shiitake y ganoderma que contribuyen al bienestar general y la vitalidad. Contiene vitamina C para reforzar el sistema inmune, avena en hojuelas como fuente de fibra y energía, y maltodextrina para un aporte calórico saludable. Ideal para promover el desarrollo, mejorar la digestión y mantener una buena salud de manera natural.\n 1000 Gramos \n 50 porciones\n Sabor artificial a vainilla \n Sin azúcar añadida \n Hongo shitake (40mg)\n Calostro bovino (4.1g)\n Avena en hojuelas (60mg)\n 1000 Gramos \n 50 porciones\n Sabor artificial a vainilla \n Sin azúcar añadida \n Hongo shitake (40mg)\n Calostro bovino (4.1g)\n Avena en hojuelas (60mg)",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Nutrix Jr",
+    "url": "https://alimenticios3q.com/producto/nutrix-jr/",
+    "n_imagenes": 1,
+    "archivos": [
+     "nutrix-1.png"
+    ],
+    "texto": "La yema de huevo aporta nutrientes clave para la memoria y cerebro. La proteína de suero promueve el crecimiento y fortalece con aminoácidos esenciales.\n 1000 gramos \n 50 porciones\n Sabor artificial a vainilla \n Banano en polvo (3g)\n albunina de huevo (2g)\n L-leucina (1g)\n L-valina (1g)\n L-arginina (500mg)\n 1000 gramos \n 50 porciones\n Sabor artificial a vainilla \n Banano en polvo (3g)\n albunina de huevo (2g)\n L-leucina (1g)\n L-valina (1g)\n L-arginina (500mg)",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "3QS034",
+  "bodega": "FOSFORO JRB *1000ml 3Q",
+  "laboratorio": "3Q",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "C-Bridel ( Fósforo)",
+    "url": "https://alimenticios3q.com/producto/c-bridel-fosforo/",
+    "n_imagenes": 1,
+    "archivos": [
+     "c-bridel.png"
+    ],
+    "texto": "C-Bridel – Fósforo \nSuplemento diseñado para fortalecer la salud ósea, mejorar la memoria y optimizar el rendimiento físico y mental. Su fórmula combina fósforo , esencial para el buen funcionamiento cerebral y la formación de huesos y dientes, con hierro para prevenir la fatiga y favorecer el transporte de oxígeno en la sangre. Además, aporta calcio para mantener huesos y dientes fuertes, vitamina D que mejora la absorción de minerales, y vitamina C con acción antioxidante que fortalece el sistema inmunológico. Un aliado completo para mantener energía, concentración y vitalidad cada día.\n 1000 Gramos \n 50 porciones\n Sabor artificial a vainilla \n Fósforo (196mg)\n Hierro (4.8mg)\n Calcio (393mg)\n Vitamina E (3.5mg)\n Vitamina C (48mg)\n 1000 Gramos \n 50 porciones\n Sabor artificial a vainilla \n Fósforo (196mg)\n Hierro (4.8mg)\n Calcio (393mg)\n Vitamina E (3.5mg)\n Vitamina C (48mg)",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Fósforo (Omega 3 (DHA-EPA)",
+    "url": "https://alimenticios3q.com/producto/fosforo-omega-3-dha-epa/",
+    "n_imagenes": 1,
+    "archivos": [
+     "DSC1995-1.jpg"
+    ],
+    "texto": "Con fósforo, raíz de maca, fruto de chontaduro, Omega 3 (DHA/EPA), zinc y calcio , esta fórmula apoya la energía física y mental , fortalece huesos y articulaciones , y mejora la concentración y el rendimiento diario . Ideal para mantener el cuerpo y la mente en equilibrio.\n 1000ml \n 50 porciones\n Sabor artificial a frutos rojos \n Fósforo (250mg)\n Calcio (2 μg)\n Zinc (3.8mg)\n 1000ml \n 50 porciones\n Sabor artificial a frutos rojos \n Fósforo (250mg)\n Calcio (2 μg)\n Zinc (3.8mg)",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "3QS036",
+  "bodega": "CITRATO POTASIO JRB *1000ml 3Q",
+  "laboratorio": "3Q",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Citrato de potasio (liquido 1000ml)",
+    "url": "https://alimenticios3q.com/producto/citrato-de-potasio-liquido-1000ml/",
+    "n_imagenes": 1,
+    "archivos": [
+     "DSC1995-scaled.jpg"
+    ],
+    "texto": "Con citrato de potasio, vitamina B12 y vitamina D , esta fórmula ayuda a mantener el equilibrio electrolítico , fortalecer músculos y huesos , y apoyar la producción de energía . Ideal para prevenir la fatiga, favorecer el rendimiento físico y cuidar",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Citrato de Potasio",
+    "url": "https://alimenticios3q.com/producto/citrato-de-potasio/",
+    "n_imagenes": 1,
+    "archivos": [
+     "potasio.png"
+    ],
+    "texto": "El citrato de potasio favorece la salud ósea , mejora la absorción de calcio y magnesio previene cálculos renales y ayuda a regular la presión, el colesterol los impulsos nerviosos. \n 400 Gr \n 20 porciones\n Sabor a vainilla \n Zinc (4.8 Mg)\n Potasio (90%)\n Vitamina C ( 48 Mg)\n El citrato de potasio favorece la salud ósea , mejora la absorción de calcio y magnesio previene cálculos renales y ayuda a regular la presión, el colesterol los impulsos nerviosos.",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Citrato de magnesio (Liquido 1000ml)",
+    "url": "https://alimenticios3q.com/producto/citrato-de-magnesio-liquido-1000ml/",
+    "n_imagenes": 1,
+    "archivos": [
+     "DSC1997-scaled.jpg"
+    ],
+    "texto": "Con citrato de magnesio, aloe vera, vitamina B12, magnesio y vitamina C , esta fórmula favorece la salud muscular y nerviosa , ayuda a reducir el cansancio , mejora la digestión y refuerza las defensas naturales . Ideal para mantener energía, equilibrio y bienestar diario.\n 1000ml \n 50 porciones\n Sabor artificial a maracuya \n Vitamina B12 (0.60 μg)\n Magnesio (280mg)\n Vitamina C (70mg)\n 1000ml \n 50 porciones\n Sabor artificial a maracuya \n Vitamina B12 (1.2 μg)\n Magnesio (280mg)\n Vitamina C (70mg)",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Citrato de magnesio",
+    "url": "https://alimenticios3q.com/producto/citrato-de-magnesio/",
+    "n_imagenes": 1,
+    "archivos": [
+     "DSC2008.jpg"
+    ],
+    "texto": "El citrato de magnesio mejora la calidad del sueño y favorece la producción de energía ayudando a reducir el cansancio y combatir la fatiga de forma natural .\n 400 Gramos\n 20 Porciones\n Sabor artificial a vainilla \n Vitamina B12 (1,2 μg)\n Magnesio (9",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "3QS038",
+  "bodega": "GRIP JENGIBRE MARAÑON JRB *240ml 3Q",
+  "laboratorio": "3Q",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "3Q Grip ( Jengibre, marañon, hojas de menta)",
+    "url": "https://alimenticios3q.com/producto/3q-grip-jengibre-maranon-hojas-de-menta/",
+    "n_imagenes": 1,
+    "archivos": [
+     "DSC2007-scaled.jpg"
+    ],
+    "texto": "3Q Grip combina jengibre, marañón, hojas de menta, propóleo, miel en polvo y raíz de jengibre para reforzar las defensas , aliviar la garganta y apoyar la salud respiratoria de forma natural. Su mezcla única aporta antioxidantes y propiedades antimicrobianas que ayudan a prevenir y combatir resfriados.\n 240ml \n 12 porciones\n Sabor artificial a naranja \n Miel en polvo (2.400mg)\n Fruto de marañon (2.4ml\n Raíz de jengib re (2.4ml)\n Panela en polvo (2.400mg)\n Hojas de menta (hierbabuena) (2.4ml)\n Propoleo (2.4ml)\n 240ml \n 12 porciones\n Sabor artificial a naranja \n Miel en polvo (2.400mg)\n Fruto de marañon (2.4ml\n Raíz de jengib re (2.4ml)\n Panela en polvo (2.400mg)\n Hojas de menta (hierbabuena) (2.4ml)\n Propoleo (2.4ml)",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "3QS041",
+  "bodega": "PSYLLIUM JRB *1000ml 3Q",
+  "laboratorio": "3Q",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Psyllium (Papaya, Té verde, Linaza)",
+    "url": "https://alimenticios3q.com/producto/psyllium-papaya-te-verde-linaza/",
+    "n_imagenes": 1,
+    "archivos": [
+     "DSC1996.jpg"
+    ],
+    "texto": "Fórmula natural con psyllium, avena, pitahaya, linaza en polvo y hojas de té verde , ideal para mejorar la digestión , regular el tránsito intestinal y apoyar el control de peso. Aporta fibra , antioxidantes y energía natural para un bienestar digestivo y metabólico completo .\n 1000 Ml \n 50 porciones\n Sabor artificial a naranja \n Fruto de papalla (4ml)\n Fruto de pitahaya (3ml)\n Semillas de chía en polvo (salvia hispanica) (1.000mg)\n Psyllium en polvo ((1.000 mg)\n Linaza en polvo (1.000Mg)\n Hojas de té verde (camellia sinnsis)(1ml)\n 1000 Ml \n 50 porciones\n Sabor artificial a naranja \n Fruto de papalla (4ml)\n Fruto de pitahaya (3ml)\n Semillas de chía en polvo (salvia hispanica) (1.000mg)\n Psyllium en polvo ((1.000 mg)\n Linaza en polvo (1.000Mg)\n Hojas de té verde (camellia sinnsis)(1ml)",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "3QS043",
+  "bodega": "GOMITAS RESVERATROL 3Q *",
+  "laboratorio": "3Q",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Gummy Resveratrol 60 Gomas 3Q",
+    "url": "https://www.misvitaminas.com.co/gummy-resveratrol-60-gomas-3q",
+    "n_imagenes": 2,
+    "archivos": [
+     "Gummy_20Resveratrol_2060_20Gomas_203Q.webp",
+     "630"
+    ],
+    "texto": "Gomas de gelatina, sin azúcar añadida, con colágeno hidrolizado, fortificado con vitamina C, biotina, sabor artificial a Fresa.1500 mg resvertarolContenido Neto: 200grs 60 Unidades.Conservese a una temperatura de máximo 28°C.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Resveratrol 5000mg con vitamina C 1000 ml Regenew 3Q",
+    "url": "https://www.misvitaminas.com.co/resveratrol-5000mg-x-1000-ml-regenew-3q",
+    "n_imagenes": 2,
+    "archivos": [
+     "resveratrol_20con_20vitamina_20c_20regenew_203q_20mis_20vitaminas_20producto_201",
+     "630"
+    ],
+    "texto": "Mezcla para preparar bebida con aloe vera, resveratrol, colágeno hidrolizado marino, uva en polvo, excelente fuente de vitamina E, sin azúcar añadido, con vitamina A, cúrcuma en polvo, sabor artificial a uva.Con citrato de Potasio, Cloruro de Magnesi",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "CGNO ( Con colágeno de origen marino y resveratrol)",
+    "url": "https://alimenticios3q.com/producto/cgno-con-colageno-de-origen-marino-y-resveratrol/",
+    "n_imagenes": 1,
+    "archivos": [
+     "sache-polvo-colag.png"
+    ],
+    "texto": "CGNO – Colágeno Marino con Resveratrol (Sachet en Polvo) \nFórmula práctica en sobres individuales que combina colágeno de origen marino , concentrado de uva en polvo , resveratrol y biotina . Ayuda a mejorar la elasticidad y firmeza de la piel, fortalecer cabello y uñas, y aportar antioxidantes que combaten el envejecimiento celular, en una presentación fácil de preparar y llevar a cualquier lugar.\n 30 sobres\n Sabor artificial a vainilla \n Sin azúcar añadida \n Colágeno de origen marino (3700mg)\n Concentrado de uva en polvo (370mg)\n Resveratrol (4950μg)\n Biotina (210μg)\n 30 sobres\n Sabor artificial a vainilla \n Sin azúcar añadida \n Colágeno de origen marino (3700mg)\n Concentrado de uva en polvo (370mg)\n Resveratrol (4950μg)\n Biotina (210μg)",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Resveratrol",
+    "url": "https://alimenticios3q.com/producto/resveratrol/",
+    "n_imagenes": 1,
+    "archivos": [
+     "resveratrol.png"
+    ],
+    "texto": "Gomas de gelatina sin azúcar con resveratrol , vitaminas C , E y B3 . Antioxidantes en cada bocado. El resveratrol ayuda a combatir el estrés oxidativo y apoya la salud del corazón y la piel . con propiedades, antiinflamatorias , mejora la circulación y contribuye al envejecimiento saludable. \n 60 porciones \n 150 Gramos\n Resveratrol (1.500)\n 60 porciones \n 150 Gramos\n Resveratrol (1.500)",
+    "registros": []
+   }
+  ]
+ }
+]

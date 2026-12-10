@@ -1,0 +1,501 @@
+[
+ {
+  "codigo": "FRE082",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Esencia Floral Freshlypausia Natural Freshly 25 ml",
+  "nombre_corto": "Esencia Floral Freshlypausia 25 ml",
+  "presentacion": "Frasco x 25 ml",
+  "tipo": "desconocido",
+  "descripcion": "Esencia Floral Freshlypausia es una esencia floral de la marca Natural Freshly.\nPresentación: frasco por 25 ml.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE084",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Finacid Reflu Jarabe Natural Freshly 180 ml",
+  "nombre_corto": "Finacid Reflu Jarabe N. Freshly 180 ml",
+  "presentacion": "Frasco x 180 ml",
+  "tipo": "desconocido",
+  "descripcion": "Finacid Reflu es un producto en jarabe de la marca Natural Freshly.\nPresentación: frasco por 180 ml.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.35,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 15,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE088",
+  "incluir": true,
+  "candidatos": [
+   0,
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Flex Artrit 500 mg Natural Freshly x 30 cápsulas",
+  "nombre_corto": "Flex Artrit N. Freshly 500 mg x30 cáps",
+  "presentacion": "Caja x 30 cápsulas de 500 mg",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Flex Artrit (Flexartrit) 500 mg es un producto fitoterapéutico en cápsulas de la marca Natural Freshly.\nPresentación: caja por 30 cápsulas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": "PFT2025-0001699-R1",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE094",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Fybofort Complex Forte con Prebióticos Natural Freshly 400 g",
+  "nombre_corto": "Fybofort Forte Prebióticos NF 400 g",
+  "presentacion": "Tarro x 400 g",
+  "tipo": "alimento",
+  "descripcion": "Fybofort Complex Forte con Prebióticos, de Natural Freshly, es un alimento a base de salvado de trigo, avena y linaza, con fibra de manzana, trigo, naranja y avena, sabor naranja.\nPresentación: tarro por 400 g.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": "PSA-000821-2017",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 11,
+  "ancho_cm": 11,
+  "alto_cm": 16,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE104",
+  "incluir": false,
+  "motivo": "Sin cruce exacto: un candidato es jabón de carbón activado (otro nombre) y el otro es jabón antibacterial en paquete x 3."
+ },
+ {
+  "codigo": "FRE119",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Jabón en Barra Petróleo Natural Freshly 90 g",
+  "nombre_corto": "Jabón Petróleo N. Freshly 90 g",
+  "presentacion": "Barra x 90 g",
+  "tipo": "cosmetico",
+  "descripcion": "Jabón en barra Petróleo de la marca Natural Freshly, de uso cosmético para el cabello.\nPresentación: barra de 90 g.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 9,
+  "ancho_cm": 6,
+  "alto_cm": 4,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE130",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Mieltertos Pastillas Masticables Natural Freshly x 12 sobres",
+  "nombre_corto": "Mieltertos Masticables NF x12 sobres",
+  "presentacion": "Caja x 12 sobres",
+  "tipo": "desconocido",
+  "descripcion": "Mieltertos es un producto en pastillas masticables con miel y propóleo, de la marca Natural Freshly.\nPresentación: caja por 12 sobres.\nComposición: azúcar, glucosa, miel de abejas natural, polen, propóleo, mentol, vitamina C, vitamina A, sabor artificial y color artificial.\nModo de uso: masticar lentamente 1 pastilla según necesidad, sin exceder la dosis sugerida en el empaque.\nAdvertencias: si tiene condiciones especiales, consulte a un profesional de la salud antes de usarlo.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 13,
+  "ancho_cm": 10,
+  "alto_cm": 8
+ },
+ {
+  "codigo": "FRE132",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Mieltertos Noche Panela-Limón Natural Freshly x 25 sobres",
+  "nombre_corto": "Mieltertos Noche NF 25 sobres x15 g",
+  "presentacion": "Bombonera x 25 sobres de 15 g",
+  "tipo": "alimento",
+  "descripcion": "Mieltertos Noche Panela-Limón es un producto en sobres de la marca Natural Freshly para preparar una bebida caliente.\nPresentación: bombonera por 25 sobres de 15 g.\nComposición: contiene panela y limón.\nModo de uso: disolver el contenido de un sobre en una taza de agua caliente y remover bien, preferiblemente antes de dormir.\nAdvertencias: no se recomienda para personas con alergia a sus ingredientes ni para diabéticos, por la presencia de panela. En niños menores de 5 años, consultar antes de usar. Puede causar ligeras molestias estomacales en personas sensibles.",
+  "registro": "NSA-0014069-2023",
+  "venta_formula": false,
+  "peso_kg": 0.55,
+  "largo_cm": 16,
+  "ancho_cm": 16,
+  "alto_cm": 14
+ },
+ {
+  "codigo": "FRE146",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Peristop Natural Freshly x 30 cápsulas",
+  "nombre_corto": "Peristop Natural Freshly x 30 cápsulas",
+  "presentacion": "30 cápsulas",
+  "tipo": "desconocido",
+  "descripcion": "Peristop es un producto en cápsulas de la marca Natural Freshly.\nPresentación: 30 cápsulas.\nComposición: combinación de extractos vegetales y minerales; ver el detalle en la etiqueta.\nModo de uso: tomar la dosis indicada en la etiqueta o la recomendada por un profesional de la salud.\nAdvertencias: no exceder la dosis sugerida. Mantener fuera del alcance de los niños. No usar en embarazo o lactancia sin supervisión médica.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4
+ },
+ {
+  "codigo": "FRE147",
+  "incluir": true,
+  "candidatos": [
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Prodefens Polvo Natural Freshly 400 g",
+  "nombre_corto": "Prodefens Polvo Natural Freshly 400 g",
+  "presentacion": "Frasco x 400 g",
+  "tipo": "alimento",
+  "descripcion": "Prodefens es un producto en polvo de la marca Natural Freshly.\nPresentación: envase por 400 g.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": "RSA-000324-2015",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 11,
+  "ancho_cm": 11,
+  "alto_cm": 16,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE164",
+  "incluir": false,
+  "motivo": "El único candidato es Biotina con Vitamina E, otro producto."
+ },
+ {
+  "codigo": "FRE166",
+  "incluir": false,
+  "motivo": "Candidatos de otro producto o presentación (polvo 400 g y otras cápsulas); ninguno es Zin Cal Mag Max Forte x 30 softgels."
+ },
+ {
+  "codigo": "FRE168",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Mieltertos Pastillas Natural Freshly sobre x 4",
+  "nombre_corto": "Mieltertos Pastillas NF sobre x 4",
+  "presentacion": "Sobre x 4 pastillas",
+  "tipo": "desconocido",
+  "descripcion": "Mieltertos es un producto en pastillas de la marca Natural Freshly.\nPresentación: sobre por 4 pastillas.\nComposición: azúcar, glucosa, miel de abejas natural, polen, propóleo, mentol, vitamina C, vitamina A, sabor artificial y color artificial.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.05,
+  "largo_cm": 10,
+  "ancho_cm": 7,
+  "alto_cm": 2,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE172",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Activox Pastillas Natural Freshly sobre x 4",
+  "nombre_corto": "Activox Pastillas NF sobre x 4",
+  "presentacion": "Sobre x 4 pastillas",
+  "tipo": "desconocido",
+  "descripcion": "Activox es un producto en pastillas de la marca Natural Freshly.\nPresentación: sobre por 4 pastillas.\nComposición: miel de abeja, mentol, propóleo, vitamina C, polen y jengibre.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.05,
+  "largo_cm": 10,
+  "ancho_cm": 7,
+  "alto_cm": 2,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE174",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Jabón Íntimo Urovital Natural Freshly 280 ml",
+  "nombre_corto": "Jabón Íntimo Urovital NF 280 ml",
+  "presentacion": "Frasco x 280 ml",
+  "tipo": "cosmetico",
+  "descripcion": "Jabón Íntimo Urovital es un jabón líquido de higiene íntima de la marca Natural Freshly, de fórmula suave y pH balanceado.\nPresentación: 280 ml.\nComposición: formulado con extracto de cranberry, caléndula y vinagre de manzana.\nModo de uso: aplicar una pequeña cantidad en la zona íntima externa, masajear suavemente y enjuagar con abundante agua. Puede usarse diariamente.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.4,
+  "largo_cm": 7,
+  "ancho_cm": 5,
+  "alto_cm": 19
+ },
+ {
+  "codigo": "FRE187",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Esencia Floral Alergias Natural Freshly 25 ml",
+  "nombre_corto": "Esencia Floral Alergias NF 25 ml",
+  "presentacion": "Frasco x 25 ml",
+  "tipo": "desconocido",
+  "descripcion": "Esencia Floral Alergias es una esencia floral de la marca Natural Freshly.\nPresentación: envase por 25 ml.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE190",
+  "incluir": true,
+  "candidatos": [
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Jabón en Barra Sándalo Natural Freshly 90 g",
+  "nombre_corto": "Jabón Sándalo Natural Freshly 90 g",
+  "presentacion": "Barra x 90 g",
+  "tipo": "cosmetico",
+  "descripcion": "Jabón en barra Sándalo de la marca Natural Freshly.\nPresentación: barra de 90 g.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 9,
+  "ancho_cm": 6,
+  "alto_cm": 4,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE191",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2
+  ],
+  "imagenes_excluir": [
+   "logo-8.jpg"
+  ],
+  "nombre": "Jarabe de Totumo Natural Freshly 240 ml",
+  "nombre_corto": "Jarabe Totumo Natural Freshly 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Jarabe Totumo es un producto fitoterapéutico en jarabe de la marca Natural Freshly, elaborado con extracto de pulpa del fruto fresco del totumo.\nPresentación: frasco por 240 ml.\nComposición: cada 100 ml contienen 38 ml de extracto de pulpa del fruto fresco del totumo (Crescentia cujete), relación 1:1 en alcohol al 36 %; vehículo c.s.p. 100 ml.\nModo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": "PFM2016-0000340-R1",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "FRE197",
+  "incluir": true,
+  "candidatos": [
+   1,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Mieltertos Zero Masticables Natural Freshly x 12 sobres",
+  "nombre_corto": "Mieltertos Zero NF x 12 sobres",
+  "presentacion": "Caja x 12 sobres",
+  "tipo": "desconocido",
+  "descripcion": "Mieltertos Zero es un producto en pastillas masticables de la marca Natural Freshly, sin azúcar añadida.\nPresentación: 12 sobres de pastillas masticables.\nComposición: elaborado con propóleo y endulzado con stevia; ver la lista completa de ingredientes en el empaque.\nModo de uso: masticar lentamente una pastilla cada 4 a 6 horas según sea necesario, sin exceder 6 pastillas en 24 horas.\nAdvertencias: no usar en caso de alergia a alguno de sus ingredientes.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.2,
+  "largo_cm": 13,
+  "ancho_cm": 10,
+  "alto_cm": 8
+ },
+ {
+  "codigo": "FRE202",
+  "incluir": false,
+  "motivo": "La bodega indica 60 ml y el único candidato es en cápsulas x 60: forma distinta."
+ },
+ {
+  "codigo": "FRE208",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Sangre de Drago Gotas Natural Freshly 60 ml",
+  "nombre_corto": "Sangre de Drago Gotas NF 60 ml",
+  "presentacion": "Frasco gotero x 60 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Sangre de Drago Natural Freshly es una solución oral en gotas de la marca Natural Freshly.\nPresentación: 60 ml.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": "PFM2025-0001745-R1",
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE209",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Bon Sleep Natural Freshly x 30 cápsulas",
+  "nombre_corto": "Bon Sleep Natural Freshly x 30 cápsulas",
+  "presentacion": "Caja x 30 cápsulas",
+  "tipo": "desconocido",
+  "descripcion": "Bon Sleep es un producto en cápsulas de la marca Natural Freshly.\nPresentación: caja con 30 cápsulas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE212",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Esencia Floral Bon Star Natural Freshly 25 ml",
+  "nombre_corto": "Esencia Floral Bon Star NF 25 ml",
+  "presentacion": "Frasco x 25 ml",
+  "tipo": "desconocido",
+  "descripcion": "Bon Star es un producto de la línea de esencias florales de la marca Natural Freshly.\nPresentación: frasco por 25 ml.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE214",
+  "incluir": false,
+  "motivo": "El único candidato es un combo de tres productos."
+ },
+ {
+  "codigo": "FRE221",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Pocimax Reino Fungi Natural Freshly polvo 200 g",
+  "nombre_corto": "Pocimax Reino Fungi NF 200 g",
+  "presentacion": "Tarro x 200 g",
+  "tipo": "desconocido",
+  "descripcion": "Pocimax Reino Fungi es una bebida en polvo con hongos, de la marca Natural Freshly.\nPresentación: tarro de 200 g.\nComposición: contiene Reishi, Melena de León, Shiitake y Seta de Ostra.\nModo de uso: disolver 1 cucharada (aproximadamente 10 g) en un vaso de agua, jugo o batido. Tomar una vez al día, preferiblemente en las mañanas.\nAdvertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.35,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "FRE223",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Pocimax Roja Natural Freshly polvo 200 g",
+  "nombre_corto": "Pocimax Roja Natural Freshly 200 g",
+  "presentacion": "Envase x 200 g",
+  "tipo": "alimento",
+  "descripcion": "Pocimax Roja es un alimento en polvo con frutas y verduras de la marca Natural Freshly, endulzado con stevia.\nPresentación: 200 g.\nComposición: frutas, verduras y colágeno hidrolizado; 9 principios activos que incluyen remolacha, tomate, arándano y mora liofilizada.\nModo de uso: una porción al día.\nAdvertencias: recomendado a partir de los 12 años. Consultar la etiqueta del producto.",
+  "registro": "RSA-0025989-2023",
+  "venta_formula": false,
+  "peso_kg": 0.35,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "FRE224",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Valeriana en Gotas Natural Freshly 50 ml",
+  "nombre_corto": "Valeriana Gotas Natural Freshly 50 ml",
+  "presentacion": "Frasco gotero x 50 ml",
+  "tipo": "desconocido",
+  "descripcion": "Gotas de Valeriana es un producto en gotas con valeriana de la marca Natural Freshly.\nPresentación: 50 ml.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE225",
+  "incluir": false,
+  "motivo": "Ningún candidato es gomitas de vitamina C + zinc x 50."
+ },
+ {
+  "codigo": "FRE229",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Aceite de Hígado de Bacalao Natural Freshly x 200 softgels",
+  "nombre_corto": "Aceite Hígado Bacalao NF x200 softgels",
+  "presentacion": "200 softgels",
+  "tipo": "suplemento",
+  "descripcion": "Aceite de Hígado de Bacalao de la marca Natural Freshly, en cápsulas blandas.\nPresentación: 200 softgels.\nComposición: aceite de hígado de bacalao, vitamina D3, vitamina A palmitato y aceite vegetal.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.35,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 14,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE233",
+  "incluir": false,
+  "motivo": "Candidatos son gomas o caramelo blando x 60 y polvos; no se puede confirmar la forma softgel."
+ }
+]

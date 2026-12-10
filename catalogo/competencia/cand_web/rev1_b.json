@@ -1,0 +1,495 @@
+{
+ "LED034": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "LED035": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "LED039": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "caja x12 sachets, no es el sobre"
+   ]
+  ]
+ },
+ "LIS001": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "LIS003": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "250 ml, bodega 115"
+   ]
+  ]
+ },
+ "LIS010": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "LIS012": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "290 ml, bodega 260"
+   ]
+  ]
+ },
+ "LIS016": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "LIS038": {
+  "frente": [
+   2
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello"
+   ],
+   [
+    3,
+    "kit sin tono visible"
+   ]
+  ]
+ },
+ "LIS039": {
+  "frente": [
+   2
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello"
+   ],
+   [
+    3,
+    "kit sin tono visible"
+   ]
+  ]
+ },
+ "LIS041": {
+  "frente": [
+   2
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello"
+   ],
+   [
+    3,
+    "kit sin tono visible"
+   ]
+  ]
+ },
+ "LIS061": {
+  "frente": [
+   2
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello"
+   ],
+   [
+    3,
+    "kit sin tono visible"
+   ]
+  ]
+ },
+ "LIS062": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello"
+   ],
+   [
+    2,
+    "sobre sin tono"
+   ],
+   [
+    3,
+    "sobre sin tono"
+   ]
+  ]
+ },
+ "LIS077": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "envase dice acondicionador, bodega bálsamo"
+   ]
+  ]
+ },
+ "LIS081": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "490 g, bodega 260"
+   ]
+  ]
+ },
+ "LIS084": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "LIS092": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello"
+   ]
+  ]
+ },
+ "LIS098": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "dos productos juntos"
+   ]
+  ]
+ },
+ "LIS101": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "acondicionador, no bálsamo"
+   ]
+  ]
+ },
+ "LIS102": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "mascarilla, no tratamiento"
+   ]
+  ]
+ },
+ "LIS103": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "LIS112": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "acondicionador, no bálsamo"
+   ]
+  ]
+ },
+ "LIS113": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "acondicionador, no bálsamo"
+   ]
+  ]
+ },
+ "LIS116": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "acondicionador, no bálsamo"
+   ]
+  ]
+ },
+ "LIS123": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "750 ml, bodega 850"
+   ]
+  ]
+ },
+ "LIS124": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "LIS125": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "mascarilla, no tratamiento"
+   ],
+   [
+    2,
+    "mascarilla, no tratamiento"
+   ],
+   [
+    3,
+    "mascarilla, no tratamiento"
+   ]
+  ]
+ },
+ "LIS127": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "750 ml, bodega 410"
+   ]
+  ]
+ },
+ "MRL029": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    2,
+    "panel de texto, no foto"
+   ]
+  ]
+ },
+ "NLB034": {
+  "frente": [],
+  "angulo": [
+   2,
+   3
+  ],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "dos envases juntos"
+   ]
+  ]
+ },
+ "NMD007": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "PRO002": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [],
+  "fuera": []
+ },
+ "PRO007": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "PRO014": {
+  "frente": [
+   1,
+   3
+  ],
+  "angulo": [
+   4
+  ],
+  "poster": [],
+  "fuera": [
+   [
+    2,
+    "tabla de sabor vainilla"
+   ]
+  ]
+ },
+ "PRO016": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [
+   3,
+   4
+  ],
+  "fuera": [
+   [
+    5,
+    "texto genérico"
+   ],
+   [
+    6,
+    "promesa de pérdida de peso"
+   ],
+   [
+    7,
+    "banner de planta con logos"
+   ],
+   [
+    8,
+    "banner de planta con logos"
+   ]
+  ]
+ },
+ "PRO017": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    2,
+    "collage con tabla y texto"
+   ],
+   [
+    3,
+    "no cumple (no es envase del mismo producto/presentación o no verificable)"
+   ]
+  ]
+ },
+ "PRO018": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [
+   4,
+   5
+  ],
+  "fuera": [
+   [
+    3,
+    "3,5 servicios: otro tamaño"
+   ]
+  ]
+ },
+ "PRO019": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [
+   3
+  ],
+  "fuera": [
+   [
+    4,
+    "duplicado"
+   ],
+   [
+    5,
+    "receta"
+   ],
+   [
+    6,
+    "foto de comida"
+   ]
+  ]
+ },
+ "SIS099": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [],
+  "fuera": []
+ }
+}

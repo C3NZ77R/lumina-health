@@ -1,0 +1,36 @@
+{
+  "codigo": "FUN053",
+  "nombre": "Gomitas con Probióticos Funat x 45",
+  "presentacion": "Frasco x 45 gomitas",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Gomitas con probióticos de la marca Funat.\nPresentación: frasco por 45 gomitas.\nInformación nutricional: una porción de 3 gomitas (9 g) aporta 15 calorías, 0 g de azúcar, 0 g de grasa y 0 mg de sodio. No es fuente significativa de calorías de grasa, grasa saturada, grasa trans, colesterol, fibra y calcio.\nModo de uso: respetar las indicaciones de uso del rótulo.\nAdvertencias: seguir las instrucciones contenidas en la etiqueta del producto.",
+  "fuentes_descripcion": [
+    "https://www.variedadesel47.co/gomitas-probioticos-x-45-unid/",
+    "https://funat.co/producto/gomitas-con-probioticos/",
+    "https://miproductonatural.com/product/gomitas-con-probioticos-funat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.variedadesel47.co/wp-content/uploads/2026/07/GOMITAS-PROBIOTICOS-X-45-UNID.webp",
+      "pagina": "https://www.variedadesel47.co/gomitas-probioticos-x-45-unid/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://www.variedadesel47.co/wp-content/uploads/2026/07/GOMITAS-PROBIOTICOS-X-45-UNID-1.webp",
+      "pagina": "https://www.variedadesel47.co/gomitas-probioticos-x-45-unid/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://miproductonatural.com/wp-content/uploads/2026/06/Gomitas-con-probioticos.jpg",
+      "pagina": "https://miproductonatural.com/product/gomitas-con-probioticos-funat/"
+    }
+  ],
+  "peso_kg": 0.2,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

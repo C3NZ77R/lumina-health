@@ -1,0 +1,18 @@
+{
+  "codigo": "LIS123",
+  "nombre": "Crema Ácido Hialurónico Lissia x 850 g",
+  "presentacion": "Envase x 850 g",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/crema-con-acido-hialuronico/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.95,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 18,
+  "estado": "sin_fuente",
+  "nota": "La fuente de Lissia solo trae 410 ml y 750 ml; no existe la presentación de 850 g."
+}

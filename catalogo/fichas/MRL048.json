@@ -1,0 +1,25 @@
+{
+  "codigo": "MRL048",
+  "nombre": "Alcachofa Mineralin x 100 cápsulas",
+  "presentacion": "x 100 cápsulas",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Alcachofa de la marca Mineralin, suplemento natural en cápsulas elaborado con la planta alcachofa.\nPresentación: 100 cápsulas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/alcachofa-2/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2023/10/1000240814.png",
+      "pagina": "https://jardinencantadopasto.com/producto/alcachofa-2/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

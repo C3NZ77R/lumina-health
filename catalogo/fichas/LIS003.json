@@ -1,0 +1,18 @@
+{
+  "codigo": "LIS003",
+  "nombre": "Aceite Mano de Res Lissia 115 ml",
+  "presentacion": "115 ml",
+  "tipo": "cosmético",
+  "registro": "",
+  "descripcion": "Aceite con mano de res de Lissia, producto cosmético para cabello y piel.\nPresentación: 115 ml.\nSegún el fabricante, conserva la humedad del cabello evitando su resequedad, mantiene la piel y el cabello en buen estado y les aporta brillo y volumen, hidratando los cabellos muy secos y maltratados.\nModo de uso: aplicar suficiente cantidad de producto en la palma de las manos, frotar y depositar en las puntas del cabello. Dejar actuar hasta la siguiente lavada.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/aceite-mano-de-res-2/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.2,
+  "largo_cm": 5,
+  "ancho_cm": 5,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "registro bodega sin verificar, no incluido; revisión 2: quitado «ayuda»"
+}

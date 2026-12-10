@@ -1,0 +1,25 @@
+{
+  "codigo": "3QS034",
+  "nombre": "Fósforo con Omega 3 DHA-EPA líquido 3Q 1000 ml",
+  "presentacion": "1000 ml, 50 porciones",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Fósforo con Omega 3 (DHA/EPA) de 3Q, sabor artificial a frutos rojos.\nPresentación: 1000 ml, 50 porciones.\nContiene: fósforo, raíz de maca, fruto de chontaduro, Omega 3 (DHA/EPA), zinc y calcio.\nCantidades declaradas: fósforo (250 mg) y zinc (3,8 mg).\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://alimenticios3q.com/producto/fosforo-omega-3-dha-epa/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://alimenticios3q.com/wp-content/uploads/2025/08/DSC1995-1.jpg",
+      "pagina": "https://alimenticios3q.com/producto/fosforo-omega-3-dha-epa/"
+    }
+  ],
+  "peso_kg": 1.2,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 27,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

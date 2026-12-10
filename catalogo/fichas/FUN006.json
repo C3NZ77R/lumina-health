@@ -1,0 +1,46 @@
+{
+  "codigo": "FUN006",
+  "nombre": "Antax Suspensión de Caléndula Funat 170 ml",
+  "presentacion": "Frasco x 170 ml",
+  "tipo": "fitoterapeutico",
+  "registro": "PFT2022-0002845",
+  "descripcion": "Antax de Funat, suspensión oral elaborada con extracto de flores de caléndula.\nPresentación: frasco de suspensión por 170 ml.\nComposición: cada 100 ml contiene extracto fluido de flores de caléndula (1:1 en etanol de 20° G.L.) 20 ml.\nModo de uso: 1 cucharadita (5 ml) 3 veces al día o según indicación médica.\nForma: suspensión líquida de la marca Funat para consumo oral.\n\nRegistro sanitario INVIMA: PFT2022-0002845\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://funat.co/producto/antax-170-ml/",
+    "https://www.hebevital.com.co/product/antax-suspension-calendula-funat-170ml/",
+    "https://misnaturales.com/tienda/antax-suspension-170-ml-funat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/ANTAX-170ML-1200X1200.jpg",
+      "pagina": "https://funat.co/producto/antax-170-ml/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://funat.co/wp-content/uploads/2021/07/antax-170-etiqueta.png",
+      "pagina": "https://funat.co/producto/antax-170-ml/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/antax-suspension-calendula-funat-170ml-1.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/antax-suspension-calendula-funat-170ml/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/antax-suspension-calendula-funat-170ml-1.jpg-2.jpg",
+      "pagina": "https://www.hebevital.com.co/product/antax-suspension-calendula-funat-170ml/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0594-antax-suspencion-170-ml-funat-1-frasco-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/antax-suspension-170-ml-funat/"
+    }
+  ],
+  "peso_kg": 0.3,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 15,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

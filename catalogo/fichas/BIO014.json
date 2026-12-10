@@ -1,0 +1,31 @@
+{
+  "codigo": "BIO014",
+  "nombre": "Moringa Biopronat suplemento en polvo 700 g",
+  "presentacion": "Polvo, 700 g",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Moringa de Biopronat, suplemento en polvo.\nPresentación: 700 g.\nSegún la fuente, combina moringa con maca, harina de yacón y una mezcla de vitaminas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/moringa-biopronat-700g/",
+    "https://naturistaacosta.com/producto/moringa-biopronat-x-700-gramos/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/MORINGA-700G-BIOPRONAT.webp",
+      "pagina": "https://www.hebevital.com.co/product/moringa-biopronat-700g/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/09/Moringa-Biopronat-X-700-Gramos.png",
+      "pagina": "https://naturistaacosta.com/producto/moringa-biopronat-x-700-gramos/"
+    }
+  ],
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

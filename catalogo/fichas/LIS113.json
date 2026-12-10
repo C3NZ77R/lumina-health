@@ -1,0 +1,19 @@
+{
+  "codigo": "LIS113",
+  "nombre": "Acondicionador Ácido Hialurónico 425",
+  "presentacion": "425 ml",
+  "tipo": "cosmético",
+  "registro": "",
+  "descripcion": "Acondicionador con ácido hialurónico y keratina de Lissia, en presentación de 425 ml.\nSegún el fabricante, acondiciona la fibra capilar aportando flexibilidad, manejabilidad y suavidad; contiene un complejo de ácido hialurónico y keratina desarrollado para desenredar el cabello desde la raíz hasta las puntas.\nModo de uso: aplicar el acondicionador de medios a puntas, dejar actuar de 3 a 5 minutos como máximo y enjuagar con abundante agua.\nLissia, tienda oficial.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/acondicionador-con-acido-hialuronico-y-keratina/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.5,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 19,
+  "estado": "sin_fuente",
+  "nota": "bodega dice 'bálsamo'; la tienda vende el 425 ml como 'Acondicionador con Ácido Hialurónico y Keratina' (fuente hallada por búsqueda en el sitio; confirmar envase); omitido 'tratar'; registro bodega sin verificar: no incluido en el texto; imágenes pendientes (otro equipo) | Revisión 2: el código de bodega es BÁLSAMO y la única fuente es un ACONDICIONADOR: regla del controlador, no es fuente del código.",
+  "ficha_corta": false
+}

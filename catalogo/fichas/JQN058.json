@@ -1,0 +1,53 @@
+{
+  "codigo": "JQN058",
+  "nombre": "Sinustique Spray 30 ml Jaquin",
+  "presentacion": "Spray 30 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Sinustique de Jaquin de Francia. Esencia floral en spray sublingual.\nPresentación: producto líquido en frasco con atomizador por 30 ml, en empaque individual.\nModo de uso: aplicar 4 puff debajo de la lengua 3 veces al día (mañana, tarde y noche), preferiblemente con el estómago vacío o antes de cada comida.\nConservar el producto en un lugar fresco y seco.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/157358116/sinustique-spray-jaquin-de-francia-30-ml",
+    "https://jardinencantadopasto.com/producto/sinustique-spray-30ml/",
+    "https://misnaturales.com/tienda/sinustique-spray-30-ml-jaquin/",
+    "https://www.variedadesel47.co/sinustique-x-30-ml-jaquin/",
+    "https://www.drogueriasanjorge.com/tienda/naturales/otros/sinustique-30ml-spray-jaquin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/157358117_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/157358116/sinustique-spray-jaquin-de-francia-30-ml"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/157358117_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/157358116/sinustique-spray-jaquin-de-francia-30-ml"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/157358117_03/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/157358116/sinustique-spray-jaquin-de-francia-30-ml"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://media.falabella.com/falabellaCO/157358117_04/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/157358116/sinustique-spray-jaquin-de-francia-30-ml"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://media.falabella.com/falabellaCO/157358117_05/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/157358116/sinustique-spray-jaquin-de-francia-30-ml"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/05/image-34-scaled-2.jpg",
+      "pagina": "https://jardinencantadopasto.com/producto/sinustique-spray-30ml/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

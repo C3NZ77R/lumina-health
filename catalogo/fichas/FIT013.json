@@ -1,0 +1,31 @@
+{
+  "codigo": "FIT013",
+  "nombre": "Totumo Fitocol 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "fitoterapeutico",
+  "registro": "PFT2023-0002913",
+  "descripcion": "Totumo de la marca Fitocol.\nPresentación: frasco por 240 ml.\nComposición: totumo.\nProducto de venta libre.\nModo de uso y advertencias: consultar la etiqueta del producto.\n\nRegistro sanitario INVIMA: PFT2023-0002913\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/totumo-fitocol/",
+    "https://molinatural.com/producto/totumo-frasco-240-ml-fitocol/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/03/Totumo-Fitocol.webp",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/totumo-fitocol/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://molinatural.com/wp-content/uploads/2025/07/Totumo-Frasco-240-ml-Fitocol.png",
+      "pagina": "https://molinatural.com/producto/totumo-frasco-240-ml-fitocol/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

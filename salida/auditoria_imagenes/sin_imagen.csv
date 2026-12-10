@@ -1,0 +1,471 @@
+CODIGO;PRODUCTO (BODEGA);LABORATORIO;ID DROPI;NOMBRE EN DROPI;LISTA;INVIMA;REGISTRO;FICHA;YA PEDIDO A BODEGA
+BOT054;GEL HUMECTANTE NEW ASS X15GR BOTANITAS;Botanitas;2364999;Gel Humectante New Ass x15gr Botanitas;viejo;con;NSOC26637-23CO;sin_fuente;si
+BOT089;PANELA JENGIBRE BOTANITAS CAJA X30 SOBRES;Botanitas;2365031;Panela Jengibre Caja x30 Sob Botanitas;viejo;con;NSA-0008615-2020;;si
+FRE127;MIELTERTOS DIA BOMBONERA *25sob;Natural Freshly;2365094;Mieltertos Dia Bombonera X25sob Freshly;viejo;con;NSA-0014069-2023;;si
+FRE140;NUTREFORT PLUS Fcox1000g;Natural Freshly;2365097;Nutrefort Plus Fcox1000g Freshly;viejo;con;RSA-003138-2017;;si
+FRE141;OMEGA 3 6 9 N. MEDICINE x 50 SOF;Natural Freshly;2365098;Omega 3 6 9 N.Medy x50 Sof Freshly;viejo;con;SD2026-0002902-R1;;si
+FRE142;OMEGA 3 N. MEDICINE x 50 SOF;Natural Freshly;2365099;Omega 3 N. Medicine x 50 Sof Freshly;viejo;con;SD2013-0002884;;si
+FRE143;OMEGA X 50 OFERTA (2x1);Natural Freshly;2365100;Omega x 50 Oferta (2x1) Freshly;viejo;con;SD2019-0000438-R1;;si
+FRE150;MIELTERTOS GARGANTA GOTAS MAX FORTE X 120mL;Natural Freshly;2365104;Mieltertos Garganta Got MaxForte 120ml;viejo;con;SD2022-0001682-R1;;si
+FRE186;CLORURO DE MAGNESIO BLISTER X 30 FRESLY;Natural Freshly;2365127;Cloruro de Magnesio Blister x30;viejo;con;SD2024-0002001-R1;sin_imagenes;si
+FRE204;BIOTINA BLISTER FRESLY *30SOF;Natural Freshly;2365138;Biotina Blister X30sof Freshly;viejo;con;SD2026-0002934-R1;;si
+FRE254;MULTIVITAMINICO MEDICINE *50sof;Natural Freshly;2365167;Multivitaminico Medicine X50sof Freshly;viejo;con;SD2026-0002904-R1;;si
+FUN008;ARTRITEND GEL;Funat;2365172;Artritend Gel Funat;viejo;con;NSOC43417-25CO;sin_fuente;si
+FUN042;HEPANAT X60 CAP;Funat;2365185;Hepanat x60 Cap Funat;viejo;con;PFT2024-0002998;;si
+LIS034;SHAMPOO PETROLEO X425ML;Lissia;2365916;Shampoo Petroleo x425ml Lissia;nuevo;con;NSOC33155-96CO;sin_fuente;si
+LIS075;TRATAMIENTO EMBRION DE PATO X260ML;Lissia;2365956;Tratamiento Embrión de Pato 260 ml;nuevo;con;NSOC07680-02CO;ficha_lista;si
+LIS108;SHAMPO COLOR CARE LISSIA X 425ML;Lissia;2365989;Shampo Color Care x 425ml Lissia;nuevo;con;NSOC12996-04CO;;si
+LIS115;ESPUMA FACIAL LIMPIADORA LISSIA *160 ML;Lissia;2365996;Espuma Facial Limpiadora x160 ml Lissia;nuevo;con;NSOC03156-20CO;;si
+MRL010;CURCUMA X60GR;Mineralin;2365280;Cúrcuma x60 gr Mineralin;viejo;con;NSA-005172-2018;revisar;si
+NTF025;PASIFLORA X35ML GOTAS NF;Naturfar;2365412;Pasiflora x35ml Gotas Naturfar;viejo;con;PFM2016-0000407-R1;sin_imagenes;si
+NTF033;VALEPASS X35ML GOTAS;Naturfar;2365415;Valepass x35ml Gotas Naturfar;viejo;con;PFT2023-0000182-R2;sin_imagenes;si
+3QS001;ALMEND VID 3Q X900 GR;3Q;2364923;Almend Vid 3q x900 gr 3Q;viejo;sin_verificar;;;si
+3QS003;COLAGENO 3Q PLASTICO *1000 GR;3Q;2364924;Colageno 3q Plastico x1000 gr 3Q;viejo;sin_verificar;;;si
+3QS004;AMP COLG X10 3Q;3Q;2364925;Amp Colg x10 3q 3Q;viejo;sin_verificar;;;si
+3QS005;COLG SOBRES X30 3Q;3Q;2364926;Colg Sobres x30 3q 3Q;viejo;sin_verificar;;;si
+3QS007;EGOCAL 3Q X900 GR;3Q;2364928;Egocal 3q x900 gr 3Q;viejo;sin_verificar;;;si
+3QS009;FOC3 3Q *1000 GR;3Q;2364930;Foc3 3q x1000 gr 3Q;viejo;sin_verificar;;;si
+3QS013;SURE MAX 3Q X900 GR;3Q;2364931;Sure Max 3q x900 gr 3Q;viejo;sin_verificar;;;si
+3QS014;VIPROCAL 3Q X900 GR;3Q;2364932;Viprocal 3q x900 gr 3Q;viejo;sin_verificar;;;si
+3QS015;VITA C MAXX X600 GR;3Q;2364933;Vita C Maxx x600 gr 3Q;viejo;sin_verificar;;;si
+3QS018;FOS 3Q;3Q;2364936;Fos 3q 3Q;viejo;sin_verificar;;;si
+3QS019;COL m;3Q;2364937;Col M 3Q;viejo;sin_verificar;;;si
+3QS020;COL *500ML;3Q;2364938;Col x500ml 3Q;viejo;sin_verificar;;;si
+3QS021;JAR X 500 ML;3Q;2364939;Jar x 500 ml 3Q;viejo;sin_verificar;;;si
+3QS023;PSY 500ML;3Q;2364940;Psy 500ml 3Q;viejo;sin_verificar;;;si
+3QS024;SPIR X 500ML;3Q;2364941;Spir x 500ml 3Q;viejo;sin_verificar;;;si
+3QS025;COLAGENO MARINO BOLSA *500gr 3Q;3Q;2364942;Colageno Marino Bolsa x500gr 3q 3Q;viejo;sin_verificar;;;si
+3QS026;CO ORGAN X 900GR 3Q;3Q;2364943;Co Organ x 900gr 3q 3Q;viejo;sin_verificar;;;si
+3QS027;CAL ORGAN X 900GR 3Q;3Q;2364944;Cal Organ x 900gr 3q 3Q;viejo;sin_verificar;;;si
+3QS028;OK SURE BOLSA 3Q *500gr;3Q;2364946;Ok Sure Bolsa 3q x500gr 3Q;viejo;sin_verificar;;;si
+3QS029;COLAGENO BOLSA 500gr 3Q;3Q;2364947;Colageno Bolsa 500gr 3q 3Q;viejo;sin_verificar;;;si
+3QS031;OK S400 GR FRE;3Q;2364949;Ok S400 gr Fre 3Q;viejo;sin_verificar;;;si
+3QS033;PROSURE 3Q PLASTICO *1000gr;3Q;2364951;Prosure 3q Plastico x1000gr 3Q;viejo;sin_verificar;;;si
+3QS036;CITRATO POTASIO JRB *1000ml 3Q;3Q;2364952;Citrato de Potasio 3Q Líq 1000 ml;viejo;sin_verificar;;sin_imagenes;si
+3QS040;COLAGENO LIQUIDO JRBE *1000ml 3Q;3Q;2364954;Colageno Liquido Jrbe x1000ml 3q 3Q;viejo;sin_verificar;;;si
+3QS045;CLO3Q JRB *1000m;3Q;2364956;Clo3q Jrb X1000m 3Q;viejo;sin_verificar;;;si
+BIO016;ALOEFIT X500ML BIOPRONAT;Biopronat;2364964;Aloefit x500ml Biopronat;viejo;sin_verificar;;;si
+BIO031;BIOPROMIEL X250ML BIOPRONAT;Biopronat;2364974;Biopromiel x250ml Biopronat;viejo;sin_verificar;;;si
+BIO033;ILTRAFORCE VITAMIN C *500gr BIOPRONAT;Biopronat;2364975;Iltraforce Vitamin C x500gr Biopronat;viejo;sin_verificar;;;si
+BIO040;BIOPROFIT WHEY ISOLATE 2 LB;Biopronat;2364976;Bioprofit Whey Isolate 2 Lb Biopronat;viejo;sin_verificar;;;si
+BOT020;ADICCIONES BOTANIT GOTAS X20ML;Botanitas;2364978;Adicciones Gotas x20ml Botanitas;viejo;sin_verificar;;;si
+BOT021;ANSIAS BOTANIT GOTAS X20ML;Botanitas;2364979;Ansias Gotas x20ml Botanitas;viejo;sin_verificar;;;si
+BOT022;AUTOESTIMA BOTANIT GOTAS X60ML;Botanitas;2364980;Autoestima Gotas x60ml Botanitas;viejo;sin_verificar;;;si
+BOT023;DUELOS BOTANIT GOTAS X20ML;Botanitas;2364981;Duelos Gotas x20ml Botanitas;viejo;sin_verificar;;;si
+BOT024;RESCATE BOTANIT GOTAS X60ML;Botanitas;2364982;Rescate Gotas x60ml Botanitas;viejo;sin_verificar;;;si
+BOT031;PROTECTOR SOLAR SPF61 X50GR;Botanitas;2364983;Protector Solar Spf61 x50gr Botanitas;viejo;sin_verificar;;;si
+BOT033;DES X60ML;Botanitas;2364984;Des x60ml Botanitas;viejo;sin_verificar;;;si
+BOT034;DESOD X60ML;Botanitas;2364985;Desod x60ml Botanitas;viejo;sin_verificar;;;si
+BOT035;APLICACION BOTANIT VIT E + ALOE X15;Botanitas;2364986;Aplicacion Vit E + Aloe x15 Botanitas;viejo;sin_verificar;;;si
+BOT036;APLICACION BOTANIT ACIDO HIALURONICO X15;Botanitas;2364987;Aplic Ac Hialuronico x15 Botanitas;viejo;sin_verificar;;;si
+BOT039;CREMA UREA POTE X120GR;Botanitas;2364990;Crema Urea Pote x120gr Botanitas;viejo;sin_verificar;;;si
+BOT040;CREMA UREA CAJA X24 SACHET;Botanitas;2364991;Crema Urea Caja x24 Sachet Botanitas;viejo;sin_verificar;;;si
+BOT041;CREMA UREA SACHET X10GR;Botanitas;2364992;Crema Urea Sachet x10gr Botanitas;viejo;sin_verificar;;;si
+BOT046;PROTECTOR SOLAR SPF40 SPRAY X100GR;Botanitas;2364994;Prot Solar SPF40 Spray x100g Botanitas;viejo;sin_verificar;;;si
+BOT050;TONICO REGENERADOR CAPILAR X100ML;Botanitas;2364996;Tonico Regen Capilar x100ml Botanitas;viejo;sin_verificar;;;si
+BOT051;SHAMPOO ESTIMULANTE REFORCE X400ML;Botanitas;2364997;Shampoo Estim Reforce x400ml Botanitas;viejo;sin_verificar;;;si
+BOT052;CREMA SIN VARIC CENTELLA ASIATICA X60GR;Botanitas;2364998;Crema Sin Varic C.Asiatica x60g Botanit;viejo;sin_verificar;;;si
+BOT060;ACIDO GLICOLICO DESMANCHADORA X30ML BOTANITAS;Botanitas;2365000;Ac Glicolico Desmanchadora x30ml Botan;viejo;sin_verificar;;;si
+BOT063;ACEITE M;Botanitas;2365003;Aceite M Botanitas;viejo;sin_verificar;;;si
+BOT070;ACEITE ESENCIAL MENTA BOTANITAS X10ML;Botanitas;2365006;Aceite Esencial Menta x10ml Botanitas;viejo;sin_verificar;;;si
+BOT071;PROTECTOR SOLAR SPF+50 X50G BOTANITAS;Botanitas;2365008;Protector Solar Spf+50 x50g Botanitas;viejo;sin_verificar;;;si
+BOT072;DESODORANTE ANTITRANSPIRANTE X60ML BOTANITAS;Botanitas;2365010;Desodorante Antitranspirante x60ml Bot;viejo;sin_verificar;;;si
+BOT073;MEI;Botanitas;2365012;Mei Botanitas;viejo;sin_verificar;;;si
+BOT074;SIESTA EN PAZ BOTANIT GOTAS X30ML;Botanitas;2365015;Siesta en Paz Gotas x30ml Botanitas;viejo;sin_verificar;;;si
+BOT082;BIOCOLAGENO X240ML BOTANITAS;Botanitas;2365023;Biocolageno x240ml Botanitas;viejo;sin_verificar;;;si
+BOT084;MULTIVITAMINICO JARABE BOTANITAS X240ML;Botanitas;2365025;Multivitaminico Jarabe x240ml Botanitas;viejo;sin_verificar;;;si
+EDV001;ALOE FINUL C JRB X360ML;Edervit;2365751;Aloe Finul C Jrb x360ml Edervit;nuevo;sin_verificar;;;si
+EDV002;FLEX DOL CAJA X24SOB;Edervit;2365752;Flex Dol Caja X24sob Edervit;nuevo;sin_verificar;;;si
+EDV003;FUCOL JRB X500ML;Edervit;2365753;Fucol Jrb x500ml Edervit;nuevo;sin_verificar;;;si
+EDV005;MAX POWDER X1000GR;Edervit;2365755;Max Powder x1000gr Edervit;nuevo;sin_verificar;;;si
+EDV006;PROSTEX FORT PLUS EDERVIT JRB X500ML;Edervit;2365756;Prostex Fort Plus Jrb x500ml Edervit;nuevo;sin_verificar;;;si
+EDV007;FITOARTRIL X 30CAP;Edervit;2365757;Fitoartril x 30cap Edervit;nuevo;sin_verificar;;;si
+EDV008;VITA FRANCESA X 10AMP;Edervit;2365758;Vita Francesa x 10amp Edervit;nuevo;sin_verificar;;;si
+EDV009;VITA FRANCESA ESTUCHE X 4;Edervit;2365759;Vita Francesa Estuche x 4 Edervit;nuevo;sin_verificar;;;si
+EDV012;FT ARTRL ROL ON;Edervit;2365760;Ft Artrl Rol On Edervit;nuevo;sin_verificar;;;si
+EDV013;MEGA FORS X 20AMP;Edervit;2365761;Mega Fors x 20amp Edervit;nuevo;sin_verificar;;;si
+EDV014;VITAMAX X 20AMP;Edervit;2365762;Vitamax x 20amp Edervit;nuevo;sin_verificar;;;si
+EDV015;VIT BIN X 700GR;Edervit;2365763;Vit Bin x 700gr Edervit;nuevo;sin_verificar;;sin_fuente;si
+EDV017;INMIFA C X 700GR EDERVIT;Edervit;2365765;Inmifa C x 700gr Edervit;nuevo;sin_verificar;;;si
+EDV018;FULL 100 X 500ML;Edervit;2365766;Full 100 x 500ml Edervit;nuevo;sin_verificar;;sin_fuente;si
+EDV019;CALUSTRON EDERVIT X 700GR;Edervit;2365767;Calustron x 700gr Edervit;nuevo;sin_verificar;;sin_fuente;si
+EDV020;CARICAL X 400GR EDERVIT;Edervit;2365768;Carical x 400gr Edervit;nuevo;sin_verificar;;sin_fuente;si
+EDV021;CARICAL X 700GR EDERVIT;Edervit;2365769;Carical x 700gr Edervit;nuevo;sin_verificar;;sin_fuente;si
+EDV023;MEVISURE EDERVIT X 700GR;Edervit;2365771;Mevisure x 700gr Edervit;nuevo;sin_verificar;;sin_fuente;si
+EDV024;TRIGOSAMINA X 90CAP EDERVIT;Edervit;2365772;Trigosamina x 90cap Edervit;nuevo;sin_verificar;;sin_fuente;si
+EDV025;GR23 CITRATO MAGNESIO X 700GR EDERVIT;Edervit;2365773;Gr23 Citrato Magnesio x 700gr Edervit;nuevo;sin_verificar;;;si
+EDV026;COTREM CLORURO MAGNESIO X 700GR;Edervit;2365774;Cotrem Cloruro Magnesio x 700gr Edervit;nuevo;sin_verificar;;sin_fuente;si
+EDV028;ULTRACBRIN EDERVIT *10amp;Edervit;2365776;Ultracbrin X10amp Edervit;nuevo;sin_verificar;;sin_fuente;si
+EDV029;AGRAKYDS JARABE EDERVIT *400ml;Edervit;2365777;Agrakyds Jarabe x400ml Edervit;nuevo;sin_verificar;;sin_fuente;si
+EDV030;SIX PLUS CITRATO MAGNESIO *10amp EDERVIT;Edervit;2365778;Six Plus Citrato X10amp Edervit;nuevo;sin_verificar;;;si
+EDV031;7 EN 1 JARABE *500ml EDERVIT;Edervit;2365779;7 en 1 Jarabe x500ml Edervit;nuevo;sin_verificar;;;si
+FIT004;DRETOX VITA X3;Fitocol;2365034;Dretox Vita Fitocol x3;viejo;sin_verificar;;sin_imagenes;si
+FIT016;CITRATO MAGNESIO FITOCOL *60 CAP;Fitocol;2365042;Citrato Magnesio x60 Cap Fitocol;viejo;sin_verificar;;;si
+FIT018;ALCACHOFA FITOCOL *60 CAP;Fitocol;2365044;Alcachofa x60 Cap Fitocol;viejo;sin_verificar;;;si
+FIT019;SAW PALMETO FITOCOL *60 CAP;Fitocol;2365045;Saw Palmeto x60 Cap Fitocol;viejo;sin_verificar;;;si
+FIT020;MELATONINA FITOCOL *60 CAP;Fitocol;2365046;Melatonina x60 Cap Fitocol;viejo;sin_verificar;;;si
+FIT023;PLATA COLOIDAL FITOCOL *500ML;Fitocol;2365047;Plata Coloidal x500ml Fitocol;viejo;sin_verificar;;;si
+FIT025;RESVERATROL FITOCOL *60cap;Fitocol;2365048;Resveratrol X60cap Fitocol;viejo;sin_verificar;;;si
+FIT027;RAPIFIBER *100GR FITOCOL;Fitocol;2365049;Rapifiber x100gr Fitocol;viejo;sin_verificar;;;si
+FIT029;ASHAWANDA FITOCOL *60cap;Fitocol;2365050;Ashawanda X60cap Fitocol;viejo;sin_verificar;;;si
+FIT030;VITAGEL *100gr FITOCOL;Fitocol;2365051;Vitagel x100gr Fitocol;viejo;sin_verificar;;;si
+FRE010;ACEITE LINAZA FCO x 240 ML;Natural Freshly;2365055;Aceite Linaza Fco x 240 ml Freshly;viejo;sin_verificar;;;si
+FRE016;ACTIVOX MASTIC CAJA X 12 SOB;Natural Freshly;2365056;Activox Mastic Caja x 12 Sob Freshly;viejo;sin_verificar;;;si
+FRE021;ARTRISAN ANTIARTRITICO-BLIST X20;Natural Freshly;2365058;Artrisan Antiartritico Blist x20;viejo;sin_verificar;;;si
+FRE025;BON SLEEP TISANAS X20;Natural Freshly;2365059;Bon Sleep Tisanas x20 Freshly;viejo;sin_verificar;;;si
+FRE027;BUCOCARE MENTHOLYPTUS X 250 ML;Natural Freshly;2365061;Bucocare Mentholyptus x 250 ml Freshly;viejo;sin_verificar;;;si
+FRE029;CICATRIFORT CREMA X 80 gr;Natural Freshly;2365063;Cicatrifort Crema x 80 gr Freshly;viejo;sin_verificar;;;si
+FRE030;CICATRIFORT SOLUCION TOPICO X80GR;Natural Freshly;2365064;Cicatrifort Solucion Topico x80gr;viejo;sin_verificar;;;si
+FRE036;COLAGENO+BIOT+ZINC FRES LIQ X500ml;Natural Freshly;2365068;Colageno+Biot+Zinc Liq x500ml Freshly;viejo;sin_verificar;;;si
+FRE039;CONTORNO OJOS NOCHE x30g;Natural Freshly;2365070;Contorno Ojos Noche x30g Freshly;viejo;sin_verificar;;;si
+FRE042;CRE-C COLITA X60GR;Natural Freshly;2365072;Cre-c Colita x60gr Freshly;viejo;sin_verificar;;;si
+FRE044;CRE-C GOMAS X 25 SOBRES + BOMB;Natural Freshly;2365073;Cre-c Gomas x 25 Sobres + Bomb Freshly;viejo;sin_verificar;;;si
+FRE057;DIGESTAR CAJA x 12 SOBRES;Natural Freshly;2365076;Digestar Caja x 12 Sobres Freshly;viejo;sin_verificar;;;si
+FRE081;ESENCIA FLORAL EXAMEN ESTUDIANTE Fco25ml;Natural Freshly;2365081;Esencia Floral Examen Estudiante 25ml;viejo;sin_verificar;;;si
+FRE083;ESENCIA FLORAL GRIP OUT Fco 25ml;Natural Freshly;2365082;Esencia Floral Grip Out 25ml Freshly;viejo;sin_verificar;;;si
+FRE096;GAX OFF SUSPENSION X 180ML;Natural Freshly;2364069;Gax Off Suspension x 180ml Freshly;viejo;sin;;;no
+FRE097;GAX OFF SUSPENSION X 360 ML;Natural Freshly;2364070;Gax Off Suspension x 360 ml Freshly;viejo;sin;;;no
+FRE098;GEL ANTI ACNE Tubo x 30g;Natural Freshly;2365084;Gel Anti Acne Tubo x 30g Freshly;viejo;sin_verificar;;;si
+FRE099;GLUCOSAMINA 1500mg + CHOND x15 SOB;Natural Freshly;2365085;Glucosamina 1500mg+Chond x15 Sob;viejo;sin_verificar;;;si
+FRE104;JABON ANTI ACNE X 90GR;Natural Freshly;2365088;Jabon Anti Acne x 90gr Freshly;viejo;sin_verificar;;;si
+FRE121;JABON SABILA - Barra x 90g;Natural Freshly;2365091;Jabon Sabila - Barra x 90g Freshly;viejo;sin_verificar;;;si
+FRE137;MILIVIT NIÑOS x400gr;Natural Freshly;2365096;Milivit Niños x400gr Freshly;viejo;sin_verificar;;;si
+FRE144;PARATOS BLISTER X 50 CAPS;Natural Freshly;2365101;Paratos Blister x 50 Caps Freshly;viejo;sin_verificar;;;si
+FRE151;PSYLLIUM FRESLY TARRO x 200 G;Natural Freshly;2365105;Psyllium Tarro x 200 g Freshly;viejo;sin_verificar;;;si
+FRE162;VINAGRE PLUS * 750ml;Natural Freshly;2365111;Vinagre Plus Natural Freshly 750 ml;viejo;sin_verificar;;sin_imagenes;si
+FRE163;VITAMINA A PAGUE 50 lleve 100 Cap;Natural Freshly;2365112;Vitamina A Pague50 Lleve100 Cap;viejo;sin_verificar;;;si
+FRE164;VITAMIN E1000 UI N. MEDICINE x 50 SOF;Natural Freshly;2365113;Vitamina E 1000 UI N.Medicine x50 Sof;viejo;sin_verificar;;;si
+FRE166;ZIN CAL MAG max forte BLISTER FRESLY *30sof;Natural Freshly;2365114;Zin Cal Mag Max Forte Blister x30Sof;viejo;sin_verificar;;;si
+FRE174;UROVITAL JABON INTIMO X 280ML;Natural Freshly;2365118;Jabón Íntimo Urovital NF 280 ml;viejo;sin_verificar;;sin_imagenes;si
+FRE176;VINAGRE PLUS X 375ML;Natural Freshly;2365119;Vinagre Plus x 375ml Freshly;viejo;sin_verificar;;;si
+FRE177;ACEITE PALO SANTO X 240ML;Natural Freshly;2365120;Aceite Palo Santo x 240ml Freshly;viejo;sin_verificar;;;si
+FRE178;VINAGRE MANZANA X 375ML;Natural Freshly;2365121;Vinagre Manzana x 375ml Freshly;viejo;sin_verificar;;;si
+FRE180;ESENCIA FLORAL PRODEFENS X 25ML;Natural Freshly;2365122;Esencia Floral Prodefens x 25ml Freshly;viejo;sin_verificar;;;si
+FRE181;PERISTOP BLISTER X 10CAP;Natural Freshly;2365123;Peristop Blister x 10cap Freshly;viejo;sin_verificar;;;si
+FRE184;VITA VIDA X 400GR FRES;Natural Freshly;2365125;Vita Vida x 400gr Fres Freshly;viejo;sin_verificar;;;si
+FRE185;ESTEVIA GOTAS FRESLY X 60ML;Natural Freshly;2365126;Estevia Gotas x 60ml Freshly;viejo;sin_verificar;;;si
+FRE201;DE *50ML;Natural Freshly;2365136;de x50ml Freshly;viejo;sin_verificar;;;si
+FRE202;PILOPRONT FOR WOMEN *60 ML;Natural Freshly;2365137;Pilopront For Women x60 ml Freshly;viejo;sin_verificar;;;si
+FRE207;ESBELT ALFA CREMA REDUCTORA *250gr;Natural Freshly;2365141;Esbelt Alfa Crema Reductora x250gr;viejo;sin_verificar;;;si
+FRE213;CLOROFILA FRESLY BEBEDA FUNCIONAL *500ml;Natural Freshly;2365144;Clorofila Bebeda Funcional x500ml;viejo;sin_verificar;;;si
+FRE214;SERUM FACIAL BIOPRONABIS ANTI AGE *50gr;Natural Freshly;2365145;Serum Facial Biopronabis AntiAge x50gr;viejo;sin_verificar;;;si
+FRE226;PAPICHULO VIGORIZANTE CAJA *10sobres;Natural Freshly;2365149;Papichulo Vigorizante Caja x10sobres;viejo;sin_verificar;;;si
+FRE227;SOBRE PAPICHULO VIGOTIZANTE *UNIDAD;Natural Freshly;2365151;Sobre Papichulo Vigotizante Unidad;viejo;sin_verificar;;;si
+FRE231;BIOPRONABIS TRIPLE ACCION CREMA POTE *50gr;Natural Freshly;2365152;Biopronabis Triple Accion Crema x50gr;viejo;sin_verificar;;;si
+FRE232;PROSTAFORT FORTE *50cap 160mg FRESLY;Natural Freshly;2364071;Prostafort Forte X50cap 160mg Freshly;viejo;sin;;;no
+FRE234;PENTAMAGNESIO POLVO FRESLY *400gr;Natural Freshly;2365154;Pentamagnesio Polvo x400gr Freshly;viejo;sin_verificar;;;si
+FRE238;FUNGI REISHI GANODERMA *120gr FRESLY;Natural Freshly;2365158;Fungi Reishi Ganoderma x120gr Freshly;viejo;sin_verificar;;;si
+FRE245;ELECTROFORT HIDRATANTE *12 sobres FRESLY;Natural Freshly;2365160;Electrofort Hidratante x12 sobres;viejo;sin_verificar;;;si
+FRE246;CARDO MARIANO FRESLY CAJA *30CAP;Natural Freshly;2365161;Cardo Mariano Caja X30cap Freshly;viejo;sin_verificar;;;si
+FRE252;POCIMAX MORADA FRESLY *200gr;Natural Freshly;2365164;Pocimax Morada x200gr Freshly;viejo;sin_verificar;;;si
+FRE253;COLAGEN PLUSVIT MEDICINE *60cap;Natural Freshly;2365166;Colagen Plusvit Medicine X60cap Freshly;viejo;sin_verificar;;;si
+FUN004;ALCACHOFA+BOLDO X60ML;Funat;2365170;Alcachofa+boldo x60ml Funat;viejo;sin_verificar;;;si
+FUN005;ANTAX PROMOCION 360+170ML;Funat;2365171;Antax Promocion 360+170ml Funat;viejo;sin_verificar;;;si
+FUN014;CASCARA SAGRADA X100TAB;Funat;2365173;Cascara Sagrada X100tab Funat;viejo;sin_verificar;;;si
+FUN015;CASCARA SAGRADA GOT X60ML;Funat;2365174;Cascara Sagrada Got x60ml Funat;viejo;sin_verificar;;;si
+FUN018;DESODORANTE FUNAT ANTIBAC X60GR;Funat;2365176;Desodorante Antibac x60gr Funat;viejo;sin_verificar;;;si
+FUN019;DIENTE LEON GOTAS X60ML FUN;Funat;2365177;Diente Leon Gotas x60ml Fun Funat;viejo;sin_verificar;;;si
+FUN022;GINGO BILOBA FUNAT *60sof;Funat;2365179;Gingo Biloba X60sof Funat;viejo;sin_verificar;;;si
+FUN025;LECITINA POLVO X 300GR;Funat;2365180;Lecitina Polvo x 300gr Funat;viejo;sin_verificar;;;si
+FUN029;ORTIGA GOT X60ML FUN;Funat;2365182;Ortiga Got x60ml Fun Funat;viejo;sin_verificar;;;si
+FUN031;PROMOCION CASTAÑO+GEL INDIAS;Funat;2365183;Promocion Castaño+gel Indias Funat;viejo;sin_verificar;;;si
+FUN037;URIFIN VIRA VIRA GOT *60ml;Funat;2364063;Urifin Vira Vira Got x60ml Funat;viejo;sin;;;no
+FUN039;VINa X 200ML;Funat;2365184;Vina x 200ml Funat;viejo;sin_verificar;;;si
+FUN050;COLAGMIN X300 GR FUNAT;Funat;2365187;Colagmin x300 gr Funat;viejo;sin_verificar;;;si
+FUN059;PAS.;Funat;2365188;Pas. Funat;viejo;sin_verificar;;;si
+FUN061;AUTOESTIMA FUNAT *25 ML GOTAS;Funat;2365189;Autoestima x25 ml Gotas Funat;viejo;sin_verificar;;;si
+FUN065;ESTEVIA FUNAT *250 TABLETAS;Funat;2365191;Estevia Funat x250 Tabletas;viejo;sin_verificar;;sin_imagenes;si
+FUN073;ANTAX BID *240ml FUNAT;Funat;2365194;Antax Bid x240ml Funat;viejo;sin_verificar;;;si
+FUN076;COLAGMIN BLISTER *10tab FUNAT;Funat;2365196;Colagmin Blister X10tab Funat;viejo;sin_verificar;;;si
+FUN080;BISGLICINATO MAGNESIO FUNAT;Funat;2365197;Bisglicinato Magnesio Funat;viejo;sin_verificar;;;si
+HRB001;ALCACHFA + TE VERDE JRB X360 ML;Herbeas;2365749;Alcachfa + Te Verde x360 ml Herbeats;nuevo;sin_verificar;;;si
+HRB002;ALL CER PULPENAT N.H JALEA X240ML;Herbeas;2365780;All Cer Pulpenat Jalea x240ml Herbeats;nuevo;sin_verificar;;;si
+HRB003;AMARG SULF N.H JRB X360 ML;Herbeas;2365781;Amarg Sulf Jrb x360 ml Herbeats;nuevo;sin_verificar;;;si
+HRB004;APITHOS N.H JARABE *360 ML;Herbeas;2365782;Apithos Jarabe x360 ml Herbeats;nuevo;sin_verificar;;;si
+HRB005;BIO MEGA N.H X380 GR;Herbeas;2365783;Bio Mega x380 gr Herbeats;nuevo;sin_verificar;;;si
+HRB006;BIO MEGA N.H X700 GR;Herbeas;2365784;Bio Mega x700 gr Herbeats;nuevo;sin_verificar;;;si
+HRB007;BIOFIT X750GR HERBEATS;Herbeas;2365785;Biofit x750gr Herbeats;nuevo;sin_verificar;;;si
+HRB008;BIOFORPAT N.H X400 GR;Herbeas;2365786;Bioforpat x400 gr Herbeats;nuevo;sin_verificar;;;si
+HRB009;BIOFORPAT N.H X750GR;Herbeas;2365787;Bioforpat x750gr Herbeats;nuevo;sin_verificar;;;si
+HRB010;CEB JRB X360 ML;Herbeas;2365788;Ceb Jrb x360 ml Herbeats;nuevo;sin_verificar;;;si
+HRB011;CEBRINA BNP X400 GR;Herbeas;2365789;Cebrina Bnp x400 gr Herbeats;nuevo;sin_verificar;;;si
+HRB013;CEBRINA X500ML;Herbeas;2365790;Cebrina x500ml Herbeats;nuevo;sin_verificar;;;si
+HRB014;CHOLAGOK N.H JRB X360 ML;Herbeas;2365791;Cholagok Jrb x360 ml Herbeats;nuevo;sin_verificar;;;si
+HRB016;COLAGENO BNP JRB X360 ML;Herbeas;2365792;Colageno Bnp Jrb x360 ml Herbeats;nuevo;sin_verificar;;;si
+HRB017;COLAGENO BNP X750 GR HERB;Herbeas;2365793;Colageno Bnp x750 gr Herbeats;nuevo;sin_verificar;;;si
+HRB018;CREATINA X750GR HERBEATS;Herbeas;2365794;Creatina x750gr Herbeats;nuevo;sin_verificar;;;si
+HRB019;EMFORMS KIDS N.H JRB X360 ML;Herbeas;2365795;Emforms Kids Jrb x360 ml Herbeats;nuevo;sin_verificar;;;si
+HRB020;EMFORMS KIDS X400 GR;Herbeas;2365796;Emforms Kids x400 gr Herbeats;nuevo;sin_verificar;;;si
+HRB021;EMFORMS N.H JRB X360 ML;Herbeas;2365797;Emforms Jrb x360 ml Herbeats;nuevo;sin_verificar;;;si
+HRB022;EMFORS X750GR;Herbeas;2365798;Emfors x750gr Herbeats;nuevo;sin_verificar;;;si
+HRB024;FEMS N.H X500 ML;Herbeas;2365799;Fems x500 ml Herbeats;nuevo;sin_verificar;;;si
+HRB025;FERROFOSFAN N.H JRB X360 ML;Herbeas;2365800;Ferrofosfan Jrb x360 ml Herbeats;nuevo;sin_verificar;;;si
+HRB026;HIGZAN JARABE *360ml HERBEATS;Herbeas;2365801;Higzan Jarabe x360ml Herbeats;nuevo;sin_verificar;;;si
+HRB027;MASTRANT MUERDAGO N.H JRB *360ml;Herbeas;2365802;Mastrant Muerdago Jrb x360ml Herbeats;nuevo;sin_verificar;;;si
+HRB028;MULTI PLEX N.H X700 GR;Herbeas;2365803;Multi Plex x700 gr Herbeats;nuevo;sin_verificar;;;si
+HRB029;MULTIBULL N.H X360 ML;Herbeas;2365804;Multibull x360 ml Herbeats;nuevo;sin_verificar;;;si
+HRB030;MULTIBULL N.H X500 ML;Herbeas;2365805;Multibull x500 ml Herbeats;nuevo;sin_verificar;;;si
+HRB031;CHANC;Herbeas;2365806;Chanc Herbeats;nuevo;sin_verificar;;;si
+HRB032;MULTICALCIN N.H X380 GR;Herbeas;2365807;Multicalcin x380 gr Herbeats;nuevo;sin_verificar;;;si
+HRB033;MULTICALCIN N.H X700 GR;Herbeas;2365808;Multicalcin x700 gr Herbeats;nuevo;sin_verificar;;;si
+HRB034;MULTIPLEX X380GR;Herbeas;2365809;Multiplex x380gr Herbeats;nuevo;sin_verificar;;;si
+HRB035;NERVSAN FLORES HERBALES N.H JRB *360ml;Herbeas;2365810;Nervsan Flores Herbales x360ml Herbeats;nuevo;sin_verificar;;;si
+HRB037;NUTRICHILDREN N.H X380 GR;Herbeas;2365811;Nutrichildren x380 gr Herbeats;nuevo;sin_verificar;;;si
+HRB038;NUTRICHILDREN N.H X700 GR;Herbeas;2365812;Nutrichildren x700 gr Herbeats;nuevo;sin_verificar;;;si
+HRB039;NUTROX B N.H X500 ML;Herbeas;2365813;Nutrox B x500 ml Herbeats;nuevo;sin_verificar;;;si
+HRB040;PLACENTAFIL N.H AMP;Herbeas;2365814;Placentafil Amp Herbeats;nuevo;sin_verificar;;;si
+HRB041;PROPOLEO APITHOS JALEA ADULTO X240 ML;Herbeas;2365815;Propoleo Apithos Jalea x240 ml Herbeats;nuevo;sin_verificar;;;si
+HRB042;TOTUM PROL PROPOLEO N.H JRB *360ml;Herbeas;2365816;Totum Prol Propoleo Jrb x360ml Herbeats;nuevo;sin_verificar;;;si
+HRB043;UNCATON N.H JRB X360 ML;Herbeas;2365817;Uncaton Jrb x360 ml Herbeats;nuevo;sin_verificar;;;si
+HRB044;VAL PAS ANTSTRES JRBE *360 ML;Herbeas;2365818;Val Pas Antstres Jrbe x360 ml Herbeats;nuevo;sin_verificar;;;si
+HRB045;VIT X400GR;Herbeas;2365819;Vit x400gr Herbeats;nuevo;sin_verificar;;;si
+HRB046;VIT N.H X380 GR;Herbeas;2365820;Vit x380 gr Herbeats;nuevo;sin_verificar;;;si
+HRB047;VITAKAL EMFORMS JRB N.H X360ML;Herbeas;2365821;Vitakal Emforms Jrb x360ml Herbeats;nuevo;sin_verificar;;;si
+HRB048;VITAKAL X750GR;Herbeas;2365822;Vitakal x750gr Herbeats;nuevo;sin_verificar;;;si
+HRB049;MORINGA;Herbeas;2365823;Moringa Herbeats;nuevo;sin_verificar;;;si
+HRB050;MORINGA HERB X 500 ML;Herbeas;2365824;Moringa x 500 ml Herbeats;nuevo;sin_verificar;;;si
+HRB051;VAL PASS N.H JRB X 360ML;Herbeas;2365825;Val Pass Jrb x 360ml Herbeats;nuevo;sin_verificar;;;si
+HRB052;PROPOLEO APITHOS KIDS JALEA X240 ML;Herbeas;2365826;Propoleo Apithos Kids x240 ml Herbeats;nuevo;sin_verificar;;;si
+HRB053;PROSTRINOL JBB *500 ML HERBEATS;Herbeas;2365827;Prostrinol Jbb x500 ml Herbeats;nuevo;sin_verificar;;;si
+HRB054;CHOLAGOK DEPURCIM X 500ML N.H;Herbeas;2365828;Cholagok Depurcim x 500ml Herbeats;nuevo;sin_verificar;;;si
+HRB055;COLLEN APIO MANZANILLA JRBE X 500ML;Herbeas;2365829;Collen Apio Manzanilla 500ml Herbeats;nuevo;sin_verificar;;;si
+HRB056;SINUS SPRAY NASAL X 15ML;Herbeas;2365830;Sinus Spray Nasal x 15ml Herbeats;nuevo;sin_verificar;;;si
+HRB057;CELL 2 GEL REGENADORA X 60GR;Herbeas;2365831;Cell 2 Gel Regenadora x 60gr Herbeats;nuevo;sin_verificar;;;si
+HRB058;PLACENTA OID VERDE GOTAS *10ml;Herbeas;2365832;Placenta Oid Verde Gotas x10ml Herbeats;nuevo;sin_verificar;;;si
+HRB059;CHANCAPIEDRA JRB HERBEATS *500ML;Herbeas;2365833;Chancapiedra Jrb x500ml Herbeats;nuevo;sin_verificar;;;si
+HRB060;PLACENTA VISION AZUL GOTAS *10ml;Herbeas;2365834;Placenta Vision Azul x10ml Herbeats;nuevo;sin_verificar;;;si
+HRB061;LIPO ALCACHOFA TE VERDE *500ml N.H;Herbeas;2365835;Lipo Alcachofa Te Verde x500ml Herbeats;nuevo;sin_verificar;;;si
+HRB063;NERVSAN FLORES HERBALES *500ml HERBEATS;Herbeas;2365836;Nervsan Flores Herbales x500ml Herbeats;nuevo;sin_verificar;;;si
+HRB064;EMFORMS KIDS *750gr HERBEATS;Herbeas;2365837;Emforms Kids x750gr Herbeats;nuevo;sin_verificar;;;si
+HRB065;ULSEX MANZANILLA ANIS LINAZA *500ml N.H;Herbeas;2365838;Ulsex Manzanilla Anis x500ml Herbeats;nuevo;sin_verificar;;;si
+HRB066;EBSAN HIGZAM JARABE *500ml HERBEATS;Herbeas;2365839;Ebsan Higzam Jarabe x500ml Herbeats;nuevo;sin_verificar;;;si
+HRB067;MASTRANT MUERDAGO JRB *500ml;Herbeas;2365840;Mastrant Muerdago Jrb x500ml Herbeats;nuevo;sin_verificar;;;si
+HTY002;ALLUREN X60 SOF;Healthy America;2365199;Alluren x60 Sof H.America;viejo;sin_verificar;;;si
+HTY070;POLYPEP COLOSTRUM 100MG X60 SOF H.A;Healthy America;2365209;Polypep Colostrum 100mg H.A x60 Sof;viejo;sin_verificar;;;si
+HTY079;SAW PALMETTO 320MG X60 SOF H.A;Healthy America;2364050;Saw Palmetto 320mg x60 Sof H.America;viejo;sin;;;no
+HTY084;SUPPRESS X30 SOF H.A;Healthy America;2364051;Suppress x30 Sof H.America;viejo;sin;;;no
+HTY089;VASCUSUR X60 SOF H.A;Healthy America;2364052;Vascusur x60 Sof H.America;viejo;sin;;;no
+HTY111;ENER;Healthy America;2365215;Ener H.America;viejo;sin_verificar;;;si
+HTY118;REJUVITALE X60 SOF H.A;Healthy America;2364053;Rejuvitale x60 Sof H.America;viejo;sin;;;no
+HTY120;GOT K 400MG X60 CAP;Healthy America;2365218;Got K 400mg x60 Cap H.America;viejo;sin_verificar;;;si
+HTY123;DEVAGRASS X30 CAP H.A;Healthy America;2365219;Devagrass x30 Cap H.America;viejo;sin_verificar;;;si
+JQN003;ALERHOME X30ML SPRAY;Jaquin;2364056;Alerhome x30ml Spray Jaquin;viejo;sin;;;no
+JQN004;ANSIOHOME X30ML SPRAY;Jaquin;2364057;Ansiohome x30ml Spray Jaquin;viejo;sin;;;no
+JQN006;ARTRIHOME X30ML SPRAY;Jaquin;2364058;Artrihome x30ml Spray Jaquin;viejo;sin;;;no
+JQN008;STOMATIQUE + GASTROPATIQUE PROM;Jaquin;2365224;Stomatique + Gastropatique Prom Jaquin;viejo;sin_verificar;;;si
+JQN009;STOMATIQUE X360ML;Jaquin;2365225;Stomatique Jaquin 360 ml;viejo;sin_verificar;;sin_imagenes;si
+JQN013;CELOS X30ML SPRAY;Jaquin;2365227;Celos x30ml Spray Jaquin;viejo;sin_verificar;;;si
+JQN017;DEPRESION Y DUELOS X30ML;Jaquin;2365228;Depresion y Duelos x30ml Jaquin;viejo;sin_verificar;;;si
+JQN024;GELY X25 SOBRES;Jaquin;2365230;Gely x25 Sobres Jaquin;viejo;sin_verificar;;;si
+JQN028;HEPATOQUIN X30ML SPRAY;Jaquin;2364059;Hepatoquin x30ml Spray Jaquin;viejo;sin;;;no
+JQN029;HOMEDOL X30ML SPRAY;Jaquin;2364060;Homedol x30ml Spray Jaquin;viejo;sin;;;no
+JQN031;HOMEOCOKSINUM PAG1 LLEV2;Jaquin;2365231;Homeocoksinum Pag1 Llev2 Jaquin;viejo;sin_verificar;;;si
+JQN035;KARDIOHOME X30ML SPRAY;Jaquin;2364061;Kardiohome x30ml Spray Jaquin;viejo;sin;;;no
+JQN039;MALGENIO X30ML SPRAY;Jaquin;2365234;Malgenio x30ml Spray Jaquin;viejo;sin_verificar;;;si
+JQN041;MUJER PLENA X30ML SPRAY;Jaquin;2364062;Mujer Plena x30ml Spray Jaquin;viejo;sin;;;no
+JQN044;SAW PALMETTO D3 JAQUIN X60 CAP;Jaquin;2365236;Saw Palmetto D3 Jaquin x60 cápsulas;viejo;sin_verificar;;sin_imagenes;si
+JQN050;PROXAQUIN LIQ;Jaquin;2365237;Proxaquin Liq Jaquin;viejo;sin_verificar;;;si
+JQN052;QUISMIOQUIN X50 CAP;Jaquin;2365239;Quismioquin x50 Cap Jaquin;viejo;sin_verificar;;;si
+JQN053;RECUTIQUE X60 CAP;Jaquin;2365240;Recutique x60 Cap Jaquin;viejo;sin_verificar;;;si
+JQN054;RESCATE RQ7 X30ML;Jaquin;2365241;Rescate RQ7 Jaquin 30 ml;viejo;sin_verificar;;sin_imagenes;si
+JQN063;TUSA X30ML SPRAY;Jaquin;2365243;Tusa x30ml Spray Jaquin;viejo;sin_verificar;;;si
+JQN065;VIRION VITAL X30ML SPRAY;Jaquin;2365244;Virion Vital x30ml Spray Jaquin;viejo;sin_verificar;;;si
+JQN067;PROPOLEO JRB X120ML JQN;Jaquin;2365247;Propoleo Jrb x120ml Jqn Jaquin;viejo;sin_verificar;;;si
+JQN075;FEMIN HARMONY KIT;Jaquin;2365254;Femin Harmony Kit Jaquin;viejo;sin_verificar;;;si
+JQN076;ECHINACEA JAQUIN X60 CAP;Jaquin;2365255;Echinacea x60 Cap Jaquin;viejo;sin_verificar;;;si
+JQN077;CITRATO MAGNESIO JAQUIN X60 CAP;Jaquin;2365256;Citrato Magnesio x60 Cap Jaquin;viejo;sin_verificar;;;si
+JQN078;CENTELLA ASIATICA JAQUIN X60 CAP;Jaquin;2365257;Centella Asiatica x60 Cap Jaquin;viejo;sin_verificar;;;si
+JQN082;INTERFERON GOTAS X30ML;Jaquin;2365259;Interferon Gotas x30ml Jaquin;viejo;sin_verificar;;;si
+JQN090;PROTEC AL X360ML JARABE JAQUIN;Jaquin;2365265;Protec Al x360ml Jarabe Jaquin;viejo;sin_verificar;;;si
+JQN093;QUILOSTASIN X60 TAB JAQUIN;Jaquin;2365266;Quilostasin x60 Tab Jaquin;viejo;sin_verificar;;;si
+JQN094;PROACTIV@ SLIM KIT JAQUIN;Jaquin;2365267;Proactiv@ Slim Kit Jaquin;viejo;sin_verificar;;;si
+JQN095;VALERIANA JAQUIN GOTAS X30ML;Jaquin;2365268;Valeriana Gotas x30ml Jaquin;viejo;sin_verificar;;;si
+JQN098;OMEGA 3 JARABE JAQUIN X240ML;Jaquin;2365269;Omega 3 Jarabe x240ml Jaquin;viejo;sin_verificar;;;si
+JQN099;INMORQUIN CAJA X20 SACHETS JAQUIN;Jaquin;2365270;Inmorquin Caja x20 Sachets Jaquin;viejo;sin_verificar;;;si
+JQN102;GIONOVA RESVERATROL POLVO X300GR JAQUIN;Jaquin;2365272;Gionova Resveratrol Polvo x300gr Jaquin;viejo;sin_verificar;;;si
+JQN104;OMEGA FISH OIL X50 SOF JAQUIN;Jaquin;2365274;Omega Fish Oil x50 Sof Jaquin;viejo;sin_verificar;;;si
+LED001;ANTOL X 120 ML;Ledmar;2365841;Antol x 120 ml Ledmar;nuevo;sin_verificar;;;si
+LED002;APETINAT JRB X120 ML;Ledmar;2365842;Apetinat Jrb x120 ml Ledmar;nuevo;sin_verificar;;;si
+LED003;APETINAT POLVO X300 GR;Ledmar;2365843;Apetinat Polvo x300 gr Ledmar;nuevo;sin_verificar;;;si
+LED004;ARAWAK ANTIEDAD X12 SACHET;Ledmar;2365844;Arawak Antiedad x12 Sachet;nuevo;sin_verificar;;;si
+LED005;ARAWAK ANTIEDAD POTE X60 GR;Ledmar;2365845;Arawak Antiedad Pote x60 gr;nuevo;sin_verificar;;;si
+LED006;ARA DIA POTE X60 GR;Ledmar;2365846;Ara Dia Pote x60 gr Arawak;nuevo;sin_verificar;;;si
+LED008;ARAWAK MANOS POTE X 60 GR;Ledmar;2365847;Arawak Manos Pote x 60 gr;nuevo;sin_verificar;;;si
+LED009;ARAWAK DESPIG MANOS X12 SACHET;Ledmar;2365848;Arawak Despig Manos x12 Sachet;nuevo;sin_verificar;;;si
+LED010;ARAWAK DESPIG NOCHE POTE X60 GR;Ledmar;2365849;Arawak Despig Noche Pote x60 gr;nuevo;sin_verificar;;;si
+LED011;ARAWAK DESPIG NOCHE X12 SACHET;Ledmar;2365850;Arawak Despig Noche x12 Sachet;nuevo;sin_verificar;;;si
+LED012;ARAWAK LIMP PROFUNDA POTE X50 GR;Ledmar;2365855;Arawak Limp Profunda Pote x50 gr;nuevo;sin_verificar;;;si
+LED013;CC CREM;Ledmar;2365856;Cc Crem Ledmar;nuevo;sin_verificar;;;si
+LED014;CLORURO MAGNESIO LEDMAR X30 CAP;Ledmar;2365857;Cloruro Magnesio Vit D Ledmar x 30 cap;nuevo;sin_verificar;;ficha_lista;si
+LED015;CORCENTEM *60 CAP;Ledmar;2365858;Corcentem x60 Cap Ledmar;nuevo;sin_verificar;;;si
+LED016;CREMA ANTICELULITIS LEDMAR;Ledmar;2365859;Crema Anticelulitis Ledmar;nuevo;sin_verificar;;sin_fuente;si
+LED017;DOLOGEL X60 GR;Ledmar;2365860;Dologel x60 gr Ledmar;nuevo;sin_verificar;;;si
+LED018;CALENDULA OFICINALIS X 30 CAP;Ledmar;2365861;Calendula Oficinalis x 30 Cap Ledmar;nuevo;sin_verificar;;;si
+LED020;FERROVILED JRB X360 ML;Ledmar;2365863;Ferroviled Jrb x360 ml Ledmar;nuevo;sin_verificar;;;si
+LED021;FORZAMAX DIABETICOS POLVO;Ledmar;2365864;Forzamax Diabeticos Polvo Ledmar;nuevo;sin_verificar;;;si
+LED022;GASTROLED JRB X360 ML;Ledmar;2365865;Gastroled Jrb x360 ml Ledmar;nuevo;sin_verificar;;;si
+LED023;GINGO BILOBA LEDMAR X 30 CAP;Ledmar;2365866;Gingo Biloba x 30 Cap Ledmar;nuevo;sin_verificar;;;si
+LED027;NORPRESS JRB X360 ML;Ledmar;2365870;Norpress Jrb x360 ml Ledmar;nuevo;sin_verificar;;;si
+LED028;PROSMEN JRB X360 ML;Ledmar;2365871;Prosmen Jrb x360 ml Ledmar;nuevo;sin_verificar;;;si
+LED029;PYRUS JRB X360ML;Ledmar;2365872;Pyrus Jrb x360ml Ledmar;nuevo;sin_verificar;;;si
+LED030;SUNDARK ADULTOS X12 SACHET;Ledmar;2365873;Sundark Adultos x12 Sachet;nuevo;sin_verificar;;;si
+LED031;SUNDARK ADULTOS POTE X120 GR;Ledmar;2365874;Sundark Adultos Pote x120 gr;nuevo;sin_verificar;;;si
+LED032;SUNDARK NIÑOS POTE X120 GR;Ledmar;2365875;Sundark Niños Pote x120 gr;nuevo;sin_verificar;;;si
+LED033;SUNDARK NIÑOS X12 SACHET;Ledmar;2365876;Sundark Niños x12 Sachet;nuevo;sin_verificar;;;si
+LED034;TOSILED FORTE JRB X120 ML;Ledmar;2365877;Tosiled Forte Jrb x120 ml Ledmar;nuevo;sin_verificar;;;si
+LED035;TOSILED JRB X120 ML;Ledmar;2365878;Tosiled Jrb x120 ml Ledmar;nuevo;sin_verificar;;;si
+LED036;URILED JRB X360 ML;Ledmar;2365879;Uriled Jrb x360 ml Ledmar;nuevo;sin_verificar;;;si
+LED037;ARTHRI-RHEUMIN X 30 CAP;Ledmar;2365880;Arthri-rheumin x 30 Cap Ledmar;nuevo;sin_verificar;;;si
+LED038;SUNDARK PROTEC+REPELENTE;Ledmar;2365881;Sundark Protec+repelente;nuevo;sin_verificar;;;si
+LED039;SOBRE SUNDARK ADULTOS;Ledmar;2365882;Sobre Sundark Adultos;nuevo;sin_verificar;;;si
+LED040;BB CREAM X30G;Ledmar;2365883;Bb Cream x30g Ledmar;nuevo;sin_verificar;;;si
+LED041;SUNDARK ADULTOS POTE X 60GR;Ledmar;2365884;Sundark Adultos Pote x 60gr;nuevo;sin_verificar;;;si
+LED042;SUNDARK NIÑOS POTE *60ml;Ledmar;2365885;Sundark Niños Pote x60ml;nuevo;sin_verificar;;;si
+LED043;NEW TABS VITAMINA C *30tab LEDMAR;Ledmar;2365886;New Tabs Vitamina C X30tab Ledmar;nuevo;sin_verificar;;sin_fuente;si
+LIS001;ACEITE DE ALMENDRAS LISSIA X115ML;Lissia;2365745;Aceite Almendras y Semillas Uva 115 ml;nuevo;sin_verificar;;ficha_lista;si
+LIS003;ACEITE MANO DE RES LISSIA X115ML;Lissia;2365888;Aceite Mano de Res Lissia 115 ml;nuevo;sin_verificar;;ficha_lista;si
+LIS004;ACOND KERATINA X560ML;Lissia;2365889;Acond Keratina x560ml Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS010;CREMA AVENA LISSIA X410ML;Lissia;2365894;Crema Avena Lissia x 410 ml;nuevo;sin_verificar;;ficha_lista;si
+LIS012;CREMA PEINAR ACIDO HIALURONICO *260ML;Lissia;2365896;Crema Peinar Acido x260ml Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS016;CREMA Q10 DIOR X410ML;Lissia;2365898;Crema Q10 Dior x410ml Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS019;JABON LIQ ANTIBAC BOLSA X400ML;Lissia;2365901;Jabon Liq Antibac Bolsa x400ml Lissia;nuevo;sin_verificar;;;si
+LIS020;JABON LIQ ANTIBAC BOLSA X800ML;Lissia;2365902;Jabon Liq Antibac Bolsa x800ml Lissia;nuevo;sin_verificar;;;si
+LIS021;SHAMPO CEBOLLA LISSIA X850ML;Lissia;2365903;Shampoo Cebolla y Biotina x 850 ml;nuevo;sin_verificar;;ficha_lista;si
+LIS022;SHAMPO BIOSIL ANTICAIDA X425ML;Lissia;2365904;Shampo Biosil Anticaida x425ml Lissia;nuevo;sin_verificar;;;si
+LIS023;SOBRE SHAMPO BIOSIL ANTI CAIDA X90ML;Lissia;2365905;Sobre Shampo Biosil Anti x90ml Lissia;nuevo;sin_verificar;;;si
+LIS025;SHAMPO CANNABIS X850ML;Lissia;2365907;Shampo Cannabis x850ml Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS031;SHAMPO JENGIBRE&MIEL X425ML;Lissia;2365913;Shampo Jengibre&miel x425ml Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS036;TINTES LISSIA 1-1;Lissia;2365918;Tintes 1-1 Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS038;TINTES LISSIA 3-0;Lissia;2365920;Tintes 3-0 Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS039;TINTES LISSIA 4-0;Lissia;2365921;Tintes 4-0 Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS041;TINTES LISSIA 5-0;Lissia;2365923;Tintes 5-0 Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS043;TINTES LISSIA 5-5;Lissia;2365925;Tintes 5-5 Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS046;TINTES LISSIA 6-1;Lissia;2365928;Tintes 6-1 Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS047;TINTES LISSIA 6-2;Lissia;2365929;Tintes 6-2 Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS053;TINTES LISSIA 6-74;Lissia;2365935;Tintes 6-74 Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS057;TINTES LISSIA 7-3;Lissia;2365939;Tinte Rubio Avellana Brillante 7-3;nuevo;sin_verificar;;ficha_lista;si
+LIS058;TINTES LISSIA 7-7;Lissia;2365940;Tinte en Crema Chocolate Mediano 7-7;nuevo;sin_verificar;;ficha_lista;si
+LIS061;TINTES LISSIA 8-1;Lissia;2365943;Tinte en Crema Rubio Claro Gris 8-1;nuevo;sin_verificar;;ficha_lista;si
+LIS062;TINTES LISSIA 8-11;Lissia;2365944;Tinte Rubio Ceniza Gris Muy Prof. 8-11;nuevo;sin_verificar;;ficha_lista;si
+LIS072;TRATAMIENTO BIOSIL ANTICAIDA X260ML;Lissia;2365954;Tratamiento Biosil x260ml Lissia;nuevo;sin_verificar;;;si
+LIS074;TRATAMIENTO DE CEBOLLA X260ML;Lissia;2365955;Tratamiento de Cebolla x260ml Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS077;BALSAMO CEBOLLA X 425ML LIS;Lissia;2365958;Balsamo Cebolla x 425ml Lissia;nuevo;sin_verificar;;;si
+LIS078;SOBRE TRATAM CAPILAR X 90GR LIS;Lissia;2365959;Sobre Tratam Capilar x 90gr Lissia;nuevo;sin_verificar;;;si
+LIS081;REPOLARIZANTE EN FRIO X 260GR;Lissia;2365962;Repolarizante en Frío 260 ml;nuevo;sin_verificar;;ficha_lista;si
+LIS082;SOBRE TRATAM BIOSIL X 90GR;Lissia;2365963;Sobre Tratam Biosil x 90gr Lissia;nuevo;sin_verificar;;;si
+LIS083;ABLANDADOR CANAS X 12 SOB LISSIA;Lissia;2365964;Ablandador Canas x 12 Sob Lissia;nuevo;sin_verificar;;;si
+LIS084;ACONDIC SABILA LISSIA X 425;Lissia;2365965;Acondic Sabila x 425 Lissia;nuevo;sin_verificar;;;si
+LIS092;TINTE SIN AMON 6-2;Lissia;2365973;Tinte Sin Amoníaco 6-2 Rubio Osc. Mate;nuevo;sin_verificar;;ficha_lista;si
+LIS097;TRATAMIENTO CAPILAR LISSIA X 260ML;Lissia;2365978;Tratamiento Capilar x 260ml Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS098;ACEITE DE CEBOLLA X 115ML;Lissia;2365979;Aceite de Cebolla y Biotina 115 ml;nuevo;sin_verificar;;ficha_lista;si
+LIS101;BALSAMO CRECE PELO X 425ML;Lissia;2365982;Balsamo Crece Pelo x 425ml Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS102;TRATAMIENTO CRECE PELO X 490GR;Lissia;2365983;Tratamiento Crece Pelo x 490gr Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS103;CREMA PIERNAS CANSADAS X 410ML;Lissia;2365984;Crema Piernas Cansadas 410 ml;nuevo;sin_verificar;;ficha_lista;si
+LIS104;CREMA ANTIEDAD LISSIA X 60GR;Lissia;2365985;Crema Antiedad x 60gr Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS105;AGUA DE ROSAS FACIAL X 240ML;Lissia;2365986;Agua de Rosas Facial x 240ml Lissia;nuevo;sin_verificar;;;si
+LIS106;ACEITE RECINO PESTAÑINA LIGNE D'OR;Lissia;2365987;Aceite Recino Pestañina Ligne Lissia;nuevo;sin_verificar;;;si
+LIS107;SOBRE TRATAMIENTO FIJADOR X 90GR;Lissia;2365988;Sobre Tratamiento Fijador x 90gr Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS112;BALSAMO BOMBA 12 OLEOS *425ML;Lissia;2365993;Balsamo Bomba 12 Oleos x425ml Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS113;BALSAMO ACIDO HIALURONUCO *425ML;Lissia;2365994;Balsamo Acido Hialuronuco x425ml Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS116;BALSAMO AJO BIOTINA *425ML LISSIA;Lissia;2365997;Balsamo Ajo Biotina x425ml Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS123;CREMA ACIDO HIALURONICO *850GR;Lissia;2366004;Crema Acido Hialuronico x850gr Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS124;CREMA ACIDO HIALURONICO *410GR;Lissia;2366005;Crema Ácido Hialurónico Lissia x 410 ml;nuevo;sin_verificar;;ficha_lista;si
+LIS125;TRATAMIENTO AJO BIOTINA LISSIA *260GR;Lissia;2366006;Tratamiento Ajo Biotina x260gr Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS126;TINTE SIN AMON 9-0;Lissia;2366007;Tinte Sin Amon 9-0 Lissia;nuevo;sin_verificar;;sin_fuente;si
+LIS127;CREMA PANTENOL LISSIA *410gr;Lissia;2366008;Crema Perfumada Pantenol Lissia 410 ml;nuevo;sin_verificar;;ficha_lista;si
+LIS128;SHAMPO CANABIS LISSIA *425ml;Lissia;2366009;Shampo Canabis x425ml Lissia;nuevo;sin_verificar;;;si
+LIS130;SHAMPO CANABIS LISSIA *850ml;Lissia;2366011;Shampo Canabis x850ml Lissia;nuevo;sin_verificar;;;si
+LIS132;SOBRE MASCARILLA CAPILAR ROMERO QUINA *90GR;Lissia;2366013;Sobre Mascarilla Capilar x90gr Lissia;nuevo;sin_verificar;;sin_fuente;si
+MRL001;AGNUS GOTAS X30 ML;Mineralin;2364064;Agnus Gotas x30 ml Mineralin;viejo;sin;;;no
+MRL002;APITOXINA GOTAS X30ML;Mineralin;2365276;Apitoxina Gotas x30ml Mineralin;viejo;sin_verificar;;;si
+MRL006;CARTILAGO 3D X60 CAP MNR;Mineralin;2365278;Cartilago 3d x60 Cap Mineralin;viejo;sin_verificar;;;si
+MRL007;CARTILAGO POLVO X130 GR MNR;Mineralin;2365279;Cartilago Polvo x130 gr Mineralin;viejo;sin_verificar;;;si
+MRL014;HAMAMELIS GOTAS X30 ML;Mineralin;2364065;Hamamelis Gotas x30 ml Mineralin;viejo;sin;;;no
+MRL015;HI GOT X30ML;Mineralin;2365284;Hi Got x30ml Mineralin;viejo;sin_verificar;;;si
+MRL019;NUX VOMICA MRL GOTAS X30 ML;Mineralin;2364066;Nux Vomica Mrl Gotas x30 ml Mineralin;viejo;sin;;;no
+MRL022;SALISBURIA GINGO BILOBA X30 ML GOTAS;Mineralin;2365287;Salisburia Gingo Biloba Gotas x30ml;viejo;sin_verificar;;;si
+MRL027;MELATONINA GOT X30ML;Mineralin;2365290;Melatonina Got x30ml Mineralin;viejo;sin_verificar;;;si
+MRL028;F G MRL X30ML;Mineralin;2365291;F g Mrl x30ml Mineralin;viejo;sin_verificar;;;si
+MRL029;APIUM GOTAS MRL X30 ML;Mineralin;2365292;Apium Gotas Mrl x30 ml Mineralin;viejo;sin_verificar;;;si
+MRL030;SAW PALMETO 3D X100 CAP MRL;Mineralin;2365293;Saw Palmeto 3d x100 Cap Mrl Mineralin;viejo;sin_verificar;;;si
+MRL040;TE RORO;Mineralin;2365299;Te Roro Mineralin;viejo;sin_verificar;;;si
+MRL046;HEPAR SUIS X130 GR;Mineralin;2365304;Hepar Suis x130 gr Mineralin;viejo;sin_verificar;;;si
+MRL058;TILO EUROPEA *30ML GOTAS MINERALIM;Mineralin;2365309;Tilo Europea x30ml Gotas Mineralin;viejo;sin_verificar;;;si
+MRL060;ORCUPLAMIN GOTAS *30 ML;Mineralin;2364067;Orcuplamin Gotas x30 ml Mineralin;viejo;sin;;;no
+MRL061;SIZIGIUM GOTAS *30ML MIRERALIM;Mineralin;2365314;Sizigium Gotas x30ml Mineralin;viejo;sin_verificar;;;si
+MRL063;SAW PALMETO GOTAS MINERALIM *30ml;Mineralin;2364068;Saw Palmeto Gotas x30ml Mineralin;viejo;sin;;;no
+MRL066;MACA ROJA NEGRA *500gr MINERALIM;Mineralin;2365316;Maca Roja Negra x500gr Mineralin;viejo;sin_verificar;;;si
+MRL068;SILIMARINA BLISTER *30cap;Mineralin;2365318;Silimarina Blister X30cap Mineralin;viejo;sin_verificar;;;si
+NLB014;RED C + ZINC X400GR;NT Labs;2365331;Red C + Zinc x400gr NT Labs;viejo;sin_verificar;;;si
+NLB015;TOROVITAE NT LABS X500ML;NT Labs;2365333;Torovitae x500ml NT Labs;viejo;sin_verificar;;;si
+NLB016;COLAGMIX BOLSA X 450GR;NT Labs;2365335;Colagmix Bolsa x 450gr NT Labs;viejo;sin_verificar;;;si
+NLB018;CALCIO MAG-ZINC NT LABS X700 GR;NT Labs;2365336;Calcio Mag-zinc x700 gr NT Labs;viejo;sin_verificar;;;si
+NLB020;COLAGENO NT LABS X 1000ML;NT Labs;2365337;Colageno x 1000ml NT Labs;viejo;sin_verificar;;;si
+NLB022;FIBRA AZUL X 400 GR;NT Labs;2365339;Fibra Azul x 400 gr NT Labs;viejo;sin_verificar;;;si
+NLB034;BIONIX LACTOBACILUS *60 NT LABS;NT Labs;2365342;Bionix Lactobacilus x60 NT Labs;viejo;sin_verificar;;;si
+NLB036;ORIGEN *30tab NT LABS;NT Labs;2365345;Origen X30tab NT Labs;viejo;sin_verificar;;;si
+NLB037;BIO RESVERATROL NT LABS *500ml;NT Labs;2365346;Bio Resveratrol x500ml NT Labs;viejo;sin_verificar;;;si
+NLB038;ASHAWANDA ULTRATECK *60sof;NT Labs;2365347;Ashawanda Ultrateck X60sof NT Labs;viejo;sin_verificar;;;si
+NLB039;NAD+RESVERATROL ULTRATECK *100sof;NT Labs;2365348;Nad+resveratrol X100sof NT Labs;viejo;sin_verificar;;;si
+NLB041;BISGLICINATO MAGNESIO ULTRATECK *100sof;NT Labs;2365349;Bisglicinato Magnesio X100sof NT Labs;viejo;sin_verificar;;;si
+NLB042;MELATONINA ULTRATECK *100sof;NT Labs;2365350;Melatonina Ultrateck X100sof NT Labs;viejo;sin_verificar;;;si
+NLB043;CREATECH ULTRATECK *480gr;NT Labs;2365351;Createch Ultrateck x480gr NT Labs;viejo;sin_verificar;;;si
+NLB044;ORIGEN *15tab NT LABS;NT Labs;2365352;Origen X15tab NT Labs;viejo;sin_verificar;;;si
+NLB048;PSYLLIUM NT LABS FRASCO *200gr;NT Labs;2365356;Psyllium Frasco x200gr NT Labs;viejo;sin_verificar;;;si
+NLB050;FIBRA TE VERDE CAJA *20sachets;NT Labs;2365358;Fibra Te Verde Caja X20sachets NT Labs;viejo;sin_verificar;;;si
+NLB052;VITAMINA E1000 *90sof NT LABS;NT Labs;2365359;Vitamina E1000 X90sof NT Labs;viejo;sin_verificar;;;si
+NLB055;GOMITAS ACEITE OREGANO *90 NT LABS;NT Labs;2365363;Gomitas Aceite Oregano x90 NT Labs;viejo;sin_verificar;;;si
+NLB058;OSTEO FLEX JRBE *400ml NT LABS;NT Labs;2365365;Osteo Flex Jrbe x400ml NT Labs;viejo;sin_verificar;;;si
+NMD004;BILOGEN X12 AMP;Natural Medy;2365368;Bilogen x12 Amp N.Medy;viejo;sin_verificar;;;si
+NMD005;BIOFULL X800GR;Natural Medy;2365369;Biofull x800gr N.Medy;viejo;sin_verificar;;;si
+NMD006;BIO PAT X12 AMP;Natural Medy;2365370;Bio Pat x12 Amp N.Medy;viejo;sin_verificar;;;si
+NMD007;BIO PAT X800GR;Natural Medy;2365371;Bio Pat x800gr N.Medy;viejo;sin_verificar;;;si
+NMD008;BIOFULL X20 AMP;Natural Medy;2365372;Biofull x20 Amp N.Medy;viejo;sin_verificar;;;si
+NMD011;CINRAY JRB X360ML;Natural Medy;2365374;Cinray Jrb x360ml N.Medy;viejo;sin_verificar;;;si
+NMD012;CINRRAN JRB X360ML;Natural Medy;2365375;Cinrran Jrb x360ml N.Medy;viejo;sin_verificar;;;si
+NMD022;LIM CHIN FEN JRB X360ML;Natural Medy;2365380;Lim Chin Fen Jrb x360ml N.Medy;viejo;sin_verificar;;;si
+NMD024;NUTRI GIN GIN BLANCO X12 AMP;Natural Medy;2365382;Nutri Gin Gin Blanco x12 Amp N.Medy;viejo;sin_verificar;;;si
+NMD026;NUTRI GIN GIN ROJO X12 AMP;Natural Medy;2365384;Nutri Gin Gin Rojo x12 Amp N.Medy;viejo;sin_verificar;;;si
+NMD031;SANGRETOR X12 AMP;Natural Medy;2365387;Sangretor x12 Amp N.Medy;viejo;sin_verificar;;;si
+NMD038;TE 100 X800GR;Natural Medy;2365390;Te 100 x800gr N.Medy;viejo;sin_verificar;;;si
+NMD040;UCALIZAN JRB X120ML;Natural Medy;2365392;Ucalizan Jrb x120ml N.Medy;viejo;sin_verificar;;;si
+NMD044;VTL 100 X700GR;Natural Medy;2365396;Vtl 100 x700gr N.Medy;viejo;sin_verificar;;;si
+NMD046;WAN POOL JRB X360ML;Natural Medy;2365397;Wan Pool Jrb x360ml N.Medy;viejo;sin_verificar;;;si
+NMD048;KINDER VITAL X800GR MEDY;Natural Medy;2365399;Kinder Vital x800gr N.Medy;viejo;sin_verificar;;;si
+NMD049;VITALCERBINA X12 AMP;Natural Medy;2365400;Vitalcerbina x12 Amp N.Medy;viejo;sin_verificar;;;si
+NMD051;COLAVITAL X700GR;Natural Medy;2365402;Colavital x700gr N.Medy;viejo;sin_verificar;;;si
+NMD052;CASCABEL X30 CAP;Natural Medy;2365403;Cascabel x30 Cap N.Medy;viejo;sin_verificar;;;si
+NMD055;CLG-100 COLAGENO MEDY X360ML;Natural Medy;2365405;Clg-100 Colageno x360ml N.Medy;viejo;sin_verificar;;;si
+NTF017;KADEIN GEL X60GR;Naturfar;2365410;Kadein Gel x60gr Naturfar;viejo;sin_verificar;;;si
+NTF022;NATURFIBRA X200 GR;Naturfar;2365411;Naturfibra x200 gr Naturfar;viejo;sin_verificar;;;si
+NTF031;SAGRAX X100TAB;Naturfar;2365414;Sagrax X100tab Naturfar;viejo;sin_verificar;;;si
+NTF038;PROPOLEO + MIEL NFAR X 240ML;Naturfar;2365416;Propoleo + Miel Nfar x 240ml Naturfar;viejo;sin_verificar;;;si
+PRO002;MEGA PLEX CREATIN X2 LB;Proteínas (varias marcas);2366014;Mega Plex Creatin x2 Lb;nuevo;sin_verificar;;;si
+PRO007;CREA STACK X 600GR;Proteínas (varias marcas);2366016;Crea Stack x 600gr;nuevo;sin_verificar;;sin_fuente;si
+PRO010;1UP WHEY X 2 LB;Proteínas (varias marcas);2366019;1UP Whey x 2 Lb;nuevo;sin_verificar;;;si
+PRO011;1UP WHEY SOBRE X 25GR;Proteínas (varias marcas);2366020;1UP Whey Sobre x 25gr;nuevo;sin_verificar;;;si
+PRO012;TRI CARBS X 780 GR;Proteínas (varias marcas);2366021;Tri Carbs x 780 gr;nuevo;sin_verificar;;;si
+PRO014;BI PRO *3 LB BOLSA COOKIES CREM;Proteínas (varias marcas);2366023;Bi Pro Classic Cookies Cream x 3 lb;nuevo;sin_verificar;;ficha_lista;si
+PRO016;BI PRO CAJA *18 SACHETS;Proteínas (varias marcas);2366025;Bi Pro Caja x18 Sachets;nuevo;sin_verificar;;sin_fuente;si
+PRO017;BI PRO SACHET UNIDAD * 26GR;Proteínas (varias marcas);2366026;Bi Pro Sachet Unidad x 26gr;nuevo;sin_verificar;;sin_fuente;si
+PRO018;MEGA PLEX CREATIN * 10 libras;Proteínas (varias marcas);2366027;Mega Plex Creatin x 10 Libras;nuevo;sin_verificar;;;si
+PRO019;PROTEIN PANCAKE TRADICIONAL 1.65 LB;Proteínas (varias marcas);2366028;Protein Pancake Tradicional 1.65 Lb;nuevo;sin_verificar;;sin_fuente;si
+SIS003;ASTAXANTHIN 25000MCG X60 SOF N.S;Natural System;2365418;Astaxanthin 25000mcg x60 Sof N.Systems;viejo;sin_verificar;;;si
+SIS018;COENZIMA Q10 100MG + RED YEAST X30 SOF N.S;Natural System;2365419;CoQ10 100mg+Red Yeast x30 N.Systems Sof;viejo;sin_verificar;;;si
+SIS024;DHEA 50MG X60 SOF N.S;Natural System;2365420;Dhea 50mg x60 Sof N.Systems;viejo;sin_verificar;;;si
+SIS030;GLUCOSAMINA FUSION X60 SOF N.S;Natural System;2365423;Glucosamina Fusion x60 Sof N.Systems;viejo;sin_verificar;;;si
+SIS039;MELATONIN SUBLINGUAL 5MG X100 TAB N.S;Natural System;2365426;Melatonin Sublingual 5mg x100 N.Systems;viejo;sin_verificar;;;si
+SIS054;URINE FLOW 450MG X60 CAP N.S;Natural System;2365428;Urine Flow 450mg x60 Cap N.Systems;viejo;sin_verificar;;;si
+SIS056;VITAMIN E 1000 X60 SOF N.S;Natural System;2365429;Vitamin E 1000 x60 Sof N.Systems;viejo;sin_verificar;;;si
+SIS068;MAXI MALE X60 CAP N.S;Natural System;2365431;Maxi Male x60 Cap N.Systems;viejo;sin_verificar;;;si
+SIS069;MAXI FEMALE X60 CAP N.S;Natural System;2365432;Maxi Female x60 Cap N.Systems;viejo;sin_verificar;;;si
+SIS070;FORMULA X60 SOF N.S;Natural System;2365433;Formula x60 Sof N.Systems;viejo;sin_verificar;;;si
+SIS087;ARTRISOLUCION COLAGEN + MSM X32 OZ N.S;Natural System;2365441;Artrisolucion Colagen+MSM x32oz N.S;viejo;sin_verificar;;;si
+SIS094;KLB6 VINAGRE MANZANA X100 SOF;Natural System;2365444;Klb6 Vinagre Manzana x100 Sof N.Systems;viejo;sin_verificar;;;si
+SIS099;RESVERATROL COMPLEX 325MG X100 CAP N.S;Natural System;2364054;Resveratrol Complex 325mg x100Cap;viejo;sin;;;no
+SIS100;ALEVITOR X60 CAP N.S;Natural System;2365447;Alevitor x60 Cap N.Systems;viejo;sin_verificar;;;si
+SIS108;SIL;Natural System;2365449;Sil N.Systems;viejo;sin_verificar;;;si
+SIS112;SOFTY Y YOUNG X60 APLICACIONES N.S;Natural System;2365452;Softy y Young x60 Aplic N.Systems;viejo;sin_verificar;;;si
+SIS115;KIDS DAILY SHAKE X900GR;Natural System;2365453;Kids Daily Shake x900gr N.Systems;viejo;sin_verificar;;;si
+SIS117;IMMUNE BOOSTER CAJA X30 SOB N.S;Natural System;2365454;Immune Booster Caja x30 Sob N.Systems;viejo;sin_verificar;;;si
+SIS122;MARIGOLD PLANT CALENDULA GEL X100ML;Natural System;2364055;Marigold Plant Calendula Gel x100ml;viejo;sin;;;no

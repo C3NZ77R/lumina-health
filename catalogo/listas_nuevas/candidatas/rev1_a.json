@@ -1,0 +1,676 @@
+{
+ "EDV004": {
+  "ok": [
+   1
+  ],
+  "fuera": []
+ },
+ "EDV015": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/no se lee"
+   ]
+  ]
+ },
+ "EDV016": {
+  "ok": [
+   1
+  ],
+  "fuera": [
+   [
+    2,
+    "no se lee contenido"
+   ]
+  ]
+ },
+ "EDV018": {
+  "ok": [
+   1
+  ],
+  "fuera": []
+ },
+ "EDV019": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    2,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    3,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    4,
+    "otro producto/presentacion o no aplica"
+   ]
+  ]
+ },
+ "EDV020": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    2,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    3,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    4,
+    "otro producto/presentacion o no aplica"
+   ]
+  ]
+ },
+ "EDV021": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    2,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    3,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    4,
+    "otro producto/presentacion o no aplica"
+   ]
+  ]
+ },
+ "EDV022": {
+  "ok": [
+   1,
+   2
+  ],
+  "fuera": [
+   [
+    3,
+    "no se lee contenido"
+   ]
+  ]
+ },
+ "EDV023": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    2,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    3,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    4,
+    "otro producto/presentacion o no aplica"
+   ]
+  ]
+ },
+ "EDV024": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    2,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    3,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    4,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    5,
+    "otro producto/presentacion o no aplica"
+   ]
+  ]
+ },
+ "EDV026": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    2,
+    "otro producto/presentacion o no aplica"
+   ]
+  ]
+ },
+ "EDV027": {
+  "ok": [
+   1,
+   2
+  ],
+  "fuera": [
+   [
+    3,
+    "no se lee contenido"
+   ],
+   [
+    4,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    5,
+    "otro producto/presentacion o no aplica"
+   ]
+  ]
+ },
+ "EDV028": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    2,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    3,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    4,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    5,
+    "otro producto/presentacion o no aplica"
+   ]
+  ]
+ },
+ "EDV029": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    2,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    3,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    4,
+    "otro producto/presentacion o no aplica"
+   ]
+  ]
+ },
+ "LED014": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "es Magnesio+D3+Calcio, otro producto"
+   ],
+   [
+    2,
+    "es Magnesio+D3+Calcio, otro producto"
+   ],
+   [
+    3,
+    "es Magnesio+D3+Calcio, otro producto"
+   ]
+  ]
+ },
+ "LED016": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "otro producto"
+   ],
+   [
+    2,
+    "otro producto"
+   ],
+   [
+    3,
+    "otro producto"
+   ],
+   [
+    4,
+    "otro producto"
+   ],
+   [
+    5,
+    "otro producto"
+   ],
+   [
+    6,
+    "otro producto"
+   ],
+   [
+    7,
+    "otro producto"
+   ],
+   [
+    8,
+    "otro producto"
+   ]
+  ]
+ },
+ "LED019": {
+  "ok": [
+   1
+  ],
+  "fuera": [
+   [
+    2,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    3,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    4,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    5,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    6,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    7,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    8,
+    "otro producto/presentacion o no aplica"
+   ]
+  ]
+ },
+ "LED024": {
+  "ok": [
+   1
+  ],
+  "fuera": []
+ },
+ "LED025": {
+  "ok": [
+   1
+  ],
+  "fuera": [
+   [
+    2,
+    "otro producto/presentacion o no aplica"
+   ]
+  ]
+ },
+ "LED026": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentacion o no aplica"
+   ]
+  ]
+ },
+ "LED043": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "otro producto (magnesio)"
+   ]
+  ]
+ },
+ "LIS001": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "es 250 ml, no 115 ml"
+   ]
+  ]
+ },
+ "LIS002": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "es 250 ml"
+   ]
+  ]
+ },
+ "LIS003": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "es 250 ml u otro producto"
+   ],
+   [
+    2,
+    "es 250 ml u otro producto"
+   ],
+   [
+    3,
+    "es 250 ml u otro producto"
+   ]
+  ]
+ },
+ "LIS004": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/tamano"
+   ],
+   [
+    2,
+    "otro producto/tamano"
+   ],
+   [
+    3,
+    "otro producto/tamano"
+   ],
+   [
+    4,
+    "otro producto/tamano"
+   ],
+   [
+    5,
+    "otro producto/tamano"
+   ],
+   [
+    6,
+    "otro producto/tamano"
+   ],
+   [
+    7,
+    "otro producto/tamano"
+   ],
+   [
+    8,
+    "otro producto/tamano"
+   ]
+  ]
+ },
+ "LIS005": {
+  "ok": [
+   1
+  ],
+  "fuera": [
+   [
+    2,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    3,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    4,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    5,
+    "otro producto/presentacion o no aplica"
+   ]
+  ]
+ },
+ "LIS006": {
+  "ok": [
+   1
+  ],
+  "fuera": [
+   [
+    2,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    3,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    4,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    5,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    6,
+    "otro producto/presentacion o no aplica"
+   ]
+  ]
+ },
+ "LIS007": {
+  "ok": [
+   1
+  ],
+  "fuera": [
+   [
+    2,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    3,
+    "otro producto/presentacion o no aplica"
+   ]
+  ]
+ },
+ "LIS008": {
+  "ok": [
+   1
+  ],
+  "fuera": []
+ },
+ "LIS010": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "es 750 ml u otro producto"
+   ],
+   [
+    2,
+    "es 750 ml u otro producto"
+   ],
+   [
+    3,
+    "es 750 ml u otro producto"
+   ],
+   [
+    4,
+    "es 750 ml u otro producto"
+   ],
+   [
+    5,
+    "es 750 ml u otro producto"
+   ]
+  ]
+ },
+ "LIS011": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "es 750 ml"
+   ],
+   [
+    3,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    4,
+    "otro producto/presentacion o no aplica"
+   ]
+  ]
+ },
+ "LIS012": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "290 ml u otro producto, no 260 ml"
+   ],
+   [
+    2,
+    "290 ml u otro producto, no 260 ml"
+   ],
+   [
+    3,
+    "290 ml u otro producto, no 260 ml"
+   ],
+   [
+    4,
+    "290 ml u otro producto, no 260 ml"
+   ],
+   [
+    5,
+    "290 ml u otro producto, no 260 ml"
+   ],
+   [
+    6,
+    "290 ml u otro producto, no 260 ml"
+   ],
+   [
+    7,
+    "290 ml u otro producto, no 260 ml"
+   ],
+   [
+    8,
+    "290 ml u otro producto, no 260 ml"
+   ]
+  ]
+ },
+ "LIS013": {
+  "ok": [
+   1
+  ],
+  "fuera": [
+   [
+    2,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    3,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    4,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    5,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    6,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    7,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    8,
+    "otro producto/presentacion o no aplica"
+   ]
+  ]
+ },
+ "LIS016": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "es 750 ml, no 410 ml"
+   ]
+  ]
+ },
+ "LIS017": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    3,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    4,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    5,
+    "otro producto/presentacion o no aplica"
+   ]
+  ]
+ },
+ "LIS018": {
+  "ok": [
+   1
+  ],
+  "fuera": [
+   [
+    2,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    3,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    4,
+    "otro producto/presentacion o no aplica"
+   ],
+   [
+    5,
+    "otro producto/presentacion o no aplica"
+   ]
+  ]
+ }
+}

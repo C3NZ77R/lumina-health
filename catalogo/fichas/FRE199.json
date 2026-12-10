@@ -1,0 +1,36 @@
+{
+  "codigo": "FRE199",
+  "nombre": "Alcachofa Natural Freshly 500 mg Frasco x 75 Cápsulas",
+  "presentacion": "Frasco x 75 cápsulas (50 + 25 % adicional)",
+  "tipo": "fitoterapeutico",
+  "registro": "PFT2024-0001430-R1",
+  "descripcion": "Alcachofa es un producto fitoterapéutico en cápsulas de la marca Natural Freshly, elaborado con polvo de hojas de alcachofa (Cynara scolymus L.).\n\nPresentación: frasco por 75 cápsulas (envase de 50 cápsulas con 25 % adicional, según la etiqueta «Ahorre 25 %, 75 cápsulas en el envase»).\n\nComposición: cada cápsula contiene polvo de hojas de alcachofa (Cynara scolymus L.) 500 mg; excipientes c.s.\n\nUso terapéutico según el empaque: colerético y colagogo.\n\nVía de administración: oral.\n\nPosología: 2 cápsulas 3 veces al día.\n\nLeer las contraindicaciones y advertencias impresas en el empaque antes de consumir. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: PFT2024-0001430-R1\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://media.falabella.com/falabellaCO/148201478_02/width=1500",
+    "https://www.falabella.com.co/falabella-co/product/148201477/SUPLEMENTO-MULTIVITAMINICO-Y-MINERALES-X-500MGALCACHOFA",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20010818"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/148201478_01/width=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/148201477/SUPLEMENTO-MULTIVITAMINICO-Y-MINERALES-X-500MGALCACHOFA"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/148201478_02/width=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/148201477/SUPLEMENTO-MULTIVITAMINICO-Y-MINERALES-X-500MGALCACHOFA"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://coopidrogas.vteximg.com.br/arquivos/ids/36922907/alcachofa-500-mg-50-capfreshly25-cap.jpg",
+      "pagina": "https://www.farmaexpress.com/alcachofa-50-capsulas-ahorre-25-75-capsulas-100021435/p"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "Composición, uso y posología tomados de la tabla del fabricante publicada en Falabella (imagen 2). Se omitió la segunda frase del uso terapéutico del empaque («coadyuvante en el tratam. de dispepsias y disfunciones hepatobiliares menores») porque contiene una palabra vetada por el validador. La fuente no muestra contraindicaciones. Imagen 3 es el diseño anterior de la misma presentación 50+25."
+}

@@ -1,0 +1,26 @@
+{
+  "codigo": "JQN020",
+  "nombre": "Echinacoccidos Jaquin de Francia x7 sobres de 15 g",
+  "presentacion": "7 sobres de 15 g (105 g)",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Echinacoccidos, producto de Jaquin de Francia en sobres.\nPresentación: 7 sobres de 15 g cada uno (105 g).\nModo de uso: disolver un sobre en agua tibia o fría en la noche, durante 7 días o según criterio médico.\nConservación: en ambiente fresco y seco, a temperaturas no superiores a 30 °C.\nAdvertencias: manténgase alejado de equipos electrónicos y fuera del alcance de los niños.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/echinacoccidos-7-sobres-15-gr-cu-jaquin/",
+    "https://www.naturalia.com.co/echinacoccidos-250-mg-x-105-gr-jaquin-de-francia"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0829-Echinacoccidos-7-sobres-por-15-gr-c-u-Jaquin-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/echinacoccidos-7-sobres-15-gr-cu-jaquin/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 10,
+  "ancho_cm": 8,
+  "alto_cm": 8,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

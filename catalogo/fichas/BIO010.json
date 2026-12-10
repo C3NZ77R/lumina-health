@@ -1,0 +1,31 @@
+{
+  "codigo": "BIO010",
+  "nombre": "Factorvit Biopronat Sabor Vainilla 700 g",
+  "presentacion": "Polvo x 700 g, sabor vainilla",
+  "tipo": "alimento",
+  "registro": "RSA-0032379-2024",
+  "descripcion": "Factorvit de Laboratorios Biopronat: alimento en polvo con proteína de suero y calostro bovino.\nPresentación: 700 g, sabor vainilla.\nComposición: harina de arroz, proteína de suero concentrada, calostro bovino, vitaminas A, D3, E, C y complejo B, minerales como calcio, fósforo, hierro, zinc y selenio, betaglucanos de Ganoderma lucidum, hongo shiitake y amalaki en polvo. Edulcorado con stevia.\nModo de uso: agregar 2 cucharadas (30 g aprox.) a un vaso de agua o leche y mezclar en licuadora o batidora hasta disolver. Tomar 1 a 2 veces al día.\n\nRegistro sanitario INVIMA: RSA-0032379-2024",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/factorvit-700g-biopronat/",
+    "https://naturistaacosta.com/producto/factorvit-biopronat-700g/",
+    "https://www.variedadesel47.co/biofactorvit-polvo-x-700-biopronat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/factorvit-biopronat-700g.jpg",
+      "pagina": "https://www.hebevital.com.co/product/factorvit-700g-biopronat/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/07/Factorvit-Biopronat-700g.png",
+      "pagina": "https://naturistaacosta.com/producto/factorvit-biopronat-700g/"
+    }
+  ],
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow) | fotos: Foto 3 tiene marca de agua de otra tienda."
+}

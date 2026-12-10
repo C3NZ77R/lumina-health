@@ -1,0 +1,46 @@
+{
+  "codigo": "SIS057",
+  "nombre": "Vitamina C 1000 mg Rose Hips Natural Systems x 100 Softgels",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Vitamina C 1000 mg with Rose Hips es un suplemento en cápsulas blandas de la marca Millenium Natural Systems, que combina vitamina C con rose hips (escaramujo).\nPresentación: frasco por 100 softgels (cápsulas blandas).\nComposición: vitamina C (ácido ascórbico) 1000 mg, rose hips (fruto en polvo) 20 mg y aceite de cártamo (safflower oil) 50 mg.\nCondición de venta: venta libre.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/vitamina-c-1000-mg-with-rose-hips-natural-systems-100-softgels-defensas-y-antioxidante/",
+    "https://naturistaacosta.com/producto/vitamina-c-1000mg-con-rose-hips-millenium-natural-systems-100-capsulas/",
+    "https://misnaturales.com/tienda/vitamina-c-1000-mg/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Vitamin-C-1000-mg-Rose-Hips-x-100-Softgels-vista-frontal.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-vitamin-c-1-000-mg-with-rose-hips-100-softgels-mns/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Vitamin-C-1000-mg-Rose-Hips-x-100-Softgels-vista-posterior.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-vitamin-c-1-000-mg-with-rose-hips-100-softgels-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2026/01/Vitamina-C-1000-mg-with-Rose-Hips-Natural-Systems-100-Softgels-–-Defensas-y-Antioxidante.jpg",
+      "pagina": "https://www.hebevital.com.co/product/vitamina-c-1000-mg-with-rose-hips-natural-systems-100-softgels-defensas-y-antioxidante/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/08/Vitamina-C-1000mg-con-Rose-Hips-Millenium-Natural-Systems-100-Capsulas.png",
+      "pagina": "https://naturistaacosta.com/producto/vitamina-c-1000mg-con-rose-hips-millenium-natural-systems-100-capsulas/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0038-vitamina-c-1000-mg-100-sg-marca-millenium-natural-systems-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/vitamina-c-1000-mg/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

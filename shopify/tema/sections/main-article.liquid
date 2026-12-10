@@ -1,0 +1,10 @@
+<div class="pag pagina" data-section="articulo">
+  <div class="wrap angosto">
+    <h1>{{ article.title }}</h1>
+    <p class="card-pre" style="margin-block:10px 20px">{{ article.published_at | date: '%d/%m/%Y' }}</p>
+    <div class="rte">{{ article.content }}</div>
+  </div>
+</div>
+{% schema %}
+{ "name": "Artículo", "settings": [] }
+{% endschema %}

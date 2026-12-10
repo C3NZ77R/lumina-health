@@ -1,0 +1,32 @@
+{
+  "codigo": "FIT001",
+  "nombre": "Borochón Fitocol borojó y chontaduro 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Borochón de la marca Fitocol, producto con jugo de borojó y jugo de chontaduro.\nPresentación: frasco por 500 ml.\nIngredientes: agua purificada, jugo de chontaduro, jugo de borojó, glicerina, miel de abejas, color caramelo, proteína hidrolizada de soya, benzoato de sodio, vitamina C, vitamina E, nicotinamida, vitamina B6, sabor idéntico al natural a guaraná, vitamina B1 y vitamina A.\nModo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/borochon-x-500-ml-fitocol/",
+    "https://molinatural.com/producto/borochon-500-ml-fitocol/",
+    "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/alimento-endulzantes/borochon-500ml-fitocol/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/BOROCHON-500-mL-FITOCOL.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/borochon-x-500-ml-fitocol/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://molinatural.com/wp-content/uploads/2022/06/Diseno-sin-titulo-11-1.png",
+      "pagina": "https://molinatural.com/producto/borochon-500-ml-fitocol/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

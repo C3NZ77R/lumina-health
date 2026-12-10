@@ -1,0 +1,36 @@
+{
+  "codigo": "BOT019",
+  "nombre": "Ortiga en gotas Botanitas 60 ml",
+  "presentacion": "Frasco en gotas x 60 ml",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Ortiga en gotas de la marca Botanitas (Laboratorios Medick): extracto líquido elaborado a partir de ortiga (Urtica dioica L.).\nPresentación: frasco de 60 ml en gotas, formato líquido.\nComposición: extracto de ortiga (Urtica dioica L.).\nModo de uso: de 10 a 15 gotas diluidas en agua o directamente debajo de la lengua, de 2 a 3 veces al día. Siga las instrucciones del fabricante o las recomendaciones de un profesional de la salud.\nAdvertencias: en algunos casos puede causar molestias estomacales leves o reacciones alérgicas en personas sensibles a la ortiga.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.misvitaminas.com.co/ortiga-en-gotas-60-ml-botanitas",
+    "https://vidanut.com/producto/ortiga-gotas-x-60ml-botanitas/",
+    "https://ecofarma.co/producto/botanitas-ortiga-gotas-urtica-dioica-l-fx60ml/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://cdnx.jumpseller.com/mis-vitaminas/image/73279767/Ortiga_en_Gotas_60_ml_Botanitas_Mis_Vitaminas_Producto.webp",
+      "pagina": "https://www.misvitaminas.com.co/ortiga-en-gotas-60-ml-botanitas"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-21-at-10.35.09-AM.jpeg",
+      "pagina": "https://vidanut.com/producto/ortiga-gotas-x-60ml-botanitas/"
+    },
+    {
+      "archivo": "3.webp",
+      "url": "https://ecofarma.co/wp-content/uploads/2024/11/BOTANITAS-ORTIGA-GOTAS-URTICA-DIOICA-L-FX60ML-1.webp",
+      "pagina": "https://ecofarma.co/producto/botanitas-ortiga-gotas-urtica-dioica-l-fx60ml/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

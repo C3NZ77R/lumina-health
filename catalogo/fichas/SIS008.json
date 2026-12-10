@@ -1,0 +1,53 @@
+{
+  "codigo": "SIS008",
+  "nombre": "Biotina 900 mcg Millenium Natural Systems x100 Softgels",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Biotina (Biotin) 900 mcg de Millenium Natural Systems, suplemento dietario en cápsulas blandas.\nPresentación: frasco por 100 softgels.\nComposición: biotina, también conocida como vitamina B7, 900 mcg.\nModo de uso: adultos, tomar 1 softgel al día con una de las comidas.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-biotin-900-mcg-100-softgels-mns/",
+    "https://www.hebevital.com.co/product/biotin-900-mcg-millenium-natural-systems-100-softgels-cabello-piel-y-unas/",
+    "https://misnaturales.com/tienda/biotina-biotin-900-mcg-100-capsulas-millenium-natural-systems/",
+    "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/suplementos-dietarios/biotina-900mcg-100-perlas-systems/",
+    "https://estarbienonline.com/producto/biotina-900-mcg-x-100-soft/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Biotin-900-mcg-x-100-Softgels-vista-frontal.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-biotin-900-mcg-100-softgels-mns/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Biotin-900-mcg-x-100-Softgels-vista-posterior.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-biotin-900-mcg-100-softgels-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/12/biotin-900-mcg-natural-systems-100-softgels.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/biotin-900-mcg-millenium-natural-systems-100-softgels-cabello-piel-y-unas/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0009-biotin-900-mcg-100-capsulas-marca-millenium-natural-systems-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/biotina-biotin-900-mcg-100-capsulas-millenium-natural-systems/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/2024/04/665716902101F.jpg",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/suplementos-dietarios/biotina-900mcg-100-perlas-systems/"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://estarbienonline.com/wp-content/uploads/2023/07/Biotin-900-mcg-x-100-softgels-producto-natural-MNS.jpg",
+      "pagina": "https://estarbienonline.com/producto/biotina-900-mcg-x-100-soft/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

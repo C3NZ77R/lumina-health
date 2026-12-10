@@ -1,0 +1,37 @@
+{
+  "codigo": "NTF018",
+  "nombre": "Kadein Castaño de Indias Naturfar 30 Cápsulas",
+  "presentacion": "Blíster por 30 cápsulas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Kadein de la marca Naturfar, producto fitoterapéutico en cápsulas a base de castaño de indias.\nPresentación: blíster por 30 cápsulas.\nComposición: polvo de semilla de castaño de indias.\nVía de administración: oral.\nModo de uso: tomar 1 cápsula, 3 veces al día.\nCondición de venta: producto de venta libre.\nAdvertencias: consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7705006013773-kadein-castaño-indias-naturfar-x-30-capsulas/p",
+    "https://www.hebevital.com.co/product/kadein-naturfar-30-capsulas-coadyuvante-natural-para-varices-hemorroides-y-circulacion-venosa/",
+    "https://naturfar.co/product/kadein-blister-cpsulas-x-30/",
+    "https://drogueriaverdeynatural.com/tienda/kadein-capsulas-naturfar/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/412896/7705006013773_1_Kadein-Castano-Indias-Naturfar-X-30-Capsulas.jpg",
+      "pagina": "https://www.locatelcolombia.com/7705006013773-kadein-castaño-indias-naturfar-x-30-capsulas/p"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/KADEIN_X_30_CAP_BLISTER_naturfar-varices.webp",
+      "pagina": "https://www.hebevital.com.co/product/kadein-naturfar-30-capsulas-coadyuvante-natural-para-varices-hemorroides-y-circulacion-venosa/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://naturfar.co/wp-content/uploads/2023/05/Kadein-caps-30.jpg",
+      "pagina": "https://naturfar.co/product/kadein-blister-cpsulas-x-30/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

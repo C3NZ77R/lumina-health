@@ -1,0 +1,30 @@
+{
+  "codigo": "JQN038",
+  "nombre": "Lipidostique Spray 30 ml Jaquin",
+  "presentacion": "Spray 30 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Lipidostique de Jaquin de Francia. Esencia en spray sublingual.\nPresentación: frasco en spray por 30 ml.\nModo de uso: aplicar 4 puff debajo de la lengua 3 veces al día (mañana, tarde y noche), preferiblemente con el estómago vacío o antes de cada comida.\nConservar el producto en un lugar fresco y seco.\nSe sugiere respetar las indicaciones de uso del rótulo y acudir a un profesional de la salud ante cualquier inquietud.",
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/7757/",
+    "https://www.variedadesel47.co/lipidostique-x-30-ml-jaquin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0848-Lipidostique-Spray-30-mL-Jaquin-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/7757/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.variedadesel47.co/wp-content/uploads/2025/12/LIPIDOSTIQUE-X-30-ML-JAQUIN.jpg",
+      "pagina": "https://www.variedadesel47.co/lipidostique-x-30-ml-jaquin/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,54 @@
+{
+  "codigo": "FRE131",
+  "nombre": "Mieltertos Niños Natural Freshly 180 ml",
+  "presentacion": "Frasco de 180 ml",
+  "tipo": "alimento",
+  "registro": "NSA-0013156-2022",
+  "descripcion": "Mieltertos Niños de la marca Natural Freshly, alimento en jarabe con vitamina C, miel de abejas y propóleo, en presentación infantil.\nPresentación: frasco de 180 ml.\nComposición: miel de abejas, propóleo, vitamina C y extractos vegetales.\nModo de uso: agitar antes de usar. Tomar la dosis indicada según la edad del niño, preferiblemente después de las comidas.\nAdvertencias: no usar en menores de 2 años ni en niños alérgicos a alguno de los ingredientes. En niños con antecedentes de asma, consultar antes con un médico. Ante cualquier reacción adversa, consultar al médico.\n\nNotificación sanitario INVIMA: NSA-0013156-2022",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/148194545/ALIMENTO-CON-VITAMINA-C-+-MIEL-Y-PROPOLEO-X-180ML-MIELTERTOS-NINOS",
+    "https://www.locatelcolombia.com/7707232099354-mieltertos-jarabe-tos-ninos-x-180ml/p",
+    "https://www.hebevital.com.co/product/mieltertos-jarabe-ninos-natural-freshly/",
+    "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/alimento-endulzantes/mieltertos-ninos-180-ml-natural-freshly/",
+    "https://naturistaacosta.com/producto/mieltertos-ninos-jarabe-180-ml-natural-freshly/",
+    "https://ecofarma.co/producto/mieltertos-ninos-jar-fx-180mlnatural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "4.png",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/209997/7707232099354_MIELTERTOS-JARABE-TOS-NINOS-X-180ML.png",
+      "pagina": "https://www.locatelcolombia.com/7707232099354-mieltertos-jarabe-tos-ninos-x-180ml/p"
+    },
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/148194546_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/148194545/ALIMENTO-CON-VITAMINA-C-+-MIEL-Y-PROPOLEO-X-180ML-MIELTERTOS-NINOS"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/2023/06/7707232099354-1-e1692383467790.jpg",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/alimento-endulzantes/mieltertos-ninos-180-ml-natural-freshly/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/148194546_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/148194545/ALIMENTO-CON-VITAMINA-C-+-MIEL-Y-PROPOLEO-X-180ML-MIELTERTOS-NINOS"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/148194546_03/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/148194545/ALIMENTO-CON-VITAMINA-C-+-MIEL-Y-PROPOLEO-X-180ML-MIELTERTOS-NINOS"
+    },
+    {
+      "archivo": "5.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/MIELTERTOS_Jarabe-ninos-natural-freshly.webp",
+      "pagina": "https://www.hebevital.com.co/product/mieltertos-jarabe-ninos-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.35,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 16,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

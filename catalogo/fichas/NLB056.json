@@ -1,0 +1,25 @@
+{
+  "codigo": "NLB056",
+  "nombre": "NT Sure NT Labs 700 g",
+  "presentacion": "Envase x 700 g en polvo",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "NT Sure de NT Labs, producto en polvo que se puede mezclar con bebidas o preparaciones.\nPresentación: 700 g.\nSeguir las indicaciones del fabricante y respetar la porción sugerida.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.variedadesel47.co/nt-sure-x-700gr-nt-labs/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.variedadesel47.co/wp-content/uploads/2026/08/NT-SURE-X-700GR-NT-LABS-2.jpg",
+      "pagina": "https://www.variedadesel47.co/nt-sure-x-700gr-nt-labs/"
+    }
+  ],
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

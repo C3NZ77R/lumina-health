@@ -1,0 +1,49 @@
+{
+  "codigo": "SIS053",
+  "nombre": "Top Collagen Plus líquido Natural Systems 960 ml",
+  "presentacion": "Frasco x 960 ml (32 oz)",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Top Collagen Plus de Millenium Natural Systems, bebida líquida con colágeno hidrolizado, biotina y vitaminas.\nPresentación: frasco de 960 ml (32 oz), aproximadamente 32 porciones.\nComposición declarada: colágeno hidrolizado 10 g, biotina 300 mcg, ácido fólico 400 mcg y vitamina C 100 mcg. Enriquecido con vitaminas B1, B3, B5, B6 y B12.\nModo de uso: tomar la dosis recomendada en el envase (porción aproximada de 30 ml). Puede consumirse solo o diluido en agua o jugo.\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/top-collagen-plus-systems/",
+    "https://molinatural.com/producto/top-collagen-plus-960-ml-natural-systems/",
+    "https://www.misvitaminas.com.co/top-collagen-liquido-960-ml-natural-systems",
+    "https://www.hebevital.com.co/product/top-collagen-960-ml-natural-systems-piel-cabello-unas-y-articulaciones/",
+    "https://misnaturales.com/tienda/colageno-liquido-top-collagen-960-ml/",
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-top-collagen-drink-32-oz-mns/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2026/03/Top-Collagen-Plus-Colageno-960-ml-Natural-Systems.png",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/top-collagen-plus-systems/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://cdnx.jumpseller.com/mis-vitaminas/image/80325813/Top_20Collagen_20960_20ml_20Natural_20Systems.webp",
+      "pagina": "https://www.misvitaminas.com.co/top-collagen-liquido-960-ml-natural-systems"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2026/01/Top-Collagen-960-ml-Natural-Systems.jpg",
+      "pagina": "https://www.hebevital.com.co/product/top-collagen-960-ml-natural-systems-piel-cabello-unas-y-articulaciones/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0046-top-collagen-plus-960-ml-marca-millenium-natural-systems-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/colageno-liquido-top-collagen-960-ml/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2022/11/Top-Collagen-Drink-32-Oz-producto-natural-mns.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-top-collagen-drink-32-oz-mns/"
+    }
+  ],
+  "peso_kg": 1.2,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 25,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

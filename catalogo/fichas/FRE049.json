@@ -1,0 +1,31 @@
+{
+  "codigo": "FRE049",
+  "nombre": "Crema de Árnica Natural Freshly 60 g",
+  "presentacion": "Crema, 60 g",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Crema de Árnica de la marca Natural Freshly, de aplicación sobre la piel.\nPresentación: crema de 60 g.\nComposición: Arnica montana como ingrediente destacado.\nCaracterísticas: crema de aroma suave y rápida absorción.\nModo de uso: aplicar sobre la piel limpia en el área deseada, con ligeros masajes con la yema de los dedos, hasta su absorción.\nAdvertencias: solo para uso externo. Evitar el contacto con los ojos y las mucosas.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/crema-de-arnica-natural-freshly-60g/",
+    "https://misnaturales.com/tienda/crema-arnica-60-gr-natural-freshly/",
+    "https://molinatural.com/producto/crema-de-arnica-60-gr-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/CREMA_ARNICA_X_60_GR_FRES_1024x1024@2x.webp",
+      "pagina": "https://www.hebevital.com.co/product/crema-de-arnica-natural-freshly-60g/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0630-crema-de-arnica-60-gramos-natural-freshly-1-crema-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/crema-arnica-60-gr-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 6,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

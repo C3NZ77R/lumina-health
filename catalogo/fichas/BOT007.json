@@ -1,0 +1,30 @@
+{
+  "codigo": "BOT007",
+  "nombre": "Cafetab con Carnitina y Taurina Botanitas x 120 Tabletas",
+  "presentacion": "Frasco x 120 tabletas",
+  "tipo": "suplemento",
+  "registro": "SD2019-0000537-R1",
+  "descripcion": "Cafetab con Carnitina y Taurina es un suplemento dietario en tabletas de la marca Botanitas, elaborado por Laboratorios Medick, a base de polvo del fruto del café.\n\nPresentación: frasco por 120 tabletas.\n\nComposición: cada tableta contiene polvo seco y molido del fruto del café (Coffea arabica) 249,98 mg; taurina 0,015 mg; carnitina 0,005 mg.\n\nModo de uso: seguir la porción y las indicaciones impresas en la etiqueta. No exceder la porción recomendada.\n\nAdvertencias: contiene café, fuente natural de cafeína. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2019-0000537-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://botanitas.com/products/cafetab-con-carnitina-y-taurina",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19983828"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/46.jpg?v=1783629253",
+      "pagina": "https://botanitas.com/products/cafetab-con-carnitina-y-taurina"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/47.jpg?v=1783629253",
+      "pagina": "https://botanitas.com/products/cafetab-con-carnitina-y-taurina"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "Solo se hallaron 2 fotos válidas del producto exacto (sitio oficial). Las tiendas que lo venden (Droguería San Jorge, Mercado Libre) bloquean la descarga automática y las de Droguería Verde y Natural miden menos de 600 px. No se halló el modo de uso en una fuente confiable (el sitio oficial no lo publica y la etiqueta lateral no es legible en las fotos); se omitió. La advertencia de cafeína se deduce del ingrediente café, no de la etiqueta."
+}

@@ -1,0 +1,38 @@
+{
+  "codigo": "FRE065",
+  "nombre": "Diuremax Ortiga 500 mg Natural Freshly 50 cápsulas",
+  "presentacion": "Frasco con 50 cápsulas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Diuremax de la marca Natural Freshly, cápsulas de ortiga fáciles de consumir.\nPresentación: frasco con 50 cápsulas.\nComposición: ortiga (Urtica dioica L.), polvo seco de hojas, 500 mg por cápsula.\nModo de venta: venta libre.\nModo de uso: tomar 1 o 2 cápsulas 3 veces al día, o según la dosis indicada en el empaque o la orientación de un profesional de la salud.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/diuremax-natural-freshly-50-capsulas-diuretico-natural-y-depurativo/",
+    "https://misnaturales.com/tienda/diuremax-frasco-50-caps-natural-freshly/",
+    "https://miproductonatural.com/product/diuremax-x-50-capsulas-freshly/",
+    "https://naturistavirtual.com/producto/diuremax-x-50-capsulas-freshly/",
+    "https://drogueriaverdeynatural.com/tienda/diuremax-capsula-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/DIUREMAX_FRASCO_X_50_CAP_diuretico-natural-natural-freshly.webp",
+      "pagina": "https://www.hebevital.com.co/product/diuremax-natural-freshly-50-capsulas-diuretico-natural-y-depurativo/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0788-Diuremax-50-caps-natural-freshly-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/diuremax-frasco-50-caps-natural-freshly/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/Diuremax-X-50-Capsulas-NATURAL-FRESHLY.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/diuremax-capsula-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow) | fotos: Foto 2 muestra tapa distinta (sin sello impreso), mismas 50 cápsulas."
+}

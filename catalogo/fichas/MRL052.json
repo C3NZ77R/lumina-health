@@ -1,0 +1,32 @@
+{
+  "codigo": "MRL052",
+  "nombre": "Gel Árnica y Apitoxina Mineralin 60 g",
+  "presentacion": "Gel x 60 g",
+  "tipo": "cosmetico",
+  "registro": "NSOC40268-25CO",
+  "descripcion": "Gel corporal hidratante de árnica y apitoxina de la marca Mineralin, elaborado por Laboratorios Mineralin.\nPresentación: gel por 60 gramos.\nComposición: árnica y apitoxina, derivada del veneno de abeja. El veneno de abeja contiene sustancias como melitina, fosfolipasa y apamina.\nModo de uso: producto de aplicación tópica; se usa directamente sobre la piel.\n\nNotificación sanitario INVIMA: NSOC40268-25CO",
+  "fuentes_descripcion": [
+    "https://tu.mineralin.com.co/producto/gel-de-arnica-y-apitoxina-60-g/",
+    "https://misnaturales.com/tienda/arnica-apitoxina-gel-60-gr-mineralin-2/",
+    "https://misnaturales.com/tienda/arnica-apitoxina-gel-60-gr-mineralin/",
+    "https://drogueriaverdeynatural.com/tienda/gel-de-arnica-y-apitoxina/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://tu.mineralin.com.co/wp-content/uploads/2020/08/Gel-corporal-Mineralin-de-arnica-y-apitoxina.png",
+      "pagina": "https://tu.mineralin.com.co/producto/gel-de-arnica-y-apitoxina-60-g/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0315-arnicaapitoxina-gel-60-gramos-mineralin-gel-misnaturales-tienda-naturista-medellin-colombia-1.png",
+      "pagina": "https://misnaturales.com/tienda/arnica-apitoxina-gel-60-gr-mineralin-2/"
+    }
+  ],
+  "peso_kg": 0.1,
+  "largo_cm": 5,
+  "ancho_cm": 5,
+  "alto_cm": 16,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

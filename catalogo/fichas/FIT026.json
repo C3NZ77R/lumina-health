@@ -1,0 +1,26 @@
+{
+  "codigo": "FIT026",
+  "nombre": "Rapifiber fibra Fitocol 500 g",
+  "presentacion": "Tarro x 500 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Rapifiber (fibra) de la marca Fitocol.\nPresentación: tarro por 500 g.\nIngredientes: salvado de trigo, germen de trigo, avena molida, linaza molida, psyllium, fibra de naranja, fibra de manzana, sabor artificial, C.M.C. y benzoato de sodio.\nModo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://molinatural.com/producto/rapifiber-fibra-500-gr-fitocol/",
+    "https://drogueriaverdeynatural.com/tienda/rapifiber-fitocol/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://molinatural.com/wp-content/uploads/2025/07/Rapifiber-Fibra-500-gr-Fitocol.png",
+      "pagina": "https://molinatural.com/producto/rapifiber-fibra-500-gr-fitocol/"
+    }
+  ],
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

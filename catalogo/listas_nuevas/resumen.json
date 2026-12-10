@@ -1,0 +1,799 @@
+{
+ "archivos": {
+  "3q.CSV": {
+   "fecha": "2026-08",
+   "filas": 49,
+   "prefijos": {
+    "3QS": 49
+   }
+  },
+  "LISIA.CSV": {
+   "fecha": "2026-07",
+   "filas": 132,
+   "prefijos": {
+    "LIS": 132
+   }
+  },
+  "NATURFAR.CSV": {
+   "fecha": "2026-08",
+   "filas": 39,
+   "prefijos": {
+    "NTF": 39
+   }
+  },
+  "bi pro lista de precios.CSV": {
+   "fecha": "2026-11",
+   "filas": 20,
+   "prefijos": {
+    "PRO": 20
+   }
+  },
+  "bio.CSV": {
+   "fecha": "2026-04",
+   "filas": 40,
+   "prefijos": {
+    "BIO": 40
+   }
+  },
+  "biopronat.CSV": {
+   "fecha": "2026-04",
+   "filas": 40,
+   "prefijos": {
+    "BIO": 40
+   }
+  },
+  "edervit.CSV": {
+   "fecha": "2026-04",
+   "filas": 31,
+   "prefijos": {
+    "EDV": 31
+   }
+  },
+  "funat.CSV": {
+   "fecha": "2026-09",
+   "filas": 80,
+   "prefijos": {
+    "FUN": 80
+   }
+  },
+  "herbeas.CSV": {
+   "fecha": "2026-07",
+   "filas": 66,
+   "prefijos": {
+    "HRB": 66
+   }
+  },
+  "ledmar.CSV": {
+   "fecha": "2026-08",
+   "filas": 43,
+   "prefijos": {
+    "LED": 43
+   }
+  },
+  "lissia.CSV": {
+   "fecha": "2026-03",
+   "filas": 119,
+   "prefijos": {
+    "LIS": 119
+   }
+  },
+  "lissiaa.CSV": {
+   "fecha": "2026-04",
+   "filas": 132,
+   "prefijos": {
+    "LIS": 132
+   }
+  },
+  "medy.CSV": {
+   "fecha": "2026-07",
+   "filas": 55,
+   "prefijos": {
+    "NMD": 55
+   }
+  }
+ },
+ "codigos_en_listas": 555,
+ "nuevos": 292,
+ "nuevos_por_prefijo": {
+  "LIS": 132,
+  "PRO": 20,
+  "EDV": 31,
+  "HRB": 66,
+  "LED": 43
+ },
+ "nuevos_sin_precio": [
+  "EDV010",
+  "EDV011",
+  "HRB012",
+  "HRB015",
+  "HRB023",
+  "HRB036",
+  "LED007",
+  "LIS009",
+  "LIS014",
+  "LIS015",
+  "LIS073",
+  "PRO003",
+  "PRO004",
+  "PRO005"
+ ],
+ "precio_cambiado": {
+  "3QS043": [
+   21000,
+   24000,
+   "3q.CSV",
+   "2026-08"
+  ],
+  "3QS046": [
+   21000,
+   24000,
+   "3q.CSV",
+   "2026-08"
+  ],
+  "3QS047": [
+   21000,
+   24000,
+   "3q.CSV",
+   "2026-08"
+  ],
+  "3QS048": [
+   21000,
+   24000,
+   "3q.CSV",
+   "2026-08"
+  ],
+  "NTF014": [
+   15800,
+   15600,
+   "NATURFAR.CSV",
+   "2026-08"
+  ],
+  "BIO001": [
+   27500,
+   25000,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO002": [
+   27500,
+   25000,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO003": [
+   27500,
+   25000,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO004": [
+   15000,
+   14200,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO005": [
+   15000,
+   14200,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO006": [
+   27500,
+   25000,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO007": [
+   15000,
+   14200,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO008": [
+   28500,
+   26000,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO009": [
+   15000,
+   14200,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO010": [
+   27500,
+   25000,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO011": [
+   15000,
+   14200,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO012": [
+   15000,
+   14200,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO013": [
+   15000,
+   14200,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO014": [
+   27500,
+   25000,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO015": [
+   15000,
+   14200,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO016": [
+   15000,
+   14200,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO017": [
+   48000,
+   45000,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO018": [
+   27000,
+   25000,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO020": [
+   37000,
+   34000,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO022": [
+   47000,
+   44000,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO023": [
+   41000,
+   37000,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO024": [
+   27500,
+   25000,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO025": [
+   26000,
+   24000,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO026": [
+   15000,
+   14200,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO027": [
+   15000,
+   14500,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO028": [
+   41000,
+   37000,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO029": [
+   28500,
+   26000,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO030": [
+   15000,
+   14200,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO032": [
+   27500,
+   25000,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO033": [
+   24500,
+   22000,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "BIO034": [
+   41000,
+   34000,
+   "bio.CSV",
+   "2026-04"
+  ],
+  "FUN058": [
+   37500,
+   31000,
+   "funat.CSV",
+   "2026-09"
+  ],
+  "NMD002": [
+   12000,
+   10500,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD003": [
+   12000,
+   10500,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD009": [
+   12000,
+   10500,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD010": [
+   12000,
+   10500,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD011": [
+   12000,
+   10500,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD012": [
+   12000,
+   10500,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD013": [
+   12000,
+   10500,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD014": [
+   12000,
+   10500,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD015": [
+   15800,
+   13800,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD017": [
+   30000,
+   26000,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD020": [
+   12000,
+   10500,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD021": [
+   15300,
+   13000,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD029": [
+   12000,
+   10500,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD030": [
+   12000,
+   10500,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD032": [
+   35000,
+   30000,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD034": [
+   30000,
+   26000,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD035": [
+   30000,
+   26000,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD037": [
+   30000,
+   26000,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD039": [
+   8000,
+   7500,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD041": [
+   12000,
+   10500,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD042": [
+   15300,
+   13000,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD043": [
+   32500,
+   28000,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD046": [
+   15300,
+   13000,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD047": [
+   30000,
+   26000,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD050": [
+   30000,
+   26000,
+   "medy.CSV",
+   "2026-07"
+  ],
+  "NMD053": [
+   33000,
+   29000,
+   "medy.CSV",
+   "2026-07"
+  ]
+ },
+ "antes_sin_precio_ahora_con": [],
+ "nombre_cambiado": {
+  "3QS009": [
+   "FOC3 3Q *1000 GR",
+   "FOSFO 3 3Q PLASTICO *1000 GR"
+  ],
+  "3QS016": [
+   "REGUF X360ML 3Q",
+   "REGUF X 360ML 3Q"
+  ],
+  "3QS030": [
+   "OK X400 GR VAL",
+   "OK X400 GR VAI"
+  ],
+  "NTF002": [
+   "ALCACHOFA BOLDO,RUIBARDO X60ML GOTAS",
+   "ALCACHOFA;BOLDO;RUIBARDO X60ML GOTAS"
+  ],
+  "BIO001": [
+   "BINERGY BIOPRONAT X700GR",
+   "BINERGY BIOPRONAT X 700GR"
+  ],
+  "BIO008": [
+   "COLAGENO PEPTIDOS BIOPRONAT X700GR",
+   "COLAGENO PEPTIDOS BIOPRONAT X 700GR"
+  ],
+  "BIO012": [
+   "JAMAICA BIOPRONAT X500ML",
+   "JAMAICA BIOPRONAT X 500ML"
+  ],
+  "BIO016": [
+   "ALOEFIT X500ML BIOPRONAT",
+   "ALOEFIT X 500ML BIOPRONAT"
+  ],
+  "BIO017": [
+   "COLAGENO MARINO X800GR BIOPRONAT",
+   "COLAGENO MARINO X 800GR BIOPRONAT"
+  ],
+  "BIO019": [
+   "FIMICOL FIBRA X450G",
+   "FIMICOL FIBRA X 450G"
+  ],
+  "BIO020": [
+   "MAXTOR X600GR",
+   "MAXTOR X 600GR"
+  ],
+  "BIO021": [
+   "NATRUNMAX x700 GR",
+   "NATRUNMAX x 700 GR"
+  ],
+  "BIO022": [
+   "COLASTIV COLAGENO X800GR BIOPRO",
+   "COLASTIV COLAGENO X 800GR BIOPRO"
+  ],
+  "BIO023": [
+   "GELICOL COLAGENO X1000GR BIOPRONAT",
+   "GELICOL COLAGENO X 1000GR BIOPRONAT"
+  ],
+  "BIO024": [
+   "BIO XL-S X700GR BIOPRONAT",
+   "BIO XL-S X 700GR BIOPRONAT"
+  ],
+  "BIO025": [
+   "COLASTIV COLAGENO BOLSA X450GR BIOPRO",
+   "COLASTIV COLAGENO BOLSA X 450GR BIOPRO"
+  ],
+  "BIO026": [
+   "HIGZAR BIOPRONAT X500ML",
+   "HIGZAR BIOPRONAT X 500ML"
+  ],
+  "BIO027": [
+   "COLAGENO MARINO X500ML BIOPRONAT",
+   "COLAGENO MARINO X 500ML BIOPRONAT"
+  ],
+  "BIO028": [
+   "FACTORVIT ADVANCE X1000G BIOPRONAT",
+   "FACTORVIT ADVANCE X 1000G BIOPRONAT"
+  ],
+  "BIO029": [
+   "MAKAPLUS X700GR BIOPRONAT",
+   "MAKAPLUS X 700GR BIOPRONAT"
+  ],
+  "BIO030": [
+   "BIOMAK BIOPRONAT X500ML",
+   "BIOMAK BIOPRONAT X 500ML"
+  ],
+  "BIO031": [
+   "BIOPROMIEL X250ML BIOPRONAT",
+   "BIOPROMIEL X 250ML BIOPRONAT"
+  ],
+  "BIO032": [
+   "BIOMAK X700GR BIOPRONAT",
+   "BIOMAK X 700GR BIOPRONAT"
+  ],
+  "FUN018": [
+   "DESODORANTE FUNAT ANTIBAC X60GR",
+   "DESODORANTE FUNAT ANTIBAC X80GR"
+  ],
+  "FUN040": [
+   "TE AMARILLO X30 TIZ",
+   "TE AMARILLO X 30 TIZ"
+  ],
+  "FUN042": [
+   "HEPANAT X60 CAP",
+   "HEPANAT X80 CAP"
+  ],
+  "FUN052": [
+   "SIN VERTIGO GOTAS FUNAT X25",
+   "SIN VERTIGO GOTAS FUNAT X 25"
+  ],
+  "FUN059": [
+   "PAS.",
+   "PAS"
+  ],
+  "NMD001": [
+   "3G SURE GOLD X800GR",
+   "3G SURE GOLD X800 GR"
+  ],
+  "NMD002": [
+   "ALOVAY JRB X360ML",
+   "ALOVAY JRB X360 ML"
+  ],
+  "NMD003": [
+   "BILOGEN JRB X360ML",
+   "BILOGEN JRB X360 ML"
+  ],
+  "NMD005": [
+   "BIOFULL X800GR",
+   "BIOFULL X800 GR"
+  ],
+  "NMD007": [
+   "BIO PAT X800GR",
+   "BIO PAT X800 GR"
+  ],
+  "NMD009": [
+   "BOLDEN JRB X360ML",
+   "BOLDEN JRB X360 ML"
+  ],
+  "NMD010": [
+   "CALENDULA MEDY JRB X360ML",
+   "CALENDULA MEDY JRB X360 ML"
+  ],
+  "NMD011": [
+   "CINRAY JRB X360ML",
+   "CINRAY JRB X360 ML"
+  ],
+  "NMD012": [
+   "CINRRAN JRB X360ML",
+   "CINRRAN JRB X360 ML"
+  ],
+  "NMD013": [
+   "CLOROMED JRB X360ML",
+   "CLOROMED JRB X360 ML"
+  ],
+  "NMD014": [
+   "EXTRALIM JRB X360ML",
+   "EXTRALIM JRB X360 ML"
+  ],
+  "NMD015": [
+   "FERROCITON JRB X360ML",
+   "FERROCITON JRB X360 ML"
+  ],
+  "NMD017": [
+   "GIN GIN X800GR",
+   "GIN GIN X800 GR"
+  ],
+  "NMD018": [
+   "G-STAR X500GR",
+   "G-STAR X500 GR"
+  ],
+  "NMD019": [
+   "H PAT JRB X360ML",
+   "H PAT JRB X360 ML"
+  ],
+  "NMD020": [
+   "HEPATOGEN JRB X360ML",
+   "HEPATOGEN JRB X360 ML"
+  ],
+  "NMD021": [
+   "N-FITIN KIDS JRB X360ML",
+   "N-FITIN KIDS JRB X360 ML"
+  ],
+  "NMD022": [
+   "LIM CHIN FEN JRB X360ML",
+   "LIM CHIN FEN JRB X360 ML"
+  ],
+  "NMD023": [
+   "MORINGA MEDY JRB X360ML",
+   "MORINGA MEDY JRB X360 ML"
+  ],
+  "NMD025": [
+   "NUTRI GIN GIN JRB X360ML",
+   "NUTRI GIN GIN JRB X360 ML"
+  ],
+  "NMD027": [
+   "NUTRICER JRB X360ML",
+   "NUTRICER JRB X360 ML"
+  ],
+  "NMD029": [
+   "SALFEM JRB X360ML",
+   "SALFEM JRB X360 ML"
+  ],
+  "NMD032": [
+   "SH100 BIOTINA X800GR",
+   "SH100 BIOTINA X 800 GR"
+  ],
+  "NMD033": [
+   "SHAR SIN AZUCAR X800GR",
+   "SHAR SIN AZUCAR X800 GR"
+  ],
+  "NMD034": [
+   "SHAR + CLORURO MAG X800GR",
+   "SHAR + CLORURO MAG X800 GR"
+  ],
+  "NMD035": [
+   "SHAR + COLAGENO X800GR",
+   "SHAR + COLAGENO X800 GR"
+  ],
+  "NMD036": [
+   "SHAR + D3 X800GR",
+   "SHAR + D3 X800 GR"
+  ],
+  "NMD037": [
+   "SHAR + OMEGA X800GR",
+   "SHAR + OMEGA X800 GR"
+  ],
+  "NMD038": [
+   "TE 100 X800GR",
+   "TE 100 X800 GR"
+  ],
+  "NMD039": [
+   "TOTUMEL JRB X240ML",
+   "TOTUMIEL JRB X240 ML"
+  ],
+  "NMD040": [
+   "UCALIZAN JRB X120ML",
+   "UCALIZAN JRB X120 ML"
+  ],
+  "NMD041": [
+   "UROGAN JRB X360ML",
+   "UROGAN JRB X360 ML"
+  ],
+  "NMD042": [
+   "VITALCERBINA VITCERBY JRB X360ML MEDY",
+   "VITALCEBRINA JRBE *360ml MEDY"
+  ],
+  "NMD043": [
+   "VITALCERBINA VITCER POLVO X800GR MEDY",
+   "VITALCERBINA POLVO *800gr MEDY"
+  ],
+  "NMD044": [
+   "VTL 100 X700GR",
+   "VTL 100 X700 GR"
+  ],
+  "NMD045": [
+   "ZARZIL JRB X360ML",
+   "ZARZIL JRB X360 ML"
+  ],
+  "NMD047": [
+   "MEGAVITAL MAMA X800GR",
+   "MEGAVITAL MAMA X 800 GR"
+  ],
+  "NMD048": [
+   "KINDER VITAL X800GR MEDY",
+   "KINDER VITAL X 800 GR MEDY"
+  ],
+  "NMD049": [
+   "VITALCERBINA X12 AMP",
+   "VITALCERBINA X 12 AMP N.M."
+  ],
+  "NMD050": [
+   "VITACALZIN X800GR MEDY",
+   "VITACALZIN X 800GR MEDY"
+  ],
+  "NMD051": [
+   "COLAVITAL X700GR",
+   "COLAVITAL X 700GR"
+  ],
+  "NMD052": [
+   "CASCABEL X30 CAP",
+   "CASCABEL X 30CAP"
+  ],
+  "NMD053": [
+   "3G SURE SILVER X500GR",
+   "3G SURE SILVER X 500 GR"
+  ],
+  "NMD054": [
+   "SH100 COLAGENO X800GR",
+   "SH100 COLAGENO X 800GR"
+  ],
+  "NMD055": [
+   "CLG-100 COLAGENO MEDY X360ML",
+   "CLG-100 COLAGENO MEDY *360ml"
+  ],
+  "NMD057": [
+   "PROPOLIZAN JALEA MEDY X240ML",
+   "PROPOLIZAN JALEA MEDY *240ml"
+  ]
+ }
+}

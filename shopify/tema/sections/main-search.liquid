@@ -1,0 +1,32 @@
+{%- paginate search.results by 24 -%}
+<div data-section="catalogo">
+  <div class="cat-cab">
+    <div class="wrap">
+      <h1 data-anim>{% if search.performed %}Resultados{% else %}Buscar{% endif %}</h1>
+      <p class="lede" data-anim>{% if search.performed %}Buscaste «{{ search.terms | escape }}».{% else %}Escribe el nombre del producto o del laboratorio.{% endif %}</p>
+    </div>
+  </div>
+  {% render 'filtros', collection: nil, q: search.terms %}
+  <div class="cat-lista">
+    <div class="wrap">
+      {%- if search.performed -%}
+        <p class="card-pre" data-cuenta aria-live="polite" style="margin-bottom:14px">{% if search.results_count == 1 %}1 producto{% else %}{{ search.results_count }} productos{% endif %}</p>
+        <div class="rejilla" data-catalogo data-batch>
+          {%- for item in search.results -%}
+            {%- if item.object_type == 'product' -%}{%- render 'product-card', product: item -%}{%- endif -%}
+          {%- endfor -%}
+        </div>
+        {%- if paginate.next -%}
+          <p class="mas" style="text-align:center;margin-top:28px"><a class="btn" href="{{ paginate.next.url }}" data-mas>Ver más</a></p>
+        {%- endif -%}
+        {%- if search.results_count == 0 -%}
+          <p class="vacio">No hay productos con esa búsqueda.</p>
+        {%- endif -%}
+      {%- endif -%}
+    </div>
+  </div>
+</div>
+{%- endpaginate -%}
+{% schema %}
+{ "name": "Búsqueda", "settings": [] }
+{% endschema %}

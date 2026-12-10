@@ -1,0 +1,18 @@
+{% layout none %}
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarjeta de regalo — {{ shop.name }}</title>
+{{ 'lumina.css' | asset_url | stylesheet_tag }}
+</head>
+<body>
+<main class="wrap" style="padding-block:60px;display:grid;gap:16px;justify-items:start">
+  <h1>Tarjeta de regalo</h1>
+  <p class="lede">Saldo: <b>{{ gift_card.balance | money }}</b></p>
+  <p class="precio">{{ gift_card.code | format_code }}</p>
+  <a class="btn" href="{{ shop.url }}">Ir a la tienda</a>
+</main>
+</body>
+</html>

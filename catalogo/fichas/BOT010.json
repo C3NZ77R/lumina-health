@@ -1,0 +1,26 @@
+{
+  "codigo": "BOT010",
+  "nombre": "Complejo B + Vit. C, Calcio y Zinc Botanitas x 60 tab",
+  "presentacion": "60 tabletas",
+  "tipo": "suplemento",
+  "registro": "SD2021-0001490-R1",
+  "descripcion": "Complejo B + Vitamina C + Calcio + Zinc, en tabletas, de la marca Botanitas.\nPresentación: 60 tabletas.\nComposición por tableta: vitamina B1 0,75 mg; vitamina B2 0,85 mg; vitamina B6 1,0 mg; vitamina B12 3,0 mcg; nicotinamida 10 mg; vitamina C 30 mg; calcio 195 mg (como fosfato bicálcico); zinc 7,5 mg (como sulfato de zinc).\nModo de uso: tomar 2 tabletas al día en una sola toma, preferiblemente en la mañana.\nAdvertencias: mantener fuera del alcance de los niños. Conservar en un lugar fresco y seco.\n\nRegistro sanitario INVIMA: SD2021-0001490-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://botanitas.com/products/complejo-b-vitamina-c-calcio-zinc",
+    "https://www.locatelcolombia.com/7703286110403-complejo-b-botanitas-x-60-tabletas/p",
+    "https://tiendaonline.puntoscolombia.com/complejo-b-botanitas-x-60-tabletas-846873/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/402168/7703286110403_1_Complejo B Botanitas X 60 Tabletas.jpg",
+      "pagina": "https://www.locatelcolombia.com/7703286110403-complejo-b-botanitas-x-60-tabletas/p"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

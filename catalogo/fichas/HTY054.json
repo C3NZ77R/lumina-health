@@ -1,0 +1,36 @@
+{
+  "codigo": "HTY054",
+  "nombre": "Mega Lecithin 1200 mg Healthy America x 100 Softgels",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "suplemento",
+  "registro": "SD2019-0001053-R1",
+  "descripcion": "Suplemento dietario en cápsulas blandas (softgels) de la marca Healthy America: Mega Lecithin 1200 mg With Phospholipics, lecitina de soya.\n\nPresentación: frasco x 100 cápsulas blandas.\n\nInformación nutricional por porción (3 cápsulas blandas, 33 porciones por envase): lecitina de soya 3.600 mg (contiene 720 mg de fosfátidos). La lecitina de soya contiene fosfolípidos.\n\nModo de uso: adultos solamente. Tomar 3 cápsulas blandas al día, una (1) después de cada una de las comidas principales. No consumir dentro de la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños. Conservar en su envase original, protegido de la luz y el calor, a temperatura inferior a 30 °C.\n\nRegistro sanitario INVIMA: SD2019-0001053-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/132592474/x",
+    "https://vindo.com.co/products/mega-lecithin-1200mg-100-softgels-lecitina-de-soya-healthy-america",
+    "https://marketplace.addi.com/producto/4023645"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://mktaddi.vteximg.com.br/arquivos/ids/100619496/image-0.png",
+      "pagina": "https://marketplace.addi.com/producto/4023645"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/144825516_01/public",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/144825515/x"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://mktaddi.vteximg.com.br/arquivos/ids/100619492/image-2.png",
+      "pagina": "https://marketplace.addi.com/producto/4023645"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": ""
+}

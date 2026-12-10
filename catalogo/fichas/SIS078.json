@@ -1,0 +1,36 @@
+{
+  "codigo": "SIS078",
+  "nombre": "Face Lift Hyaluronic Acid with Goji Millenium Natural Systems x 60 Twist Caps",
+  "presentacion": "Frasco x 60 aplicaciones (twist caps / perlas monodosis)",
+  "tipo": "cosmetico",
+  "registro": "NSOC93341-19CO",
+  "descripcion": "Face Lift Hyaluronic Acid with Goji es una crema humectante facial en perlas monodosis (twist caps) de la marca Millenium Natural Systems, con ácido hialurónico y extracto de goji.\n\nPresentación: frasco por 60 twist caps (aplicaciones individuales).\n\nSegún el fabricante, es una crema humectante que suaviza el aspecto de las arrugas o líneas de expresión y mejora el aspecto y la textura de la piel.\n\nIngredientes según la etiqueta: cyclopentasiloxane, dimethicone, dihydrogenated palmoyl hydroxyethylmonium methosulfate, sorbitan stearate, Lycium barbarum fruit extract (goji), hyaluronic acid, tocopheryl acetate, parfum.\n\nModo de uso: corte la punta de la perla para abrirla, vacíe el contenido en la yema de los dedos y aplique uniformemente en el rostro con suaves masajes circulares hasta su completa absorción. No requiere enjuague.\n\nPrecauciones: para uso externo solamente, no ingerir. Evite el contacto con los ojos; si ocurre, lave inmediatamente con abundante agua. Si presenta irritación, suspenda su uso. Manténgase fuera del alcance de los niños.\n\nNotificación sanitaria INVIMA: NSOC93341-19CO",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/dermocosmetico-face-lift-hyaluronic-acid-with-goji-60-twist-caps-mns/",
+    "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Face-Lift-Hyaluronic-Acid-x-60-Twist-Caps-Vista-Posterior.webp",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20164231"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Face-Lift-Hyaluronic-Acid-x-60-Twist-Caps-Vista-Frontal.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-face-lift-hyaluronic-acid-with-goji-60-twist-caps-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Face-Lift-Hyaluronic-Acid-x-60-Twist-Caps-Vista-Posterior.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-face-lift-hyaluronic-acid-with-goji-60-twist-caps-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Face-Lift-Hyaluronic-Acid-x-60-Twist-Caps-Infografia.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-face-lift-hyaluronic-acid-with-goji-60-twist-caps-mns/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "Fotos y datos de la tienda oficial (x60 twist caps). Peso/medidas estimados como frasco hasta 60 unidades."
+}

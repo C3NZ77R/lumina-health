@@ -1,0 +1,753 @@
+[
+ {
+  "codigo": "BOT057",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Reishi (Ganoderma) Jarabe 240 ml Botanitas",
+  "nombre_corto": "Reishi Jarabe Botanitas 240 ml",
+  "presentacion": "Frasco de 240 ml",
+  "tipo": "desconocido",
+  "descripcion": "Reishi (Ganoderma) de Botanitas en forma de jarabe, elaborado a base de Ganoderma lucidum (Reishi) en polvo.\nPresentación: frasco de 240 ml de jarabe, marca Botanitas.\nComposición: cada 100 ml contiene Ganoderma lucidum al 90 % en polvo, 24 g.\nForma: jarabe. Es una opción práctica para incorporar este ingrediente de origen natural a la rutina diaria.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Registro publicado sin ficha oficial y tipo desconocido; confirmar etiqueta."
+ },
+ {
+  "codigo": "BOT058",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Goce 100 Botanitas x 60 Cápsulas",
+  "nombre_corto": "Goce 100 Botanitas x60 Cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Goce 100 de Botanitas, suplemento alimenticio en cápsulas con extractos de origen vegetal y vitaminas, entre otros ingredientes.\nPresentación: 60 cápsulas.\nComposición por cápsula: extracto de hojas secas de té verde (Camellia sinensis) 100 mg, chitosán 100 mg, carnitina 100 mg, arginina 75 mg, metionina 75 mg, polvo de frutos secos de naranja agria (Citrus aurantium) 50 mg, vitamina B2 0,85 mg y vitamina B6 1 mg.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Registro de tienda sin ficha oficial; confirmar etiqueta."
+ },
+ {
+  "codigo": "BOT059",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Hierro AB-Fortis Botanitas x 30 Cápsulas",
+  "nombre_corto": "Hierro AB-Fortis Botanitas x30 Cáps",
+  "presentacion": "Frasco x 30 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Hierro AB-Fortis de Botanitas (Laboratorios Medick), suplemento alimenticio en cápsulas para complementar el aporte de hierro en la alimentación.\nPresentación: frasco por 30 cápsulas.\nComposición por cápsula: AB-Fortis (sacarato férrico microencapsulado) 112 mg, equivalentes a 45 mg de hierro. Ingrediente de la cápsula: almidón de maíz.\nModo de uso: consumir 1 cápsula al día.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Registro de tienda sin ficha oficial; confirmar etiqueta."
+ },
+ {
+  "codigo": "BOT061",
+  "incluir": false,
+  "motivo": "Ningún candidato es crema de azucena; son caléndula, alcachofa y otros productos.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT063",
+  "incluir": false,
+  "motivo": "Nombre de bodega incompleto (ACEITE M): no se identifica producto ni presentación.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT064",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "LOGO-BOTANITAS.png",
+   "crema-de-calendula-x-30-g-botanitas.jpg"
+  ],
+  "nombre": "Crema de Caléndula Botanitas x 60 g",
+  "nombre_corto": "Crema de Caléndula Botanitas 60 g",
+  "presentacion": "Tubo x 60 g",
+  "tipo": "cosmetico",
+  "descripcion": "Crema de Caléndula de Botanitas (Laboratorios Medick) para el cuidado de la piel.\nPresentación: tubo de crema por 60 g.\nIngredientes, entre otros: Calendula officinalis, glyceryl stearate, cetearyl alcohol, stearic acid, sodium methylparaben, sodium propylparaben e imidazolidinyl urea.\nAplicada de forma constante, hidrata y mantiene suaves las pieles secas y ásperas.\nModo de uso: aplicar suficiente crema, masajeando circularmente hasta su total absorción. Repetir 2 o 3 veces al día.\nAdvertencias: no usar en caso de alergia a la caléndula o a cualquiera de los ingredientes. Si se presenta una reacción adversa, suspender su uso y consultar a un dermatólogo.",
+  "registro": "NSOC34454-09CO",
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 16,
+  "ancho_cm": 5,
+  "alto_cm": 4,
+  "aprobado": true,
+  "retener_privado": "Verificación previa pide etiqueta: hay un registro conflictivo publicado."
+ },
+ {
+  "codigo": "BOT065",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "LOGO-BOTANITAS.png"
+  ],
+  "nombre": "Vinagre de Manzana Botanitas 500 ml",
+  "nombre_corto": "Vinagre de Manzana Botanitas 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "descripcion": "Vinagre de manzana de la marca Botanitas (Laboratorios Medick), para uso en la cocina.\nPresentación: frasco de 500 ml.\nIngredientes: jugo, zumo y sidra de manzana, agua.\nModo de uso: se utiliza en la preparación de aderezos, vinagretas, ensaladas y diferentes recetas. Su sabor ácido y característico lo convierte en un ingrediente versátil para la cocina, que puede incorporarse como parte de una alimentación variada para dar sabor a las comidas.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Composición y registros distintos entre tiendas; sin registro oficial."
+ },
+ {
+  "codigo": "BOT066",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "LOGO-BOTANITAS.png"
+  ],
+  "nombre": "Jarabe de Jengibre Botanitas 240 ml",
+  "nombre_corto": "Jarabe de Jengibre Botanitas 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Jarabe de jengibre de la marca Botanitas, producto de venta libre.\nPresentación: frasco de jarabe por 240 ml.\nComposición: extracto de jengibre.\nModo de uso: adultos, tomar 1 cucharadita 3 veces al día.\nContraindicaciones y advertencias: hipersensibilidad a alguno de sus componentes, embarazo y lactancia, niños menores de 6 años, úlcera péptica y gastritis.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Registro oficial hallado vencido (2020); confirmar etiqueta."
+ },
+ {
+  "codigo": "BOT067",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Biotina Advanced 900 mcg Botanitas x 30 Cápsulas",
+  "nombre_corto": "Biotina 900mcg Botanitas x30 Softgel",
+  "presentacion": "Frasco x 30 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Biotina Advanced 900 mcg de Botanitas (Laboratorios Medick), suplemento que combina biotina (vitamina B7) y vitamina A.\nPresentación: 30 cápsulas blandas.\nComposición: biotina 900 mcg y vitamina A.\nModo de uso: adultos, tomar 1 cápsula al día con los alimentos.\nPrecauciones: mantener fuera del alcance de los niños. Almacenar a temperaturas inferiores a 30 °C y humedad relativa menor de 65 %.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Registro de tienda sin ficha oficial; confirmar etiqueta (versión Advanced)."
+ },
+ {
+  "codigo": "BOT068",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "LOGO-BOTANITAS.png"
+  ],
+  "nombre": "Melena de León en Polvo Botanitas 250 g",
+  "nombre_corto": "Melena de León Botanitas Polvo 250 g",
+  "presentacion": "Tarro x 250 g",
+  "tipo": "alimento",
+  "descripcion": "Melena de León de Botanitas, mezcla en polvo para preparar bebida con melena de león, glicinato de magnesio y vitamina B6.\nPresentación: tarro por 250 g, 50 porciones por envase.\nComposición: melena de león, zumo de limón en polvo, glicinato de magnesio, acidulante, fibra prebiótica (inulina) y vitamina B6. Cantidades declaradas: glicinato de magnesio 3990 mg y vitamina B6 26 mg.\nModo de uso: disolver una porción en agua o leche vegetal y mezclar hasta integrar, siguiendo las indicaciones de la etiqueta.\nAdvertencias: en caso de embarazo o condiciones especiales de salud, consultar a un profesional.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.4,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 14,
+  "aprobado": true,
+  "retener_privado": "Registro sin marca publicada en dato oficial; confirmar etiqueta."
+ },
+ {
+  "codigo": "BOT069",
+  "incluir": false,
+  "motivo": "Candidatos son desodorante de 60 g sin mención de la variante azul ni 60 ml; variante sin confirmar.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT076",
+  "incluir": false,
+  "motivo": "Bodega pide un sobre de 5 g; las publicaciones son caja x 30 sobres o no declaran 5 g.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT077",
+  "incluir": true,
+  "candidatos": [
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Castaño de Indias Botanitas x 100 Cápsulas",
+  "nombre_corto": "Castaño de Indias Botanitas x100 Cáps",
+  "presentacion": "Frasco x 100 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Castaño de Indias de Botanitas en cápsulas, elaborado con semillas de Castaño de Indias (Aesculus hippocastanum L.).\nPresentación: 100 cápsulas.\nComposición: cada cápsula contiene semillas secas y molidas de Castaño de Indias (Aesculus hippocastanum L.) 300 mg.\nAdvertencia sobre interacciones: no debe administrarse conjuntamente con fármacos anticoagulantes como warfarina o ácido acetilsalicílico.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "Registro sin marca publicada en dato oficial; confirmar etiqueta."
+ },
+ {
+  "codigo": "BOT078",
+  "incluir": false,
+  "motivo": "La publicación no declara 30 sachets en título, texto ni imágenes (solo en la URL).",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT079",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Creatina Monohidratada Botanitas x 300 g",
+  "nombre_corto": "Creatina Monohidrat. Botanitas 300 g",
+  "presentacion": "Lata x 300 g",
+  "tipo": "suplemento",
+  "descripcion": "Creatina Monohidratada de Botanitas, suplemento dietario con creatina en polvo para preparar solución oral.\nPresentación: lata por 300 g.\nComposición: creatina monohidratada 300 g.\nModo de uso: disolver la dosis indicada en agua u otra bebida de su preferencia, mezclar hasta integrar y consumir de forma constante, manteniendo una ingesta suficiente de líquidos. Ajustar el consumo según el criterio de su nutricionista o médico.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.45,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 14,
+  "aprobado": true,
+  "retener_privado": "Sin registro sanitario hallado; confirmar etiqueta."
+ },
+ {
+  "codigo": "BOT080",
+  "incluir": false,
+  "motivo": "Única publicación dice 10 g pero su URL indica caja de 30 sachets; no se confirma sobre individual.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT081",
+  "incluir": false,
+  "motivo": "Publicaciones x30 difieren en peso del sobre (6 g y 5 g); presentación ambigua, confirmar con etiqueta.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT082",
+  "incluir": false,
+  "motivo": "Ningún candidato es Biocolágeno 240 ml.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT083",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "LOGO-BOTANITAS.png"
+  ],
+  "nombre": "Solución Oral de Caléndula Botanitas 360 ml",
+  "nombre_corto": "Caléndula Solución Botanitas 360 ml",
+  "presentacion": "Frasco x 360 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Solución oral de caléndula de la marca Botanitas, producto de venta libre.\nPresentación: solución oral por 360 ml.\nComposición: extracto de flores de Calendula officinalis L. al 25 % en una solución hidroalcohólica al 25 %.\nModo de uso: adultos, tomar 1 cucharada de 1 a 2 veces al día.\nContraindicaciones y advertencias: no consumir durante el embarazo y la lactancia, ni en menores de 15 años.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Registros distintos entre tiendas y dato oficial; confirmar etiqueta."
+ },
+ {
+  "codigo": "BOT084",
+  "incluir": false,
+  "motivo": "Solo hay multivitamínico en cápsulas x30, no jarabe 240 ml.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT085",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   4
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Diente de León Botanitas x 80 Tabletas",
+  "nombre_corto": "Diente de León Botanitas x80 Tabletas",
+  "presentacion": "Frasco x 80 tabletas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Diente de León de Botanitas en tabletas, elaborado a base de diente de león (Taraxacum officinale), una planta tradicionalmente utilizada en preparaciones herbales.\nPresentación: frasco por 80 tabletas.\nComposición: cada tableta contiene polvo seco y molido de raíz y hojas de diente de león (Taraxacum officinale) 500 mg.\nForma: tabletas de origen vegetal para consumo oral.",
+  "registro": "PFT2021-0001036-R1",
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT086",
+  "incluir": false,
+  "motivo": "Ninguna publicación de la panela con jengibre declara 250 g (hay 240 g); el resto es jarabe.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT087",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "LOGO-BOTANITAS.png"
+  ],
+  "nombre": "Citrato de Potasio + Vitamina B6 Botanitas x 60",
+  "nombre_corto": "Citrato Potasio+B6 Botanitas x60 Cáps",
+  "presentacion": "Frasco x 60 cápsulas duras",
+  "tipo": "suplemento",
+  "descripcion": "Citrato de Potasio con Vitamina B6 de Botanitas, suplemento dietario en cápsulas.\nPresentación: frasco por 60 cápsulas duras.\nComposición declarada: potasio 229 mg (como citrato de potasio 633,6 mg) y vitamina B6 1 mg (como piridoxina clorhidrato 1,22 mg).\nModo de uso: tomar 2 cápsulas duras al día. Respetar la cantidad diaria indicada.\nAdvertencias: mantener fuera del alcance de los niños. Almacenar a temperaturas inferiores a 30 °C.",
+  "registro": "SD2025-0004872",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT088",
+  "incluir": false,
+  "motivo": "Bodega pide sobre individual; las publicaciones son cajas x 30 sobres u otro producto.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT089",
+  "incluir": false,
+  "motivo": "No hay publicación de caja x 30 sobres de panela con jengibre.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FIT002",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "fitocol-1.png"
+  ],
+  "nombre": "V10 Bebida de Chontaduro y Borojó Fitocol 360 ml",
+  "nombre_corto": "V10 Chontaduro Borojó Fitocol 360 ml",
+  "presentacion": "Frasco x 360 ml",
+  "tipo": "alimento",
+  "descripcion": "V10 de Fitocol, jarabe a base de jugo de chontaduro y borojó con vitaminas, para niños mayores de 4 años.\nPresentación: frasco de 360 ml.\nComposición: jugo de chontaduro, jugo de borojó, proteína hidrolizada, miel de abejas, glicerina, gluconato de calcio, carboximetilcelulosa sódica, gluconato de hierro, sabor a naranja, color caramelo, benzoato de sodio, vitamina C, niacina y vitaminas B6, B2 y B1.\nModo de uso: niños mayores de 4 años, preparar 30 ml en 200 ml de agua o bebida favorita y tomar después del desayuno.\nContraindicaciones: hipersensibilidad a alguno de sus componentes.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Registro oficial vencido (2023) y producto infantil; confirmar etiqueta."
+ },
+ {
+  "codigo": "FIT003",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "Fitocol-Logo.png"
+  ],
+  "nombre": "P-Full Chontaduro y Borojó Fitocol 360 ml",
+  "nombre_corto": "P-Full Multivitamínico Fitocol 360 ml",
+  "presentacion": "Frasco x 360 ml",
+  "tipo": "alimento",
+  "descripcion": "P-Full de Fitocol, bebida a base de jugo de chontaduro y jugo de borojó, enriquecida con vitaminas.\nPresentación: frasco por 360 ml.\nComposición: chontaduro, borojó, vitamina C, vitamina B1, vitamina B2, vitamina B6 y niacina.\nSabor a naranja, en frasco de 360 ml.\nModo de uso: es una bebida lista para beber; agitar bien antes de usar y consumir directamente.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Registro oficial vencido (2023); confirmar etiqueta."
+ },
+ {
+  "codigo": "FIT007",
+  "incluir": false,
+  "motivo": "Nombre no coincide (Parasmitta vs Parasivitta), sin cantidad en bodega y producto desparasitante sin registro verificable.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FIT009",
+  "incluir": false,
+  "motivo": "Nombre no coincide exacto (ACDOFF vs Adoff) y el registro oficial es de manzanilla sola; confirmar con etiqueta.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FIT010",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "Fitocol-Logo.png"
+  ],
+  "nombre": "Zargucol Jarabe Fitocol 240 ml",
+  "nombre_corto": "Zargucol Jarabe Fitocol 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "suplemento",
+  "descripcion": "Zargucol de Fitocol, suplemento dietario en jarabe con apio, chía y vitaminas.\nPresentación: frasco de jarabe por 240 ml.\nIngredientes: polvo seco de hojas de apio, polvo de semillas de chía, vitamina B1, vitamina B6, vitamina B12, vitamina D3, vitamina C y vitamina E.\nAdvertencias: mantener fuera del alcance de los niños. Puede causar hipersensibilidad. No consumir en estado de embarazo y lactancia.",
+  "registro": "SD2017-0003983",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Presentación no confirmada en dato oficial; pedir foto de etiqueta."
+ },
+ {
+  "codigo": "FIT017",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Harpagofito Fitocol x 30 Cápsulas",
+  "nombre_corto": "Harpagofito Fitocol x30 Cápsulas",
+  "presentacion": "Frasco x 30 cápsulas",
+  "tipo": "medicamento",
+  "descripcion": "Harpagofito de Fitocol, medicamento homeopático oficial elaborado a base de Harpagophytum procumbens, planta originaria de África conocida popularmente como garra del diablo.\nPresentación: 30 cápsulas.\nComposición: Harpagophytum procumbens como componente principal.\nModo de uso: cápsulas para administración oral; seguir las indicaciones del fabricante y la orientación de un profesional.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Medicamento homeopático sin registro ni cantidades; posible venta bajo fórmula."
+ },
+ {
+  "codigo": "FIT021",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Chancapiedra Fitocol x 60 Cápsulas",
+  "nombre_corto": "Chancapiedra Fitocol x60 Cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "medicamento",
+  "descripcion": "Chancapiedra de Fitocol, medicamento homeopático oficial elaborado a base de Phyllanthus niruri, planta conocida tradicionalmente como chancapiedra.\nPresentación: 60 cápsulas.\nComposición: Phyllanthus niruri en preparación homeopática D7, de origen vegetal.\nModo de uso: cápsulas para administración oral; tomar 2 cápsulas al día, siguiendo las indicaciones del producto y con orientación profesional.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Medicamento homeopático sin registro verificado; posible venta bajo fórmula."
+ },
+ {
+  "codigo": "FIT024",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Cúrcuma Longa Fitocol x 60 Cápsulas",
+  "nombre_corto": "Cúrcuma Fitocol x60 Cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "medicamento",
+  "descripcion": "Cúrcuma Longa de Fitocol, preparación homeopática oficial elaborada a partir de Curcuma longa, planta conocida por sus compuestos naturales como la curcumina.\nPresentación: 60 cápsulas.\nComposición: preparación homeopática a partir de Curcuma longa, de origen vegetal.\nAdvertencias: consultar con un profesional de la salud antes de utilizar durante el embarazo, la lactancia o si se toman medicamentos.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Medicamento homeopático sin registro ni cantidades; posible venta bajo fórmula."
+ },
+ {
+  "codigo": "FUN001",
+  "incluir": false,
+  "motivo": "Bodega lista tabletas x100; todas las publicaciones son cápsulas.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FUN002",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "logo-funat.webp"
+  ],
+  "nombre": "Alcachofa Gotas Funat 60 ml",
+  "nombre_corto": "Alcachofa Gotas Funat 60 ml",
+  "presentacion": "Frasco gotero x 60 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Alcachofa en gotas de Funat, extracto líquido de alcachofa (Cynara scolymus L.), producto de venta libre.\nPresentación: frasco de gotas por 60 ml.\nComposición: cada ml contiene hojas de alcachofa (Cynara scolymus L.) 1000 mg.\nModo de uso: diluir las gotas en agua y consumir según la recomendación del envase o del profesional de la salud.\nForma: solución líquida en gotas para consumo oral.",
+  "registro": "PFM2021-000187-R2",
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FUN003",
+  "incluir": false,
+  "motivo": "Bodega lista alcachofa en tabletas x100; publicaciones son cápsulas o alcachofa compuesta.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FUN004",
+  "incluir": false,
+  "motivo": "Ningún candidato es alcachofa+boldo en 60 ml.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FUN005",
+  "incluir": false,
+  "motivo": "Producto promocional combo 360+170 ml; combos no se publican.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FUN006",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   4
+  ],
+  "imagenes_excluir": [
+   "19.png"
+  ],
+  "nombre": "Antax Suspensión de Caléndula Funat 170 ml",
+  "nombre_corto": "Antax Caléndula Funat 170 ml",
+  "presentacion": "Frasco x 170 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Antax de Funat, suspensión oral elaborada con extracto de flores de caléndula.\nPresentación: frasco de suspensión por 170 ml.\nComposición: cada 100 ml contiene extracto fluido de flores de caléndula (1:1 en etanol de 20° G.L.) 20 ml.\nModo de uso: 1 cucharadita (5 ml) 3 veces al día o según indicación médica.\nForma: suspensión líquida de la marca Funat para consumo oral.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.3,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 15,
+  "aprobado": true,
+  "retener_privado": "Registro verificado no coincide con el que publica Funat; confirmar etiqueta."
+ },
+ {
+  "codigo": "FUN010",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Biotina 900 mcg + D-Pantenol Funat x 60 Softgels",
+  "nombre_corto": "Biotina 900mcg Funat x60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Biotina 900 mcg + D-Pantenol de Funat, suplemento dietario en cápsulas blandas con magnesio, vitamina E y selenio.\nPresentación: frasco con 60 softgels (cápsulas blandas).\nComposición: biotina (900 mcg por cápsula), D-pantenol, magnesio, vitamina E y selenio.\nModo de uso: tomar 1 cápsula blanda al día, preferiblemente con una comida principal. Cada frasco de la marca Funat trae 60 unidades.",
+  "registro": "SD2018-0004230",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Presentación no confirmada en dato oficial; pedir foto de etiqueta."
+ },
+ {
+  "codigo": "FUN011",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "imagenes_excluir": [
+   "logo-funat.webp"
+  ],
+  "nombre": "Bqnat Jarabe Propóleo y Marañón Funat 240 ml",
+  "nombre_corto": "Bqnat Jarabe Funat 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "alimento",
+  "descripcion": "Bqnat de Funat, jarabe a base de propóleo en miel de abejas, ajo, marañón, polen y menta.\nPresentación: frasco de jarabe por 240 ml.\nComposición: propóleo en miel de abejas, marañón, ajo, polen y menta, con vitamina C.\nModo de uso: adultos, tomar 1 cucharada 3 veces al día.\nEs un producto de venta libre que reúne el propóleo, la miel y el polen en una sola bebida.",
+  "registro": "NSA-0010695-2021",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Ficha oficial sin polen ni vitaminas; vitaminas varían entre tiendas."
+ },
+ {
+  "codigo": "FUN012",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   5
+  ],
+  "imagenes_excluir": [
+   "logo-funat.webp"
+  ],
+  "nombre": "Bronquinat Totumo Sin Azúcar Funat 240 ml",
+  "nombre_corto": "Bronquinat Sin Azúcar Funat 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Bronquinat Totumo sin azúcar de Funat, jarabe a base de totumo y propóleo, producto de venta libre.\nPresentación: frasco por 240 ml.\nComposición: cada 100 ml contiene extracto de totumo (1:1) (alcohol-agua), pulpa de fruto fresco (Crescentia cujete L.) 20 g, y extracto de propóleo 4 g.\nModo de uso: adultos, 1 a 2 cucharadas (15 ml), 2 a 3 veces al día. Niños mayores de 6 años, 1 cucharadita (5 ml), 2 a 3 veces al día.",
+  "registro": "PFT2024-0003002",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Registro vigente sin marca en dato oficial; confirmar etiqueta."
+ },
+ {
+  "codigo": "FUN013",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Extracto de Caléndula Gotas Funat 60 ml",
+  "nombre_corto": "Caléndula Gotas Funat 60 ml",
+  "presentacion": "Frasco gotero x 60 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Extracto de caléndula en gotas de Funat, solución oral elaborada con flores de caléndula (Calendula officinalis L.).\nPresentación: frasco de gotas por 60 ml.\nComposición: cada ml contiene flores de caléndula (Calendula officinalis L.) 0,20 g, vehículo c.s.p. 1,0 ml.\nModo de uso: adultos, tomar 20 gotas 3 veces al día.\nContraindicaciones y advertencias: hipersensibilidad a los componentes, embarazo y lactancia.",
+  "registro": "PFM2021-000148-R2",
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FUN016",
+  "incluir": false,
+  "motivo": "Única publicación exacta de gotas 60 ml no trae composición suficiente para una descripción honesta.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FUN017",
+  "incluir": false,
+  "motivo": "Bodega lista tabletas x80; todas las publicaciones son cápsulas.",
+  "aprobado": false,
+  "retener_privado": null
+ }
+]

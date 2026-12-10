@@ -1,0 +1,32 @@
+{
+  "codigo": "FRE122",
+  "nombre": "Jabón Sangre de Drago Natural Freshly Barra 90 g",
+  "presentacion": "Barra x 90 g",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Jabón en barra de sangre de drago de Natural Freshly, un cosmético biohidratante de origen vegetal.\nPresentación: barra de 90 g.\nComposición: jabón a base de sangre de drago.\nEfectos cosméticos: conserva la piel suave y tersa.\nModo de uso: uso diario en la limpieza de la piel; zona de aplicación indicada: rostro. Para todo tipo de piel.\nSiga las instrucciones contenidas en la etiqueta del producto.",
+  "fuentes_descripcion": [
+    "https://www.drogueriasanjorge.com/tienda/cuidado-personal/aseo-personal-2/jabon-sangre-de-drago-freslhy/",
+    "https://www.falabella.com.co/falabella-co/product/145539635/jabon-sangre-de-drago-en-barra-x-90gr",
+    "https://misnaturales.com/tienda/jabon-barra-sangre-drago-natural-freshly/",
+    "https://miproductonatural.com/product/jabon-de-sangre-drago-x-90-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0655-jabon-en-barra-sangre-de-drago-1-jabon-natural-freshly-1-jabon-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/jabon-barra-sangre-drago-natural-freshly/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://miproductonatural.com/wp-content/uploads/2026/06/jabon-de-sangre-de-drago-90-g.jpg",
+      "pagina": "https://miproductonatural.com/product/jabon-de-sangre-drago-x-90-freshly/"
+    }
+  ],
+  "peso_kg": 0.11,
+  "largo_cm": 9,
+  "ancho_cm": 6,
+  "alto_cm": 3,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

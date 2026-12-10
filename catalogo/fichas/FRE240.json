@@ -1,0 +1,30 @@
+{
+  "codigo": "FRE240",
+  "nombre": "Melena de León Natural Freshly polvo 120 g",
+  "presentacion": "Envase x 120 g en polvo",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Melena de León de la marca Natural Freshly, producto en polvo para preparar una bebida sencilla e integrarlo a la rutina diaria.\nPresentación: envase de 120 g.\nModo de uso: agregar 3 g del producto en un vaso y mezclar hasta integrar.\nAdvertencias: consumir siguiendo las indicaciones del producto. Conservar en un lugar fresco y seco con el envase cerrado. Evitar el uso si presenta sensibilidad al producto.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7707772811638-melena-de-leon-natural-freshly-x-120g/p",
+    "https://tiendaonline.puntoscolombia.com/melena-de-leon-natural-freshly-x-120g-947002/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/410708/7707772811638_1_Melena-de-Leon-Natural-Freshly-X-120g.png",
+      "pagina": "https://www.locatelcolombia.com/7707772811638-melena-de-leon-natural-freshly-x-120g/p"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/410709/7707772811638_2_Melena-de-Leon-Natural-Freshly-X-120g.png",
+      "pagina": "https://www.locatelcolombia.com/7707772811638-melena-de-leon-natural-freshly-x-120g/p"
+    }
+  ],
+  "peso_kg": 0.2,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 12,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

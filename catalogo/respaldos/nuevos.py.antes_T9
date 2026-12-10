@@ -1,0 +1,50 @@
+#!/usr/bin/env python3
+"""Integra los códigos de catalogo/listas_nuevas/nuevos.csv a productos_bodega.csv.
+  python3 scripts/nuevos.py respaldar <archivo>   copia a catalogo/respaldos/<archivo>.<fecha-hora>
+  python3 scripts/nuevos.py integrar              respalda y escribe productos_bodega.csv (bodega + nuevos)"""
+import csv, datetime, shutil, sys
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+BODEGA = RAIZ / 'productos_bodega.csv'
+NUEVOS = RAIZ / 'catalogo' / 'listas_nuevas' / 'nuevos.csv'
+COLS = ['codigo', 'descripcion', 'unidad', 'precio_bodega']
+
+
+def leer(ruta):
+    with open(ruta, encoding='utf-8-sig', newline='') as f:
+        return list(csv.DictReader(f, delimiter=';'))
+
+
+def respaldar(ruta):
+    ruta = Path(ruta)
+    destino = RAIZ / 'catalogo' / 'respaldos' / f'{ruta.name}.{datetime.datetime.now():%Y%m%d-%H%M%S}'
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(ruta, destino)
+    return destino
+
+
+def integrar(bodega, nuevos):
+    hay = {r['codigo'] for r in bodega}
+    out = [{k: r[k] for k in COLS} for r in bodega]
+    for r in nuevos:
+        if r['codigo'] in hay: sys.exit(f"{r['codigo']} ya está en la bodega; no lo duplico")
+        hay.add(r['codigo'])
+        out.append({k: r[k].replace(';', ',') if k == 'descripcion' else r[k] for k in COLS})
+    return out
+
+
+def cmd_integrar():
+    out = integrar(leer(BODEGA), leer(NUEVOS))
+    print('respaldo:', respaldar(BODEGA))
+    with open(BODEGA, 'w', encoding='utf-8', newline='') as f:
+        w = csv.DictWriter(f, COLS, delimiter=';', lineterminator='\n')
+        w.writeheader()
+        w.writerows(out)
+    print(f'{len(out)} filas en {BODEGA.name}')
+
+
+if __name__ == '__main__':
+    cmds = {'respaldar': lambda a: print(respaldar(a)), 'integrar': cmd_integrar}
+    if len(sys.argv) < 2 or sys.argv[1] not in cmds: sys.exit(__doc__)
+    cmds[sys.argv[1]](*sys.argv[2:])

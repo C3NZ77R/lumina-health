@@ -1,0 +1,31 @@
+{
+  "codigo": "MRL055",
+  "nombre": "Citrato de Potasio Mineralin x 60 cápsulas",
+  "presentacion": "x 60 cápsulas",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Citrato de Potasio, esencia mineral de la marca Mineralin.\nPresentación: 60 cápsulas.\nComposición: Potassium citrate (citrato de potasio).\nModo de uso: tomar una cápsula media hora antes de las comidas, 3 veces al día.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.misvitaminas.com.co/citrato-de-potasio-esencia-mineral-60-capsulas-mineralin",
+    "https://molinatural.com/producto/citrato-potasio-60-cap-mineralin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://cdnx.jumpseller.com/mis-vitaminas/image/73279089/Citrato_de_Potasio_Esencia_Mineral_60_C_psulas_Mineralin_Mis_Vitaminas_Producto.webp",
+      "pagina": "https://www.misvitaminas.com.co/citrato-de-potasio-esencia-mineral-60-capsulas-mineralin"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://molinatural.com/wp-content/uploads/2024/07/Agregar-un-titulo-29.png",
+      "pagina": "https://molinatural.com/producto/citrato-potasio-60-cap-mineralin/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

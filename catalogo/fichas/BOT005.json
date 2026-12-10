@@ -1,0 +1,54 @@
+{
+  "codigo": "BOT005",
+  "nombre": "Citrato de Magnesio Botanitas x 90 cápsulas",
+  "presentacion": "Frasco x 90 cápsulas",
+  "tipo": "suplemento",
+  "registro": "SD2026-0003008-R1",
+  "descripcion": "Citrato de Magnesio en cápsulas de la marca Botanitas, de Laboratorios Medick.\nPresentación: frasco con 90 cápsulas.\nComposición: citrato de magnesio 490 mg por cápsula.\nModo de uso: para mayores de 12 años y adultos, tomar 1 cápsula 3 veces al día con las comidas principales.\nAdvertencias: mantener fuera del alcance de los niños. No consumir en estado de embarazo y lactancia. Consultar al médico antes de usar este producto y evitar automedicarse.\n\nRegistro sanitario INVIMA: SD2026-0003008-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7703286115101-citrato-de-magnesio-botanitas-capsulas-x-90und/p",
+    "https://jardinencantadopasto.com/producto/citrato-de-magnesio-botanitas/",
+    "https://tiendaonline.puntoscolombia.com/citrato-de-magnesio-botanitas-capsulas-x-90und-850479/p",
+    "https://drogueriaverdeynatural.com/tienda/citrato-de-magnesio-botanitas/",
+    "https://www.hebevital.com.co/product/citrato-de-magnesio-botanitas-90-capsulas/",
+    "https://misnaturales.com/tienda/citrato-magnesio-90-cap-botanitas/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/393929/7703286115101_1_CITRATO_DE_MAGNESIO_BOTANITAS_CAP.X90.jpg.jpg",
+      "pagina": "https://www.locatelcolombia.com/7703286115101-citrato-de-magnesio-botanitas-capsulas-x-90und/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/393930/7703286115101_2_CITRATO_DE_MAGNESIO_BOTANITAS_CAP.X901.jpg.jpg",
+      "pagina": "https://www.locatelcolombia.com/7703286115101-citrato-de-magnesio-botanitas-capsulas-x-90und/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/393931/7703286115101_3_CITRATO_DE_MAGNESIO_BOTANITAS_CAP.X902.jpg.jpg",
+      "pagina": "https://www.locatelcolombia.com/7703286115101-citrato-de-magnesio-botanitas-capsulas-x-90und/p"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2024/12/1000344586.jpg",
+      "pagina": "https://jardinencantadopasto.com/producto/citrato-de-magnesio-botanitas/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2024/12/1000344588.jpg",
+      "pagina": "https://jardinencantadopasto.com/producto/citrato-de-magnesio-botanitas/"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2024/12/1000344587.jpg",
+      "pagina": "https://jardinencantadopasto.com/producto/citrato-de-magnesio-botanitas/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

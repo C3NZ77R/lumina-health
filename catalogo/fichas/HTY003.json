@@ -1,0 +1,39 @@
+{
+  "codigo": "HTY003",
+  "nombre": "AM/PM Healthy America x 30 + 30 tabletas",
+  "presentacion": "30 tabletas AM y 30 tabletas PM",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Suplemento dietario en tabletas AM y PM de la marca Healthy America.\nPresentación: 30/30 tabletas (30 AM y 30 PM).\nComposición AM (600 mg de mezcla en partes iguales): té verde, jengibre, diente de león, fenogreco, alfalfa, hinojo, espino blanco, regaliz, menta, aceite de cártamo, frambuesa, papaya, pimienta de cayena y psyllium.\nComposición PM (529,500 mg de mezcla en partes iguales): hinojo, cáscara de psyllium, jengibre, pectina de manzana, manzana en polvo, alfalfa, cebada, remolacha, glucomanano, limoncillo, menta, avena, hojas de frambuesa roja, alga chlorella y Lactobacillus acidophilus.\nModo de uso: solo adultos. AM: tomar de 1 a 2 tabletas por la mañana. PM: tomar 1 o 2 tabletas después de la cena. No tomar dentro de la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\nAdvertencias: No consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/am™-pm-30-fiber-tablets-30-herbs-tablets-30-30-tablets"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/467-1_AM_PM_30_FIBER_30_HERBS_30_TABLETAS_FIBRA.jpg",
+      "pagina": "https://healthy-america.com.co/products/am™-pm-30-fiber-tablets-30-herbs-tablets-30-30-tablets"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/467-1_AM_30_TABLETAS_FIBRA.jpg",
+      "pagina": "https://healthy-america.com.co/products/am™-pm-30-fiber-tablets-30-herbs-tablets-30-30-tablets"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/467-3_AM_30_TABLETAS_FIBRA.jpg",
+      "pagina": "https://healthy-america.com.co/products/am™-pm-30-fiber-tablets-30-herbs-tablets-30-30-tablets"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/467-3_PM_30_TABLETAS_FIBRA.jpg",
+      "pagina": "https://healthy-america.com.co/products/am™-pm-30-fiber-tablets-30-herbs-tablets-30-30-tablets"
+    }
+  ],
+  "peso_kg": 0.3,
+  "largo_cm": 13,
+  "ancho_cm": 7,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

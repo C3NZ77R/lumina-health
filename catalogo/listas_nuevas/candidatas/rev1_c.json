@@ -1,0 +1,1046 @@
+{
+ "LIS059": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello"
+   ],
+   [
+    3,
+    "sobre genérico sin tono"
+   ],
+   [
+    4,
+    "muestra de cabello"
+   ],
+   [
+    5,
+    "otro tono 7-43"
+   ],
+   [
+    6,
+    "otro tono 7-0"
+   ],
+   [
+    7,
+    "otro tono 7-0"
+   ],
+   [
+    8,
+    "sobre genérico sin tono"
+   ]
+  ]
+ },
+ "LIS060": {
+  "ok": [
+   2,
+   3,
+   5
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello"
+   ],
+   [
+    4,
+    "sobre genérico"
+   ],
+   [
+    6,
+    "sobre genérico"
+   ],
+   [
+    7,
+    "muestra de cabello"
+   ],
+   [
+    8,
+    "otro tono 1-0"
+   ]
+  ]
+ },
+ "LIS061": {
+  "ok": [
+   2,
+   3
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra de cabello"
+   ],
+   [
+    4,
+    "sobre genérico"
+   ],
+   [
+    5,
+    "sobre genérico"
+   ],
+   [
+    6,
+    "otro tono 9-1"
+   ],
+   [
+    7,
+    "otro tono 8-3"
+   ],
+   [
+    8,
+    "otro tono 8-3"
+   ]
+  ]
+ },
+ "LIS062": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "muestra"
+   ],
+   [
+    2,
+    "sobre genérico"
+   ],
+   [
+    3,
+    "sobre genérico"
+   ],
+   [
+    4,
+    "muestra"
+   ],
+   [
+    5,
+    "otro tono 7-11"
+   ],
+   [
+    6,
+    "otro tono 7-11"
+   ],
+   [
+    7,
+    "sobre genérico"
+   ],
+   [
+    8,
+    "otro tono 8-3"
+   ]
+  ]
+ },
+ "LIS063": {
+  "ok": [
+   2,
+   3
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra"
+   ],
+   [
+    4,
+    "sobre genérico"
+   ],
+   [
+    5,
+    "sobre genérico"
+   ],
+   [
+    6,
+    "muestra"
+   ],
+   [
+    7,
+    "otro tono 8-3"
+   ],
+   [
+    8,
+    "otro tono 8-3"
+   ]
+  ]
+ },
+ "LIS064": {
+  "ok": [
+   2,
+   3,
+   5
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra"
+   ],
+   [
+    4,
+    "sobre genérico"
+   ],
+   [
+    6,
+    "sobre genérico"
+   ],
+   [
+    7,
+    "muestra"
+   ],
+   [
+    8,
+    "otro tono 3-64"
+   ]
+  ]
+ },
+ "LIS065": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra"
+   ],
+   [
+    3,
+    "sobre genérico"
+   ],
+   [
+    4,
+    "muestra"
+   ],
+   [
+    5,
+    "otro tono 8-3"
+   ],
+   [
+    6,
+    "otro tono 8-3"
+   ],
+   [
+    7,
+    "sobre genérico"
+   ],
+   [
+    8,
+    "muestra"
+   ]
+  ]
+ },
+ "LIS066": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra"
+   ],
+   [
+    3,
+    "sobre genérico"
+   ],
+   [
+    4,
+    "otro tono 7-43"
+   ],
+   [
+    5,
+    "muestra"
+   ],
+   [
+    6,
+    "otro tono 8-3"
+   ],
+   [
+    7,
+    "otro tono 8-3"
+   ],
+   [
+    8,
+    "sobre genérico"
+   ]
+  ]
+ },
+ "LIS067": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra"
+   ],
+   [
+    3,
+    "sobre genérico"
+   ],
+   [
+    4,
+    "muestra"
+   ],
+   [
+    5,
+    "otro tono 8-3"
+   ],
+   [
+    6,
+    "otro tono 8-3"
+   ],
+   [
+    7,
+    "sobre genérico"
+   ],
+   [
+    8,
+    "muestra"
+   ]
+  ]
+ },
+ "LIS068": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra"
+   ],
+   [
+    3,
+    "sobre genérico"
+   ],
+   [
+    4,
+    "muestra"
+   ],
+   [
+    5,
+    "otro tono 7-43"
+   ],
+   [
+    6,
+    "otro tono 7-0"
+   ],
+   [
+    7,
+    "otro tono 7-0"
+   ],
+   [
+    8,
+    "sobre genérico"
+   ]
+  ]
+ },
+ "LIS069": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra"
+   ],
+   [
+    3,
+    "sobre genérico"
+   ],
+   [
+    4,
+    "otro tono 9-1"
+   ],
+   [
+    5,
+    "muestra"
+   ],
+   [
+    6,
+    "otro tono 1-0"
+   ],
+   [
+    7,
+    "otro tono 1-0"
+   ],
+   [
+    8,
+    "sobre genérico"
+   ]
+  ]
+ },
+ "LIS070": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra"
+   ],
+   [
+    3,
+    "sobre genérico"
+   ],
+   [
+    4,
+    "otro tono 8-1"
+   ],
+   [
+    5,
+    "otro tono 8-1"
+   ],
+   [
+    6,
+    "sobre genérico"
+   ],
+   [
+    7,
+    "muestra"
+   ],
+   [
+    8,
+    "otro tono 1-11"
+   ]
+  ]
+ },
+ "LIS071": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra"
+   ],
+   [
+    3,
+    "sobre genérico"
+   ],
+   [
+    4,
+    "muestra"
+   ],
+   [
+    5,
+    "otro tono 9-1"
+   ],
+   [
+    6,
+    "muestra"
+   ],
+   [
+    7,
+    "otro tono 8-2"
+   ],
+   [
+    8,
+    "otro tono 8-2"
+   ]
+  ]
+ },
+ "LIS074": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "shampoo, no tratamiento; no se lee contenido"
+   ],
+   [
+    2,
+    "tratamiento 720 ml, otra línea"
+   ],
+   [
+    3,
+    "ampolla, otro producto"
+   ],
+   [
+    4,
+    "caja de ampollas"
+   ],
+   [
+    5,
+    "caja de ampollas"
+   ],
+   [
+    6,
+    "otro producto 90 ml"
+   ],
+   [
+    7,
+    "otra línea 490 g"
+   ],
+   [
+    8,
+    "otra línea 260 g"
+   ]
+  ]
+ },
+ "LIS075": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "490 g, no 260 ml"
+   ],
+   [
+    2,
+    "loción crema, otro producto"
+   ],
+   [
+    3,
+    "loción crema, otro producto"
+   ],
+   [
+    4,
+    "bálsamo 425 ml, otro producto"
+   ]
+  ]
+ },
+ "LIS076": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    1,
+    "otra línea ácido hialurónico"
+   ],
+   [
+    3,
+    "shampoo otra línea 710 ml"
+   ],
+   [
+    4,
+    "otra línea 720 ml"
+   ],
+   [
+    5,
+    "ampolla"
+   ],
+   [
+    6,
+    "caja ampollas"
+   ],
+   [
+    7,
+    "caja ampollas"
+   ],
+   [
+    8,
+    "otro producto 90 ml"
+   ]
+  ]
+ },
+ "LIS081": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "490 g, no 260 gr"
+   ]
+  ]
+ },
+ "LIS085": {
+  "ok": [
+   1
+  ],
+  "fuera": []
+ },
+ "LIS086": {
+  "ok": [
+   2,
+   3
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra"
+   ],
+   [
+    4,
+    "sobre genérico"
+   ],
+   [
+    5,
+    "muestra"
+   ],
+   [
+    6,
+    "otro tono 7-0"
+   ],
+   [
+    7,
+    "otro tono 7-0"
+   ],
+   [
+    8,
+    "muestra"
+   ]
+  ]
+ },
+ "LIS088": {
+  "ok": [
+   2,
+   3
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra"
+   ],
+   [
+    4,
+    "sobre genérico"
+   ],
+   [
+    5,
+    "otro tono 1-0"
+   ],
+   [
+    6,
+    "otro tono 1-0"
+   ],
+   [
+    7,
+    "muestra"
+   ],
+   [
+    8,
+    "otro tono 7-0"
+   ]
+  ]
+ },
+ "LIS089": {
+  "ok": [
+   2,
+   3
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra"
+   ],
+   [
+    4,
+    "sobre genérico"
+   ],
+   [
+    5,
+    "muestra"
+   ],
+   [
+    6,
+    "otro tono 1-0"
+   ],
+   [
+    7,
+    "otro tono 1-0"
+   ],
+   [
+    8,
+    "muestra"
+   ]
+  ]
+ },
+ "LIS090": {
+  "ok": [
+   2,
+   3
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra"
+   ],
+   [
+    4,
+    "sobre genérico"
+   ],
+   [
+    5,
+    "otro tono 1-0"
+   ],
+   [
+    6,
+    "otro tono 1-0"
+   ],
+   [
+    7,
+    "muestra"
+   ],
+   [
+    8,
+    "otro tono 7-0"
+   ]
+  ]
+ },
+ "LIS091": {
+  "ok": [
+   2,
+   3
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra"
+   ],
+   [
+    4,
+    "sobre genérico"
+   ],
+   [
+    5,
+    "muestra"
+   ],
+   [
+    6,
+    "otro tono 1-0"
+   ],
+   [
+    7,
+    "otro tono 1-0"
+   ],
+   [
+    8,
+    "muestra"
+   ]
+  ]
+ },
+ "LIS092": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "muestra"
+   ],
+   [
+    2,
+    "muestra"
+   ],
+   [
+    3,
+    "otro tono 6-68"
+   ],
+   [
+    4,
+    "otro tono 6-68"
+   ],
+   [
+    5,
+    "sobre genérico"
+   ],
+   [
+    6,
+    "muestra"
+   ],
+   [
+    7,
+    "otro tono 8-2"
+   ],
+   [
+    8,
+    "otro tono 8-2"
+   ]
+  ]
+ },
+ "LIS093": {
+  "ok": [
+   2,
+   3
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra"
+   ],
+   [
+    4,
+    "sobre genérico"
+   ],
+   [
+    5,
+    "muestra"
+   ],
+   [
+    6,
+    "otro tono 8-3"
+   ],
+   [
+    7,
+    "otro tono 8-3"
+   ],
+   [
+    8,
+    "otro tono 8-1"
+   ]
+  ]
+ },
+ "LIS094": {
+  "ok": [
+   2,
+   3
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra"
+   ],
+   [
+    4,
+    "sobre genérico"
+   ],
+   [
+    5,
+    "muestra"
+   ],
+   [
+    6,
+    "otro tono 7-0"
+   ],
+   [
+    7,
+    "otro tono 7-0"
+   ],
+   [
+    8,
+    "muestra"
+   ]
+  ]
+ },
+ "LIS095": {
+  "ok": [
+   2,
+   3
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra"
+   ],
+   [
+    4,
+    "sobre genérico"
+   ]
+  ]
+ },
+ "LIS096": {
+  "ok": [
+   2,
+   3
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra"
+   ],
+   [
+    4,
+    "sobre genérico"
+   ],
+   [
+    5,
+    "muestra"
+   ],
+   [
+    6,
+    "otro tono 7-0"
+   ],
+   [
+    7,
+    "otro tono 7-0"
+   ],
+   [
+    8,
+    "muestra"
+   ]
+  ]
+ },
+ "LIS097": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "720 ml, no se lee 260 ml"
+   ],
+   [
+    2,
+    "90 ml, otro producto"
+   ]
+  ]
+ },
+ "LIS098": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "55 ml, no 115 ml"
+   ],
+   [
+    2,
+    "shampoo"
+   ],
+   [
+    3,
+    "ampolla"
+   ],
+   [
+    4,
+    "caja ampollas"
+   ],
+   [
+    5,
+    "caja ampollas"
+   ],
+   [
+    6,
+    "aceite de almendras"
+   ],
+   [
+    7,
+    "ampollas"
+   ],
+   [
+    8,
+    "exhibidor ampollas"
+   ]
+  ]
+ },
+ "LIS099": {
+  "ok": [
+   2,
+   3
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra"
+   ],
+   [
+    4,
+    "sobre genérico"
+   ],
+   [
+    5,
+    "muestra"
+   ],
+   [
+    6,
+    "otro tono 1-0"
+   ],
+   [
+    7,
+    "otro tono 1-0"
+   ],
+   [
+    8,
+    "otro tono 7-0"
+   ]
+  ]
+ },
+ "LIS100": {
+  "ok": [
+   2,
+   3
+  ],
+  "fuera": [
+   [
+    1,
+    "muestra"
+   ],
+   [
+    4,
+    "sobre genérico"
+   ],
+   [
+    5,
+    "muestra"
+   ],
+   [
+    6,
+    "otro tono 1-0"
+   ],
+   [
+    7,
+    "otro tono 1-0"
+   ],
+   [
+    8,
+    "muestra"
+   ]
+  ]
+ },
+ "LIS101": {
+  "ok": [
+   4
+  ],
+  "fuera": [
+   [
+    1,
+    "ampollas, otro producto"
+   ],
+   [
+    2,
+    "exhibidor ampollas"
+   ],
+   [
+    3,
+    "exhibidor ampollas"
+   ]
+  ]
+ },
+ "LIS102": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "crema para peinar 290 ml"
+   ],
+   [
+    2,
+    "ampollas"
+   ],
+   [
+    3,
+    "exhibidor"
+   ],
+   [
+    4,
+    "exhibidor"
+   ],
+   [
+    5,
+    "spray, otro producto"
+   ],
+   [
+    6,
+    "acondicionador 425 ml, no 490 gr"
+   ]
+  ]
+ },
+ "LIS103": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "750 ml, no 410 ml"
+   ]
+  ]
+ },
+ "LIS104": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "shampoo biotina, otro producto"
+   ],
+   [
+    2,
+    "acondicionador biotina, otro producto"
+   ],
+   [
+    3,
+    "desodorante, otro producto"
+   ]
+  ]
+ }
+}

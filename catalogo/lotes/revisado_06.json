@@ -1,0 +1,553 @@
+[
+ {
+  "codigo": "BIO004",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Bioprovit Biopronat suplemento líquido 500 ml",
+  "nombre_corto": "Bioprovit Biopronat 500 ml",
+  "presentacion": "Líquido, 500 ml",
+  "tipo": "suplemento",
+  "descripcion": "Bioprovit de Biopronat, suplemento líquido para complementar la alimentación diaria.\nPresentación: 500 ml.\nSegún la fuente, la fórmula combina ingredientes de origen natural con vitaminas y compuestos bioactivos.\nModo de uso: consumir 1 copa al día.\nAdvertencias: no usar en caso de hipersensibilidad a alguno de sus componentes. No exceder la dosis recomendada. Contraindicado en mujeres embarazadas o en período de lactancia.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado y sin composición (solo \"ingredientes naturales y vitaminas\"); confirmar etiqueta."
+ },
+ {
+  "codigo": "BIO011",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Finicol jarabe Biopronat 500 ml",
+  "nombre_corto": "Finicol Jarabe Biopronat 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "descripcion": "Finicol de Biopronat en jarabe.\nPresentación: frasco x 500 ml.\nIngredientes principales: papaya, ciruela, pitahaya, semilla de chía y sabor natural a ciruela.\nModo de consumo: tomar 2 cucharadas (30 ml) al día, preferiblemente en ayunas o antes de dormir. Puede diluirse en agua o jugo.\nConservación: en un lugar fresco, protegido de la luz solar directa. Una vez abierto, mantener refrigerado.",
+  "registro": "RSA-003386-2017",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BIO012",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Flor de Jamaica Biopronat bebida concentrada 500 ml",
+  "nombre_corto": "Flor de Jamaica Biopronat 500 ml",
+  "presentacion": "Líquido, 500 ml",
+  "tipo": "alimento",
+  "descripcion": "Flor de Jamaica de Biopronat, bebida concentrada elaborada con ingredientes de origen natural y minerales.\nPresentación: 500 ml.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": "RSA-003386-2017",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Sin composición en la ficha; la fuente completa trae advertencias (presión baja, enfermedad renal) no incluidas."
+ },
+ {
+  "codigo": "BIO014",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Moringa Biopronat suplemento en polvo 700 g",
+  "nombre_corto": "Moringa Biopronat Polvo 700 g",
+  "presentacion": "Polvo, 700 g",
+  "tipo": "suplemento",
+  "descripcion": "Moringa de Biopronat, suplemento en polvo.\nPresentación: 700 g.\nSegún la fuente, combina moringa con maca, harina de yacón y una mezcla de vitaminas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado y sin composición confirmada; confirmar etiqueta."
+ },
+ {
+  "codigo": "BIO015",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Proslan Biopronat jarabe 500 ml",
+  "nombre_corto": "Proslan Jarabe Biopronat 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "suplemento",
+  "descripcion": "Proslan de Biopronat, suplemento en jarabe.\nPresentación: frasco x 500 ml.\nIngredientes: tomate de árbol, níspero, licopeno, vitaminas C y E, y zinc.\nModo de consumo: agitar bien antes de usar. Tomar 2 cucharadas disueltas en un vaso de agua o jugo, una o dos veces al día.\nConservación: en lugar fresco, protegido de la luz directa; refrigerar una vez abierto.\nLeer las indicaciones del empaque y consultar a un profesional de la salud si es necesario.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado y composición sin cantidades; confirmar etiqueta."
+ },
+ {
+  "codigo": "BIO017",
+  "incluir": false,
+  "motivo": "Hay dos líneas con nombre y fórmulas distintas (Colafish y Colágeno Marino, con vitamina C o biotina); no se identifica cuál envía la bodega.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BIO018",
+  "incluir": false,
+  "motivo": "La bodega pide bolsa de 450 g y ninguna publicación confirma ese envase ni describe una fórmula consistente.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BIO020",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Maxtor Biopronat vitaminas en polvo 600 g",
+  "nombre_corto": "Maxtor Vitaminas Biopronat 600 g",
+  "presentacion": "Polvo, 600 g",
+  "tipo": "suplemento",
+  "descripcion": "Maxtor de Biopronat, suplemento alimenticio en polvo con vitaminas, formulado con ingredientes de origen natural.\nPresentación: 600 g.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado y sin composición confirmada; confirmar etiqueta."
+ },
+ {
+  "codigo": "BIO022",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Colastiv Colágeno Hidrolizado Biopronat 800 g",
+  "nombre_corto": "Colastiv Colágeno Biopronat 800 g",
+  "presentacion": "Tarro x 800 g",
+  "tipo": "suplemento",
+  "descripcion": "Colastiv de Biopronat, producto con colágeno hidrolizado y péptidos de colágeno.\nPresentación: tarro x 800 g.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado y las dos tiendas publican composiciones distintas; confirmar etiqueta y fotos."
+ },
+ {
+  "codigo": "BIO023",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Gelicol Colágeno Hidrolizado Biopronat polvo 1000 g",
+  "nombre_corto": "Gelicol Colágeno Biopronat 1000 g",
+  "presentacion": "Polvo, 1000 g",
+  "tipo": "alimento",
+  "descripcion": "Gelicol de Biopronat, alimento en polvo con colágeno hidrolizado, péptidos, vitaminas y minerales; contiene biotina, niacina y magnesio.\nPresentación: 1000 g.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 1.15,
+  "largo_cm": 14,
+  "ancho_cm": 14,
+  "alto_cm": 20,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado (RSAD05I27915 sin ficha oficial) y sin composición completa; confirmar etiqueta."
+ },
+ {
+  "codigo": "BIO025",
+  "incluir": false,
+  "motivo": "La bodega pide bolsa de 450 g y la única publicación describe tarro de 450 g.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BIO026",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Higzar jarabe Biopronat 500 ml",
+  "nombre_corto": "Higzar Jarabe Biopronat 500 ml",
+  "presentacion": "Líquido, 500 ml",
+  "tipo": "desconocido",
+  "descripcion": "Higzar de Biopronat, producto de origen natural en jarabe.\nPresentación: 500 ml.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado y la fuente es genérica, sin composición; confirmar etiqueta."
+ },
+ {
+  "codigo": "BIO027",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Colágeno Marino Hidrolizado Biopronat jarabe 500 ml",
+  "nombre_corto": "Colágeno Marino Biopronat Jbe 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "suplemento",
+  "descripcion": "Colágeno Marino Hidrolizado de Biopronat en jarabe, suplemento líquido.\nPresentación: frasco x 500 ml.\nComponentes principales: colágeno marino hidrolizado, péptidos bioactivos, vitaminas y minerales.\nModo de consumo: agitar antes de usar. Tomar dos cucharadas (30 ml) al día, preferiblemente en ayunas o después del desayuno. Puede mezclarse con agua, jugo o batido natural.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado y composición sin cantidades; confirmar etiqueta."
+ },
+ {
+  "codigo": "BIO029",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Makaplus Biopronat suplemento 700 g",
+  "nombre_corto": "Makaplus Biopronat 700 g",
+  "presentacion": "700 g",
+  "tipo": "suplemento",
+  "descripcion": "Makaplus de Biopronat, suplemento de vitaminas y minerales.\nPresentación: 700 g.\nContiene: maca (amarilla y negra), chontaduro, borojó, vitaminas A, B1, B2 y B6, niacina, hierro, magnesio y zinc.\nModo de uso: en licuadora o batidora, mezclar 2 cucharadas dosificadoras en un vaso de leche, agua o jugo durante 3 minutos. Si se prefiere, agregar 6 cubos de hielo.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado y composición sin cantidades; confirmar etiqueta."
+ },
+ {
+  "codigo": "BIO030",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Biomak Biopronat jarabe 500 ml sabor frutos rojos",
+  "nombre_corto": "Biomak Jarabe Biopronat 500 ml",
+  "presentacion": "Jarabe, 500 ml, sabor frutos rojos",
+  "tipo": "suplemento",
+  "descripcion": "Biomak de Biopronat, suplemento líquido en jarabe, sabor a frutos rojos.\nPresentación: contenido de 500 ml.\nContiene: guaraná, borojó y maca, con vitaminas y minerales.\nModo de uso: en licuadora o batidora, mezclar 1 copa dosificadora en un vaso de agua o jugo durante 3 minutos.\nLa publicación consultada menciona además proteínas, fósforo y vitamina B.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado y composición sin cantidades; confirmar etiqueta."
+ },
+ {
+  "codigo": "BIO032",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Biomak Biopronat suplemento 700 g",
+  "nombre_corto": "Biomak Biopronat 700 g",
+  "presentacion": "700 g",
+  "tipo": "suplemento",
+  "descripcion": "Biomak de Biopronat, suplemento con maca, chontaduro, borojó, vitaminas y minerales.\nPresentación: 700 g.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado y composición sin cantidades; confirmar etiqueta."
+ },
+ {
+  "codigo": "BIO033",
+  "incluir": false,
+  "motivo": "El único candidato es Vitamina C + Zinc 500 g; no menciona Iltraforce.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BIO037",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Colágeno Hidrolizado Biopronat 60 cápsulas blandas",
+  "nombre_corto": "Colágeno Biopronat x60 Cáps Blandas",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Colágeno Hidrolizado de Biopronat en cápsulas blandas.\nPresentación: 60 cápsulas blandas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado y sin composición confirmada; confirmar etiqueta."
+ },
+ {
+  "codigo": "BIO038",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Biotina 900 mcg Biopronat 60 cápsulas blandas",
+  "nombre_corto": "Biotina 900mcg Biopronat x60 Cáps",
+  "presentacion": "60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Biotina 900 mcg de Biopronat, suplemento en cápsulas blandas.\nPresentación: 60 cápsulas blandas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado y sin composición confirmada; confirmar etiqueta."
+ },
+ {
+  "codigo": "BIO039",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Vitamina E 1000 IU + Selenio 35 mcg Biopronat x60",
+  "nombre_corto": "Vit E 1000IU+Selenio Biopronat x60",
+  "presentacion": "60 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Vitamina E 1000 IU con selenio 35 mcg, de Biopronat, en cápsulas.\nPresentación: 60 cápsulas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado; la bodega no menciona selenio ni la fuente usada dice cápsula blanda; confirmar etiqueta."
+ },
+ {
+  "codigo": "3QS002",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Calostrum calostro bovino y shiitake 3Q 1000 g",
+  "nombre_corto": "Calostrum Shiitake 3Q 1000 g",
+  "presentacion": "1000 g, 50 porciones",
+  "tipo": "alimento",
+  "descripcion": "Calostrum de 3Q, con calostro bovino y hongo shiitake, sabor artificial a vainilla.\nPresentación: 1000 gramos, 50 porciones.\nComposición declarada: calostro bovino; proteína de suero de leche (1 g); betaglucanos de Ganoderma lucidum (1 g); fructooligosacáridos (1.000 mg); avena en hojuelas (60 mg); hongo shiitake en polvo (40 mg); cepa de Lactobacillus acidophilus (24 mg).",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 1.15,
+  "largo_cm": 14,
+  "ancho_cm": 14,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado; la fuente da calostro 4,1 mg (posible errata), cantidad omitida; confirmar etiqueta."
+ },
+ {
+  "codigo": "3QS008",
+  "incluir": false,
+  "motivo": "El único candidato es Gink Max; la bodega dice Gink y 3Q usa Max para distinguir variantes.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "3QS010",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Nutrix Jr 3Q sabor vainilla 1000 g",
+  "nombre_corto": "Nutrix Jr 3Q Vainilla 1000 g",
+  "presentacion": "1000 g, 50 porciones",
+  "tipo": "alimento",
+  "descripcion": "Nutrix Jr de 3Q, sabor artificial a vainilla.\nPresentación: 1000 gramos, 50 porciones.\nIngredientes declarados: banano en polvo (3 g), albúmina de huevo (2 g), L-leucina (1 g), L-valina (1 g) y L-arginina (500 mg). También menciona yema de huevo y proteína de suero.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 1.15,
+  "largo_cm": 14,
+  "ancho_cm": 14,
+  "alto_cm": 20,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado y la bodega no indica sabor (fuente: vainilla); confirmar etiqueta."
+ },
+ {
+  "codigo": "3QS016",
+  "incluir": false,
+  "motivo": "La bodega pide 360 ml y la ficha declara 400 ml.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "3QS022",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Factor Jr calostro bovino 3Q vainilla 1000 g",
+  "nombre_corto": "Factor Jr Calostro 3Q 1000 g",
+  "presentacion": "1000 g, 50 porciones",
+  "tipo": "suplemento",
+  "descripcion": "Factor Jr de 3Q, suplemento formulado con calostro bovino, sabor artificial a vainilla, sin azúcar añadida.\nPresentación: contenido de 1000 gramos, correspondiente a 50 porciones.\nComposición: calostro bovino (4,1 g), avena en hojuelas (60 mg) y hongo shiitake (40 mg). La ficha del laboratorio menciona además hongo ganoderma, vitamina C y maltodextrina.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 1.15,
+  "largo_cm": 14,
+  "ancho_cm": 14,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado; la bodega pide envase de hojalata y la fuente no lo declara; revisar foto."
+ },
+ {
+  "codigo": "3QS034",
+  "incluir": true,
+  "candidatos": [
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Fósforo con Omega 3 DHA-EPA líquido 3Q 1000 ml",
+  "nombre_corto": "Fósforo Omega 3 3Q Líq 1000 ml",
+  "presentacion": "1000 ml, 50 porciones",
+  "tipo": "alimento",
+  "descripcion": "Fósforo con Omega 3 (DHA/EPA) de 3Q, sabor artificial a frutos rojos.\nPresentación: 1000 ml, 50 porciones.\nContiene: fósforo, raíz de maca, fruto de chontaduro, Omega 3 (DHA/EPA), zinc y calcio.\nCantidades declaradas: fósforo (250 mg) y zinc (3,8 mg).\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 1.2,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 27,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado; foto con nombre de archivo casi igual al de Citrato de Potasio; confirmar foto y etiqueta."
+ },
+ {
+  "codigo": "3QS036",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Citrato de Potasio líquido 3Q 1000 ml",
+  "nombre_corto": "Citrato de Potasio 3Q Líq 1000 ml",
+  "presentacion": "Líquido, 1000 ml",
+  "tipo": "alimento",
+  "descripcion": "Citrato de potasio de 3Q en presentación líquida, con vitamina B12 y vitamina D.\nPresentación: 1000 ml.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 1.2,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 27,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado ni cantidades; foto con nombre casi igual al de Fósforo y la bodega no indica sabor."
+ },
+ {
+  "codigo": "3QS038",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "3Q Grip jengibre, marañón y menta 240 ml",
+  "nombre_corto": "3Q Grip Jengibre Marañón 240 ml",
+  "presentacion": "240 ml, 12 porciones",
+  "tipo": "alimento",
+  "descripcion": "3Q Grip, de 3Q, con jengibre, marañón, hojas de menta, propóleo y miel en polvo, sabor artificial a naranja.\nPresentación: contenido de 240 ml, correspondiente a 12 porciones.\nComposición declarada: miel en polvo (2.400 mg), panela en polvo (2.400 mg), fruto de marañón (2,4 ml), raíz de jengibre (2,4 ml), hojas de menta o hierbabuena (2,4 ml) y propóleo (2,4 ml).",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado; confirmar etiqueta."
+ },
+ {
+  "codigo": "3QS041",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Psyllium papaya, té verde y linaza 3Q 1000 ml",
+  "nombre_corto": "Psyllium Papaya Linaza 3Q 1000 ml",
+  "presentacion": "1000 ml, 50 porciones",
+  "tipo": "alimento",
+  "descripcion": "Psyllium de 3Q con papaya, té verde y linaza, sabor artificial a naranja.\nPresentación: contenido de 1000 ml, correspondiente a 50 porciones.\nContiene además avena y pitahaya.\nComposición declarada: fruto de papaya (4 ml), fruto de pitahaya (3 ml), semillas de chía en polvo (1.000 mg), psyllium en polvo (1.000 mg), linaza en polvo (1.000 mg) y hojas de té verde (1 ml).",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 1.2,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 27,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado; confirmar etiqueta."
+ },
+ {
+  "codigo": "3QS043",
+  "incluir": false,
+  "motivo": "La bodega no indica cantidad y las fichas se contradicen (200 g y 60 unidades frente a 150 g, composición distinta).",
+  "aprobado": false,
+  "retener_privado": null
+ }
+]

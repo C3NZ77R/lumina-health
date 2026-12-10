@@ -1,0 +1,37 @@
+{
+  "codigo": "SIS113",
+  "nombre": "Citrato de Magnesio + Citrato de Potasio Millenium Natural Systems Polvo x 300 g",
+  "presentacion": "Tarro x 300 g (30 porciones)",
+  "tipo": "alimento",
+  "registro": "RSA-0031956-2024",
+  "descripcion": "Alimento en polvo a base de fruta deshidratada, citrato de magnesio, inulina y citrato de potasio, de la marca Millenium Natural Systems, para preparar bebida.\n\nPresentación: tarro por 300 g, 30 porciones de 10 g.\n\nIngredientes (sabor naranja) según la etiqueta: papaya deshidratada en polvo, citrato de magnesio, inulina, citrato de potasio, glicinato de magnesio, sabor idéntico al natural a naranja, cloruro de magnesio, ácido cítrico, dióxido de silicio, ácido ascórbico (vitamina C), cloruro de sodio y estevia. Por porción preparada (10 g): 25 kcal, 7 g de carbohidratos, 1,5 g de fibra dietaria, 2,5 g de azúcares totales, 0 g de azúcares añadidos, 21 mg de sodio, 500 mg de potasio, 310 mg de magnesio y 76 mg de vitamina C.\n\nModo de uso: adultos y niños mayores de 4 años, mezclar una cucharada (10 g) en 240 ml de agua, agitar bien y beber inmediatamente.\n\nAlmacenamiento: consérvese en lugar seco, a temperatura no mayor a 30 °C. No usar si el sello protector falta o está roto.\n\nRegistro sanitario INVIMA: RSA-0031956-2024",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/alimentos-citrato-de-magnesio-citrato-de-potasio-sabor-naranja-300-g/",
+    "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Citrato-de-Magnesio-Citrato-de-Potasio-Sabor-Naranja-300-g-vista-posterior.webp",
+    "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Citrato-de-Magnesio-Citrato-de-Potasio-Sabor-Naranja-300-g-supplement-fact.png",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20281882"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Citrato-de-Magnesio-Citrato-de-Potasio-Sabor-Naranja-300-g-vista-frontal.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/alimentos-citrato-de-magnesio-citrato-de-potasio-sabor-naranja-300-g/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Citrato-de-Magnesio-Citrato-de-Potasio-Sabor-Naranja-300-g-vista-posterior.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/alimentos-citrato-de-magnesio-citrato-de-potasio-sabor-naranja-300-g/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Citrato-de-Magnesio-Citrato-de-Potasio-Sabor-Naranja-300-g-infografia.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/alimentos-citrato-de-magnesio-citrato-de-potasio-sabor-naranja-300-g/"
+    }
+  ],
+  "peso_kg": 0.45,
+  "largo_cm": 11,
+  "ancho_cm": 11,
+  "alto_cm": 12,
+  "estado": "ficha_lista",
+  "nota": "El nombre de bodega no indica sabor; fotos e ingredientes corresponden al sabor naranja de la tienda oficial (el registro cubre varios sabores: confirmar sabor en bodega). Peso/medidas estimados para tarro de 300 g."
+}

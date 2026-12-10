@@ -1,0 +1,837 @@
+[
+ {
+  "codigo": "HTY105",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Enzymax Healthy America x 60 Cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Enzymax es un suplemento dietario en cápsulas de la marca Healthy America, con enzimas.\nPresentación: 60 cápsulas.\nComposición por cápsula: lipasa 50 mg; lactasa 60 mg; pancreatina 30 mg; celulasa 20 mg; alfa amilasa 60 mg; malta 20 mg; papaína en polvo 40 mg; proteasa fúngica 50 mg; bromelina 15 mg; fructooligosacáridos 15 mg; Piper nigrum (fruto) 1 mg; Lactobacillus acidophilus 5 mg.\nModo de uso: solo adultos. Tomar una cápsula tres veces al día con las comidas. Tomar este suplemento una hora después de tomar medicamentos. No exceder la porción recomendada.\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "HTY109",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Collagen Peptides 1500 mg Healthy America x 60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Collagen Peptides 1.500 mg and Vitamin C Complex es un suplemento dietario en cápsulas blandas de la marca Healthy America.\nPresentación: 60 cápsulas blandas.\nComposición por cápsula: péptidos colagénicos 750 mg; L-alfa-gliceril fosforil colina 100 mg; aceite de arroz (Oryza sativa) 20 mg; pantetina (ácido pantoténico) 50 mg; vitamina C (ácido ascórbico) 70 mg.\nModo de uso: solo adultos. Tomar dos cápsulas blandas al día con la comida principal. No tomar este suplemento dentro de la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "HTY111",
+  "incluir": false,
+  "motivo": "El nombre de bodega 'ENER' no indica cantidad; hay EnerC x10 y x30 tabletas y un kit. No se puede fijar la presentación.",
+  "candidatos": [],
+  "imagenes_excluir": [],
+  "nombre": "",
+  "presentacion": "",
+  "tipo": "desconocido",
+  "descripcion": "",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": null,
+  "largo_cm": null,
+  "ancho_cm": null,
+  "alto_cm": null
+ },
+ {
+  "codigo": "HTY115",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Rejuvicare Colágeno Healthy America x 30 Sobres",
+  "presentacion": "Caja x 30 sobres de polvo",
+  "tipo": "suplemento",
+  "descripcion": "Rejuvicare es un suplemento dietario en polvo con colágeno hidrolizado, de la marca Healthy America.\nPresentación: caja con 30 sobres (sachets) de polvo.\nComposición: colágeno hidrolizado (tipos I y III). Consulta en la etiqueta la cantidad por porción.\nModo de uso: solo adultos. El fabricante indica disolver la cantidad de un dosificador (equivalente a 6,6 g) en un vaso de agua (200 a 240 ml) y agitar vigorosamente; también se puede usar licuadora.\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.",
+  "registro": "SD2026-0002807-R1",
+  "venta_formula": false,
+  "peso_kg": 0.3,
+  "largo_cm": 15,
+  "ancho_cm": 10,
+  "alto_cm": 10
+ },
+ {
+  "codigo": "HTY117",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Whitone L-Glutathione 500 mg Healthy America x 30 Cáps",
+  "presentacion": "Frasco x 30 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Whitone with L-Glutathione 500 mg es un suplemento dietario en cápsulas de la marca Healthy America.\nPresentación: 30 cápsulas.\nComposición por cápsula: L-glutatión 515 mg; N-acetil L-cisteína 102 mg; L-metionina 51 mg; lecitina de girasol 100 mg; selenio (como L-selenometionina) 300 mcg.\nModo de uso: solo adultos. Tomar una cápsula una vez al día con alimentos. No tomar este suplemento dentro de la hora siguiente al consumo de medicamentos. No exceder la dosis recomendada.\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.",
+  "registro": "SD2021-0004601",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "HTY119",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Chromium Picolinate 200 mcg Healthy America x 100 Softgels",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Chromium Picolinate 200 mcg es un suplemento dietario de picolinato de cromo en cápsulas blandas, marca Healthy America.\nPresentación: 100 cápsulas blandas.\nComposición por cápsula: cromo (como picolinato de cromo) 200 mcg; vitamina C 30 mg.\nModo de uso: solo adultos. Tomar una cápsula blanda al día, preferiblemente con la comida. Tomar este suplemento una hora después de tomar medicamentos. No exceder la porción recomendada.\nAdvertencias: personas con diabetes o que usen hipoglucemiantes deben consumirlo solo bajo supervisión de un profesional de la salud, porque puede afectar los niveles de glucosa en sangre; si produce alguna reacción adversa, suspender su uso y consultar. No consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "HTY120",
+  "incluir": false,
+  "motivo": "Ningún candidato es GOT K 400 mg: solo kits y óxido de magnesio de otra presentación.",
+  "candidatos": [],
+  "imagenes_excluir": [],
+  "nombre": "",
+  "presentacion": "",
+  "tipo": "desconocido",
+  "descripcion": "",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": null,
+  "largo_cm": null,
+  "ancho_cm": null,
+  "alto_cm": null
+ },
+ {
+  "codigo": "HTY127",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Bioxin Healthy America x 60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Bioxin es un suplemento dietario en cápsulas blandas con vitaminas y minerales, marca Healthy America.\nPresentación: 60 cápsulas blandas.\nComposición por cápsula: vitamina A (como betacaroteno) 10.000 UI; vitamina C 500 mg; vitamina E 200 UI; zinc 7,5 mg; cobre 1 mg; manganeso 2,5 mg; astaxantina al 10% 200 mcg; selenio 50 mcg; fosfato dicálcico 149,25 mg (aporta fósforo 34 mg y calcio 43,96 mg).\nModo de uso: solo adultos. Tomar una cápsula blanda al día, preferiblemente con una comida. No tomar dentro de la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\nAdvertencias: no consumir en estado de embarazo y lactancia. No deben consumir suplementos con betacaroteno las personas fumadoras, con alta ingesta de alcohol o en contacto con asbesto. Atender el nivel máximo de ingesta en personas con dieta alta en retinol, problemas del metabolismo del calcio o enfermedades de los huesos. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "HTY131",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Sucanon Healthy America x 60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Sucanon es un suplemento dietario en cápsulas blandas de la marca Healthy America.\nPresentación: 60 cápsulas blandas.\nComposición por cápsula: tiamina 46,1 mg; vitamina E 50 UI; magnesio (como óxido) 200 mg; zinc 7,5 mg; manganeso 2,5 mg; cromo (como picolinato de cromo); extracto de melón amargo 100 mg; extracto de semilla de fenogreco 50 mg; extracto de piel de naranja amarga 50 mg; alcachofa de Jerusalén 50 mg; vanadio 2,5 mcg.\nModo de uso: solo adultos. Tomar 2 cápsulas diarias con una comida. Tomar este suplemento una hora después de tomar medicamentos. No exceder la porción recomendada.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "SIS002",
+  "incluir": false,
+  "motivo": "El candidato Folic x100 no declara 400 mcg en título, texto ni imágenes; los demás son otros productos.",
+  "candidatos": [],
+  "imagenes_excluir": [],
+  "nombre": "",
+  "presentacion": "",
+  "tipo": "desconocido",
+  "descripcion": "",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": null,
+  "largo_cm": null,
+  "ancho_cm": null,
+  "alto_cm": null
+ },
+ {
+  "codigo": "SIS005",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "Balanced-B-Super-Complex-x-100-Softgels-Infografia.webp"
+  ],
+  "nombre": "Balanced B Super Complex Natural Systems x 100 Softgels",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Balanced B Super Complex es un suplemento dietario en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 100 cápsulas blandas.\nComposición: complejo B, según el nombre del producto. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS006",
+  "incluir": false,
+  "motivo": "Ningún candidato es Biotina 10000 mcg.",
+  "candidatos": [],
+  "imagenes_excluir": [],
+  "nombre": "",
+  "presentacion": "",
+  "tipo": "desconocido",
+  "descripcion": "",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": null,
+  "largo_cm": null,
+  "ancho_cm": null,
+  "alto_cm": null
+ },
+ {
+  "codigo": "SIS008",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "Biotin-900-mcg-x-100-Softgels-infografia.webp"
+  ],
+  "nombre": "Biotin 900 mcg Natural Systems x 100 Softgels",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Biotin 900 mcg es un suplemento dietario en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 100 cápsulas blandas.\nComposición: biotina, concentración de 900 mcg indicada en el nombre del producto. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS012",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "Cal-Mag-Zinc-Plus-Vitamin-D-x-60-Softgels-infografia.webp"
+  ],
+  "nombre": "Cal Mag Zinc Plus Vitamin D Natural Systems x 60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Cal Mag Zinc Plus Vitamin D es un suplemento dietario en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 60 cápsulas blandas.\nComposición: calcio, magnesio, zinc y vitamina D, según el nombre del producto. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "SIS015",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "Castano-De-Indias-500-mg-60-capsulas-infografia.webp"
+  ],
+  "nombre": "Castaño de Indias 500 mg Natural Systems x 60 Cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Castaño de Indias 500 mg es un producto fitoterapéutico en cápsulas de la marca Natural Systems.\nPresentación: envase con 60 cápsulas.\nComposición: castaño de Indias, concentración de 500 mg indicada en el nombre del producto. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: antes de consumirlo, revisa en la etiqueta del envase las indicaciones y advertencias del fabricante.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "SIS017",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "Calcium-600-Vitamin-D-x-100-Softgels-vista-posterior.webp",
+   "CLA-1000-mg-x-90-Softgels-infografia.webp"
+  ],
+  "nombre": "CLA 1000 mg Natural Systems x 90 Softgels",
+  "presentacion": "Frasco x 90 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "CLA 1000 mg es un suplemento dietario en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 90 cápsulas blandas.\nComposición: CLA, concentración de 1000 mg indicada en el nombre del producto. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS019",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Coenzyme Q10 200 mg Natural Systems x 30 Softgels",
+  "presentacion": "Frasco x 30 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Coenzyme Q10 200 mg with Vitamin C es un suplemento dietario en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 30 cápsulas blandas.\nComposición: coenzima Q10 (200 mg según el nombre del producto) con vitamina C. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": "SD2021-0004616",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "SIS020",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "Collagen-Elastin-Cream-x-8-Oz-Infografia.webp"
+  ],
+  "nombre": "Collagen Elastin Cream Natural Systems 8 oz",
+  "presentacion": "Frasco de crema x 8 oz",
+  "tipo": "cosmetico",
+  "descripcion": "Collagen Elastin Cream es una crema cosmética humectante de la marca Natural Systems, con colágeno y elastina según el nombre del producto.\nPresentación: 8 oz.\nComposición: colágeno y elastina; las cantidades y la lista completa de ingredientes se consultan en la etiqueta del envase.\nCaracterísticas: crema humectante y refrescante para todo tipo de pieles.\nModo de uso: aplicar sobre la piel siguiendo las indicaciones de la etiqueta.\nAdvertencias: solo para uso externo, no ingerir. Evite el contacto con los ojos.",
+  "registro": "NSOC63144-14CO",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "SIS021",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Collagen Plus Vitamin C Natural Systems x 100 Softgels",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Collagen Plus Vitamin C es un suplemento dietario en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 100 cápsulas blandas.\nComposición: colágeno y vitamina C, según el nombre del producto. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS022",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Collagen Plus Vitamin C Natural Systems x 60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Collagen Plus Vitamin C es un suplemento dietario en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 60 cápsulas blandas.\nComposición: colágeno y vitamina C, según el nombre del producto. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "SIS026",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Evening Primrose Oil 500 mg Natural Systems x 100 Softgels",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Evening Primrose Oil 500 mg es un producto fitoterapéutico en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 100 cápsulas blandas.\nComposición: aceite de onagra (evening primrose), concentración de 500 mg indicada en el nombre del producto. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: antes de consumirlo, revisa en la etiqueta del envase las indicaciones y advertencias del fabricante.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS028",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Garlic 1500 mg Natural Systems x 100 Softgels",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Garlic 1500 mg es un producto fitoterapéutico en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 100 cápsulas blandas.\nComposición: ajo (garlic), concentración de 1500 mg indicada en el nombre del producto. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: antes de consumirlo, revisa en la etiqueta del envase las indicaciones y advertencias del fabricante.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS032",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "L-Arginina 1000 mg Natural Systems x 60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "L-Arginina 1000 mg es un suplemento dietario a base del aminoácido L-arginina, en cápsulas blandas, de la marca Natural Systems.\nPresentación: envase con 60 cápsulas blandas (softgels).\nComposición: L-arginina, 1.000 mg por cápsula blanda.\nModo de uso: para adultos, consumir 1 cápsula blanda al día, preferiblemente con alimentos, siguiendo las indicaciones del fabricante.\nAdvertencias: no consumir durante el embarazo o la lactancia. Mantener fuera del alcance de los niños. Puede causar hipersensibilidad a alguno de sus componentes.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "SIS034",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Maca 500 mg + Vitamina C Natural Systems x 60 Cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Maca 500 mg + Vitamin C es un suplemento dietario en cápsulas de la marca Natural Systems.\nPresentación: envase con 60 cápsulas.\nComposición: maca (500 mg según el nombre del producto) y vitamina C. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "SIS041",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "Mitrumvit-x-120-Softgels-infografia.webp"
+  ],
+  "nombre": "Mitrum Vit Natural Systems x 120 Softgels",
+  "presentacion": "Frasco x 120 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Mitrum Vit es un suplemento dietario en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 120 cápsulas blandas.\nComposición: fórmula Mitrum Vit. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS042",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "Omega-3-EPA-DHA-1300-mg-x-100-Softgels-infografia.webp"
+  ],
+  "nombre": "Omega 3 EPA + DHA 1300 mg Natural Systems x 100 Softgels",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Omega 3 EPA + DHA 1300 mg es un suplemento dietario en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 100 cápsulas blandas.\nComposición: omega 3 con EPA y DHA, concentración de 1300 mg indicada en el nombre del producto. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS044",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Probiotics & Prebiotics Natural Systems x 60 Cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Probiotics & Prebiotics es un suplemento dietario en cápsulas de la marca Natural Systems.\nPresentación: envase con 60 cápsulas.\nComposición: probióticos y prebióticos, según el nombre del producto. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": "SD2017-0004080",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "SIS050",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "Retinol-Coenzyme-Q10-x-60-Twist-Caps-Marketplace-FarmatodoAMBIENTADA-copia.webp"
+  ],
+  "nombre": "Retinol & Coenzima Q10 Natural Systems x 60 Twist Caps",
+  "presentacion": "Frasco x 60 twist caps de uso externo",
+  "tipo": "cosmetico",
+  "descripcion": "Retinol & Coenzyme Q10 es un producto cosmético de uso externo en twist caps, de la marca Natural Systems. No es para ingerir.\nPresentación: envase con 60 twist caps.\nComposición: formulado con retinol y coenzima Q10; las cantidades y la lista completa de ingredientes se consultan en la etiqueta.\nCaracterísticas: cosmético de acción emoliente, para mantener la piel suave.\nModo de uso: aplicar sobre la piel siguiendo las indicaciones de la etiqueta.\nAdvertencias: solo para uso externo, no ingerir. Evite el contacto con los ojos.",
+  "registro": "NSOC08988-21CO",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "SIS052",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Soy Isoflavones 80 mg Natural Systems x 60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Soy Isoflavones 80 mg es un producto fitoterapéutico en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 60 cápsulas blandas.\nComposición: isoflavonas de soya, concentración de 80 mg indicada en el nombre del producto. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: antes de consumirlo, revisa en la etiqueta del envase las indicaciones y advertencias del fabricante.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "SIS056",
+  "incluir": false,
+  "motivo": "No hay Vitamin E 1000 sin añadidos: los candidatos llevan zinc o selenio, son de 400 UI o son cosméticos.",
+  "candidatos": [],
+  "imagenes_excluir": [],
+  "nombre": "",
+  "presentacion": "",
+  "tipo": "desconocido",
+  "descripcion": "",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": null,
+  "largo_cm": null,
+  "ancho_cm": null,
+  "alto_cm": null
+ },
+ {
+  "codigo": "SIS057",
+  "incluir": true,
+  "candidatos": [
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "Vitamin-C-1000-mg-Rose-Hips-x-100-Softgels-Infografia-1.webp"
+  ],
+  "nombre": "Vitamina C 1000 mg Rose Hips Natural Systems x 100 Softgels",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Vitamin C 1000 mg with Rose Hips es un suplemento dietario en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 100 cápsulas blandas.\nComposición: vitamina C (1000 mg según el nombre del producto) con rose hips. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS058",
+  "incluir": true,
+  "candidatos": [
+   3
+  ],
+  "imagenes_excluir": [
+   "Vitamin-C-1000-mg-Rose-Hips-x-100-Softgels-Infografia.webp"
+  ],
+  "nombre": "Vitamina C 1000 mg Rose Hips Natural Systems x 60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Vitamin C 1000 mg with Rose Hips es un suplemento dietario en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 60 cápsulas blandas.\nComposición: vitamina C (1000 mg según el nombre del producto) con rose hips. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "SIS059",
+  "incluir": false,
+  "motivo": "Ningún candidato es Vitamina C 500 mg.",
+  "candidatos": [],
+  "imagenes_excluir": [],
+  "nombre": "",
+  "presentacion": "",
+  "tipo": "desconocido",
+  "descripcion": "",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": null,
+  "largo_cm": null,
+  "ancho_cm": null,
+  "alto_cm": null
+ },
+ {
+  "codigo": "SIS062",
+  "incluir": true,
+  "candidatos": [
+   1
+  ],
+  "imagenes_excluir": [
+   "Vitamin-E-400-UI-Zinc-x-100-Softgels-infografia.webp"
+  ],
+  "nombre": "Vitamina E 400 UI + Zinc Natural Systems x 100 Softgels",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Vitamin E 400 UI + Zinc es un suplemento dietario en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 100 cápsulas blandas.\nComposición: vitamina E (400 UI según el nombre del producto) y zinc. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS063",
+  "incluir": true,
+  "candidatos": [
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Vitamina E 400 UI + Zinc Natural Systems x 60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Vitamin E 400 UI + Zinc es un suplemento dietario en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 60 cápsulas blandas.\nComposición: vitamina E (400 UI según el nombre del producto) y zinc. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "SIS064",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "Zinc-Gluconate-120-mg-x-100-Softgels-infografia.webp"
+  ],
+  "nombre": "Zinc Gluconate 120 mg Natural Systems x 100 Softgels",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Zinc Gluconate 120 mg es un suplemento dietario en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 100 cápsulas blandas.\nComposición: gluconato de zinc, concentración de 120 mg indicada en el nombre del producto. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": "SD2026-0003103-R1",
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS065",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "Omega-3-6-9-x-90-Softgels-infografia.webp"
+  ],
+  "nombre": "Omega 3-6-9 Natural Systems x 90 Softgels",
+  "presentacion": "Frasco x 90 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Omega 3-6-9 es un suplemento dietario en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 90 cápsulas blandas.\nComposición: ácidos grasos omega 3, 6 y 9 provenientes de aceites naturales. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": "SD2019-0000625-R1",
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS066",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Spirulina 800 mg Natural Systems x 100 Tabletas",
+  "presentacion": "Frasco x 100 tabletas",
+  "tipo": "suplemento",
+  "descripcion": "Spirulina 800 mg es un suplemento dietario en tabletas de la marca Natural Systems.\nPresentación: envase con 100 tabletas.\nComposición: espirulina, concentración de 800 mg indicada en el nombre del producto. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS070",
+  "incluir": false,
+  "motivo": "Nombre de bodega 'FORMULA' ambiguo: hay Neur, Thermogenesis, Menop y Pros Formula.",
+  "candidatos": [],
+  "imagenes_excluir": [],
+  "nombre": "",
+  "presentacion": "",
+  "tipo": "desconocido",
+  "descripcion": "",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": null,
+  "largo_cm": null,
+  "ancho_cm": null,
+  "alto_cm": null
+ },
+ {
+  "codigo": "SIS072",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Krill Oil 1000 mg Natural Systems x 30 Softgels",
+  "presentacion": "Frasco x 30 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Krill Oil 1000 mg es un suplemento dietario en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 30 cápsulas blandas.\nComposición: aceite de krill, concentración de 1000 mg indicada en el nombre del producto. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "SIS073",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Melatonina 3 mg Natural Systems x 60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "medicamento",
+  "descripcion": "Melatonina 3 mg es un medicamento en cápsulas blandas (softgels) de la marca Natural Systems.\nPresentación: envase con 60 cápsulas blandas.\nComposición: melatonina, concentración de 3 mg indicada en el nombre del producto. Los demás componentes se consultan en la etiqueta del envase.\nModo de uso: según la fórmula médica y la etiqueta del envase.\nAdvertencias: este producto requiere fórmula médica para su compra. Por su seguridad, no se automedique.",
+  "registro": "INVIMA 2020M-0016353-R1",
+  "venta_formula": true,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "SIS075",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Potassium 120 mg Natural Systems x 100 Softgels",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Potassium 120 mg es un suplemento dietario en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 100 cápsulas blandas.\nComposición: potasio, concentración de 120 mg indicada en el nombre del producto. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "SIS077",
+  "incluir": false,
+  "motivo": "Bodega no indica concentración y el INVIMA tiene vigentes cápsulas 750/600 y 500/400 mg; además el candidato es medicamento y no se puede fijar cuál es.",
+  "candidatos": [],
+  "imagenes_excluir": [],
+  "nombre": "",
+  "presentacion": "",
+  "tipo": "desconocido",
+  "descripcion": "",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": null,
+  "largo_cm": null,
+  "ancho_cm": null,
+  "alto_cm": null
+ },
+ {
+  "codigo": "SIS080",
+  "incluir": false,
+  "motivo": "El candidato L-Glutathione plus Vitamin C x90 no declara 175 mg en título, texto ni imágenes.",
+  "candidatos": [],
+  "imagenes_excluir": [],
+  "nombre": "",
+  "presentacion": "",
+  "tipo": "desconocido",
+  "descripcion": "",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": null,
+  "largo_cm": null,
+  "ancho_cm": null,
+  "alto_cm": null
+ },
+ {
+  "codigo": "SIS083",
+  "incluir": false,
+  "motivo": "Los candidatos son Ginseng o Ginkgo por separado en softgels; ninguno es la combinación en tabletas.",
+  "candidatos": [],
+  "imagenes_excluir": [],
+  "nombre": "",
+  "presentacion": "",
+  "tipo": "desconocido",
+  "descripcion": "",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": null,
+  "largo_cm": null,
+  "ancho_cm": null,
+  "alto_cm": null
+ }
+]

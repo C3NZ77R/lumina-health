@@ -1,0 +1,43 @@
+{
+  "codigo": "JQN062",
+  "nombre": "Traumatoquin Spray Jaquin de Francia 30 ml",
+  "presentacion": "Spray x 30 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Traumatoquin de Jaquin de Francia, esencia floral en spray.\nPresentación: frasco en spray de 30 ml.\nComposición declarada: Aconitum napellus, Arnica montana, Bellis perennis, Calendula officinalis, Hypericum perforatum y Matricaria chamomilla.\nConservación: consérvese en ambiente fresco y seco, sin exponerlo a temperaturas superiores a 30 °C. Manténgase alejado de equipos electrónicos.\nAdvertencias: manténgase fuera del alcance de los niños.",
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/traumatoquin-spray-30-ml-jaquin/",
+    "https://www.variedadesel47.co/traumatoquin-x-30-ml-jaquin/",
+    "https://www.drogueriasanjorge.com/tienda/naturales/traumatoquin-30ml-spray-jaquin/",
+    "https://www.naturalia.com.co/traumatoquin-30-ml-jaquin-de-francia",
+    "https://drogueriaverdeynatural.com/tienda/traumatoquin-esencia-jaquin-de-f/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0860-Traumatoquin-Spray-30-mL-Jaquin-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/traumatoquin-spray-30-ml-jaquin/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.variedadesel47.co/wp-content/uploads/2025/12/TRAUMATOQUIN-X-30-ML-JAQUIN.jpg",
+      "pagina": "https://www.variedadesel47.co/traumatoquin-x-30-ml-jaquin/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/2024/04/TRAUMATOQUIN-30ML-SPRAY-JAQUIN-e1690928201288.png",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/naturales/traumatoquin-30ml-spray-jaquin/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/10/Traumatoquin-Esencia-Floral-Jaquin-de-Francia-2.png",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/traumatoquin-esencia-jaquin-de-f/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

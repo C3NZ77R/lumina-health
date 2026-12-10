@@ -1,0 +1,47 @@
+{
+  "codigo": "FUN084",
+  "nombre": "Melena de León en polvo Funat 60 g",
+  "presentacion": "Frasco x 60 g en polvo",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Melena de León de la marca Funat, mezcla en polvo con el hongo Hericium erinaceus.\nPresentación: frasco por 60 g en polvo, con cuchara dosificadora.\nComposición: mezcla en polvo a base de almidón hidrolizado de maíz con melena de león (Hericium erinaceus).\nModo de uso: agregar 3 cucharadas dosificadoras en comidas o bebidas. Repetir todos los días.\nAdvertencias: leer las indicaciones del empaque y consultar a un profesional de la salud si es necesario.",
+  "fuentes_descripcion": [
+    "https://secure.carulla.com/mezcla-funat-de-leon-60-gr-3192979/p",
+    "https://drogueriaverdeynatural.com/tienda/melena-de-leon-funat-hongo/",
+    "https://www.variedadesel47.co/melena-de-leon-polvo-x-60-gr-funat/",
+    "https://funat.co/producto/melena-leon-hongo-polvo-x-60g/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/25265277/Mezcla-FUNAT-De-Leon-60-gr-3628426_a.jpg",
+      "pagina": "https://secure.carulla.com/mezcla-funat-de-leon-60-gr-3192979/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/25265278/Mezcla-FUNAT-De-Leon-60-gr-3628426_b.jpg",
+      "pagina": "https://secure.carulla.com/mezcla-funat-de-leon-60-gr-3192979/p"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/07/Melena-de-leon-hongo-polvo-x-60-g-Funat-scaled.png",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/melena-de-leon-funat-hongo/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://www.variedadesel47.co/wp-content/uploads/2025/12/MELENA-DE-LEON-POLVO-X-60-GR-FUNAT.jpg",
+      "pagina": "https://www.variedadesel47.co/melena-de-leon-polvo-x-60-gr-funat/"
+    },
+    {
+      "archivo": "5.webp",
+      "url": "https://www.variedadesel47.co/wp-content/uploads/2026/07/MELENA-DE-LEON-POLVO-X-60-GR-FUNAT.webp",
+      "pagina": "https://www.variedadesel47.co/melena-de-leon-polvo-x-60-gr-funat/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

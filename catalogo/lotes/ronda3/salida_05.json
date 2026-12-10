@@ -1,0 +1,131 @@
+[
+ {
+  "codigo": "FRE186",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Cloruro de Magnesio Natural Freshly x 30 Cápsulas",
+  "nombre_corto": "Cloruro Magnesio N. Freshly x30 Cáps",
+  "presentacion": "Caja x 30 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Cloruro de Magnesio en cápsulas de la marca Natural Freshly, un suplemento mineral.\nPresentación: 30 cápsulas.\nComposición: cloruro de magnesio como ingrediente principal, además de excipientes naturales.\nModo de uso: según las indicaciones de su médico o nutricionista. Generalmente se recomienda una cápsula al día con un vaso de agua, preferiblemente con una comida.\nAdvertencias: algunas personas pueden experimentar molestias gastrointestinales como diarrea ligera o calambres estomacales. No deben utilizarlo personas con problemas renales severos.",
+  "registro": "SD2024-0002001-R1",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4
+ },
+ {
+  "codigo": "FRE190",
+  "incluir": false,
+  "motivo": "El único candidato de una sola barra de sándalo de 90 g (misnaturales) no da datos suficientes para 350 caracteres sin promesas; el otro es x3 unidades y el resto son otros jabones."
+ },
+ {
+  "codigo": "FRE192",
+  "incluir": false,
+  "motivo": "Solo hay un jabón de coco en pack x3 unidades (exfoliante); los demás candidatos son otros jabones."
+ },
+ {
+  "codigo": "FRE193",
+  "incluir": false,
+  "motivo": "El único Ciruelfort Jalea 300 g no tiene texto; Digestar Jalea es otro nombre comercial y las demás son otros productos."
+ },
+ {
+  "codigo": "FRE194",
+  "incluir": false,
+  "motivo": "Ningún candidato de té rojo declara arándano con 300 g."
+ },
+ {
+  "codigo": "FRE195",
+  "incluir": false,
+  "motivo": "Ningún candidato declara a la vez sabor limón y 300 g en título, texto o nombres de imagen."
+ },
+ {
+  "codigo": "FRE211",
+  "incluir": false,
+  "motivo": "No hay Ciruelfort Max Forte x20; el x60 es otra cantidad y Digestar Max Forte x20 es otro nombre comercial."
+ },
+ {
+  "codigo": "FRE212",
+  "incluir": false,
+  "motivo": "Los candidatos de Bon Star no tienen texto para una descripción de 350 caracteres; los demás son otras esencias."
+ },
+ {
+  "codigo": "FRE224",
+  "incluir": false,
+  "motivo": "Único candidato de gotas x50 ml sin composición, casi solo promesas de salud, y su registro no coincide con el fitoterapéutico hallado en INVIMA."
+ },
+ {
+  "codigo": "FRE235",
+  "incluir": false,
+  "motivo": "El único candidato x60 se anuncia como caramelo (no softgel), con composición dudosa (vitaminas B) y datos insuficientes."
+ },
+ {
+  "codigo": "FRE236",
+  "incluir": false,
+  "motivo": "El único candidato x60 (caramelo blando) no trae composición ni modo de uso suficientes; los demás son otros productos."
+ },
+ {
+  "codigo": "FRE237",
+  "incluir": false,
+  "motivo": "No hay Ciruelfort Max Forte x50; el candidato Ciruelfort es x60 y Digestar Max Forte x50 es otro nombre comercial."
+ },
+ {
+  "codigo": "FRE241",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "logo-8.jpg"
+  ],
+  "nombre": "Propóleo + Vitamina C Max Forte Natural Freshly 50 ml",
+  "nombre_corto": "Propóleo+Vit C Max Forte NF 50ml",
+  "presentacion": "Frasco x 50 ml en gotas",
+  "tipo": "suplemento",
+  "descripcion": "Propóleo + Vitamina C Max Forte de la marca Natural Freshly, en gotas.\nPresentación: frasco por 50 ml.\nComponentes: propóleo, vitamina C, propilenglicol, metilparabeno, propilparabeno, alcohol etílico, agua purificada y color caramelo.\nModo de uso: tomar las gotas según la dosis indicada en el envase. Pueden diluirse en agua o jugos, o tomarse directamente.\nAdvertencias: manténgase fuera del alcance de los niños. Puede causar hipersensibilidad. No consumir en estado de embarazo y lactancia.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FRE242",
+  "incluir": false,
+  "motivo": "Los candidatos de esencia floral Valeriana 25 ml solo dan modo de uso y conservación; no alcanzan 350 caracteres honestos."
+ },
+ {
+  "codigo": "FRE247",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Té Matcha Natural Freshly sabor Lulo 200 g",
+  "nombre_corto": "Té Matcha N. Freshly Lulo 200 g",
+  "presentacion": "Envase x 200 g en polvo, sabor lulo",
+  "tipo": "alimento",
+  "descripcion": "Té Matcha de la marca Natural Freshly, producto en polvo con sabor a lulo para preparar una bebida de toque frutal y refrescante.\nPresentación: 200 g en polvo, sabor lulo.\nModo de uso: mezclar la cantidad deseada según la preparación indicada en el empaque. Puede disfrutarse frío o caliente.\nRecomendaciones: conservar en un lugar fresco y seco. Mantener el empaque cerrado para preservar sus características. Revisar las instrucciones de preparación del producto antes de consumir.",
+  "registro": "RSA-0021572-2022",
+  "venta_formula": false,
+  "peso_kg": 0.3,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "FRE255",
+  "incluir": false,
+  "motivo": "Ningún candidato es Zin Cal Mag Max Forte x50; el softgel x50 de Falabella no dice Max Forte y su ficha es contradictoria y sin composición."
+ }
+]

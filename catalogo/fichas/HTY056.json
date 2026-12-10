@@ -1,0 +1,36 @@
+{
+  "codigo": "HTY056",
+  "nombre": "Melatonina 3 mg Healthy America x 120 Softgels",
+  "presentacion": "Frasco x 120 softgels",
+  "tipo": "medicamento",
+  "registro": "INVIMA 2015M-0016375",
+  "descripcion": "Medicamento en cápsulas blandas (softgels) de la marca Healthy America: Melatonina 3 mg.\n\nPresentación: frasco x 120 cápsulas blandas.\n\nComposición: cada cápsula blanda contiene 3 mg de melatonina. Excipientes c.s.\n\nPosología: según criterio médico. Vía de administración: oral.\n\nAdvertencias: consulte a su médico antes de utilizar este producto y evite automedicarse. No consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños. Conservar en su envase original, protegido de la luz y el calor, a temperatura inferior a 30 °C.\n\nRegistro sanitario INVIMA: INVIMA 2015M-0016375\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.larebajavirtual.com/melatonina-3mg-healthy-america-124286/p",
+    "https://www.locatelcolombia.com/751273778140-melatonina-healthy-america-3mg-x-120-softgels/p",
+    "https://www.falabella.com.co/falabella-co/product/132514404/x"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://copservir.vteximg.com.br/arquivos/ids/1966622/x.png",
+      "pagina": "https://www.larebajavirtual.com/melatonina-3mg-healthy-america-124286/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://copservir.vteximg.com.br/arquivos/ids/1966623/x.png",
+      "pagina": "https://www.larebajavirtual.com/melatonina-3mg-healthy-america-124286/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://copservir.vteximg.com.br/arquivos/ids/1966624/x.png",
+      "pagina": "https://www.larebajavirtual.com/melatonina-3mg-healthy-america-124286/p"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "No se incluyó indicación terapéutica: ninguna fuente confiable la trae textual. La etiqueta dice posología «según criterio médico»."
+}

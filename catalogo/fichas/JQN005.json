@@ -1,0 +1,35 @@
+{
+  "codigo": "JQN005",
+  "nombre": "Arthro Patique Jaquin de Francia x30 cápsulas",
+  "presentacion": "Frasco x 30 cápsulas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Arthro Patique de Jaquin: producto herbal con harpagofito (Harpagophytum procumbens).\nPresentación: 30 cápsulas.\nComposición: extracto estandarizado de harpagofito al 3% de harpagósidos.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/arthro-patique-30-cap/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/06/WhatsApp-Image-2026-08-14-at-3.11.08-PM.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/arthro-patique-30-cap/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/06/WhatsApp-Image-2026-08-14-at-3.11.08-PM-1.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/arthro-patique-30-cap/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/06/WhatsApp-Image-2026-08-14-at-3.11.09-PM.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/arthro-patique-30-cap/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

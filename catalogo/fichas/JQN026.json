@@ -1,0 +1,47 @@
+{
+  "codigo": "JQN026",
+  "nombre": "Glucopatique Spray 30 ml Jaquin",
+  "presentacion": "Spray 30 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Glucopatique de Jaquin de Francia. Esencia floral en spray sublingual.\nPresentación: frasco en spray por 30 ml.\nComposición: Eugenia caryophyllata, Helianthus annuus, Nasturtium officinale, Syzygium jambos y Vaccinium myrtillus.\nModo de uso: aplicar 4 puff debajo de la lengua 3 veces al día (mañana, tarde y noche), preferiblemente con el estómago vacío o antes de cada comida.\nConservar el producto en un lugar fresco y seco.",
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/glucopatique-spray-30ml/",
+    "https://misnaturales.com/tienda/glucopatique-spray-30-ml-jaquin/",
+    "https://www.variedadesel47.co/glocopatique-frasco-x-30-ml-jaquin/",
+    "https://farmawell.co/producto/glucopatique-spray-30-ml-jaquin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2023/11/1000235888.png",
+      "pagina": "https://jardinencantadopasto.com/producto/glucopatique-spray-30ml/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2023/11/1000235889-1.png",
+      "pagina": "https://jardinencantadopasto.com/producto/glucopatique-spray-30ml/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0851-Glucopatique-spray-30-mL-Jaquin-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/glucopatique-spray-30-ml-jaquin/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://www.variedadesel47.co/wp-content/uploads/2025/12/GLOCOPATIQUE-FRASCO-X-30-ML-JAQUIN.jpg",
+      "pagina": "https://www.variedadesel47.co/glocopatique-frasco-x-30-ml-jaquin/"
+    },
+    {
+      "archivo": "5.webp",
+      "url": "https://farmawell.co/wp-content/uploads/2025/05/GLUCOPATIQUE-JAQUIN.webp",
+      "pagina": "https://farmawell.co/producto/glucopatique-spray-30-ml-jaquin/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

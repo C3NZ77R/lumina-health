@@ -1,0 +1,30 @@
+{
+  "codigo": "FRE085",
+  "nombre": "Finacid Reflu Caléndula Natural Freshly x 360 ml",
+  "presentacion": "Frasco x 360 ml, suspensión oral",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Finacid Reflu de Natural Freshly, jarabe en suspensión oral con caléndula, de uso interno.\nPresentación: frasco de 360 ml.\nComposición: contiene caléndula y menta ripiera. Libre de azúcar.\nModo de uso: agitar antes de usar. Tomar 1 cucharada (15 ml) de 2 a 3 veces al día, preferiblemente después de las comidas. Pueden consumirlo adultos y adolescentes según recomendación.\nAdvertencias: no exceder la dosis recomendada.",
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/finacid-reflu-jarabe-360-ml-natural-freshly-copiar/",
+    "https://naturistaacosta.com/producto/finacid-reflu-calendula-jarabe-360-ml-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0803-Finacid-Reflu-Jarabe-360-ml-Natural-Freshly-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/finacid-reflu-jarabe-360-ml-natural-freshly-copiar/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/11/Finacid-Reflu-Calendula-Jarabe-360-ml-Natural-Freshly.png",
+      "pagina": "https://naturistaacosta.com/producto/finacid-reflu-calendula-jarabe-360-ml-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

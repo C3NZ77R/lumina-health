@@ -1,0 +1,67 @@
+FRE030	ok	https://www.hebevital.com.co/product/cicatrifort-sangre-de-drago-natural-freshly/
+FRE029	sin_foto	solo hay foto de solución tópica (usada en FRE030); falta la crema
+FRE174	sin_foto	foto trae combo con frasco extra de 45ml, duda
+FRE104	sin_foto	solo jabón de carbón, no anti acné
+FRE044	sin_foto	foto es frasco x60 gomitas, no sobres
+FRE042	sin_foto	foto es Sport Junior 1000g, no Colita 60g
+FRE127	ok	https://www.hebevital.com.co/product/mieltertos-masticable-natural-freshly-25-unidades/
+FRE213	ok	https://www.hebevital.com.co/product/clorofila-liquida-biopronat-500ml/
+FRE016	ok	https://www.hebevital.com.co/product/activox-ice-con-jengibre-natural-freshly-12-sobres-con-miel-polen-y-propoleo/
+FRE226	ok	https://ecofarma.co/producto/papichulo-en-polvo-cx10-sbs-chontadurol-argininaborojomaca-natural-freshly-natural-freshly/
+FRE057	ok	https://www.hebevital.com.co/product/digestar-fibra-con-psyllium-para-perros-y-gatos-natural-freshly/
+FRE121	ok	https://www.drogueriasanjorge.com/tienda/cuidado-personal/aseo-personal-2/jabon-de-sabila-90gr-freslhy/
+FRE036	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+FRE039	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+FRE214	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT020	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT021	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT022	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT023	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT024	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT031	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT033	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT034	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT035	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT036	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT041	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT050	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT051	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT052	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT054	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT073	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+FIT004	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+FIT016	sin_foto	saludsemillas bloqueó (403/429), sin comprobar
+FIT018	sin_foto	saludsemillas bloqueó (403/429), sin comprobar
+FIT019	sin_foto	saludsemillas bloqueó (403/429), sin comprobar
+FIT020	sin_foto	saludsemillas bloqueó (403/429), sin comprobar
+FIT023	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+FIT025	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+FIT027	sin_foto	saludsemillas bloqueó (403/429), sin comprobar
+FRE027	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+FRE150	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT039	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT040	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT046	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT060	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT063	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT070	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT071	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT072	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT074	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT082	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+BOT084	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+FIT029	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+FIT030	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+FRE164	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+FRE166	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+FRE010	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+FRE025	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+FRE083	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+FRE099	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+FRE137	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+FRE140	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+FRE141	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+FRE142	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+FRE143	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+FRE144	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json
+FRE163	sin_foto	sin foto exacta (mismo envase y presentación) en hebevital, ecofarma, misnaturales, molinatural, estarbien ni mercado.json

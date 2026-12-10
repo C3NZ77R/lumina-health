@@ -1,0 +1,465 @@
+{
+ "codigo": {
+  "resumen": "Auditoría de código en solo lectura; las pruebas se ejecutaron sobre copias en /tmp/claude-1000/-home-camilo-Escritorio-lumina-health/0503655f-d57e-4365-93fa-ff759d84e859/scratchpad. El proyecto cambió mientras auditaba: scripts/sincronizar.py apareció a las 22:23 y a las 22:24 ya había recortado archivos y reescrito subidos.txt, así que también lo audité.\n\nEstado después de ese cambio: 777 filas en los TANDA (6 de prueba), 313 SKU en Dropi según dropi.json, 0 SKU repetidos entre archivos, 0 filas pendientes ya publicadas. Fuera de Dropi y de los archivos quedan 39 códigos: 36 sin precio, NLB040 y 2 códigos con sufijo B. En los archivos revisados antes del cambio no encontré ganancia menor a 3.000, palabras de la lista PROHIBIDAS ni filas públicas que las reglas actuales obligaran a dejar privadas.\n\nLos riesgos principales son cuatro: el filtro de promesas de salud deja pasar frases evidentes; sincronizar.py, tres_fotos.py, precios.py e invima.py aplicar pueden destruir o revertir datos al relanzarlos o ante un fallo; no hay respaldo ni control de versiones; y hay 20 filas pendientes con registro confirmado a las que les falta la leyenda legal.\n\nNo verifiqué: carga real en Dropi, disponibilidad actual de wsrv.nl y dummyimage, contenido visual de las fotos, la descarga de catalogos.py contra las tiendas ni videos/. Al importar auditoria.py desde la copia se reescribió /tmp/_aud.jsonl (efecto propio de ese script).",
+  "hallazgos": [
+   {
+    "titulo": "El filtro de promesas de salud deja pasar frases que afirman curar, tratar o prevenir enfermedades",
+    "gravedad": "critica",
+    "confirmado": true,
+    "evidencia": "scripts/excel_dropi.py:23-25 y 42-43: lista de palabras exactas. Probé errores() sobre una ficha válida anteponiendo texto. 'Estas hierbas curan y tratan la diabetes.' -> []. 'Previenen el cáncer y eliminan toxinas.' -> []. 'Adelgazante que quemagrasa.' -> []. 'Alivia la artritis, controla la hipertensión.' -> []. Solo 'Cura-todo' fue rechazada. auditoria.py:9-11 tiene un patrón más amplio (RECLAMOS) que ningún generador usa para bloquear. Los títulos tampoco se validan (errores() solo mira la descripción); en las filas genéricas privadas hay nombres como FRE021 'Artrisan Antiartritico Blist x20' y FRE207 'Esbelt Alfa Crema Reductora x250gr'. No comprobé que algún texto público actual sea una promesa falsa.",
+    "mejora": "Pasar PROHIBIDAS a raíces con flexiones (cur(a|an|ativo), trat(a|an), previen*, elimin*, adelgaz*, quema.?grasa, alivi*) más nombres de enfermedades con lista de excepciones (advertencias de etiqueta y usos aprobados). Aplicarlo a título y descripción en errores() y en la rama genérica, con asserts para estas cuatro frases."
+   },
+   {
+    "titulo": "sincronizar.py: un dropi.json vacío o parcial borra subidos.txt y vuelve a poner por subir lo ya publicado",
+    "gravedad": "critica",
+    "confirmado": true,
+    "evidencia": "scripts/sincronizar.py:34-35 acepta cualquier dropi.json y la línea 51 hace open('catalogo/subidos.txt','w') sin copia ni comprobación. Prueba en copia con dropi.json = []: 'antes: subidos 313' -> 'en Dropi 0 · por subir (sin contar pruebas) 1083' y 'despues: subidos 0'. Además resucita cientos de filas de salida/viejos como rezagados. El assert de la línea 53 no lo detecta porque compara contra el mismo conjunto vacío. dropi.json sale de leer un registro de conversación (auditoria.py:14-33), así que un listado paginado a medias es posible.",
+    "mejora": "Abortar si dropi.json tiene menos SKU que subidos.txt (salvo bandera explícita), escribir subidos.txt como unión y guardar antes una copia con fecha."
+   },
+   {
+    "titulo": "sincronizar.py resucita filas retiradas conservando PRIVADO=NO y sin revalidar nada",
+    "gravedad": "alta",
+    "confirmado": true,
+    "evidencia": "scripts/sincronizar.py:22-24 y 41: toma todas las salida/viejos/*.xlsx (incluidas TANDA_04C_dudosos y pruebas antiguas) y solo cambia a privado si la fila tiene menos de 3 fotos. No consulta privados.txt, invima.csv, precios ni errores(). Prueba en copia: fila vieja HTY999 pública, añadida a privados.txt -> TANDA_rezagados.xlsx contiene ('HTY999','NO').",
+    "mejora": "Pasar cada rezagado por es_privado(), por el precio actual de productos.csv y por las reglas de texto; excluir lo retirado a propósito."
+   },
+   {
+    "titulo": "sincronizar.py no se puede relanzar con seguridad: falla a medias y sobrescribe los rezagados anteriores",
+    "gravedad": "alta",
+    "confirmado": true,
+    "evidencia": "scripts/sincronizar.py:45-46: assert 'ya existe <copia>' en la segunda sincronización de un mismo archivo. Prueba: 'AssertionError ya existe salida/viejos/TANDA_11_foto_pendiente_02_antes_de_sincronizar.xlsx'; los archivos anteriores en el bucle ya quedan reescritos y subidos.txt sin actualizar. Línea 50: reescribe TANDA_rezagados.xlsx solo con los nuevos; prueba: antes ['FRE216'], después ['ZZZ001'] y FRE216 deja de estar en salida/.",
+    "mejora": "Copias con marca de hora, calcular todo antes de escribir y fusionar los rezagados nuevos con los existentes."
+   },
+   {
+    "titulo": "tres_fotos.py: con la red caída o un fallo de escritura se pierden los archivos por subir",
+    "gravedad": "alta",
+    "confirmado": true,
+    "evidencia": "scripts/aplicar_lotes.py:29-31 se traga todo error de descarga; tres_fotos.py:90-91 trata esos productos como 'caídas' y las líneas 103-104 mueven los originales antes de escribir (106-109). Prueba en copia reconstruida (344 SKU) sin red: 'con fotos 0 · foto pendiente 18', 323 en 'sin foto viva', originales movidos a viejos/ y solo queda TANDA_6a10_foto_pendiente_01. Prueba con OSError al escribir: 'viejos en salida 0 salidas 6a10 0'; al relanzar: 'con fotos 0 · foto pendiente 0', sin error.",
+    "mejora": "Abortar si cae más de un porcentaje mínimo de enlaces, escribir las salidas primero y mover los originales solo al final; abortar si no hay filas de entrada."
+   },
+   {
+    "titulo": "tres_fotos.py descarta productos en silencio y al relanzar pisa las salidas y el registro de descartados",
+    "gravedad": "alta",
+    "confirmado": true,
+    "evidencia": "scripts/tres_fotos.py:97-101 saca 'caidas' y 'malas' sin escribirlas en ningún Excel. Prueba: 3 enlaces fallidos -> 'malas que quedan en algun archivo pendiente: 0 de 3'. En la ejecución real catalogo/lotes/tres_fotos.log reporta 18 'enlace nuevo falló' y TANDA_6a10_3fotos_07 con 5 filas; el archivo se modificó a las 21:56 y tenía 23 (inferencia: se reinsertaron fuera del script). Relanzar sobre el estado actual deja tres_fotos.json con 0 caídas y 0 malas (línea 112). Relanzar con un solo archivo nuevo de pocas fotos reescribió TANDA_6a10_3fotos_01 (de 50 filas a 14) porque la numeración de la línea 107 empieza siempre en 01.",
+    "mejora": "Escribir caídas y malas en un Excel propio, no sobrescribir salidas existentes (sufijo de ejecución) y acumular el JSON."
+   },
+   {
+    "titulo": "tres_fotos.py no vuelve a validar privacidad, INVIMA, precio ni texto al regenerar filas",
+    "gravedad": "alta",
+    "confirmado": true,
+    "evidencia": "scripts/tres_fotos.py:75-85 copia las filas de los Excel viejos y solo cambia fotos (y privado para las sin foto); no llama errores() ni es_privado(). Prueba: BOT087 público añadido a privados.txt; es_privado() hoy -> True, pero la salida regenerada termina con 'públicas 10' sin cambio. En los archivos reales actuales (11 filas públicas) no hallé ningún caso.",
+    "mejora": "Antes de escribir, recalcular PRIVADO con es_privado(), el precio desde productos.csv y pasar las reglas de errores()."
+   },
+   {
+    "titulo": "aplicar_lotes.py empareja revisiones viejas con lotes regenerados: fotos de un producto en la ficha de otro",
+    "gravedad": "alta",
+    "confirmado": true,
+    "evidencia": "scripts/catalogos.py:277 borra y renumera lote_*.json pero deja revisado_*.json; aplicar_lotes.py:83-85 los empareja solo por número y las líneas 96-98 usan índices de candidato. Prueba en copia sin red: revisión que describe 'Utis Cranberry 1100 mg' con un lote_01 cuyo candidato 0 es Garcinia -> ficha 'ficha_lista' con nombre Utis Cranberry y fotos/fuente de https://secure.carulla.com/garcinia-mangostana-healthy-america-60-un-102689204-mp/p. En los 9 pares actuales no hay códigos fuera de su lote. También: el maestro INVIMA solo se guarda al final (línea 133), así que un corte deja fichas escritas con el registro sin anotar y el relanzado las salta (línea 90).",
+    "mejora": "Guardar url y título del candidato en revisado (no el índice) o un identificador de generación en ambos y rechazar si no coincide; borrar o archivar revisado_* al cruzar."
+   },
+   {
+    "titulo": "Un registro sin verificar se puede publicar en el texto si no dice 'INVIMA' ni 'registro sanitario'",
+    "gravedad": "alta",
+    "confirmado": true,
+    "evidencia": "scripts/excel_dropi.py:36 solo busca esas dos expresiones. Con estado sin_verificar, errores() devolvió [] para 'Notificación sanitaria NSOC40268-25CO.', 'Reg. San. SD2021-0004574.' y 'RSA-0012345-2020'. Las dos últimas además sobreviven a aplicar_lotes.descripcion() (aplicar_lotes.py:58). Tampoco se rechaza un segundo número distinto cuando el estado es 'con' (línea 45 solo exige que aparezca el correcto).",
+    "mejora": "Aplicar los patrones invima.FORMATOS a la descripción: rechazar cualquier número que no sea exactamente el registro del maestro con estado 'con'."
+   },
+   {
+    "titulo": "pendientes_foto.py publica descripciones genéricas sin validación ni leyenda legal",
+    "gravedad": "alta",
+    "confirmado": true,
+    "evidencia": "scripts/pendientes_foto.py:87-92: la rama genérica no llama errores() y nunca añade LEY_SD ni LEY_MED; la línea 104 no comprueba texto ni INVIMA. En los archivos actuales, entre productos con estado 'con': 12 con registro SD sin leyenda de suplemento (HTY101, HTY129, FIT011, NTF012, FRE034, FRE141, FRE142, FRE143, FRE150, FRE204, FRE249, FRE254) y 8 con INVIMA/PFM/PFT sin la palabra 'medicamento' (HTY043, FIT009, FUN042, FRE018, FRE037, FRE089, FRE237, y FRE022 en TANDA_6a10_3fotos_06). Todas las TANDA_11 van privadas, pero con palabras de la bodega sin filtro.",
+    "mejora": "Construir la descripción genérica con aplicar_lotes.descripcion() (que ya pone las leyendas) y pasar todas las filas por errores() antes de escribir."
+   },
+   {
+    "titulo": "precios.py deja productos.csv vacío si el archivo tiene una columna extra",
+    "gravedad": "alta",
+    "confirmado": true,
+    "evidencia": "scripts/precios.py:67-70 abre en 'w' (trunca) y luego writerows con CAMPOS fijos; prev.get() (línea 60) conserva columnas desconocidas. Prueba en copia añadiendo 'columna_manual': 'ValueError: dict contains fields not in fieldnames' y wc -l pasa de 1130 a 1 línea. Se pierden nombres, id_dropi, estado y notas. Además las filas que salgan de productos_bodega.csv se eliminan sin aviso.",
+    "mejora": "Escribir a un temporal y usar os.replace, con extrasaction='ignore' o conservando las columnas extra; copia .bak antes."
+   },
+   {
+    "titulo": "Relanzar 'invima.py aplicar' revierte en el maestro 49 productos de 'con' a 'sin_verificar'",
+    "gravedad": "alta",
+    "confirmado": true,
+    "evidencia": "scripts/invima.py:271-291 aplica propuestas.csv (26/11) encima de cualquier fila, sin mirar el estado actual. Prueba en copia: '245 propuestas aplicadas · 260 con · 846 sin_verificar' (antes 309 y 797); 49 filas con->sin_verificar y 61 filas con columnas cambiadas (HTY007, HTY010, HTY011...). No pide confirmación ni guarda copia. cmd_cruzar (línea 263) además sobrescribe propuestas.csv con las marcas 'aceptar'.",
+    "mejora": "No degradar filas que ya estén en 'con' o 'sin' salvo bandera explícita y respaldar invima.csv antes de escribir."
+   },
+   {
+    "titulo": "Los generadores deciden qué está publicado con subidos.txt y archivos en salida/: se duplican productos",
+    "gravedad": "alta",
+    "confirmado": true,
+    "evidencia": "scripts/pendientes_foto.py:65-66 excluye /TANDA_11 al calcular lo hecho: relanzado hoy genera 457 filas y repite HTY002, HTY013 y HTY024 de TANDA_11_PRUEBA_3. excel_dropi.py:170-180 solo salta subidos.txt: hoy regeneraría 87 filas y las 87 ya están en un TANDA pendiente. Antes de la sincronización de las 22:24, subidos.txt tenía 255 códigos frente a 311 SKU en Dropi (58 sin anotar), 58 filas pendientes ya estaban publicadas y un relanzamiento regeneraba 34; sincronizar lo corrigió, pero ningún generador lo consulta ni lo exige.",
+    "mejora": "Una sola función 'ya cubierto' (dropi.json reciente unión subidos.txt unión SKU de todos los TANDA) usada por ambos generadores, que aborte si el listado de Dropi está desactualizado."
+   },
+   {
+    "titulo": "pendientes_foto.py valida después de escribir y mueve archivos antes de saber si terminará",
+    "gravedad": "media",
+    "confirmado": true,
+    "evidencia": "scripts/pendientes_foto.py:98-102 escribe los Excel y las líneas 104-107 hacen los assert. Prueba con HTY002 a 500 de ganancia: AssertionError, pero quedan las TANDA_11 en salida/ con HTY002 a 39500. Líneas 61-62 mueven *sitios_problema a viejos/ antes de leer nada: tras el fallo el archivo ya no estaba. No borra partes TANDA_11 anteriores si ahora hay menos, y los assert desaparecen con python -O.",
+    "mejora": "Validar con comprobaciones explícitas antes de escribir, generar en carpeta temporal y reemplazar al final."
+   },
+   {
+    "titulo": "Archivos pendientes desactualizados frente a la tabla INVIMA",
+    "gravedad": "media",
+    "confirmado": true,
+    "evidencia": "catalogo/invima.csv se modificó a las 21:57; las TANDA_11 son de las 20:08. 43 filas pendientes de productos hoy en estado 'con' no incluyen su número de registro (SIS121, SIS093, SIS127, NMD037, BOT086, BOT089, FIT009, FIT011, NLB004, NTF012...). Ningún script detecta que un Excel es anterior a sus datos.",
+    "mejora": "Regenerar las filas desde los datos actuales justo antes de cada carga y avisar si invima.csv, privados.txt o productos.csv son más nuevos que el Excel."
+   },
+   {
+    "titulo": "El registro tomado de tiendas se acepta como 'con' sin comparar el nombre del producto",
+    "gravedad": "media",
+    "confirmado": true,
+    "evidencia": "scripts/aplicar_lotes.py:50-54 y 117-120 solo exigen registro vigente y titular del laboratorio. Prueba: un registro de 'MELATONINA 3 MG' se acepta para HTY001 (-> True). Hay 24 registros asignados así; 5 están públicos en Dropi. Seis tienen similitud de nombre menor a 0,34 (SIS082, JQN087, NMD034, FUN074, BIO010, BIO011): al leerlos pueden ser nombres genéricos o variedades, así que no confirmé ningún registro equivocado.",
+    "mejora": "Exigir similitud con el producto o la variedad oficial; si no llega, dejar sin_verificar y privado para revisión manual."
+   },
+   {
+    "titulo": "Un registro vencido sigue saliendo público desde excel_dropi.py",
+    "gravedad": "media",
+    "confirmado": true,
+    "evidencia": "scripts/excel_dropi.py:30-55 y 92-93 no miran 'vence'; la regla solo existe en invima.py:97 y el generador no la ejecuta. Prueba con vence 2020-01-01: errores() -> [] y es_privado() -> False. Hoy no hay ningún 'con' vencido y 'invima.py check' pasa.",
+    "mejora": "Rechazar o volver privado en es_privado() si vence es anterior a hoy."
+   },
+   {
+    "titulo": "precios.py interpreta '12.500' como 12 pesos y la regla de ganancia no lo detecta",
+    "gravedad": "media",
+    "confirmado": true,
+    "evidencia": "scripts/precios.py:57 int(float(r['precio_bodega'])). Prueba: '12.500' -> 12 -> precio 3100 con costo real 12500; el assert de la línea 63 pasa porque usa el mismo valor mal leído. El productos_bodega.csv actual no tiene valores con ese formato (0 casos en 1129).",
+    "mejora": "Aceptar solo enteros (o limpiar separadores de miles) y fallar si un precio distinto de 0 es menor que un mínimo razonable."
+   },
+   {
+    "titulo": "Archivos de estado sin respaldo ni control de versiones",
+    "gravedad": "media",
+    "confirmado": true,
+    "evidencia": "La carpeta no es repositorio git y find no halló .bak ni .orig. Se sobrescriben en su sitio: productos.csv (precios.py:67), invima.csv (invima.py:62-67, 291; aplicar_lotes.py:133), subidos.txt (sincronizar.py:51), propuestas.csv (invima.py:263), catalogos.json (catalogos.py:184). Las escrituras no son atómicas. shutil.move a salida/viejos (tres_fotos.py:104, pendientes_foto.py:62) reemplaza homónimos.",
+    "mejora": "git init del proyecto (sin imágenes ni videos) o una función común que copie con fecha y use os.replace."
+   },
+   {
+    "titulo": "Las fotos de las filas pendientes dependen de wsrv.nl y dummyimage.com, y la mayoría llega a 3 con recortes",
+    "gravedad": "media",
+    "confirmado": true,
+    "evidencia": "En las 777 filas actuales: 475 usan dummyimage ('FOTO PENDIENTE', pendientes_foto.py:9) y 290 usan wsrv.nl (tres_fotos.py:17-21). De esas 290, 176 tienen 2 recortes de una sola foto real, 72 tienen 1 recorte y solo 42 tienen 3 fotos distintas, aunque la regla del dueño pide mínimo 3 imágenes. No comprobé si Dropi copia las imágenes o las enlaza; si las enlaza, una caída de esos servicios deja publicaciones sin foto.",
+    "mejora": "Alojar las imágenes finales en almacenamiento propio y contar como imagen válida solo vistas distintas; las 475 filas sin foto real son las candidatas a fotos nuevas."
+   },
+   {
+    "titulo": "auditoria.py escribe un archivo fijo en /tmp al importarse",
+    "gravedad": "baja",
+    "confirmado": true,
+    "evidencia": "scripts/auditoria.py:37-38: open('/tmp/_aud.jsonl','w') a nivel de módulo, con nombre fijo; dos ejecuciones se pisan y cualquier import tiene ese efecto lateral.",
+    "mejora": "Usar io.StringIO o tempfile y mover la autocomprobación bajo __main__."
+   }
+  ]
+ },
+ "invima": {
+  "resumen": "Auditoría en solo lectura de las filas «con» de nivel «tienda» (101) y «marca» (29) de /home/camilo/Escritorio/lumina health/catalogo/invima.csv. Ninguna de las 130 es medicamento «INVIMA ...M», y los 130 números aparecen en catalogo/fuentes/invima_rs_nso_2026-11-26.csv.\n\nMuestra de 32 filas, repartida en 12 laboratorios (3QS no tiene filas tienda/marca): 2 refutadas (NMD015, FRE022) = 6 %; 10 dudosas (HTY115, BOT012, NLB004, NLB032, FUN069, FRE143, FRE165, FIT002, FIT011, NTF012) = 31 %; 20 sin objeción: HTY032, HTY050, SIS065, SIS093, SIS121, JQN079, JQN087, NMD037, BOT056, BOT075, FUN012, FUN044, BIO001, BIO005, BIO011, FRE037, FRE065, FRE150, NTF013, MRL045. En total, 12 de 32 (38 %) no se sostienen sin ver la etiqueta física. La muestra se eligió después de cribar las 130 y priorizó casos sospechosos, así que no es aleatoria y esa tasa no debe extrapolarse (probablemente es un techo). «Sin objeción» significa que registro, nombre o variedad y presentación son compatibles según datos.gov.co, la ficha de tienda o la foto. No es verificación física: en SIS093 no se pudo comprobar la presentación de 3 lb, y SIS121 es de venta con fórmula.\n\nNo revisé a fondo las otras 98 filas. drogueriasanjorge respondió 429 a curl (consulté con WebFetch solo FRE022 y FRE143). No edité nada del proyecto; los temporales quedaron en el scratchpad. Riesgo principal: con_invima da por comprobados registros que la propia lista privados.txt marca como dudosos, y varias de esas referencias ya figuran en subidos.txt.",
+  "hallazgos": [
+   {
+    "titulo": "REFUTADA NMD015 Ferrociton: el registro asignado describe otra composición y la caja imprime otro número",
+    "gravedad": "critica",
+    "evidencia": "invima.csv:379 asigna SD2025-0002469-R1 «con/tienda». datos.gov.co (expediente 20045462): «SUPLEMENTO DIETARIO CON EXTRACTO DE UVA, VITAMINAS C,B1,B3,B6 Y TAURINA», marcas PLUSFITINA, VITAL NUTRI, NUTRICER; ni hierro ni Ferrociton. La tienda citada (https://vidanut.com/producto/ferrociton/) da como composición uva, espinaca, SULFATO FERROSO, vit. C, B1, B2, B6, miel y metilparabeno (sin taurina ni B3). La foto catalogo/imagenes/NMD015/2.jpg imprime «SD2012-0002643», no 0002469; la consulta rsynso like 'SD20%0002643%' en ui32-p9f2 no devolvió nada. privados.txt:107 ya dice «sin ficha oficial; contiene sulfato ferroso, posible medicamento».",
+    "mejora": "Pasar a sin_verificar, no publicar ni mencionar registro y pedir a la bodega foto de la etiqueta física.",
+    "confirmado": true
+   },
+   {
+    "titulo": "REFUTADA FRE022 Artrisan Plus: la caja dice «Suplemento Dietario» y se le asignó un registro fitoterapéutico",
+    "gravedad": "alta",
+    "evidencia": "invima.csv:898 asigna PFM2026-0001900-R1 (datos.gov.co: «FRESHLY ARTRISAN CAPSULAS», fitoterapéutico, principio activo harpagofito, marca «FRESHLY ARTRISAN»). La caja en catalogo/imagenes/FRE022/2.jpg (también 1.webp y 3.jpg) dice «Artisán PLUS ... Suplemento Dietario, 20 cápsulas», categoría incompatible con un PFM. La API de olimpica.com (EAN 7707232092560) publica otro número, RSAD13I24101, que en datos.gov.co es «ALIMENTO A BASE DE ORTIGA, ALCACHOFA Y AJO EN CAPSULAS», Vencido. drogueriasanjorge publica PFM2012-0001900. privados.txt:430: «Sin registro verificado (las tiendas dan números distintos)».",
+    "mejora": "Pasar a sin_verificar hasta tener foto de la cara con el registro.",
+    "confirmado": true
+   },
+   {
+    "titulo": "La tabla marca «con» filas que el propio proyecto tiene retenidas como dudosas, y varias ya están subidas",
+    "gravedad": "alta",
+    "evidencia": "Cruce de invima.csv con privados.txt filtrando motivos con registro|invima|etiqueta|fórmula: 83 de las 309 «con» están retenidas, 65 de ellas entre las 130 tienda/marca. 50 de las 130 figuran en subidos.txt (31 de esas 50 están en privados.txt). Ejemplos: BOT012 (privados:116, subidos:15) «Registro dudoso»; FIT002 (privados:139, subidos:40) «Registro oficial vencido»; HTY115 (privados:7, subidos:210). Algunos motivos del filtro son de composición o dosis, y varios son falsos (ver hallazgo de invima.py:190). `python3 scripts/invima.py check` dice OK con 309 «con» porque no mira privados.txt.",
+    "mejora": "Añadir un estado o columna «por confirmar en etiqueta» que excluya esas filas de con_invima y del conteo entregado, y revisar en el panel de Dropi las ya subidas.",
+    "confirmado": true
+   },
+   {
+    "titulo": "Fotos del catálogo con números de registro distintos, vencidos o inexistentes respecto a la tabla",
+    "gravedad": "alta",
+    "evidencia": "BOT012/3.png imprime «SD2018-00000902-R1» (la tabla dice SD2018-0000382-R1; la consulta 'SD2018-%0000902%' no devuelve nada) y BOT012/1.png dice «Producto fitoterapéutico de uso tradicional... secreción biliar» sobre un envase que atrás dice suplemento dietario. Mi inferencia es que 1-3.png son imágenes generadas o retocadas; son las tres primeras de la ficha, las que toma excel_dropi.py:86-89. FIT002/1.webp imprime RSAV03I1013 (datos.gov.co: Vencido 2023-03-19). FUN069/2.jpg imprime RSA-0009288-2019 (Vencido 2024-12-03, fórmula con chlorella). NMD015/2.jpg imprime SD2012-0002643. BOT012, FIT002 y FUN069 están en subidos.txt. JQN079/2.jpg además tiene texto deformado («excelentse fuetee»).",
+    "mejora": "Revisar el número visible en cada foto contra la tabla antes de publicar; retirar BOT012/1-3 y las fotos con registro vencido.",
+    "confirmado": true
+   },
+   {
+    "titulo": "Productos de venta con fórmula facultativa tratados como publicables (NTF021 saldría público)",
+    "gravedad": "alta",
+    "evidencia": "datos.gov.co k3he-53cu, condicion_venta «CON FORMULA FACULTATIVA» en 7 filas «con»: HTY043, HTY044, SIS029, SIS081, SIS121, FUN068, NTF021. scripts/excel_dropi.py:92-93 es_privado solo fuerza privado si estado distinto de con, si está en privados.txt o si el registro empieza por 'INVIMA'; los PFM con fórmula pasan. NTF021 (invima.csv:701, nivel invima) tiene ficha «ficha_lista», no está en privados.txt ni en subidos.txt. HTY043, SIS081, SIS121 y FUN068 hoy quedan fuera solo por el estado de su ficha.",
+    "mejora": "Traer condicion_venta en `descargar` y excluir (no solo privatizar) todo lo que sea con fórmula.",
+    "confirmado": true
+   },
+   {
+    "titulo": "Bug en invima.py: guarda una sola presentación y marca por expediente y genera dudas falsas",
+    "gravedad": "alta",
+    "evidencia": "scripts/invima.py:190 `extra.setdefault(x[\"expediente\"], x)` conserva solo la primera fila. En los expedientes de filas «con» consultados, 107 de 166 tienen más de una presentación. Motivos falsos en privados.txt: HTY017 y HTY065 («declara blíster», pero hay frasco), FRE101 («solo autoriza frasco», pero hay blíster), FRE186 («lista frasco», pero hay blíster), FRE065 («solo declara blíster», pero hay frasco x50), FUN044 («indica frasco», pero hay blíster). FRE241 («marca Propomielito»): el mismo expediente incluye la marca «PROPOLEO + VITAMINA C MAX FORTE». presentacion_ok() usa el mismo dato recortado y puede devolver «no» sin razón.",
+    "mejora": "Concatenar todas las presentaciones y marcas por expediente, volver a descargar y reevaluar los motivos de privados.txt basados en presentación o marca.",
+    "confirmado": true
+   },
+   {
+    "titulo": "Notas de prueba falsas: la tienda citada no publica el número que la nota le atribuye",
+    "gravedad": "media",
+    "evidencia": "API VTEX de locatelcolombia. Publican el número anterior, no el de la tabla, aunque la nota dice «número publicado en locatelcolombia.com»: HTY032 (SD2013-0002822), HTY051 (SD2013-0002947), HTY053 (SD2013-0002992), HTY104 (SD2011-0002047), HTY115 (SD2013-0002807), BOT005 (SD2013-0003008), FRE037 (PFM2014-0002306). En FRE019 (invima.csv:895) y FRE090 (invima.csv:966) la ficha API no contiene ningún registro ni la palabra INVIMA. FRE090 está en subidos.txt:61 y no en privados.txt. En HTY032, HTY104, HTY115 y FRE037 comprobé que el número viejo es del mismo expediente, así que falla la nota, no necesariamente el registro. FRE065 además cita la ficha de la caja x30 para el frasco x50.",
+    "mejora": "Corregir las notas con el número realmente publicado, guardar copia de la evidencia y dejar FRE019 y FRE090 en sin_verificar hasta tener fuente.",
+    "confirmado": true
+   },
+   {
+    "titulo": "24 filas «marca» no guardan la página de tienda o marca que une el número con el producto",
+    "gravedad": "media",
+    "evidencia": "24 de las 29 filas «marca» tienen como fuente solo https://www.datos.gov.co/...?expediente=N y la nota «registro publicado en la ficha de la tienda» sin decir cuál: HTY007 HTY033 HTY062 HTY063 SIS019 SIS020 SIS044 SIS064 SIS082 SIS130 JQN083 JQN087 NMD034 FUN013 FUN074 NLB027 NLB028 NLB030 MRL025 MRL045 MRL049 BIO010 BIO011 FRE191. datos.gov.co prueba que el registro existe, no que sea ese producto.",
+    "mejora": "Guardar la URL de la tienda o marca como fuente y la consulta oficial en la nota; sin URL, dejar en sin_verificar.",
+    "confirmado": true
+   },
+   {
+    "titulo": "DUDOSA BOT012 Lecitina Botanitas: el registro es de la marca Hilda Strauss",
+    "gravedad": "media",
+    "evidencia": "invima.csv:431 SD2018-0000382-R1; datos.gov.co marca = HILDA STRAUSS únicamente (titular Medick). scripts/invima.py (LABS, entrada BOT) pide «exigir la marca al aceptar». La tienda jardinencantadopasto sí publica ese número; la foto del envase imprime otro (SD2018-00000902-R1).",
+    "mejora": "sin_verificar hasta ver la etiqueta física.",
+    "confirmado": true
+   },
+   {
+    "titulo": "DUDOSA FIT002 V10 y FUN069 Clorofila Plus: registro vigente plausible, pero la etiqueta fotografiada trae el vencido",
+    "gravedad": "media",
+    "evidencia": "FIT002 (invima.csv:510, RSA-0021962-2022): foto con RSAV03I1013, vencido 2023. FUN069 (invima.csv:607, RSA-0034414-2024): funat.co publica ese número como «Clorofixa Plus», la bodega dice «Clorofila Plus» y la foto imprime RSA-0009288-2019, vencido. El stock puede ser de etiqueta vieja. Ambos en subidos.txt.",
+    "mejora": "Pedir a la bodega foto del lote en existencia.",
+    "confirmado": true
+   },
+   {
+    "titulo": "DUDOSA HTY115 Rejuvicare x30 sobres: la cantidad no aparece entre las presentaciones en sachet",
+    "gravedad": "baja",
+    "evidencia": "invima.csv:116. uqkt-7tia (expediente 20054998): sachets en caja por 6, 10, 12, 24 y 36; no 30. El dato abierto es del registro SD2013 anterior a la renovación. La caja en imagenes/HTY115/1.jpg dice «30 Sachets».",
+    "mejora": "Confirmar el registro y la presentación en la etiqueta o en la consulta del CUM/INVIMA actual.",
+    "confirmado": true
+   },
+   {
+    "titulo": "DUDOSAS NLB004 y NLB032: registro de mezcla de suero de leche y almendras para colágenos",
+    "gravedad": "media",
+    "evidencia": "invima.csv:626 y 654, RSA-0031402-2024: «MEZCLA EN POLVO A BASE DE SUERO DE LECHE Y ALMENDRAS CON...» y 36 variedades. hebevital publica el número, pero describe NLB004 como colágeno marino con zinc, calcio, magnesio y D3 y NLB032 como colágeno con biotina, resveratrol y magnesio, sin suero ni almendras (hay variedades 28 y 36 compatibles con los añadidos).",
+    "mejora": "Confirmar ingredientes en la etiqueta; si lleva la base, declarar los alérgenos en la descripción.",
+    "confirmado": false
+   },
+   {
+    "titulo": "DUDOSA FRE143 «OMEGA X 50 OFERTA (2x1)»: el nombre de bodega no identifica el producto",
+    "gravedad": "media",
+    "evidencia": "invima.csv:1018, SD2019-0000438-R1 (marca COLSROL PLUS). Freshly tiene además otros omegas vigentes en el volcado (SD2026-0002902-R1 y SD2013-0002884). La fuente (drogueriasanjorge, vía WebFetch) se titula «Omega 3 Plus 100 Capsulas... Oferta 2x1», declara contenido 200, no da composición y publica SD2007-0000438. No hay ficha ni imágenes en el proyecto.",
+    "mejora": "Pedir foto a la bodega antes de asignar registro.",
+    "confirmado": false
+   },
+   {
+    "titulo": "DUDOSA FRE165 Zin-Cal-Mag: registro genérico que no nombra producto ni minerales",
+    "gravedad": "baja",
+    "evidencia": "invima.csv:1040, RSA-0008725-2019: «ALIMENTO EN POLVO PARA PREPARAR BEBIDA CON PROTEINA DE SOYA, SUERO DE LECHE» con sabores. drogueriaverdeynatural publica el número y una composición con soya y suero más calcio, magnesio, zinc y hierro. Compatible, pero no concluyente.",
+    "mejora": "Confirmar en la etiqueta.",
+    "confirmado": false
+   },
+   {
+    "titulo": "DUDOSAS FIT011 «AMEBACOL» y NTF012 «CLORURO DE MAGNESIO»: el nombre de bodega no coincide con el del registro",
+    "gravedad": "baja",
+    "evidencia": "FIT011 (invima.csv:519, SD2017-0003984): marcas PARESOFF, AMECOL, PARAXNON; la tienda vende «Amecol x 24», no «Amebacol» (composición igual a la del registro). NTF012 (invima.csv:692, SD2019-0004329): registro y tienda son «Cloruro de magnesio + colágeno y vitamina C»; la bodega no menciona colágeno. Ninguna tiene ficha con foto revisada ni está en privados.txt.",
+    "mejora": "Confirmar con foto que son el mismo producto.",
+    "confirmado": false
+   },
+   {
+    "titulo": "Fichas que llaman «suplemento dietario» a un producto cuyo registro asignado es de alimento",
+    "gravedad": "media",
+    "evidencia": "invima.csv tipo alimento (RSA) frente a tipo «suplemento» en catalogo/fichas/BIO004.json y BIO020.json; ambas contienen el texto «suplemento dietario». La descripción de BIO004 cierra con «Este producto es un suplemento dietario...». excel_dropi.py solo valida la leyenda para registros SD, no detecta la contradicción.",
+    "mejora": "Derivar tipo y leyenda del registro y fallar la validación si una ficha RSA/NSA/PSA dice suplemento.",
+    "confirmado": true
+   },
+   {
+    "titulo": "Registros «con» que vencen en menos de 60 días",
+    "gravedad": "baja",
+    "evidencia": "Fecha actual 2026-11-27. FUN026 vence 2026-12-16, FRE018 2026-12-21, SIS016 2026-12-22, SIS092 y BOT025 2027-01-19.",
+    "mejora": "Hacer que check avise con antelación y verificar renovación antes de subirlos.",
+    "confirmado": true
+   }
+  ]
+ },
+ "fotos": {
+  "resumen": "PILOTO: 20 códigos al azar (semilla 20261127, mezclando marcas) de las 491 filas «Tanda 11 sin foto real» de salida/FALTANTES_para_la_bodega.xlsx.\n\nRESULTADO (URL abierta, imagen cargada y distinta por hash; revisión visual de casi todas):\n- Al menos 1 foto: 14/20 (70%). Sin dudas de versión o nombre: 10/20 (50%); las dudas son JQN090, FRE194, FUN008 y FRE149.\n- 3 archivos distintos o más: 7/20 (35%): NMD018, FRE217, JQN034, FRE149, JQN029, FRE044, SIS121. Sin reservas: 5/20 (25%), porque en NMD018 dos de las tres son piezas gráficas y FRE149 puede ser fórmula antigua. Tres archivos no equivalen a tres ángulos: varios son renders casi iguales.\n- Sin foto verificada: 3QS007, NTF017, FRE097, FIT019, NLB042, NLB054. En NTF017, FRE097 y FIT019 la búsqueda muestra tiendas que los ofrecen, pero no pude abrirlas o comprobar la imagen.\n- En 11 de los 14 hallados, el producto ya estaba en los catálogos locales (catalogo/fuentes/catalogos*.json). El primer paso no es buscar en la web sino explotar lo ya bajado. Además hay productos con fotos aprobadas publicados en Dropi con «FOTO PENDIENTE».\n\nFUENTES NUEVAS que no aparecen en catalogo/fuentes ni en scripts y que respondieron: farmawebonline.com (WooCommerce; 3 ángulos de FRE044), baripharma.com (Rapifiber 100 g), nutrinaturalcenter.com (WooCommerce con API; Protect Jaquin), viavida.com.co (NewAss), distribucioneselite.com (Cre-C), farmaexpress.com y tudrogueriavirtual.com (API VTEX funciona; casi siempre 1 foto). tiendanaturistacolombia.com y naturalstores.com.co también son nuevas, pero devolvieron 429 y no quedan verificadas. giravital y dopavita ya figuran en tiendas.json.\n\nMARCAS DIFÍCILES (muestra de 1 o 2 por marca, no concluyente): NT Labs en cápsulas blandas es la peor (0/2; en el catálogo local solo 4 de 35 códigos NLB sin ficha tienen coincidencia completa de nombre). 3Q (EGOCAL no verificado; 7/33) y Botanitas (4/39 localmente, aunque NewAss sí apareció en la web) son difíciles. Jaquin salió muy bien: 5/5 con foto.\n\nCOSTO POR PRODUCTO (estimación, no medido): unas 2 búsquedas, unas 8 a 10 peticiones HTTP, 1 a 2 minutos y 8 a 10 mil tokens. Cruzando primero el catálogo local, estimo la mitad. WebSearch en modo «standard» dio 0/20 páginas del producto exacto; el modo «extended» sí las encontró.\n\nLÍMITES: no escribí nada en el proyecto (solo scratchpad). Otro proceso modificó salida/ y catalogo/auditoria/ hacia las 22:24 mientras auditaba; las cifras de estado son de las 22:33. Intenté por error un WebFetch a google.com; el clasificador lo bloqueó y no lo reintenté. No verifiqué derechos de uso de las fotos ni que la bodega tenga la misma versión de etiqueta.",
+  "hallazgos": [
+   {
+    "titulo": "Productos publicados en Dropi con «FOTO PENDIENTE» aunque tienen ficha lista con 3 imágenes",
+    "gravedad": "critica",
+    "confirmado": true,
+    "evidencia": "scripts/pendientes_foto.py:81 asigna siempre 'imagenes': FOTOS (marcador) a todo lo que no esté en tandas 6-10, y la línea 84 solo reutiliza la descripción de la ficha, nunca sus fotos. catalogo/auditoria/estado_1129.csv (22:24): JQN064, NTF007, NTF019 y SIS017 aparecen «en Dropi» con sin_foto_real=si y fichas ficha_lista con 3 o más imágenes. JQN058, BIO020, BIO023 y FRE028 están en la misma situación, aún en archivo pendiente. Además 20 fichas venta_bajo_formula con 3+ imágenes (HTY001, HTY027, SIS121 entre otras) van con marcador. Descargué las 3 de JQN064, NTF007 y NTF019 y cargan distintas; las de SIS017 también cargan, una como text/plain.",
+    "mejora": "En pendientes_foto.py usar f['imagenes'] cuando la ficha no esté en «revisar» y tenga enlaces válidos; usar el marcador solo como relleno. Revisar visualmente y reemplazar las fotos en Dropi de los 26 códigos «en Dropi» con sin_foto_real=si, empezando por los 4 que ya tienen fotos."
+   },
+   {
+    "titulo": "424 de los 491 «sin foto real» nunca tuvieron ficha aunque el catálogo local tiene candidatos",
+    "gravedad": "alta",
+    "confirmado": true,
+    "evidencia": "Cálculo en solo lectura (python3 -B) con norm, puntaje, cantidades y compatibles de scripts/catalogos.py sobre catalogos*.json, sin logos: 424 sin ficha; con umbral 0,5, 261 tienen candidato y 205 suman 3+ enlaces; con coincidencia de todas las palabras, 143 con candidato y 96 con 3+ enlaces. Causa probable, no comprobada caso por caso: scripts/catalogos.py:265 descarta antes de revisar los productos sin 3 fotos distintas de 600 px o más. Hay falsos positivos posibles y enlaces repetidos.",
+    "mejora": "Generar lotes con mínimo 1 foto (cruzar 45 1, respaldando antes catalogo/lotes porque el script borra lote_*.json), revisar visualmente presentación y versión, y solo después buscar en la web lo restante."
+   },
+   {
+    "titulo": "El catálogo local mezcla presentaciones cuando el título de la tienda no trae tamaño",
+    "gravedad": "alta",
+    "confirmado": true,
+    "evidencia": "FIT027 es de 100 g. La entrada «Rapifiber Fitocol» de drogueriaverdeynatural.com no indica tamaño y su foto muestra 500 g (RapiFiber-Fitocol.webp). La foto de 100 g de baripharma.com describe además otra base (linaza molida) que la de 500 g (salvado de trigo). compatibles() acepta cualquier título sin cantidad. La segunda imagen de esa tienda es el logo del laboratorio.",
+    "mejora": "Exigir lectura visual del contenido neto en la etiqueta antes de aprobar cuando el título no traiga cantidad, y confirmar con la bodega qué Rapifiber de 100 g vende."
+   },
+   {
+    "titulo": "Fichas «sin_fuente» que concluyen que el producto no aparece, y sí aparece",
+    "gravedad": "media",
+    "confirmado": true,
+    "evidencia": "catalogo/fichas/BOT054.json dice que no aparece en ninguna tienda; hay página en misvitaminas.com.co/gel-refrescante-y-humectante-15-gr-newass (dominio ya configurado), en viavida y en tudrogueriavirtual. catalogo/fichas/FUN008.json dice que solo existe Artritend cápsulas; el catálogo local ya tiene la ficha de Falabella «ARTRITEND X 70 GR» con 2 fotos (la etiqueta dice crema).",
+    "mejora": "Buscar por nombre sin espacios y sin exigir la marca en el título (NewAss), y volver a pasar todas las fichas sin_fuente por búsqueda extendida."
+   },
+   {
+    "titulo": "Varias tiendas Shopify responden 429 y no se pudieron verificar",
+    "gravedad": "media",
+    "confirmado": true,
+    "evidencia": "HTTP 429 a 1 petición por segundo y por WebFetch en giravital.com, dopavita.com, naturalstores.com.co, tiendanaturistacolombia.com y saludsemillas.com.co (esta última está en tiendas3.json). Que sea un bloqueo acumulado de la IP es solo hipótesis.",
+    "mejora": "Reintentar otro día con pausas largas y una sola pasada por tienda; no insistir en la misma sesión."
+   },
+   {
+    "titulo": "El sitio oficial de Natural Systems entrega WebP como text/plain",
+    "gravedad": "baja",
+    "confirmado": true,
+    "evidencia": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Cal-Mag-Zinc-Plus-Vitamin-D-x-60-Softgels-vista-frontal.webp responde 200, Content-Type text/plain, bytes RIFF...WEBP. Igual en fotos de SIS012, SIS017, SIS042 y SIS062. No probé si Dropi las rechaza.",
+    "mejora": "Antes de subir, comprobar que Dropi las importe; si no, servirlas por el intermediario de imágenes que ya usa tres_fotos.py."
+   },
+   {
+    "titulo": "NMD018 G-Star x500 g: encontrado, 3 imágenes",
+    "gravedad": "baja",
+    "confirmado": true,
+    "evidencia": "https://naturalmedy.com/g-star-embarazo-y-lactancia/ : 3 archivos: lata frontal (etiqueta 500g), tabla nutricional y pieza publicitaria con madre y bebé. Ya estaba en el catálogo local. Solo 1 es foto de producto.",
+    "mejora": "Usar frontal y tabla; revisar si la pieza publicitaria («Cuidarte es cuidar a tu bebé») es aceptable por riesgo de promesa."
+   },
+   {
+    "titulo": "3QS007 EGOCAL 3Q x900 g: sin foto verificada, 0",
+    "gravedad": "media",
+    "confirmado": false,
+    "evidencia": "WebSearch extended afirma que https://alimenticios3q.com/shop/ lista Egocal vainilla 900 g, pero la API de la tienda devuelve vacío y el HTML de /shop/ no contiene «egocal». No está en catalogos*.json.",
+    "mejora": "Pedir foto a la bodega o revisar el sitio de 3Q en navegador."
+   },
+   {
+    "titulo": "FRE217 Cortilip frasco x60: encontrado, 3 fotos de frasco",
+    "gravedad": "baja",
+    "confirmado": true,
+    "evidencia": "https://www.falabella.com.co/falabella-co/product/146184979/FITOESTEROLES-CORTILIP-CARD-X-60-CAPSULAS (2: frente y reverso) y https://estarbienonline.com/producto/cortilip-controla-niveles-de-colesterol-natural-freshly-capsulas-x-60-unidades/ (1 frente). miproductonatural y naturistavirtual muestran la misma imagen de una caja, no del frasco. Todo en catálogo local.",
+    "mejora": "Usar las 3 del frasco y excluir la caja salvo que la bodega entregue caja."
+   },
+   {
+    "titulo": "NTF017 Kadein gel x60 g: sin foto verificada, 0",
+    "gravedad": "media",
+    "confirmado": false,
+    "evidencia": "La búsqueda muestra https://www.giravital.com/products/naturfar-kadein-gel-60 y https://www.dopavita.com/products/kadein-gel-60-gr (ambas 429). En catálogo local y naturfar.co solo hay 120 g/ml, que no sirve.",
+    "mejora": "Reintentar esas dos tiendas con pausa larga."
+   },
+   {
+    "titulo": "JQN034 Inmuproterquin x50: encontrado, 3 fotos",
+    "gravedad": "baja",
+    "confirmado": true,
+    "evidencia": "https://www.drogueriasanjorge.com/tienda/naturales/inmuproterquin-50caps-jaquin/ , https://drogueriaverdeynatural.com/tienda/inmuproterquin-jaquin-de-francia/ , https://misnaturales.com/tienda/inmunoproterquin-50-caps-jaquin/ : 1 cada una (caja con frasco, caja de lado, caja de frente). La bodega lo escribe «INMUNO PROTERQUIN», la etiqueta dice INMUPROTERQUIN.",
+    "mejora": "Añadir el alias de escritura al cruce."
+   },
+   {
+    "titulo": "FRE097 Gax Off suspensión x360 ml: sin foto verificada, 0",
+    "gravedad": "media",
+    "confirmado": false,
+    "evidencia": "https://www.farmalisto.com.co/dolor-digestivo/14856-comprar-gax-off-freshly-solucion-frasco-con-360-ml-antiflatulento-precio-7707232095318.html da 404; https://naturalstores.com.co/products/gax-off-suspension-x-360ml da 429; el EAN 7707232095318 no está en 5 tiendas VTEX consultadas.",
+    "mejora": "Reintentar naturalstores; si no, pedir foto."
+   },
+   {
+    "titulo": "FIT019 Saw Palmetto Fitocol x60: sin foto verificada, 0",
+    "gravedad": "media",
+    "confirmado": false,
+    "evidencia": "La búsqueda indica que https://saludsemillas.com.co/products/saw-palmetto vende el de Fitocol x60 descrito como homeopático; la página dio 429. Las demás marcas halladas no sirven.",
+    "mejora": "Reintentar y confirmar con la bodega que es homeopático antes de redactar la ficha."
+   },
+   {
+    "titulo": "NLB042 Melatonina Ultrateck x100 NT Labs: no encontrado, 0",
+    "gravedad": "media",
+    "confirmado": true,
+    "evidencia": "https://saludsabor.com/product/melatonina-10-mg-ultrateck/ muestra marca Ultrateck 10 mg x60, sin NT Labs: otra presentación.",
+    "mejora": "Preguntar a la bodega laboratorio y presentación reales; el código podría estar mal atribuido a NT Labs."
+   },
+   {
+    "titulo": "FRE194 Té rojo arándano x300 g: encontrado con duda de sabor, 2 vistas",
+    "gravedad": "media",
+    "confirmado": true,
+    "evidencia": "https://www.falabella.com.co/falabella-co/product/146474421/esbelt-eres-te-rojo-x-300g-natural-freshly (frente y tabla, 300 g) y https://tiendanaturistavital.com/infusiones-y-te/569-te-rojo-polvo-natural-freshly-.html (mismo frente). La etiqueta dice Té Esbelt Rojo con frutos rojos; no dice «arándano».",
+    "mejora": "Confirmar con la bodega que es esta referencia."
+   },
+   {
+    "titulo": "JQN090 Protec AL jarabe x360 ml: encontrado con duda de nombre, 2 fotos",
+    "gravedad": "media",
+    "confirmado": true,
+    "evidencia": "https://nutrinaturalcenter.com/shop/protec-al-x-360-ml/ (titulada PROTEC AL) y https://drogueriaverdeynatural.com/tienda/protect-licopeno-jaquin-de-franc/ . Ambas etiquetas dicen PROTECT, bebida a base de malta, 360 ml, no «jarabe».",
+    "mejora": "Confirmar con la bodega; si es el mismo, describirlo como bebida según la etiqueta."
+   },
+   {
+    "titulo": "FRE149 Propomielito x350 g: encontrado, 3 ángulos, versión dudosa",
+    "gravedad": "media",
+    "confirmado": true,
+    "evidencia": "https://secure.carulla.com/propomielito-natural-freshly-fra-350-g-100690120-mp/p (3 vistas por la API VTEX) y https://drogueriaverdeynatural.com/tienda/propomielito-natural-freshly/ (1). catalogo/fichas/FRE149.json anota que las de Carulla son la fórmula anterior y solo la de Droguería Verde es la de jengibre.",
+    "mejora": "Preguntar a la bodega qué versión despacha y usar solo sus fotos."
+   },
+   {
+    "titulo": "JQN009 Stomatique x360 ml: encontrado, 1 foto",
+    "gravedad": "baja",
+    "confirmado": true,
+    "evidencia": "https://drogueriaverdeynatural.com/tienda/stomatique-jaquin-de-francia/ : 1 foto real de 300x300 px (la otra es logo). Ya estaba en catálogo local; ficha en sin_imagenes.",
+    "mejora": "Aprovecharla como principal y completar con acercamientos o foto de bodega; avisar que es de baja resolución."
+   },
+   {
+    "titulo": "JQN029 Homedol spray x30 ml: encontrado, 4 fotos distintas",
+    "gravedad": "baja",
+    "confirmado": true,
+    "evidencia": "https://jardinencantadopasto.com/producto/homedol-spray-30ml/ (2), https://www.variedadesel47.co/homedol-frasco-x-30-ml-jaquin/ (1 render, igual visualmente al de farmawell) y https://misnaturales.com/tienda/homedol-spray-30-ml-jaquin/ (1). Todas en el catálogo local.",
+    "mejora": "Listo para ficha sin búsqueda adicional."
+   },
+   {
+    "titulo": "FRE044 Cre-C gomas x25 sobres + bombonera: encontrado, 4 fotos",
+    "gravedad": "baja",
+    "confirmado": true,
+    "evidencia": "https://farmawebonline.com/producto/alimentos-y-bebidas/almacen/dulces-y-chocolates/gomitas-cre-c-frutos-tropicales-con-vitaminas-25-sobres/ (3 ángulos) y https://www.olimpica.com/cre-c-gomas-mast-x-25-sob-bombonera-7707232094007-2175904/p (1). El catálogo local solo tenía 12 y 60 unidades.",
+    "mejora": "Agregar farmawebonline.com a las fuentes."
+   },
+   {
+    "titulo": "FIT027 Rapifiber x100 g: encontrado, 1 foto",
+    "gravedad": "baja",
+    "confirmado": true,
+    "evidencia": "https://baripharma.com/producto/rapifiber-2/ : 1 foto, etiqueta Contenido neto 100 g. La de drogueriaverdeynatural es de 500 g y no sirve.",
+    "mejora": "Agregar baripharma.com y confirmar la fórmula con la bodega."
+   },
+   {
+    "titulo": "SIS121 Ginkgo 120 mg x100: encontrado, 3 archivos (ya descargados en el proyecto)",
+    "gravedad": "alta",
+    "confirmado": true,
+    "evidencia": "catalogo/fichas/SIS121.json y catalogo/imagenes/SIS121/ tienen 3; las 3 URL cargan distintas por hash: https://tienda.sistemanatural.com/producto/fitoterapeutico-ginkgo-biloba-120-mg-x-100-softgels/ , https://drogueriaverdeynatural.com/tienda/ginkgo-biloba-natural-systems/ , https://naturistaacosta.com/producto/gingko-biloba-millenium-natural-systems-100-capsulas/ . Aun así salida/TANDA_11_formula_medica.xlsx lleva marcador. No inspeccioné visualmente las tres.",
+    "mejora": "Poner las fotos de la ficha en la tanda; es venta bajo fórmula, mantener privado."
+   },
+   {
+    "titulo": "FUN008 Artritend gel: encontrado como crema 70 g, 2 fotos",
+    "gravedad": "media",
+    "confirmado": true,
+    "evidencia": "https://www.falabella.com.co/falabella-co/product/156878460/cosmeticos-artritend-x-70-gr-funat : frente y reverso; la etiqueta dice Artritend con glucosamina, crema, 70 g. La bodega lo llama gel.",
+    "mejora": "Confirmar con la bodega si «gel» es esta crema antes de usar fotos o registro."
+   },
+   {
+    "titulo": "BOT054 Gel New Ass x15 g: encontrado, 2 fotos coherentes",
+    "gravedad": "media",
+    "confirmado": true,
+    "evidencia": "https://www.misvitaminas.com.co/gel-refrescante-y-humectante-15-gr-newass (tubo y caja) y https://viavida.com.co/producto/gel-newass-x-15-gramos-lab-medick/ (caja). https://www.tudrogueriavirtual.com/newass-gel--humectante-x-15-g-7707336200014/p muestra un tarro de 15 g, envase distinto.",
+    "mejora": "Usar tubo y caja; confirmar envase vigente y descartar el tarro si no corresponde."
+   },
+   {
+    "titulo": "JQN068 Alerovitta spray nasal x30 ml: encontrado, 2 fotos",
+    "gravedad": "baja",
+    "confirmado": true,
+    "evidencia": "https://drogueriaverdeynatural.com/tienda/alerovitta-jaquin-de-francia/ (caja) y https://www.naturalia.com.co/alerovitta-x-30-ml-jaquin-de-francia (caja y frasco). Ambas en el catálogo local; la bodega lo escribe «ALEROVITA».",
+    "mejora": "Cruzar tolerando la doble t y completar la tercera con acercamiento."
+   },
+   {
+    "titulo": "NLB054 Omega 3 NT Labs x90: no encontrado, 0",
+    "gravedad": "media",
+    "confirmado": true,
+    "evidencia": "Sin resultado en dos búsquedas web (una restringida a tiendas naturistas), catálogo local, API de variedadesel47.co, farmaexpress y tudrogueriavirtual.",
+    "mejora": "Pedir foto y ficha a la bodega; no invertir más búsqueda."
+   }
+  ]
+ }
+}

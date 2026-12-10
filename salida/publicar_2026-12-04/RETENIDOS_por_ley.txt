@@ -1,0 +1,54 @@
+HTY079;Saw Palmetto 320mg x60 Sof H.America;registro vencido
+HTY084;Suppress x30 Sof H.America;registro vencido
+HTY089;Vascusur x60 Sof H.America;registro vencido
+SIS099;Resveratrol Complex 325mg x100Cap;registro vencido
+JQN003;Alerhome x30ml Spray Jaquin;registro vencido
+SIS122;Marigold Plant Calendula Gel x100ml;registro vencido
+MRL063;Saw Palmeto Gotas x30ml Mineralin;registro vencido
+MRL019;Nux Vomica Mrl Gotas x30 ml Mineralin;registro vencido
+MRL060;Orcuplamin Gotas x30 ml Mineralin;registro vencido
+HTY102;Wellflex x120 Caplets H.America;venta con fórmula
+HTY103;Wellflex x60 Caplets H.America;venta con fórmula
+HTY114;Nastrogen H.America x60 Sof;venta con fórmula
+HTY118;Rejuvitale x60 Sof H.America;registro vencido
+JQN004;Ansiohome x30ml Spray Jaquin;registro vencido
+JQN006;Artrihome x30ml Spray Jaquin;registro vencido
+JQN028;Hepatoquin x30ml Spray Jaquin;registro vencido
+JQN029;Homedol x30ml Spray Jaquin;registro vencido
+JQN035;Kardiohome x30ml Spray Jaquin;registro vencido
+JQN041;Mujer Plena x30ml Spray Jaquin;registro vencido
+FRE096;Gax Off Suspension x 180ml Freshly;registro vencido
+FRE097;Gax Off Suspension x 360 ml Freshly;registro vencido
+FRE182;BHSN Forte N.Freshly x100 Cap;venta con fórmula
+MRL011;Drosera Mineralin Gotas 30 ml;venta con fórmula
+MRL013;Echinacea Polvo Mineralin 130 g;venta con fórmula
+MRL014;Hamamelis Gotas x30 ml Mineralin;registro vencido
+FRE232;Prostafort Forte X50cap 160mg Freshly;registro vencido
+FUN037;Urifin Vira Vira Got x60ml Funat;registro vencido
+HTY001;Alive H.America x60 Sof;venta con fórmula
+HTY027;Echinacea 250mg H.America x100 Cap;venta con fórmula
+SIS077;Glucosamina+Condroitina MNS x100 Cap;venta con fórmula
+SIS081;Ginkgo Biloba 60mg x100 Sof N.Systems;venta con fórmula
+SIS110;St John's Wort 300mg MNS x60 Caps;venta con fórmula
+SIS025;Echinacea 250mg MNS x60 Softgels;venta con fórmula
+SIS031;Glucosamina+Condroitina MNS x60 Cap;venta con fórmula
+HTY039;Garlic 1500mg H.America x100 Sof;venta con fórmula
+HTY041;Ginkgo Biloba 60mg H.America x100 Sg;venta con fórmula
+HTY044;Ginkgo Biloba 80mg H.America x90 Sg;venta con fórmula
+HTY045;Ginseng 420 mg H.America x 60 Sof;advertencias erradas
+SIS029;Ginkgo Biloba 60mg MNS x60 Softgels;venta con fórmula
+FUN032;Purveg Polvo Funat Sobre x 13 g;advertencias erradas
+MRL001;Agnus Gotas x30 ml Mineralin;registro vencido
+HTY043;Ginkgo Biloba 80mg x60 Sof H.America;venta con fórmula
+SIS051;Saw Palmetto 320mg MNS x60 Softgels;venta con fórmula
+SIS071;Saw Palmetto 320mg MNS x100 Softgels;venta con fórmula
+SIS073;Melatonina 3mg x60 Sof N.Systems;venta con fórmula
+NTF021;Laxplux Naturfar 8 tabletas;venta con fórmula
+FUN068;Hierba San Juan Gotas x25ml Funat;venta con fórmula
+HTY042;Ginkgo Biloba 60mg H.America x60 Sg;venta con fórmula
+SIS121;Ginkgo Biloba 120mg MNS x100 Sof;venta con fórmula
+HTY082;St Johns Wort 300mg H.America x100 Cap;venta con fórmula
+HTY056;Melatonina 3 mg H.America x 120 Sof;medicamento
+HTY069;P-Natal DHA H.America x 60 Sof;medicamento
+HTY125;Vitamina D3 5000 H.America x 100 Sof;medicamento
+HTY061;Neo Veins H.America x 30 Sof;medicamento

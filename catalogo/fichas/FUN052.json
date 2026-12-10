@@ -1,0 +1,43 @@
+{
+  "codigo": "FUN052",
+  "nombre": "Esencia Floral Sin Vértigo Funat gotas 25 ml",
+  "presentacion": "Frasco x 25 ml en gotas",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Esencia floral Sin Vértigo de la marca Funat, preparación floral presentada en gotas.\nPresentación: frasco por 25 ml.\nComposición: esencia natural extraída de flores silvestres.\nModo de uso: tomar 4 gotas, 4 veces al día, directamente en la boca o diluidas en agua. Mantener bajo la lengua unos segundos antes de tragar.\nCondición de venta: producto de venta libre.\nAdvertencias: seguir las instrucciones contenidas en la etiqueta del producto.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/sin-vertigo-esencia-floral-funat/",
+    "https://miproductonatural.com/product/esencia-floral-sin-vertigo-x-25-ml-funat/",
+    "https://naturistavirtual.com/producto/esencia-floral-sin-vertigo-x-25-ml-funat/",
+    "https://naturistaacosta.com/producto/esencia-floral-sin-vertigo-25-ml-funat/",
+    "https://vidanut.com/producto/sin-vertigo-25ml-funat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/06/Sin-Vertigo-Esencia-Floral-25ml-Funat.png",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/sin-vertigo-esencia-floral-funat/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://miproductonatural.com/wp-content/uploads/2026/06/esencia-floral-sin-vertigo-25-ml.jpg",
+      "pagina": "https://miproductonatural.com/product/esencia-floral-sin-vertigo-x-25-ml-funat/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/08/Esencia-floral-Sin-Vertigo-25-ml-Funat.png",
+      "pagina": "https://naturistaacosta.com/producto/esencia-floral-sin-vertigo-25-ml-funat/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-03-at-3.52.16-PM-2.jpeg",
+      "pagina": "https://vidanut.com/producto/sin-vertigo-25ml-funat/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

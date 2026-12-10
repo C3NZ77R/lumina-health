@@ -1,0 +1,41 @@
+{
+  "codigo": "FRE216",
+  "nombre": "Milivit Vinagre de Manzana Natural Freshly x50 gomas",
+  "presentacion": "Empaque x 50 gomas",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Milivit Vinagre de Manzana en gomitas, un producto de la marca Natural Freshly para consumir vinagre de manzana en forma de goma, sin su sabor fuerte tradicional.\nPresentación: 50 gomas.\nComposición: vinagre de manzana, sabor artificial a manzana verde y clorofila.\nModo de uso: 2 gomas al día.\nAdvertencias: uso indicado para personas mayores de 18 años.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/145414825/MILIVIT-VINAGRE-DE-MANZANA-X-50-GOMAS",
+    "https://molinatural.com/producto/vinagre-de-manzana-milvit-50-gomas-natural-freshly/",
+    "https://naturistaacosta.com/producto/vinagre-de-manzana-milvit-50-gomas-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/145414828_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/145414825/MILIVIT-VINAGRE-DE-MANZANA-X-50-GOMAS"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://molinatural.com/wp-content/uploads/2025/07/Vinagre-de-Manzana-Milvit-50-Gomas-Natural-Freshly.png",
+      "pagina": "https://molinatural.com/producto/vinagre-de-manzana-milvit-50-gomas-natural-freshly/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/145414828_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/145414825/MILIVIT-VINAGRE-DE-MANZANA-X-50-GOMAS"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/11/Vinagre-de-Manzana-Milvit-50-Gomas-Natural-Freshly.png",
+      "pagina": "https://naturistaacosta.com/producto/vinagre-de-manzana-milvit-50-gomas-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

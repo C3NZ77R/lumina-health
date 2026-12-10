@@ -1,0 +1,35 @@
+{
+  "codigo": "HTY061",
+  "nombre": "Neo Veins 500 mg Healthy America x 30 Softgels",
+  "presentacion": "Caja x 30 softgels",
+  "tipo": "medicamento",
+  "registro": "INVIMA 2015M-0016530",
+  "descripcion": "Medicamento en cápsulas blandas (softgels) de la marca Healthy America: Neo Veins, diosmina + hesperidina.\n\nPresentación: caja x 30 cápsulas blandas.\n\nComposición: cada cápsula blanda contiene 500 mg de fracción flavonoica purificada (diosmina 90 % + hesperidina 10 %), equivalentes a 450 mg de diosmina y 50 mg de hesperidina.\n\nModo de uso: tomar una (1) cápsula blanda cada 12 horas. Vía de administración: oral.\n\nAdvertencias: consulte a su médico antes de utilizar este producto y evite automedicarse. No consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños. Conservar en su envase original, protegido de la luz y el calor, a temperatura inferior a 30 °C.\n\nRegistro sanitario INVIMA: INVIMA 2015M-0016530\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/132593484/x",
+    "https://www.locatelcolombia.com/751273778744-neo-veins-500mg-x-30-capsulas/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/334172/x.jpg",
+      "pagina": "https://www.locatelcolombia.com/751273778744-neo-veins-500mg-x-30-capsulas/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/132593485_01/public",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/132593484/x"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/132593485_02/public",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/132593484/x"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "No se incluyó indicación terapéutica: ninguna fuente confiable la trae textual. invima.csv no trae fecha de vencimiento del registro."
+}

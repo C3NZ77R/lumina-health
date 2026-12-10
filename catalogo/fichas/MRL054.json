@@ -1,0 +1,30 @@
+{
+  "codigo": "MRL054",
+  "nombre": "Gel Corporal Humectante Aloe Vera Compuesto Mineralin 120 g",
+  "presentacion": "Gel de 120 g",
+  "tipo": "cosmetico",
+  "registro": "NSOC39772-25CO",
+  "descripcion": "Gel corporal humectante de aloe vera compuesto, de la marca Mineralin.\nPresentación: gel de 120 g.\nComposición declarada: aloe vera, alantoína, castaño de indias, sulfato de cobre y ácido salicílico.\nModo de uso: aplicar cantidad suficiente después del baño o a cualquier hora del día, con movimientos circulares suaves hasta que se absorba suavemente.\n\nNotificación sanitario INVIMA: NSOC39772-25CO",
+  "fuentes_descripcion": [
+    "https://www.misvitaminas.com.co/aloe-vera-compuesta-gel-120-gr-mineralin",
+    "https://tu.mineralin.com.co/producto/gel-de-aloe-vera-colapsible-120-g/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://cdnx.jumpseller.com/mis-vitaminas/image/73279558/Aloe_Vera_Compuesta_Gel_120_gr_Mineralin_Mis_Vitaminas_Producti.webp",
+      "pagina": "https://www.misvitaminas.com.co/aloe-vera-compuesta-gel-120-gr-mineralin"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://tu.mineralin.com.co/wp-content/uploads/2020/08/WhatsApp-Image-2026-10-29-at-6.00.23-PM-Photoroom.png",
+      "pagina": "https://tu.mineralin.com.co/producto/gel-de-aloe-vera-colapsible-120-g/"
+    }
+  ],
+  "peso_kg": 0.18,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

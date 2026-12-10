@@ -1,0 +1,657 @@
+[
+ {
+  "codigo": "JQN016",
+  "incluir": true,
+  "candidatos": [
+   1,
+   2,
+   4
+  ],
+  "imagenes_excluir": [
+   "jaquin-de-francia-productos.png"
+  ],
+  "nombre": "Damianax Esencia Floral Spray 30 ml Jaquin",
+  "nombre_corto": "Damianax Spray 30 ml Jaquin",
+  "presentacion": "Spray 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Damianax de Jaquin de Francia. Esencia floral en spray oral.\nPresentación: frasco en spray por 30 ml.\nComponentes: Agnus castus, Yohimbe, Damiana, Cimicifuga, Epimedium sagittatum y Panax ginseng.\nConsérvese en ambiente fresco y seco, sin exponerlo a temperaturas superiores a 30 °C. Manténgase alejado de equipos eléctricos.\nPara más información consulte a su médico o especialista.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "JQN017",
+  "incluir": false,
+  "motivo": "El único candidato es 'Depresionuss'; no coincide el nombre con 'Depresión y Duelos'."
+ },
+ {
+  "codigo": "JQN018",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Kit Desintoxaquin Spray 90 ml Jaquin",
+  "nombre_corto": "Kit Desintoxaquin 90 ml Jaquin",
+  "presentacion": "Kit de 3 frascos en spray, 90 ml",
+  "tipo": "desconocido",
+  "descripcion": "Kit Desintoxaquin de Jaquin de Francia. Esencias florales en spray sublingual.\nPresentación: kit de 3 frascos, 90 ml en total: Gastropatique, Hepatoquin y Uropatique.\nComposición declarada: esencia floral, silimarina, alcachofa, caléndula, aloe vera y Berberis vulgaris.\nModo de uso: mezclar 8 sprays de cada producto en una botella con 500 ml de agua y consumir durante el día. Antes de usar, agitar cada envase golpeando contra la palma de la mano.\nAdvertencias: manténgase fuera del alcance de los niños. No usar en caso de hipersensibilidad a los componentes de las plantas. No consumir en estado de embarazo y lactancia.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.35,
+  "largo_cm": 13,
+  "ancho_cm": 5,
+  "alto_cm": 12
+ },
+ {
+  "codigo": "JQN019",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Disnehome Spray 30 ml Jaquin",
+  "nombre_corto": "Disnehome Spray 30 ml Jaquin",
+  "presentacion": "Spray 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Disnehome de Jaquin de Francia. Esencia floral en spray sublingual.\nPresentación: frasco en spray por 30 ml.\nComponentes: Grindelia robusta, Drosera, Lobelia inflata y Carapichea ipecacuanha.\nModo de uso: aplicar 4 puff debajo de la lengua 3 veces al día (mañana, tarde y noche), preferiblemente con el estómago vacío o antes de cada comida. Conservar el producto en un lugar fresco y seco.\nAdvertencias: no consumir en caso de hipersensibilidad a alguno de sus componentes. Mujeres embarazadas o en lactancia deben consultar previamente con un profesional de la salud.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "JQN021",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "jaquin-de-francia-productos.png"
+  ],
+  "nombre": "Enzydophilus 50 Cápsulas Jaquin",
+  "nombre_corto": "Enzydophilus 50 Cápsulas Jaquin",
+  "presentacion": "Caja por 50 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Enzydophilus de Jaquin de Francia. Suplemento dietario en cápsulas.\nPresentación: caja por 50 cápsulas.\nComposición: gránulos con recubrimiento entérico de Lactobacillus acidophilus, papaína, bromelina, fructooligosacáridos e inulina.\nModo de uso: tomar una (1) cápsula después de cada comida (3 veces al día).\nAdvertencias: este producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "JQN023",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "jaquin.png"
+  ],
+  "nombre": "Gastropatique Spray 30 ml Jaquin",
+  "nombre_corto": "Gastropatique Spray 30 ml Jaquin",
+  "presentacion": "Spray 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Gastropatique de Jaquin de Francia. Esencia floral en spray sublingual.\nPresentación: frasco en spray por 30 ml.\nComposición: Aloe vera, Calendula officinalis, Citrullus colocynthis e Hydrastis; alcohol al 18,5% v/v c.s.p.\nModo de uso: aplicar 4 puff debajo de la lengua 3 veces al día (mañana, tarde y noche), preferiblemente con el estómago vacío o antes de cada comida.\nConservar el producto en un lugar fresco y seco.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "JQN025",
+  "incluir": false,
+  "motivo": "Sin composición ni datos suficientes para 350 caracteres honestos."
+ },
+ {
+  "codigo": "JQN026",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "jaquin-de-francia-productos.png"
+  ],
+  "nombre": "Glucopatique Spray 30 ml Jaquin",
+  "nombre_corto": "Glucopatique Spray 30 ml Jaquin",
+  "presentacion": "Spray 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Glucopatique de Jaquin de Francia. Esencia floral en spray sublingual.\nPresentación: frasco en spray por 30 ml.\nComposición: Eugenia caryophyllata, Helianthus annuus, Nasturtium officinale, Syzygium jambos y Vaccinium myrtillus.\nModo de uso: aplicar 4 puff debajo de la lengua 3 veces al día (mañana, tarde y noche), preferiblemente con el estómago vacío o antes de cada comida.\nConservar el producto en un lugar fresco y seco.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "JQN030",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Homelmin Spray 30 ml Jaquin",
+  "nombre_corto": "Homelmin Spray 30 ml Jaquin",
+  "presentacion": "Spray 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Homelmin de Jaquin de Francia. Producto de origen natural en spray sublingual.\nPresentación: frasco en spray por 30 ml.\nModo de uso: aplicar 4 puff debajo de la lengua 3 veces al día (mañana, tarde y noche), preferiblemente con el estómago vacío o antes de cada comida, durante una semana; suspender una semana y continuar a la semana siguiente.\nConservar el producto en un lugar fresco y seco.\nAdvertencias: no consumir en caso de hipersensibilidad a alguno de sus componentes. Mujeres embarazadas o en lactancia deben consultar previamente con un profesional de la salud.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "JQN036",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Kit Kardoproterquin 3 Sprays 90 ml Jaquin",
+  "nombre_corto": "Kit Kardoproterquin 3x30 ml Jaquin",
+  "presentacion": "Kit de 3 sprays de 30 ml (90 ml)",
+  "tipo": "desconocido",
+  "descripcion": "Kit Kardoproterquin de Jaquin de Francia. Combina tres esencias en spray sublingual.\nPresentación: kit de 3 sprays de 30 ml cada uno (90 ml en total).\nContenido del kit: Kardiohome Essence, Hepatoquin Essence y Lipidostique Essence.\nModo de uso: aplicar de 2 a 4 pulverizaciones de cada esencia directamente en la boca, dos veces al día, o según indicación del especialista.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.35,
+  "largo_cm": 13,
+  "ancho_cm": 5,
+  "alto_cm": 12
+ },
+ {
+  "codigo": "JQN037",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2,
+   4
+  ],
+  "imagenes_excluir": [
+   "jaquin-de-francia-productos.png"
+  ],
+  "nombre": "Lecutique Esencia Floral Spray 30 ml Jaquin",
+  "nombre_corto": "Lecutique Spray 30 ml Jaquin",
+  "presentacion": "Spray 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Lecutique (Le Cutique) de Jaquin de Francia. Esencia floral en spray.\nPresentación: frasco en spray por 30 ml.\nComposición: Calendula officinalis, Avena sativa, Prunus cerasifera y Croton tiglium.\nLaboratorio: Jaquin de Francia.\nConservar el producto en un lugar fresco y seco.\nLa información facilitada es solo para el conocimiento general del producto.\nPara más información consulte a su médico o especialista.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "JQN038",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Lipidostique Spray 30 ml Jaquin",
+  "nombre_corto": "Lipidostique Spray 30 ml Jaquin",
+  "presentacion": "Spray 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Lipidostique de Jaquin de Francia. Esencia en spray sublingual.\nPresentación: frasco en spray por 30 ml.\nComposición: cártamo, alcachofa, pomarrosa, linaza, cebolla, flor de Jamaica y cardo mariano.\nModo de uso: aplicar 4 puff debajo de la lengua 3 veces al día (mañana, tarde y noche), preferiblemente con el estómago vacío o antes de cada comida.\nConservar el producto en un lugar fresco y seco.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "JQN042",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Kit Neutraneuraquin Spray 80 ml Jaquin",
+  "nombre_corto": "Kit Neutraneuraquin 80 ml Jaquin",
+  "presentacion": "Kit en spray, 80 ml",
+  "tipo": "desconocido",
+  "descripcion": "Kit Neutraneuraquin de Jaquin de Francia. Kit de productos complementarios en spray.\nPresentación: kit en spray de 80 ml.\nContenido del kit: Ansiohome Essence, Rescate y Somniaquin.\nModo de uso:\nAnsiohome Essence: 4 sprays en ayunas y repetir a las 10:00 a. m.\nRescate: 4 sprays a las 4:00 p. m. y repetir a las 5:30 p. m.\nSomniaquin: 4 sprays 1 hora antes de acostarse.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.35,
+  "largo_cm": 13,
+  "ancho_cm": 5,
+  "alto_cm": 12
+ },
+ {
+  "codigo": "JQN043",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "imagenes_excluir": [
+   "jaquin-de-francia-productos.png"
+  ],
+  "nombre": "Nutricerboquin 50 Cápsulas Jaquin",
+  "nombre_corto": "Nutricerboquin 50 Cápsulas Jaquin",
+  "presentacion": "Frasco por 50 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Nutricerboquin de Jaquin de Francia. Suplemento dietario en cápsulas.\nPresentación: frasco por 50 cápsulas.\nComposición: Vitis vinifera (concentrado de uva equivalente a polifenoles 15 mg), lecitina de soya en polvo, omega 6, palmitato de ascorbilo, pantotenato de calcio, vitamina B3, polinicotinato de cromo y L-carnitina.\nModo de uso: 2 cápsulas con el desayuno y 2 cápsulas con el almuerzo.\nAdvertencias: este producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada. Manténgase fuera del alcance de los niños. Puede causar hipersensibilidad. No consumir en estado de embarazo y lactancia.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "JQN045",
+  "incluir": false,
+  "motivo": "Sin composición ni datos suficientes para 350 caracteres honestos."
+ },
+ {
+  "codigo": "JQN053",
+  "incluir": false,
+  "motivo": "Composición cortada en el texto y cápsulas/tabletas ambiguas; datos insuficientes."
+ },
+ {
+  "codigo": "JQN056",
+  "incluir": false,
+  "motivo": "Composición solo 'típica' (no confirmada); datos insuficientes."
+ },
+ {
+  "codigo": "JQN058",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "jaquin-de-francia-productos.png"
+  ],
+  "nombre": "Sinustique Spray 30 ml Jaquin",
+  "nombre_corto": "Sinustique Spray 30 ml Jaquin",
+  "presentacion": "Spray 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Sinustique de Jaquin de Francia. Esencia floral en spray sublingual.\nPresentación: frasco en spray por 30 ml.\nComposición: Allium cepa, Eucalyptus e Hydrastis.\nModo de uso: aplicar 4 puff debajo de la lengua 3 veces al día (mañana, tarde y noche), preferiblemente con el estómago vacío o antes de cada comida.\nConservar el producto en un lugar fresco y seco.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "JQN060",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "jaquin-de-francia-productos.png"
+  ],
+  "nombre": "Somniaquin Spray 30 ml Jaquin",
+  "nombre_corto": "Somniaquin Spray 30 ml Jaquin",
+  "presentacion": "Spray 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Somniaquin de Jaquin de Francia. Esencia floral en spray sublingual.\nPresentación: frasco en spray por 30 ml.\nComposición: Chamomilla, Avena sativa, Passiflora, Hypericum perforatum y Valeriana; alcohol al 18,5%.\nModo de uso: aplicar 4 puff debajo de la lengua una (1) hora antes de dormir.\nRecomendaciones: conservar en un lugar fresco y seco, evitar la exposición directa al sol, mantener fuera del alcance de los niños y no usar si el sello o el envase presentan alteraciones.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "JQN061",
+  "incluir": false,
+  "motivo": "Dosis infantil contradictoria (cucharada vs cucharadita) y datos insuficientes."
+ },
+ {
+  "codigo": "JQN062",
+  "incluir": true,
+  "candidatos": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "jaquin-de-francia-productos.png"
+  ],
+  "nombre": "Traumatoquin Spray 30 ml Jaquin",
+  "nombre_corto": "Traumatoquin Spray 30 ml Jaquin",
+  "presentacion": "Spray 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Traumatoquin de Jaquin de Francia. Esencia floral en spray.\nPresentación: frasco en spray por 30 ml.\nComposición: Aconitum napellus, Arnica montana, Bellis perennis, Calendula officinalis, Hypericum perforatum y Matricaria chamomilla.\nLaboratorio: Jaquin de Francia.\nConservar el producto en un lugar fresco y seco.\nPara más información consulte a su médico o especialista.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "JQN064",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "jaquin-de-francia-productos.png"
+  ],
+  "nombre": "Uropatique Spray 30 ml Jaquin",
+  "nombre_corto": "Uropatique Spray 30 ml Jaquin",
+  "presentacion": "Spray 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Uropatique de Jaquin de Francia. Esencia floral en spray sublingual.\nPresentación: frasco en spray por 30 ml.\nComposición: Berberis vulgaris, Urtica urens, Taraxacum officinale y Vaccinium myrtillus.\nModo de uso: aplicar 4 puff debajo de la lengua 3 veces al día (mañana, tarde y noche), preferiblemente con el estómago vacío o antes de cada comida.\nConservar el producto en un lugar fresco y seco.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "JQN065",
+  "incluir": false,
+  "motivo": "Candidatos son 'Varón Vital', no 'Virion Vital'."
+ },
+ {
+  "codigo": "JQN069",
+  "incluir": false,
+  "motivo": "Candidatos con 30 ml sin composición (datos insuficientes); los demás no declaran cantidad o son otro producto."
+ },
+ {
+  "codigo": "JQN072",
+  "incluir": false,
+  "motivo": "Ningún candidato declara kit de 3 frascos en gotas."
+ },
+ {
+  "codigo": "JQN077",
+  "incluir": false,
+  "motivo": "Candidatos son polvo o bisglicinato; ninguno es citrato en 60 cápsulas."
+ },
+ {
+  "codigo": "JQN079",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "jaquin-de-francia-productos.png"
+  ],
+  "nombre": "Citramag Citrato de Magnesio y Potasio Polvo 300 g Jaquin",
+  "nombre_corto": "Citramag Magnesio+Potasio 300 g Jaquin",
+  "presentacion": "Polvo 300 g",
+  "tipo": "alimento",
+  "descripcion": "Citramag de Jaquin de Francia. Mezcla en polvo de frutas con citrato de magnesio y citrato de potasio.\nPresentación: polvo por 300 g (30 porciones).\nComposición: citrato de magnesio 2.646 mg, citrato de potasio 1.567 mg y fruta micropulverizada de mango, papaya y piña.\nModo de uso: consumir 1 cucharada en 1 vaso de agua caliente, 1 vez al día.\nAdvertencias: no consumir en caso de hipersensibilidad a alguno de sus componentes. Mujeres embarazadas o en lactancia deben consultar previamente con un profesional de la salud.",
+  "registro": "RSA-0027875-2023",
+  "venta_formula": false,
+  "peso_kg": 0.45,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 15
+ },
+ {
+  "codigo": "JQN081",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "jaquin-de-francia-productos.png"
+  ],
+  "nombre": "Plenax Íntimo Gel 120 g Jaquin",
+  "nombre_corto": "Plenax Íntimo Gel 120 g Jaquin",
+  "presentacion": "Gel 120 g",
+  "tipo": "cosmetico",
+  "descripcion": "Plenax Íntimo de Jaquin de Francia. Gel íntimo de uso externo.\nPresentación: gel por 120 g.\nIngredientes: Turnera diffusa leaf extract, lactic acid, hydroxyethyl cellulose, glycerin, disodium phosphate, sodium phosphate, 2-phenoxyethanol, sodium saccharin, flavor, water.\nModo de uso: aplicar en la zona íntima (zona vulvar) con ligeros masajes.\nAdvertencias: si observa irritación o reacción desfavorable, suspenda su uso.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.18,
+  "largo_cm": 6,
+  "ancho_cm": 4,
+  "alto_cm": 17
+ },
+ {
+  "codigo": "JQN083",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Curkama Cúrcuma y Pimienta Negra Polvo 170 g Jaquin",
+  "nombre_corto": "Curkama Cúrcuma Polvo 170 g Jaquin",
+  "presentacion": "Polvo 170 g",
+  "tipo": "alimento",
+  "descripcion": "Curkama (Cúrkuma) de Jaquin de Francia. Alimento en polvo a base de frutas, cúrcuma y pimienta negra.\nPresentación: polvo por 170 g.\nComposición destacada: cúrcuma, pimienta negra y mezcla de frutas en polvo.\nSabor: idéntico al natural a flor de caléndula.\nUso: producto en polvo para integrar a la rutina diaria, como complemento dentro de una alimentación balanceada y hábitos saludables.",
+  "registro": "NSA-0015007-2023",
+  "venta_formula": false,
+  "peso_kg": 0.3,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "JQN087",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "jaquin.png"
+  ],
+  "nombre": "Relacha Roja Remolacha en Polvo 200 g Jaquin",
+  "nombre_corto": "Relacha Roja Polvo 200 g Jaquin",
+  "presentacion": "Polvo 200 g",
+  "tipo": "alimento",
+  "descripcion": "Relacha Roja de Jaquin de Francia. Alimento en polvo a base de remolacha (beet root), frutas, hortalizas y FOS (fructooligosacáridos).\nPresentación: polvo por 200 g (13 porciones).\nComposición: remolacha, mora, açaí berry, borojó, chontaduro, flores de caléndula y arándano rojo.\nSabor: idéntico al natural a flor de caléndula.\nModo de uso: se disuelve en agua o en la bebida de preferencia; también puede consumirse en jugos o batidos.",
+  "registro": "NSA-0015007-2023",
+  "venta_formula": false,
+  "peso_kg": 0.3,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "JQN088",
+  "incluir": false,
+  "motivo": "Sin modo de uso ni advertencias en candidatos válidos (el otro declara 500 mg); datos insuficientes."
+ },
+ {
+  "codigo": "JQN091",
+  "incluir": true,
+  "candidatos": [
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "GelynaQuin ADV Colágeno Hidrolizado 200 g Jaquin",
+  "nombre_corto": "GelynaQuin ADV Colágeno 200 g Jaquin",
+  "presentacion": "Tarro 200 g",
+  "tipo": "alimento",
+  "descripcion": "GelynaQuin ADV de Jaquin de Francia. Alimento en polvo con colágeno hidrolizado.\nPresentación: tarro por 200 g (aproximadamente 13 porciones).\nComposición destacada: colágeno hidrolizado, extracto de cereza acerola, uva, semillas de uva, cúrcuma y pimienta negra.\nSabor: natural a cereza.\nModo de uso: disolver una porción (1 medida o 2 cucharadas) en un vaso de agua o jugo natural. Consumir una o dos veces al día, preferiblemente en ayunas o antes de dormir.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.3,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "JQN096",
+  "incluir": false,
+  "motivo": "Composición genérica sin cantidades ni uso; datos insuficientes."
+ },
+ {
+  "codigo": "JQN097",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "SMB Magnesio NAD+ Glutatión Polvo 150 g Jaquin",
+  "nombre_corto": "SMB Magnesio NAD+ Glutatión 150g Jaquin",
+  "presentacion": "Polvo 150 g",
+  "tipo": "alimento",
+  "descripcion": "SMB Magnesio NAD+ Glutatión de Jaquin de Francia. Alimento en polvo.\nPresentación: polvo por 150 g (15 porciones).\nComposición: citrato de magnesio, L-cisteína, ácido glutámico, glicina, vitamina B3 (niacinamida) y vitamina C.\nSabor: naranja-piña.\nLa L-cisteína, el ácido glutámico y la glicina son aminoácidos; la niacinamida es una forma de vitamina B3. El producto se presenta como complemento de una alimentación equilibrada.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 12
+ },
+ {
+  "codigo": "JQN101",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "bisglicinato-de-magnesio-en-polvo-jaquin-de-francia-x-300-g-sabor-a-pina-informa"
+  ],
+  "nombre": "Bisgly Bisglicinato de Magnesio Polvo 300 g Jaquin",
+  "nombre_corto": "Bisgly Magnesio Polvo 300 g Jaquin",
+  "presentacion": "Polvo 300 g",
+  "tipo": "alimento",
+  "descripcion": "Bisgly, bisglicinato de magnesio de Jaquin de Francia. Producto alimenticio en polvo sabor piña.\nPresentación: envase por 300 g (30 porciones).\nComposición: bisglicinato de magnesio, vitamina C e ingredientes frutales como mango, papaya y piña.\nCada porción de 10 g aporta 309 mg de magnesio y 84 mg de vitamina C, según la información nutricional del envase.\nEl bisglicinato de magnesio es una forma de magnesio unido al aminoácido glicina.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.45,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 15
+ },
+ {
+  "codigo": "NMD001",
+  "incluir": false,
+  "motivo": "Solo un candidato declara 800 g y sus datos no alcanzan 350 caracteres."
+ },
+ {
+  "codigo": "NMD006",
+  "incluir": false,
+  "motivo": "Candidatos son H-Pat líquido, no Bio Pat ampollas."
+ },
+ {
+  "codigo": "NMD007",
+  "incluir": false,
+  "motivo": "Candidatos son H-Pat 360 ml, no Bio Pat 800 g."
+ },
+ {
+  "codigo": "NMD010",
+  "incluir": false,
+  "motivo": "El candidato con 360 ml no confirma que sea jarabe (el oficial de marca es extracto en alcohol); sin advertencias."
+ },
+ {
+  "codigo": "NMD013",
+  "incluir": false,
+  "motivo": "El candidato no declara 360 ml."
+ },
+ {
+  "codigo": "NMD015",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Ferrociton Jarabe 360 ml Natural Medy",
+  "nombre_corto": "Ferrociton Jarabe 360 ml Natural Medy",
+  "presentacion": "Jarabe 360 ml",
+  "tipo": "suplemento",
+  "descripcion": "Ferrociton de Natural Medy. Suplemento líquido en jarabe que aporta hierro.\nPresentación: frasco por 360 ml.\nEntre sus componentes declarados: uva (fruto), espinaca (hojas y tallo), sulfato ferroso monohidrato, vitamina C, vitamina B1 y vitamina B2 (riboflavina).\nModo de uso:\nAdultos: 1 a 2 cucharadas al día.\nNiños: 1 cucharadita al día o según indicación médica.\nTomar preferiblemente con el estómago vacío o junto a una fuente de vitamina C.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "NMD016",
+  "incluir": false,
+  "motivo": "Candidato 'Fosgen-H' no declara 360 ml y el nombre difiere."
+ },
+ {
+  "codigo": "NMD017",
+  "incluir": false,
+  "motivo": "El candidato con 800 g contradice la composición publicada por la marca."
+ },
+ {
+  "codigo": "NMD018",
+  "incluir": false,
+  "motivo": "El candidato no declara 500 g."
+ },
+ {
+  "codigo": "NMD021",
+  "incluir": false,
+  "motivo": "El candidato con 360 ml no trae composición; datos insuficientes."
+ }
+]

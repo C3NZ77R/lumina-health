@@ -1,0 +1,21 @@
+{%- paginate blog.articles by 12 -%}
+<div class="pag pagina" data-section="blog">
+  <div class="wrap angosto">
+    <h1>{{ blog.title }}</h1>
+    <div class="rte" style="margin-top:24px">
+      {%- for article in blog.articles -%}
+        <article>
+          <h2><a href="{{ article.url }}">{{ article.title }}</a></h2>
+          <p>{{ article.excerpt_or_content | strip_html | truncatewords: 40 }}</p>
+        </article>
+      {%- else -%}
+        <p>Todavía no hay artículos.</p>
+      {%- endfor -%}
+    </div>
+    {%- if paginate.pages > 1 -%}<p style="margin-top:28px">{{ paginate | default_pagination }}</p>{%- endif -%}
+  </div>
+</div>
+{%- endpaginate -%}
+{% schema %}
+{ "name": "Blog", "settings": [] }
+{% endschema %}

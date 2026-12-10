@@ -1,0 +1,47 @@
+{
+  "codigo": "HTY065",
+  "nombre": "Nutralax Healthy America x30 Softgels",
+  "presentacion": "Caja x 30 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Nutralax de Healthy America, suplemento dietario con ingredientes de origen vegetal.\nPresentación: caja por 30 cápsulas blandas (softgels).\nCada cápsula contiene: polvo del fruto de uva roja (Vitis vinifera) 80 mg, cristal de sábila (libre de aloína) 200 mg, pectina de manzana 150 mg, polvo de raíz de regaliz 50 mg, aceite esencial de hinojo dulce 100 mg y lecitina de soya 200 mg.\nModo de uso: solo adultos, tomar una (1) cápsula blanda al día con una comida.\nAdvertencias: suspenda su uso si sufre o desarrolla diarrea, deposiciones sueltas o dolor abdominal. No consumir en embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/nutralax-healthy-america-30-softgels/",
+    "https://naturistaacosta.com/producto/nutralax-caja-30-softgels-healthy-america/",
+    "https://healthy-america.com.co/products/nutralax-30-softgels",
+    "https://drogueriaverdeynatural.com/tienda/nutralax-softgel-healthy-america/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/nutralax-healthy-america-30-softgels-1.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/nutralax-healthy-america-30-softgels/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/nutralax-healthy-america-30-softgels-2.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/nutralax-healthy-america-30-softgels/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2026/04/Nutralax-caja-30-softgels-Healthy-America-0.png",
+      "pagina": "https://naturistaacosta.com/producto/nutralax-caja-30-softgels-healthy-america/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2026/04/Nutralax-caja-30-softgels-Healthy-America-1.png",
+      "pagina": "https://naturistaacosta.com/producto/nutralax-caja-30-softgels-healthy-america/"
+    },
+    {
+      "archivo": "5.webp",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/08/Nutralax-30-Softgels.webp",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/nutralax-softgel-healthy-america/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

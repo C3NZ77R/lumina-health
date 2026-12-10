@@ -1,0 +1,18 @@
+{
+  "codigo": "LIS011",
+  "nombre": "Crema Embrión de Pato Lissia x 410 ml",
+  "presentacion": "Frasco x 410 ml",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Crema perfumada con extractos de embrión de pato para manos y cuerpo. Cosmético de la marca Lissia (Beauty Line from Lissia, Laboratorios Lissia).\nPresentación: 410 ml.\nSegún el fabricante, está diseñada para suavizar, nutrir e hidratar la piel de manos y cuerpo, y la deja suave desde la primera aplicación. Combina extractos de embrión de pato, vitamina E y filtro solar.\nModo de uso: se recomienda utilizar el producto diariamente después del baño, aplicándolo sobre todo el cuerpo, especialmente sobre codos, tobillos y talones.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/crema-embrion-de-pato/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.5,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 18,
+  "estado": "ficha_lista",
+  "nota": "Registro sin_verificar: no se incluye número.; revisión 2: quitado «proteger»"
+}

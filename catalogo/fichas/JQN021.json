@@ -1,0 +1,54 @@
+{
+  "codigo": "JQN021",
+  "nombre": "Enzydophilus 50 Cápsulas Jaquin",
+  "presentacion": "Caja por 50 cápsulas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Enzydophilus de Jaquin de Francia. Suplemento dietario en cápsulas.\nPresentación: caja por 50 cápsulas.\nComposición: gránulos con recubrimiento entérico de Lactobacillus acidophilus, papaína, bromelina, fructooligosacáridos e inulina.\nModo de uso: tomar una (1) cápsula después de cada comida (3 veces al día).\nFórmula declarada con probióticos, enzimas digestivas y fibra prebiótica.\nLaboratorio: Jaquin de Francia.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/enzydophilus-50cap/",
+    "https://www.hebevital.com.co/product/enzydophilus-jaquin-de-francia-50-capsulas/",
+    "https://misnaturales.com/tienda/enzydophilus-50-caps-jaquin/",
+    "https://www.variedadesel47.co/enzydophilus-x-50-cap-jaquin/",
+    "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/suplementos-dietarios/enzydophilus-50-capsulas-jaquin/",
+    "https://drogueriaverdeynatural.com/tienda/enzydophilus-jaquin-de-francia/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2023/10/WhatsApp-Image-2026-06-04-at-8.22.00-AM-1.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/enzydophilus-50cap/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/05/image-9-scaled-1.jpg",
+      "pagina": "https://jardinencantadopasto.com/producto/enzydophilus-50cap/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/05/image-10-scaled-1.jpg",
+      "pagina": "https://jardinencantadopasto.com/producto/enzydophilus-50cap/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/05/image-11-scaled-1.jpg",
+      "pagina": "https://jardinencantadopasto.com/producto/enzydophilus-50cap/"
+    },
+    {
+      "archivo": "5.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/Enzydophilus-Jaquin-de-Francia-50-CAP-Salud-digestiva.webp",
+      "pagina": "https://www.hebevital.com.co/product/enzydophilus-jaquin-de-francia-50-capsulas/"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0841-Enzydophilus-50-caps-Jaquin-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/enzydophilus-50-caps-jaquin/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

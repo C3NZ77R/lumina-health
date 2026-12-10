@@ -1,0 +1,25 @@
+{
+  "codigo": "BIO030",
+  "nombre": "Biomak Biopronat jarabe 500 ml sabor frutos rojos",
+  "presentacion": "Jarabe, 500 ml, sabor frutos rojos",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Biomak de Biopronat, suplemento líquido en jarabe, sabor a frutos rojos.\nPresentación: contenido de 500 ml.\nContiene: guaraná, borojó y maca, con vitaminas y minerales.\nModo de uso: en licuadora o batidora, mezclar 1 copa dosificadora en un vaso de agua o jugo durante 3 minutos.\nLa publicación consultada menciona además proteínas, fósforo y vitamina B.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://naturistaacosta.com/producto/biomak-biopronat-jarabe-500ml/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/07/Biomak-Biopronat-Jarabe-500ml.png",
+      "pagina": "https://naturistaacosta.com/producto/biomak-biopronat-jarabe-500ml/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

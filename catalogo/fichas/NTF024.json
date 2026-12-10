@@ -1,0 +1,26 @@
+{
+  "codigo": "NTF024",
+  "nombre": "Ortiga Naturfar x 100 Tabletas",
+  "presentacion": "Frasco x 100 tabletas",
+  "tipo": "medicamento",
+  "registro": "PFT2022-000185-R2",
+  "descripcion": "Ortiga de Laboratorios Naturfar es un producto fitoterapéutico en tabletas, de venta libre.\n\nPresentación: frasco por 100 tabletas.\n\nComposición: ortiga en polvo 550 mg por tableta, según la tienda consultada.\n\nPosología: 1 tableta 3 veces al día.\n\nContraindicaciones y advertencias: hipersensibilidad a los componentes de la planta. Embarazo y lactancia. Manténgase fuera del alcance de los niños. Almacenar a temperatura no mayor a 30 °C y humedad relativa menor de 65 %. No consumir dosis superiores a las indicadas.\n\nRegistro sanitario INVIMA: PFT2022-000185-R2\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://naturfar.co/product/ortiga-tintura-x-60-ml/",
+    "https://drogueriaverdeynatural.com/tienda/ortiga-x-100-tabletas-naturfar/",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=1983266"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/Ortiga-x-100-Tabletas-Naturfar.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/ortiga-x-100-tabletas-naturfar/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "El sitio oficial no tiene página propia de las tabletas: la de Ortiga Tintura mezcla datos de tabletas (100 tabletas, 1 tableta 3 veces al día) con otro registro; no se usó su indicación. Composición de tienda (otras dicen 500 o 290 mg): confirmar con etiqueta. Solo 1 imagen."
+}

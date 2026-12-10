@@ -1,0 +1,25 @@
+{
+  "codigo": "NMD029",
+  "nombre": "Salfem Bebida Espinaca y Jamaica Natural Medy 360 ml",
+  "presentacion": "Líquido 360 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Salfem de Natural Medy es una bebida con espinaca y flor de Jamaica.\nPresentación: líquido de 360 ml, listo para beber.\nComposición: elaborada con espinaca y flor de Jamaica. Libre de colorantes y conservantes artificiales.\nModo de uso: tomar 1 a 2 cucharadas al día, solas o diluidas en agua. Puede consumirse fría o a temperatura ambiente.\nAdvertencias: consultar la etiqueta del producto.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://naturistaacosta.com/producto/salfem-bebida-con-espinaca-y-flor-de-jamaica-360-ml-natural-medy/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/08/Salfem-Bebida-con-Espinaca-y-Flor-de-Jamaica-360-ml-Natural-Medy.png",
+      "pagina": "https://naturistaacosta.com/producto/salfem-bebida-con-espinaca-y-flor-de-jamaica-360-ml-natural-medy/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

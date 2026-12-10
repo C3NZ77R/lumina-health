@@ -1,0 +1,41 @@
+{
+  "codigo": "HTY057",
+  "nombre": "Methyl B-12 2000 mcg Healthy America x 100 masticables",
+  "presentacion": "100 tabletas masticables sabor cereza",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Suplemento dietario en tabletas masticables de metilcobalamina (Methyl B-12), sabor cereza, de la marca Healthy America.\nPresentación: 100 tabletas masticables.\nComposición por tableta masticable: vitamina B12 (como metilcobalamina) 2.000 mcg; vitamina B6 (como piridoxina HCl) 10 mg; ácido fólico 400 mcg; biotina 300 mcg.\nModo de uso: solo adultos. Masticar 1 tableta una vez al día. No tomar dentro de la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\nAdvertencias: No consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://secure.carulla.com/methyl-b-12-2000-mcg-healthy-america-cherry-caj-100-tab-1-u-104759185-mp/p",
+    "https://www.drogueriascafam.com.co/methyl-b-12-2000-mcg-healthy-america-1284408/p",
+    "https://healthy-america.com.co/products/methyl-b-12-2-000mcg-methyl-cobalamin-cherry-flavor-100-lozenges"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/23343217/methyl-b-12-2000-mcg-healthy-america-cherry-caj-100-tab-1-u.jpg",
+      "pagina": "https://secure.carulla.com/methyl-b-12-2000-mcg-healthy-america-cherry-caj-100-tab-1-u-104759185-mp/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/344-1_METHYL_B12_2000_MCG_COMPLEX_100_TABLETAS_MASTICABLES_COMPLEJO_B12_db18cfa9-1246-4d19-9032-b2571a20e152.jpg",
+      "pagina": "https://healthy-america.com.co/products/methyl-b-12-2-000mcg-methyl-cobalamin-cherry-flavor-100-lozenges"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/344-2_METHYL_B12_2000_MCG_COMPLEX_100_TABLETAS_MASTICABLES_COMPLEJO_B12.jpg",
+      "pagina": "https://healthy-america.com.co/products/methyl-b-12-2-000mcg-methyl-cobalamin-cherry-flavor-100-lozenges"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/344-3_METHYL_B12_2000_MCG_COMPLEX_100_TABLETAS_MASTICABLES_COMPLEJO_B12.jpg",
+      "pagina": "https://healthy-america.com.co/products/methyl-b-12-2-000mcg-methyl-cobalamin-cherry-flavor-100-lozenges"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

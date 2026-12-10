@@ -1,0 +1,34 @@
+{
+  "codigo": "SIS050",
+  "nombre": "Retinol & Coenzima Q10 Natural Systems x 60 Twist Caps",
+  "presentacion": "Frasco x 60 twist caps de uso externo",
+  "tipo": "cosmetico",
+  "registro": "NSOC08988-21CO",
+  "descripcion": "Retinol & Coenzyme Q10 es un producto cosmético de uso externo en twist caps, de la marca Natural Systems. No es para ingerir.\nPresentación: envase con 60 twist caps.\nComposición: formulado con retinol y coenzima Q10; las cantidades y la lista completa de ingredientes se consultan en la etiqueta.\nCaracterísticas: cosmético de acción emoliente, para mantener la piel suave.\nModo de uso: aplicar sobre la piel siguiendo las indicaciones de la etiqueta.\nAdvertencias: solo para uso externo, no ingerir. Evite el contacto con los ojos.\n\nNotificación sanitario INVIMA: NSOC08988-21CO",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/dermocosmetico-retinol-coenzyme-q-10-60-twist-caps-mns/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2022/11/mockup-frasco-azul-3-ladosFrente-copia.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-retinol-coenzyme-q-10-60-twist-caps-mns/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2022/11/mockup-frasco-azul-3-ladosLateral-copia.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-retinol-coenzyme-q-10-60-twist-caps-mns/"
+    },
+    {
+      "archivo": "3.webp",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2022/11/mockup-frasco-azul-3-ladosTrasero-copia.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-retinol-coenzyme-q-10-60-twist-caps-mns/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

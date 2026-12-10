@@ -1,0 +1,41 @@
+{
+  "codigo": "NTF015",
+  "nombre": "Diente de León Extracto Naturfar Gotas x 60 ml",
+  "presentacion": "Frasco gotero x 60 ml",
+  "tipo": "medicamento",
+  "registro": "PFM2018-0000352-R1",
+  "descripcion": "Diente de León de Laboratorios Naturfar es un producto fitoterapéutico en extracto (gotas) a base de Taraxacum officinale, de venta libre.\n\nPresentación: frasco gotero por 60 ml.\n\nUso terapéutico según el fabricante: diurético. Coadyuvante en alteraciones de la secreción biliar.\n\nPosología: adultos y niños mayores de 12 años, 20 a 30 gotas 3 veces al día.\n\nContraindicaciones y advertencias: hipersensibilidad a los componentes de la planta. Embarazo y lactancia. Menores de 12 años y pacientes con desequilibrio hidroelectrolítico. Obstrucción biliar, hipertensión. No se recomienda el uso por períodos superiores a 30 días. Manténgase fuera del alcance de los niños. Consérvese a temperatura inferior a 30 °C.\n\nRegistro sanitario INVIMA: PFM2018-0000352-R1\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://naturfar.co/product/diente-de-leon-extracto-x-60-ml/",
+    "https://drogueriaverdeynatural.com/tienda/diente-de-leon-gotas-naturfar/",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19953460"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://naturfar.co/wp-content/uploads/2023/05/diente-de-leon-ext.jpg",
+      "pagina": "https://naturfar.co/product/diente-de-leon-extracto-x-60-ml/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0015/2220/4741/products/WhatsAppImage2020-07-25at9.25.27AM_2_ba161848-96fa-46e9-b573-5badd5c490df.jpg?v=1634334033",
+      "pagina": "https://www.bencos.com.co/products/diente-de-leon-x60ml-naturfar"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0015/2220/4741/products/WhatsAppImage2020-07-25at9.25.27AM_1_81376839-6f45-4408-a0a6-15cfe9911990.jpg?v=1634334033",
+      "pagina": "https://www.bencos.com.co/products/diente-de-leon-x60ml-naturfar"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0015/2220/4741/products/WhatsAppImage2020-07-25at9.25.27AM_63a1bcf5-5724-49ac-84d3-3e53eae58299.jpg?v=1634334033",
+      "pagina": "https://www.bencos.com.co/products/diente-de-leon-x60ml-naturfar"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "Imagen 1 empaque nuevo (oficial); 2-4 fotos reales con etiqueta anterior. Cantidad de extracto por ml no publicada. Se omitió «el tratamiento de» en la indicación."
+}

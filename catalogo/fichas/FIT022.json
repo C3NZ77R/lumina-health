@@ -1,0 +1,25 @@
+{
+  "codigo": "FIT022",
+  "nombre": "Magycol Spray Fitocol 120 ml",
+  "presentacion": "Spray x 120 ml",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Magycol Spray de la marca Fitocol.\nPresentación: spray por 120 ml.\nComposición: árnica, romero, tomillo, caléndula, manzanilla, salvia, eucaliptus, gentiana, melissa, sauce, castaño de Indias, pronto alivio, harpagofitos, mentol y methyl salicylate.\nModo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/magycol-spray-fitocol/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/04/Magycol-Spray-Fitocol.webp",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/magycol-spray-fitocol/"
+    }
+  ],
+  "peso_kg": 0.2,
+  "largo_cm": 5,
+  "ancho_cm": 5,
+  "alto_cm": 17,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

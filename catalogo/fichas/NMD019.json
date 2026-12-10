@@ -1,0 +1,36 @@
+{
+  "codigo": "NMD019",
+  "nombre": "H-Pat Solución Oral Natural Medy x 360 mL",
+  "presentacion": "Frasco x 360 mL",
+  "tipo": "suplemento",
+  "registro": "SD2026-0002875-R1",
+  "descripcion": "H-Pat es un suplemento dietario en solución oral de la marca Natural Medy, con alcachofa, manzana, berenjena, lecitina de soya y vitamina C.\n\nPresentación: frasco por 360 mL (36 porciones de 10 mL).\n\nInformación nutricional, porción diaria (20 mL): corazones de alcachofa, zumo (Cynara scolymus) 1 mL; manzana, zumo (Pyrus malus) 2 mL; berenjena, zumo (Solanum melongena) 2 mL; lecitina de soya 100 mg; vitamina C (ácido ascórbico) 60 mg. Otros ingredientes: goma xanthan, metilparabeno sódico, propilparabeno sódico, ácido cítrico, colorante, estevia y agua purificada.\n\nModo de uso: adultos, tomar 10 mL dos veces al día.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños. Almacenar a temperatura inferior a 30 °C. Contiene soya.\n\nRegistro sanitario INVIMA: SD2026-0002875-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://naturalmedy.com/h-pat-alcachofa/",
+    "https://naturalmedy.sfo2.cdn.digitaloceanspaces.com/2.H-pat.jpg",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20055317"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://naturalmedy.sfo2.cdn.digitaloceanspaces.com/1.H-pat.jpg",
+      "pagina": "https://naturalmedy.com/h-pat-alcachofa/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://naturalmedy.sfo2.cdn.digitaloceanspaces.com/2.H-pat.jpg",
+      "pagina": "https://naturalmedy.com/h-pat-alcachofa/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://naturalmedy.sfo2.cdn.digitaloceanspaces.com/H-pat.jpg",
+      "pagina": "https://naturalmedy.com/h-pat-alcachofa/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "Registro verificado: el sitio oficial y la imagen del producto muestran SD2013-0002875, mismo expediente 20055317 renovado como SD2026-0002875-R1 (producto del registro: suplemento con alcachofa, manzana y berenjena; la composición coincide)."
+}

@@ -1,0 +1,55 @@
+{
+  "codigo": "MRL003",
+  "nombre": "Árnica Mineralin gotas x 30 ml",
+  "presentacion": "Gotas x 30 ml",
+  "tipo": "medicamento",
+  "registro": "",
+  "descripcion": "Árnica en gotas de la marca Mineralin, publicada también como Árnica Montana y como esencia floral de árnica.\nPresentación: gotas en frasco por 30 ml. Líquido homogéneo, sin partículas suspendidas.\nComposición: Árnica sp. (Árnica Montana).\nModo de uso: dosis sugerida por la marca, tomar 10 gotas 3 veces al día, media hora antes de las comidas.\nCondición de venta: venta libre, según la marca.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/arnica-montana-x-30-ml-mineralin/",
+    "https://naturistaacosta.com/producto/arnica-esencia-floral-x-30-ml-mineralin/",
+    "https://tu.mineralin.com.co/producto/arnica-30-ml/",
+    "https://www.locatelcolombia.com/7707019862898-esencia-floral-mineralin-arnica-gotas-x-30ml/p",
+    "https://www.hebevital.com.co/product/arnica-esencia-floral-30-ml-mineralin-alivio-natural-para-golpes-dolores-y-inflamacion/",
+    "https://misnaturales.com/tienda/arnica-arnica-montana-30-ml-mineralin-2/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/06/Arnica-montana-x-30-ml-mineralin.webp",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/arnica-montana-x-30-ml-mineralin/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2026/04/Arnica-Esencia-Floral-x-30-ml-Mineralin-0.png",
+      "pagina": "https://naturistaacosta.com/producto/arnica-esencia-floral-x-30-ml-mineralin/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://tu.mineralin.com.co/wp-content/uploads/2024/03/ARNICA.png",
+      "pagina": "https://tu.mineralin.com.co/producto/arnica-30-ml/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/400512/7707019862898_1_Esencia-Floral-Mineralin-Arnica-Gotas-X-30ml.jpg",
+      "pagina": "https://www.locatelcolombia.com/7707019862898-esencia-floral-mineralin-arnica-gotas-x-30ml/p"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2026/03/arnica-mineralin-esencia-floral-x-30-ml.jpg",
+      "pagina": "https://www.hebevital.com.co/product/arnica-esencia-floral-30-ml-mineralin-alivio-natural-para-golpes-dolores-y-inflamacion/"
+    },
+    {
+      "archivo": "6.png",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0319-arnica-arnica-montana-30-ml-mineralin-gotas-misnaturales-tienda-naturista-medellin-colombia-1.png",
+      "pagina": "https://misnaturales.com/tienda/arnica-arnica-montana-30-ml-mineralin-2/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

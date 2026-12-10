@@ -1,0 +1,30 @@
+{
+  "codigo": "BIO012",
+  "nombre": "Flor de Jamaica Biopronat bebida concentrada 500 ml",
+  "presentacion": "Líquido, 500 ml",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Flor de Jamaica de Biopronat, bebida concentrada elaborada con ingredientes de origen natural y minerales.\nPresentación: 500 ml.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/flor-de-jamaica-500-ml-%f0%9f%8c%ba-biopronat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/05/WhatsApp-Image-2026-08-20-at-4.46.24-PM-2.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/flor-de-jamaica-500-ml-%f0%9f%8c%ba-biopronat/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/05/WhatsApp-Image-2026-08-20-at-4.46.24-PM-3.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/flor-de-jamaica-500-ml-%f0%9f%8c%ba-biopronat/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

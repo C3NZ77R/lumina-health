@@ -1,0 +1,35 @@
+{
+  "codigo": "FUN034",
+  "nombre": "Sangre de Drago Extracto Gotas Funat x 60 mL",
+  "presentacion": "Frasco gotero x 60 mL",
+  "tipo": "medicamento",
+  "registro": "PFT2023-0002946",
+  "descripcion": "Sangre de Drago Funat es un producto fitoterapéutico en solución oral (gotas) de Laboratorios Funat.\n\nPresentación: frasco por 60 mL.\n\nComposición: cada mL contiene sangre de drago (Croton lechleri Mull., látex) 0,3 mL en alcohol etílico al 33 % v/v.\n\nDosis recomendada: 20 gotas 2 veces al día. Precaución: no consumir con el estómago vacío. Consultar en la etiqueta el uso terapéutico aprobado.\n\nAdvertencias de la etiqueta: hipersensibilidad a los componentes de la planta. Embarazo y lactancia. Niños menores de 3 años. Manténgase fuera del alcance de los niños. No consumir dosis superiores a las indicadas.\n\nRegistro sanitario INVIMA: PFT2023-0002946\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://funat.co/producto/extracto-sangre-de-drago-60-ml/",
+    "https://funat.co/wp-content/uploads/2021/07/sangre-de-drago-extracto-1.jpg"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/sangrededragoextracto60ml_7706849116676_1_1200x1200_MEDICINANATURAL_funat_col.jpg",
+      "pagina": "https://funat.co/producto/extracto-sangre-de-drago-60-ml/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/sangrededragoextracto60ml_7706849116676_2_1200x1200_MEDICINANATURAL_funat_col.jpg",
+      "pagina": "https://funat.co/producto/extracto-sangre-de-drago-60-ml/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/EXTRACTO-SANGREDRAGO-60ML-1200X1200.jpg",
+      "pagina": "https://funat.co/producto/extracto-sangre-de-drago-60-ml/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "Fotos 1-2: frasco gotero ámbar actual; foto 3: frasco blanco anterior, ambos 60 mL. Se omitió el texto del uso terapéutico porque contiene una palabra vetada."
+}

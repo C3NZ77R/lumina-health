@@ -1,0 +1,40 @@
+{
+  "codigo": "HTY101",
+  "nombre": "Vitaton Kids Healthy America x 60 Gomas",
+  "presentacion": "Frasco x 60 gomas masticables",
+  "tipo": "suplemento",
+  "registro": "SD2026-0002962",
+  "descripcion": "Suplemento dietario en gomas masticables con forma de osito, de la marca Healthy America (Vitaton Kids Chewable Bear Shape Gummies).\n\nPresentación: frasco por 60 gomas, en sabores surtidos de fresa, naranja, piña y uva según el envase.\n\nSegún la tabla de información nutricional del fabricante, las gomas aportan vitamina A, vitamina C, vitamina B6, vitamina B12, vitamina D, vitamina E, biotina, ácido fólico, ácido pantoténico, inositol, luteína, yodo y zinc. Las cantidades por porción deben consultarse en la etiqueta del envase.\n\nModo de uso: seguir la porción diaria indicada en la etiqueta del envase y no excederla.\n\nAdvertencias: manténgase fuera del alcance de los niños. Puede causar hipersensibilidad a alguno de sus componentes.\n\nRegistro sanitario INVIMA: SD2026-0002962\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/vitaton-kids™-chewable-bear-shape-gummies-60-gummies",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20059026"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1678-1_VITATON_KIDS_60_GUMMIES-GOMAS_DE_VITAMINA_1.jpg?v=1783113746",
+      "pagina": "https://healthy-america.com.co/products/vitaton-kids™-chewable-bear-shape-gummies-60-gummies"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1678-2_VITATON_KIDS_60_GUMMIES-GOMAS_DE_VITAMINA_2.jpg?v=1783113746",
+      "pagina": "https://healthy-america.com.co/products/vitaton-kids™-chewable-bear-shape-gummies-60-gummies"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/147175842_01/width=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/147175841/suplemento-multivitaminico-x-60-gomitas-vitaton-kids"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://exitocol.vteximg.com.br/arquivos/ids/33338320/Vitaton-Kids-60-Gummies-1591048_a.jpg",
+      "pagina": "https://www.exito.com/vitaton-kids-60-gummies-2271/p"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "revisar",
+  "nota": "Sin cantidades ni dosis: el texto de la página oficial corresponde a otra fórmula (adultos, con guaraná, registro RSA-0033836-2024) y la tabla nutricional publicada tiene la porción ambigua (2 unidades / 30 gomas). Solo se listan los nutrientes de la tabla. Revisar contra la etiqueta física antes de publicar. La 4.ª imagen (Éxito) es el diseño de envase anterior. | Sin cantidades ni dosis: cotejar con etiqueta física"
+}

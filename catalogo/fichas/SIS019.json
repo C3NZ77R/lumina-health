@@ -1,0 +1,39 @@
+{
+  "codigo": "SIS019",
+  "nombre": "Coenzyme Q10 200 mg Natural Systems x 30 Softgels",
+  "presentacion": "Envase x 30 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "SD2021-0004616",
+  "descripcion": "Coenzyme Q10 200 mg with Vitamin C es un suplemento dietario en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 30 cápsulas blandas.\nComposición: coenzima Q10 (200 mg según el nombre del producto) con vitamina C. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2021-0004616\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-coenzyme-q10-with-vitamin-c-200-mg-30-softgels-mns/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/01/Coenzyme-Q-10-With-Vitamin-C-x-30-Softgels-producto-natural-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-coenzyme-q10-with-vitamin-c-200-mg-30-softgels-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/05/Coenzyme-Q-10-200-mg-x-30-Softgels.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-coenzyme-q10-with-vitamin-c-200-mg-30-softgels-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/04/Coenzyme-Q-10-200-mg-x-30-Softgels-1.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-coenzyme-q10-with-vitamin-c-200-mg-30-softgels-mns/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/04/Coenzyme-Q-10-200-mg-x-30-Softgels-2.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-coenzyme-q10-with-vitamin-c-200-mg-30-softgels-mns/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

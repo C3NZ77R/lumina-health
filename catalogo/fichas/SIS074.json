@@ -1,0 +1,42 @@
+{
+  "codigo": "SIS074",
+  "nombre": "Chlo Green Drink Millenium Natural Systems x 960 ml (32 oz)",
+  "presentacion": "Botella x 32 oz (aprox. 960 ml)",
+  "tipo": "alimento",
+  "registro": "RSA-0037171-2025",
+  "descripcion": "Chlo Green Drink es una mezcla concentrada líquida lista para preparar bebida, con menta, de la marca Millenium Natural Systems.\n\nPresentación: botella por 32 oz (aprox. 960 ml), 32 porciones de 30 ml.\n\nIngredientes según la etiqueta: agua purificada, Suxer (eritritol, edulcorante), sabor natural a menta, ácido cítrico, goma xantan, citrato de sodio, extracto de clorofila (colorante), benzoato de sodio (preservante) y color verde No. 3. Por porción de 30 ml diluida: 1,7 kcal, 0 g de grasa, 0,3 g de carbohidratos (2,4 g de polialcoholes), 0 g de azúcares, 0 g de proteína y 4,8 mg de sodio.\n\nModo de uso: agítese antes de usar. Adultos y niños mayores de 4 años: tomar dos cucharadas (30 ml) diluidas en un vaso de agua (250 ml) y consumir inmediatamente. Como bebida aromática: mezclar una cucharada (15 ml) en un vaso de agua caliente.\n\nAlmacenamiento: conservar en lugar fresco, a temperatura ambiente. Una vez abierto, conservar refrigerado.\n\nRegistro sanitario INVIMA: RSA-0037171-2025",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/alimentos-chlo-green-drink-32-oz-mns/",
+    "https://tienda.sistemanatural.com/wp-content/uploads/2022/11/Chlo-Green-Drink-32-Oz-Tabla-Nutricional.jpg",
+    "https://tienda.sistemanatural.com/wp-content/uploads/2022/11/Chlo-Green-Drink-32-Oz-Ingredientes.jpg",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20310683"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2022/11/Chlo-Green-Drink-32-Oz-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/alimentos-chlo-green-drink-32-oz-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2022/11/Chlo-Green-Drink-32-Oz-Tabla-Nutricional.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/alimentos-chlo-green-drink-32-oz-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2022/11/Chlo-Green-Drink-32-Oz-Ingredientes.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/alimentos-chlo-green-drink-32-oz-mns/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2022/11/Chlo-Green-Drink-32-Oz-lateral.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/alimentos-chlo-green-drink-32-oz-mns/"
+    }
+  ],
+  "peso_kg": 1.1,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 27,
+  "estado": "ficha_lista",
+  "nota": "Fotos y datos de la tienda oficial (tienda.sistemanatural.com), presentación 32 oz. La etiqueta fotografiada muestra el registro anterior (RSiA04I67815); se usó el vigente RSA-0037171-2025. Peso/medidas estimados para botella de ~1 L (la tabla del brief no cubre ese volumen)."
+}

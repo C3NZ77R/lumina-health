@@ -1,0 +1,47 @@
+{
+  "codigo": "FUN072",
+  "nombre": "Melena de León hongo en polvo Funat 60 g",
+  "presentacion": "Frasco x 60 g en polvo",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Melena de León de la marca Funat, mezcla en polvo con el hongo Hericium erinaceus.\nPresentación: frasco por 60 g en polvo, con cuchara dosificadora.\nComposición: mezcla en polvo a base de almidón hidrolizado de maíz con melena de león (Hericium erinaceus).\nModo de uso: agregar 3 cucharadas dosificadoras en comidas o bebidas y mezclar hasta disolver. Uso diario.\nCaracterísticas: sin azúcares añadidos.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/melena-de-leon-funat-hongo/",
+    "https://funat.co/producto/melena-leon-hongo-polvo-x-60g/",
+    "https://www.hebevital.com.co/product/melena-de-leon-hongo-en-polvo-funat/",
+    "https://secure.carulla.com/mezcla-funat-de-leon-60-gr-3192979/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/07/Melena-de-leon-hongo-polvo-x-60-g-Funat-scaled.png",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/melena-de-leon-funat-hongo/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://funat.co/wp-content/uploads/2024/05/melenadeleon60gr_7706849117925_2_1200x1200_ALIMENTACIONSALUDABLE_funat_col.jpg",
+      "pagina": "https://funat.co/producto/melena-leon-hongo-polvo-x-60g/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/melena-de-leon-hongo-fermentado-funat-60-g.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/melena-de-leon-hongo-en-polvo-funat/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/25265277/Mezcla-FUNAT-De-Leon-60-gr-3628426_a.jpg",
+      "pagina": "https://secure.carulla.com/mezcla-funat-de-leon-60-gr-3192979/p"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/25265278/Mezcla-FUNAT-De-Leon-60-gr-3628426_b.jpg",
+      "pagina": "https://secure.carulla.com/mezcla-funat-de-leon-60-gr-3192979/p"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,32 @@
+{
+  "codigo": "FUN083",
+  "nombre": "Omega 3 (EPA + DHA) Funat 60 Cápsulas Blandas",
+  "presentacion": "Envase x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Omega 3 (EPA + DHA) de la marca Funat, a base de aceite de pescado.\nPresentación: 60 cápsulas blandas.\nComposición: cada cápsula blanda contiene 1000 mg de aceite de pescado (arenque del Pacífico), equivalente a ácidos grasos omega 3: EPA 180 mg y DHA 120 mg.\nModo de uso: adultos, tomar 2 cápsulas blandas al día. Cada porción aporta EPA 360 mg y DHA 240 mg.\nAdvertencias: producto destinado para adultos. Consulte a su médico antes de utilizarlo y evite automedicarse. Mantener en un lugar fresco y seco, con el envase cerrado.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7706849117949-omega-3-funat-x-60-capsulas/p",
+    "https://funat.co/producto/omega-3-dha-epapote-x-60caps-5/",
+    "https://tiendaonline.puntoscolombia.com/omega-3-funat-x-60-capsulas-958115/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/412169/7706849117949_2_Omega-3-Funat-X-60-Capsulas.jpg",
+      "pagina": "https://www.locatelcolombia.com/7706849117949-omega-3-funat-x-60-capsulas/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/412170/7706849117949_1_Omega-3-Funat-X-60-Capsulas.jpg",
+      "pagina": "https://www.locatelcolombia.com/7706849117949-omega-3-funat-x-60-capsulas/p"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,19 @@
+{
+  "codigo": "LIS124",
+  "nombre": "Crema Ácido Hialurónico Lissia x 410 ml",
+  "presentacion": "Envase x 410 ml",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Crema con Ácido Hialurónico de Lissia, crema corporal.\nPresentación: 410 ml.\nSegún el fabricante, combina ingredientes para mantener una piel suave, elástica y radiante. Está enriquecida con ácido hialurónico, aceite de almendras, manteca de karité y pantenol.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/crema-con-acido-hialuronico/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.5,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 14,
+  "estado": "ficha_lista",
+  "nota": "Bodega dice 410 GR; la fuente da 410 ml (nombre con ml). Sin registro verificado. La página no trae modo de uso. | Revisión 2: quitado «filtro solar».",
+  "ficha_corta": true
+}

@@ -1,0 +1,37 @@
+{
+  "codigo": "HTY125",
+  "nombre": "Vitamin D3 5000 UI SunVita Healthy America x 100 Softgels",
+  "presentacion": "Frasco x 100 softgels (cápsulas blandas)",
+  "tipo": "medicamento",
+  "registro": "INVIMA 2024M-0021281",
+  "descripcion": "Vitamina D3 5000 UI en cápsulas blandas (softgels), marca Healthy America, línea SunVita. Producto con registro sanitario de medicamento.\n\nPresentación: frasco con 100 cápsulas blandas, en caja.\n\nComposición: cada cápsula blanda contiene vitamina D3 5.000 U.I.\n\nPosología: según criterio médico. Vía de administración: oral.\n\nAdvertencia: consulte a su médico antes de utilizar este producto y evite automedicarse.\n\nFabricado por Robinson Pharma, Inc. (Estados Unidos). Importado y distribuido en Colombia por Healthy America Colombia S.A.S., titular del registro sanitario.\n\nRegistro sanitario INVIMA: INVIMA 2024M-0021281\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/644216137602-vitamina-d3-healty-capsulas-u-i-5000-x-100/p",
+    "https://www.falabella.com.co/falabella-co/product/143173075/alimento-con-vitamina-d3-5000-i-u-x-100-unidades-healthy-america",
+    "https://media.falabella.com/falabellaCO/143173076_02",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20202246"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/143173076_01",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/143173075/alimento-con-vitamina-d3-5000-i-u-x-100-unidades-healthy-america"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/143173076_02",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/143173075/alimento-con-vitamina-d3-5000-i-u-x-100-unidades-healthy-america"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/379126/644216137602_1_Vitamina-D3-Healty-Capsulas-5000-X-100.jpg",
+      "pagina": "https://www.locatelcolombia.com/644216137602-vitamina-d3-healty-capsulas-u-i-5000-x-100/p"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "Medicamento: no se incluyó ninguna indicación (el dato abierto de INVIMA no trae la indicación aprobada). Posología «según criterio médico» leída de la etiqueta (imagen 2). Ojo: la ficha de Falabella (Merkapi) cita un registro RSA de alimento distinto al 2024M-0021281; Locatel sí cita 2024M-0021281 y muestra la misma caja SunVita. Locatel dice «vía tópica» por error; las cápsulas son orales."
+}

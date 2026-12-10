@@ -1,0 +1,30 @@
+{
+  "codigo": "BOT047",
+  "nombre": "Caléndula en gotas Botanitas 60 ml",
+  "presentacion": "Frasco en gotas x 60 ml",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Caléndula en gotas de la marca Botanitas (Laboratorios Medick): solución oral elaborada a base de caléndula (Calendula officinalis).\nPresentación: frasco de 60 ml en gotas.\nComposición: extracto de caléndula.\nModo de uso: 10 gotas dos veces al día, diluidas en agua o jugo. Agitar bien antes de usar. Consulte a un profesional de la salud antes de su consumo.\nAdvertencias: no se recomienda para personas alérgicas a plantas de la familia Asteraceae, ni en embarazo o lactancia sin supervisión médica. Puede presentar molestias gástricas leves; en ese caso consulte a su médico. Almacenar en lugar fresco y seco.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://vidanut.com/producto/calendula-gotas-x-60ml-botanitas/",
+    "https://ecofarma.co/producto/botanitas-gotas-de-calendula-fx60ml/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-21-at-10.35.09-AM-2.jpeg",
+      "pagina": "https://vidanut.com/producto/calendula-gotas-x-60ml-botanitas/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://ecofarma.co/wp-content/uploads/2024/11/BOTANITAS-GOTAS-DE-CALENDULA-FX60ML-1.webp",
+      "pagina": "https://ecofarma.co/producto/botanitas-gotas-de-calendula-fx60ml/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,34 @@
+{
+  "codigo": "FRE134",
+  "nombre": "Mieltertos Noche Natural Freshly caja x 6 sobres 15 g",
+  "presentacion": "Caja x 6 sobres de 15 g",
+  "tipo": "alimento",
+  "registro": "NSA-0014069-2023",
+  "descripcion": "Mieltertos Noche de la marca Natural Freshly, en sobres individuales.\nPresentación: caja con 6 sobres de 15 g cada uno.\nComposición: consulte la lista de ingredientes y las cantidades impresas en el empaque del producto.\nModo de uso: siga las instrucciones de consumo indicadas por el fabricante en el empaque.\nAdvertencias: lea la etiqueta del empaque antes de consumir y siga las indicaciones del fabricante.\n\nNotificación sanitario INVIMA: NSA-0014069-2023",
+  "fuentes_descripcion": [
+    "https://secure.carulla.com/mieltertos-natural-freshly-noche-caj-6-sob-15-g-100689200-mp/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/21695318/mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg",
+      "pagina": "https://secure.carulla.com/mieltertos-natural-freshly-noche-caj-6-sob-15-g-100689200-mp/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/21695319/mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg",
+      "pagina": "https://secure.carulla.com/mieltertos-natural-freshly-noche-caj-6-sob-15-g-100689200-mp/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/21695320/mieltertos-natural-freshly-noche-caj-6-sob-15-g.jpg",
+      "pagina": "https://secure.carulla.com/mieltertos-natural-freshly-noche-caj-6-sob-15-g-100689200-mp/p"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

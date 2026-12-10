@@ -1,0 +1,31 @@
+{
+  "codigo": "FRE209",
+  "nombre": "Bon Sleep Natural Freshly x 30 cápsulas",
+  "presentacion": "Caja x 30 cápsulas",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Bon Sleep es un producto en cápsulas de la marca Natural Freshly.\nPresentación: caja con 30 cápsulas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/bon-sleep-blister-30-caps-natural-freshly/",
+    "https://www.olimpica.com/bon-sleep-caja-x-30-cap-7707232096766-944962/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0768-Bon-sleep-30-caps–-Natural-Freshly-misnaturales-tienda-naturista-medellin-colombia-2.jpg",
+      "pagina": "https://misnaturales.com/tienda/bon-sleep-blister-30-caps-natural-freshly/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://olimpica.vteximg.com.br/arquivos/ids/628895/7707232096766.jpg",
+      "pagina": "https://www.olimpica.com/bon-sleep-caja-x-30-cap-7707232096766-944962/p"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

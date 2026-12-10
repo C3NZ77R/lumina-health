@@ -1,0 +1,19 @@
+{
+  "codigo": "LIS081",
+  "nombre": "Repolarizante en Frío 260 ml",
+  "presentacion": "260 ml",
+  "tipo": "cosmético",
+  "registro": "",
+  "descripcion": "Repolarizante en Frío de Lissia, producto capilar en presentación de 260 ml.\nSegún el fabricante, combina aceites vegetales y extractos naturales para retener la humedad del cabello, dejándolo suave y brillante en tan solo 3 minutos; hidrata el cabello.\nModo de uso: aplicar sobre el cabello limpio y húmedo o seco, de raíz a puntas, en cantidad suficiente para cabellos deshidratados o maltratados. En cabello grasoso, aplicar solo de medios a puntas. Dejar actuar mínimo 3 minutos y enjuagar con abundante agua, retirar el exceso de agua y continuar según el tipo de cabello.\nLissia, tienda oficial.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/repolarizante-en-frio/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.35,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 12,
+  "estado": "ficha_lista",
+  "nota": "bodega dice 260 GR; la página oficial lista 260 ml y 490 ml (la foto de la tienda del 490 dice g): confirmar unidad real en el envase; omitido 'repara'; registro bodega sin verificar: no incluido en el texto; imágenes pendientes (otro equipo) | Revisión 2: 260 GR de bodega = 260 ml de la fuente (misma cifra); quitados «ayudan», «aumenta la vitalidad» y «mascarilla» (la fuente no lo llama así).",
+  "ficha_corta": false
+}

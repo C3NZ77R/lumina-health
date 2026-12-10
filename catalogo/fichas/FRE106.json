@@ -1,0 +1,36 @@
+{
+  "codigo": "FRE106",
+  "nombre": "Jabón en Barra de Avena Natural Freshly x 90 g",
+  "presentacion": "Barra x 90 g en caja",
+  "tipo": "cosmetico",
+  "registro": "NSOC49764-12CO",
+  "descripcion": "Jabón en barra de avena de la marca Natural Freshly, de uso cosmético externo. Según el fabricante, es biohidratante e ideal para conservar una piel sana, suave y tersa; la proteína de la avena que hace parte de su formulación proporciona nutrientes para proteger la piel de los factores ambientales.\n\nPresentación: barra por 90 g en caja.\n\nIngredientes según el empaque: sodium palmate, sodium palmitate, sodium palm kernelate, sodium tallowate, oat kernel flour, oat kernel flakes, titanium dioxide, glycerin, EDTA, BHT, paraffinum liquidum, methylparaben, propylparaben, parfum, water.\n\nPara todo tipo de piel, especialmente las delicadas.\n\nModo de uso: humedezca la barra de jabón y aplique masajeando con la yema de los dedos hasta obtener abundante espuma; luego enjuague con agua y retire totalmente el jabón.\n\nPrecauciones: evítese el contacto con los ojos. Si observa alguna reacción desfavorable, suspenda su uso.\n\nNotificación sanitaria INVIMA: NSOC49764-12CO",
+  "fuentes_descripcion": [
+    "https://media.falabella.com/falabellaCO/145444816_02/width=1500",
+    "https://www.falabella.com.co/falabella-co/product/145444815/JABON-DE-AVENA-EN-BARRA-X-90-GR.",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20052112"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/145444816_01/width=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/145444815/JABON-DE-AVENA-EN-BARRA-X-90-GR."
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/145444816_02/width=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/145444815/JABON-DE-AVENA-EN-BARRA-X-90-GR."
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://coopidrogas.vteximg.com.br/arquivos/ids/36993321/jabon-de-avena-freshly-90-gr.jpg",
+      "pagina": "https://www.farmaexpress.com/jabon-natural-freshly-avena-barra-90-g-200016864/p"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 10,
+  "ancho_cm": 7,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "Ingredientes, uso y precauciones leídos del reverso de la caja (imagen 2). Falabella muestra otra notificación (NSOC41020-25CO) en su ficha; se usa la verificada. Peso y medidas estimados para barra de 90 g en caja."
+}

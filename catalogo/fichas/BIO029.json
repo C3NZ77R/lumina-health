@@ -1,0 +1,25 @@
+{
+  "codigo": "BIO029",
+  "nombre": "Makaplus Biopronat suplemento 700 g",
+  "presentacion": "700 g",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Makaplus de Biopronat, suplemento de vitaminas y minerales.\nPresentación: 700 g.\nContiene: maca (amarilla y negra), chontaduro, borojó, vitaminas A, B1, B2 y B6, niacina, hierro, magnesio y zinc.\nModo de uso: en licuadora o batidora, mezclar 2 cucharadas dosificadoras en un vaso de leche, agua o jugo durante 3 minutos. Si se prefiere, agregar 6 cubos de hielo.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://naturistaacosta.com/producto/makaplus-biopronat-700g/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/07/Makaplus-Biopronat-700g.png",
+      "pagina": "https://naturistaacosta.com/producto/makaplus-biopronat-700g/"
+    }
+  ],
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

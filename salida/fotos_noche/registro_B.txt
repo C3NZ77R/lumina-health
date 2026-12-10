@@ -1,0 +1,67 @@
+JQN031	ok	https://misnaturales.com/tienda/homeocoksinum-globulos-jaquin/
+JQN053	ok	https://misnaturales.com/tienda/recutique-60-caps-jaquin/
+JQN067	ok	https://www.variedadesel47.co/propolis-jbe-x-120-jaquin/
+JQN099	ok	https://www.variedadesel47.co/inmorquin-200g-x-20-sobres/
+JQN090	ok	https://www.variedadesel47.co/protec-al-x-360-ml/
+JQN094	ok	https://www.variedadesel47.co/proactiva-slim-kit-x-3-goteros/
+JQN044	sin_foto	solo foto con marca fbh en el envase, no Jaquin
+JQN077	sin_foto	solo foto con marca fbh en el envase, no Jaquin
+JQN076	sin_foto	solo foto con marca fbh (Echinacea D3), no coincide
+JQN052	sin_foto	foto dice 60 capsulas, Dropi x50
+JQN102	sin_foto	foto Gionova 150 g, Dropi 300 g
+JQN054	sin_foto	tiendas solo traen 20 ml, Dropi 30 ml
+JQN098	sin_foto	foto Omega 3 es de 50 softgels, no jarabe 240 ml
+JQN104	sin_foto	foto Jaquin 50 softgels solo 500 px (<600)
+JQN039	sin_foto	tiendas Malgenio 20 ml, Dropi 30 ml spray
+JQN078	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+LED014	sin_foto	paginas de mercado.json (Locatel, Puntos Colombia) no exponen imagen sin navegador
+NLB014	sin_foto	NT Labs: solo hay fotos de otras presentaciones/productos, sin coincidencia segura
+NLB015	sin_foto	NT Labs: solo hay fotos de otras presentaciones/productos, sin coincidencia segura
+NLB016	sin_foto	NT Labs: solo hay fotos de otras presentaciones/productos, sin coincidencia segura
+NLB018	sin_foto	NT Labs: solo hay fotos de otras presentaciones/productos, sin coincidencia segura
+NLB036	sin_foto	NT Labs: solo hay fotos de otras presentaciones/productos, sin coincidencia segura
+NLB037	sin_foto	NT Labs: solo hay fotos de otras presentaciones/productos, sin coincidencia segura
+NLB038	sin_foto	NT Labs: solo hay fotos de otras presentaciones/productos, sin coincidencia segura
+NLB039	sin_foto	NT Labs: solo hay fotos de otras presentaciones/productos, sin coincidencia segura
+NLB042	sin_foto	NT Labs: solo hay fotos de otras presentaciones/productos, sin coincidencia segura
+NLB043	sin_foto	NT Labs: solo hay fotos de otras presentaciones/productos, sin coincidencia segura
+NLB050	sin_foto	NT Labs: solo hay fotos de otras presentaciones/productos, sin coincidencia segura
+NLB052	sin_foto	NT Labs: solo hay fotos de otras presentaciones/productos, sin coincidencia segura
+NLB055	sin_foto	NT Labs: solo hay fotos de otras presentaciones/productos, sin coincidencia segura
+NLB058	sin_foto	NT Labs: solo hay fotos de otras presentaciones/productos, sin coincidencia segura
+JQN065	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+NLB020	sin_foto	NT Labs: solo hay fotos de otras presentaciones/productos, sin coincidencia segura
+NLB022	sin_foto	NT Labs: solo hay fotos de otras presentaciones/productos, sin coincidencia segura
+NLB041	sin_foto	NT Labs: solo hay fotos de otras presentaciones/productos, sin coincidencia segura
+NLB044	sin_foto	NT Labs: solo hay fotos de otras presentaciones/productos, sin coincidencia segura
+NLB048	sin_foto	NT Labs: solo hay fotos de otras presentaciones/productos, sin coincidencia segura
+BIO031	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+BIO040	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+JQN050	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+JQN063	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+3QS001	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+3QS013	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+3QS014	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+3QS015	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+JQN075	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+3QS003	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+3QS004	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+3QS005	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+3QS007	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+3QS009	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+3QS018	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+3QS024	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+3QS025	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+HTY002	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+HTY070	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+JQN024	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+3QS019	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+3QS020	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+3QS021	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+3QS023	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+3QS026	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+3QS027	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+3QS028	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+JQN082	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+JQN093	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)
+JQN095	sin_foto	no aparece en tiendas naturistas colombianas consultadas (9 tiendas Woo + mercado.json + busqueda web)

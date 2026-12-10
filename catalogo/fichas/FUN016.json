@@ -1,0 +1,36 @@
+{
+  "codigo": "FUN016",
+  "nombre": "Castaño de Indias Gotas Funat 60 ml",
+  "presentacion": "Frasco x 60 ml, solución oral en gotas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Castaño de Indias en gotas, extracto de la marca Funat.\nPresentación: frasco de 60 ml.\nForma farmacéutica: solución oral.\nModo de uso: 20 gotas 3 veces al día.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://supermercadonaturista.com/castano-de-indias-gotas-x-60-ml-funat-446.html",
+    "https://vidanut.com/producto/extracto-castano-de-indias-60-ml/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://supermercadonaturista.com/2353-large_default/castano-de-indias-gotas-x-60-ml-funat.jpg",
+      "pagina": "https://supermercadonaturista.com/castano-de-indias-gotas-x-60-ml-funat-446.html"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://supermercadonaturista.com/3622-large_default/castano-de-indias-gotas-x-60-ml-funat.jpg",
+      "pagina": "https://supermercadonaturista.com/castano-de-indias-gotas-x-60-ml-funat-446.html"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2020/04/Castaño-extracto-de-indias.jpg",
+      "pagina": "https://vidanut.com/producto/extracto-castano-de-indias-60-ml/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,25 @@
+{
+  "codigo": "FRE004",
+  "nombre": "Aceite de Coco para Masajes Natural Freshly 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Aceite de coco para masajes de la marca Natural Freshly.\nPresentación: 240 ml.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7707232093949-aceite-de-coco-para-masajes-x-240ml-1/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/203631/7707232093949-ACEITE-DE-COCO-PARA-MASAJES-X-240ML.png",
+      "pagina": "https://www.locatelcolombia.com/7707232093949-aceite-de-coco-para-masajes-x-240ml-1/p"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b3d2e">
+<title>Catálogo — Lumina Health</title>
+<meta name="description" content="Catálogo de Lumina Health: suplementos, fitoterapéuticos y cosméticos naturales con precio y registro INVIMA.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b3d2e'/%3E%3Cpath d='M16 6c6 4 8 9 8 12a8 8 0 0 1-16 0c0-3 2-8 8-12z' fill='%231fa971'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lumina Health">
+<meta property="og:title" content="Catálogo — Lumina Health">
+<meta property="og:description" content="Catálogo de Lumina Health: suplementos, fitoterapéuticos y cosméticos naturales con precio y registro INVIMA.">
+<meta property="og:locale" content="es_CO">
+<link rel="preload" href="assets/fonts/anton-0.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/lumina.css">
+</head>
+<body>
+
+<!-- Shopify: sections/header.liquid -->
+<header class="cab" data-section="header">
+  <div class="wrap">
+    <a class="logo" href="index.html"><i></i><span class="logo-txt"><span>Lumina</span> Health</span></a>
+    <nav aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="catalogo.html" aria-current="page">Catálogo</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Shopify: templates/collection.json + sections/main-collection.liquid -->
+<main data-section="catalogo">
+  <div class="cat-cab">
+    <div class="wrap">
+      <span class="eyebrow" data-anim>Catálogo</span>
+      <h1 data-anim>Todos los productos</h1>
+      <p class="lede" data-anim>Precio final por unidad. Toca un producto para ver su ficha y su registro INVIMA.</p>
+    </div>
+  </div>
+
+  <div class="filtros">
+    <div class="wrap">
+      <div class="fila">
+        <input class="campo" id="buscar" type="search" placeholder="Buscar por nombre o laboratorio" aria-label="Buscar productos">
+        <select class="campo" id="tipo" aria-label="Tipo de producto"><option value="">Todos los tipos</option></select>
+        <select class="campo" id="orden" aria-label="Ordenar">
+          <option value="lab">Por laboratorio</option>
+          <option value="nombre">Nombre A-Z</option>
+          <option value="menor">Precio: menor a mayor</option>
+          <option value="mayor">Precio: mayor a menor</option>
+        </select>
+      </div>
+      <div class="chips" role="group" aria-label="Filtrar por laboratorio"></div>
+    </div>
+  </div>
+
+  <div class="cat-lista">
+    <div class="wrap">
+      <p class="card-pre" data-cuenta aria-live="polite" style="margin-bottom:14px"></p>
+      <!-- Shopify: {% for product in collection.products %}{% render 'product-card' %}{% endfor %} -->
+      <div class="rejilla" data-catalogo data-batch></div>
+      <p style="text-align:center;margin-top:28px"><button class="btn" type="button" data-mas hidden>Ver más</button></p>
+      <p class="vacio" hidden>No hay productos con esa búsqueda.</p>
+    </div>
+  </div>
+</main>
+
+<!-- Shopify: templates/product.json (o vista rápida) -->
+<dialog class="ficha" aria-labelledby="ficha-titulo">
+  <button class="cerrar" type="button" aria-label="Cerrar">×</button>
+  <div class="ficha-in"></div>
+</dialog>
+
+<!-- Shopify: sections/footer.liquid -->
+<footer class="pie" data-section="footer">
+  <div class="pie-marca" aria-hidden="true" data-anim>Lumina Health</div>
+  <div class="wrap">
+    <p>Los suplementos dietarios no son medicamentos y no suplen una alimentación equilibrada.</p>
+    <nav aria-label="Pie"><a href="index.html">Inicio</a><a href="catalogo.html">Catálogo</a></nav>
+  </div>
+</footer>
+
+<script defer src="assets/vendor/gsap.min.js"></script>
+<script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+<script defer src="assets/lumina-catalogo.js"></script>
+<script defer src="assets/lumina-motion.js"></script>
+</body>
+</html>

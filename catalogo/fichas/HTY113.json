@@ -1,0 +1,35 @@
+{
+  "codigo": "HTY113",
+  "nombre": "Calcium Liquid 1200 mg con Vitamina D3 Healthy America x 60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "SD2021-0004637",
+  "descripcion": "Suplemento dietario en cápsulas blandas (softgels) de calcio con vitamina D3, de la marca Healthy America (Liquid Absorbable Calcium 1200 mg Plus Vitamin D3).\n\nPresentación: frasco por 60 cápsulas blandas (30 porciones de 2 cápsulas).\n\nCada porción de 2 cápsulas blandas contiene: calcio (como carbonato de calcio) 1.200 mg; vitamina D (como colecalciferol D3) 200 UI. Otros ingredientes según la etiqueta: aceite vegetal hidrogenado, cera de abejas, aceite de soya y lecitina.\n\nModo de uso según la etiqueta: adultos solamente. Tomar dos (2) cápsulas blandas al día, preferiblemente con la comida. Tomar este suplemento una hora después de tomar medicamentos. No exceder la porción recomendada.\n\nAdvertencias de la etiqueta: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños. Contiene soya.\n\nRegistro sanitario INVIMA: SD2021-0004637\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/liquid-absorbable-calcium-1200mg-plus-vitamin-d3-60-softgels",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20175922"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1972-1_LIQUID_CALCIUM_60_CAPSULAS_BLANDAS_ada0669a-575d-4b52-b157-a8ad5cef0626.jpg?v=1783113697",
+      "pagina": "https://healthy-america.com.co/products/liquid-absorbable-calcium-1200mg-plus-vitamin-d3-60-softgels"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1972-2_LIQUID_CALCIUM_60_CAPSULAS_BLANDAS.jpg?v=1783113697",
+      "pagina": "https://healthy-america.com.co/products/liquid-absorbable-calcium-1200mg-plus-vitamin-d3-60-softgels"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1972-3_LIQUID_CALCIUM_60_CAPSULAS_BLANDAS_3.jpg?v=1783113697",
+      "pagina": "https://healthy-america.com.co/products/liquid-absorbable-calcium-1200mg-plus-vitamin-d3-60-softgels"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "La foto del envase y la página oficial aún muestran el registro anterior SD2010-0001577; la ficha usa el vigente verificado SD2021-0004637 (mismo producto: 1200 mg de calcio + 200 UI D3 por dos softgels). El texto de la web dice 4 al día; se usó la etiqueta (2 al día)."
+}

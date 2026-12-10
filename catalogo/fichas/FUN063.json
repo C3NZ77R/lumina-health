@@ -1,0 +1,30 @@
+{
+  "codigo": "FUN063",
+  "nombre": "Bronquinat Totumo con Miel Funat x 240 mL",
+  "presentacion": "Frasco x 240 mL",
+  "tipo": "medicamento",
+  "registro": "PFM2016-0002488",
+  "descripcion": "Bronquinat Totumo con Miel es un producto fitoterapéutico de Funat en jarabe, a base de totumo y propóleo en miel.\n\nPresentación: frasco por 240 mL.\n\nComposición: cada 100 mL de jarabe contiene extracto de pulpa del fruto fresco de totumo (Crescentia cujete L.) 1:1 en alcohol al 35 %, 20 g; propóleo en miel (equivalente al 4 % de propóleo en 100 mL), 25 g.\n\nPosología: 1 cucharada (15 mL) 3 veces al día. Uso terapéutico según la etiqueta: coadyuvante en el manejo de trastornos respiratorios leves.\n\nAdvertencias de la etiqueta: enfermedad ácido-péptica, hipersensibilidad a los componentes de la planta y del propóleo. Embarazo y lactancia. Manténgase fuera del alcance de los niños. No consumir dosis superiores a las indicadas.\n\nRegistro sanitario INVIMA: PFM2016-0002488\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://secure.carulla.com/bronquinat-totumo-con-miel-240-ml-100611643-mp/p",
+    "https://carulla.vteximg.com.br/arquivos/ids/19001626/bronquinat-totumo-con-miel-240-ml.jpg?v=638711715982870000"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/19001625/bronquinat-totumo-con-miel-240-ml.jpg?v=638711715981130000",
+      "pagina": "https://secure.carulla.com/bronquinat-totumo-con-miel-240-ml-100611643-mp/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/19001626/bronquinat-totumo-con-miel-240-ml.jpg?v=638711715982870000",
+      "pagina": "https://secure.carulla.com/bronquinat-totumo-con-miel-240-ml-100611643-mp/p"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "Ya no está en funat.co; solo Carulla tiene 2 fotos (frente y etiqueta abierta). Composición leída de esa etiqueta."
+}

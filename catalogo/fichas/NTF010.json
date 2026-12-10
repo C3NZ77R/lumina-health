@@ -1,0 +1,48 @@
+{
+  "codigo": "NTF010",
+  "nombre": "Cicalen gel oral de caléndula Naturfar 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "fitoterapeutico",
+  "registro": "PFT2022-0000046-R2",
+  "descripcion": "Cicalen de Naturfar: gel oral elaborado con extracto de flores de caléndula.\nPresentación: frasco de 240 ml.\nComposición: cada 100 ml contienen extracto hidroalcohólico 1:1 de flores de caléndula 20 g.\nModo de uso: 1 cucharadita (5 ml) 3 o 4 veces al día, o según la recomendación de un profesional de la salud.\nProducto de venta libre del laboratorio Naturfar.\n\nRegistro sanitario INVIMA: PFT2022-0000046-R2\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://supermercadonaturista.com/cicalen-gel-de-calendula-240-ml-naturfar-465.html",
+    "https://www.hebevital.com.co/product/cicalen-gel-oral-naturfar-240-ml-proteccion-y-cuidado-de-la-mucosa-oral/",
+    "https://naturfar.co/product/cicalen-gel-x-240-ml/",
+    "https://vidanut.com/producto/cicalen-solucion-oral-x240ml-naturfar/",
+    "https://drogueriaverdeynatural.com/tienda/cicalen-gel-oral-naturfar/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://naturfar.co/wp-content/uploads/2023/05/Cicalen-240.jpg",
+      "pagina": "https://naturfar.co/product/cicalen-gel-x-240-ml/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0015/2220/4741/products/c_ebcf711d-67c0-4b55-8787-8c22443100bd.png?v=1634333749",
+      "pagina": "https://www.bencos.com.co/products/cicalen"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://supermercadonaturista.com/1028-large_default/cicalen-gel-de-calendula-240-ml-naturfar.jpg",
+      "pagina": "https://supermercadonaturista.com/cicalen-gel-de-calendula-240-ml-naturfar-465.html"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://supermercadonaturista.com/3759-large_default/cicalen-gel-de-calendula-240-ml-naturfar.jpg",
+      "pagina": "https://supermercadonaturista.com/cicalen-gel-de-calendula-240-ml-naturfar-465.html"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2020/08/WhatsApp-Image-2026-09-19-at-4.05.50-PM-e1789852034169.jpeg",
+      "pagina": "https://vidanut.com/producto/cicalen-solucion-oral-x240ml-naturfar/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

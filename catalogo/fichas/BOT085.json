@@ -1,0 +1,51 @@
+{
+  "codigo": "BOT085",
+  "nombre": "Diente de León Botanitas x 80 Tabletas",
+  "presentacion": "Frasco x 80 tabletas",
+  "tipo": "fitoterapeutico",
+  "registro": "PFT2021-0001036-R1",
+  "descripcion": "Diente de León de Botanitas en tabletas, elaborado a base de diente de león (Taraxacum officinale), una planta tradicionalmente utilizada en preparaciones herbales.\nPresentación: frasco por 80 tabletas.\nComposición: cada tableta contiene polvo seco y molido de raíz y hojas de diente de león (Taraxacum officinale) 500 mg.\nForma: tabletas de origen vegetal para consumo oral.\n\nRegistro sanitario INVIMA: PFT2021-0001036-R1\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/diente-de-leon-x80-cap-botanitas/",
+    "https://vidanut.com/producto/diente-de-leon-botanitas-x-80-tabletas/",
+    "https://botanitas.com/products/diente-de-leon"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/18_352cfc67-d4a2-451d-a821-4339202476b3.jpg?v=1783615154",
+      "pagina": "https://botanitas.com/products/diente-de-leon"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/19_5fe6585e-bd19-4b8e-9d4b-cac98980aa2a.jpg?v=1783615154",
+      "pagina": "https://botanitas.com/products/diente-de-leon"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/11/diente-de-leon.png",
+      "pagina": "https://jardinencantadopasto.com/producto/diente-de-leon-x80-cap-botanitas/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/11/diente-de-leon-3.png",
+      "pagina": "https://jardinencantadopasto.com/producto/diente-de-leon-x80-cap-botanitas/"
+    },
+    {
+      "archivo": "5.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/11/diente-de-leon-2.png",
+      "pagina": "https://jardinencantadopasto.com/producto/diente-de-leon-x80-cap-botanitas/"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-3.33.11-PM-2.jpeg",
+      "pagina": "https://vidanut.com/producto/diente-de-leon-botanitas-x-80-tabletas/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

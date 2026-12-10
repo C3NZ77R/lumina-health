@@ -1,0 +1,41 @@
+{
+  "codigo": "SIS010",
+  "nombre": "Bwell Probiotics & Prebiotics Natural Systems x 60 Sobres",
+  "presentacion": "Caja x 60 sobres de 4,8 g (sabor fresa)",
+  "tipo": "suplemento",
+  "registro": "SD2017-0004094",
+  "descripcion": "Bwell Probiotics & Prebiotics Formula (Millenium Natural Systems) es un suplemento dietario en polvo, en sobres, sabor a fresa.\n\nPresentación: caja por 60 sobres de 4,8 g (contenido neto 288 g).\n\nCada sobre de 4,8 g contiene: mezcla de probióticos 7,5 billones UFC (180 mg): Lactobacillus acidophilus 5,5 mg, Lactobacillus casei 24,5 mg, Lactobacillus paracasei 25 mg, Lactobacillus plantarum 25 mg, Lactobacillus rhamnosus 15 mg, Lactococcus lactis ssp. 15 mg, Bifidobacterium bifidum 20 mg, Bifidobacterium breve 35 mg, Bifidobacterium lactis ssp. 5 mg, Bifidobacterium longum 10 mg; fructooligosacáridos 3.095 mg. Otros ingredientes: sabor natural a fresa, ácido esteárico, ácido ascórbico.\n\nModo de uso: adultos, diluir el sobre de 4,8 g en 250 ml de agua o jugo (bebidas no superiores a 40 °C) y tomar una vez al día. Una vez preparado, consumir en el menor tiempo posible.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños. No usar si el sello de seguridad está roto.\n\nRegistro sanitario INVIMA: SD2017-0004094\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-bwell-probiotics-prebiotics-60-sachets-mns/",
+    "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Bwell-Probiotics-Prebiotics-x-60-sachets-vista-posterior.webp",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20121145"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Bwell-Probiotics-Prebiotics-x-60-sachets-vista-frontal.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-bwell-probiotics-prebiotics-60-sachets-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Bwell-Probiotics-Prebiotics-x-60-sachets-vista-posterior.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-bwell-probiotics-prebiotics-60-sachets-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/151682134_01/public",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/151682133/suplemento-prebioticos-y-probioticos-b-well-x-60-unidades"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://media.falabella.com/falabellaCO/151682134_02/public",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/151682133/suplemento-prebioticos-y-probioticos-b-well-x-60-unidades"
+    }
+  ],
+  "peso_kg": 0.4,
+  "largo_cm": 20,
+  "ancho_cm": 12,
+  "alto_cm": 8,
+  "estado": "ficha_lista",
+  "nota": "Composición leída de la tabla Supplement Facts del empaque (foto posterior del sitio oficial). Peso y medidas estimados para caja de sobres (no está en la tabla del brief)."
+}

@@ -1,0 +1,51 @@
+{
+  "codigo": "BOT059",
+  "nombre": "Hierro AB-Fortis Botanitas x 30 Cápsulas",
+  "presentacion": "Frasco x 30 cápsulas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Hierro AB-Fortis de Botanitas (Laboratorios Medick), suplemento alimenticio en cápsulas para complementar el aporte de hierro en la alimentación.\nPresentación: frasco por 30 cápsulas.\nComposición por cápsula: AB-Fortis (sacarato férrico microencapsulado) 112 mg, equivalentes a 45 mg de hierro. Ingrediente de la cápsula: almidón de maíz.\nModo de uso: consumir 1 cápsula al día.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/hierro-forte/",
+    "https://vidanut.com/producto/hierro-ab-fortis-botanitas-x-30-capsulas/",
+    "https://botanitas.com/products/hierro-ab-fortis"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/05/hieero1.jpg",
+      "pagina": "https://jardinencantadopasto.com/producto/hierro-forte/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/05/img_8874-scaled-1.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/hierro-forte/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/05/img_8875-scaled-1.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/hierro-forte/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-3.33.10-PM.jpeg",
+      "pagina": "https://vidanut.com/producto/hierro-ab-fortis-botanitas-x-30-capsulas/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/28_aa9552a1-1543-4ac2-9eaf-e126391dc120.jpg",
+      "pagina": "https://botanitas.com/products/hierro-ab-fortis"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/29_ea0c014d-65ce-4c67-ba72-e6134fb59dd0.jpg",
+      "pagina": "https://botanitas.com/products/hierro-ab-fortis"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

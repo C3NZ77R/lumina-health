@@ -1,0 +1,52 @@
+{
+  "codigo": "JQN060",
+  "nombre": "Somniaquin Spray 30 ml Jaquin",
+  "presentacion": "Spray 30 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Somniaquin de Jaquin de Francia. Esencia floral en spray sublingual.\nPresentación: producto líquido en frasco con atomizador por 30 ml, con caja individual.\nModo de uso: aplicar 4 puff debajo de la lengua una (1) hora antes de dormir.\nRecomendaciones: conservar en un lugar fresco y seco, evitar la exposición directa al sol, mantener fuera del alcance de los niños y no usar si el sello o el envase presentan alteraciones.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/157336505/somniaquin-spray-jaquin-de-francia-30-ml",
+    "https://misnaturales.com/tienda/somniaquin-spray-30-ml-jaquin/",
+    "https://www.variedadesel47.co/somniaquin-x-30-ml-jaquin/",
+    "https://www.drogueriasanjorge.com/tienda/naturales/sueno-y-descanso/somniaquin-spray-30-ml-jaquin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/157336509_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/157336505/somniaquin-spray-jaquin-de-francia-30-ml"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/157336509_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/157336505/somniaquin-spray-jaquin-de-francia-30-ml"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/157336509_03/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/157336505/somniaquin-spray-jaquin-de-francia-30-ml"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://media.falabella.com/falabellaCO/157336509_04/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/157336505/somniaquin-spray-jaquin-de-francia-30-ml"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://media.falabella.com/falabellaCO/157336509_05/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/157336505/somniaquin-spray-jaquin-de-francia-30-ml"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0830-Somniaquin-Spray-30-mL-Jaquin-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/somniaquin-spray-30-ml-jaquin/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

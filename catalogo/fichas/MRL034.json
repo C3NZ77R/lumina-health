@@ -1,0 +1,26 @@
+{
+  "codigo": "MRL034",
+  "nombre": "Equisetum Arvense Mineralin gotas x 30 ml",
+  "presentacion": "Gotas x 30 ml",
+  "tipo": "medicamento",
+  "registro": "",
+  "descripcion": "Equisetum (Equisetum Arvense, cola de caballo) en gotas de la marca Mineralin.\nPresentación: gotas en frasco por 30 ml.\nComposición: Equisetum arvense 3D.\nModo de uso: tomar 10 gotas en agua, 3 veces al día.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/equisetum-equisetum-arvense-30-ml-mineralin-2/",
+    "https://misnaturales.com/tienda/equisetum-equisetum-arvense-30-ml-mineralin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0326-equisetum-equisetum-arvense-30-ml-mineralin-gotas-misnaturales-tienda-naturista-medellin-colombia-1.png",
+      "pagina": "https://misnaturales.com/tienda/equisetum-equisetum-arvense-30-ml-mineralin-2/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

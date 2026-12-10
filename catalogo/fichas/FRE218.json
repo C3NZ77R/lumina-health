@@ -1,0 +1,45 @@
+{
+  "codigo": "FRE218",
+  "nombre": "Jabón Leche de Cabra y Almendras Natural Freshly 90 g",
+  "presentacion": "Jabón en barra x 90 g",
+  "tipo": "cosmetico",
+  "registro": "NSOC65228-15CO",
+  "descripcion": "Jabón en barra de leche de cabra y almendras de la marca Natural Freshly, para la limpieza e hidratación de la piel, formulado especialmente para pieles secas y maduras.\nPresentación: barra de 90 g en caja.\nComposición destacada: leche de cabra y almendras.\nCaracterísticas: fragancia frutal delicada. No testeado en animales.\nModo de uso: de uso diario. Humedecer la piel, frotar suavemente el jabón hasta crear espuma y enjuagar con agua tibia.\n\nNotificación sanitario INVIMA: NSOC65228-15CO",
+  "fuentes_descripcion": [
+    "https://www.drogueriasanjorge.com/tienda/cuidado-personal/aseo-personal-2/jabon-leche-de-cabra-y-almendras-freslhy-90-gr/",
+    "https://www.falabella.com.co/falabella-co/product/145435135/jabon-leche-de-cabra-y-almendras-x-90gr"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/2024/04/JABON-LECHE-DE-CABRA-Y-ALMENDRAS-FRESLHY-90-GR.jpg",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/cuidado-personal/aseo-personal-2/jabon-leche-de-cabra-y-almendras-freslhy-90-gr/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/2024/04/JABON-LECHE-DE-CABRA-Y-ALMENDRAS-FRESLHY-90-GR-LATERAL.jpg",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/cuidado-personal/aseo-personal-2/jabon-leche-de-cabra-y-almendras-freslhy-90-gr/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/2024/04/JABON-LECHE-DE-CABRA-Y-ALMENDRAS-FRESLHY-90-GR-ATRAS.jpg",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/cuidado-personal/aseo-personal-2/jabon-leche-de-cabra-y-almendras-freslhy-90-gr/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://media.falabella.com/falabellaCO/145435136_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/145435135/jabon-leche-de-cabra-y-almendras-x-90gr"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://media.falabella.com/falabellaCO/145435136_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/145435135/jabon-leche-de-cabra-y-almendras-x-90gr"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 9,
+  "ancho_cm": 6,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

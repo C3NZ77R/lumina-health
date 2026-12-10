@@ -1,0 +1,35 @@
+{
+  "codigo": "FRE173B",
+  "nombre": "Pazydol 500 mg Natural Freshly x 30 Cápsulas",
+  "presentacion": "x 30 cápsulas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Pazydol 500 mg es un producto en cápsulas de la marca Natural Freshly, elaborado con caléndula.\nPresentación: 30 cápsulas.\nComposición: caléndula (Calendula officinalis L.) como ingrediente activo.\nModo de uso: tomar una cápsula después del desayuno o de la cena con un vaso de agua. No exceder la dosis recomendada.\nAdvertencias: no debe ser utilizado por personas alérgicas a la caléndula o a cualquier ingrediente del producto, ni por mujeres embarazadas o en período de lactancia sin consultar a un médico.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://ecofarma.co/producto/pazydol-500mg-cx30cap-calendula-officinalis-l-natural-freshly/",
+    "https://www.drogueriascolsubsidio.com/pazidol-500mg-capasula-dura-7707772810280/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://ecofarma.co/wp-content/uploads/2024/11/PAZYDOL-500MG-CX30CAP-CALENDULA-OFFICINALIS-L.NATURAL-FRESHLY-1.webp",
+      "pagina": "https://ecofarma.co/producto/pazydol-500mg-cx30cap-calendula-officinalis-l-natural-freshly/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/205822/7707772810280-1.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/pazidol-500mg-capasula-dura-7707772810280/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/205823/7707772810280-2.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/pazidol-500mg-capasula-dura-7707772810280/p"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

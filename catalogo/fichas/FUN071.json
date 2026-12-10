@@ -1,0 +1,42 @@
+{
+  "codigo": "FUN071",
+  "nombre": "Gel de Aloe Vera Verafresh Funat 250 g",
+  "presentacion": "Pote x 250 g",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Gel de aloe vera Verafresh de la marca Funat, cosmético para la piel.\nPresentación: pote por 250 g.\nComposición: aqua, extracto de aloe vera, glicerina, perfume, urea, propylene glycol, citric acid.\nEfectos cosméticos: hidrata y refresca la piel; textura ligera.\nModo de uso: aplicar sobre la zona de la piel requerida con suaves masajes hasta su completa absorción. Puede usarse después de la exposición al sol.",
+  "fuentes_descripcion": [
+    "https://funat.co/producto/gel-de-aloe-vera-250-g/",
+    "https://secure.carulla.com/gel-de-aloe-vera-verafresh-250-g-100612772-mp/p",
+    "https://www.hebevital.com.co/product/gel-de-aloe-vera-funat-verafresh-250g/",
+    "https://drogueriaverdeynatural.com/tienda/gel-aloe-vera-verafresh-funat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/19001700/gel-de-aloe-vera-verafresh-250-g.jpg",
+      "pagina": "https://secure.carulla.com/gel-de-aloe-vera-verafresh-250-g-100612772-mp/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/19001701/gel-de-aloe-vera-verafresh-250-g.jpg",
+      "pagina": "https://secure.carulla.com/gel-de-aloe-vera-verafresh-250-g-100612772-mp/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/verafresh_7706849111435_1_1200x1200_DERMOCOSMETICOS_funat_col.jpg",
+      "pagina": "https://funat.co/producto/gel-de-aloe-vera-250-g/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/verafresh_7706849111435_2_1200x1200_DERMOCOSMETICOS_funat_col.jpg",
+      "pagina": "https://funat.co/producto/gel-de-aloe-vera-250-g/"
+    }
+  ],
+  "peso_kg": 0.35,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 9,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

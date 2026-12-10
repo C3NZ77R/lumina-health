@@ -1,0 +1,24 @@
+{
+  "codigo": "SIS083",
+  "nombre": "Ginseng + Ginkgo Biloba Natural Systems x 60 tabletas",
+  "presentacion": "Frasco x 60 tabletas",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Ginseng + Ginkgo Biloba de Millenium Natural Systems, producto para adultos en tabletas.\nPresentación: frasco por 60 tabletas.\nComposición declarada: Ginkgo biloba 38 mg, ginseng coreano 50 mg, Schizandra 10 mg, bioflavonoides cítricos 38 mg y acerola concentrada 8 mg.\nModo de uso: la dosis recomendada publicada es de 120 a 240 mg diarios, repartidos en 2 a 3 tomas.",
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/ginseng-ginkgo-biloba-millenium-60-tabletas/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0121-ginseng-ginkgo-biloba-millenium-natural-systems-60-tab-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/ginseng-ginkgo-biloba-millenium-60-tabletas/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

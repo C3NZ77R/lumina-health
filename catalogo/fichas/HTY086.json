@@ -1,0 +1,36 @@
+{
+  "codigo": "HTY086",
+  "nombre": "Triple Omega 3-6-9 1200 mg Healthy America x 60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas (softgels)",
+  "tipo": "suplemento",
+  "registro": "SD2019-0004485",
+  "descripcion": "Triple Omega 3-6-9 es un suplemento dietario en cápsulas blandas de la marca Healthy America con aceites de pescado, linaza y borraja y vitamina E.\n\nPresentación: frasco por 60 cápsulas blandas (softgels). Tamaño de porción: 3 cápsulas blandas; 20 porciones por envase.\n\nCantidad por porción (3 cápsulas), según la tabla nutricional: aceite de pescado 1.200 mg (salmón, caballa y bacalao), que aporta EPA 396 mg y DHA 264 mg; aceite de semilla de lino (Linum usitatissimum) 1.200 mg, que aporta ácido alfa linolénico (omega 3) 600 mg, ácido linoleico (omega 6) 168 mg y ácido oleico (omega 9) 240 mg; aceite de borraja con 20 % de ácido gamma linolénico (GLA) 1.200 mg; vitamina E (d-alfa tocoferol) 20 UI.\n\nModo de uso: adultos solamente. Tomar con una comida según la porción indicada en la etiqueta. No exceder la porción recomendada.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad; contiene pescado. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2019-0004485\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/132435212/Triple-Omega-3,-6,-9-1200-Mg-60-Caps-Healthly-America",
+    "https://media.falabella.com/falabellaCO/132435213_02/w=1500",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20154692"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/407190/751273770397_1_Triple%20Omega%203-6-9%20Healthy%20America%20X%2060%20Capsulas.jpg",
+      "pagina": "https://www.locatelcolombia.com/751273770397-triple-omega-3-6-9-healthy-america-x-60-capsulas/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/132435213_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/132435212/Triple-Omega-3,-6,-9-1200-Mg-60-Caps-Healthly-America"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/203143/1409889_TRIPLE%20OMEGA%203-6-9%20SOFTGEL%20FCOX60%20HEALTH_751273770397.jpg.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/triple-omega-3-6-9-softgel-751273770397/p"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "Discrepancia en la fuente: la tabla nutricional declara porción de 3 cápsulas (20 porciones) y el texto del vendedor en Falabella dice 1 cápsula al día; no se fijó dosis diaria, verificar contra la etiqueta física. La tabla nombra el tercer aceite «Borage Oil» en inglés y «aceite de linaza 20% GLA» en español; se usó borraja. Peso y medidas estimados según brief (Locatel publica 33 g, no creíble)."
+}

@@ -1,0 +1,950 @@
+{
+ "MRL014": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    3,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "MRL019": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "MRL022": {
+  "frente": [
+   1,
+   2
+  ],
+  "angulo": [
+   7
+  ],
+  "poster": [],
+  "fuera": [
+   [
+    3,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    4,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    5,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    6,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    8,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "MRL029": {
+  "frente": [
+   1,
+   2
+  ],
+  "angulo": [
+   3
+  ],
+  "poster": [],
+  "fuera": []
+ },
+ "MRL030": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    3,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    4,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    5,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    6,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    7,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "MRL040": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    3,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    4,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    5,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    6,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    7,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    8,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "MRL058": {
+  "frente": [
+   3
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    4,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "MRL060": {
+  "frente": [
+   3
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    4,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    5,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "MRL063": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    3,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    4,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    5,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    6,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    7,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    8,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "MRL066": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "MRL068": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    3,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    4,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    5,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    6,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    7,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "NLB020": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    3,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "NLB037": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "NLB048": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "NLB050": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    3,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    4,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    5,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "NLB052": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    3,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "NMD004": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "NMD006": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    3,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    4,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    5,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "NMD007": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    3,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    4,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    5,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "NMD038": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    3,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    4,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    5,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    6,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    7,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    8,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "NMD040": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "NMD044": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    3,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    4,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    5,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    6,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    7,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    8,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "NMD048": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    3,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    4,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "NMD049": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "NMD055": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    3,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    4,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    5,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    6,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "NTF017": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    3,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    4,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    5,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    6,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    7,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    8,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "NTF031": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    3,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    4,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "PRO007": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "PRO016": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    3,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    4,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "PRO017": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "PRO019": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "SIS003": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "SIS030": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    3,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    4,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    5,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    6,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    7,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    8,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "SIS056": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    3,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    4,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    5,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    6,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    7,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    8,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "SIS070": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    3,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    4,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    5,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    6,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    7,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    8,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "SIS087": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "SIS115": {
+  "frente": [
+   2
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    3,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "PRO014": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   7
+  ],
+  "poster": [
+   3
+  ],
+  "fuera": [
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    4,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    5,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    6,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    8,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "SIS099": {
+  "frente": [
+   1,
+   6
+  ],
+  "angulo": [
+   4,
+   7
+  ],
+  "poster": [],
+  "fuera": [
+   [
+    2,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    3,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    5,
+    "otro producto/presentación o no confirmable"
+   ],
+   [
+    8,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ },
+ "SIS108": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [],
+  "fuera": [
+   [
+    3,
+    "otro producto/presentación o no confirmable"
+   ]
+  ]
+ }
+}

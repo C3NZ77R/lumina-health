@@ -1,0 +1,54 @@
+{
+  "codigo": "FUN026",
+  "nombre": "Levadura de Cerveza Funat en polvo 250 g",
+  "presentacion": "Polvo x 250 g",
+  "tipo": "alimento",
+  "registro": "RSA-0016716-2021",
+  "descripcion": "Levadura de cerveza en polvo de la marca Funat. Es un alimento con contenido de proteínas, vitaminas y minerales, incluidas vitaminas del complejo B.\nPresentación: 250 g en polvo.\nComposición: levadura de cerveza; fuente de proteína vegetal y fibra.\nModo de uso: consumir 1 a 2 cucharadas al día, mezcladas en agua, jugos, batidos, yogur u otras preparaciones.\nAdvertencias: consulte a su médico antes de utilizar este producto y evite automedicarse. Siga las recomendaciones de un profesional de la salud.\n\nRegistro sanitario INVIMA: RSA-0016716-2021",
+  "fuentes_descripcion": [
+    "https://tiendaonline.puntoscolombia.com/levadura-de-cerveza-funat-en-polvo-x-250g-434702/p",
+    "https://funat.co/producto/levadura-de-cerveza-250-g/",
+    "https://www.locatelcolombia.com/7706849111145-levadura-de-cerveza-funat-en-polvo-x-250g/p",
+    "https://www.hebevital.com.co/product/levadura-de-cerveza-funat-250g/",
+    "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/suplementos-dietarios/levadura-cerveza-polvo-250gr-funat/",
+    "https://naturistaacosta.com/producto/levadura-de-cerveza-en-polvo-250gr-funat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/397331/7706849111145_1_Levadura-De-Cerveza-Funat-En-Polvo-X-250g.jpg.jpg",
+      "pagina": "https://www.locatelcolombia.com/7706849111145-levadura-de-cerveza-funat-en-polvo-x-250g/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://puntoscolombia.vteximg.com.br/arquivos/ids/24011290/image-162e2ba751d84e9581af28206a103be9.jpg",
+      "pagina": "https://tiendaonline.puntoscolombia.com/levadura-de-cerveza-funat-en-polvo-x-250g-434702/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://puntoscolombia.vteximg.com.br/arquivos/ids/24011289/image-9e88a62f698b497f978dbd843358425b.jpg",
+      "pagina": "https://tiendaonline.puntoscolombia.com/levadura-de-cerveza-funat-en-polvo-x-250g-434702/p"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://puntoscolombia.vteximg.com.br/arquivos/ids/24011291/image-4f55bf0ddc07456b99b7fefa2c951c19.jpg",
+      "pagina": "https://tiendaonline.puntoscolombia.com/levadura-de-cerveza-funat-en-polvo-x-250g-434702/p"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/LEBADURA.jpg",
+      "pagina": "https://funat.co/producto/levadura-de-cerveza-250-g/"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/LEVA.jpg",
+      "pagina": "https://funat.co/producto/levadura-de-cerveza-250-g/"
+    }
+  ],
+  "peso_kg": 0.35,
+  "largo_cm": 10,
+  "ancho_cm": 8,
+  "alto_cm": 18,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,19 @@
+{
+  "codigo": "NLB002",
+  "nombre": "A17 Jarabe NT Labs 300 ml sabor fresa",
+  "presentacion": "Frasco x 300 ml",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "A17 de NT Labs, bebida con cúrcuma, vitamina B1, citrato de magnesio y gelatina sin sabor.\nPresentación: 300 ml, bebida con sabor a fresa, libre de azúcar y endulzantes.\nModo de uso: consultar la etiqueta del producto.\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://nutricioncali.com/product/art7-jbe-x-300-ml/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

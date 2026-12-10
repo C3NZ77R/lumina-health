@@ -1,0 +1,18 @@
+{
+  "codigo": "FUN008",
+  "nombre": "Artritend Gel Funat",
+  "presentacion": "Gel (contenido no confirmado)",
+  "tipo": "cosmetico",
+  "registro": "NSOC43417-25CO",
+  "descripcion": "Artritend Gel es un producto cosmético de Laboratorios Funat.\n\nNotificación sanitaria INVIMA: NSOC43417-25CO",
+  "fuentes_descripcion": [
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20316017"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.3,
+  "largo_cm": 6,
+  "ancho_cm": 5,
+  "alto_cm": 18,
+  "estado": "sin_fuente",
+  "nota": "No aparece en funat.co ni en Locatel, Carulla, La Rebaja, Cafam o Farmatodo (solo existe Artritend cápsulas). Sin composición, contenido ni fotos: pedir foto de etiqueta a la bodega."
+}

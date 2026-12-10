@@ -1,0 +1,44 @@
+{
+  "codigo": "SIS026",
+  "nombre": "Evening Primrose Oil 500 mg Natural Systems x 100 Softgels",
+  "presentacion": "Envase x 100 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Evening Primrose Oil 500 mg es un producto fitoterapéutico en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 100 cápsulas blandas.\nComposición: aceite de onagra (evening primrose), concentración de 500 mg indicada en el nombre del producto. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: antes de consumirlo, revisa en la etiqueta del envase las indicaciones y advertencias del fabricante.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/fitoterapeutico-evening-primrose-oil-500-mg-x-100-softgels-mns/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/01/Evening-primrose-oil-500-mg-x-100-softgels-producto-natural-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/fitoterapeutico-evening-primrose-oil-500-mg-x-100-softgels-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/01/Evening-primrose-oil-500-mg-x-100-softgels-etiqueta-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/fitoterapeutico-evening-primrose-oil-500-mg-x-100-softgels-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/07/Evening-Primrose-Oil-500-mg-x-100-Softgels.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/fitoterapeutico-evening-primrose-oil-500-mg-x-100-softgels-mns/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/07/Evening-Primrose-Oil-500-mg-x-100-Softgels-3.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/fitoterapeutico-evening-primrose-oil-500-mg-x-100-softgels-mns/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/07/Evening-Primrose-Oil-500-mg-x-100-Softgels-2.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/fitoterapeutico-evening-primrose-oil-500-mg-x-100-softgels-mns/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

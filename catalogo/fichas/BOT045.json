@@ -1,0 +1,36 @@
+{
+  "codigo": "BOT045",
+  "nombre": "Citrato de magnesio en polvo Botanitas 250 g coco",
+  "presentacion": "Polvo x 250 g, sabor limonada de coco",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Citrato de magnesio en polvo de la marca Botanitas, sabor a limonada de coco. Mezcla a base de zumo de frutas en polvo para preparar bebida.\nPresentación: 250 g, 50 porciones por envase.\nComposición: citrato de magnesio, zumo de frutas en polvo y saborizante natural de coco.\nModo de uso: mezclar una cucharada del polvo en un vaso de agua o en su bebida favorita, preferiblemente después de una comida. Ajustar la cantidad según las recomendaciones de un profesional de la salud.\nAdvertencias: puede causar malestar gastrointestinal en algunas personas. Si presenta diarrea o calambres estomacales, disminuya la cantidad y consulte con un profesional de la salud.",
+  "fuentes_descripcion": [
+    "https://www.misvitaminas.com.co/citrato-de-magnesio-coco-250-g-botanitas",
+    "https://farmawell.co/producto/citrato-de-magnesio-x-250-g-botanitas/",
+    "https://ecofarma.co/producto/botanitas-citrato-de-magnesio-en-polvo-tx250gr-limonada-de-coco/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://cdnx.jumpseller.com/mis-vitaminas/image/73280491/Citrato_de_Magnesio_Coco_250_g_Botanitas_Mis_Vitaminas_Producto.webp",
+      "pagina": "https://www.misvitaminas.com.co/citrato-de-magnesio-coco-250-g-botanitas"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://farmawell.co/wp-content/uploads/2025/05/CITRATO-DE-MAGNESIO-250-G-BOTANITAS.webp",
+      "pagina": "https://farmawell.co/producto/citrato-de-magnesio-x-250-g-botanitas/"
+    },
+    {
+      "archivo": "3.webp",
+      "url": "https://ecofarma.co/wp-content/uploads/2024/11/BOTANITAS-CITRATO-DE-MAGNESIO-EN-POLVO-TX250GR-LIMONADA-DE-COCO-1.webp",
+      "pagina": "https://ecofarma.co/producto/botanitas-citrato-de-magnesio-en-polvo-tx250gr-limonada-de-coco/"
+    }
+  ],
+  "peso_kg": 0.35,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,19 @@
+{
+  "codigo": "LIS127",
+  "nombre": "Crema Perfumada Pantenol Lissia 410 ml",
+  "presentacion": "Envase x 410 ml",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Crema Perfumada Pantenol de Lissia, crema para manos y cuerpo con pantenol.\nPresentación: 410 ml.\nSegún el fabricante, se absorbe rápidamente sin dejar sensación grasosa y deja la piel suave, tersa y con una agradable fragancia.\nModo de uso según el fabricante: aplicar diariamente después del baño sobre todo el cuerpo, especialmente en codos, tobillos y talones.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/crema-perfumada-pantenol/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.5,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 14,
+  "estado": "ficha_lista",
+  "nota": "Bodega dice 410 gr; la fuente da 410 ml. Sin registro verificado. | Revisión 2: quitado «filtro solar» (la fuente además dice «previene el envejecimiento prematuro», ya omitido).",
+  "ficha_corta": false
+}

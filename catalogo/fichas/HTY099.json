@@ -1,0 +1,40 @@
+{
+  "codigo": "HTY099",
+  "nombre": "Vitamina E 400 UI con Selenio Healthy America x 100 Softgels",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "SD2024-0002048-R1",
+  "descripcion": "Suplemento dietario en cápsulas blandas (softgels) de vitamina E con selenio, de la marca Healthy America (Vitamin E 400 IU With Selenium).\n\nPresentación: frasco por 100 cápsulas blandas.\n\nCada cápsula blanda contiene: vitamina E (como D-alfa tocoferol acetato) 400 UI; selenio (como levadura de selenio al 1%) 50 mcg. Otros ingredientes: gelatina, glicerina, aceite de soya.\n\nModo de uso según la etiqueta: adultos solamente. Tomar tres (3) cápsulas blandas al día con las comidas principales. No tome este suplemento dentro de la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\n\nAdvertencias de la etiqueta: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños. Contiene aceite de soya.\n\nRegistro sanitario INVIMA: SD2024-0002048-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/vitamin-e-400-iu-with-selenium-100-softgels",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20032491"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1155-1_VITAMIN_E_400_IU_W_SELEN_100_CAPSULAS_BLANDAS-VITAMINA_E.jpg?v=1783113745",
+      "pagina": "https://healthy-america.com.co/products/vitamin-e-400-iu-with-selenium-100-softgels"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1155-2_VITAMIN_E_400_IU_W_SELEN_100_CAPSULAS_BLANDAS-VITAMINA_E.jpg?v=1783113744",
+      "pagina": "https://healthy-america.com.co/products/vitamin-e-400-iu-with-selenium-100-softgels"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1155-3_VITAMIN_E_400_IU_W_SELEN_100_CAPSULAS_BLANDAS-VITAMINA_E_3.jpg?v=1783113744",
+      "pagina": "https://healthy-america.com.co/products/vitamin-e-400-iu-with-selenium-100-softgels"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://media.falabella.com/falabellaCO/143198454_01/public",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/143198453/vitamina-e-400-iu-w-selen-x-100-capsulas-blandas"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": ""
+}

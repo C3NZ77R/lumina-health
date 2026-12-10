@@ -1,0 +1,26 @@
+{
+ "total": 1369,
+ "con_costo": 1367,
+ "estados": {
+  "sin costo: no se puede auditar": 2,
+  "cumple": 1046,
+  "BAJO EL PISO": 319,
+  "no estaba en el plan": 2
+ },
+ "bandas": {
+  "piso exacto a +1.000": 866,
+  "+1.000 a +5.000 sobre el piso": 144,
+  "bajo el piso": 319,
+  "más de 5.000 sobre el piso": 38
+ },
+ "movimiento": {
+  "igual": 323,
+  "bajó": 1046
+ },
+ "gan_mediana_antes": 3000,
+ "gan_mediana": 1500,
+ "margen_mediano": 5.7,
+ "espacio_mediano": 62.8,
+ "gan_total_antes": 6011800,
+ "gan_total": 2912600
+}

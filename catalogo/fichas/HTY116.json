@@ -1,0 +1,36 @@
+{
+  "codigo": "HTY116",
+  "nombre": "Duovit Vitamin D3 + K2 Healthy America x 100 Softgels",
+  "presentacion": "Frasco x 100 softgels (cápsulas blandas)",
+  "tipo": "suplemento",
+  "registro": "SD2021-0004638",
+  "descripcion": "Suplemento dietario en cápsulas blandas (softgels) con vitamina D3 y vitamina K2, marca Healthy America, línea DuoVit.\n\nPresentación: frasco con 100 cápsulas blandas. Tamaño de la porción: 1 cápsula blanda. Porciones por envase: 100.\n\nInformación nutricional por porción (1 cápsula blanda): vitamina D (como colecalciferol) 2000 UI; vitamina K 110 mcg (90 mcg como menaquinona-7 [MK-7] y 20 mcg como fitonadiona).\n\nModo de uso: seguir las indicaciones de la etiqueta del envase y no exceder la porción recomendada.\n\nFabricado por Robinson Pharma, Inc. (Estados Unidos). Importado y distribuido en Colombia por Healthy America Colombia S.A.S., titular del registro sanitario.\n\nRegistro sanitario INVIMA: SD2021-0004638\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/122981552/duovit-vitamin-d3k2-100-softgels",
+    "https://media.falabella.com/falabellaCO/122981555_02",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20185772"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/122981555_01",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/122981552/duovit-vitamin-d3k2-100-softgels"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/122981555_02",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/122981552/duovit-vitamin-d3k2-100-softgels"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/144978032_01",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/144978031/VITAMINA-D3-+-K2-DUOVIT-X-100-CAPSULAS-BLANDAS"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "Composición leída de la tabla nutricional de la etiqueta (imagen 2). Modo de uso exacto no legible en las fuentes (las fichas de Falabella se contradicen: 1 y 2 al día), se omitió. Sitio oficial healthyamerica.co no carga (dominio en lander)."
+}

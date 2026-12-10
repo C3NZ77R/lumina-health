@@ -1,0 +1,24 @@
+{
+  "codigo": "BOT009",
+  "nombre": "Complejo B Botanitas x 80 tabletas",
+  "presentacion": "80 tabletas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Complejo B en tabletas de la marca Botanitas, con vitaminas B1, B2, B6 y levadura.\nPresentación: 80 tabletas.\nComposición de cada tableta: vitamina B1 (como tiamina clorhidrato) 0,75 mg; vitamina B2 (como riboflavina) 0,85 mg; vitamina B6 (piridoxina) 1,0 mg; levadura 475 mg.\nOtros ingredientes de la tableta: almidón de maíz y estearato de magnesio.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://botanitas.com/products/complejo-b-vitamina-c-calcio-zinc-x-60-tabletas-copia"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/36_8a9e6551-0436-4e79-8649-653a60765c5c.jpg",
+      "pagina": "https://botanitas.com/products/complejo-b-vitamina-c-calcio-zinc-x-60-tabletas-copia"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

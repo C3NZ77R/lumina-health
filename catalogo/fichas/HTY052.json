@@ -1,0 +1,35 @@
+{
+  "codigo": "HTY052",
+  "nombre": "Max For Men Healthy America x 60 tabletas",
+  "presentacion": "60 tabletas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Suplemento dietario en tabletas Max For Men, con vitaminas, minerales y extractos vegetales, de la marca Healthy America.\nPresentación: 60 tabletas.\nComposición por tableta: vitamina A 2.500 UI; vitamina C 150 mg; vitamina D3 20 mcg; vitamina E 10 mg; vitamina K 40 mcg; tiamina, riboflavina, niacinamida y vitamina B6 25 mg de cada una; ácido fólico 200 mcg; cobre 1 mg; manganeso 1 mg; boro 1 mg; cromo 60 mcg; molibdeno 37,5 mcg; vanadio 5 mcg; mezcla de frutas y vegetales 45 mg; mezcla de aminoácidos (taurina, metionina, glutamina, carnitina) 51 mg; té verde 20 mg; colina 5 mg; inositol 5 mg; luteína 475 mcg; vitamina B12 25 mcg; biotina 150 mcg; ácido pantoténico 25 mg; calcio 100 mg; yodo 75 mcg; magnesio 50 mg; zinc 12,5 mg; selenio 100 mcg. También contiene licopeno, zeaxantina y astaxantina.\nModo de uso: solo adultos. Tomar 1 tableta diariamente con alimentos. No tomar dentro de la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\nAdvertencias: Los pacientes anticoagulados no pueden consumir suplementos dietarios con vitamina K. No consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/751273778447-max-for-men-x-60-tabletas/p",
+    "https://healthy-america.com.co/products/max-for-men-performance-vitality-60-tablets"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/277959/751273778447_1_MAX-FOR-MEN-X-60-TABLETAS.jpg",
+      "pagina": "https://www.locatelcolombia.com/751273778447-max-for-men-x-60-tabletas/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1700_1_MAX_FOR_MEN_60_TABLETAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/max-for-men-performance-vitality-60-tablets"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1700_2_MAX_FOR_MEN_60_TABLETAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/max-for-men-performance-vitality-60-tablets"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,214 @@
+{
+ "EDV004": {
+  "ok": [
+   1
+  ],
+  "fuera": []
+ },
+ "EDV016": {
+  "ok": [
+   1
+  ],
+  "fuera": []
+ },
+ "EDV018": {
+  "ok": [],
+  "fuera": [
+   [
+    1,
+    "Full Mach, no Full 100"
+   ]
+  ]
+ },
+ "EDV022": {
+  "ok": [
+   1,
+   2
+  ],
+  "fuera": []
+ },
+ "EDV027": {
+  "ok": [
+   1
+  ],
+  "fuera": [
+   [
+    2,
+    "render con texto deformado (señales de IA)"
+   ]
+  ]
+ },
+ "LED019": {
+  "ok": [
+   1
+  ],
+  "fuera": []
+ },
+ "LED024": {
+  "ok": [
+   1
+  ],
+  "fuera": []
+ },
+ "LED025": {
+  "ok": [
+   1
+  ],
+  "fuera": []
+ },
+ "LED026": {
+  "ok": [
+   2
+  ],
+  "fuera": []
+ },
+ "LIS002": {
+  "ok": [
+   2
+  ],
+  "fuera": []
+ },
+ "LIS005": {
+  "ok": [
+   1
+  ],
+  "fuera": []
+ },
+ "LIS006": {
+  "ok": [
+   1
+  ],
+  "fuera": []
+ },
+ "LIS007": {
+  "ok": [
+   1
+  ],
+  "fuera": []
+ },
+ "LIS008": {
+  "ok": [
+   1
+  ],
+  "fuera": []
+ },
+ "LIS011": {
+  "ok": [
+   2
+  ],
+  "fuera": []
+ },
+ "LIS013": {
+  "ok": [
+   1
+  ],
+  "fuera": []
+ },
+ "LIS017": {
+  "ok": [
+   2
+  ],
+  "fuera": []
+ },
+ "LIS018": {
+  "ok": [
+   1
+  ],
+  "fuera": []
+ },
+ "LIS024": {
+  "ok": [
+   1
+  ],
+  "fuera": []
+ },
+ "LIS026": {
+  "ok": [
+   2
+  ],
+  "fuera": []
+ },
+ "LIS027": {
+  "ok": [
+   2
+  ],
+  "fuera": []
+ },
+ "LIS028": {
+  "ok": [
+   1
+  ],
+  "fuera": []
+ },
+ "LIS029": {
+  "ok": [
+   2
+  ],
+  "fuera": []
+ },
+ "LIS030": {
+  "ok": [
+   1
+  ],
+  "fuera": []
+ },
+ "LIS032": {
+  "ok": [
+   4
+  ],
+  "fuera": []
+ },
+ "LIS033": {
+  "ok": [
+   1
+  ],
+  "fuera": []
+ },
+ "LIS035": {
+  "ok": [
+   2
+  ],
+  "fuera": [
+   [
+    6,
+    "tinte sin amoníaco, otra línea"
+   ],
+   [
+    7,
+    "tinte sin amoníaco, otra línea"
+   ]
+  ]
+ },
+ "LIS037": {
+  "ok": [
+   2
+  ],
+  "fuera": []
+ },
+ "LIS038": {
+  "ok": [],
+  "fuera": [
+   [
+    2,
+    "tinte sin amoníaco, otra línea"
+   ],
+   [
+    3,
+    "tinte sin amoníaco, otra línea"
+   ]
+  ]
+ },
+ "LIS039": {
+  "ok": [],
+  "fuera": [
+   [
+    2,
+    "tinte sin amoníaco, otra línea"
+   ],
+   [
+    3,
+    "tinte sin amoníaco, otra línea"
+   ]
+  ]
+ }
+}

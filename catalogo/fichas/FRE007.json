@@ -1,0 +1,25 @@
+{
+  "codigo": "FRE007",
+  "nombre": "Aceite de Germen de Trigo Natural Freshly 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Aceite corporal de germen de trigo de la marca Natural Freshly, para masajes y cuidado diario de la piel.\nPresentación: 240 ml.\nComposición: elaborado a partir de germen de trigo, con vitamina E y ácidos grasos.\nEfecto cosmético: hidrata y suaviza la piel.\nModo de uso: aplicar una cantidad adecuada sobre la piel limpia y masajear con movimientos circulares hasta su completa absorción. Apto para uso diario en cuerpo y manos.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/aceite-de-germen-de-trigo-240-ml-natural-freshly-nutricion-profunda-para-la-piel-y-masajes-relajantes/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/12/aceite-masajes-germen-de-trigo-natural-freshly-240-ml.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/aceite-de-germen-de-trigo-240-ml-natural-freshly-nutricion-profunda-para-la-piel-y-masajes-relajantes/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

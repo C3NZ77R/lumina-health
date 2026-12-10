@@ -1,0 +1,37 @@
+{
+  "codigo": "HTY074",
+  "nombre": "PSA Healthy America x 60 Softgels",
+  "presentacion": "Caja x 60 cápsulas blandas (softgels)",
+  "tipo": "suplemento",
+  "registro": "SD2026-0002847-R1",
+  "descripcion": "PSA es un suplemento dietario en cápsulas blandas de Healthy America, dirigido a hombres adultos.\n\nPresentación: caja por 60 cápsulas blandas (softgels). Tamaño de porción: 1 cápsula blanda; 60 porciones por envase.\n\nCantidad por cápsula blanda, según la tabla nutricional: beta-sitosterol de aceite de girasol (Helianthus annuus) 100 mg, ácido palmítico 160 mg, polvo de fruto de calabaza (Cucurbita pepo) 15 mg, licopeno (Solanum lycopersicum) 50 mg, éster de fitosteroles omega 3 (de Helianthus annuus) 50 mg, zinc (como gluconato de zinc) 15 mg, selenio (como L-selenometionina) 50 mcg y lecitina de soya 50 mg.\n\nModo de uso: adultos solamente. Tomar una (1) cápsula blanda dos (2) veces al día con alimentos. No tomar dentro de la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. No usar en caso de hipersensibilidad a alguno de sus componentes; contiene soya. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2026-0002847-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/132431196/PSA-x-60-Soft-Healthy-America",
+    "https://www.falabella.com.co/falabella-co/product/147002462/multivitaminico-x-60-unidades-psa-healthy-america",
+    "https://media.falabella.com/falabellaCO/147002463_02/w=1500",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20055006"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/147002463_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/147002462/multivitaminico-x-60-unidades-psa-healthy-america"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/147002463_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/147002462/multivitaminico-x-60-unidades-psa-healthy-america"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/132431198_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/132431196/PSA-x-60-Soft-Healthy-America"
+    }
+  ],
+  "peso_kg": 0.11,
+  "largo_cm": 10,
+  "ancho_cm": 7,
+  "alto_cm": 8,
+  "estado": "ficha_lista",
+  "nota": "Sitio oficial no disponible; fuentes Falabella (texto y tabla del envase). Se usó el empaque vigente (caja blanca); existe un empaque anterior rojo que se descartó. Vendedores citan registros antiguos o distintos (SD2013-0002847, SD2025-0004964). Peso y medidas reales de Locatel."
+}

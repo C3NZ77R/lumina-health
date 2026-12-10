@@ -1,0 +1,36 @@
+{
+  "codigo": "JQN097",
+  "nombre": "SMB Magnesio NAD+ Glutatión Polvo 150 g Jaquin",
+  "presentacion": "Polvo 150 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "SMB Magnesio NAD+ Glutatión de Jaquin de Francia. Alimento en polvo.\nPresentación: polvo por 150 g (15 porciones).\nComposición: citrato de magnesio, L-cisteína, ácido glutámico, glicina, vitamina B3 (niacinamida) y vitamina C.\nSabor: naranja-piña.\nLa L-cisteína, el ácido glutámico y la glicina son aminoácidos; la niacinamida es una forma de vitamina B3. El producto se presenta como complemento de una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/smb-magnesio-nad-glutation-jaquin-150-g-energia-celular-antioxidantes-y-musculos/",
+    "https://molinatural.com/producto/smb-magnesio-nad-l-glutation-150-gr-jaquin-de-francia/",
+    "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/alimento-endulzantes/smb-magnesio-nad-glutation-150-g-jaquin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2026/10/SMB-Magnesio-NAD-GLUTATION-X-150-g-JAQUIN-DE-FRANCIA.jpg",
+      "pagina": "https://www.hebevital.com.co/product/smb-magnesio-nad-glutation-jaquin-150-g-energia-celular-antioxidantes-y-musculos/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://molinatural.com/wp-content/uploads/2025/09/3.png",
+      "pagina": "https://molinatural.com/producto/smb-magnesio-nad-l-glutation-150-gr-jaquin-de-francia/"
+    },
+    {
+      "archivo": "3.webp",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/SMB-Magnesio-NAD-glutation-150-g-Jaquin-.webp",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/alimento-endulzantes/smb-magnesio-nad-glutation-150-g-jaquin/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 12,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

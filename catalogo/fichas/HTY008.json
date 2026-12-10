@@ -1,0 +1,36 @@
+{
+  "codigo": "HTY008",
+  "nombre": "Biotina 900 mcg Healthy America x 90 Softgels (Caja Blíster)",
+  "presentacion": "Caja x 90 softgels (blíster)",
+  "tipo": "suplemento",
+  "registro": "SD2021-0004574",
+  "descripcion": "Biotin 900 mcg es un suplemento dietario en cápsulas blandas (softgels) de la marca Healthy America que aporta biotina.\n\nPresentación: caja por 90 cápsulas blandas (90 porciones de 1 cápsula).\n\nContenido por porción de 1 cápsula blanda, según la tabla de información nutricional: biotina (como d-biotina) 900 mcg. Otros ingredientes: cera de abejas (blanca), lecitina de soya, aceite de soya; cápsula de gelatina, glicerina, color blanco y agua purificada.\n\nModo de uso: adultos solamente. Tomar una (1) cápsula blanda al día con la comida principal. No tomar este suplemento dentro de la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2021-0004574\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/biotin-900mcg-softgels-90-softgels",
+    "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1989-2_BIOTIN_900_MCG_90_CAPSULAS_BLANDAS_BIOTINA.jpg?v=1783113625",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20157074"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1989-1_BIOTIN_900_MCG_90_CAPSULAS_BLANDAS_BIOTINA_fe2d273b-2735-43a8-8eea-2f2ba247c0d5.jpg?v=1783113625",
+      "pagina": "https://healthy-america.com.co/products/biotin-900mcg-softgels-90-softgels"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1989-2_BIOTIN_900_MCG_90_CAPSULAS_BLANDAS_BIOTINA.jpg?v=1783113625",
+      "pagina": "https://healthy-america.com.co/products/biotin-900mcg-softgels-90-softgels"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1989-3_BIOTIN_900_MCG_90_CAPSULAS_BLANDAS_BIOTINA.jpg?v=1783113626",
+      "pagina": "https://healthy-america.com.co/products/biotin-900mcg-softgels-90-softgels"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "El sitio oficial y el empaque fotografiado muestran el registro anterior SD2015-0003559; la ficha usa el verificado SD2021-0004574 (Biotin 900 mcg softgels)."
+}

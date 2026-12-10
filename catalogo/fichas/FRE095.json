@@ -1,0 +1,37 @@
+{
+  "codigo": "FRE095",
+  "nombre": "Gax Off Natural Freshly x 30 Cápsulas",
+  "presentacion": "Caja x 30 cápsulas en blíster",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Gax Off de la marca Natural Freshly, producto fitoterapéutico en cápsulas.\nPresentación: caja por 30 cápsulas en blíster.\nPrincipios activos declarados: limoncillo (hoja) y canela (corteza), entre otros.\nConcentración publicada: 200/150/150 mg.\nModo de uso: vía oral. Consumir las cápsulas según la dosis indicada en el envase, preferiblemente después de las comidas principales.\nAdvertencias: consulte a su médico antes de utilizar este producto, evite automedicarse y no exceda su consumo.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7707232095196-gax-off-200-150-150mg-caja-x-30-capsulas/p",
+    "https://www.hebevital.com.co/product/gax-off-natural-freshly-30-capsulas-antiflatulento-y-alivio-de-gases/",
+    "https://misnaturales.com/tienda/gax-off-blister-30-caps-natural-freshly/",
+    "https://www.drogueriasanjorge.com/tienda/naturales/digestivos/gax-off-30cap-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "4.jpg",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/2024/04/7707232095196-1.jpg",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/naturales/digestivos/gax-off-30cap-freshly/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/GAX_OFF_X_30_CAP_natural-Freshly.webp",
+      "pagina": "https://www.hebevital.com.co/product/gax-off-natural-freshly-30-capsulas-antiflatulento-y-alivio-de-gases/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0808-Gax-Off-Blister-30-caps-Natural-Freshly-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/gax-off-blister-30-caps-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow) | fotos: Foto 1 es otra versión ('Doble acción' en vez de 'Triple acción')."
+}

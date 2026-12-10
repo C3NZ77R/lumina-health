@@ -1,0 +1,35 @@
+{
+  "codigo": "FUN032",
+  "nombre": "Purveg Polvo Sobre Funat x 13 g",
+  "presentacion": "Sobre x 13 g",
+  "tipo": "medicamento",
+  "registro": "PFT2023-0002931",
+  "descripcion": "Purveg es un producto fitoterapéutico de Funat en polvo para reconstituir, en sobre individual.\n\nPresentación: sobre por 13 g.\n\nComposición: cada sobre contiene cáscara sagrada (Rhamnus purshiana) 1,3 g, ruibarbo (Rheum officinale H.) 1,3 g, sen (Cassia angustifolia Vahl) 1,95 g, psyllium (Plantago psyllium L.) 6,5 g, excipientes c.s.p. 13 g.\n\nDosis recomendada: un sobre al día, única dosis, tomar en la noche. Uso aprobado: laxante; coadyuvante en la reducción de los niveles de colesterol.\n\nAdvertencias de la etiqueta: hipersensibilidad a los componentes de las plantas, embarazo y lactancia, niños menores de 12 años y adultos mayores de 60 años, estados inflamatorios u obstructivos del tracto digestivo, obstrucción biliar. Precaución en pacientes diabéticos. No consumir dosis superiores a las indicadas.\n\nRegistro sanitario INVIMA: PFT2023-0002931\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://funat.co/producto/purveg-sachet-13-g/",
+    "https://funat.co/wp-content/uploads/2021/07/purveg-2.jpg"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/purvegsachet13g_7706849116560_1_1200x1200_MEDICINANATURAL_funat_col.jpg",
+      "pagina": "https://funat.co/producto/purveg-sachet-13-g/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/SACHET-PURVEG-13g-1200x1200-1.jpg",
+      "pagina": "https://funat.co/producto/purveg-sachet-13-g/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/purveg-2.jpg",
+      "pagina": "https://funat.co/producto/purveg-sachet-13-g/"
+    }
+  ],
+  "peso_kg": 0.03,
+  "largo_cm": 12,
+  "ancho_cm": 9,
+  "alto_cm": 1,
+  "estado": "ficha_lista",
+  "nota": "La foto de la etiqueta (3.ª) muestra el registro anterior PFM2012-0001995; el vigente es PFT2023-0002931."
+}

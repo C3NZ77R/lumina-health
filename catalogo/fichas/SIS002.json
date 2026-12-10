@@ -1,0 +1,31 @@
+{
+  "codigo": "SIS002",
+  "nombre": "Ácido Fólico 400 mcg Natural Systems x100 softgels",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Ácido Fólico 400 mcg con lecitina de soya, de Millenium Natural Systems.\nPresentación: frasco por 100 softgels.\nComposición: ácido fólico 400 mcg, lecitina de soya 100 mg.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/acido-folico-400-mcg-lecitina-soya-millenium-natural-systems/",
+    "https://molinatural.com/producto/acido-folico-400-mcg-100-sg-natural-systems/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0095-acido-folico-lecitina-de-soya-400-mcg-100-cap-marca-millenium-natural-systems-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/acido-folico-400-mcg-lecitina-soya-millenium-natural-systems/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://molinatural.com/wp-content/uploads/2023/07/Diseno-sin-titulo-5-1.png",
+      "pagina": "https://molinatural.com/producto/acido-folico-400-mcg-100-sg-natural-systems/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

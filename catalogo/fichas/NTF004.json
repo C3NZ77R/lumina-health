@@ -1,0 +1,30 @@
+{
+  "codigo": "NTF004",
+  "nombre": "Bidesan Bidens Pilosa Solución Oral Naturfar x 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "medicamento",
+  "registro": "PFM2017-0002578",
+  "descripcion": "Bidesan de Laboratorios Naturfar es un producto fitoterapéutico en solución oral a base de Bidens pilosa, de venta libre.\n\nPresentación: frasco por 240 ml.\n\nUso terapéutico según el fabricante: coadyuvante en la gastritis.\n\nPosología: adultos, 1 cucharada (15 ml) 3 veces al día. Niños, 1 cucharadita (5 ml) 3 veces al día.\n\nContraindicaciones y advertencias: hipersensibilidad a alguno de los componentes de la planta. Embarazo y lactancia. Insuficiencia renal. No consumir dosis superiores a las indicadas. Manténgase fuera del alcance de los niños. Almacenar en un lugar fresco y seco a una temperatura no mayor a 30 °C y humedad relativa inferior al 65 %.\n\nRegistro sanitario INVIMA: PFM2017-0002578\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://naturfar.co/product/bidesan-solucin-oral-x-240-ml/",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20119011"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://naturfar.co/wp-content/uploads/2023/05/Bidesan-240.jpg",
+      "pagina": "https://naturfar.co/product/bidesan-solucin-oral-x-240-ml/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://cdn.shopify.com/s/files/1/0563/0309/1809/files/bidesan_jarabe.png?v=1787864603",
+      "pagina": "https://www.nuhacolombia.com/products/naturfar-bidesan-bidens-pilosa-240ml"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "Solo 2 imágenes distintas (render oficial y frasco con caja); las demás tiendas repiten el render oficial. Composición cuantitativa no publicada. Se omitió «el tratamiento de» en la indicación."
+}

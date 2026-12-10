@@ -1,0 +1,389 @@
+[
+ {
+  "codigo": "FRE216",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Milivit Vinagre de Manzana Natural Freshly x50 gomas",
+  "nombre_corto": "Milivit Vinagre Manzana x50 gomas",
+  "presentacion": "Empaque x 50 gomas",
+  "tipo": "desconocido",
+  "descripcion": "Milivit Vinagre de Manzana en gomitas, un producto de la marca Natural Freshly para consumir vinagre de manzana en forma de goma, sin su sabor fuerte tradicional.\nPresentación: 50 gomas.\nComposición: vinagre de manzana, sabor artificial a manzana verde y clorofila.\nModo de uso: 2 gomas al día.\nAdvertencias: uso indicado para personas mayores de 18 años.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado (el publicado no tiene ficha oficial) y composición sin cantidades."
+ },
+ {
+  "codigo": "FRE217",
+  "incluir": false,
+  "motivo": "Dudas de fórmula: las tiendas publican un Cortilip fitoterapéutico y un Cortilip Card de fitoesteroles; el registro hallado es de otro titular. No se sabe cuál es el de bodega.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE218",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Jabón Leche de Cabra y Almendras Natural Freshly 90 g",
+  "nombre_corto": "Jabón Leche Cabra Almendras Freshly 90g",
+  "presentacion": "Jabón en barra x 90 g",
+  "tipo": "cosmetico",
+  "descripcion": "Jabón en barra de leche de cabra y almendras de la marca Natural Freshly, para la limpieza e hidratación de la piel, formulado especialmente para pieles secas y maduras.\nPresentación: barra de 90 g en caja.\nComposición destacada: leche de cabra y almendras.\nCaracterísticas: fragancia frutal delicada. No testeado en animales.\nModo de uso: de uso diario. Humedecer la piel, frotar suavemente el jabón hasta crear espuma y enjuagar con agua tibia.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 9,
+  "ancho_cm": 6,
+  "alto_cm": 4,
+  "aprobado": true,
+  "retener_privado": "Una tienda publica otra notificación (NSOC44997-25CO) distinta a la verificada; confirmar etiqueta."
+ },
+ {
+  "codigo": "FRE219",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Milivit Calcio + Vitamina D3 Natural Freshly x50 gomas",
+  "nombre_corto": "Milivit Calcio + Vit D3 x50 gomas",
+  "presentacion": "Empaque x 50 gomas",
+  "tipo": "desconocido",
+  "descripcion": "Milivit Calcio + Vitamina D3 en gomitas, un producto de la marca Natural Freshly con sabor agradable y presentación práctica en forma de goma.\nPresentación: empaque con 50 gomas.\nComposición: cada porción aporta calcio y vitamina D3.\nModo de uso: 2 gomas al día, como complemento de una dieta equilibrada.\nAdvertencias: uso indicado para personas a partir de los 12 años.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Registro publicado sin ficha oficial y composición sin cantidades; confirmar etiqueta."
+ },
+ {
+  "codigo": "FRE220",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Milivit Multivitamínico Natural Freshly x50 gomas",
+  "nombre_corto": "Milivit Multivitamínico x50 gomas",
+  "presentacion": "Empaque x 50 gomas",
+  "tipo": "desconocido",
+  "descripcion": "Milivit Multivitamínico en gomitas, un producto de la marca Natural Freshly para complementar la alimentación, pensado como alternativa a las cápsulas tradicionales.\nPresentación: empaque con 50 gomitas.\nComposición: fórmula multivitamínica con vitaminas y minerales.\nModo de uso: 2 gomitas al día. Siguiendo esta indicación, el empaque alcanza para 25 días.\nAdvertencias: apto para personas mayores de 12 años.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Registro publicado sin ficha oficial y composición sin detalle; confirmar etiqueta."
+ },
+ {
+  "codigo": "FRE222",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Pocimax Verde Natural Freshly polvo para bebida 200 g",
+  "nombre_corto": "Pocimax Verde Freshly polvo 200g",
+  "presentacion": "Tarro x 200 g de mezcla en polvo",
+  "tipo": "alimento",
+  "descripcion": "Pocimax Verde, mezcla en polvo de Natural Freshly para preparar bebida a base de frutas y verduras.\nPresentación: 200 g.\nIngredientes: aguacate, pepino, apio, espinaca, linaza, té verde, piña, avena en hojuelas, fresa, kiwi, spirulina, manzana verde y stevia.\nModo de uso: agregar 1 cucharada medidora incluida en el envase (10 g) a un vaso con 200 ml de agua fría o caliente y revolver.\nAdvertencias: almacenar en un lugar fresco y seco. Debido a sus componentes naturales se puede presentar asentamiento.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.3,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "Registro no verificado: RSA-0021572-2022 solo aparece en la página de un combo; confirmar etiqueta."
+ },
+ {
+  "codigo": "FRE224",
+  "incluir": false,
+  "motivo": "El único candidato en gotas 50 ml se publica como suplemento con otro número de registro, distinto al fitoterapéutico hallado, y casi sin datos de composición.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE228",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Aceite de Ricino Castor Oil Natural Freshly 50 ml",
+  "nombre_corto": "Aceite de Ricino Freshly 50ml",
+  "presentacion": "Frasco x 50 ml",
+  "tipo": "cosmetico",
+  "descripcion": "Aceite de ricino (Castor Oil) de la marca Natural Freshly, un biohidratante para el cuidado del cabello, pensado para cabello dañado.\nPresentación: producto líquido de 50 ml.\nHidrata el cabello desde la raíz hasta las puntas y lo deja suave y radiante.\nModo de uso: aplicar una vez al día como parte de la rutina de cuidado capilar.\nAdvertencias: uso indicado para mayores de 18 años.",
+  "registro": "NSOC40679-25CO",
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "La fuente no declara composición (solo «productos naturales»); confirmar etiqueta."
+ },
+ {
+  "codigo": "FRE230",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Esencia Floral Sangre de Drago Natural Freshly 25 ml",
+  "nombre_corto": "Esencia Floral Sangre Drago NF 25ml",
+  "presentacion": "Frasco x 25 ml en gotas",
+  "tipo": "desconocido",
+  "descripcion": "Esencia floral Sangre de Drago de la marca Natural Freshly, en gotas para uso sublingual.\nPresentación: frasco de 25 ml.\nComposición: savia de sangre de drago.\nModo de uso: niños y adultos, de 7 a 13 gotas debajo de la lengua 3 veces al día, según prescripción médica.\nAdvertencias: si los síntomas persisten, consulte a su médico. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Sin registro y la fuente indica uso según prescripción médica; confirmar etiqueta."
+ },
+ {
+  "codigo": "FRE231",
+  "incluir": false,
+  "motivo": "La única publicación del producto es de pote x 55 g y bodega pide 50 g.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE233",
+  "incluir": false,
+  "motivo": "Las publicaciones en cápsula blanda solo repiten el título (con dos registros distintos); sin composición ni modo de uso suficientes.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE235",
+  "incluir": false,
+  "motivo": "La única publicación en 60 unidades no trae composición clara ni modo de uso; datos insuficientes.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE236",
+  "incluir": false,
+  "motivo": "La única publicación trae texto truncado, sin composición con cantidades ni modo de uso; datos insuficientes.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE237",
+  "incluir": false,
+  "motivo": "El único Ciruelfort Max Forte publicado es de 60 cápsulas; bodega pide 50.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE239",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Shiitake Natural Freshly polvo 120 g",
+  "nombre_corto": "Shiitake Natural Freshly polvo 120g",
+  "presentacion": "Envase x 120 g en polvo",
+  "tipo": "desconocido",
+  "descripcion": "Shiitake de la marca Natural Freshly, producto en polvo para preparar una bebida sencilla e integrarlo a la rutina diaria de consumo.\nPresentación: envase de 120 g.\nModo de uso: agregar 3 g del producto en un vaso, mezclar adecuadamente e incorporar a la rutina diaria.\nAdvertencias: consumir siguiendo las indicaciones del producto. Mantener el envase cerrado y almacenar en un lugar fresco y seco.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.2,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 12,
+  "aprobado": true,
+  "retener_privado": "Sin composición declarada y registro publicado sin ficha oficial."
+ },
+ {
+  "codigo": "FRE240",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Melena de León Natural Freshly polvo 120 g",
+  "nombre_corto": "Melena de León Freshly polvo 120g",
+  "presentacion": "Envase x 120 g en polvo",
+  "tipo": "desconocido",
+  "descripcion": "Melena de León de la marca Natural Freshly, producto en polvo para preparar una bebida sencilla e integrarlo a la rutina diaria.\nPresentación: envase de 120 g.\nModo de uso: agregar 3 g del producto en un vaso y mezclar hasta integrar.\nAdvertencias: consumir siguiendo las indicaciones del producto. Conservar en un lugar fresco y seco con el envase cerrado. Evitar el uso si presenta sensibilidad al producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.2,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 12,
+  "aprobado": true,
+  "retener_privado": "Sin composición declarada y registro publicado sin ficha oficial."
+ },
+ {
+  "codigo": "FRE241",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   3
+  ],
+  "imagenes_excluir": [
+   "logo-8.jpg"
+  ],
+  "nombre": "Propóleo + Vitamina C Max Forte Natural Freshly 50 ml",
+  "nombre_corto": "Propóleo+Vit C Max Forte NF 50ml",
+  "presentacion": "Frasco x 50 ml en gotas",
+  "tipo": "suplemento",
+  "descripcion": "Propóleo + Vitamina C Max Forte de la marca Natural Freshly, en gotas.\nPresentación: frasco de 50 ml.\nComponentes: propóleo, vitamina C, propilenglicol, metilparabeno, propilparabeno, alcohol etílico, agua purificada y color caramelo.\nModo de uso: tomar las gotas según la dosis indicada en el envase. Pueden diluirse en agua o jugos, o tomarse directamente.\nAdvertencias: manténgase fuera del alcance de los niños. Puede causar hipersensibilidad. No consumir en estado de embarazo y lactancia.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Registro dudoso: el vigente es de la marca Propomielito Max Forte y la tienda publica otro número; confirmar etiqueta."
+ },
+ {
+  "codigo": "FRE242",
+  "incluir": false,
+  "motivo": "Sin composición declarada, la fuente que aporta advertencias no nombra la marca y sin esos rellenos no se llega a 350 caracteres.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE243",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Cúrcuma en Polvo Natural Freshly 50 g",
+  "nombre_corto": "Cúrcuma en Polvo Natural Freshly 50g",
+  "presentacion": "Frasco x 50 g en polvo",
+  "tipo": "alimento",
+  "descripcion": "Cúrcuma en polvo de la marca Natural Freshly, la especia conocida como raíz dorada, para consumo en bebidas y preparaciones.\nPresentación: frasco con contenido neto de 50 g.\nComposición: cúrcuma en polvo, sin colorantes, sin preservantes y sin azúcar.\nModo de uso: consumir 1/2 cucharadita (1 a 2 g) al día. Puede mezclarse en jugos, batidos, leche o bebidas vegetales, infusiones con jengibre y miel, sopas y comidas.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.1,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 10,
+  "aprobado": true,
+  "retener_privado": "Registro sin verificar (el hallado es de colorante natural cúrcuma); confirmar etiqueta."
+ },
+ {
+  "codigo": "FRE244",
+  "incluir": false,
+  "motivo": "Las publicaciones de 100 cápsulas no alcanzan datos para 350 caracteres (sin modo de uso ni advertencias); la más completa es de 50 cápsulas.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE245",
+  "incluir": false,
+  "motivo": "Ningún candidato es Electrofort; son otros productos.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE247",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Té Matcha Natural Freshly sabor Lulo 200 g",
+  "nombre_corto": "Té Matcha Freshly Lulo 200g",
+  "presentacion": "Envase x 200 g en polvo, sabor lulo",
+  "tipo": "alimento",
+  "descripcion": "Té Matcha de la marca Natural Freshly, producto en polvo con sabor a lulo para preparar una bebida de toque frutal y refrescante.\nPresentación: 200 g en polvo.\nModo de uso: mezclar la cantidad deseada según la preparación indicada en el empaque. Puede disfrutarse frío o caliente.\nAdvertencias: conservar en un lugar fresco y seco y mantener el empaque cerrado. Revisar las instrucciones de preparación antes de consumir.",
+  "registro": "RSA-0021572-2022",
+  "venta_formula": false,
+  "peso_kg": 0.3,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "Bodega no indica sabor (fuentes: lulo) y no hay composición; confirmar etiqueta."
+ },
+ {
+  "codigo": "FRE248",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Purante Natural Freshly caja x 8 cápsulas",
+  "nombre_corto": "Purante Natural Freshly x8 cápsulas",
+  "presentacion": "Caja x 8 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Purante de la marca Natural Freshly, producto en cápsulas de vía oral.\nPresentación: caja x 8 cápsulas.\nComposición: cáscara sagrada, sen y ruibarbo.\nModo de uso: niños mayores de 12 años y adultos, 1 cápsula 2 veces al día, preferiblemente en la noche, durante 2 días consecutivos.\nContraindicaciones: hipersensibilidad a los componentes, embarazo y lactancia, niños menores de 12 años, obstrucción biliar, estreñimiento crónico y úlcera gastroduodenal.\nAdvertencias: consulte a su médico antes de utilizar este producto y evite automedicarse.",
+  "registro": "PFM2018-0000525-R1",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "aprobado": true,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE250",
+  "incluir": false,
+  "motivo": "Dos publicaciones con registros y fórmulas posiblemente distintas; la de composición no dice Women y la de Women no trae datos.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE252",
+  "incluir": false,
+  "motivo": "Ningún candidato es Pocimax Morada (roja, dorada, verde, fungi o combo).",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE254",
+  "incluir": false,
+  "motivo": "Ningún candidato es Multivitamínico Medicine; son otros productos.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE255",
+  "incluir": false,
+  "motivo": "Ninguna publicación es Zin Cal Mag Max Forte x50 (una no dice Max Forte y casi no trae datos; la otra es polvo 400 g).",
+  "aprobado": false,
+  "retener_privado": null
+ }
+]

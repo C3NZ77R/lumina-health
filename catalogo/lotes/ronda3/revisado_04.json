@@ -1,0 +1,616 @@
+[
+ {
+  "codigo": "FRE043",
+  "incluir": false,
+  "motivo": "Los candidatos de la caja x 12 sobres solo traen una frase promocional truncada; sin composición ni modo de uso para 350 caracteres.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE045",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Cre-C Malteada Vainilla Natural Freshly x 400 g",
+  "nombre_corto": "Cre-C Malteada Vainilla NF 400 g",
+  "presentacion": "Empaque x 400 g en polvo",
+  "tipo": "alimento",
+  "descripcion": "Cre-C Malteada Vainilla de Natural Freshly: alimento en polvo con proteína de soya, vitaminas y minerales, como complemento de la alimentación de niños a partir de 4 años.\nPresentación: 400 g en polvo, sabor vainilla.\nComposición destacada: proteína de soya, vitaminas y minerales, entre ellos hierro, zinc, magnesio y ácido fólico. Libre de gluten y lactosa, 0% colesterol.\nModo de uso: mezclar el polvo con agua o leche para preparar un batido, 1 al día.\nAdvertencias: indicado a partir de los 4 años, como complemento de una dieta balanceada.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.55,
+  "largo_cm": 11,
+  "ancho_cm": 11,
+  "alto_cm": 16,
+  "aprobado": true,
+  "retener_privado": "Registro de la tienda (RSA-0016748-2021) sin ficha oficial; sin cantidades de composición; confirmar sabor vainilla en etiqueta."
+ },
+ {
+  "codigo": "FRE046",
+  "incluir": false,
+  "motivo": "El único candidato de la jalea x 300 g trae solo marca y presentación; datos insuficientes.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE048",
+  "incluir": false,
+  "motivo": "Versiones con y sin CBD/cannabis bajo el mismo nombre y composición no confirmada; nombre alude a hemorroides.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE055",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Crema de Ortiga Natural Freshly x 60 g",
+  "nombre_corto": "Crema de Ortiga Nat. Freshly 60 g",
+  "presentacion": "Envase x 60 g",
+  "tipo": "cosmetico",
+  "descripcion": "Crema de ortiga de Natural Freshly, un cosmético para el cuidado de la piel del rostro, las manos y el cuerpo.\nPresentación: envase de 60 g.\nComposición destacada: extractos de ortiga.\nEfectos cosméticos: hidrata la piel y la deja suave y tersa. Su textura es ligera y de rápida absorción.\nModo de uso: aplicar una pequeña cantidad de crema en la zona deseada y masajear suavemente hasta su total absorción. Usar de 1 a 2 veces al día.",
+  "registro": "NSOC37990-10CO",
+  "venta_formula": false,
+  "peso_kg": 0.1,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 8,
+  "aprobado": true,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE057",
+  "incluir": false,
+  "motivo": "Ambiguo: existe caja x 12 sobres veterinaria (ICA) y otra humana; no se sabe cuál es la de bodega.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE060",
+  "incluir": false,
+  "motivo": "Datos insuficientes y contradictorios sobre composición; registro oficial no incluye presentación x 20.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE063",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Digestar Fibra Psyllium Natural Freshly x 300 g",
+  "nombre_corto": "Digestar Fibra Psyllium NF 300 g",
+  "presentacion": "Frasco x 300 g en polvo",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Digestar Fibra de Natural Freshly: fibra de psyllium en polvo para preparar y tomar por vía oral.\nPresentación: frasco de 300 g.\nComposición: psyllium como ingrediente activo.\nModo de uso: disolver una cucharada (aproximadamente 10 g) en un vaso con agua o jugo natural. Consumir una o dos veces al día, preferiblemente antes de las comidas. Beber suficiente agua durante el día.\nAdvertencias: consulte a su médico antes de utilizar este producto y evite automedicarse. Siga las recomendaciones de un profesional de la salud.",
+  "registro": "PFM2024-0001449-R1",
+  "venta_formula": false,
+  "peso_kg": 0.45,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 15,
+  "aprobado": true,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE066",
+  "incluir": true,
+  "candidatos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Diuremax Natural Freshly x 50 cápsulas",
+  "nombre_corto": "Diuremax Nat. Freshly x 50 cápsulas",
+  "presentacion": "Frasco x 50 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Diuremax de Natural Freshly, producto de origen vegetal en cápsulas para consumo oral, elaborado con ortiga.\nPresentación: frasco por 50 cápsulas.\nComposición: ortiga 500 mg.\nModo de uso: tomar 1 o 2 cápsulas, de acuerdo con la dosis indicada en el empaque o según la orientación de un profesional de la salud. Siga las instrucciones contenidas en la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Presentación dudosa: registro oficial lista blíster y bodega frasco; otra tienda vende Diuremax como alimento. Pedir foto de etiqueta."
+ },
+ {
+  "codigo": "FRE069",
+  "incluir": false,
+  "motivo": "Datos escasos; el nombre sugiere control del apetito y las fichas se basan en esa promesa.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE071",
+  "incluir": false,
+  "motivo": "Datos insuficientes para 350 caracteres sin promesas ni relleno.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE072",
+  "incluir": true,
+  "candidatos": [
+   4
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Esencia Floral Bon Nervin Natural Freshly x 25 ml",
+  "nombre_corto": "Esencia Bon Nervin Nat. Freshly 25 ml",
+  "presentacion": "Frasco x 25 ml en gotas",
+  "tipo": "desconocido",
+  "descripcion": "Esencia floral Bon Nervin de Natural Freshly, fórmula líquida en gotas para uso en niños y adultos.\nPresentación: frasco de 25 ml.\nComposición: esencia floral Bon Nervin en gotas.\nModo de uso: de 7 a 13 gotas debajo de la lengua, 3 veces al día, o según indicación profesional.\nAdvertencias: no exceder la dosis recomendada. Mantener fuera del alcance de los niños. No usar durante el embarazo o la lactancia sin supervisión médica.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado ni composición con ingredientes; confirmar etiqueta."
+ },
+ {
+  "codigo": "FRE078",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Esencia Floral Echinacea Natural Freshly x 25 ml",
+  "nombre_corto": "Esencia Floral Echinacea NF 25 ml",
+  "presentacion": "Frasco x 25 ml",
+  "tipo": "desconocido",
+  "descripcion": "Esencia floral europea Echinacea de Natural Freshly, en gotas para aplicar debajo de la lengua.\nPresentación: frasco de 25 ml.\nComposición: esencia floral de Echinacea.\nModo de uso: niños y adultos, de 7 a 13 gotas debajo de la lengua, 3 veces al día.\nAdvertencias y conservación: consérvese en un lugar seco y fresco. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado ni composición con cantidades; confirmar etiqueta."
+ },
+ {
+  "codigo": "FRE079",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Esencia Floral Estrella de Belén Natural Freshly 25 ml",
+  "nombre_corto": "Esencia Estrella de Belén NF 25 ml",
+  "presentacion": "Frasco x 25 ml",
+  "tipo": "desconocido",
+  "descripcion": "Esencia floral Estrella de Belén de Natural Freshly, elaborada con macerado natural de flores.\nPresentación: frasco de 25 ml en gotas.\nComposición: esencia floral de estrella de Belén.\nModo de uso: aplicar de 7 a 13 gotas debajo de la lengua, 3 veces al día, tanto en adultos como en niños. Respete las indicaciones del rótulo.\nAdvertencias: no usar si hay alergia conocida a alguno de los componentes. Almacenar en un lugar fresco y seco, fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado ni composición con cantidades; confirmar etiqueta."
+ },
+ {
+  "codigo": "FRE080",
+  "incluir": false,
+  "motivo": "Candidatos x 25 ml sin información de producto; datos insuficientes.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE083",
+  "incluir": false,
+  "motivo": "Ningún candidato es Grip Out (son Estress Out, Bon Sleep y otros).",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE084",
+  "incluir": false,
+  "motivo": "Datos de la presentación x 180 ml casi solo promesas terapéuticas; sin composición ni modo de uso.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE085",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Finacid Reflu Caléndula Natural Freshly x 360 ml",
+  "nombre_corto": "Finacid Reflu Nat. Freshly 360 ml",
+  "presentacion": "Frasco x 360 ml, suspensión oral",
+  "tipo": "desconocido",
+  "descripcion": "Finacid Reflu de Natural Freshly, jarabe en suspensión oral con caléndula, de uso interno.\nPresentación: frasco de 360 ml.\nComposición: contiene caléndula y menta ripiera. Libre de azúcar.\nModo de uso: agitar antes de usar. Tomar 1 cucharada (15 ml) de 2 a 3 veces al día, preferiblemente después de las comidas. Pueden consumirlo adultos y adolescentes según recomendación.\nAdvertencias: no exceder la dosis recomendada.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Sin registro probado: tiendas y datos oficiales muestran versiones distintas de Finacid 360 ml (alimento y fitoterapéutico). Pedir etiqueta."
+ },
+ {
+  "codigo": "FRE089",
+  "incluir": false,
+  "motivo": "Único candidato exacto en cantidad se llama Artritflex y la bodega y la ficha oficial dicen Flexartrit; riesgo de foto con otro rótulo.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE094",
+  "incluir": false,
+  "motivo": "Fórmulas y registros distintos publicados para Fybofort Complex con prebióticos 400 g; composición no confirmable.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE100",
+  "incluir": false,
+  "motivo": "Gotas oculares de miel vendidas con registro de alimento y fichas que prometen tratar enfermedades de los ojos.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE113",
+  "incluir": false,
+  "motivo": "El único candidato de coco es un paquete x 3 unidades; los demás son otros jabones.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE115",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Jabón Antigné Árbol de Té Natural Freshly Barra 90 g",
+  "nombre_corto": "Jabón Antigné Nat. Freshly Barra 90 g",
+  "presentacion": "Barra x 90 g",
+  "tipo": "cosmetico",
+  "descripcion": "Jabón en barra Antigné de Natural Freshly para el cuidado de la piel grasa.\nPresentación: barra de 90 g.\nComposición destacada: aceite de árbol de té.\nEfectos cosméticos: es un jabón biohidratante que limpia profundamente la piel sin resecarla y brinda una higiene completa.\nModo de uso: para el uso diario en la higiene de la piel.\nTipo de piel: formulado para piel grasa.",
+  "registro": "NSOC90905-19CO",
+  "venta_formula": false,
+  "peso_kg": 0.11,
+  "largo_cm": 9,
+  "ancho_cm": 6,
+  "alto_cm": 3,
+  "aprobado": true,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE117",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Jabón de Ortiga Natural Freshly Barra 90 g",
+  "nombre_corto": "Jabón Ortiga Nat. Freshly Barra 90 g",
+  "presentacion": "Barra x 90 g",
+  "tipo": "cosmetico",
+  "descripcion": "Jabón de ortiga en barra de Natural Freshly, un cosmético biohidratante para el cuidado del rostro.\nPresentación: barra de 90 g.\nComposición destacada: ortiga, en una fórmula enriquecida con ingredientes naturales.\nEfectos cosméticos: limpia suavemente y remueve las impurezas. Conserva la piel suave y tersa, le aporta elasticidad y evita la acumulación de grasa.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.11,
+  "largo_cm": 9,
+  "ancho_cm": 6,
+  "alto_cm": 3,
+  "aprobado": true,
+  "retener_privado": "Cosmético sin notificación sanitaria verificada (NSOC44285-25CO sin ficha oficial); confirmar etiqueta."
+ },
+ {
+  "codigo": "FRE120",
+  "incluir": false,
+  "motivo": "Datos insuficientes: textos truncados o relato mitológico; el otro candidato exacto es x 3.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE122",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   4,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Jabón Sangre de Drago Natural Freshly Barra 90 g",
+  "nombre_corto": "Jabón Sangre Drago Freshly Barra 90 g",
+  "presentacion": "Barra x 90 g",
+  "tipo": "cosmetico",
+  "descripcion": "Jabón en barra de sangre de drago de Natural Freshly, un cosmético biohidratante de origen vegetal.\nPresentación: barra de 90 g.\nComposición: jabón a base de sangre de drago.\nEfectos cosméticos: conserva la piel suave y tersa.\nModo de uso: uso diario en la limpieza de la piel; zona de aplicación indicada: rostro. Para todo tipo de piel.\nSiga las instrucciones contenidas en la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.11,
+  "largo_cm": 9,
+  "ancho_cm": 6,
+  "alto_cm": 3,
+  "aprobado": true,
+  "retener_privado": "Notificación sanitaria dudosa: tiendas publican dos números distintos y ninguno prueba sangre de drago; confirmar etiqueta."
+ },
+ {
+  "codigo": "FRE123",
+  "incluir": false,
+  "motivo": "Datos insuficientes: solo atributos genéricos de tienda; el otro candidato es x 3.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE128",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Mieltertos Día Panela Naranja Freshly x 24 sobres",
+  "nombre_corto": "Mieltertos Día Freshly x 24 sobres",
+  "presentacion": "Caja x 24 sobres de 15 g",
+  "tipo": "alimento",
+  "descripcion": "Mieltertos Día de Natural Freshly, mezcla en polvo con panela y naranja para preparar una bebida.\nPresentación: caja con 24 sobres; cada sobre contiene 15 g.\nComposición: panela, naranja, jengibre, té verde, canela, miel, mentol y vitamina C.\nModo de uso: añadir el contenido de un sobre a una taza de agua caliente o fría, remover bien y consumir. Se recomienda de 1 a 2 sobres al día. Ajuste la cantidad de agua según la intensidad de sabor que prefiera.",
+  "registro": "NSA-0014069-2023",
+  "venta_formula": false,
+  "peso_kg": 0.45,
+  "largo_cm": 15,
+  "ancho_cm": 10,
+  "alto_cm": 12,
+  "aprobado": true,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE130",
+  "incluir": false,
+  "motivo": "Composiciones contradictorias entre tiendas para las pastillas masticables x 12 sobres.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE133",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "0665-mieltertos-noche-6-sobres-240-ml-natural-freshly-1-caja-misnaturales-tienda"
+  ],
+  "nombre": "Mieltertos Noche Panela Limón Freshly x 24 sobres",
+  "nombre_corto": "Mieltertos Noche Freshly x 24 sobres",
+  "presentacion": "Caja x 24 sobres de 15 g",
+  "tipo": "alimento",
+  "descripcion": "Mieltertos Noche de Natural Freshly, mezcla con panela y limón en sobres para preparar una bebida caliente.\nPresentación: caja con 24 sobres; cada sobre contiene 15 g.\nComposición: panela, limón, jengibre, té verde, canela, miel, mentol y vitamina C.\nModo de uso: disolver un sobre en agua caliente antes de acostarse. Indicado para adultos y niños mayores de 12 años.\nAdvertencias: puede presentarse malestar estomacal leve o reacción alérgica a alguno de sus ingredientes; en ese caso suspenda su uso y consulte a un médico.",
+  "registro": "NSA-0014069-2023",
+  "venta_formula": false,
+  "peso_kg": 0.45,
+  "largo_cm": 15,
+  "ancho_cm": 10,
+  "alto_cm": 12,
+  "aprobado": true,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE144",
+  "incluir": false,
+  "motivo": "Todos los candidatos son jarabe x 240 ml, no blíster de cápsulas.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE150",
+  "incluir": false,
+  "motivo": "Solo hay un spray x 120 ml sin información (bodega dice gotas); datos insuficientes.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE151",
+  "incluir": false,
+  "motivo": "Varios productos distintos de psyllium x 200 g de la marca; no se sabe cuál es.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE152",
+  "incluir": false,
+  "motivo": "El único candidato exacto no trae texto; datos insuficientes.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE157",
+  "incluir": true,
+  "candidatos": [
+   0,
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Venasfull Max Forte 500 mg Natural Freshly x 30 cápsulas",
+  "nombre_corto": "Venasfull Max Forte 500mg x 30 cáps",
+  "presentacion": "Caja blíster x 30 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Venasfull Max Forte de Natural Freshly, producto en cápsulas de consumo oral a base de castaño de indias.\nPresentación: caja por 30 cápsulas de 500 mg.\nComposición: extracto de castaño de indias como ingrediente activo, con excipientes.\nModo de uso: tomar una cápsula al día, preferiblemente en la mañana, con un vaso de agua. Siga la dosis indicada.\nAdvertencias: consulte a su médico antes de utilizar este producto y evite automedicarse, especialmente durante el embarazo o la lactancia.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "aprobado": false,
+  "retener_privado": "Cruce dudoso: bodega no dice Max Forte 500 mg; además el registro publicado (PFM2011-0001839) no existe en datos abiertos."
+ },
+ {
+  "codigo": "FRE158",
+  "incluir": false,
+  "motivo": "El único candidato de la crema x 420 g trae una sola línea; los demás son cápsulas o combo.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE160",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Vinagre de Manzana y Cidra Natural Freshly x 750 ml",
+  "nombre_corto": "Vinagre Manzana Cidra Freshly 750 ml",
+  "presentacion": "Botella x 750 ml",
+  "tipo": "alimento",
+  "descripcion": "Vinagre de manzana y cidra de Natural Freshly, producto obtenido de la fermentación natural de manzanas de alta calidad.\nPresentación: 750 ml.\nComposición: manzana y cidra. Contiene minerales como potasio, fósforo y magnesio. Libre de aditivos artificiales.\nModo de uso: tomar de 1 a 2 cucharadas diluidas en agua antes de las comidas principales. También puede usarse como aderezo para ensaladas o preparaciones de cocina.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 1.1,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 29,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado (NSA-002014-2016 sin ficha oficial) ni composición con cantidades."
+ },
+ {
+  "codigo": "FRE161",
+  "incluir": true,
+  "candidatos": [
+   1,
+   4
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Vinagre de Manzana Natural Freshly x 750 ml",
+  "nombre_corto": "Vinagre de Manzana Freshly 750 ml",
+  "presentacion": "Botella x 750 ml",
+  "tipo": "alimento",
+  "descripcion": "Vinagre de manzana de Natural Freshly, elaborado con manzanas seleccionadas, para consumo en bebidas o en la cocina.\nPresentación: 750 ml.\nComposición: vinagre de manzana, sin conservantes ni colorantes artificiales.\nModo de uso: diluir de 1 a 2 cucharadas en un vaso de agua, jugo o infusión, preferiblemente antes de las comidas principales. También puede emplearse como aderezo en ensaladas o preparaciones de cocina.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 1.1,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 29,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado ni cantidades; texto tomado de una página con extracto recortado en este código. Confirmar etiqueta."
+ },
+ {
+  "codigo": "FRE162",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Vinagre Plus Natural Freshly x 750 ml",
+  "nombre_corto": "Vinagre Plus Nat. Freshly 750 ml",
+  "presentacion": "Botella x 750 ml",
+  "tipo": "alimento",
+  "descripcion": "Vinagre Plus de Natural Freshly, vinagre que combina berenjena, alcachofa, manzana y rábano.\nPresentación: botella de 750 ml.\nComposición: berenjena, alcachofa, manzana y rábano, con potasio, fósforo y magnesio. Sin conservantes.\nModo de uso: tomar de 1 a 2 cucharadas diluidas en un vaso de agua, preferiblemente antes de las comidas principales. También puede usarse como aderezo en ensaladas.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 1.1,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 29,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado ni composición con cantidades; una sola fuente."
+ },
+ {
+  "codigo": "FRE165",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "logo-8.jpg"
+  ],
+  "nombre": "Zin-Cal-Mag Powerful Natural Freshly x 400 g",
+  "nombre_corto": "Zin-Cal-Mag Powerful Freshly 400 g",
+  "presentacion": "Frasco x 400 g en polvo",
+  "tipo": "alimento",
+  "descripcion": "Zin-Cal-Mag Powerful de Natural Freshly, alimento en polvo con proteínas, vitaminas y minerales.\nPresentación: frasco por 400 g.\nComposición: maltodextrina, sacarosa, crema no láctea, proteína aislada de soya, proteína de suero de leche, fosfato de calcio dibásico, sabor artificial vainilla, óxido de magnesio, vitamina C, sulfato de zinc, vitamina E, nicotinamida, fumarato ferroso, vitamina A, sucralosa (edulcorante), vitaminas D, B6, B2 y B1, ácido fólico, yoduro de potasio y vitamina B12.\nAdvertencias: para más información consulte a su médico o especialista.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.55,
+  "largo_cm": 11,
+  "ancho_cm": 11,
+  "alto_cm": 16,
+  "aprobado": true,
+  "retener_privado": "Registro RSA-0008725-2019 es genérico (no nombra Zin-Cal-Mag, vitaminas ni minerales); confirmar etiqueta."
+ },
+ {
+  "codigo": "FRE174B",
+  "incluir": false,
+  "motivo": "Ningún candidato declara 375 ml.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE175",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "WhatsApp-Image-2026-10-03-at-2.47.13-PM-1-1.jpeg"
+  ],
+  "nombre": "Esencia Floral St. John's Wort Natural Freshly 25 ml",
+  "nombre_corto": "Esencia St John's Wort Freshly 25 ml",
+  "presentacion": "Frasco x 25 ml en gotas",
+  "tipo": "desconocido",
+  "descripcion": "Esencia floral St. John's Wort de Natural Freshly, preparación en gotas elaborada a partir de un macerado natural de flores en segunda dilución.\nPresentación: frasco de 25 ml.\nComposición: macerado de flores de Hypericum perforatum (hierba de San Juan).\nModo de uso: unas gotas debajo de la lengua o en agua, según las indicaciones de la etiqueta.\nAdvertencias: usar bajo recomendación y con precaución si toma medicamentos. Mantener fuera del alcance de los niños y conservar en un lugar fresco y seco.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado; Hypericum perforatum puede exigir fórmula médica; sin cantidades. Confirmar etiqueta."
+ },
+ {
+  "codigo": "FRE176",
+  "incluir": false,
+  "motivo": "Ningún candidato declara 375 ml.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE178",
+  "incluir": false,
+  "motivo": "Ningún candidato declara 375 ml.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FRE185",
+  "incluir": false,
+  "motivo": "No hay candidato en gotas x 60 ml.",
+  "aprobado": false,
+  "retener_privado": null
+ }
+]

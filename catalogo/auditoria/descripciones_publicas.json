@@ -1,0 +1,556 @@
+{
+ "claims": {
+  "resumen": "Revisados los 24 productos públicos: 12 bien, 12 por corregir y ninguno para despublicar de forma definitiva. No encontré promesas de salud inventadas en suplementos, cosméticos ni alimentos; las palabras detectadas allí son efectos cosméticos o frases inocuas como «fecha indicada». El problema está en los fitoterapéuticos, con indicaciones recortadas o reescritas y advertencias omitidas o erradas.\n\nUrgente: HTY045 dice «hipertiroidismo» donde la etiqueta dice «hipotiroidismo» y omite todas las interacciones. FUN032 y NTF002, ambos laxantes, omiten el límite de una semana; FUN032 omite además varias contraindicaciones. SIS016 usa una redacción comercial («ayuda a aliviar... úlceras») en vez de la indicación de la etiqueta, y su registro figura con vencimiento 2026-12-22. Si estos cuatro no se pueden editar hoy, conviene ocultarlos hasta corregirlos.\n\nVarias correcciones no son solo quitar texto: para que la descripción sea exacta hay que reponer palabras o advertencias de la etiqueta o del fabricante. Cada «accion» lo señala. El validador scripts/excel_dropi.py prohíbe «tratamiento» (esa regla causó los recortes), así que rechazará las indicaciones textuales si no se le permite una excepción para PFM y PFT.\n\nLímites: comparé con fotos de etiqueta del proyecto y con algunas páginas fuente, no con la resolución del registro INVIMA. Varias fotos son de etiquetas de un registro anterior, así que hay que confirmar con el envase físico actual. Tampoco verifiqué el régimen colombiano de publicidad de fitoterapéuticos (autorización previa, leyendas obligatorias); eso debe confirmarlo un asesor regulatorio. No edité nada del proyecto ni en Dropi.",
+  "productos": [
+   {
+    "codigo": "BOT003",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "La foto de etiqueta (BOT003/3.jpg y 4.jpg) coincide en «colerético y colagogo», composición, dosis, contraindicaciones y «precaución en caso de hipertensión», que es advertencia legítima. La descripción omite la segunda parte de la indicación («Coadyuvante en el tratamiento de dispepsias y disfunciones hepatobiliares menores»); no agrega ninguna promesa.",
+    "accion": "Sin cambios obligatorios. Opcional: completar la indicación textual cuando el validador permita «tratamiento»."
+   },
+   {
+    "codigo": "BOT030",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "El frente de la etiqueta muestra «Colerético Colagogo». La página de Colsubsidio coincide en composición, posología, contraindicaciones y precaución en hipertensión. «Dosis indicada» no es un reclamo. No hay foto del reverso, así que la indicación completa no se pudo comprobar.",
+    "accion": "Sin cambios. Revisar el reverso del envase físico; si trae la indicación sobre dispepsias, evaluar completarla."
+   },
+   {
+    "codigo": "BOT075",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Alimento (RSA). La palabra detectada es «antes de la fecha indicada». No atribuye efectos sobre la salud. El empaque lleva el sello «Contiene edulcorantes»; la descripción ya lista sucralosa.",
+    "accion": "Sin cambios. Opcional: mencionar el sello «Contiene edulcorantes» y la preparación del empaque (5 g en 250 mL de agua)."
+   },
+   {
+    "codigo": "FRE090",
+    "veredicto": "corregir",
+    "gravedad": "media",
+    "evidencia": "No tiene reclamos de salud («indicada» es inocuo). La foto de la caja (FRE090/3.jpg) muestra que 200 mg es el calcio de coral por cápsula, no la concentración del producto. La caja (2.jpg) trae «no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad», que la descripción omite. La foto es de la etiqueta con registro anterior SD2009-0001200.",
+    "accion": "Quitar la línea de «200 mg» y AGREGAR las advertencias del empaque. Confirmar con la caja actual; la composición y el modo de uso (1 cápsula dos veces al día) también son legibles y hoy faltan. No copiar las declaraciones de salud de la caja.",
+    "texto_nuevo": "Freshlypausia Complex en cápsulas, de la marca Natural Freshly.\nPresentación: caja x 60 cápsulas.\nConsulte en la etiqueta del envase la composición completa, el modo de uso y las advertencias antes de usarlo.\nVerifique en el empaque la fecha de vencimiento, las indicaciones de conservación y que el nombre y el contenido coincidan con esta presentación.\nConfirme en el rótulo el nombre del producto y la cantidad de cápsulas.\nAdvertencias del empaque: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2020-0001200-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada."
+   },
+   {
+    "codigo": "FRE091",
+    "veredicto": "corregir",
+    "gravedad": "baja",
+    "evidencia": "No tiene reclamos de salud («indicada» es la dosis). Las fotos del frasco (FRE091/2.jpg, 4.jpg y 5.jpg) listan también manganeso, que la composición publicada omite. El modo de uso y las advertencias no se pudieron comprobar contra el reverso de la etiqueta.",
+    "accion": "AGREGAR «manganeso» a la composición. Verificar modo de uso y advertencias en el frasco físico.",
+    "texto_nuevo": "FreshlyPausia Max Forte de la marca Natural Freshly, suplemento dietario en cápsulas.\nPresentación: frasco con 50 cápsulas.\nComposición: isoflavonas de soya, calcio coral, vitamina D3, vitamina E, manganeso, colágeno, biotina y zinc.\nModo de venta: venta libre.\nModo de uso: consumir según recomendación médica o nutricional.\nAdvertencias: no consumir en estado de embarazo y lactancia. No exceder la dosis diaria indicada.\n\nRegistro sanitario INVIMA: SD2026-0002296-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada."
+   },
+   {
+    "codigo": "FRE106",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Cosmético. El reverso de la caja (FRE106/2.jpg) dice lo mismo: biohidratante, piel sana, suave y tersa, proteger la piel de factores ambientales. Es efecto cosmético atribuido al fabricante, sin enfermedades.",
+    "accion": "Sin cambios. Si se quiere máxima cautela, se puede quitar la frase sobre nutrientes de la proteína de avena."
+   },
+   {
+    "codigo": "FRE107",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Cosmético. El reverso de la caja (FRE107/2.jpg) respalda «protege la piel de los factores ambientales, remueve impurezas y evita la acumulación de grasa». No menciona acné ni otra afección.",
+    "accion": "Sin cambios."
+   },
+   {
+    "codigo": "FRE154",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "El reverso de la caja (FRE154/3.jpg) dice textualmente «Coadyuvante en el manejo de las recidivas de infecciones urinarias»; composición, posología y contraindicaciones coinciden. La foto es del registro anterior PFM2016-0002514.",
+    "accion": "Sin cambios. Confirmar que la caja con el registro renovado mantiene la misma indicación."
+   },
+   {
+    "codigo": "FUN032",
+    "veredicto": "corregir",
+    "gravedad": "critica",
+    "evidencia": "La etiqueta (FUN032/3.jpg) contraindica además ictericia grave, estreñimiento crónico, úlcera gastroduodenal, estados inflamatorios uterinos y colon irritable, e indica «Tomar máximo por una semana y preferiblemente en la noche». Nada de eso está publicado. La indicación también está recortada: falta el estreñimiento ocasional (etiqueta y funat.co). La foto es del registro anterior PFM2012-0001995.",
+    "accion": "AGREGAR las contraindicaciones, el límite de una semana y la indicación textual completa (no es solo quitar). Ocultar mientras no se corrija. Confirmar con el sobre del registro actual.",
+    "texto_nuevo": "Purveg es un producto fitoterapéutico de Funat en polvo para reconstituir, en sobre individual.\n\nPresentación: sobre por 13 g.\n\nComposición: cada sobre contiene cáscara sagrada (Rhamnus purshiana) 1,3 g, ruibarbo (Rheum officinale H.) 1,3 g, sen (Cassia angustifolia Vahl) 1,95 g, psyllium (Plantago psyllium L.) 6,5 g, excipientes c.s.p. 13 g.\n\nDosis recomendada: un sobre al día, única dosis, tomar en la noche. Uso aprobado: laxante. Tratamiento del estreñimiento ocasional y afecciones en las cuales se requiera una fácil evacuación intestinal con heces blandas. Coadyuvante en la reducción de los niveles de colesterol.\n\nAdvertencias de la etiqueta: hipersensibilidad a los componentes de las plantas, embarazo y lactancia, niños menores de 12 años y adultos mayores de 60 años, estados inflamatorios u obstructivos del tracto digestivo, obstrucción biliar, ictericia grave, estreñimiento crónico, úlcera gastroduodenal, estados inflamatorios uterinos y colon irritable. Tomar máximo por una semana y preferiblemente en la noche. Precaución en pacientes diabéticos. No consumir dosis superiores a las indicadas. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: PFT2023-0002931\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico."
+   },
+   {
+    "codigo": "FUN054",
+    "veredicto": "corregir",
+    "gravedad": "media",
+    "evidencia": "La etiqueta (FUN054/2.jpg) y funat.co dicen «Coadyuvante en el tratamiento del estreñimiento crónico. Coadyuvante en la reducción de los niveles de colesterol». Se publicó solo la parte del colesterol, bajo el rótulo «Uso aprobado», así que el producto parece ser para el colesterol. La foto es del registro anterior R1.",
+    "accion": "REPONER la primera parte de la indicación textual (no es solo quitar).",
+    "texto_nuevo": "Fibrafrut es un producto fitoterapéutico de Funat en polvo para reconstituir a suspensión oral, a base de psyllium, con sabor a frutas.\n\nPresentación: pote por 200 g.\n\nComposición: cada 100 g contiene cascarilla de semillas de psyllium (Plantago psyllium L.) 97 g.\n\nPosología: adicionar una cucharada (15 g) en un vaso (250 mL) de agua o su bebida de preferencia, dos veces al día después de las comidas. Tomar abundante agua después de su administración. Usar por 2 semanas. Uso aprobado: coadyuvante en el tratamiento del estreñimiento crónico. Coadyuvante en la reducción de los niveles de colesterol.\n\nAdvertencias de la etiqueta: hipersensibilidad a los componentes de la planta. Embarazo y lactancia. Estados inflamatorios u obstructivos del tracto digestivo. Obstrucción biliar. Precaución en pacientes diabéticos.\n\nRegistro sanitario INVIMA: PFM2020-000229-R2\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico."
+   },
+   {
+    "codigo": "FUN077",
+    "veredicto": "corregir",
+    "gravedad": "baja",
+    "evidencia": "Cosmético. «Protege y perfuma» aparece en la etiqueta (FUN077/2.png) y es efecto cosmético. La precaución publicada omite «o lesiones»: la etiqueta dice «No aplicar en mucosas, ni ojos, ni zonas sensibles o lesiones».",
+    "accion": "AGREGAR «o lesiones» a las precauciones. El reclamo detectado puede quedarse.",
+    "texto_nuevo": "Aceite esencial puro de orégano de la línea de dermocosméticos naturales de Funat.\n\nPresentación: frasco por 10 mL.\n\nIngrediente: Lippia origanoides leaf/flower/stem oil. Según el empaque, es un aceite que protege y perfuma.\n\nModo de uso: aplicar sobre la zona deseada con masajes circulares, o añadir en su cosmético de preferencia. Dejar aplicado sin remover o limpiar con una toalla seca según necesidad y estado de la piel.\n\nPrecauciones: no aplicar en mucosas, ojos ni zonas sensibles o lesiones. Hipersensibilidad a alguno de sus componentes. Uso externo únicamente. Si nota irritación, ardor, enrojecimiento, picor u otra reacción, retire el producto y consulte a un profesional. Mantener en su envase original, protegido de la luz y del calor, y fuera del alcance de los niños.\n\nNotificación sanitaria INVIMA: NSOC31750-24CO"
+   },
+   {
+    "codigo": "FUN079",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Cosmético. La caja (FUN079/2.png) dice «Emoliente y acondicionador de la piel»; la descripción dice lo equivalente. Sin efectos sobre la salud. La caja fotografiada muestra la notificación anterior NSOC35682-09CO.",
+    "accion": "Sin cambios."
+   },
+   {
+    "codigo": "HTY045",
+    "veredicto": "corregir",
+    "gravedad": "critica",
+    "evidencia": "La etiqueta (HTY045/3.jpg ampliada) dice «No debe ingerirse en casos de hipotiroidismo» y se publicó «hipertiroidismo». Omite la sección INTERACCIONES (warfarina, hipoglicemiantes orales, insulina, cafeína, medicamentos hormonales, inhibidores de la MAO, alimentos con especias). La indicación textual (2.jpg) es «Coadyuvante en el tratamiento de estados de...» y se quitó «el tratamiento de». Hipertensión y ansiedad son contraindicaciones legítimas.",
+    "accion": "Corregir ya u ocultar: cambiar a hipotiroidismo, AGREGAR interacciones y reponer la indicación textual (no es solo quitar). La palabra «furosemida» la reconstruí de dos fotos parciales (1.jpg y 3.jpg): confirmar la lista de interacciones en el frasco físico antes de subir.",
+    "texto_nuevo": "Producto fitoterapéutico en cápsulas blandas (softgels) de la marca Healthy America: Ginseng Complete 420 mg.\n\nPresentación: frasco x 60 cápsulas blandas.\n\nComposición: cada cápsula blanda contiene 420 mg de extracto estandarizado de la raíz de Panax ginseng C.A. Meyer (extracto 4:1), estandarizado en ginsenósidos al 4 % (16,8 mg de ginsenósidos por cápsula).\n\nUso terapéutico según la etiqueta: coadyuvante en el tratamiento de estados de agotamiento físico, agotamiento mental y astenia.\n\nPosología: adultos solamente. Una (1) cápsula blanda al día.\n\nContraindicaciones y advertencias: hipersensibilidad a alguno de los componentes de la planta. Embarazo y lactancia. Hipertensión, taquicardia, ansiedad y estados febriles. No debe ingerirse en casos de hipotiroidismo. Interacciones: debe evitarse su uso concomitante con warfarina, hipoglicemiantes orales, insulina, furosemida y cafeína, medicamentos hormonales, inhibidores de la MAO y alimentos sazonados con especias. No consumir dosis superiores a las indicadas. Manténgase fuera del alcance de los niños. Conservar en su envase original, protegido de la luz y el calor, a temperatura inferior a 30 °C.\n\nRegistro sanitario INVIMA: PFTI2023-0002915\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico."
+   },
+   {
+    "codigo": "HTY086",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Suplemento sin efectos atribuidos («indicada» es la porción). La tabla nutricional (HTY086/2.jpg) coincide con las cantidades. La tabla es contradictoria en el tercer aceite («Borage Oil» y «Aceite de Linaza 20% GLA»). Las advertencias no se pudieron comprobar en las fotos.",
+    "accion": "Sin cambios por reclamos. Confirmar en el frasco físico el tercer aceite y las advertencias."
+   },
+   {
+    "codigo": "NTF001",
+    "veredicto": "corregir",
+    "gravedad": "media",
+    "evidencia": "La etiqueta (NTF001/3.jpg) y naturfar.co dicen «Coadyuvante en el tratamiento de dispepsias y disfunciones hepatobiliares menores»; se quitó «el tratamiento de», lo que altera la indicación. Se publicó la nota interna «cantidad por tableta no publicada por las fuentes consultadas», aunque la etiqueta anterior muestra 500 mg. La precaución en hipertensión es legítima.",
+    "accion": "Quitar la nota interna y REPONER «el tratamiento de». Opcional: agregar 500 mg por tableta tras confirmarlo en el frasco actual (la foto es del registro R1).",
+    "texto_nuevo": "Alcachofa de Laboratorios Naturfar es un producto fitoterapéutico en tabletas, de venta libre.\n\nPresentación: frasco por 100 tabletas.\n\nComponente: alcachofa en polvo.\n\nUso terapéutico según el fabricante: colerético, colagogo. Coadyuvante en el tratamiento de dispepsias y disfunciones hepatobiliares menores.\n\nPosología: 2 tabletas 3 veces al día.\n\nContraindicaciones y advertencias: hipersensibilidad a los componentes de la planta. Embarazo y lactancia. Niños menores de 12 años. Obstrucción de los conductos biliares. Utilizar con precaución en caso de hipertensión. No consumir dosis superiores a las indicadas. Manténgase fuera del alcance de los niños. Almacenar a temperatura no mayor a 30 °C.\n\nRegistro sanitario INVIMA: PFT2021-000275-R2\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico."
+   },
+   {
+    "codigo": "NTF002",
+    "veredicto": "corregir",
+    "gravedad": "critica",
+    "evidencia": "La etiqueta (NTF002/4.jpg ampliada) dice «Se recomienda el consumo máximo por una semana y preferiblemente en la noche»; no está publicado y es un laxante. La indicación está reescrita (la etiqueta y Bencos dicen «Tratamiento del estreñimiento ocasional... Coadyuvante en el tratamiento de dispepsias...»). Los extractos son hidroalcohólicos y no se dice. La etiqueta fotografiada (registro R1) indica 25 gotas; Bencos publica 20 a 30.",
+    "accion": "AGREGAR el límite de una semana, la indicación textual y «hidroalcohólico» (no es solo quitar). Ocultar mientras no se corrija. Confirmar la dosis en el frasco actual; el texto conserva 20 a 30 gotas.",
+    "texto_nuevo": "Alcachofa, Boldo y Ruibarbo de Laboratorios Naturfar es un producto fitoterapéutico en extracto (gotas), de venta libre.\n\nPresentación: frasco gotero por 60 ml.\n\nComposición: cada ml contiene 0,3 ml de extracto hidroalcohólico de boldo (Peumus boldus), 0,3 ml de extracto hidroalcohólico de ruibarbo (Rheum officinale) y 0,3 ml de extracto hidroalcohólico de alcachofa (Cynara scolymus).\n\nUso terapéutico según la etiqueta: laxante. Tratamiento del estreñimiento ocasional y afecciones en las cuales se requiera una fácil evacuación intestinal con heces blandas. Colerético, colagogo. Coadyuvante en el tratamiento de dispepsias y disfunciones hepatobiliares menores.\n\nPosología: 20 a 30 gotas 3 veces al día.\n\nContraindicaciones y advertencias: hipersensibilidad a los componentes de la planta. Embarazo y lactancia. Niños menores de 12 años. Estados inflamatorios y obstructivos del tracto digestivo. Úlcera gastroduodenal. Estreñimiento crónico. Obstrucción biliar, colon irritable. Utilizar con precaución en casos de hipertensión. Se recomienda el consumo máximo por una semana y preferiblemente en la noche. No consumir dosis superiores a las indicadas. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: PFT2021-00161-R2\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico."
+   },
+   {
+    "codigo": "NTF015",
+    "veredicto": "corregir",
+    "gravedad": "media",
+    "evidencia": "La etiqueta (NTF015/4.jpg) y naturfar.co dicen «coadyuvante en el tratamiento de alteraciones de la secreción biliar»; se publicó sin «el tratamiento de». Contraindicaciones y posología coinciden. La etiqueta muestra además 250 mg de hojas por mL y alcohol 96° c.s.p., que no se publican.",
+    "accion": "REPONER «el tratamiento de». Recomendado: tras confirmar en el frasco actual, agregar la composición con el contenido de alcohol.",
+    "texto_nuevo": "Diente de León de Laboratorios Naturfar es un producto fitoterapéutico en extracto (gotas) a base de Taraxacum officinale, de venta libre.\n\nPresentación: frasco gotero por 60 ml.\n\nUso terapéutico según el fabricante: diurético. Coadyuvante en el tratamiento de alteraciones de la secreción biliar.\n\nPosología: adultos y niños mayores de 12 años, 20 a 30 gotas 3 veces al día.\n\nContraindicaciones y advertencias: hipersensibilidad a los componentes de la planta. Embarazo y lactancia. Menores de 12 años y pacientes con desequilibrio hidroelectrolítico. Obstrucción biliar, hipertensión. No se recomienda el uso por períodos superiores a 30 días. Manténgase fuera del alcance de los niños. Consérvese a temperatura inferior a 30 °C.\n\nRegistro sanitario INVIMA: PFM2018-0000352-R1\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico."
+   },
+   {
+    "codigo": "NTF026",
+    "veredicto": "corregir",
+    "gravedad": "media",
+    "evidencia": "naturfar.co dice «Sedante e hipnótico, coadyuvante en el tratamiento de la ansiedad y trastornos del sueño de origen nervioso». Se publicó «coadyuvante en la ansiedad», que no es la indicación textual. Posología y advertencia de dependencia coinciden. No hay foto legible del reverso.",
+    "accion": "REPONER «el tratamiento de» (no es solo quitar). Confirmar con la etiqueta física.",
+    "texto_nuevo": "Passiflora de Laboratorios Naturfar es un producto fitoterapéutico en extracto (gotas) a base de Passiflora mollisima, de venta libre.\n\nPresentación: frasco gotero por 60 ml.\n\nUso terapéutico según el fabricante: sedante e hipnótico, coadyuvante en el tratamiento de la ansiedad y trastornos del sueño de origen nervioso.\n\nPosología: 20 a 30 gotas 3 veces al día.\n\nContraindicaciones y advertencias: hipersensibilidad a los componentes de las plantas. Embarazo y lactancia. Menores de 3 años. No prolongar su uso por más de dos meses, ya que puede causar dependencia. Personas que requieran ánimo vigilante. Almacenar en su envase original a temperatura no superior a 30 °C. No consumir dosis superiores a las indicadas. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: PFM2016-0000407-R1\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico."
+   },
+   {
+    "codigo": "NTF034",
+    "veredicto": "corregir",
+    "gravedad": "media",
+    "evidencia": "La etiqueta (NTF034/4.jpg) y naturfar.co dicen «Sedante, coadyuvante en el tratamiento de la ansiedad y trastornos del sueño de origen nervioso»; se publicó «coadyuvante en la ansiedad». La etiqueta fotografiada (registro R1) indica 20 gotas; naturfar.co publica 20 a 30.",
+    "accion": "REPONER «el tratamiento de» (no es solo quitar). Confirmar la dosis en el frasco actual.",
+    "texto_nuevo": "Valepass de Laboratorios Naturfar es un producto fitoterapéutico en extracto (gotas) a base de valeriana (Valeriana scandens) y passiflora (Passiflora mollisima), de venta libre.\n\nPresentación: frasco gotero por 60 ml.\n\nComposición: cada ml contiene valeriana 0,1 g y passiflora 0,1 g; vehículo c.s.p. 1 ml.\n\nUso terapéutico según el fabricante: sedante, coadyuvante en el tratamiento de la ansiedad y trastornos del sueño de origen nervioso.\n\nPosología: 20 a 30 gotas 3 veces al día.\n\nContraindicaciones y advertencias: hipersensibilidad a los componentes de las plantas. Embarazo y lactancia. Menores de 3 años. No prolongar su uso por más de dos meses, ya que puede causar dependencia. Personas que requieran ánimo vigilante. No consumir dosis superiores a las indicadas.\n\nRegistro sanitario INVIMA: PFT2023-0000182-R2\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico."
+   },
+   {
+    "codigo": "SIS001",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Cosmético. El reverso (SIS001/2.jpg) dice «añade humedad a la piel y ayuda a aliviar los efectos de la sequedad»; la descripción lo copia y omite la parte de envejecimiento prematuro. Ingredientes coinciden.",
+    "accion": "Sin cambios."
+   },
+   {
+    "codigo": "SIS016",
+    "veredicto": "corregir",
+    "gravedad": "alta",
+    "evidencia": "La etiqueta (SIS016/2.jpg) dice «Coadyuvante de uso interno en el tratamiento sintomático de las venas varicosas, la insuficiencia venosa crónica de las extremidades inferiores y las úlceras estomacales y duodenales». Se publicó el texto comercial de la tienda («ayuda a aliviar... problemas de circulación... úlceras»), que pierde «coadyuvante» y «sintomático». invima.csv da vencimiento 2026-12-22.",
+    "accion": "SUSTITUIR por la indicación textual de la etiqueta (no es solo quitar). Verificar antes del 2026-12-22 la renovación del registro; si no consta, retirar la publicación.",
+    "texto_nuevo": "Centella Asiática (Gotu kola) 400 mg de Millenium Natural Systems es un producto fitoterapéutico de venta libre en cápsulas duras, de uso oral.\n\nPresentación: frasco por 60 cápsulas.\n\nCada cápsula contiene, según la etiqueta: polvo de parte aérea de Centella asiatica (L.) Urban 400 mg.\n\nUso terapéutico según la etiqueta: coadyuvante de uso interno en el tratamiento sintomático de las venas varicosas, la insuficiencia venosa crónica de las extremidades inferiores y las úlceras estomacales y duodenales.\n\nPosología: adultos, tomar una (1) cápsula tres (3) veces al día. Vía oral.\n\nContraindicaciones y advertencias: hipersensibilidad a los componentes de la planta. Embarazo y lactancia. No consumir dosis superiores a las indicadas. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: PFM2016-0002543\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico."
+   },
+   {
+    "codigo": "SIS049",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Cosmético capilar. La tienda oficial respalda cabello suave y sedoso, vitalidad y control del frizz; la descripción omitió el crecimiento capilar. El reverso confirma ingredientes, uso y «aceite emoliente capilar y de cuero cabelludo».",
+    "accion": "Sin cambios."
+   },
+   {
+    "codigo": "SIS078",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Cosmético. La etiqueta (SIS078/2.jpg) dice «suaviza las arrugas o líneas de expresión» y la tienda habla de mejora en aspecto y textura; la descripción lo limita al aspecto. La imagen de la etiqueta muestra la notificación como «NSOC9C93341-19CO», distinta en un carácter de la publicada.",
+    "accion": "Sin cambios en el texto. Comprobar el número de notificación en el envase físico."
+   },
+   {
+    "codigo": "SIS114",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Cosmético. El envase (SIS114/2.jpg) dice «Crema emoliente para pieles secas, evita la profundización de las arrugas o líneas de expresión»; la tienda respalda luminosidad y suavidad.",
+    "accion": "Sin cambios. Es el reclamo cosmético más fuerte del grupo; si se quiere máxima cautela, quitar «evita la profundización de las arrugas o líneas de expresión y»."
+   }
+  ]
+ },
+ "exactitud": {
+  "resumen": "Muestra: 30 productos públicos al azar (semilla 20261127), repartidos por laboratorio y excluyendo los 24 de reclamos_en_publicos: HTY 10, Natural System 7, Funat 4, Natural Freshly 4, Natural Medy 2, Naturfar 2, Botanitas 1.\n\nTasa observada: 6 de 30 (20 %; con esta muestra, el intervalo aproximado va de 10 % a 37 %) necesitan corrección.\n- Alta (2): FRE032 y FRE203.\n- Media (3): FRE105, BOT029 y SIS010.\n- Baja (1): FRE054.\nCinco afirman algo falso, sin respaldo o ambiguo. FRE032 omite un ingrediente activo.\n\nPor laboratorio: Natural Freshly 4/4, Botanitas 1/1, Natural System 1/7, HTY 0/10, Funat 0/4, Natural Medy 0/2, Naturfar 0/2. No encontré cantidades numéricas erradas en lo que pude cotejar.\n\nRegistro INVIMA de la descripción: 0 errores en 30; los 30 figuran Vigentes en datos.gov.co y el nombre del producto del registro corresponde. Nombre en Dropi frente a bodega: ningún producto ni tamaño cambiado. Natsulin y Noxterol dicen 'Cap' y son cápsulas blandas (SOF). El sabor vainilla de SIS118 no figura en el nombre de bodega; conviene confirmar el lote.\n\nFuera de la muestra, urgente:\n(1) Hay 2 productos PÚBLICOS sin SKU y sin descripción en dropi.json (2359297 Melatonina 3 mg HTY y 2359288 Creatina 3000 mg). No se pueden auditar y hay que revisarlos en Dropi.\n(2) Los errores de Natural Freshly salen de fichas con nota 'desde catálogo (workflow)'. Revisar contra etiqueta las demás públicas de ese origen, empezando por FRE051, FRE052, FRE090, FRE091 y FRE125; hay otras de HTY, SIS y BOT075.\n(3) Varias fotos de la carpeta local muestran un registro distinto al de la descripción: HTY113 SD2010-0001577, HTY060 SD2013-0002970, NMD019 SD2013-0002875, SIS035 SD2014-0003110, SIS013 SD2015-0003621, FUN007 PFM2010-000178-R1 y FRE203 NSOC55815-13CO. Comparar con la etiqueta del inventario físico.\n\nLímites: coteje contra las fotos de etiqueta locales (renders de tienda, no el producto físico), datos.gov.co y las páginas fuente. healthy-america.com.co, vindo y botanitas respondieron 429 en varios intentos, así que en esos casos me apoyé en la etiqueta local u otra fuente. No revisé la foto subida a Dropi. No edité nada. Script del muestreo: /tmp/claude-1000/-home-camilo-Escritorio-lumina-health/0503655f-d57e-4365-93fa-ff759d84e859/scratchpad/muestra30.py",
+  "productos": [
+   {
+    "codigo": "FRE032",
+    "veredicto": "corregir",
+    "gravedad": "alta",
+    "evidencia": "La descripción dice 'Composición: cloruro de magnesio'. La etiqueta (imagenes/FRE032/2.jpg) lista cloruro de magnesio, VITAMINA D, celulosa microcristalina y estearato de magnesio; por cápsula 100 mg de magnesio y 70 UI de vitamina D; modo de uso para adultos y niños mayores de 4 años, 1 cápsula 2 veces al día. Omite un ingrediente activo. Registro SD2024-0002001-R1 correcto.",
+    "accion": "Reemplazar la descripción y confirmar con el frasco físico que la fórmula es la vigente.",
+    "texto_nuevo": "Cloruro de Magnesio es un suplemento dietario en cápsulas de la marca Natural Freshly (Laboratorio Natural Freshly Infabo).\nPresentación: frasco x 50 cápsulas (25 porciones de 2 cápsulas).\nIngredientes según la etiqueta: cloruro de magnesio, vitamina D, celulosa microcristalina y estearato de magnesio.\nCada cápsula aporta magnesio (del cloruro de magnesio) 100 mg y vitamina D 70 UI. Porción diaria (2 cápsulas): magnesio 200 mg y vitamina D 140 UI.\nModo de uso según la etiqueta: adultos y niños mayores de 4 años, tomar 1 cápsula dos veces al día.\nAdvertencias: consulte la etiqueta del envase antes de usarlo.\n\nRegistro sanitario INVIMA: SD2024-0002001-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada."
+   },
+   {
+    "codigo": "FRE203",
+    "veredicto": "corregir",
+    "gravedad": "alta",
+    "evidencia": "La etiqueta (3.jpg) indica aplicar con algodón, sin enjuague. 'Una vez al día' y 'mayores de 18 años' salen de campos genéricos de Falabella ('1 al dia', '18 años'), no de la etiqueta. Dice 'sin alcohol' y el INCI contiene Benzyl Alcohol. Faltan las advertencias impresas (uso externo, evitar ojos, suspender si hay reacción) y los conservantes MCI/MIT. La foto de etiqueta muestra NSOC55815-13CO, que en datos.gov.co corresponde a una loción vencida de otra empresa; el de la descripción, NSOC11116-21CO, está vigente para Agua Micelar.",
+    "accion": "Corregir el texto. Verificar el número de notificación en el frasco físico; si dice NSOC55815-13CO, despublicar hasta aclararlo. Quitar la foto 3 mientras tanto.",
+    "texto_nuevo": "Agua micelar de la marca Natural Freshly para limpiar y desmaquillar la piel del rostro. Para todo tipo de piel.\nPresentación: frasco por 80 ml.\nIngredientes según la etiqueta: Water, Propylene Glycol, Decyl Glucoside, Aloe Barbadensis Leaf Extract, Rosa Damascena Extract, Calendula Officinalis Flower Extract, Salvia Officinalis Leaf Extract, Cucumis Sativus Fruit Extract, Phenoxyethanol, Benzyl Alcohol, Methylchloroisothiazolinone, Methylisothiazolinone, Citric Acid, Fragrance.\nModo de uso: humedezca un algodón con el producto y limpie la piel del rostro con movimientos suaves y circulares, retirando el maquillaje y las impurezas. No requiere enjuague.\nAdvertencias: uso externo. Evite el contacto con los ojos. Si observa alguna reacción desfavorable, suspenda su uso. Manténgase fuera del alcance de los niños. Almacénese en lugar seco y fresco.\n\nNotificación sanitaria INVIMA: NSOC11116-21CO"
+   },
+   {
+    "codigo": "FRE105",
+    "veredicto": "corregir",
+    "gravedad": "media",
+    "evidencia": "'No testeado en animales' solo aparece en la ficha de Falabella, que además publica el registro NSOC41020-25CO (en datos.gov.co es un 'Jabón corporal' de Arjona Ltda) y datos de plantilla como 'Crema aclarante'. No es fuente confiable. El registro de la descripción, NSOC65229-15CO, es correcto. misnaturales trae 'Uso externo. Evite el contacto con los ojos', que falta.",
+    "accion": "Quitar la afirmación sobre pruebas en animales, agregar la advertencia y retirar esa URL de Falabella como fuente.",
+    "texto_nuevo": "Jabón corporal en barra de arroz con leche de cabra y almendras, de la marca Natural Freshly.\nPresentación: barra de 90 g.\nComposición destacada: arroz, leche de cabra y almendras.\nCaracterísticas cosméticas: limpia, humecta y suaviza la piel. Pensado para el uso diario en piel seca.\nModo de uso: durante el baño, humedezca la piel, frote el jabón hasta formar espuma, aplíquelo con movimientos circulares y enjuague bien.\nAdvertencias: uso externo. Evite el contacto con los ojos. Si presenta irritación o alergia, suspenda su uso y consulte a un dermatólogo.\n\nNotificación sanitaria INVIMA: NSOC65229-15CO"
+   },
+   {
+    "codigo": "FRE054",
+    "veredicto": "corregir",
+    "gravedad": "baja",
+    "evidencia": "La etiqueta (2.jpg) y misnaturales dicen aplicar 'dos o tres veces al día'; la descripción dice 'dos veces', tomado de hebevital, igual que 'textura ligera de rápida absorción', publicidad de tercero que no está en la etiqueta. Otra versión de caja (5.jpg, poco legible) parece listar ingredientes distintos. Registro NSOC51172-12CO correcto (misnaturales publica 51171, que es de otra empresa).",
+    "accion": "Ajustar al texto de la etiqueta y confirmar en la caja física qué lista de ingredientes trae.",
+    "texto_nuevo": "Crema Concha de Nácar con coenzima Q10, crema cosmética de la marca Natural Freshly.\nPresentación: 60 g.\nIngredientes según la etiqueta: Nacre shell, stearic acid, cetyl alcohol, glycerin, methylparaben, propylparaben, zinc oxide, ubiquinone, petrolatum, paraffinum liquidum, triethanolamine, parfum, water.\nModo de empleo: aplicar sobre la piel con ligeros masajes con la yema de los dedos, en el área deseada, dos o tres veces al día.\nAdvertencias: manténgase fuera del alcance de los niños. Si observa alguna reacción desfavorable, suspenda su uso.\n\nNotificación sanitaria INVIMA: NSOC51172-12CO"
+   },
+   {
+    "codigo": "BOT029",
+    "veredicto": "corregir",
+    "gravedad": "media",
+    "evidencia": "Composición, sabor, 90 tabletas y registro SD2021-0004611 coinciden con la etiqueta, el catálogo local de botanitas.com y Colsubsidio. 'Masticables' no aparece en la etiqueta legible, el extracto del catálogo ni lo devuelto por Colsubsidio (botanitas.com dio 429: sin confirmar). La foto 3.jpg lleva en el lateral la etiqueta de otro producto (levadura Saccharomyces 475 mg, 100 porciones).",
+    "accion": "Quitar 'masticables' salvo que el frasco lo diga; retirar la foto 3.",
+    "texto_nuevo": "Vitamina D3 2000 UI Botanitas es un suplemento dietario en tabletas con sabor a frutos rojos, elaborado por Laboratorios Medick. Aporta vitamina D3 (colecalciferol).\n\nPresentación: frasco por 90 tabletas.\n\nComposición: cada tableta contiene vitamina D3 2000 UI. Otros ingredientes: almidón de maíz parcialmente pregelatinizado, dióxido de silicio coloidal, estearato de magnesio, sucralosa, sabor frutos rojos y propionato de calcio.\n\nModo de uso: adultos, tomar 1 tableta una vez al día.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Ingestas superiores a 50 microgramos al día de vitamina D pueden causar hipervitaminosis. Manténgase fuera del alcance de los niños. Almacenar a temperatura inferior a 30 °C.\n\nRegistro sanitario INVIMA: SD2021-0004611\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada."
+   },
+   {
+    "codigo": "SIS010",
+    "veredicto": "corregir",
+    "gravedad": "media",
+    "evidencia": "Cantidades, sobres, modo de uso y registro SD2017-0004094 coinciden con el empaque. Dice '7,5 billones UFC' (copiado del empaque); en español un billón es un millón de millones, y la tabla en español de 4.jpg dice '7,5 mil millones UFC'.",
+    "accion": "Cambiar '7,5 billones UFC' por '7.500 millones de UFC'.",
+    "texto_nuevo": "Bwell Probiotics & Prebiotics Formula (Millenium Natural Systems) es un suplemento dietario en polvo, en sobres, sabor a fresa.\n\nPresentación: caja por 60 sobres de 4,8 g (contenido neto 288 g).\n\nCada sobre de 4,8 g contiene: mezcla de probióticos 7.500 millones de UFC (180 mg): Lactobacillus acidophilus 5,5 mg, Lactobacillus casei 24,5 mg, Lactobacillus paracasei 25 mg, Lactobacillus plantarum 25 mg, Lactobacillus rhamnosus 15 mg, Lactococcus lactis ssp. 15 mg, Bifidobacterium bifidum 20 mg, Bifidobacterium breve 35 mg, Bifidobacterium lactis ssp. 5 mg, Bifidobacterium longum 10 mg; fructooligosacáridos 3.095 mg. Otros ingredientes: sabor natural a fresa, ácido esteárico, ácido ascórbico.\n\nModo de uso: adultos, diluir el sobre de 4,8 g en 250 ml de agua o jugo (bebidas no superiores a 40 °C) y tomar una vez al día. Una vez preparado, consumir en el menor tiempo posible.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños. No usar si el sello de seguridad está roto.\n\nRegistro sanitario INVIMA: SD2017-0004094\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada."
+   },
+   {
+    "codigo": "HTY006",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Tabla de 2.jpg coincide en las 6 cantidades y porción; modo de uso y advertencias coinciden con supermercadonaturista; registro SD2026-0002923-R1 vigente. El frente nuevo dice 'Raspberry Ketones'.",
+    "accion": "Ninguna obligatoria; opcional escribir 'cetonas de frambuesa'."
+   },
+   {
+    "codigo": "HTY113",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Etiqueta: 1.200 mg de calcio y 200 UI por 2 softgels, 2 al día; registro SD2021-0004637 vigente. La foto muestra el registro anterior SD2010-0001577. healthy-america dio 429.",
+    "accion": "Confirmar registro impreso en el inventario físico."
+   },
+   {
+    "codigo": "HTY060",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "La tabla por 2 softgels (300/200/20 mcg V/400 mcg Cr/500/100/100) equivale a las cantidades por cápsula descritas. Registro SD2026-0002970-R1 vigente. Nombre Dropi dice 'Cap' y es softgel. Página oficial dio 429.",
+    "accion": "Cambiar 'Cap' por 'Sof' en el nombre."
+   },
+   {
+    "codigo": "HTY066",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Tabla de 3 fotos locales coincide; Falabella confirma 1 cápsula al día; registro SD2021-0004573 vigente.",
+    "accion": "Confirmar que el stock no traiga el registro antiguo SD2009-0001070 señalado en la nota de la ficha."
+   },
+   {
+    "codigo": "HTY107",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Tabla y modo de uso del empaque coinciden (EPA 396, DHA 264, ALA 600, LA 168, oleico 240, borraja 1.200, vit E 20 UI); registro SD2019-0004485 vigente. healthy-america dio 429.",
+    "accion": "Ninguna."
+   },
+   {
+    "codigo": "HTY048",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Etiqueta x100: 50 porciones, 280 mg, vit C 200 mg, vit E 6 UI, rosa canina 10 mg, registro SD2024-0004748.",
+    "accion": "Ninguna."
+   },
+   {
+    "codigo": "HTY049",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Etiqueta x60: 30 porciones, mismas cantidades y registro SD2024-0004748.",
+    "accion": "Ninguna."
+   },
+   {
+    "codigo": "HTY063",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Tabla por 2 softgels (410/250/10 mg/1.000 mcg/400 mcg) equivale a lo descrito por cápsula; modo de uso igual; registro SD2026-0002907-R1 vigente. Nombre Dropi dice 'Cap' y es softgel.",
+    "accion": "Cambiar 'Cap' por 'Sof'; opcional indicar que contiene lecitina de soya."
+   },
+   {
+    "codigo": "HTY075",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Krill 1.000 mg, 30 softgels, 1 al día y aviso de anticoagulantes respaldados por empaque y Colsubsidio; registro SD2026-0002984-R1 vigente (las tiendas muestran el anterior SD2013-0002984).",
+    "accion": "Confirmar en la caja física si hay advertencia de embarazo y lactancia, que no está en la descripción."
+   },
+   {
+    "codigo": "HTY055",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "La tabla de 3.png coincide en las cantidades cotejadas; registro SD2026-0002667-R1 vigente. Contiene colágeno de pescado y no se advierte como alérgeno.",
+    "accion": "Agregar 'Contiene pescado'."
+   },
+   {
+    "codigo": "SIS044",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Nada falso; registro SD2017-0004080 coincide. Pero omite datos que sí están en la etiqueta (2.jpg) y en la tienda oficial: 3.500 millones UFC (82 mg) e inulina 25 mg por cápsula; 1 cápsula 3 veces al día con las comidas.",
+    "accion": "Recomendado completar composición y modo de uso con esos datos."
+   },
+   {
+    "codigo": "SIS013",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Etiqueta: calcio 600 mg, vit D 200 UI, cártamo 50 mg, 1 al día; registro SD2026-0003092-R1 vigente. La foto 2 muestra SD2015-0003621 (sin resultado en datos.gov.co) y la web oficial SD2013-0003092.",
+    "accion": "Verificar el registro impreso en el frasco físico y no usar la foto 2 hasta aclararlo."
+   },
+   {
+    "codigo": "SIS033",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Tabla, modo de uso y registro SD2019-0000640-R1 coinciden con etiqueta y web oficial.",
+    "accion": "Ninguna."
+   },
+   {
+    "codigo": "SIS091",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Betacaroteno 7500 UI, 100 softgels y registro SD2019-0000679-R1 vigente en datos.gov.co. Omite el modo de uso conocido (1 al día con una comida).",
+    "accion": "Opcional completar modo de uso e ingredientes de la etiqueta."
+   },
+   {
+    "codigo": "SIS118",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Ingredientes, valores por porción, modo de uso y RSA-0035159-2024 coinciden con la etiqueta ampliada. El nombre de bodega no indica sabor.",
+    "accion": "Confirmar sabor vainilla con la bodega."
+   },
+   {
+    "codigo": "SIS035",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Magnesio 400 mg, 100 softgels, modo de uso y advertencias coinciden; registro SD2026-0003110-R1 vigente. La foto muestra el anterior SD2014-0003110.",
+    "accion": "Confirmar registro impreso en el stock."
+   },
+   {
+    "codigo": "FUN007",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Composición, dosis, uso y advertencias coinciden con etiqueta y funat.co; PFT2022-0002845 vigente. La foto de etiqueta muestra PFM2010-000178-R1.",
+    "accion": "Confirmar el registro impreso en el stock."
+   },
+   {
+    "codigo": "FUN057",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Composición, posología, advertencias y PFT2022-0002839 coinciden con la etiqueta abierta. Omite 'mantener fuera del alcance de los niños'.",
+    "accion": "Agregar esa advertencia."
+   },
+   {
+    "codigo": "FUN038",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Coincide con la etiqueta abierta; PFT2021-0002795 vigente.",
+    "accion": "Ninguna."
+   },
+   {
+    "codigo": "FUN034",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Composición, dosis, precaución, advertencias y PFT2023-0002946 coinciden con etiqueta y funat.co.",
+    "accion": "Ninguna en la descripción."
+   },
+   {
+    "codigo": "NMD019",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Tabla, ingredientes y 10 mL dos veces al día coinciden; SD2026-0002875-R1 vigente (fotos con SD2013-0002875).",
+    "accion": "Opcional agregar 'puede causar hipersensibilidad' si la caja lo confirma."
+   },
+   {
+    "codigo": "NMD014",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Tabla, otros ingredientes, modo de uso y SD2019-0004448 coinciden con foto y web oficial.",
+    "accion": "Ninguna."
+   },
+   {
+    "codigo": "NTF027",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Uso, posología, advertencias, 180 g coinciden con naturfar.co; PFM2018-0000569-R1 vigente.",
+    "accion": "Ninguna."
+   },
+   {
+    "codigo": "NTF011",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Posología y advertencias coinciden con naturfar.co; 20 g de extracto por 100 mL confirmado en drogueriaverdeynatural; PFT2022-0000046-R2 vigente.",
+    "accion": "Ninguna."
+   }
+  ]
+ },
+ "refutados": {
+  "resumen": "Intenté refutar las 18 marcas: 17 se sostienen (corregir) y 1 no (BOT029, bien). Ninguna exige despublicar si se corrige ya. Si no se puede editar de inmediato, ocultar FUN032 y HTY045. Urgentes: FUN032 y HTY045 (críticas), luego NTF002, FUN054, SIS016, FRE032 y FRE203.\n\nCausa de varias marcas: scripts/excel_dropi.py prohíbe la palabra «tratamiento», por eso se recortaron indicaciones aprobadas (las notas de FUN054, HTY045, NTF001, NTF015, NTF026, NTF034 y SIS016 lo dicen). El validador debe admitir la indicación textual, o los textos nuevos serán rechazados. No comprobé si Dropi también filtra esa palabra.\n\nAlgunas fotos de la carpeta parecen regeneradas o redibujadas digitalmente (FRE054 1 y 2, FRE105 1 y 2, FRE203 2 y 3, SIS010 4). No sirven como prueba de etiqueta y conviene no publicarlas sin cotejarlas con el producto físico. SIS016: el registro vence el 2026-12-22 según invima.csv.\n\nNo verificado: qué archivo es la foto subida a Dropi; varias etiquetas fotografiadas son de un registro anterior; vindo.com.co y botanitas.com respondieron 429; las fichas de Falabella llegaron truncadas (usé la copia local en catalogo/). No edité nada.",
+  "productos": [
+   {
+    "codigo": "FRE090",
+    "veredicto": "corregir",
+    "gravedad": "media",
+    "evidencia": "Confirmado en FRE090/2.jpg y 3.jpg. La caja dice «no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad» y no está publicado. 200 mg es el calcio de coral por cápsula, no la concentración del producto. La caja sí trae composición y modo de uso, que la descripción manda a consultar. No hay reclamos de salud; «indicada» es inocuo.",
+    "accion": "Reemplazar la descripción. La caja fotografiada muestra el registro anterior SD2009-0001200: cotejar con la caja en bodega.",
+    "texto_nuevo": "Freshlypausia Complex en cápsulas, suplemento dietario de la marca Natural Freshly.\n\nPresentación: caja x 60 cápsulas.\n\nIngredientes: isoflavonas de soya, vitamina D3, óxido de magnesio, calcio (carbonato de calcio de coral), sulfato de zinc, estearato de magnesio y dióxido de silicio.\n\nCada cápsula aporta: calcio de coral 200 mg, vitamina D3 10 mcg, magnesio 60 mg, zinc 6 mg, isoflavonas de soya 8,5 mg.\n\nModo de uso: adultos, 1 cápsula dos veces al día.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños. Consérvese en lugar seco y fresco, protegido de la luz, a temperatura menor a 30 °C y humedad relativa inferior a 65 %.\n\nRegistro sanitario INVIMA: SD2020-0001200-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada."
+   },
+   {
+    "codigo": "FRE091",
+    "veredicto": "corregir",
+    "gravedad": "media",
+    "evidencia": "Confirmado: FRE091/2.jpg, 4.jpg y 5.jpg listan «Manganeso» en el frente y la composición publicada lo omite. No hay reclamos de salud. Modo de uso y advertencias vienen de tiendas; no hay foto del reverso para cotejarlos.",
+    "accion": "Agregar manganeso. Pedir foto del reverso para confirmar modo de uso y advertencias.",
+    "texto_nuevo": "FreshlyPausia Max Forte de la marca Natural Freshly, suplemento dietario en cápsulas.\n\nPresentación: frasco con 50 cápsulas.\n\nComposición: isoflavonas de soya, calcio coral, vitamina D3, vitamina E, manganeso, colágeno, biotina y zinc.\n\nModo de venta: venta libre.\n\nModo de uso: consumir según recomendación médica o nutricional.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. No exceder la dosis diaria indicada.\n\nRegistro sanitario INVIMA: SD2026-0002296-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada."
+   },
+   {
+    "codigo": "FUN032",
+    "veredicto": "corregir",
+    "gravedad": "critica",
+    "evidencia": "Confirmado en FUN032/3.jpg: faltan las contraindicaciones ictericia grave, estreñimiento crónico, úlcera gastroduodenal, estados inflamatorios uterinos y colon irritable, y «Tomar máximo por una semana y preferiblemente en la noche». También falta «Tratamiento del estreñimiento ocasional y afecciones... heces blandas», que funat.co también publica. Es un laxante.",
+    "accion": "Corregir de inmediato; si no es posible, ocultar hasta corregir. La etiqueta fotografiada es del registro anterior PFM2012-0001995: cotejar con el sobre en bodega.",
+    "texto_nuevo": "Purveg es un producto fitoterapéutico de Funat en polvo para reconstituir, en sobre individual.\n\nPresentación: sobre por 13 g.\n\nComposición: cada sobre contiene cáscara sagrada (Rhamnus purshiana) 1,3 g, ruibarbo (Rheum officinale H.) 1,3 g, sen (Cassia angustifolia Vahl) 1,95 g, psyllium (Plantago psyllium L.) 6,5 g, excipientes c.s.p. 13 g.\n\nPosología: un sobre al día, única dosis, tomar en la noche. Vía oral.\n\nUso terapéutico: laxante. Tratamiento del estreñimiento ocasional y afecciones en las cuales se requiera una fácil evacuación intestinal con heces blandas. Coadyuvante en la reducción de los niveles de colesterol.\n\nContraindicaciones y advertencias: hipersensibilidad a los componentes de las plantas. Embarazo y lactancia. Niños menores de 12 años y adultos mayores de 60 años. Estados inflamatorios u obstructivos del tracto digestivo. Obstrucción biliar. Ictericia grave. Estreñimiento crónico. Úlcera gastroduodenal. Estados inflamatorios uterinos, colon irritable. Tomar máximo por una semana y preferiblemente en la noche. Precaución en pacientes diabéticos. No consumir dosis superiores a las indicadas. Manténgase fuera del alcance de los niños. Almacenar protegido de la luz, a temperatura no mayor de 30 °C y humedad relativa menor de 65 %.\n\nRegistro sanitario INVIMA: PFT2023-0002931\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico."
+   },
+   {
+    "codigo": "FUN054",
+    "veredicto": "corregir",
+    "gravedad": "alta",
+    "evidencia": "Confirmado en FUN054/2.jpg y en funat.co: el uso es «Coadyuvante en el tratamiento del estreñimiento crónico» y «Coadyuvante en la reducción de los niveles de colesterol». Solo se publicó el segundo; la nota de la ficha admite que el primero se omitió por el validador. Posología y «2 semanas» coinciden con funat.co.",
+    "accion": "Publicar las dos indicaciones textuales. La etiqueta fotografiada es del registro R1.",
+    "texto_nuevo": "Fibrafrut es un producto fitoterapéutico de Funat en polvo para reconstituir a suspensión oral, a base de psyllium, con sabor a frutas.\n\nPresentación: pote por 200 g.\n\nComposición: cada 100 g contiene cascarilla de semillas de psyllium (Plantago psyllium L.) 97 g.\n\nPosología: adicionar una cucharada (15 g) en un vaso (250 mL) de agua o su bebida de preferencia, dos veces al día después de las comidas. Tomar abundante agua después de su administración. Usar por 2 semanas.\n\nUso terapéutico: coadyuvante en el tratamiento del estreñimiento crónico. Coadyuvante en la reducción de los niveles de colesterol.\n\nContraindicaciones y advertencias: hipersensibilidad a los componentes de la planta. Embarazo y lactancia. Estados inflamatorios u obstructivos del tracto digestivo. Obstrucción biliar. Precaución en pacientes diabéticos. Manténgase fuera del alcance de los niños. Almacenar a temperatura inferior a 30 °C y humedad relativa menor del 65 %.\n\nRegistro sanitario INVIMA: PFM2020-000229-R2\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico."
+   },
+   {
+    "codigo": "FUN077",
+    "veredicto": "corregir",
+    "gravedad": "media",
+    "evidencia": "Confirmado en FUN077/2.png: «No aplicar en mucosas, ni ojos, ni zonas sensibles o lesiones»; se omitió «o lesiones». «Protege y perfuma» está en la etiqueta y es cosmético.",
+    "accion": "Agregar «o lesiones» y completar la precaución. La etiqueta del arte muestra «NSOCXXXXX»; el número publicado coincide con invima.csv.",
+    "texto_nuevo": "Aceite esencial puro de orégano de la línea de dermocosméticos naturales de Funat.\n\nPresentación: frasco por 10 mL.\n\nIngrediente: Lippia origanoides leaf/flower/stem oil. Según el empaque, protege y perfuma.\n\nModo de uso: aplicar directamente sobre la zona deseada con masajes circulares, o añadir en su cosmético de preferencia. Dejar aplicado sin remover o limpiar con una toalla seca según la necesidad y estado de la piel.\n\nPrecauciones: no aplicar en mucosas, ni ojos, ni zonas sensibles o lesiones. Hipersensibilidad a alguno de sus componentes. Uso externo únicamente. Si nota alguna reacción desfavorable o desagradable, suspenda su uso. Si presenta irritación, ardor, enrojecimiento, picor, dermatitis, acné, urticaria u otro efecto adverso, remover inmediatamente y consultar a un profesional idóneo. Mantener en su envase original sellado, protegido de la luz directa y del calor, y fuera del alcance de los niños.\n\nNotificación sanitaria INVIMA: NSOC31750-24CO"
+   },
+   {
+    "codigo": "HTY045",
+    "veredicto": "corregir",
+    "gravedad": "critica",
+    "evidencia": "Confirmado ampliando HTY045/3.jpg: la etiqueta termina la frase en «hipotiroidismo» y se publicó «hipertiroidismo». Falta la sección INTERACCIONES (warfarina, hipoglicemiantes orales, insulina, cafeína, medicamentos hormonales, inhibidores de la MAO, alimentos con especias; 1.jpg completa parte del borde). HTY045/2.jpg dice «Coadyuvante en el tratamiento de estados de agotamiento...» y se quitó «el tratamiento de».",
+    "accion": "Corregir de inmediato. Antes, leer en el frasco físico la palabra ilegible entre «insulina» y «y cafeína» y agregarla.",
+    "texto_nuevo": "Producto fitoterapéutico en cápsulas blandas (softgels) de la marca Healthy America: Ginseng Complete 420 mg.\n\nPresentación: frasco x 60 cápsulas blandas.\n\nComposición: cada cápsula blanda contiene 420 mg de extracto estandarizado de la raíz de Panax ginseng C.A. Meyer (extracto 4:1), estandarizado en ginsenósidos al 4 % (16,8 mg de ginsenósidos por cápsula).\n\nUso terapéutico: coadyuvante en el tratamiento de estados de agotamiento físico, agotamiento mental y astenia.\n\nPosología: adultos solamente. Una (1) cápsula blanda al día.\n\nContraindicaciones y advertencias: hipersensibilidad a los componentes de la planta. Embarazo y lactancia. Hipertensión, taquicardia, ansiedad y estados febriles. No debe ingerirse en casos de hipotiroidismo.\n\nInteracciones: debe evitarse su uso concomitante con warfarina, hipoglicemiantes orales, insulina, cafeína, medicamentos hormonales, inhibidores de la MAO y alimentos sazonados con especias. Lea la lista completa en la etiqueta.\n\nNo consumir dosis superiores a las indicadas. Manténgase fuera del alcance de los niños. Conservar en su envase original, protegido de la luz y el calor, a temperatura inferior a 30 °C.\n\nRegistro sanitario INVIMA: PFTI2023-0002915\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico."
+   },
+   {
+    "codigo": "NTF001",
+    "veredicto": "corregir",
+    "gravedad": "media",
+    "evidencia": "Confirmado en NTF001/3.jpg y naturfar.co: «Coadyuvante en el tratamiento de dispepsias y disfunciones hepatobiliares menores»; se quitó «el tratamiento de». Se publicó una nota interna sobre la cantidad no publicada, y la etiqueta muestra 500 mg por tableta.",
+    "accion": "Quitar la nota interna y restaurar la indicación. Los 500 mg salen de la etiqueta del registro R1: cotejar con el frasco actual.",
+    "texto_nuevo": "Alcachofa de Laboratorios Naturfar es un producto fitoterapéutico en tabletas, de venta libre.\n\nPresentación: frasco por 100 tabletas.\n\nComposición: cada tableta contiene alcachofa (Cynara scolymus) en polvo 500 mg.\n\nUso terapéutico: colerético, colagogo. Coadyuvante en el tratamiento de dispepsias y disfunciones hepatobiliares menores.\n\nPosología: 2 tabletas 3 veces al día.\n\nContraindicaciones y advertencias: hipersensibilidad a los componentes de la planta. Embarazo y lactancia. Niños menores de 12 años. Obstrucción de los conductos biliares. Utilizar con precaución en caso de hipertensión. No consumir dosis superiores a las indicadas. Manténgase fuera del alcance de los niños. Almacenar a temperatura no mayor a 30 °C.\n\nRegistro sanitario INVIMA: PFT2021-000275-R2\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico."
+   },
+   {
+    "codigo": "NTF002",
+    "veredicto": "corregir",
+    "gravedad": "alta",
+    "evidencia": "Confirmado ampliando NTF002/4.jpg: «Se recomienda el consumo máximo por una semana y preferiblemente en la noche» no está publicado. La indicación está recortada (faltan «afecciones... heces blandas» y «en el tratamiento de»). Además esa etiqueta dice dosis «25 gotas 3 veces al día» (Bencos: 20 a 30) y extractos hidroalcohólicos, dato no publicado.",
+    "accion": "Corregir ya. Confirmar la dosis (25 o 20 a 30) con el frasco del registro R2; mientras tanto usar la de la etiqueta.",
+    "texto_nuevo": "Alcachofa, Boldo y Ruibarbo de Laboratorios Naturfar es un producto fitoterapéutico en extracto (gotas), de venta libre.\n\nPresentación: frasco gotero por 60 ml.\n\nComposición: cada ml contiene extracto hidroalcohólico de alcachofa (Cynara scolymus) 0,3 ml, extracto hidroalcohólico de boldo (Peumus boldus) 0,3 ml y extracto hidroalcohólico de ruibarbo (Rheum officinale) 0,3 ml.\n\nUso terapéutico: laxante. Tratamiento del estreñimiento ocasional y afecciones en las cuales se requiera una fácil evacuación intestinal con heces blandas. Colerético, colagogo. Coadyuvante en el tratamiento de dispepsias y disfunciones hepatobiliares menores.\n\nPosología: 25 gotas 3 veces al día.\n\nContraindicaciones y advertencias: hipersensibilidad a los componentes de las plantas. Embarazo y lactancia. Niños menores de 12 años. Estados inflamatorios y obstructivos del tracto digestivo. Úlcera gastroduodenal. Estreñimiento crónico. Obstrucción biliar, colon irritable. Utilizar con precaución en casos de hipertensión. Se recomienda el consumo máximo por una semana y preferiblemente en la noche. No consumir dosis superiores a las indicadas. Manténgase fuera del alcance de los niños. Almacenar a temperatura no superior a 30 °C.\n\nRegistro sanitario INVIMA: PFT2021-00161-R2\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico."
+   },
+   {
+    "codigo": "NTF015",
+    "veredicto": "corregir",
+    "gravedad": "media",
+    "evidencia": "Confirmado en NTF015/4.jpg: «Diurético y coadyuvante en el tratamiento de alteraciones de la secreción biliar»; se quitó «el tratamiento de». La etiqueta muestra 250 mg de hojas por mL y alcohol 96° c.s.p., no publicados. naturfar.co no publica composición; posología y contraindicaciones coinciden.",
+    "accion": "Restaurar la indicación y agregar composición con alcohol (etiqueta anterior: cotejar con el frasco actual).",
+    "texto_nuevo": "Diente de León de Laboratorios Naturfar es un producto fitoterapéutico en extracto (gotas) a base de Taraxacum officinale, de venta libre.\n\nPresentación: frasco gotero por 60 ml.\n\nComposición: cada ml de extracto 1:4 contiene hojas secas y molidas de diente de león 250 mg; alcohol 96° GL c.s.p. 1 ml.\n\nUso terapéutico: diurético y coadyuvante en el tratamiento de alteraciones de la secreción biliar.\n\nPosología: adultos y niños mayores de 12 años, 20 a 30 gotas 3 veces al día.\n\nContraindicaciones y advertencias: hipersensibilidad a los componentes de la planta. Embarazo y lactancia. Menores de 12 años y pacientes con desequilibrio hidroelectrolítico. Obstrucción biliar, hipertensión. No se recomienda el uso por períodos superiores a 30 días. No consumir dosis superiores a las indicadas. Manténgase fuera del alcance de los niños. Consérvese a temperatura inferior a 30 °C.\n\nRegistro sanitario INVIMA: PFM2018-0000352-R1\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico."
+   },
+   {
+    "codigo": "NTF026",
+    "veredicto": "corregir",
+    "gravedad": "baja",
+    "evidencia": "Confirmado en naturfar.co: «Sedante e hipnótico, coadyuvante en el tratamiento de la ansiedad y trastornos del sueño de origen nervioso». Se publicó «coadyuvante en la ansiedad». Posología, advertencias y registro coinciden.",
+    "accion": "Restaurar la indicación textual.",
+    "texto_nuevo": "Passiflora de Laboratorios Naturfar es un producto fitoterapéutico en extracto (gotas) a base de Passiflora mollisima, de venta libre.\n\nPresentación: frasco gotero por 60 ml.\n\nUso terapéutico: sedante e hipnótico, coadyuvante en el tratamiento de la ansiedad y trastornos del sueño de origen nervioso.\n\nPosología: 20 a 30 gotas 3 veces al día.\n\nContraindicaciones y advertencias: hipersensibilidad a los componentes de las plantas. Embarazo y lactancia. Menores de 3 años. No prolongar su uso por más de dos meses, ya que puede causar dependencia. Personas que requieran ánimo vigilante. Almacenar en su envase original a temperatura no superior a 30 °C. No consumir dosis superiores a las indicadas. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: PFM2016-0000407-R1\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico."
+   },
+   {
+    "codigo": "NTF034",
+    "veredicto": "corregir",
+    "gravedad": "baja",
+    "evidencia": "Confirmado en NTF034/4.jpg y naturfar.co: «coadyuvante en el tratamiento de la ansiedad»; se publicó sin «el tratamiento de». La posología 20 a 30 gotas coincide con naturfar.co (registro R2); las 20 gotas son de la etiqueta anterior, así que eso no es error.",
+    "accion": "Restaurar la indicación y agregar «Manténgase fuera del alcance de los niños».",
+    "texto_nuevo": "Valepass de Laboratorios Naturfar es un producto fitoterapéutico en extracto (gotas) a base de valeriana (Valeriana scandens) y passiflora (Passiflora mollisima), de venta libre.\n\nPresentación: frasco gotero por 60 ml.\n\nComposición: cada ml contiene valeriana 0,1 g y passiflora 0,1 g; vehículo c.s.p. 1 ml.\n\nUso terapéutico: sedante, coadyuvante en el tratamiento de la ansiedad y trastornos del sueño de origen nervioso.\n\nPosología: 20 a 30 gotas 3 veces al día.\n\nContraindicaciones y advertencias: hipersensibilidad a los componentes de las plantas. Embarazo y lactancia. Menores de 3 años. No prolongar su uso por más de dos meses, ya que puede causar dependencia. Personas que requieran ánimo vigilante. No consumir dosis superiores a las indicadas. Manténgase fuera del alcance de los niños. Almacenar en su envase original a temperatura no superior a 30 °C.\n\nRegistro sanitario INVIMA: PFT2023-0000182-R2\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico."
+   },
+   {
+    "codigo": "SIS016",
+    "veredicto": "corregir",
+    "gravedad": "alta",
+    "evidencia": "Confirmado en SIS016/2.jpg: «Coadyuvante de uso interno en el tratamiento sintomático de las venas varicosas, la insuficiencia venosa crónica de las extremidades inferiores y las úlceras estomacales y duodenales». Lo publicado quita «coadyuvante» y «sintomático», amplía a «problemas de circulación en las piernas» y omite la insuficiencia venosa: promete más que la etiqueta.",
+    "accion": "Reemplazar por la indicación textual. Revisar la renovación del registro, que vence el 2026-12-22.",
+    "texto_nuevo": "Centella Asiática (Gotu kola) 400 mg de Millenium Natural Systems es un producto fitoterapéutico de venta libre en cápsulas duras, de uso oral.\n\nPresentación: frasco por 60 cápsulas.\n\nCada cápsula contiene: polvo de parte aérea de Centella asiatica (L.) Urban 400 mg.\n\nUso terapéutico: coadyuvante de uso interno en el tratamiento sintomático de las venas varicosas, la insuficiencia venosa crónica de las extremidades inferiores y las úlceras estomacales y duodenales.\n\nPosología: adultos, tomar una (1) cápsula tres (3) veces al día. Vía oral.\n\nContraindicaciones y advertencias: hipersensibilidad a los componentes de la planta. Embarazo y lactancia. No consumir dosis superiores a las indicadas. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: PFM2016-0002543\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico."
+   },
+   {
+    "codigo": "FRE032",
+    "veredicto": "corregir",
+    "gravedad": "alta",
+    "evidencia": "Confirmado en FRE032/2.jpg: ingredientes cloruro de magnesio, vitamina D, celulosa microcristalina y estearato de magnesio; por cápsula magnesio 100 mg y vitamina D 70 UI; adultos y niños mayores de 4 años, 1 cápsula dos veces al día. Lo publicado declara solo cloruro de magnesio.",
+    "accion": "Publicar composición y modo de uso de la etiqueta. Pedir foto de la cara de advertencias, que no está en las fotos revisadas.",
+    "texto_nuevo": "Cloruro de magnesio en cápsulas para consumo oral, suplemento dietario de la marca Natural Freshly.\n\nPresentación: frasco x 50 cápsulas.\n\nIngredientes: cloruro de magnesio, vitamina D, celulosa microcristalina y estearato de magnesio.\n\nCada cápsula aporta: magnesio (proveniente del cloruro de magnesio) 100 mg y vitamina D 70 UI.\n\nModo de uso: adultos y niños mayores de 4 años, tomar 1 cápsula dos veces al día.\n\nConsulte las advertencias en la etiqueta del envase antes de usarlo.\n\nRegistro sanitario INVIMA: SD2024-0002001-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada."
+   },
+   {
+    "codigo": "FRE203",
+    "veredicto": "corregir",
+    "gravedad": "alta",
+    "evidencia": "Confirmado: «1 al día», «18 años», «Posee alcohol: No» y fragancia son campos de plantilla de Falabella (copia local); FRE203/3.jpg dice aplicar con algodón, sin enjuague, trae Benzyl Alcohol y advertencias omitidas. Hallazgo adicional: esa foto muestra NSOC55815-13CO, distinto del publicado NSOC11116-21CO (vigente en invima.csv). La foto parece regenerada («Tresamientos»).",
+    "accion": "Corregir y verificar en el frasco físico el número de notificación y los ingredientes; si dice NSOC55815-13CO, ocultar hasta aclararlo con el laboratorio. Preguntar también por Methylisothiazolinone en un producto sin enjuague. No usar 3.jpg.",
+    "texto_nuevo": "Agua micelar de la marca Natural Freshly para la piel del rostro.\n\nPresentación: frasco por 80 ml.\n\nSegún el empaque: desmaquilla, limpia, tonifica, hidrata y suaviza. Para todo tipo de piel. Libre de parabenos y siliconas.\n\nCon extractos de aloe vera, rosas, caléndula, salvia y pepino.\n\nModo de uso: humedezca un algodón con el producto y, con un suave masaje de movimientos circulares, limpie y desmaquille el rostro. No requiere enjuague.\n\nAdvertencias: uso externo. Evite el contacto con los ojos. Si observa alguna reacción desfavorable, suspenda su uso. Manténgase fuera del alcance de los niños. Almacénese en lugar seco y fresco.\n\nNotificación sanitaria INVIMA: NSOC11116-21CO"
+   },
+   {
+    "codigo": "FRE105",
+    "veredicto": "corregir",
+    "gravedad": "media",
+    "evidencia": "Confirmado: «No testeado en animales» y «fragancia floral» solo salen de la ficha de Falabella (copia local), que cita NSOC41020-25CO en vez de NSOC65229-15CO. hebevital, molinatural, ecofarma y misnaturales no mencionan lo de animales; ecofarma describe aroma a leche de cabra y almendras. misnaturales sí respalda registro, humectación y advierte evitar los ojos.",
+    "accion": "Quitar ambas afirmaciones y agregar la advertencia de ojos.",
+    "texto_nuevo": "Jabón corporal en barra de arroz con leche de cabra y almendras, de la marca Natural Freshly.\n\nPresentación: barra de 90 g.\n\nComposición destacada: extractos de arroz, leche de cabra y almendras.\n\nCaracterísticas cosméticas: limpia, humecta y suaviza la piel.\n\nModo de uso: humedezca la piel, frote el jabón hasta formar espuma, aplíquelo con movimientos circulares y enjuague bien.\n\nAdvertencias: uso externo. Evite el contacto con los ojos. Si presenta irritación o alergia, suspenda su uso y consulte a un dermatólogo.\n\nNotificación sanitaria INVIMA: NSOC65229-15CO"
+   },
+   {
+    "codigo": "FRE054",
+    "veredicto": "corregir",
+    "gravedad": "media",
+    "evidencia": "Confirmado: FRE054/2.jpg y misnaturales dicen «dos o tres veces al día», no dos. «Textura ligera de rápida absorción» no está en la etiqueta. La caja de 5.jpg lista otra fórmula (aceite mineral, sodium lauryl sulfate, propylene glycol). La lista publicada coincide con misnaturales y 2.jpg, pero 2.jpg parece generada (tabla «Información Nutricional» en una crema).",
+    "accion": "Corregir frecuencia, quitar la frase publicitaria y no listar la composición completa hasta ver la caja física. No usar 2.jpg.",
+    "texto_nuevo": "Crema Concha de Nácar de la marca Natural Freshly, crema cosmética con polvo de concha de nácar y coenzima Q10.\n\nPresentación: pote de 60 g.\n\nContiene, entre otros: concha de nácar, alcohol cetílico, óxido de zinc, ubiquinona (coenzima Q10), metilparabeno y propilparabeno. Consulte la lista completa en el empaque.\n\nCaracterística cosmética: emoliente para el cuidado de la piel.\n\nModo de uso: aplicar sobre la piel con ligeros masajes con la yema de los dedos en la zona deseada, dos o tres veces al día.\n\nAdvertencias: uso externo. Si aparece alguna reacción desfavorable, suspenda su uso. Manténgase fuera del alcance de los niños.\n\nNotificación sanitaria INVIMA: NSOC51172-12CO"
+   },
+   {
+    "codigo": "BOT029",
+    "veredicto": "bien",
+    "gravedad": "baja",
+    "evidencia": "Reparo refutado: Droguerías Colsubsidio, fuente de la ficha, dice textualmente «Dirigido a población adulta (fácilmente masticable)» (comprobado en la página y en catalogo/fuentes/catalogos.json). Composición, sabor, 90 tabletas y registro coinciden. Aparte, BOT029/3.jpg trae en el lateral una etiqueta de levadura (475 mg, 100 porciones, otro registro SD2018).",
+    "accion": "Dejar la descripción. No usar 3.jpg y comprobar que no esté publicada en Dropi."
+   },
+   {
+    "codigo": "SIS010",
+    "veredicto": "corregir",
+    "gravedad": "media",
+    "evidencia": "El empaque (SIS010/2.jpg) imprime «7.5 billones UFC», así que la copia es fiel, pero en español significa 7,5 millones de millones, cifra inverosímil para 180 mg de mezcla y probable traducción de «billion». La tabla de 4.jpg dice «7,5 mil millones», pero parece un gráfico redibujado y no basta como prueba. Cantidades, uso y registro coinciden.",
+    "accion": "Quitar la cifra de UFC hasta que Natural Systems la confirme por escrito (si es 7.500 millones, publicarla así).",
+    "texto_nuevo": "Bwell Probiotics & Prebiotics Formula (Millenium Natural Systems) es un suplemento dietario en polvo, en sobres, sabor a fresa.\n\nPresentación: caja por 60 sobres de 4,8 g (contenido neto 288 g).\n\nCada sobre de 4,8 g contiene: mezcla de probióticos 180 mg (Lactobacillus acidophilus 5,5 mg, Lactobacillus casei 24,5 mg, Lactobacillus paracasei 25 mg, Lactobacillus plantarum 25 mg, Lactobacillus rhamnosus 15 mg, Lactococcus lactis ssp. 15 mg, Bifidobacterium bifidum 20 mg, Bifidobacterium breve 35 mg, Bifidobacterium lactis ssp. 5 mg, Bifidobacterium longum 10 mg) y fructooligosacáridos 3.095 mg. Otros ingredientes: sabor natural a fresa, ácido esteárico, ácido ascórbico.\n\nModo de uso: adultos, diluir el sobre en 250 ml de agua o jugo (bebidas no superiores a 40 °C) y tomar una vez al día. Una vez preparado, consumir en el menor tiempo posible.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños. No usar si el sello de seguridad está roto.\n\nRegistro sanitario INVIMA: SD2017-0004094\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada."
+   }
+  ]
+ }
+}

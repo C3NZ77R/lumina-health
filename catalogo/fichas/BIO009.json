@@ -1,0 +1,42 @@
+{
+  "codigo": "BIO009",
+  "nombre": "Cranberry Líquido Biopronat 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Cranberry de Biopronat: bebida concentrada en jarabe a base de arándano rojo (cranberry).\nPresentación: jarabe líquido x 500 ml.\nComposición: arándano rojo (cranberry), vitamina C y zinc.\nModo de uso: agitar bien antes de usar. Tomar una copa dosificadora (30 ml) una o dos veces al día, sola o disuelta en agua o jugo.\nConservación: mantener refrigerado.",
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/cranberry-500-ml-biopronat/",
+    "https://www.hebevital.com.co/product/cranberry-500ml-biopronat/",
+    "https://www.variedadesel47.co/cranberry-x-500ml-biopronat/",
+    "https://naturistaacosta.com/producto/cranberry-biopronat-jarabe-500ml/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/05/WhatsApp-Image-2026-08-20-at-4.46.24-PM.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/cranberry-500-ml-biopronat/"
+    },
+    {
+      "archivo": "3.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/CRANBERRY-X-500ML-BIOPRONAT.webp",
+      "pagina": "https://www.hebevital.com.co/product/cranberry-500ml-biopronat/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/05/WhatsApp-Image-2026-08-20-at-4.46.24-PM-1.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/cranberry-500-ml-biopronat/"
+    },
+    {
+      "archivo": "5.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/07/Cranberry-Biopronat-Jarabe-500ml.png",
+      "pagina": "https://naturistaacosta.com/producto/cranberry-biopronat-jarabe-500ml/"
+    }
+  ],
+  "peso_kg": 0.65,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 22,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow) | fotos: Mezcla diseños de etiqueta nuevo y antiguo; foto 4 tiene marca de agua de otra tienda."
+}

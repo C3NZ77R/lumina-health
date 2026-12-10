@@ -1,0 +1,18 @@
+{
+  "codigo": "LIS002",
+  "nombre": "Aceite de Coco Lissia 115 ml",
+  "presentacion": "115 ml",
+  "tipo": "cosmético",
+  "registro": "",
+  "descripcion": "Aceite de coco de Lissia, producto cosmético hidratante, ideal para todo tipo de masajes.\nPresentación: 115 ml.\nCon extracto de coco, puede usarse como loción corporal para evitar la resequedad de la piel.\nModo de uso según el fabricante: para masajes, realizar exfoliación del área a trabajar, aplicar el producto en el área de masaje y masajear de acuerdo con la técnica a utilizar. Se recomienda aplicarlo por lo menos tres veces por semana.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/aceite-de-coco/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.2,
+  "largo_cm": 5,
+  "ancho_cm": 5,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "registro bodega sin verificar, no incluido; omitidas frases de circulación/proteínas"
+}

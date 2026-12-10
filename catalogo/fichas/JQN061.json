@@ -1,0 +1,38 @@
+{
+  "codigo": "JQN061",
+  "nombre": "Tranquiloquin Jarabe Jaquin de Francia 120 ml",
+  "presentacion": "Frasco x 120 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Tranquiloquin de Jaquin de Francia, jarabe de origen natural.\nPresentación: jarabe en frasco de 120 ml.\nComposición declarada: Aconitum napellus, Datura stramonium, Impatiens glandulifera y Matricaria chamomilla.\nModo de uso: seguir las indicaciones del empaque.\nConservación: consérvese en ambiente fresco y seco, sin exponerlo a temperaturas superiores a 30 °C. Manténgase alejado de equipos electrónicos.\nAdvertencias: manténgase fuera del alcance de los niños.",
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/tranquiloquin/",
+    "https://misnaturales.com/tienda/tranquiloquin-jarabe-120-ml-jaquin/",
+    "https://www.variedadesel47.co/tranquiloquin-jbe-x-120-ml-jaquin/",
+    "https://www.naturalia.com.co/tranquiloquin-x-120-ml-jaquin-de-francia",
+    "https://drogueriaverdeynatural.com/tienda/tranquiloquin-jaquin-de-francia/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2024/04/1000235982.png",
+      "pagina": "https://jardinencantadopasto.com/producto/tranquiloquin/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0865-Tranquiloquin-Jarabe-120-mL-Jaquin-misnaturales-tienda-naturista-medellin-colombia.png",
+      "pagina": "https://misnaturales.com/tienda/tranquiloquin-jarabe-120-ml-jaquin/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.variedadesel47.co/wp-content/uploads/2025/12/TRANQUILOQUIN-JBE-X-120-ML-JAQUIN.jpg",
+      "pagina": "https://www.variedadesel47.co/tranquiloquin-jbe-x-120-ml-jaquin/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,18 @@
+{
+  "codigo": "LED025",
+  "nombre": "Neurolife Jarabe 360 ml Ledmar",
+  "presentacion": "Frasco x 360 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Neurolife jarabe de Ledmar.\nPresentación: 360 ml.\nComposición declarada por la fuente: polifenoles enriquecido con hierro, vitaminas y minerales.\nProducto de la marca Ledmar. Consulte la etiqueta del envase para la dosis y el modo de uso.",
+  "fuentes_descripcion": [
+    "https://vidanut.com/producto/neurolife-x360ml-ledmar/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "sin modo de uso ni advertencias en la fuente; registro SD de la tienda omitido porque INVIMA no es con"
+}

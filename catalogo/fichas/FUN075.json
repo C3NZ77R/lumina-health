@@ -1,0 +1,24 @@
+{
+  "codigo": "FUN075",
+  "nombre": "Funasure con Reishi Funat 400 g sabor vainilla",
+  "presentacion": "Polvo x 400 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Funasure con Reishi de la marca Funat, mezcla nutricional en polvo sabor vainilla gourmet.\nPresentación: 400 g.\nComposición: avena en polvo, proteína de suero, proteína de avena, maca, proteína de arveja, colágeno hidrolizado, extracto de malta, Ganoderma lucidum (reishi), cultivos probióticos y premezcla de vitaminas. Endulzado con stevia.\nModo de uso: mezclar 2 1/3 scoops (40 g) en 250 ml de agua. Para una mejor textura, preparar en licuadora.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/funasure-con-reishi-funat-400g/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/funasure-vainilla-400-g-funat.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/funasure-con-reishi-funat-400g/"
+    }
+  ],
+  "peso_kg": 0.55,
+  "largo_cm": 12,
+  "ancho_cm": 12,
+  "alto_cm": 16,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

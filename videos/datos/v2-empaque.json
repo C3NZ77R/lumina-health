@@ -1,0 +1,65 @@
+{
+ "slug": "v2-empaque",
+ "keep": [
+  [
+   1.55,
+   7.6
+  ],
+  [
+   9.2,
+   25.95
+  ],
+  [
+   27.1,
+   45.7
+  ]
+ ],
+ "cola": 4.0,
+ "gancho": {
+  "texto": "ASÍ EMPACAMOS UN PEDIDO *MAYORISTA*",
+  "de": 1.55,
+  "a": 5.0
+ },
+ "beats": [
+  {
+   "tipo": "paso",
+   "num": 1,
+   "texto": "Alistamos el pedido",
+   "de": 9.2,
+   "a": 11.7
+  },
+  {
+   "tipo": "chip",
+   "texto": "Mejores precios",
+   "de": 17.24,
+   "a": 18.6
+  },
+  {
+   "tipo": "chip",
+   "texto": "Entrega rápida",
+   "de": 23.54,
+   "a": 24.98
+  },
+  {
+   "tipo": "paso",
+   "num": 2,
+   "texto": "Sellamos la caja",
+   "de": 35.3,
+   "a": 41.5
+  }
+ ],
+ "correcciones": {
+  "5.54": "Binergy",
+  "39.42": "bodega,"
+ },
+ "ocultar": [
+  [
+   27.3,
+   27.75
+  ],
+  [
+   31.8,
+   34.8
+  ]
+ ]
+}

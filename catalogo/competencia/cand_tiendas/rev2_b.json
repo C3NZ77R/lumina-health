@@ -1,0 +1,149 @@
+{
+ "JQN053": {
+  "frente": [
+   3
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "MRL001": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "MRL010": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "MRL014": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "MRL019": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "MRL022": {
+  "frente": [
+   2
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "envase Salisburia Adiantifolia 3D, otro nombre/línea"
+   ],
+   [
+    7,
+    "texto del envase deformado, señales de IA"
+   ]
+  ]
+ },
+ "MRL029": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    2,
+    "render con señales de IA"
+   ],
+   [
+    3,
+    "tarjeta de texto, no es foto del producto"
+   ]
+  ]
+ },
+ "MRL058": {
+  "frente": [
+   2,
+   3
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "MRL060": {
+  "frente": [
+   2,
+   3
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "MRL063": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "PRO014": {
+  "frente": [],
+  "angulo": [
+   7
+  ],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "recuadro de postre superpuesto sobre el envase (collage)"
+   ],
+   [
+    3,
+    "pieza sin envase visible"
+   ]
+  ]
+ },
+ "SIS099": {
+  "frente": [
+   1,
+   6
+  ],
+  "angulo": [
+   4,
+   7
+  ],
+  "poster": [],
+  "fuera": []
+ },
+ "SIS108": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [],
+  "fuera": []
+ },
+ "SIS115": {
+  "frente": [
+   2
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ }
+}

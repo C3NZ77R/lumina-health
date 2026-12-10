@@ -1,0 +1,30 @@
+{
+  "codigo": "SIS130",
+  "nombre": "Silinat Plus Silicio Gotas Natural Systems 60 ml",
+  "presentacion": "Frasco gotero x 60 ml",
+  "tipo": "suplemento",
+  "registro": "SD2018-0004284",
+  "descripcion": "Silinat Plus (Sili Nat Plus) es un suplemento dietario de silicio en gotas, que además declara boro, selenio, zinc y potasio, de la marca Millenium Natural Systems.\nPresentación: frasco por 60 ml.\nComposición por porción de 20 gotas (1 ml): silicio 8,00 mg, boro 1,64 mg, selenio 140,00 mcg, zinc 16,00 mg y potasio 8,60 mg.\nAdvertencias: no consumir en estado de embarazo y lactancia. Mantener el producto fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2018-0004284\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://molinatural.com/producto/silinat-plus-gotas-30-ml-natural-systems/",
+    "https://tienda.sistemanatural.com/producto/suplemento-dietario-sili-nat-plus-silicio-60-ml-mns/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2024/07/Sili-Nat-Plus-Silicio9-60-ml-producto-natural-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplemento-dietario-sili-nat-plus-silicio-60-ml-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2024/07/Sili-Nat-Plus-Silicio-60-ml-informacion-nutricional-Millenium-Natural-Systems.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplemento-dietario-sili-nat-plus-silicio-60-ml-mns/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

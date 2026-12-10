@@ -1,0 +1,35 @@
+{
+  "codigo": "HTY049",
+  "nombre": "Cistixin (Infecturin) Healthy America x 60 Softgels",
+  "presentacion": "Frasco x 60 softgels",
+  "tipo": "suplemento",
+  "registro": "SD2024-0004748",
+  "descripcion": "Suplemento dietario en cápsulas blandas (softgels) de la marca Healthy America: Cistixin, con extracto concentrado de fruto de arándano (cranberry), vitamina C, rosa canina y vitamina E.\n\nPresentación: frasco x 60 cápsulas blandas (30 porciones).\n\nInformación nutricional por porción (2 cápsulas blandas): fruto de arándano (Vaccinium vitis idaea) 280 mg, vitamina C (como ácido ascórbico) 200 mg, vitamina E (como D-alfa tocoferol) 6 UI y rosa canina (frutos) 10 mg. Otros ingredientes: cera de abeja, lecitina de soya y aceite de soya.\n\nModo de uso: adultos solamente. Tomar dos (2) cápsulas blandas al día, preferiblemente con la comida principal. Tomar este suplemento una hora después de tomar medicamentos. No exceder la porción recomendada.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños. Conservar en su envase original, protegido de la luz y el calor, a temperatura inferior a 30 °C.\n\nRegistro sanitario INVIMA: SD2024-0004748\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://vindo.com.co/products/cistixin-60-softgels-healthy-america",
+    "https://www.falabella.com.co/falabella-co/product/132635836/x"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/1968/3323/files/cistixin-60-softgels-healthy-america.jpg",
+      "pagina": "https://vindo.com.co/products/cistixin-60-softgels-healthy-america"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/132635837_02/public",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/132635836/x"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/132635837_03/public",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/132635836/x"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": ""
+}

@@ -1,0 +1,28 @@
+{
+  "codigo": "NTF036",
+  "nombre": "Vira Vira Naturfar gotas x 60 ml",
+  "presentacion": "Frasco gotero x 60 ml",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Vira Vira en gotas de la marca Naturfar, publicado también como Vira Vira Extracto.\nPresentación: frasco cuentagotas por 60 ml.\nComposición: cada 1 ml contiene polvo de hojas 250 mg.\nLaboratorio: Naturfar.\nModo de uso: tomar de 20 a 30 gotas, 3 veces al día.\nCondición de venta: venta libre.\nAdvertencias: para más información consulte a su médico o especialista.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/vira-vira-extracto-naturfar/",
+    "https://www.hebevital.com.co/product/vira-vira-naturfar-60ml/",
+    "https://lineavital.com.co/producto/vira-vira-gotas-60-ml-naturfar/",
+    "https://naturfar.co/product/vira-vira-extracto-x-60-ml/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/07/Vira-Vira-Extracto-x-60-ml.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/vira-vira-extracto-naturfar/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,36 @@
+{
+  "codigo": "HTY124",
+  "nombre": "Fish Omega 3 Concentrado 1360 mg Healthy America x 60 Softgels",
+  "presentacion": "Frasco x 60 softgels (cápsulas blandas)",
+  "tipo": "suplemento",
+  "registro": "SD2021-0004575",
+  "descripcion": "Suplemento dietario en cápsulas blandas (softgels) de aceite de pescado con omega 3 (EPA y DHA), marca Healthy America, línea Fish Omega 3.\n\nPresentación: frasco con 60 cápsulas blandas, en caja. Tamaño de la porción: 1 cápsula blanda. Porciones por envase: 60.\n\nInformación nutricional por porción (1 cápsula blanda): aceite de pescado (anchoa, caballa, sardina) 1360 mg; EPA (ácido eicosapentaenoico) 625 mg; DHA (ácido docosahexaenoico) 244 mg.\n\nModo de uso: seguir las indicaciones de la etiqueta del envase y no exceder la porción recomendada.\n\nAdvertencia: contiene pescado (anchoa, caballa, sardina), según la etiqueta.\n\nFabricado por Robinson Pharma, Inc. (Estados Unidos). Importado y distribuido en Colombia por Healthy America Colombia S.A.S., titular del registro sanitario.\n\nRegistro sanitario INVIMA: SD2021-0004575\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/146723079/fish-omega-3-1360-mg-x-60-capsulas-blandas-h-a",
+    "https://media.falabella.com/falabellaCO/146723081_02",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20157075"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/146723081_01",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/146723079/fish-omega-3-1360-mg-x-60-capsulas-blandas-h-a"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://mktaddi.vteximg.com.br/arquivos/ids/97075565/image-1.jpg",
+      "pagina": "https://marketplace.addi.com/producto/149648"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://mktaddi.vteximg.com.br/arquivos/ids/97075563/image-0.jpg",
+      "pagina": "https://marketplace.addi.com/producto/149648"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "Composición leída de la tabla nutricional de la etiqueta (imagen 2). Modo de uso exacto no legible en las fuentes, se omitió. No se usaron los beneficios cardiovasculares que publican Falabella/Locatel."
+}

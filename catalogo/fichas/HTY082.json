@@ -1,0 +1,52 @@
+{
+  "codigo": "HTY082",
+  "nombre": "St. John's Wort 300 mg Healthy America x100 Cápsulas",
+  "presentacion": "Frasco x 100 cápsulas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "St. John's Wort 300 mg de Healthy America, conocido como hierba de San Juan o hipérico. Es un producto fitoterapéutico.\nPresentación: frasco por 100 cápsulas.\nComposición: extracto seco estandarizado de las partes aéreas de St. John's Wort (Hypericum perforatum), 300 mg, con un contenido de 0,3% de hipericina.\nLaboratorio: Healthy America.\nCondición de venta indicada por un distribuidor: bajo fórmula médica.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/st-johns-wort-300mg-healthy-america-100-capsulas/",
+    "https://vidanut.com/producto/st-johns-300mg-100capsulas-healthy-america/",
+    "https://drogueriaverdeynatural.com/tienda/st-johns-wort-healthy-america/",
+    "https://jardinencantadopasto.com/producto/st-johns-healthy-america-100-capsulas/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/st-johns-healthy-america-1.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/st-johns-wort-300mg-healthy-america-100-capsulas/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/st-johns-healthy-america-2.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/st-johns-wort-300mg-healthy-america-100-capsulas/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/st-johns-healthy-america-3.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/st-johns-wort-300mg-healthy-america-100-capsulas/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-12-at-9.56.19-AM-1-e1789230227782.jpeg",
+      "pagina": "https://vidanut.com/producto/st-johns-300mg-100capsulas-healthy-america/"
+    },
+    {
+      "archivo": "5.webp",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/06/ST-JOHNS-WORT-300-MG-HEALTHY-AMERICA.webp",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/st-johns-wort-healthy-america/"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/05/WhatsApp-Image-2026-08-21-at-10.12.55-AM-1.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/st-johns-healthy-america-100-capsulas/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "venta_bajo_formula",
+  "nota": "desde catálogo (workflow)"
+}

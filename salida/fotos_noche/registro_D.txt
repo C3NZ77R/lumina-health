@@ -1,0 +1,245 @@
+LIS016	ok	https://lissia.com.co/producto/crema-con-coenzima-q10/
+LIS112	ok	https://lissia.com.co/producto/acondicionador-la-bomba-de-vitaminas-425-ml/
+LIS113	ok	https://lissia.com.co/producto/acondicionador-con-acido-hialuronico-y-keratina/
+LIS116	ok	https://lissia.com.co/producto/acondicionador-ajo-y-biotina/
+LIS036	ok	https://lissia.com.co/producto/tinte-en-crema-negro-azul-1-1/
+LIS101	ok	https://lissia.com.co/producto/acondicionador-crece-pelo-425-ml/
+LIS125	ok	https://lissia.com.co/producto/mascarilla-ajo-y-biotina/
+LED004	ok	https://misnaturales.com/tienda/antiedad-arawak-sachet-caja-12-sobres/
+LED008	ok	https://misnaturales.com/tienda/crema-manchas-manos-60-gr-arawak/
+LED009	ok	https://misnaturales.com/tienda/crema-manchas-manos-sachet-caja-12-sobres-arawak/
+LED012	ok	https://misnaturales.com/tienda/crema-limpiadora-arawak-50-gr/
+LED030	ok	https://misnaturales.com/tienda/sundark-adultos-sachet-caja-12-sobres-arawak-2/
+LED031	ok	https://misnaturales.com/tienda/protector-solar-sundark-spf-60-120-gr-arawak/
+LED032	ok	https://misnaturales.com/tienda/protector-solar-sundark-kids-spf-60-120-gr-arawak/
+LED033	ok	https://misnaturales.com/tienda/protector-solar-sundark-kids-spf-60-12-sobres-arawak-2/
+LED038	ok	https://ecofarma.co/producto/protector-solar-repelente-50-spf-sundark-tubo-x-120-gr/
+LED011	sin_foto	foto encontrada es pote 50g, no sachets
+MRL010	ok	https://misnaturales.com/tienda/curcuma-60-gramos-mineralin-2/
+MRL022	ok	https://misnaturales.com/tienda/ginkgo-biloba-salisburia-30-ml-mineralin-2/
+MRL029	ok	https://misnaturales.com/tienda/apium-apium-3d-30-ml-mineralin-2/
+MRL063	ok	https://misnaturales.com/tienda/saw-palmeto-30-ml-mineralin/
+MRL060	ok	https://misnaturales.com/tienda/orcuplamin-30-ml-mineralin/
+JQN009	ok	https://www.variedadesel47.co/stomatique-jarabel-x-360-ml/
+JQN028	ok	https://misnaturales.com/tienda/hepatoquin-spray-30-ml-jaquin/
+JQN003	ok	https://misnaturales.com/tienda/alerhome-spray-30-ml-jaquin/
+JQN004	ok	https://misnaturales.com/tienda/asiohome-spray-30-ml-jaquin/
+JQN006	ok	https://misnaturales.com/tienda/artrihome-spray-30-ml-jaquin/
+HTY120	ok	https://www.hebevital.com.co/product/gotu-kola-400mg-healthy-america-30-softgels-2/
+SIS099	ok	https://www.hebevital.com.co/product/resveratrol-complex-325-mg-100-capsulas-antioxidante-y-salud-cardiovascular/
+NMD040	sin_foto	foto hallada muestra dos variantes (niños/eucalipto), no se sabe cuál
+NMD031	sin_foto	solo aparece jarabe 360ml, el producto es x12 ampollas
+FRE081	ok	https://www.hebevital.com.co/product/esencia-estudiante-25ml-natural-freshly/
+FRE151	ok	https://www.hebevital.com.co/product/psyllium-fibra-natural-freshly/
+FRE252	ok	https://www.variedadesel47.co/pocimax-morada-bebida-x-200g/
+MRL001	ok	https://tu.mineralin.com.co/producto/oficinal-agnus-castus-30-ml/
+MRL019	ok	https://tu.mineralin.com.co/producto/nux-vomica-30-ml/
+FUN037	ok	https://funat.co/producto/urifin-vira-vira-extracto-60-ml/
+FRE232	ok	https://naturistaacosta.com/producto/prostafort-saw-palmetto-forte-160mg-x50-softgels-natural-freshly/
+HTY079	ok	https://drogueriaverdeynatural.com/tienda/saw-palmetto-healthy-america/
+3QS036	sin_foto	la foto del enlace es otro producto (Fósforo)
+SIS122	sin_foto	solo foto de 480px
+PRO007	ok	https://saludsemillas.com.co/products/creatina
+PRO019	sin_foto	solo variante vainilla/waffle sin talla confirmada
+HTY118	sin_foto	foto oficial de 300px
+3QS029	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+3QS031	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+3QS033	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+3QS040	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+3QS045	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+BIO016	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+BOT089	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+EDV001	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+EDV002	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+EDV003	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+EDV005	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+EDV006	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+EDV007	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+EDV008	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+EDV009	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+EDV012	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+EDV013	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+EDV014	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+EDV015	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+EDV017	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+EDV018	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+EDV019	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+EDV020	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+EDV021	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+EDV023	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+EDV024	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+EDV025	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+EDV026	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+EDV028	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+EDV029	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+EDV030	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+EDV031	sin_foto	Edervit sin la presentación exacta en tiendas consultadas; ML bloqueado
+FRE096	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+FRE097	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+FRE098	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+FRE176	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+FRE177	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+FRE178	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+FRE180	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+FRE181	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+FRE184	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+FRE185	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+FRE201	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+FRE202	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+FRE207	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+FRE227	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+FRE231	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+FRE234	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+FRE245	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+FRE246	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+FRE253	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+FRE254	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+HRB001	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB002	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB003	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB004	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB005	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB006	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB007	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB008	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB009	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB010	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB011	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB013	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB014	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB016	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB017	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB018	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB019	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB020	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB021	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB022	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB024	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB025	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB026	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB027	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB028	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB029	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB030	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB031	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB032	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB033	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB034	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB035	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB037	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB038	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB039	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB040	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB041	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB042	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB043	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB044	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB045	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB046	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB047	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB048	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB049	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB050	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB051	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB052	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB053	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB054	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB055	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB056	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB057	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB058	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB059	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB060	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB061	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB063	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB064	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB065	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB066	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HRB067	sin_foto	Herbeats sin web ni tiendas indexadas; Mercado Libre bloquea sin navegador
+HTY084	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+HTY089	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+HTY111	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+HTY123	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+JQN008	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+JQN013	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+JQN017	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+JQN029	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+LED001	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED002	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED003	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED005	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED006	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED010	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED013	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED015	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED016	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED017	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED018	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED020	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED021	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED022	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED023	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED027	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED028	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED029	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED034	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED035	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED036	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED037	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED039	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED040	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED041	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED042	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LED043	sin_foto	Ledmar: no aparece en tiendas ni web; ML bloqueado
+LIS003	sin_foto	Lissia oficial no tiene esta presentación
+LIS004	sin_foto	Lissia oficial no tiene esta presentación
+LIS012	sin_foto	Lissia oficial no tiene esta presentación
+LIS019	sin_foto	Lissia oficial no tiene esta presentación
+LIS020	sin_foto	Lissia oficial no tiene esta presentación
+LIS022	sin_foto	Lissia oficial no tiene esta presentación
+LIS023	sin_foto	Lissia oficial no tiene esta presentación
+LIS025	sin_foto	Lissia oficial no tiene esta presentación
+LIS031	sin_foto	Lissia oficial no tiene esta presentación
+LIS034	sin_foto	Lissia oficial no tiene esta presentación
+LIS082	sin_foto	Lissia oficial no tiene esta presentación
+LIS083	sin_foto	Lissia oficial no tiene esta presentación
+LIS084	sin_foto	Lissia oficial no tiene esta presentación
+LIS097	sin_foto	Lissia oficial no tiene esta presentación
+LIS102	sin_foto	Lissia oficial no tiene esta presentación
+LIS104	sin_foto	Lissia oficial no tiene esta presentación
+LIS105	sin_foto	Lissia oficial no tiene esta presentación
+LIS106	sin_foto	Lissia oficial no tiene esta presentación
+LIS107	sin_foto	Lissia oficial no tiene esta presentación
+LIS108	sin_foto	Lissia oficial no tiene esta presentación
+LIS115	sin_foto	Lissia oficial no tiene esta presentación
+LIS123	sin_foto	Lissia oficial no tiene esta presentación
+LIS126	sin_foto	Lissia oficial no tiene esta presentación
+LIS128	sin_foto	Lissia oficial no tiene esta presentación
+LIS130	sin_foto	Lissia oficial no tiene esta presentación
+LIS132	sin_foto	Lissia oficial no tiene esta presentación
+MRL006	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+MRL007	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+MRL015	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+MRL027	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+MRL028	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+MRL030	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+MRL040	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+NMD011	sin_foto	Natural Medy oficial no lo trae o con otra presentación
+NMD012	sin_foto	Natural Medy oficial no lo trae o con otra presentación
+NMD022	sin_foto	Natural Medy oficial no lo trae o con otra presentación
+NMD024	sin_foto	Natural Medy oficial no lo trae o con otra presentación
+NMD026	sin_foto	Natural Medy oficial no lo trae o con otra presentación
+NMD038	sin_foto	Natural Medy oficial no lo trae o con otra presentación
+NMD044	sin_foto	Natural Medy oficial no lo trae o con otra presentación
+NMD046	sin_foto	Natural Medy oficial no lo trae o con otra presentación
+NMD048	sin_foto	Natural Medy oficial no lo trae o con otra presentación
+NMD049	sin_foto	Natural Medy oficial no lo trae o con otra presentación
+PRO002	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+PRO010	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+PRO011	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+PRO012	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+PRO016	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+PRO017	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+PRO018	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+SIS024	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas
+SIS117	sin_foto	no hallado con la misma marca y presentación en web oficial, mercado.json ni tiendas

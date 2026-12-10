@@ -1,0 +1,31 @@
+{
+  "codigo": "NLB011",
+  "nombre": "Fibra Linaza Psyllium Té Verde NT Labs 450 g",
+  "presentacion": "Bolsa x 450 g en polvo",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Fibra de NT Labs: mezcla en polvo de linaza, psyllium, alcachofa, noni, té verde y semillas de chía.\nPresentación: bolsa doy pack de 450 g, con producto en polvo.\nComposición: linaza canadiense, psyllium, alcachofa, noni, té verde y semillas de chía.\nModo de uso: tomar 2 cucharadas soperas en agua o jugo, una vez al día.\nAdvertencias: no exceder la cantidad recomendada.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/linaza-psyllium-alcachofa-noni-te-verde-chia-nt-labs-450g/",
+    "https://molinatural.com/producto/linazapsylliumalcachofanonite-verdesemillas-de-chia-450gr-nt-labs/",
+    "https://nutricioncali.com/product/psyllium-450gr/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://molinatural.com/wp-content/uploads/2025/03/fibra.png",
+      "pagina": "https://molinatural.com/producto/linazapsylliumalcachofanonite-verdesemillas-de-chia-450gr-nt-labs/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://nutricioncali.com/wp-content/uploads/2019/01/Psyllium-con-alcachofa-Nt-Labs.png",
+      "pagina": "https://nutricioncali.com/product/psyllium-450gr/"
+    }
+  ],
+  "peso_kg": 0.55,
+  "largo_cm": 13,
+  "ancho_cm": 8,
+  "alto_cm": 22,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

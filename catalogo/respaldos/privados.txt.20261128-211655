@@ -1,0 +1,476 @@
+HTY007	presentación o registro sin confirmar en etiqueta
+HTY033	presentación o registro sin confirmar en etiqueta
+HTY010	presentación o registro sin confirmar en etiqueta
+HTY034	presentación o registro sin confirmar en etiqueta
+HTY097	presentación o registro sin confirmar en etiqueta
+HTY098	presentación o registro sin confirmar en etiqueta
+HTY115	presentación o registro sin confirmar en etiqueta
+SIS064	presentación o registro sin confirmar en etiqueta
+SIS065	presentación o registro sin confirmar en etiqueta
+SIS097	presentación o registro sin confirmar en etiqueta
+NTF013	presentación o registro sin confirmar en etiqueta
+MRL045	presentación o registro sin confirmar en etiqueta
+MRL008	presentación o registro sin confirmar en etiqueta
+MRL033	presentación o registro sin confirmar en etiqueta
+FRE134	presentación o registro sin confirmar en etiqueta
+FRE149	presentación o registro sin confirmar en etiqueta
+FRE196	presentación o registro sin confirmar en etiqueta
+HTY052	la fuente no nombra la marca
+HTY083	la fuente no nombra la marca
+BOT005	registro cuestionado por el revisor
+FUN023	registro cuestionado por el revisor
+FUN026	registro cuestionado por el revisor
+FUN071	registro cuestionado por el revisor
+FRE019	registro cuestionado por el revisor
+FRE020	registro cuestionado por el revisor
+FRE034	registro cuestionado por el revisor
+FRE037	registro cuestionado por el revisor
+MRL052	faltan advertencias de apitoxina
+MRL053	faltan advertencias de apitoxina
+SIS086	sin composición en la fuente
+SIS088	sin composición en la fuente
+SIS090	sin composición en la fuente
+SIS105	sin composición en la fuente
+SIS109	sin composición en la fuente
+SIS119	sin composición en la fuente
+SIS126	sin composición en la fuente
+SIS128	sin composición en la fuente
+SIS130	sin composición en la fuente
+HTY001	posible venta bajo fórmula médica (según tiendas); no publicar; tiendas se contradicen y registro sin verificar
+HTY011	registro sanitario sin verificar: confirmar con foto de etiqueta
+HTY017	registro sin verificar: el registro vigente declara blíster y las tiendas frasco; confirmar etiqueta
+HTY023	registro sanitario sin verificar: confirmar con foto de etiqueta
+HTY027	posible venta bajo fórmula médica (según tiendas); no publicar; registro sin verificar
+HTY036	registro sanitario sin verificar: confirmar con foto de etiqueta
+HTY038	las fuentes atribuyen ácido hidroxicítrico a mangostana (propio de G. cambogia): confirmar etiqueta y registro
+HTY039	posible venta bajo fórmula médica (según tiendas); no publicar; registros contradictorios entre tiendas
+HTY040	confirmar etiqueta: las fuentes usadas no declaran la versión 50+ ni cantidades de la composición
+HTY041	posible venta bajo fórmula médica (según tiendas); no publicar; registro sin verificar
+HTY042	posible venta bajo fórmula médica (según tiendas); no publicar; registros contradictorios entre tiendas
+HTY044	posible venta bajo fórmula médica (según tiendas); no publicar
+HTY046	registro sanitario sin verificar: confirmar con foto de etiqueta
+HTY047	registro sanitario sin verificar: confirmar con foto de etiqueta
+HTY058	registro sanitario sin verificar: confirmar con foto de etiqueta
+HTY059	registro sanitario sin verificar: confirmar con foto de etiqueta
+HTY065	registro sin verificar: el registro vigente declara blíster x10 y una tienda frasco/caja; confirmar etiqueta
+HTY082	posible venta bajo fórmula médica (según tiendas); no publicar; registro sin verificar
+HTY109	registro sanitario sin verificar: confirmar con foto de etiqueta
+HTY114	posible venta bajo fórmula médica (según tiendas); no publicar; tiendas discrepan en uso y condición de venta, composición sin cantidades por ingrediente
+HTY128	registro sanitario sin verificar: confirmar con foto de etiqueta
+SIS005	registro sin verificar y composición distinta entre tiendas (niacina, vitamina C); confirmar etiqueta
+SIS008	el registro publicado por las tiendas no está en los datos abiertos INVIMA; pedir etiqueta
+SIS012	tiendas titulan con vitamina C que la composición no declara y el registro no se verifica; pedir etiqueta
+SIS015	registros contradictorios y no verificados; pedir etiqueta
+SIS017	registro sanitario sin verificar: confirmar con foto de etiqueta
+SIS021	sin composición cuantificada y registro sin verificar
+SIS025	posible venta bajo fórmula médica (según tiendas); no publicar; registros contradictorios entre tiendas
+SIS029	producto de prescripción médica según la tienda oficial; no publicar
+SIS031	medicamento de venta bajo fórmula médica; no publicar
+SIS032	registro sanitario sin verificar: confirmar con foto de etiqueta
+SIS041	registro publicado SD2014-0003156 no figura en datos abiertos; confirmar etiqueta; composición sin cantidades
+SIS042	registro publicado SD2015-0003621 no figura en datos abiertos; confirmar etiqueta
+SIS043	presentación x100 no confirmada en el dato abierto del registro (menciona 30/60); composición sin cantidades
+SIS051	venta bajo fórmula médica; registro publicado PFM2014-0002312 no figura en datos abiertos; confirmar etiqueta
+SIS057	registro publicado SD2013-0002920 no figura en datos abiertos; confirmar etiqueta (bodega no menciona rose hips)
+SIS061	sin registro verificable (una fuente publica RSA-0037954-2025, ausente en datos abiertos); confirmar etiqueta
+SIS062	registro publicado SD2016-000770-R1 no figura en datos abiertos; confirmar etiqueta; zinc sin cantidad y una fuente no nombra la marca
+SIS063	registro publicado SD2016-000770-R1 no figura en datos abiertos; confirmar etiqueta; una fuente declara vitamina E en mg y no en UI
+SIS066	registro publicado SD2014-0003157 no figura en datos abiertos; confirmar etiqueta
+SIS071	venta bajo fórmula médica; registro publicado PFM2014-0002312 no figura en datos abiertos; confirmar etiqueta
+SIS075	registro publicado SD2013-0003077 no figura en datos abiertos; confirmar etiqueta
+SIS077	venta bajo fórmula médica; bodega no indica concentración y hay otro registro 500/400 mg
+SIS095	registro publicado SD2014-0003236 no figura en datos abiertos; confirmar etiqueta; composición sin cantidades
+SIS107	registro publicado SD2014-0003366 no figura en datos abiertos; confirmar etiqueta
+SIS110	venta bajo fórmula médica; registro publicado PFM2016-0000413-R1 no figura en datos abiertos; confirmar etiqueta
+SIS121	venta bajo fórmula médica; registro sin confirmar para x100 (tiendas mezclan el de 60 mg)
+SIS125	sin registro verificable (una fuente publica RSA-0036841-2025, ausente en datos abiertos); confirmar etiqueta
+JQN012	registro publicado PFM2013-0002139 no figura en datos abiertos; confirmar etiqueta; fuente sin advertencias
+JQN016	Declara Yohimbe y no tiene registro verificado; posible venta bajo fórmula.
+JQN018	Sin composición del kit y sin registro sanitario verificado.
+JQN019	Sin registro sanitario verificado (ingredientes de tipo homeopático) y las tiendas dan dosis distintas; confirmar etiqueta.
+JQN021	Registro publicado sin ficha oficial y con números distintos entre tiendas (SD2013-0002820 / SD2012-0002020).
+JQN023	Sin registro sanitario verificado; declara alcohol al 18,5%; confirmar etiqueta.
+JQN026	Sin registro sanitario verificado; confirmar etiqueta.
+JQN030	Posible medicamento antiparasitario, sin composición, sin registro y con dosis distintas entre tiendas.
+JQN036	Sin composición de las esencias y sin registro sanitario verificado.
+JQN038	Sin composición confirmada para el spray y sin registro sanitario verificado.
+JQN042	Sin composición, modo de uso incompleto en la fuente y sin registro sanitario verificado.
+JQN043	Registro publicado SD2013-0002806 sin ficha oficial; las tiendas listan composiciones distintas.
+JQN058	Sin composición confirmada para el spray y sin registro sanitario verificado.
+JQN060	Sin composición confirmada para el spray y sin registro sanitario verificado.
+JQN064	Sin registro sanitario verificado; confirmar etiqueta.
+JQN079	Registro RSA-0027875-2023 describe citrato de magnesio y no menciona citrato de potasio; confirmar etiqueta y sabor.
+JQN081	Notificación cosmética NSOC82292-17CO sin ficha oficial verificada.
+JQN091	Una sola tienda, que lo llama suplemento; sin registro sanitario verificado.
+JQN097	Registro RSA-0032963-2024 coincide en composición pero el titular es Indroxa, no Jaquin; confirmar etiqueta.
+JQN101	Registro RSA-0036389-2025 a nombre de Indroxa, no de Jaquin; confirmar etiqueta.
+NMD015	Registro SD2012-0002469 sin ficha oficial; contiene sulfato ferroso, posible medicamento.
+NMD032	Sin registro confirmado; composición sin cantidades.
+NMD035	Sin registro confirmado; composición sin cantidades.
+NMD036	Sin registro confirmado; composición sin cantidades.
+NMD053	Sin registro confirmado; composición sin cantidades.
+BOT001	Registro de invima dudoso (el propuesto es de otro producto y titular); confirmar etiqueta.
+BOT002	Registro sin confirmar con etiqueta.
+BOT009	Registro sin confirmar con etiqueta; fuente única.
+BOT011	Sin registro vigente confirmado; composición sin cantidades.
+BOT012	Registro dudoso: la ficha oficial reporta marca Hilda Strauss; confirmar etiqueta.
+BOT014	Registro de invima dudoso (otro titular y tiendas publican otro número); confirmar etiqueta.
+BOT015	Registro de invima dudoso y modo de uso contradictorio entre tiendas; confirmar etiqueta.
+BOT016	Una tienda lista extracto de té verde en la composición; confirmar etiqueta.
+BOT017	Sin modo de uso confiable (falta dosis); confirmar etiqueta.
+BOT018	Sin registro vigente confirmado; confirmar etiqueta.
+BOT025	Tienda dice cápsulas blandas y la ficha oficial cápsula dura; confirmar etiqueta (registro vence 2027-01-19).
+BOT026	Sin registro vigente confirmado; cantidad de boldo contradictoria entre fuentes.
+BOT027	Sin registro confirmado para Dentifresh (la ficha oficial solo dice crema dental).
+BOT038	Modo de uso tomado de una sola tienda; composición sin cantidades; confirmar etiqueta.
+BOT043	Sin registro confirmado; concentración contradictoria y extracto en alcohol con dosis para niños.
+BOT055	Presentación dudosa: tiendas dicen 240 g (bodega 240 ml) y el fabricante publica 200 g; confirmar etiqueta.
+BOT057	Registro publicado sin ficha oficial y tipo desconocido; confirmar etiqueta.
+BOT058	Registro de tienda sin ficha oficial; confirmar etiqueta.
+BOT059	Registro de tienda sin ficha oficial; confirmar etiqueta.
+BOT064	Verificación previa pide etiqueta: hay un registro conflictivo publicado.
+BOT065	Composición y registros distintos entre tiendas; sin registro oficial.
+BOT066	Registro oficial hallado vencido (2020); confirmar etiqueta.
+BOT067	Registro de tienda sin ficha oficial; confirmar etiqueta (versión Advanced).
+BOT068	Registro sin marca publicada en dato oficial; confirmar etiqueta.
+BOT077	Registro sin marca publicada en dato oficial; confirmar etiqueta.
+BOT079	Sin registro sanitario hallado; confirmar etiqueta.
+BOT083	Registros distintos entre tiendas y dato oficial; confirmar etiqueta.
+FIT002	Registro oficial vencido (2023) y producto infantil; confirmar etiqueta.
+FIT003	Registro oficial vencido (2023); confirmar etiqueta.
+FIT010	Presentación no confirmada en dato oficial; pedir foto de etiqueta.
+FIT017	Medicamento homeopático sin registro ni cantidades; posible venta bajo fórmula.
+FIT021	Medicamento homeopático sin registro verificado; posible venta bajo fórmula.
+FIT024	Medicamento homeopático sin registro ni cantidades; posible venta bajo fórmula.
+FUN006	Registro verificado no coincide con el que publica Funat; confirmar etiqueta.
+FUN010	Presentación no confirmada en dato oficial; pedir foto de etiqueta.
+FUN011	Ficha oficial sin polen ni vitaminas; vitaminas varían entre tiendas.
+FUN012	Registro vigente sin marca en dato oficial; confirmar etiqueta.
+FUN027	registro SD2016-0003739 sin ficha oficial verificable
+FUN030	confirmar etiqueta y condición de venta: una fuente lo titula suplemento con vitaminas y minerales
+FUN035	sin registro verificado (las tiendas publican números distintos) y composición sin cantidades
+FUN044	confirmar etiqueta: la ficha oficial del registro PFM2017-0002567 indica frasco, no blíster
+FUN045	sin registro verificado (dos números distintos) y la lista de ingredientes no incluye la biotina
+FUN046	sin registro verificado (dos números distintos) y sin cantidades de vitamina C y zinc en mg
+FUN048	registro no confirmado para Endulnat y una sola fuente; falta confirmar etiqueta
+FUN049	sabor sin definir, sin registro verificado y composición sin cantidades
+FUN051	confirmar presentación (hay bolsa y cofre de 100 g) y registro en la etiqueta
+FUN052	sin registro verificado, composición sin cantidades y el nombre sugiere efecto sobre la salud
+FUN053	sin registro verificado y sin composición (no declara cepas ni ingredientes)
+FUN055	sin registro verificado, una sola fuente y falta confirmar etiqueta
+FUN058	confirmar etiqueta: el dato abierto no confirma la presentación y una fuente lo titula alimento
+FUN060	sin registro verificado y composición sin cantidades
+FUN069	confirmar etiqueta: bodega dice Clorofila Plus y hay un registro anterior vencido con otra fórmula (con chlorella)
+FUN072	sin registro verificado (números distintos), sin cantidades y posible duplicado de FUN084
+FUN075	sin registro verificado, una sola fuente y composición sin cantidades
+FUN081	sin registro verificado (dos números distintos) y falta confirmar etiqueta
+FUN082	sin registro verificado y composición sin cantidades
+FUN084	sin registro verificado, sin cantidades y posible duplicado de FUN072
+NLB009	registro no confirmado (no nombra marca ni presentación), composición sin cantidades y una sola fuente
+NLB011	confirmar número de registro en la etiqueta (no nombra marca ni presentación)
+NLB012	confirmar número de registro en la etiqueta (no nombra marca ni presentación)
+NLB033	Registro publicado corresponde a mezcla de suero de leche y almendras; composición sin cantidades, confirmar etiqueta.
+NTF007	Registro publicado sin ficha oficial; confirmar etiqueta.
+NTF018	Registro dudoso: varios números publicados sin ficha oficial; confirmar etiqueta.
+NTF019	Registro dudoso: varios números publicados sin ficha oficial; confirmar etiqueta.
+NTF030	Registro publicado sin ficha oficial; confirmar etiqueta y cantidad de la composición.
+NTF032	Registro publicado sin ficha oficial y fuente sin advertencias para un sedante; confirmar etiqueta.
+MRL021	Sin registro verificado y tipo de producto dudoso; confirmar etiqueta.
+MRL023	Sin registro; composición de una sola tienda y dosis contradictorias; confirmar etiqueta.
+MRL036	Sin número de registro en la fuente; confirmar etiqueta.
+MRL038	Medicamento homeopático: el registro publicado no tiene ficha oficial; confirmar etiqueta y dilución 3D.
+MRL044	Medicamento homeopático: el registro publicado no tiene ficha oficial; confirmar etiqueta.
+MRL050	Registro sin ficha oficial; hierba de San Juan con interacciones graves; confirmar etiqueta y venta.
+MRL056	Medicamento homeopático: el registro publicado no tiene ficha oficial; confirmar etiqueta.
+MRL057	Mismo producto que MRL050 (posible código duplicado); registro sin ficha oficial; confirmar etiqueta.
+BIO005	Dosis distinta entre tiendas y registro multivariedad que no nombra clorofila; confirmar etiqueta.
+BIO007	Sin registro confirmado (la variedad oficial no incluye calcio); composición sin cantidades.
+BIO009	Sin registro confirmado; composición de una sola tienda y sin cantidades.
+BIO013	Sin registro: el publicado no cubre moringa con hierro y zinc; confirmar etiqueta.
+BIO019	Sin registro confirmado; fuente única que no usa el nombre Fibra de la bodega; confirmar etiqueta.
+BIO021	Sin registro confirmado; dosis distinta entre tiendas y composición sin cantidades.
+BIO024	Producto vendido para control de peso, sin modo de uso concreto en la fuente; confirmar etiqueta.
+BIO028	Sin registro confirmado; composición sin cantidades.
+BIO034	Sin registro confirmado (el publicado no tiene ficha oficial); composición sin cantidades.
+BIO035	Sin registro confirmado; composición de una sola tienda, dosis altas; confirmar etiqueta.
+BIO036	Sin registro confirmado; fuente sin modo de uso ni advertencias; confirmar etiqueta.
+3QS035	Registro sanitario sin verificar y sin modo de uso ni advertencias en la fuente; confirmar etiqueta.
+FRE002	Tiendas publican NSOC41573-11CO (vencido) y el NSOC34529-24CO asignado no aparece en ninguna; confirmar número en la etiqueta.
+FRE013	Sin registro verificado, composición incompleta de una sola tienda y posible medicamento (solución oral); confirmar etiqueta.
+FRE014	Sin registro sanitario verificado, composición sin cantidades y sin advertencias; confirmar etiqueta.
+FRE031	Laxante fitoterapéutico con sen sin registro verificado (PFM publicados no figuran en datos abiertos); confirmar etiqueta y condición de venta.
+FRE041	Sin registro sanitario verificado y composición sin cantidades; confirmar etiqueta.
+FRE045	Sin registro verificado, composición sin cantidades y sabor confirmado por una sola publicación.
+FRE047	Confirmar etiqueta: las tiendas declaran 240 g y la bodega 240 ml.
+FRE049	Sin registro verificado y composición sin cantidades; confirmar etiqueta.
+FRE050	Sin registro verificado y composición sin cantidades; confirmar etiqueta.
+FRE053	Registros de tiendas sin ficha vigente (uno vencido); confirmar etiqueta.
+FRE065	El registro vigente solo declara blíster, no frasco, y existe versión alimento de Diuremax; pedir foto de etiqueta.
+FRE068	Sin registro verificado y composición sin cantidades; confirmar etiqueta.
+FRE070	Sin registro verificado, composición sin detalle y una sola fuente; confirmar etiqueta.
+FRE072	Sin registro verificado y sin composición; confirmar etiqueta.
+FRE073	Posible venta bajo fórmula (una tienda dice según prescripción médica), dosis distintas y sin registro verificado.
+FRE074	Registro publicado sin ficha oficial; dosis y edad mínima distintas entre tiendas.
+FRE075	Sin registro verificado y composición sin cantidades; confirmar etiqueta.
+FRE076	Sin registro verificado y composición sin cantidades; confirmar etiqueta.
+FRE079	Sin registro verificado y composición sin cantidades; confirmar etiqueta.
+FRE085	Sin registro verificado, composición sin cantidades; las tiendas lo presentan como antiácido: confirmar etiqueta.
+FRE093	Sin registro verificado (tiendas publican dispositivo médico y cosmético distintos); confirmar etiqueta.
+FRE095	Ficha oficial solo autoriza frasco (no blíster), una droguería lo marca bajo fórmula médica y la composición está incompleta; confirmar etiqueta.
+FRE101	Ficha oficial solo autoriza frasco, no blíster; tiendas publican registros distintos y una dice frasco; confirmar etiqueta.
+FRE102	Composición publicada por tiendas (sen, psyllium) no coincide con la ficha oficial (cáscara sagrada, ruibarbo, boldo); confirmar etiqueta.
+FRE103	Sin registro sanitario verificado; confirmar con foto de etiqueta.
+FRE108	Registro publicado (NSOC90392-19CO) no está en la copia local de datos abiertos; pedir etiqueta.
+FRE109	Sin registro en las fuentes y contiene aceite de semilla de cannabis; confirmar etiqueta.
+FRE110	Sin registro verificado (tiendas publican números distintos); confirmar etiqueta.
+FRE111	Sin registro sanitario verificado; confirmar con foto de etiqueta.
+FRE112	Registro publicado (NSOC89972-18CO) sin ficha oficial; confirmar etiqueta.
+FRE114	Sin registro verificado (las tiendas publican números de otros jabones); confirmar etiqueta.
+FRE116	Sin registro verificado (tiendas publican números distintos); confirmar etiqueta.
+FRE117	Sin registro sanitario verificado; confirmar con foto de etiqueta.
+FRE118	Sin registro sanitario verificado; confirmar con foto de etiqueta.
+FRE122	Sin registro verificado (tiendas publican números distintos); confirmar etiqueta.
+FRE126	Alimento comercializado como "Gripa" y tiendas publican registro anterior (RSAE16I10813); confirmar empaque y etiqueta.
+FRE128	Tiendas publican registro anterior (RSAE16I10813) y las fuentes usadas no traen advertencias; confirmar etiqueta.
+FRE131	Alimento comercializado como jarabe para la tos infantil, sin cantidades y con otro registro en tiendas; confirmar etiqueta.
+FRE133	Tiendas publican registro anterior (RSAE16I10813), promesas contra la tos y fuentes que mezclan 6 y 24 sobres; confirmar etiqueta.
+FRE136	Sin registro verificado, composición sin cantidades y producto para embarazo; confirmar etiqueta.
+FRE148	Sin registro confirmado y composición sin cantidades.
+FRE153	registro NSA-0020637-2025 sin confirmar para el frasco x 200 g (existe además NSA-0011090-2021 de endulzante con estevia); confirmar etiqueta
+FRE157	registro PFM2011-0001839 publicado por una tienda no existe en datos abiertos; composición sin cantidades, confirmar etiqueta
+FRE162	fuente única, sin registro sanitario y composición sin cantidades; confirmar etiqueta
+FRE165	registro RSA-0008725-2019 es genérico (bebida con proteína de soya y suero) y no nombra Zin-Cal-Mag; composición sin cantidades, confirmar etiqueta y sabor
+FRE173B	sin registro verificado, tiendas lo presentan para dolor e inflamación, empaque (blíster o frasco) sin confirmar y composición sin cantidades
+FRE182	una tienda lo marca venta bajo fórmula médica; registro SD2011-0001893 sin ficha oficial y composición sin cantidades
+FRE186	registro SD2024-0002001-R1 lista frasco y la bodega dice blíster; otra tienda declara además vitamina D; confirmar etiqueta
+FRE198	fuente única con texto que declara datos inferidos; sin composición ni registro, confirmar etiqueta
+FRE200	registro PFT2023-0002084-R1 solo cubre blíster (hasta 10 x 12) y las tiendas publican frasco x 100; confirmar etiqueta
+FRE216	Sin registro verificado (el publicado no tiene ficha oficial) y composición sin cantidades.
+FRE218	Una tienda publica otra notificación (NSOC44997-25CO) distinta a la verificada; confirmar etiqueta.
+FRE219	Registro publicado sin ficha oficial y composición sin cantidades; confirmar etiqueta.
+FRE220	Registro publicado sin ficha oficial y composición sin detalle; confirmar etiqueta.
+FRE222	Registro no verificado: RSA-0021572-2022 solo aparece en la página de un combo; confirmar etiqueta.
+FRE228	La fuente no declara composición (solo «productos naturales»); confirmar etiqueta.
+FRE230	Sin registro y la fuente indica uso según prescripción médica; confirmar etiqueta.
+FRE239	Sin composición declarada y registro publicado sin ficha oficial.
+FRE240	Sin composición declarada y registro publicado sin ficha oficial.
+FRE241	Registro dudoso: el vigente es de la marca Propomielito Max Forte y la tienda publica otro número; confirmar etiqueta.
+FRE243	Registro sin verificar (el hallado es de colorante natural cúrcuma); confirmar etiqueta.
+FRE247	Bodega no indica sabor (fuentes: lulo) y no hay composición; confirmar etiqueta.
+FRE001	revisión de fotos: Foto 3 muestra envase con atomizador y fotos 1-2 con tapa (todas 240 ml): confirmar envase real.
+FRE248	revisión de fotos: Duda: las fotos 3 y 4 son diseños de caja anteriores, también x 8 cápsulas.
+HTY021	registro sanitario sin verificar: confirmar con foto de etiqueta
+HTY025	posible venta bajo fórmula médica (según una tienda); no publicar; registro sin verificar
+HTY037	registro sanitario sin verificar: confirmar con foto de etiqueta
+SIS006	sin registro en las fuentes usadas; confirmar con foto de etiqueta
+SIS036	melatonina: condición de venta y categoría dudosas, sin registro en las fuentes; no publicar sin etiqueta
+SIS053	el registro que citan las tiendas está vencido (2022) y la vitamina C figura en mcg; pedir etiqueta
+SIS080	registros contradictorios sin verificar y dosis distinta entre tiendas; confirmar etiqueta
+SIS083	registro tipo fitoterapéutico sin verificar y la tienda lo llama suplemento; única fuente, sin advertencias
+SIS098	sin registro en la fuente (única); confirmar etiqueta
+SIS124	sin registro en las fuentes ni cantidades por cápsula; confirmar etiqueta
+JQN007	el número que citan las tiendas no es un registro verificado del producto (posible homeopático); confirmar etiqueta, registro y condición de venta; sin composición
+JQN025	el número que citan las tiendas no es un registro verificado del producto (posible homeopático); confirmar etiqueta, registro y condición de venta; sin composición
+JQN045	producto infantil con dosis contradictoria entre tiendas; sin composición ni registro verificado
+JQN061	el número que citan las tiendas no es un registro verificado del producto (posible homeopático); confirmar etiqueta, registro y condición de venta; dirigido a niños según una tienda, dosis contradictoria
+JQN062	el número que citan las tiendas no es un registro verificado del producto (posible homeopático); confirmar etiqueta, registro y condición de venta
+BOT013	registro sin verificar; bodega dice softgel y las fuentes cápsula, y hay versión con taurina; confirmar etiqueta
+BOT019	Sin registro sanitario verificado (fitoterapéutico), sin concentración y modo de uso de una sola tienda.
+BOT028	Notificación cosmética sin confirmar con etiqueta; revisar que las fotos no muestren leyendas sobre caries o encías.
+BOT045	Sin registro verificado, sin cantidades de composición y sabor no indicado por la bodega.
+BOT047	Sin registro verificado (el publicado en tienda no aparece en datos abiertos) y sin concentración.
+BOT048	Sin registro verificado y sin cantidad de potasio; confirmar etiqueta.
+BOT053	Registro sin confirmar con etiqueta (tiendas publican uno vencido), faltan advertencias y confirmar blíster.
+BOT078	Sin registro verificado y sin composición con cantidades.
+FUN041	El registro hallado de Zinc Plus óxido de zinc está vencido y no hay cantidad de zinc.
+FUN043	Variedad y notificación sin confirmar: la registrada es ecológica (variedad con jengibre y cúrcuma).
+FUN056	Sin registro verificado, composición genérica y uso en niños por confirmar en etiqueta.
+FUN062	Sin registro verificado, composición distinta entre tiendas y nombre alusivo a efecto sexual.
+FUN078	Sin registro verificado y composición genérica; confirmar etiqueta.
+NTF035	Registro vigente no probado: datos abiertos dan Valesan como vencido (PFT2026-0000310-R2) y las tiendas publican otro número.
+MRL049	La foto de naturistaacosta (ya en la ficha previa, 2.png) tiene el texto de la etiqueta deformado; quitarla antes de publicar.
+3QS011	Sin registro verificado; envase hojalata sin confirmar y cantidades tomadas de ficha común vainilla/fresa; confirmar etiqueta.
+3QS012	Sin registro verificado; envase hojalata sin confirmar y cantidades tomadas de ficha común vainilla/fresa; confirmar etiqueta.
+3QS039	Sin registro verificado; fuente única con texto truncado y composición sin cantidades; confirmar etiqueta.
+3QS042	Sin registro verificado; cantidades de composición sin base declarada; confirmar etiqueta.
+3QS049	Sin registro verificado; cantidades sin base declarada; confirmar etiqueta.
+FRE066	Presentación dudosa: registro oficial lista blíster y bodega frasco; otra tienda vende Diuremax como alimento. Pedir foto de etiqueta.
+FRE078	Sin registro verificado ni composición con cantidades; confirmar etiqueta.
+FRE160	Sin registro verificado (NSA-002014-2016 sin ficha oficial) ni composición con cantidades.
+FRE161	Sin registro verificado ni cantidades; texto tomado de una página con extracto recortado en este código. Confirmar etiqueta.
+FRE175	Sin registro verificado; Hypericum perforatum puede exigir fórmula médica; sin cantidades. Confirmar etiqueta.
+HTY018	Sin registro verificado ni composición; confirmar etiqueta.
+HTY019	Sin registro verificado ni composición; confirmar etiqueta.
+HTY088	Registro sin ficha oficial y otra tienda da uno distinto; sin composición confirmada.
+HTY106	ficha corta: sin composición confirmada
+SIS002	Registro dudoso o vencido; una fuente mezcla composición de otro producto y usos de medicamento.
+SIS004	Sin registro ni composición; confirmar etiqueta y concentración de 250 mg.
+SIS007	Registro de la tienda sin ficha oficial; sin composición completa.
+SIS067	Posible medicamento o venta bajo fórmula (artrosis); sin registro.
+SIS120	Sin registro; N-acetilcisteína puede ser medicamento, confirmar etiqueta.
+JQN005	Registro PFM sin ficha oficial; confirmar condición de venta, etiqueta y fotos.
+JQN009	Registro de la tienda sin ficha oficial; confirmar etiqueta.
+JQN014	Tiendas dan registros y categorías distintos; falta composición del activo.
+JQN015	Existe versión NF y otra ficha dice 25 sobres; confirmar etiqueta y registro.
+JQN020	Sin composición; registro PFM sin ficha oficial y posible venta bajo fórmula.
+JQN027	Registro de la tienda sin ficha oficial; confirmar etiqueta.
+JQN044	Medicamento homeopático sin registro verificado; confirmar condición de venta.
+JQN054	Sin registro verificado; confirmar etiqueta y condición de venta.
+JQN055	Sin composición ni registro verificado.
+JQN056	Sin composición ni registro verificado; las tiendas dan modos de uso distintos.
+JQN059	Sin registro verificado ni modo de uso; hay variante Ultra y composición de tipo homeopático: confirmar etiqueta.
+JQN069	Sin composición ni registro verificado; nombre alusivo a control del apetito.
+JQN074	Medicamento homeopático sin registro ni composición; posible venta bajo fórmula; confirmar etiqueta.
+JQN080	Medicamento homeopático sin registro verificado; posible venta bajo fórmula.
+JQN084	Medicamento homeopático sin registro ni composición; posible venta bajo fórmula.
+JQN085	La composición de una tienda incluye pitaya y ciruela, no citadas en el registro: confirmar etiqueta.
+JQN092	Falta confirmar en la etiqueta que el registro es de este producto.
+JQN096	Registro hallado es de otro titular y la composición no está detallada.
+JQN100	El registro publicado es de otro titular (Indroxa): confirmar etiqueta.
+JQN105	Dice 400 UI pero declara 800 UI por porción sin definirla; registro no verificado.
+NMD001	Sin composición detallada.
+NMD002	Sin composición completa ni registro verificado.
+NMD003	Sin composición completa ni registro verificado.
+NMD017	Sin composición ni registro; la página de la marca describe otra composición (jalea real y guaraná).
+NMD021	Producto infantil sin composición detallada ni registro verificado.
+NMD027	Sin composición ni registro; la página de la marca indica extracto de uva con etanol y advertencias no incluidas.
+NMD029	Sin registro ni composición completa; la marca tiene variantes de Salfem: confirmar etiqueta.
+BOT044	Sin composición confiable (la tienda lista solo vitaminas, zinc y conservantes, sin proteína); confirmar etiqueta.
+BOT056	Sin composición; el INVIMA y otras tiendas dan registros distintos para caléndula Botanitas; confirmar etiqueta.
+FIT001	Registro publicado por las tiendas (RSAV03I1013) vencido; confirmar en la etiqueta el registro vigente y el sabor.
+FIT004	Sin composición ni registro (la fuente dice que no requiere registro sanitario); confirmar etiqueta.
+FIT005	La bodega no indica los ml (fuente: 20 ml) y no hay registro (esencia floral); confirmar etiqueta.
+FIT006	La bodega no indica los ml (fuente: 30 ml) y no hay registro (esencia floral); confirmar etiqueta.
+FIT008	ficha corta: sin composición confirmada
+FIT012	Registro publicado (SD2014-0003394) sin ficha en datos abiertos y composición sin cantidades; confirmar etiqueta.
+FIT013	Las tiendas publican un registro vencido (PFM2011-0001761); confirmar que la etiqueta trae el PFT2023-0002913.
+FIT014	Registro publicado (PFM2013-0002087) sin ficha en datos abiertos; confirmar etiqueta.
+FIT015	Registro publicado (PFM2014-0002284) vencido y el vigente tiene otra composición (con toronjil); sin composición en la ficha.
+FIT022	Notificación publicada (NSOC66994-15CO) sin ficha en datos abiertos; confirmar vigencia y etiqueta.
+FIT026	Registro publicado (RSA-0009802-2020) sin ficha en datos abiertos; confirmar etiqueta de 500 g.
+FIT028	Registro publicado (RSA-0025653-2023) sin ficha en datos abiertos; composición sin cantidades.
+FUN016	La tienda publica un registro vencido; confirmar en etiqueta el registro y el frasco de 60 ml.
+FUN040	Ficha corta, una sola fuente y registro sin ficha oficial; confirmar etiqueta.
+FUN065	Ficha corta, sin composición ni registro confirmado.
+FUN083	Registro dudoso: SD2019-0004443 publicado no coincide con el de invima; confirmar etiqueta.
+NLB001	Ficha corta, sin composición confirmada y registro de tienda sin ficha oficial.
+NLB002	Sin cantidades ni registro; la tienda agrupa los nombres A17, AR 17 y Art Full; confirmar etiqueta.
+NLB003	Ficha corta, sin composición confirmada ni registro.
+NLB005	Ficha corta sin registro; archivo de foto con otro rótulo (cola-g-miz), confirmar envase.
+NLB007	Ficha corta, sin composición confirmada ni registro.
+NLB008	Ficha corta, sin composición confirmada ni registro.
+NLB013	Ficha corta, sin composición confirmada ni registro.
+NLB017	Posible venta bajo fórmula; la tienda lo llama suplemento y no publica registro, confirmar etiqueta del jarabe.
+NLB019	Ficha corta, sin composición confirmada ni registro.
+NLB023	Dos registros del laboratorio cubren esta mezcla; confirmar el número en la etiqueta.
+NLB024	Ficha corta, sin composición confirmada ni registro.
+NLB025	Sin cantidades ni registro confirmado.
+NLB029	Ficha corta sin registro; la fuente escribe 100 Plan y la foto 100 Plant, confirmar nombre.
+NLB032	Registro publicado es de mezcla a base de suero de leche y almendras, que la fuente no menciona (posibles alérgenos).
+NLB056	Sin composición, tipo de producto desconocido y sin registro.
+NTF014	Ficha corta; registro publicado sin ficha oficial.
+NTF020	Registro dudoso: las tiendas publican números distintos y dosis contradictorias; confirmar etiqueta.
+NTF028	Única fuente sin texto; sin composición ni registro verificado.
+NTF036	Registro de tiendas sin ficha oficial y hay tiendas con otro número; confirmar etiqueta.
+MRL003	Sin registro verificado; las tiendas mezclan árnica homeopática y esencia floral: confirmar etiqueta.
+MRL005	Sin registro verificado; las tiendas mezclan registro homeopático y esencia floral: confirmar etiqueta.
+MRL011	Posible venta bajo fórmula: una tienda la exige y la marca dice venta libre; sin registro verificado.
+MRL013	Posible venta bajo fórmula (otra publicación de la marca incluye el polvo 130 g); sin registro verificado.
+MRL017	Contiene litio: condición de venta dudosa; sin registro verificado ni modo de uso.
+MRL018	Sin registro verificado; esencia floral o mineral según la tienda: confirmar etiqueta.
+MRL020	Sin registro verificado, sin composición y categoría contradictoria entre tiendas.
+MRL026	Sin composición ni advertencias en la fuente; confirmar etiqueta.
+MRL032	Sin registro verificado; producto con yodo y condición de venta por confirmar.
+MRL034	Sin registro verificado ni advertencias; confirmar etiqueta.
+MRL035	Sin registro verificado ni modo de uso; nombre alusivo a un efecto: confirmar etiqueta.
+MRL039	Sin registro verificado ni modo de uso; confirmar etiqueta.
+MRL042	Sin registro verificado; producto homeopático, fuente única y nombre alusivo a un efecto.
+MRL043	Sin registro verificado ni modo de uso; fuente única, confirmar etiqueta.
+MRL047	Sin registro verificado ni composición cuantificada; posible venta bajo fórmula de la línea Echinacea.
+MRL048	Sin registro verificado ni composición cuantificada; fuente única.
+MRL051	Sin registro verificado; advertencia de hipertensión y condición de venta por confirmar.
+MRL055	Sin registro verificado ni cantidad de potasio por cápsula.
+MRL062	Sin registro verificado; confirmar etiqueta.
+MRL064	Registro de la marca sin ficha oficial y composición sin cantidades.
+MRL065	Registro de la marca sin ficha oficial y composición sin cantidades.
+MRL067	Registro de la marca sin ficha oficial y composición sin cantidades.
+BIO001	El registro de tienda cubre muchas variedades y no prueba esta; confirmar etiqueta.
+BIO003	El registro de tienda no identifica la versión Kids; sin composición: confirmar etiqueta.
+BIO004	Sin registro verificado y sin composición (solo "ingredientes naturales y vitaminas"); confirmar etiqueta.
+BIO012	Sin composición en la ficha; la fuente completa trae advertencias (presión baja, enfermedad renal) no incluidas.
+BIO014	Sin registro verificado y sin composición confirmada; confirmar etiqueta.
+BIO015	Sin registro verificado y composición sin cantidades; confirmar etiqueta.
+BIO020	Sin registro verificado y sin composición confirmada; confirmar etiqueta.
+BIO022	Sin registro verificado y las dos tiendas publican composiciones distintas; confirmar etiqueta y fotos.
+BIO023	Sin registro verificado (RSAD05I27915 sin ficha oficial) y sin composición completa; confirmar etiqueta.
+BIO026	Sin registro verificado y la fuente es genérica, sin composición; confirmar etiqueta.
+BIO027	Sin registro verificado y composición sin cantidades; confirmar etiqueta.
+BIO029	Sin registro verificado y composición sin cantidades; confirmar etiqueta.
+BIO030	Sin registro verificado y composición sin cantidades; confirmar etiqueta.
+BIO032	Sin registro verificado y composición sin cantidades; confirmar etiqueta.
+BIO037	Sin registro verificado y sin composición confirmada; confirmar etiqueta.
+BIO038	Sin registro verificado y sin composición confirmada; confirmar etiqueta.
+BIO039	Sin registro verificado; la bodega no menciona selenio ni la fuente usada dice cápsula blanda; confirmar etiqueta.
+3QS002	Sin registro verificado; la fuente da calostro 4,1 mg (posible errata), cantidad omitida; confirmar etiqueta.
+3QS010	Sin registro verificado y la bodega no indica sabor (fuente: vainilla); confirmar etiqueta.
+3QS022	Sin registro verificado; la bodega pide envase de hojalata y la fuente no lo declara; revisar foto.
+3QS034	Sin registro verificado; foto con nombre de archivo casi igual al de Citrato de Potasio; confirmar foto y etiqueta.
+3QS036	Sin registro verificado ni cantidades; foto con nombre casi igual al de Fósforo y la bodega no indica sabor.
+3QS038	Sin registro verificado; confirmar etiqueta.
+3QS041	Sin registro verificado; confirmar etiqueta.
+3QS044	Sin registro sanitario verificado; la fuente se contradice entre vitamina D y vitamina E: confirmar etiqueta.
+3QS047	Registro dudoso: la tienda y la verificación dan números distintos; confirmar etiqueta.
+3QS048	Sin registro verificado; la fuente dice 60 porciones, no 60 gomitas: confirmar etiqueta.
+FRE004	La tienda usada no nombra la marca (solo el registro oficial) y no hay composición.
+FRE007	Sin registro sanitario verificado.
+FRE011	Sin registro sanitario verificado y sin composición.
+FRE012	Las tiendas muestran el registro vencido NSOC41573-11CO: confirmar registro y foto de etiqueta.
+FRE015	Marca no nombrada en la fuente, sin registro ni composición.
+FRE017	Existe otro antihemorroidal x50 de la marca con caléndula y otro registro: confirmar etiqueta.
+FRE022	Sin registro verificado (las tiendas dan números distintos) y sin composición.
+FRE023	Sin registro verificado y sin composición.
+FRE028	Sin registro verificado, composición sin cantidades y sabor sin confirmar en bodega.
+FRE038	ficha corta: sin composición confirmada
+FRE043	Producto infantil sin registro verificado ni composición.
+FRE056	Sin composición.
+FRE059	Registro sin ficha oficial y hay antecedente de uno vencido: confirmar etiqueta.
+FRE060	El registro hallado no confirma la presentación x20 y la fuente lo llama suplemento: confirmar etiqueta.
+FRE062	ficha corta: sin composición confirmada
+FRE064	Hay otra versión Diuremax x30 (alimento con ortiga) y la presentación no está confirmada: pedir etiqueta.
+FRE071	Sin registro sanitario (la fuente declara no obligatoriedad) y sin composición real: confirmar etiqueta.
+FRE082	Ficha corta sin composición ni registro verificado.
+FRE084	Sin composición ni registro verificado; la fuente le atribuye usos terapéuticos: confirmar etiqueta y condición de venta.
+FRE088	Ficha corta sin composición; las tiendas publican el registro anterior PFM2011-0001699: confirmar etiqueta.
+FRE094	Hay varias fórmulas de Fybofort 400 g con registros distintos: confirmar con foto de etiqueta.
+FRE119	Ficha corta sin composición; notificación genérica de jabón en barra sin confirmar para esta variedad.
+FRE130	Las tiendas publican composiciones distintas para esta caja y no hay registro verificado: confirmar etiqueta.
+FRE132	Composición incompleta (una sola tienda): confirmar ingredientes y advertencias en la etiqueta.
+FRE146	Sin composición ni registro; la fuente lo presenta como antidiarreico: confirmar etiqueta y condición de venta.
+FRE147	Hay Prodefens de 400 g con registros distintos (RSA-000324-2015 y RSA-0016748-2021): confirmar con foto de etiqueta.
+FRE168	Las tiendas publican composiciones distintas para este sobre y no hay registro verificado: confirmar etiqueta.
+FRE172	Ficha corta sin registro verificado: confirmar etiqueta.
+FRE174	Sin notificación sanitaria verificada para este jabón.
+FRE187	Ficha corta sin composición ni registro verificado.
+FRE190	Ficha corta sin composición ni notificación sanitaria verificada.
+FRE197	Sin composición completa ni registro verificado; las tiendas difieren en el modo de uso.
+FRE208	La tienda publica el registro PFT2024-0003016, distinto del verificado PFM2025-0001745-R1: confirmar con foto de etiqueta.
+FRE209	Sin composición ni registro verificado; la fuente lo describe como sedante: confirmar etiqueta y condición de venta.
+FRE212	Ficha corta sin composición ni registro verificado.
+FRE221	Sin registro sanitario verificado ni cantidades: confirmar etiqueta.
+FRE223	Composición incompleta de una sola tienda, con colágeno que el nombre oficial del registro no menciona: confirmar etiqueta.
+FRE224	La tienda lo llama suplemento y cita RSA-0038183-2025 (usado por Bon Sleep en gotas); el registro hallado es fitoterapéutico: confirmar etiqueta.
+FRE229	El registro hallado (SD2026-0002205-R1) no incluye la presentación x200: confirmar con foto de etiqueta.
+FRE242	Sin registro INVIMA verificado ni composición.
+FRE244	ficha corta: sin composición confirmada
+FRE250	Registro de la fuente sin ficha oficial y sin composición; falta confirmar etiqueta.
+NTF021	De venta con fórmula facultativa según datos.gov.co (auditoría 27/11)
+BOT087	Pendiente de revisar el texto contra la etiqueta (auditoría 28/11)
+FUN002	Pendiente de revisar el texto contra la etiqueta (auditoría 28/11)
+FUN013	Pendiente de revisar el texto contra la etiqueta (auditoría 28/11)
+HTY117	Pendiente de revisar el texto contra la etiqueta (auditoría 28/11)
+SIS046	Pendiente de revisar el texto contra la etiqueta (auditoría 28/11)
+SIS082	Pendiente de revisar el texto contra la etiqueta (auditoría 28/11)
+JQN083	Pendiente de revisar el texto contra la etiqueta (auditoría 28/11)
+JQN087	Pendiente de revisar el texto contra la etiqueta (auditoría 28/11)
+SIS116	Pendiente de revisar el texto contra la etiqueta (auditoría 28/11)
+BOT085	Pendiente de revisar el texto contra la etiqueta (auditoría 28/11)

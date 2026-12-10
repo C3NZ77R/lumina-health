@@ -1,0 +1,30 @@
+{
+  "codigo": "SIS036",
+  "nombre": "Melatonina 10 mg + Vitamina B6 Natural Systems x 100",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Melatonina 10 mg + Vitamina B6 de Millenium Natural Systems, producto en cápsulas blandas.\nPresentación: frasco con 100 cápsulas blandas (softgels).\nComposición por cápsula blanda: melatonina 10 mg y vitamina B6 3 mg.\nModo de uso: adultos, consumir 1 cápsula blanda al día, preferiblemente en la noche, o según las indicaciones del fabricante o la recomendación de un profesional de la salud.\nAdvertencias: no exceder la porción diaria recomendada.",
+  "fuentes_descripcion": [
+    "https://www.misvitaminas.com.co/melatonina-10-mg-vitamina-b6-natural-systems",
+    "https://www.hebevital.com.co/product/melatonina-10-mg-vitamina-b6-natural-systems-100-softgels-sueno-profundo-y-descanso/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://cdnx.jumpseller.com/mis-vitaminas/image/73278992/Melatonina_10_mg___Vitamina_B6_100_Softgels_Millenium_Natural_Systems_Mis_Vitaminas_Producto.webp",
+      "pagina": "https://www.misvitaminas.com.co/melatonina-10-mg-vitamina-b6-natural-systems"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2026/01/Melatonina-10-mg-Vitamina-B6-100-Softgels-Natural-Systems.jpg",
+      "pagina": "https://www.hebevital.com.co/product/melatonina-10-mg-vitamina-b6-natural-systems-100-softgels-sueno-profundo-y-descanso/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

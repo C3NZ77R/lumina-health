@@ -1,0 +1,42 @@
+{
+  "codigo": "JQN019",
+  "nombre": "Disnehome Spray 30 ml Jaquin",
+  "presentacion": "Spray 30 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Disnehome de Jaquin de Francia. Esencia floral en spray sublingual.\nPresentación: frasco en spray por 30 ml.\nComponentes: Grindelia robusta, Drosera, Lobelia inflata y Carapichea ipecacuanha.\nModo de uso: aplicar debajo de la lengua 3 veces al día (mañana, tarde y noche), preferiblemente con el estómago vacío o antes de cada comida. Conservar el producto en un lugar fresco y seco.\nAdvertencias: no consumir en caso de hipersensibilidad a alguno de sus componentes. Mujeres embarazadas o en lactancia deben consultar previamente con un profesional de la salud.",
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/disnehome/",
+    "https://farmawell.co/producto/disnehome-spray-30-ml-jaquin/",
+    "https://misnaturales.com/tienda/disnehome-spray-30-ml-jaquin/",
+    "https://www.drogueriasanjorge.com/tienda/naturales/otros/disnehome-spray-30ml-jaquin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2024/04/1000235984.png",
+      "pagina": "https://jardinencantadopasto.com/producto/disnehome/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2024/04/1000235986.png",
+      "pagina": "https://jardinencantadopasto.com/producto/disnehome/"
+    },
+    {
+      "archivo": "3.webp",
+      "url": "https://farmawell.co/wp-content/uploads/2025/05/DISNEHOME-JAQUIN-DE-FRANCIA.webp",
+      "pagina": "https://farmawell.co/producto/disnehome-spray-30-ml-jaquin/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://farmawell.co/wp-content/uploads/2025/05/DISNE-HOME-JAQUIN-SPRAY-30-ML-2.jpg",
+      "pagina": "https://farmawell.co/producto/disnehome-spray-30-ml-jaquin/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

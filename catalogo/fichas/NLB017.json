@@ -1,0 +1,25 @@
+{
+  "codigo": "NLB017",
+  "nombre": "Ginkgo Biloba NT Labs 500 ml",
+  "presentacion": "Presentación líquida x 500 ml",
+  "tipo": "fitoterapeutico",
+  "registro": "PFT2021-0002746",
+  "descripcion": "Ginkgo Biloba de NT Labs, producto en presentación líquida elaborado como extracto de Ginkgo biloba.\nPresentación: 500 ml.\nModo de uso: consumir según las indicaciones del envase o de un profesional de la salud.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.\n\nRegistro sanitario INVIMA: PFT2021-0002746\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/ginkgo-biloba-nt-labs-500ml/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/ginkgo-biloba-nt-labs-menta.jpg",
+      "pagina": "https://www.hebevital.com.co/product/ginkgo-biloba-nt-labs-500ml/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

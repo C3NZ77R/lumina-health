@@ -1,0 +1,44 @@
+{
+  "codigo": "SIS082",
+  "nombre": "Trypto Essen Millenium Natural Systems x 60 Cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "suplemento",
+  "registro": "SD2017-0004139",
+  "descripcion": "Trypto Essen es un suplemento dietario en cápsulas de la marca Millenium Natural Systems, con L-triptófano, vitamina B6 y magnesio.\nPresentación: frasco por 60 cápsulas.\nComposición: L-triptófano 100 mg, vitamina B6 10 mg y óxido de magnesio 50 mg.\nModo de uso: adultos, tomar una (1) cápsula al día con una de las comidas.\nAdvertencias: puede causar hipersensibilidad. No consumir en estado de embarazo y lactancia. Mantener fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2017-0004139\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-trypto-essen-60-capsulas-mns/",
+    "https://www.hebevital.com.co/product/trypto-essen-millenium-natural-systems-60-capsulas-animo-sueno-y-relajacion/",
+    "https://misnaturales.com/tienda/trypto-essen-5-htp-60-capsulas-3/",
+    "https://misnaturales.com/tienda/trypto-essen-5-htp-60-capsulas/",
+    "https://molinatural.com/producto/trypto-essen-60-cap-natural-systems/",
+    "https://drogueriaverdeynatural.com/tienda/trypto-essen-natural-systems/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/01/Trypto-Essen-x-60-Capsulas-producto-natural-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-trypto-essen-60-capsulas-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2026/01/Trypto-Essen-Millenium-Natural-Systems-60-Capsulas-–-Animo-Sueno-y-Relajacion.jpg",
+      "pagina": "https://www.hebevital.com.co/product/trypto-essen-millenium-natural-systems-60-capsulas-animo-sueno-y-relajacion/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0160-Trypto-Essen-5-HTP-millenium-natural-systems-60-cap-misnaturales-tienda-naturista-medellin-colombia-1.jpg",
+      "pagina": "https://misnaturales.com/tienda/trypto-essen-5-htp-60-capsulas-3/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/Agregar-un-titulo-4-3.png",
+      "pagina": "https://molinatural.com/producto/trypto-essen-60-cap-natural-systems/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

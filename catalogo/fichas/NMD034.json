@@ -1,0 +1,30 @@
+{
+  "codigo": "NMD034",
+  "nombre": "Shar Calcio y Cloruro de Magnesio Natural Medy 800 g",
+  "presentacion": "Polvo, 800 g",
+  "tipo": "alimento",
+  "registro": "RSA-003185-2017",
+  "descripcion": "Shar con Calcio y Cloruro de Magnesio es un producto en polvo de la marca Natural Medy.\nPresentación: 800 g.\nComposición: alimento a base de proteína de soya, vitaminas y minerales, con calcio y cloruro de magnesio.\nModo de uso: disolver 1 a 2 cucharadas (aproximadamente 15 g) en un vaso con agua o jugo. Consumir una vez al día, preferiblemente después de una comida principal.\n\nRegistro sanitario INVIMA: RSA-003185-2017",
+  "fuentes_descripcion": [
+    "https://naturistaacosta.com/producto/shar-con-calcio-y-cloruro-de-magnesio-x800g-natural-medy/",
+    "https://vidanut.com/producto/shar-con-calcio-y-cloruro-de-magnesio-800g-natural-medy/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/09/Shar-Con-Calcio-y-Cloruro-de-Magnesio-x800g-Natural-medy.png",
+      "pagina": "https://naturistaacosta.com/producto/shar-con-calcio-y-cloruro-de-magnesio-x800g-natural-medy/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2025/12/shar-calcio.jpg",
+      "pagina": "https://vidanut.com/producto/shar-con-calcio-y-cloruro-de-magnesio-800g-natural-medy/"
+    }
+  ],
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,13 @@
+BIO033	2364975	ok
+FRE021	2365058	ok
+FRE081	2365081	ok
+FRE098	2365084	ok
+FRE151	2365105	ok
+FRE162	2365111	ok
+FRE186	2365127	ok
+FRE204	2365138	ok
+FRE238	2365158	ok
+FUN005	2365171	ok
+FUN037	2364063	error: guardado se cuelga (Actualizando registro sin terminar) tras 3 intentos; imagenes viejas intactas
+FUN050	2365187	ok
+FUN073	2365194	ok

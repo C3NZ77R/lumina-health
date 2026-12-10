@@ -1,0 +1,25 @@
+{
+  "codigo": "NLB029",
+  "nombre": "Clorofila 100 Plant NT Labs 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Clorofila 100 Plant de NT Labs, bebida con clorofila, menta y hierbabuena.\nPresentación: 500 ml.\nModo de uso: 1 copa dosificadora, 3 veces al día después de las comidas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/clorofila-100-plan-nt-labs-500ml/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/100-plant-clorofila-nt-labs.jpg",
+      "pagina": "https://www.hebevital.com.co/product/clorofila-100-plan-nt-labs-500ml/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,547 @@
+[
+ {
+  "codigo": "3QS044",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "C-Bridel Fósforo 3Q 1000 g sabor vainilla",
+  "nombre_corto": "C-Bridel Fósforo 3Q 1000 g Vainilla",
+  "presentacion": "1000 g, 50 porciones",
+  "tipo": "suplemento",
+  "descripcion": "C-Bridel (Fósforo), suplemento de la marca 3Q, sabor artificial a vainilla.\nPresentación: 1000 gramos, 50 porciones.\nSabor: artificial a vainilla.\nComposición declarada por la fuente: fósforo 196 mg, hierro 4,8 mg, calcio 393 mg, vitamina E 3,5 mg y vitamina C 48 mg.\nModo de uso y advertencias: consultar la etiqueta del producto antes de consumirlo.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 1.2,
+  "largo_cm": 14,
+  "ancho_cm": 14,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "3QS047",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "Logo-Alimenticiios-3Q-Gummy.png"
+  ],
+  "nombre": "Gomitas Colágeno Hidrolizado 3Q x60 sabor uva",
+  "nombre_corto": "Gomitas Colágeno 3Q x60 Uva",
+  "presentacion": "Frasco por 150 g (60 unidades)",
+  "tipo": "alimento",
+  "descripcion": "Gomas de colágeno hidrolizado con resveratrol y biotina, marca 3Q, fortificadas con vitamina C y con sabor a uva.\nPresentación: frasco por 150 g (60 unidades).\nLaboratorio: 3Q. Sabor: uva.\nComposición: cada porción de 4 gomas contiene colágeno hidrolizado 1440 mg, resveratrol 3,6 mg y biotina.\nModo de uso y advertencias: consultar la etiqueta del producto antes de consumirlo.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "3QS048",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Gomas Toronjil, Manzanilla, Canela y Cidrón 3Q 150 g",
+  "nombre_corto": "Gomas Toronjil Cidrón 3Q x60 150 g",
+  "presentacion": "150 g, 60 porciones",
+  "tipo": "alimento",
+  "descripcion": "Gomas masticables sin azúcar añadida de toronjil, manzanilla (chamomilla), canela y cidrón, de la marca 3Q.\nPresentación: 150 gramos, 60 porciones.\nComposición declarada: toronjil 0,9 ml, manzanilla (Matricaria chamomilla) 0,9 ml, canela 0,36 ml, cidrón 0,2 ml y L-teonina 4,5 mg.\nModo de uso y advertencias: consultar la etiqueta del producto antes de consumirlo.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FRE003",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Aceite Bio Pronnabis Cannabis Árnica x240 ml",
+  "nombre_corto": "Aceite Pronnabis Cannabis Árnica 240ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "cosmetico",
+  "descripcion": "Aceite corporal Bio Pronnabis Cannabis-Árnica.\nPresentación: frasco x 240 ml.\nComposición: Paraffinum Liquidum, Triticum Vulgare Germ Oil, Cannabis Sativa Seed Oil, Tocopherol, BHT, Parfum.\nModo de uso: masajear en la zona deseada hasta su absorción. Usar 2 veces al día.\nAdvertencias: manténgase fuera del alcance de los niños. Consérvese en un lugar seco y fresco.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "FRE004",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Aceite de Coco para Masajes Natural Freshly 240 ml",
+  "nombre_corto": "Aceite Coco Masajes N. Freshly 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "cosmetico",
+  "descripcion": "Aceite de coco para masajes de la marca Natural Freshly, de uso corporal.\nPresentación: 240 ml.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": "NSOC76051-16CO",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE005",
+  "incluir": false,
+  "motivo": "La única ficha de 180 g es confusa (rotulada como suplemento con vitaminas y minerales, sin composición) y no declara aceite virgen; las demás son de otra presentación."
+ },
+ {
+  "codigo": "FRE007",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Aceite de Germen de Trigo Natural Freshly 240 ml",
+  "nombre_corto": "Aceite Germen Trigo N. Freshly 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "cosmetico",
+  "descripcion": "Aceite corporal de germen de trigo de la marca Natural Freshly, para masajes y cuidado diario de la piel.\nPresentación: 240 ml.\nComposición: elaborado a partir de germen de trigo, con vitamina E y ácidos grasos.\nEfecto cosmético: hidrata y suaviza la piel.\nModo de uso: aplicar una cantidad adecuada sobre la piel limpia y masajear con movimientos circulares hasta su completa absorción. Apto para uso diario en cuerpo y manos.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "FRE011",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Aceite Mano de Res Natural Freshly 240 ml",
+  "nombre_corto": "Aceite Mano de Res N. Freshly 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "cosmetico",
+  "descripcion": "Aceite Mano de Res de la marca Natural Freshly, de uso cosmético, que hidrata la piel.\nPresentación: 240 ml.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE012",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Aceite Masajes Naranja Amarga y Caléndula 240 ml",
+  "nombre_corto": "Aceite Naranja Caléndula NF 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "cosmetico",
+  "descripcion": "Aceite para masajes de naranja amarga y caléndula con vitamina E, de la marca Natural Freshly.\nPresentación: 240 ml.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": "NSOC35174-24CO",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE015",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Activox Jengibre Uva-Mora Silvestre x6 Sobres",
+  "nombre_corto": "Activox Jengibre Uva-Mora x6 Sobres",
+  "presentacion": "Caja x 6 sobres",
+  "tipo": "desconocido",
+  "descripcion": "Activox sabor jengibre y uva con mora silvestre, en sobres.\nPresentación: caja por 6 sobres.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE017",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Anhmorroida Castaño de Indias NF x50 Cápsulas",
+  "nombre_corto": "Anhmorroida N. Freshly 500mg x50 Cáps",
+  "presentacion": "Frasco x 50 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Anhmorroida (Anthimorroidal), producto en cápsulas de la marca Natural Freshly.\nPresentación: 50 cápsulas.\nComposición: su componente principal es el extracto seco de semillas de castaño de Indias (Aesculus hippocastanum L.), 500 mg por cápsula.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": "PFT2024-0002293-R1",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE018",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Apetifort Natural Freshly 500 mg x30 Cápsulas",
+  "nombre_corto": "Apetifort N. Freshly 500mg x30 Cáps",
+  "presentacion": "Blíster x 30 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Apetifort de la marca Natural Freshly, en cápsulas de 500 mg.\nPresentación: 30 cápsulas en blíster.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE022",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Artrisan Plus Natural Freshly x20 Cápsulas",
+  "nombre_corto": "Artrisan Plus N. Freshly x20 Cápsulas",
+  "presentacion": "Blíster x 20 cápsulas",
+  "tipo": "desconocido",
+  "descripcion": "Artrisan Plus de la marca Natural Freshly, producto en cápsulas.\nPresentación: caja por 20 cápsulas en blíster.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE023",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "BHSN Complex con Biotina Natural Freshly x50",
+  "nombre_corto": "BHSN Complex Biotina NF x50 Cáps",
+  "presentacion": "50 unidades en cápsula",
+  "tipo": "suplemento",
+  "descripcion": "BHSN Complex con biotina, de la marca Natural Freshly, en cápsulas. La fuente indica que es hecho en Estados Unidos.\nPresentación: 50 unidades.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE027",
+  "incluir": false,
+  "motivo": "Ningún candidato es Bucocare; solo aparece Activox en pastillas."
+ },
+ {
+  "codigo": "FRE028",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Calci Soya Light Vainilla Natural Freshly 400 g",
+  "nombre_corto": "Calci Soya Light Vainilla NF 400 g",
+  "presentacion": "Tarro x 400 g",
+  "tipo": "alimento",
+  "descripcion": "Calci Soya Light sabor vainilla, de la marca Natural Freshly: alimento a base de leche de soya con omega 3-6-9, enriquecido con vitaminas.\nPresentación: tarro de 400 g.\nComposición según la fuente: mezcla en polvo a base de soya, avena y proteína de suero lácteo; declara calcio, vitamina D, hierro y fibra.\nModo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.55,
+  "largo_cm": 11,
+  "ancho_cm": 11,
+  "alto_cm": 15
+ },
+ {
+  "codigo": "FRE034",
+  "incluir": false,
+  "motivo": "Coexisten Colágeno, Colágeno Complex, Forte y Pilopront x60; las fichas y registros se cruzan y no es seguro cuál es el de bodega."
+ },
+ {
+  "codigo": "FRE036",
+  "incluir": false,
+  "motivo": "La única ficha de 500 ml es una presentación promocional (pague 360 lleve 500); las demás son otro producto."
+ },
+ {
+  "codigo": "FRE037",
+  "incluir": false,
+  "motivo": "Coexisten Colicort y Colicort Max Forte x12 con códigos y registros distintos; la bodega no permite saber cuál es."
+ },
+ {
+  "codigo": "FRE038",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Crema Contorno de Ojos Día Natural Freshly 30 g",
+  "nombre_corto": "Contorno Ojos Día N. Freshly 30 g",
+  "presentacion": "30 g",
+  "tipo": "cosmetico",
+  "descripcion": "Crema facial para contorno de ojos de día, marca Natural Freshly.\nPresentación: 30 g.\nComposición: aceite natural de semillas de Cannabis sativa, ácido hialurónico, extracto de manzanilla marítima y extracto de helecho.\nModo de uso: uso diario en el día.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": "NSOC82713-17CO",
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE039",
+  "incluir": false,
+  "motivo": "Solo hay fichas del contorno de ojos de día, no del de noche."
+ },
+ {
+  "codigo": "FRE043",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Cre-C Gomitas Natural Freshly Caja x12 Sobres",
+  "nombre_corto": "Cre-C Gomitas N. Freshly x12 Sobres",
+  "presentacion": "Caja x 12 sobres de 4 gomitas",
+  "tipo": "suplemento",
+  "descripcion": "Cre-C gomitas masticables de la marca Natural Freshly, suplemento infantil.\nPresentación: caja por 12 sobres, cada uno de 4 gomitas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE048",
+  "incluir": false,
+  "motivo": "Hay versiones distintas de la crema de 80 g (Caléndula y Caléndula con CBD Max Forte); no es seguro cuál es la de bodega."
+ },
+ {
+  "codigo": "FRE056",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "logo-8.jpg"
+  ],
+  "nombre": "Crema Sangre de Drago Natural Freshly 60 g",
+  "nombre_corto": "Crema Sangre de Drago NF 60 g",
+  "presentacion": "Pote x 60 g",
+  "tipo": "cosmetico",
+  "descripcion": "Crema de Sangre de Drago de la marca Natural Freshly.\nPresentación: pote por 60 gramos.\nComposición: extracto y glicerina; ver el detalle en el respaldo de la caja.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": "NSOC59966-14CO",
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 6,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE059",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "logo-8.jpg"
+  ],
+  "nombre": "Digestar Jalea Natural Freshly 300 g",
+  "nombre_corto": "Digestar Jalea N. Freshly 300 g",
+  "presentacion": "Frasco x 300 g",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Digestar Jalea de la marca Natural Freshly, producto de venta libre.\nPresentación: frasco de 300 g.\nComposición: ciruela, hojas de sen, Cassia y mango.\nModo de uso: adultos, 1 1/2 cucharadita al acostarse. Niños mayores de 12 años, 1 cucharadita antes de acostarse.\nAdvertencias: no usar en caso de hipersensibilidad a los componentes, embarazo, lactancia, niños menores de 12 años ni estados inflamatorios u obstructivos del tracto digestivo. No exceder su consumo. Si los síntomas persisten, consultar al médico.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.45,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FRE060",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Digestar Max Forte Natural Freshly x20 Cápsulas",
+  "nombre_corto": "Digestar Max Forte NF x20 Cápsulas",
+  "presentacion": "20 cápsulas en blíster",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Digestar Max Forte de la marca Natural Freshly, en cápsulas.\nPresentación: 20 cápsulas.\nComposición: cada cápsula combina boldo, cáscara sagrada, psyllium y sen.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE062",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Digestar Max Forte Jarabe Natural Freshly 240 ml",
+  "nombre_corto": "Digestar Max Forte Jarabe NF 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Digestar Max Forte en jarabe, de la marca Natural Freshly, de venta libre.\nPresentación: frasco x 240 ml.\nModo de uso: consumir la dosis indicada en la etiqueta, preferiblemente después de las comidas principales. Puede tomarse solo o diluido en poca agua.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": "PFM2011-0001850",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE064",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Diuremax Natural Freshly 500 mg x30 Cápsulas",
+  "nombre_corto": "Diuremax N. Freshly 500mg x30 Cáps",
+  "presentacion": "Blíster x 30 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Diuremax de la marca Natural Freshly, fitoterapéutico en cápsulas de 500 mg elaborado con extractos vegetales.\nPresentación: 30 cápsulas en blíster.\nModo de uso: tomar las cápsulas de acuerdo con la dosis indicada en el empaque o según orientación de un profesional de la salud.\nAdvertencias: no exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "registro": "PFM2012-0001913",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4
+ },
+ {
+  "codigo": "FRE071",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Esencia Floral Bon Memorix Natural Freshly 25 ml",
+  "nombre_corto": "Esencia Bon Memorix NF 25 ml",
+  "presentacion": "Frasco x 25 ml",
+  "tipo": "desconocido",
+  "descripcion": "Esencia Floral Bon Memorix de la marca Natural Freshly.\nPresentación: frasco de 25 ml.\nComponentes: Esencia Floral Europea Bon Memorix.\nModo de uso: niños y adultos, de 7 a 13 gotas debajo de la lengua 3 veces al día.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "FRE081",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Esencia Examen Estudiante Natural Freshly 25 ml",
+  "nombre_corto": "Esencia Examen Estudiante NF 25 ml",
+  "presentacion": "Frasco x 25 ml en gotas",
+  "tipo": "alimento",
+  "descripcion": "Examen Estudiante de la marca Natural Freshly: alimento en gotas con esencias florales y vitaminas.\nPresentación: 25 ml.\nLa fuente indica uso para mayores de 18 años, 2 veces al día.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "ficha_corta": true
+ }
+]

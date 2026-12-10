@@ -1,0 +1,51 @@
+{
+  "codigo": "FRE118",
+  "nombre": "Jabón en Barra Papaya Natural Freshly 90 g",
+  "presentacion": "Barra de 90 g",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Jabón en barra de papaya de la marca Natural Freshly, pensado para el cuidado de la piel grasa.\nPresentación: barra de 90 g.\nComposición destacada: papaya.\nCaracterísticas cosméticas: exfolia, hidrata y suaviza la piel. Es biohidratante, de fragancia frutal y libre de alcohol. No testeado en animales.\nModo de uso: uso diario, una vez al día, sobre la piel.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/145503278/jabon-de-papaya-en-barra-x-90-gr",
+    "https://misnaturales.com/tienda/jabon-barra-papaya-natural-freshly/",
+    "https://www.drogueriasanjorge.com/tienda/cuidado-personal/aseo-personal-2/jabon-de-papaya-90gr-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "4.jpg",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/2024/04/JABON-DE-PAPAYA-90GR-FRESHLY.jpg",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/cuidado-personal/aseo-personal-2/jabon-de-papaya-90gr-freshly/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/2024/04/JABON-DE-PAPAYA-90GR-FRESHLY-LATERAL.jpg",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/cuidado-personal/aseo-personal-2/jabon-de-papaya-90gr-freshly/"
+    },
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/145503279_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/145503278/jabon-de-papaya-en-barra-x-90-gr"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/145503279_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/145503278/jabon-de-papaya-en-barra-x-90-gr"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/2024/04/JABON-DE-PAPAYA-90GR-FRESHLY-ATRAS.jpg",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/cuidado-personal/aseo-personal-2/jabon-de-papaya-90gr-freshly/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0654-jabon-en-barra-papaya-1-jabon-natural-freshly-1-jabon-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/jabon-barra-papaya-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 10,
+  "ancho_cm": 8,
+  "alto_cm": 3,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow) | fotos: Duda: el jabón se ve rosado en 4 y 5 y naranja en 1; la foto 6 trae un lote impreso antiguo."
+}

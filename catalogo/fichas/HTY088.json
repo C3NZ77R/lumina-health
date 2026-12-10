@@ -1,0 +1,30 @@
+{
+  "codigo": "HTY088",
+  "nombre": "Promove UC-II Colágeno Tipo II Healthy America x30 cápsulas",
+  "presentacion": "Frasco x 30 cápsulas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Promove UC-II de Healthy America: suplemento de colágeno tipo II (UC-II) para adultos.\nPresentación: 30 cápsulas.\nInstrucciones de uso publicadas: 1 al día.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/147193698/suplemento-colageno-tipo-ii-x30capsulaspromove-uc-ii"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/147193700_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/147193698/suplemento-colageno-tipo-ii-x30capsulaspromove-uc-ii"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/147193700_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/147193698/suplemento-colageno-tipo-ii-x30capsulaspromove-uc-ii"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

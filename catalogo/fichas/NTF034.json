@@ -1,0 +1,41 @@
+{
+  "codigo": "NTF034",
+  "nombre": "Valepass Extracto Naturfar Gotas x 60 ml",
+  "presentacion": "Frasco gotero x 60 ml",
+  "tipo": "medicamento",
+  "registro": "PFT2023-0000182-R2",
+  "descripcion": "Valepass de Laboratorios Naturfar es un producto fitoterapéutico en extracto (gotas) a base de valeriana (Valeriana scandens) y passiflora (Passiflora mollisima), de venta libre.\n\nPresentación: frasco gotero por 60 ml.\n\nComposición: cada ml contiene valeriana 0,1 g y passiflora 0,1 g; vehículo c.s.p. 1 ml.\n\nUso terapéutico según el fabricante: sedante, coadyuvante en la ansiedad y trastornos del sueño de origen nervioso.\n\nPosología: 20 a 30 gotas 3 veces al día.\n\nContraindicaciones y advertencias: hipersensibilidad a los componentes de las plantas. Embarazo y lactancia. Menores de 3 años. No prolongar su uso por más de dos meses, ya que puede causar dependencia. Personas que requieran ánimo vigilante. No consumir dosis superiores a las indicadas.\n\nRegistro sanitario INVIMA: PFT2023-0000182-R2\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://naturfar.co/product/valepass-extracto-x-60-ml/",
+    "https://naturismo-turron-y-miel.com/product/valepass-extracto-naturfar-60-ml/",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19938273"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://naturfar.co/wp-content/uploads/2023/05/Valepass-ext.jpg",
+      "pagina": "https://naturfar.co/product/valepass-extracto-x-60-ml/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0015/2220/4741/products/WhatsAppImage2020-07-25at9.24.16AM_2_67203f5e-5901-496a-8768-ca3f3837821d.jpg?v=1634334029",
+      "pagina": "https://www.bencos.com.co/products/valepass-x60ml-naturfar"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0015/2220/4741/products/WhatsAppImage2020-07-25at9.24.16AM_1_ff22386e-bbac-421e-9b21-63cbd2d5ba4e.jpg?v=1634334029",
+      "pagina": "https://www.bencos.com.co/products/valepass-x60ml-naturfar"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0015/2220/4741/products/WhatsAppImage2020-07-25at9.24.16AM_943ac93c-384e-4b77-b326-ec526dc86ae0.jpg?v=1634334029",
+      "pagina": "https://www.bencos.com.co/products/valepass-x60ml-naturfar"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "Imagen 1 empaque nuevo (oficial); 2-4 fotos reales con etiqueta anterior. Composición de Naturismo Turrón y Miel (tienda). Se omitió «el tratamiento de»."
+}

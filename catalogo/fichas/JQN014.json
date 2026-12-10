@@ -1,0 +1,32 @@
+{
+  "codigo": "JQN014",
+  "nombre": "Cloruro de Magnesio Plus Jaquin x25 sobres",
+  "presentacion": "Caja x 25 sobres (125 g)",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Cloruro de Magnesio Plus en polvo, de Jaquin de Francia.\nPresentación: 25 sobres (125 g).\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://biobazar.com.co/product/cloruro-de-magnesio-plus-jaquin-x-25-sobres-2/",
+    "https://biobazar.com.co/product/cloruro-de-magnesio-plus-jaquin-x-25-sobres/",
+    "https://drogueriaverdeynatural.com/tienda/cloruro-de-magnesio-plus/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://biobazar.com.co/wp-content/uploads/2025/02/7707290991652.webp",
+      "pagina": "https://biobazar.com.co/product/cloruro-de-magnesio-plus-jaquin-x-25-sobres-2/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/Cloruro-de-Magnesio-Plus-x-25-sobres-JAQUIN.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/cloruro-de-magnesio-plus/"
+    }
+  ],
+  "peso_kg": 0.2,
+  "largo_cm": 15,
+  "ancho_cm": 10,
+  "alto_cm": 8,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

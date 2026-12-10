@@ -1,0 +1,25 @@
+{
+  "codigo": "MRL049",
+  "nombre": "Té Verde Matcha sabor Limón Mineralin polvo 300 g",
+  "presentacion": "Polvo de 300 g",
+  "tipo": "alimento",
+  "registro": "NSA-0018140-2024",
+  "descripcion": "Té verde limón y té matcha de Mineralin: mezcla en polvo lista para preparar bebidas.\nPresentación: 300 g.\nEntre sus ingredientes declarados están: almidón hidrolizado de maíz, aroma de limón (idéntico al natural), extracto de té verde, extracto de té matcha, ácido cítrico (conservante) y ácido ascórbico (antioxidante).\nModo de uso: mezclar una cucharadita en agua caliente o fría. Consumir una o dos veces al día.\n\nNotificación sanitario INVIMA: NSA-0018140-2024",
+  "fuentes_descripcion": [
+    "https://naturistaacosta.com/producto/te-verde-limon-y-te-matcha-polvo-x-300g-mineralin/",
+    "https://tu.mineralin.com.co/producto/te-verde-matcha-300gr/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://tu.mineralin.com.co/wp-content/uploads/2025/05/TE-VERDE-MATCHA-LIMON_nuevaimagen-2.png",
+      "pagina": "https://tu.mineralin.com.co/producto/te-verde-matcha-300gr/"
+    }
+  ],
+  "peso_kg": 0.45,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 15,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

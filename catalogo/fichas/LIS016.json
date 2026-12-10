@@ -1,0 +1,18 @@
+{
+  "codigo": "LIS016",
+  "nombre": "Crema Q10 Lissia x 410 ml",
+  "presentacion": "Frasco x 410 ml",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Crema perfumada con coenzima Q10 para manos y cuerpo. Cosmético de la marca Lissia (Beauty Line from Lissia, Laboratorios Lissia).\nPresentación: 410 ml.\nSegún el fabricante, combina extractos de Q10, pantenol, vitamina E y filtro solar, es ideal para mantener el cuerpo y las manos humectados y suaves por su alto contenido de emolientes y humectantes, y la deja suave desde la primera aplicación.\nModo de uso: se recomienda utilizar el producto diariamente después del baño, aplicándolo sobre todo el cuerpo, especialmente sobre codos, tobillos y talones.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/crema-con-coenzima-q10/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.5,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 18,
+  "estado": "sin_fuente",
+  "nota": "La variante «Dior» (aroma) de la bodega no figura en la fuente; se omitió del texto y del nombre. Registro sin_verificar: no se incluye número.; revisión 2: la bodega dice «Q10 DIOR»; la variante «Dior» no aparece en la fuente (lissia.com.co crema con coenzima Q10) y no se puede comprobar que sea el mismo producto"
+}

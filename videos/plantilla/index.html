@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>Lumina Health</title>
+<script src="gsap.min.js"></script>
+<style>
+  @font-face { font-family: 'Inter'; src: url('inter.woff2') format('woff2'); font-weight: 100 900; }
+  :root { --fondo: #0B3D2E; --acento: #1FA971; --blanco: #FFFFFF; --resalte: #FFD23F; --tinta: #06140F; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  /* Fondo transparente: ffmpeg pone el video debajo de estos textos. */
+  body { background: transparent; color: var(--blanco); font-family: 'Inter', sans-serif; }
+  #root { position: relative; width: 100%; height: 100%; overflow: hidden; }
+  .banda { position: absolute; left: 0; width: 1080px; height: 240px; background: var(--fondo); }
+  .capa { position: absolute; display: flex; flex-direction: column; align-items: center; opacity: 0; }
+  .trazo { -webkit-text-stroke: 16px var(--tinta); paint-order: stroke fill; }
+
+  #marca { position: absolute; left: 90px; width: 900px; top: 130px; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+  #marca .nombre { font-size: 48px; line-height: 52px; font-weight: 900; letter-spacing: 4px; }
+  .pildora { background: var(--acento); border-radius: 999px; padding: 4px 28px; font-size: 34px; line-height: 42px; font-weight: 800; }
+
+  /* Luces a los lados de la persona (zona del video: y 240-1680) */
+  .luz { position: absolute; top: 240px; width: 640px; height: 1440px; opacity: 0; }
+  .luz.izq { left: -300px; background: radial-gradient(ellipse 50% 60% at 50% 50%, rgba(255, 210, 63, 0.62) 0%, rgba(255, 160, 30, 0.28) 45%, rgba(255, 160, 30, 0) 72%); }
+  .luz.der { right: -300px; background: radial-gradient(ellipse 50% 60% at 50% 50%, rgba(31, 169, 113, 0.66) 0%, rgba(31, 200, 140, 0.30) 45%, rgba(31, 200, 140, 0) 72%); }
+
+  #gancho { left: 60px; width: 960px; top: 290px; flex-direction: row; flex-wrap: wrap; justify-content: center; align-content: flex-start; gap: 6px 24px; opacity: 1; }
+  #gancho .w { display: block; font-size: 104px; line-height: 112px; font-weight: 900; text-transform: uppercase; opacity: 0;
+    text-shadow: 0 12px 0 rgba(0, 0, 0, 0.35); }
+  #gancho .w.hi { color: var(--resalte); }
+
+  .chip { left: 90px; top: 300px; flex-direction: row; align-items: center; gap: 22px; background: var(--acento); border-radius: 999px; padding: 22px 48px; font-size: 60px; line-height: 72px; font-weight: 900; white-space: nowrap; border: 5px solid var(--resalte); box-shadow: 0 16px 0 rgba(0, 0, 0, 0.35); }
+  .chip.paso { padding-left: 22px; }
+  .chip .num { display: flex; align-items: center; justify-content: center; width: 86px; height: 86px; border-radius: 50%; background: var(--resalte); color: var(--fondo); font-weight: 900; }
+
+  .contador { left: 90px; width: 900px; top: 720px; }
+  .contador .fondo { position: relative; display: flex; flex-direction: column; align-items: center; background: rgba(11, 61, 46, 0.92); border: 6px solid var(--resalte); border-radius: 52px; padding: 16px 80px 36px; box-shadow: 0 22px 0 rgba(0, 0, 0, 0.35); }
+  .contador .cifra { display: block; font-size: 270px; line-height: 290px; font-weight: 900; color: var(--resalte); font-variant-numeric: tabular-nums; text-shadow: 0 0 50px rgba(255, 210, 63, 0.65); }
+  .contador .etiqueta { font-size: 70px; line-height: 80px; font-weight: 900; letter-spacing: 4px; }
+  .anillo { position: absolute; left: 50%; top: 50%; width: 600px; height: 600px; margin: -300px 0 0 -300px; border: 14px solid var(--resalte); border-radius: 50%; opacity: 0; }
+
+  .sticker { left: 90px; width: 900px; top: 820px; }
+  .sticker div { white-space: nowrap; font-size: 104px; line-height: 124px; font-weight: 900; color: var(--resalte); text-align: center; -webkit-text-stroke: 20px var(--tinta); paint-order: stroke fill; }
+
+  .tag { left: 90px; top: 1150px; }
+  .tag div { background: var(--resalte); color: var(--tinta); font-size: 100px; line-height: 112px; font-weight: 900; letter-spacing: 6px; padding: 6px 44px; border-radius: 22px; box-shadow: 0 14px 0 rgba(0, 0, 0, 0.4); }
+
+  .contacto { left: 90px; width: 900px; top: 800px; height: 700px; justify-content: center; background: rgba(11, 61, 46, 0.96); border: 6px solid var(--resalte); border-radius: 48px; box-shadow: 0 24px 0 rgba(0, 0, 0, 0.4); }
+  .rotulo { font-size: 44px; line-height: 56px; font-weight: 800; letter-spacing: 5px; color: #BFEBD8; }
+  .id { display: block; font-size: 160px; line-height: 180px; font-weight: 900; color: var(--resalte); font-variant-numeric: tabular-nums; text-shadow: 0 0 40px rgba(255, 210, 63, 0.5); }
+  .numero { display: block; font-size: 76px; line-height: 96px; font-weight: 900; font-variant-numeric: tabular-nums; }
+
+  .sub { left: 110px; width: 860px; top: 1300px; flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0 38px; }
+  .sub span { display: block; flex-shrink: 0; font-size: 66px; line-height: 82px; font-weight: 900; text-transform: uppercase; white-space: nowrap; -webkit-text-stroke: 14px var(--tinta); paint-order: stroke fill; }
+
+  #cierre { left: 0; top: 0; width: 1080px; height: 1920px; background: var(--fondo); z-index: 10; }
+  #cierre .bloque { position: absolute; left: 90px; width: 900px; top: 330px; display: flex; flex-direction: column; align-items: center; }
+  #cierre .nombre { display: block; font-size: 88px; line-height: 100px; font-weight: 900; letter-spacing: 5px; white-space: nowrap; }
+  #cierre .lema { font-size: 46px; line-height: 60px; font-weight: 600; color: #BFEBD8; }
+  #cierre .raya { width: 220px; height: 8px; border-radius: 4px; background: var(--acento); margin: 40px 0; }
+  #cierre .id { font-size: 210px; line-height: 230px; }
+  #cierre .numeros { display: flex; flex-direction: column; align-items: center; margin-bottom: 44px; }
+  #cierre .numero { font-size: 84px; line-height: 108px; }
+  #cierre .separa { margin-top: 40px; }
+  #cierre .accion { display: block; background: var(--resalte); color: var(--tinta); border-radius: 999px; padding: 18px 48px; font-size: 46px; line-height: 58px; font-weight: 900; text-align: center; white-space: nowrap; }
+  #flash { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; background: #FFFFFF; opacity: 0; z-index: 20; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-width="1080" data-height="1920" data-duration="{{DURACION}}">
+  <div class="banda" style="top: 0"></div>
+  <div class="banda" style="top: 1680px"></div>
+  <div id="luces"><div class="luz izq"></div><div class="luz der"></div></div>
+  <div id="marca"></div>
+  <div id="escena"></div>
+  <div id="cierre" class="capa"></div>
+  <div id="flash"></div>
+</div>
+<script>
+  /*DATOS*/
+  const D = window.DATOS;
+  const ANT = 0.12;  // igual que ANTICIPA en armar.py: el elemento aterriza justo en su tiempo (ahí suena el golpe)
+  const tl = gsap.timeline({ paused: true });
+  const escena = document.getElementById('escena');
+  const flash = document.getElementById('flash');
+  const nodo = (padre, clase, texto, etiqueta = 'div') => {
+    const el = document.createElement(etiqueta);
+    if (clase) el.className = clase;
+    if (texto !== undefined) el.textContent = texto;
+    padre.appendChild(el);
+    return el;
+  };
+  // Entra grande y aterriza de golpe en t, con un rebote corto.
+  const golpe = (el, t, desde = 2.4, giro = 0) => {
+    const ini = Math.max(0, t - ANT);
+    tl.fromTo(el, { scale: desde, rotation: giro, opacity: 0 },
+      { scale: 1, rotation: 0, opacity: 1, duration: Math.max(0.001, t - ini), ease: 'power3.in' }, ini);
+    tl.to(el, { scale: 1.08, duration: 0.05, ease: 'power1.out' }, t);
+    tl.to(el, { scale: 1, duration: 0.24, ease: 'back.out(3)' }, t + 0.05);
+  };
+  // immediateRender:false: si no, fromTo pinta el estado inicial desde el segundo 0 (velo blanco al empezar).
+  const destello = (t, fuerza = 0.55) => tl.fromTo(flash, { opacity: fuerza }, { opacity: 0, duration: 0.22, ease: 'power2.out', immediateRender: false }, t);
+  const sacudir = (el, t, px = 16) => tl.fromTo(el, { x: px }, { x: 0, duration: 0.4, ease: 'elastic.out(1.4, 0.18)', immediateRender: false }, t);
+  const salir = (el, a) => tl.to(el, { scale: 0.5, opacity: 0, duration: 0.16, ease: 'back.in(2)' }, a - 0.16);
+  const miles = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+
+  const marca = document.getElementById('marca');
+  nodo(marca, 'nombre', D.marca.nombre);
+  nodo(marca, 'pildora', 'Dropi · ID ' + D.marca.id);
+  tl.fromTo(marca, { y: -90 }, { y: 0, duration: 0.3, ease: 'back.out(2.5)' }, 0);
+
+  // Gancho: cada palabra cae de golpe; las marcadas en amarillo traen destello y sacudida.
+  const gancho = nodo(escena, 'capa');
+  gancho.id = 'gancho';
+  let primeraMarcada = true;
+  D.gancho.palabras.forEach((w, i) => {
+    const el = nodo(gancho, 'w trazo' + (w.hi ? ' hi' : ''), w.txt);
+    golpe(el, w.t, 3, i % 2 ? 9 : -9);
+    if (w.hi && primeraMarcada) { destello(w.t, 0.6); sacudir(gancho, w.t, 22); primeraMarcada = false; }
+  });
+  salir(gancho, D.gancho.a);
+
+  const izq = document.querySelector('.luz.izq'), der = document.querySelector('.luz.der');
+  let contacto = null;
+  for (const b of D.beats) {
+    if (b.tipo === 'chip' || b.tipo === 'paso') {
+      const el = nodo(escena, 'capa chip ' + b.tipo);
+      if (b.tipo === 'paso') nodo(el, 'num', b.num, 'span');
+      nodo(el, '', b.texto, 'span');
+      tl.fromTo(el, { x: -820, rotation: -12, opacity: 1 }, { x: 0, rotation: 0, duration: ANT, ease: 'power4.in' }, b.de - ANT);
+      tl.to(el, { scale: 1.1, rotation: -3, duration: 0.05 }, b.de);
+      tl.to(el, { scale: 1, rotation: 0, duration: 0.26, ease: 'back.out(3)' }, b.de + 0.05);
+      tl.to(el, { x: 900, opacity: 0, duration: 0.16, ease: 'power2.in' }, b.a - 0.16);
+    } else if (b.tipo === 'contador') {
+      const el = nodo(escena, 'capa contador');
+      const fondo = nodo(el, 'fondo');
+      const anillo = nodo(fondo, 'anillo');
+      const cifra = nodo(fondo, 'cifra', b.prefijo + '0', 'span');
+      nodo(fondo, 'etiqueta', b.etiqueta);
+      golpe(el, b.de, 3);
+      const cuenta = { n: 0 };
+      tl.fromTo(cuenta, { n: 0 }, { n: b.hasta, duration: b.tope - b.de, ease: 'power2.in',
+        onUpdate: () => { cifra.textContent = b.prefijo + miles(Math.round(cuenta.n)); } }, b.de);
+      for (let k = 1; k <= 4; k++) {
+        const t = b.de + (b.tope - b.de) * k / 5;
+        tl.fromTo(cifra, { scale: 1.1 }, { scale: 1, duration: 0.12, ease: 'power2.out', immediateRender: false }, t);
+      }
+      tl.fromTo(cifra, { scale: 1.7 }, { scale: 1, duration: 0.32, ease: 'back.out(3)', immediateRender: false }, b.tope);
+      tl.fromTo(anillo, { scale: 0.3, opacity: 1 }, { scale: 2.2, opacity: 0, duration: 0.55, ease: 'power2.out' }, b.tope);
+      destello(b.tope, 0.6);
+      sacudir(el, b.tope, 24);
+      salir(el, b.a);
+    } else if (b.tipo === 'sticker') {
+      const el = nodo(escena, 'capa sticker');
+      nodo(el, '', b.texto);
+      golpe(el, b.de, 3.2, -25);
+      tl.to(el, { rotation: -4, duration: 0.2 }, b.de + 0.05);
+      destello(b.de, 0.4);
+      sacudir(el, b.de, 20);
+      salir(el, b.a);
+    } else if (b.tipo === 'persona') {
+      // Luz que parpadea al prender, respira y se apaga al cambiar de toma.
+      tl.fromTo([izq, der], { opacity: 0 }, { opacity: 1, duration: 0.06 }, b.de);
+      tl.to([izq, der], { opacity: 0.3, duration: 0.05 }, b.de + 0.08);
+      tl.to([izq, der], { opacity: 1, duration: 0.06 }, b.de + 0.14);
+      tl.to([izq, der], { opacity: 0.8, duration: Math.max(0.1, (b.a - b.de) / 2 - 0.2), ease: 'sine.inOut' }, b.de + 0.2);
+      tl.to([izq, der], { opacity: 0, duration: 0.12 }, b.a - 0.12);
+      const el = nodo(escena, 'capa tag');
+      nodo(el, '', b.nombre);
+      golpe(el, b.tag, 3, -14);
+      tl.to(el, { rotation: -3, duration: 0.2 }, b.tag + 0.05);
+      destello(b.tag, 0.35);
+      salir(el, b.a);
+    } else if (b.tipo === 'contacto') {
+      contacto = b;
+      const el = nodo(escena, 'capa contacto');
+      nodo(el, 'rotulo', 'ID DE BODEGA');
+      nodo(el, 'id', D.marca.id, 'span');
+      nodo(el, 'rotulo', 'ATENCIÓN');
+      const lineas = D.marca.numeros.map((n) => nodo(el, 'numero', n, 'span'));
+      golpe(el, b.de, 1.8);
+      destello(b.de, 0.5);
+      lineas.forEach((ln, i) => tl.fromTo(ln, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.2, ease: 'back.out(4)' }, b.t_numeros[i] - 0.08));
+      // se queda hasta que el cierre lo tapa
+    }
+  }
+
+  // Subtítulos: el grupo salta, la palabra que suena se pone amarilla y late.
+  D.subtitulos.forEach((g, i) => {
+    if (contacto && g.a > contacto.de) return;  // nunca encima de los números
+    const el = nodo(escena, 'capa sub');
+    for (const p of g.palabras) {
+      const s = nodo(el, 'trazo', p.t, 'span');
+      tl.set(s, { color: '#FFD23F' }, p.de);
+      tl.fromTo(s, { scale: 1.08 }, { scale: 1, duration: 0.16, ease: 'power2.out', immediateRender: false }, p.de);
+      tl.set(s, { color: '#FFFFFF' }, p.a);
+    }
+    tl.set(el, { opacity: 1 }, g.de);
+    tl.fromTo(el, { scale: 0.5, rotation: i % 2 ? 3 : -3 }, { scale: 1, rotation: 0, duration: 0.15, ease: 'back.out(3.5)' }, g.de);
+    tl.set(el, { opacity: 0 }, g.a);
+  });
+
+  // Cierre: tapa el video de golpe, el ID cae con destello y los números saltan uno a uno.
+  const C = D.cierre;
+  const cierre = document.getElementById('cierre');
+  const bloque = nodo(cierre, 'bloque');
+  const nombre = nodo(bloque, 'nombre', D.marca.nombre, 'span');
+  const lema = nodo(bloque, 'lema', D.marca.lema);
+  nodo(bloque, 'raya');
+  const rotuloId = nodo(bloque, 'rotulo', 'ID DE BODEGA');
+  const id = nodo(bloque, 'id', D.marca.id, 'span');
+  const rotuloNum = nodo(bloque, 'rotulo separa', 'ATENCIÓN');
+  const numeros = nodo(bloque, 'numeros');
+  const lineas = D.marca.numeros.map((n) => nodo(numeros, 'numero', n, 'span'));
+  const accion = nodo(bloque, 'accion', 'Búscanos en Dropi y escríbenos', 'span');
+  tl.fromTo(cierre, { opacity: 0 }, { opacity: 1, duration: 0.06 }, C.t - 0.03);
+  destello(C.t, 0.6);
+  golpe(nombre, C.t + 0.1, 2);
+  tl.fromTo([lema, rotuloId, rotuloNum], { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.2, stagger: 0.05 }, C.t + 0.15);
+  golpe(id, C.t_id, 3);
+  destello(C.t_id, 0.5);
+  sacudir(bloque, C.t_id, 20);
+  lineas.forEach((ln, i) => tl.fromTo(ln, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.2, ease: 'back.out(4)' }, C.t_numeros[i] - 0.08));
+  golpe(accion, C.t_cta, 1.8);
+  tl.to(accion, { scale: 1.06, duration: 0.35, ease: 'sine.inOut', yoyo: true, repeat: 3 }, C.t_cta + 0.4);
+
+  window.__timelines['main'] = tl;
+</script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+{
+  "codigo": "HTY022",
+  "nombre": "GTF Chromium Picolinate 500 mcg Healthy America x 100",
+  "presentacion": "100 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Suplemento dietario en cápsulas blandas de picolinato de cromo (GTF) de la marca Healthy America.\nPresentación: 100 cápsulas blandas.\nComposición por cápsula: cromo 500 mcg (como picolinato de cromo 4,022 mg); vitamina C 60 mg.\nModo de uso: solo adultos. Tomar 1 cápsula blanda al día con la comida principal. Tomar este suplemento una hora después de tomar medicamentos. No exceder la dosis recomendada.\nAdvertencias: Los pacientes diabéticos que consuman suplementos con cromo pueden requerir ajustes en su dosis de insulina. Personas con diabetes o hipoglicemia: usar solo bajo la supervisión de un profesional de la salud, ya que el producto puede afectar los niveles de glucosa en sangre. Si se produce alguna reacción adversa, suspenda su uso y consulte a un profesional de la salud. No consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/gtf-chromium-picolinate-500-mcg-glucose-tolerance-factor-100-softgels"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1706-1_GTF_CHROMIUM_500_MCG_100_CAPSULAS_BLANDAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/gtf-chromium-picolinate-500-mcg-glucose-tolerance-factor-100-softgels"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1706-2_GTF_CHROMIUM_500_MCG_100_CAPSULAS_BLANDAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/gtf-chromium-picolinate-500-mcg-glucose-tolerance-factor-100-softgels"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1706-3_GTF_CHROMIUM_500_MCG_100_CAPSULAS_BLANDAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/gtf-chromium-picolinate-500-mcg-glucose-tolerance-factor-100-softgels"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

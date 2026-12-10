@@ -1,0 +1,36 @@
+{
+  "codigo": "JQN083",
+  "nombre": "Curkama Cúrcuma y Pimienta Negra Polvo 170 g Jaquin",
+  "presentacion": "Polvo 170 g",
+  "tipo": "alimento",
+  "registro": "NSA-0015007-2023",
+  "descripcion": "Curkama (Cúrkuma) de Jaquin de Francia. Alimento en polvo a base de frutas, cúrcuma y pimienta negra.\nPresentación: polvo por 170 g.\nComposición destacada: cúrcuma, pimienta negra y mezcla de frutas en polvo.\nSabor: idéntico al natural a flor de caléndula.\nLaboratorio: Jaquin de Francia.\nSe presenta como complemento dentro de una alimentación balanceada y hábitos saludables.\n\nNotificación sanitario INVIMA: NSA-0015007-2023",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/curkama-jaquin-de-francia-170g/",
+    "https://molinatural.com/producto/curkuma-curcuma-en-polvo-170-gr-jaquin-de-francia/",
+    "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/alimento-endulzantes/curkuma-en-polvo-170g-jaquin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/12/curkama-jaquin-de-francia-170g.jpg",
+      "pagina": "https://www.hebevital.com.co/product/curkama-jaquin-de-francia-170g/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://molinatural.com/wp-content/uploads/2025/12/Agregar-un-titulo-6.png",
+      "pagina": "https://molinatural.com/producto/curkuma-curcuma-en-polvo-170-gr-jaquin-de-francia/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/CURKAMA-FONDO-BLANCO.png",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/alimento-endulzantes/curkuma-en-polvo-170g-jaquin/"
+    }
+  ],
+  "peso_kg": 0.3,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

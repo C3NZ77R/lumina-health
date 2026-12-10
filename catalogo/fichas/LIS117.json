@@ -1,0 +1,19 @@
+{
+  "codigo": "LIS117",
+  "nombre": "Tinte 5 Minutos Negro x 20 g",
+  "presentacion": "Sobre x 20 g",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Tinte 5 Minutos Negro de Lissia, tinte para el cabello en crema que se aplica en solo 5 minutos para dar color vibrante y duradero.\nPresentación: sobre de 20 g.\nSegún el fabricante, está pensado para quienes tienen una agenda apretada y busca un color natural uniforme con brillo.\nModo de uso según el fabricante: humedecer el cabello. Colocarse los guantes y abrir el sobre de lado a lado. Verter todo el contenido del sobre en la palma de la mano y mezclar con los dedos de la otra mano hasta obtener una crema homogénea. Aplicar la mezcla de manera uniforme sobre todo el cabello, realizar masajes circulares hasta lograr espuma y dejar actuar 5 minutos. Enjuagar con abundante agua hasta eliminar todos los residuos del producto.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/tinte-5-minutos-negro/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.03,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 1,
+  "estado": "sin_fuente",
+  "nota": "20 g viene de la bodega; la página de Lissia no indica gramos del sobre (vende 3 unidades o caja x 24). Sin registro verificado. | Revisión 2: la página no indica el contenido del sobre; «20 g» solo viene de la bodega y no se puede comprobar con la fuente.",
+  "ficha_corta": false
+}

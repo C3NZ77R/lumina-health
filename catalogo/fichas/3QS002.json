@@ -1,0 +1,25 @@
+{
+  "codigo": "3QS002",
+  "nombre": "Calostrum calostro bovino y shiitake 3Q 1000 g",
+  "presentacion": "1000 g, 50 porciones",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Calostrum de 3Q, con calostro bovino y hongo shiitake, sabor artificial a vainilla.\nPresentación: 1000 gramos, 50 porciones.\nComposición declarada: calostro bovino; proteína de suero de leche (1 g); betaglucanos de Ganoderma lucidum (1 g); fructooligosacáridos (1.000 mg); avena en hojuelas (60 mg); hongo shiitake en polvo (40 mg); cepa de Lactobacillus acidophilus (24 mg).",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://alimenticios3q.com/producto/calostrum-calostro-bovino-hongo-shitake/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://alimenticios3q.com/wp-content/uploads/2025/08/calostrum-2.png",
+      "pagina": "https://alimenticios3q.com/producto/calostrum-calostro-bovino-hongo-shitake/"
+    }
+  ],
+  "peso_kg": 1.15,
+  "largo_cm": 14,
+  "ancho_cm": 14,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

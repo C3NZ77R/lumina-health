@@ -1,0 +1,43 @@
+{
+  "codigo": "JQN087",
+  "nombre": "Relacha Roja Remolacha en Polvo 200 g Jaquin",
+  "presentacion": "Polvo 200 g",
+  "tipo": "alimento",
+  "registro": "NSA-0015007-2023",
+  "descripcion": "Relacha Roja de Jaquin de Francia. Alimento en polvo a base de remolacha (beet root), frutas, hortalizas y FOS (fructooligosacáridos).\nPresentación: polvo por 200 g (13 porciones).\nComposición: remolacha, mora, açaí berry, borojó, chontaduro, flores de caléndula y arándano rojo.\nSabor: idéntico al natural a flor de caléndula.\nModo de uso: se disuelve en agua o en la bebida de preferencia; también puede consumirse en jugos o batidos.\n\nNotificación sanitario INVIMA: NSA-0015007-2023",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/relacha-roja-jaquin-de-francia-beet-root-en-polvo-200-g/",
+    "https://farmawell.co/producto/relacha-roja-200-g-jaquin/",
+    "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/alimento-endulzantes/relacha-roja-200-g-jaquin/",
+    "https://molinatural.com/producto/relacha-remolacha-200-gr-jaquin/",
+    "https://drogueriaverdeynatural.com/tienda/relacha-jaquin-de-francia/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/12/RELACHAROJAX200GR-jaquin-de-francia.webp",
+      "pagina": "https://www.hebevital.com.co/product/relacha-roja-jaquin-de-francia-beet-root-en-polvo-200-g/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://farmawell.co/wp-content/uploads/2026/02/RELACHA-POLVO-JAQUIN.webp",
+      "pagina": "https://farmawell.co/producto/relacha-roja-200-g-jaquin/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/RELACHA.jpg",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/alimento-endulzantes/relacha-roja-200-g-jaquin/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://molinatural.com/wp-content/uploads/2025/07/Relacha-Remolacha-200-gr-Jaquin.png",
+      "pagina": "https://molinatural.com/producto/relacha-remolacha-200-gr-jaquin/"
+    }
+  ],
+  "peso_kg": 0.3,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

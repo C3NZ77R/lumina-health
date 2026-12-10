@@ -1,0 +1,38 @@
+{
+  "codigo": "JQN018",
+  "nombre": "Kit Desintoxaquin Jaquin de Francia 3 sprays x 30 ml",
+  "presentacion": "Kit de 3 sprays x 30 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Kit Desintoxaquin de Jaquin de Francia, compuesto por tres productos: Uropatique, Hepatoquin y Gastropatique.\nPresentación: kit de 3 frascos en spray de 30 ml cada uno (90 ml en total).\nComposición declarada: esencia floral con silimarina, alcachofa, caléndula, aloe vera y Berberis vulgaris.\nModo de uso: mezclar 8 atomizaciones de cada producto en una botella con 500 ml de agua y consumir durante el día. Antes de usar, agitar cada envase golpeándolo contra la palma de la mano.\nAdvertencias: manténgase fuera del alcance de los niños. No usar en caso de hipersensibilidad a las plantas que lo componen. No consumir en estado de embarazo y lactancia.",
+  "fuentes_descripcion": [
+    "https://supermercadonaturista.com/kit-desintoxaquin-uropatique-hepatoquin-gastropatique-3-sprays-x-30-ml-jaquin-de-francia-211.html",
+    "https://misnaturales.com/tienda/desintoxaquin-kit-spray-90-ml-jaquin/",
+    "https://www.variedadesel47.co/kit-desintoxaquin-jaquin/",
+    "https://molinatural.com/producto/kit-desintoxaquin-3-und-jaquin-de-francia/",
+    "https://nutricioncali.com/product/desintoxaquin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0843-Desintoxaquin-Kit-Spray-90-mL-Jaquin-misnaturales-tienda-naturista-medellin-colombia.png",
+      "pagina": "https://misnaturales.com/tienda/desintoxaquin-kit-spray-90-ml-jaquin/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://supermercadonaturista.com/3675-large_default/kit-desintoxaquin-uropatique-hepatoquin-gastropatique-3-sprays-x-30-ml-jaquin-de-francia.jpg",
+      "pagina": "https://supermercadonaturista.com/kit-desintoxaquin-uropatique-hepatoquin-gastropatique-3-sprays-x-30-ml-jaquin-de-francia-211.html"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.variedadesel47.co/wp-content/uploads/2025/12/KIT-DESINTOXAQUIN-JAQUIN.jpg",
+      "pagina": "https://www.variedadesel47.co/kit-desintoxaquin-jaquin/"
+    }
+  ],
+  "peso_kg": 0.36,
+  "largo_cm": 13,
+  "ancho_cm": 5,
+  "alto_cm": 12,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

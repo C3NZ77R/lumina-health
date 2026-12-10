@@ -1,0 +1,44 @@
+{
+  "codigo": "BOT083",
+  "nombre": "Solución Oral de Caléndula Botanitas 360 ml",
+  "presentacion": "Frasco x 360 ml",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Solución oral de caléndula de la marca Botanitas, producto de venta libre.\nPresentación: solución oral por 360 ml.\nComposición: extracto de flores de Calendula officinalis L. al 25 % en una solución hidroalcohólica al 25 %.\nModo de uso: adultos, tomar 1 cucharada de 1 a 2 veces al día.\nContraindicaciones y advertencias: no consumir durante el embarazo y la lactancia, ni en menores de 15 años.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/solucion-oral-de-calendula/",
+    "https://www.locatelcolombia.com/7703286111950-calendula-botanitas-solucion-oral-x-360ml/p",
+    "https://misnaturales.com/tienda/calendula-solucion-oral-360-ml-botanitas/",
+    "https://molinatural.com/producto/calendula-solucion-oral-360-ml-botanitas/",
+    "https://miproductonatural.com/product/solucion-de-calendula-360ml-botanitas/",
+    "https://naturistavirtual.com/producto/solucion-de-calendula-360ml-botanitas/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/408276/7703286111950_1_Calendula-Botanitas-Solucion-Oral-X-360ml.jpg",
+      "pagina": "https://www.locatelcolombia.com/7703286111950-calendula-botanitas-solucion-oral-x-360ml/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/SOLUCION-ORAL-DE-CALENDULA-360ml-Botanitas-e1738880957108.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/solucion-oral-de-calendula/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0575-solucion-oral-de-calendula-360-ml-botanitas-1-frasco-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/calendula-solucion-oral-360-ml-botanitas/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://miproductonatural.com/wp-content/uploads/2026/06/solucion-oral-de-calendula-01.jpg",
+      "pagina": "https://miproductonatural.com/product/solucion-de-calendula-360ml-botanitas/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

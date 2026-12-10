@@ -1,0 +1,19 @@
+{
+  "codigo": "LIS028",
+  "nombre": "Shampoo Crece Pelo x 425 ml",
+  "presentacion": "Frasco x 425 ml",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Shampoo de la línea Crece Pelo, con multivitaminas A, E, C y H y Nano Provitamina B5. Cosmético de la marca Lissia (Beauty Line from Lissia, Laboratorios Lissia).\nPresentación: 425 ml.\nSegún el fabricante, está pensado para cabellos extremadamente maltratados o sometidos a procesos químicos; aporta brillo, elasticidad y flexibilidad al cabello.\nModo de uso: colócalo en la mano, aplícalo sobre el cabello húmedo, masajea suavemente y luego enjuaga. Repite si es necesario.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/shampoo-crece-pelo/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "Sin registro: no se incluye número.",
+  "privado": "nombre con promesa: crece"
+}

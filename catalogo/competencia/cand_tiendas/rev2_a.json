@@ -1,0 +1,177 @@
+{
+ "BIO033": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "FRE151": {
+  "frente": [],
+  "angulo": [
+   7
+  ],
+  "poster": [],
+  "fuera": []
+ },
+ "FRE162": {
+  "frente": [
+   2
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "FRE186": {
+  "frente": [
+   4
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "FUN037": {
+  "frente": [
+   2,
+   5
+  ],
+  "angulo": [
+   3
+  ],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "envase blanco, no es el gotero ámbar"
+   ],
+   [
+    8,
+    "envase blanco, no es el gotero ámbar"
+   ]
+  ]
+ },
+ "HTY079": {
+  "frente": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "angulo": [
+   2,
+   6
+  ],
+  "poster": [],
+  "fuera": []
+ },
+ "HTY089": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "HTY111": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "bodega sin sabor ni contenido; caja vs tubo"
+   ],
+   [
+    2,
+    "bodega sin sabor ni contenido"
+   ],
+   [
+    6,
+    "bodega sin sabor ni contenido"
+   ]
+  ]
+ },
+ "JQN003": {
+  "frente": [
+   4,
+   6,
+   7,
+   8
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "JQN004": {
+  "frente": [
+   4,
+   5,
+   7,
+   8
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    6,
+    "baja resolución, pixelada"
+   ]
+  ]
+ },
+ "JQN006": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "JQN028": {
+  "frente": [
+   1,
+   4,
+   5,
+   6
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [],
+  "fuera": []
+ },
+ "JQN029": {
+  "frente": [
+   4,
+   6,
+   7,
+   8
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "JQN035": {
+  "frente": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "JQN041": {
+  "frente": [
+   3,
+   5,
+   6,
+   7,
+   8
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ }
+}

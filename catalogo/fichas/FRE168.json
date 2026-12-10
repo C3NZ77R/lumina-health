@@ -1,0 +1,25 @@
+{
+  "codigo": "FRE168",
+  "nombre": "Mieltertos Pastillas Natural Freshly sobre x 4",
+  "presentacion": "Sobre x 4 pastillas",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Mieltertos es un producto en pastillas de la marca Natural Freshly.\nPresentación: sobre por 4 pastillas.\nComposición: azúcar, glucosa, miel de abejas natural, polen, propóleo, mentol, vitamina C, vitamina A, sabor artificial y color artificial.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://molinatural.com/producto/mieltertos-pastillas-sobre-x-4-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/Mieltertos-Pastillas.jpg",
+      "pagina": "https://molinatural.com/producto/mieltertos-pastillas-sobre-x-4-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.05,
+  "largo_cm": 10,
+  "ancho_cm": 7,
+  "alto_cm": 2,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

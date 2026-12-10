@@ -1,0 +1,35 @@
+{
+  "codigo": "SIS125",
+  "nombre": "Shilajit 1000 mg Natural Systems x 60 Softgels",
+  "presentacion": "Frasco x 60 softgels",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Shilajit 1000 mg es un suplemento en cápsulas blandas de la marca Millenium Natural Systems. El shilajit es una sustancia mineral natural con ácido fúlvico y oligoelementos.\nPresentación: envase con 60 softgels.\nComposición: shilajit 1000 mg por cápsula.\nModo de uso: una cápsula al día, preferiblemente con alimentos, siguiendo la dosis del envase.\nAdvertencias: restringido a mayores de 18 años.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/shilajit-1000-mg-60-softgels-millenium-natural-systems/",
+    "https://www.falabella.com.co/falabella-co/product/147668780/SUPLEMENTO-SHILAJIT-1000MG-X-60-SOFTGLES"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2026/01/Shilajit-suplemento-natural-Millenium-Natural-Systems-vitalidad.jpg",
+      "pagina": "https://www.hebevital.com.co/product/shilajit-1000-mg-60-softgels-millenium-natural-systems/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/147668781_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/147668780/SUPLEMENTO-SHILAJIT-1000MG-X-60-SOFTGLES"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/147668781_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/147668780/SUPLEMENTO-SHILAJIT-1000MG-X-60-SOFTGLES"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

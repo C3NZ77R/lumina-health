@@ -1,0 +1,495 @@
+[
+ {
+  "codigo": "HTY018",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Colágeno Juvenal Healthy America x100 cápsulas",
+  "nombre_corto": "Colágeno Juvenal H.America x100 cáps",
+  "presentacion": "Frasco x 100 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Juvenal Hydrolyzed Collagen Complex with Vitamin C, de Healthy America: colágeno hidrolizado con vitamina C.\nPresentación: 100 cápsulas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado ni composición; confirmar etiqueta."
+ },
+ {
+  "codigo": "HTY019",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Colágeno Juvenal Healthy America x60 cápsulas",
+  "nombre_corto": "Colágeno Juvenal H.America x60 cáps",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Juvenal Hydrolyzed Collagen Complex with Vitamin C, de Healthy America: colágeno hidrolizado con vitamina C.\nPresentación: 60 cápsulas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado ni composición; confirmar etiqueta."
+ },
+ {
+  "codigo": "HTY064",
+  "incluir": false,
+  "motivo": "Los candidatos son Saw Palmetto y Vitamina D3; ninguno es Nova Bela.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "HTY088",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Promove UC-II Colágeno Tipo II Healthy America x30 cápsulas",
+  "nombre_corto": "Promove UC-II H.America x30 cápsulas",
+  "presentacion": "Frasco x 30 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Promove UC-II de Healthy America: suplemento de colágeno tipo II (UC-II) para adultos.\nPresentación: 30 cápsulas.\nInstrucciones de uso publicadas: 1 al día.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Registro sin ficha oficial y otra tienda da uno distinto; sin composición confirmada."
+ },
+ {
+  "codigo": "HTY106",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Coenzima Q10 200 mg Healthy America x30 softgels",
+  "nombre_corto": "CoQ10 200mg H.America x30 softgels",
+  "presentacion": "Frasco x 30 softgels",
+  "tipo": "suplemento",
+  "descripcion": "Coenzima Q10 200 mg de Healthy America.\nPresentación: 30 softgels (perlas).\nComposición: 200 mg de coenzima Q10 por porción.\nModo de uso: 1 softgel al día con alimentos.\nAdvertencias: no consumir en estado de embarazo y lactancia.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": "SD2020-0004508",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": null
+ },
+ {
+  "codigo": "SIS002",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Ácido Fólico 400 mcg Natural Systems x100 softgels",
+  "nombre_corto": "Ácido Fólico 400mcg N.Systems x100 sg",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "suplemento",
+  "descripcion": "Ácido Fólico 400 mcg con lecitina de soya, de Millenium Natural Systems.\nPresentación: frasco por 100 softgels.\nComposición: ácido fólico 400 mcg, lecitina de soya 100 mg.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Registro dudoso o vencido; una fuente mezcla composición de otro producto y usos de medicamento."
+ },
+ {
+  "codigo": "SIS003",
+  "incluir": false,
+  "motivo": "Los candidatos son L-Carnitina; ninguno es Astaxanthin 25000 mcg.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "SIS004",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Astaxanthin 250 mg Natural Systems x30 softgels",
+  "nombre_corto": "Astaxanthin 250mg N.Systems x30 sg",
+  "presentacion": "Frasco x 30 softgels",
+  "tipo": "suplemento",
+  "descripcion": "Astaxanthin 250 mg de Millennium Natural Systems. La astaxantina es un pigmento de la familia de los carotenoides.\nPresentación: 30 softgels.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Sin registro ni composición; confirmar etiqueta y concentración de 250 mg."
+ },
+ {
+  "codigo": "SIS007",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Biotina 5.000 mcg Natural Systems x100 softgels",
+  "nombre_corto": "Biotina 5000mcg N.Systems x100 sg",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "alimento",
+  "descripcion": "Alimento con biotina 5.000 mcg (Biotin) de Natural Systems.\nPresentación: 100 softgels.\nInstrucciones de uso publicadas: 1 al día. Para mayores de 18 años.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Registro de la tienda sin ficha oficial; sin composición completa."
+ },
+ {
+  "codigo": "SIS018",
+  "incluir": false,
+  "motivo": "Los candidatos son Retinol + Coenzima Q10 de uso externo; no es CoQ10 100 mg + Red Yeast.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "SIS038",
+  "incluir": false,
+  "motivo": "El único candidato no declara la concentración de 5 mg.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "SIS067",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Glucosamina 1500 mg + Condroitina Natural Systems x30 sobres",
+  "nombre_corto": "Glucosamina 1500mg+Condr NS x30 sobres",
+  "presentacion": "Empaque x 30 sobres",
+  "tipo": "desconocido",
+  "descripcion": "Glucosamine 1500 mg de Millenium Natural Systems, con condroitina, en sobres.\nPresentación: empaque con 30 sobres.\nComposición: glucosamina 1500 mg, condroitina 1200 mg.\nModo de uso publicado: dosis 2 veces por día.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.4,
+  "largo_cm": 15,
+  "ancho_cm": 10,
+  "alto_cm": 10,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Posible medicamento o venta bajo fórmula (artrosis); sin registro."
+ },
+ {
+  "codigo": "SIS079",
+  "incluir": false,
+  "motivo": "La imagen del candidato indica 90 cápsulas, no 60.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "SIS087",
+  "incluir": false,
+  "motivo": "El candidato es Top Collagen, otro producto.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "SIS115",
+  "incluir": false,
+  "motivo": "Los candidatos son Daily Shake sin la variedad Kids.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "SIS120",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "NAC N-Acetil Cisteína 300 mg Natural Systems x60 softgels",
+  "nombre_corto": "NAC 300mg N.Systems x60 softgels",
+  "presentacion": "Frasco x 60 softgels",
+  "tipo": "suplemento",
+  "descripcion": "NAC Natural Systems (N-Acetyl Cysteine) 300 mg, de la marca Millenium Natural Systems. Es un suplemento dietario en cápsulas blandas formulado con N-acetil cisteína.\nPresentación: 60 cápsulas blandas (softgels), para consumo diario.\nComposición por porción: N-acetil cisteína 300 mg.\nTamaño de porción: 1 cápsula blanda.\nPorciones por envase: 60 aproximadamente.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Sin registro; N-acetilcisteína puede ser medicamento, confirmar etiqueta."
+ },
+ {
+  "codigo": "JQN001",
+  "incluir": false,
+  "motivo": "Un candidato es en gotas y el otro (Adicciones Block) no declara spray.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "JQN002",
+  "incluir": false,
+  "motivo": "El candidato es en gotas (texto menciona polvo), no spray.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "JQN005",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Arthro Patique Jaquin de Francia x30 cápsulas",
+  "nombre_corto": "Arthro Patique Jaquin x30 cápsulas",
+  "presentacion": "Frasco x 30 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Arthro Patique de Jaquin: producto herbal con harpagofito (Harpagophytum procumbens).\nPresentación: 30 cápsulas.\nComposición: extracto estandarizado de harpagofito al 3% de harpagósidos.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Registro PFM sin ficha oficial; confirmar condición de venta, etiqueta y fotos."
+ },
+ {
+  "codigo": "JQN009",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "jaquin.png"
+  ],
+  "nombre": "Stomatique Jaquin de Francia x360 ml",
+  "nombre_corto": "Stomatique Jaquin 360 ml",
+  "presentacion": "Frasco x 360 ml",
+  "tipo": "alimento",
+  "descripcion": "Stomatique de Jaquin de Francia.\nPresentación: frasco por 360 ml.\nComposición: estabilizante (gel de hojas de aloe libre de aloína), caolín coloidal, humectante (glicerina), papaya, cúrcuma, viscosante (carboximetil celulosa sódica) y estabilizante (polisorbato 80).\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Registro de la tienda sin ficha oficial; confirmar etiqueta."
+ },
+ {
+  "codigo": "JQN010",
+  "incluir": false,
+  "motivo": "El candidato no declara que Cantabis x 100 ml sea aceite.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "JQN014",
+  "incluir": true,
+  "candidatos": [
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "jaquin-de-francia-productos.png"
+  ],
+  "nombre": "Cloruro de Magnesio Plus Jaquin x25 sobres",
+  "nombre_corto": "Cl. Magnesio Plus Jaquin x25 sobres",
+  "presentacion": "Caja x 25 sobres (125 g)",
+  "tipo": "desconocido",
+  "descripcion": "Cloruro de Magnesio Plus en polvo, de Jaquin de Francia.\nPresentación: 25 sobres (125 g).\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.2,
+  "largo_cm": 15,
+  "ancho_cm": 10,
+  "alto_cm": 8,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Tiendas dan registros y categorías distintos; falta composición del activo."
+ },
+ {
+  "codigo": "JQN015",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Cranbiotic Cranberry + Probióticos Jaquin x20 sobres",
+  "nombre_corto": "Cranbiotic Jaquin x20 sobres",
+  "presentacion": "20 sobres",
+  "tipo": "alimento",
+  "descripcion": "Cranbiotic (Cranberry + Probióticos) de Jaquin de Francia.\nPresentación: 20 sobres.\nComposición: mango, arándano, acaí, mora, fresas, uva, cereza acerola, probióticos y semillas de calabaza.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 8,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Existe versión NF y otra ficha dice 25 sobres; confirmar etiqueta y registro."
+ },
+ {
+  "codigo": "JQN020",
+  "incluir": true,
+  "candidatos": [
+   0,
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Echinacoccidos Jaquin de Francia x7 sobres de 15 g",
+  "nombre_corto": "Echinacoccidos Jaquin x7 sobres 15g",
+  "presentacion": "7 sobres de 15 g (105 g)",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Echinacoccidos, producto de Jaquin de Francia en sobres.\nPresentación: 7 sobres de 15 g cada uno (105 g).\nModo de uso: disolver un sobre en agua tibia o fría en la noche, durante 7 días o según criterio médico.\nConservación: en ambiente fresco y seco, a temperaturas no superiores a 30 °C.\nAdvertencias: manténgase alejado de equipos electrónicos y fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 10,
+  "ancho_cm": 8,
+  "alto_cm": 8,
+  "aprobado": true,
+  "retener_privado": "Sin composición; registro PFM sin ficha oficial y posible venta bajo fórmula."
+ },
+ {
+  "codigo": "JQN027",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "jaquin-de-francia-productos.png"
+  ],
+  "nombre": "Grifatopatique Jaquin de Francia x20 cápsulas",
+  "nombre_corto": "Grifatopatique Jaquin x20 cápsulas",
+  "presentacion": "Frasco x 20 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Grifatopatique de Jaquin de Francia.\nPresentación: frasco por 20 cápsulas.\nComposición: embrión de pato liofilizado, concentrado de frutos de cereza acerola (Malpighia glabra), propóleo en polvo, hongo shiitake y hongo maitake.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Registro de la tienda sin ficha oficial; confirmar etiqueta."
+ },
+ {
+  "codigo": "JQN044",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Saw Palmetto D3 Jaquin de Francia x60 cápsulas",
+  "nombre_corto": "Saw Palmetto D3 Jaquin x60 cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "medicamento",
+  "descripcion": "Saw Palmetto D3 de Jaquin de Francia, medicamento homeopático oficinal.\nPresentación: 60 cápsulas.\nComposición: Serenoa repens en potencia D3.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Medicamento homeopático sin registro verificado; confirmar condición de venta."
+ },
+ {
+  "codigo": "JQN050",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "ProxaQuin líquido Jaquin de Francia x500 ml",
+  "nombre_corto": "ProxaQuin Jaquin líquido 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "descripcion": "ProxaQuin de Jaquin de Francia, producto líquido.\nPresentación: 500 ml.\nConservación: bien tapado en un lugar fresco, lejos de fuentes electromagnéticas. Una vez abierto, refrigerar y procurar consumir en máximo 25 días.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "ficha_corta": true,
+  "aprobado": false,
+  "retener_privado": "La bodega no indica volumen; confirmar que sea el de 500 ml."
+ },
+ {
+  "codigo": "JQN052",
+  "incluir": false,
+  "motivo": "El candidato es de 60 cápsulas, no 50.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "JQN053",
+  "incluir": false,
+  "motivo": "Forma contradictoria: las fuentes de Recutique dicen tabletas y la bodega cápsulas; los demás son Lecutique.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "JQN054",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "jaquin-de-francia-productos.png"
+  ],
+  "nombre": "Rescate RQ7 Esencia Floral Jaquin de Francia x30 ml",
+  "nombre_corto": "Rescate RQ7 Esencia Jaquin 30 ml",
+  "presentacion": "Frasco x 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Rescate RQ7, esencia floral de Jaquin de Francia.\nPresentación: frasco por 30 ml.\nComposición: Cerasifera, Clemátide, Impaciencia, Heliantemo, Estrella de Belén, Flor de loto y Consuelda.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado; confirmar etiqueta y condición de venta."
+ }
+]

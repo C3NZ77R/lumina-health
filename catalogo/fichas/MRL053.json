@@ -1,0 +1,32 @@
+{
+  "codigo": "MRL053",
+  "nombre": "Gel Corporal Hidratante Árnica y Apitoxina Mineralin 120 g",
+  "presentacion": "Gel de 120 g",
+  "tipo": "cosmetico",
+  "registro": "NSOC40268-25CO",
+  "descripcion": "Gel corporal hidratante de árnica y apitoxina, de la marca Mineralin.\nPresentación: gel en tubo de 120 g.\nComposición declarada: árnica y apitoxina. La apitoxina es veneno de abeja.\nModo de uso: aplicar cantidad suficiente directamente sobre la piel, después del baño o a cualquier hora del día, con movimientos circulares suaves hasta que se absorba suavemente.\n\nNotificación sanitario INVIMA: NSOC40268-25CO",
+  "fuentes_descripcion": [
+    "https://www.misvitaminas.com.co/arnica-y-apitoxina-gel-120-gr-mineralin",
+    "https://tu.mineralin.com.co/producto/gel-de-arnica-y-apitoxina-120-g/",
+    "https://misnaturales.com/tienda/arnica-apitoxina-gel-120-gr-mineralin-2/",
+    "https://molinatural.com/producto/arnica-y-apitoxina-gel-120-gr-mineralin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://tu.mineralin.com.co/wp-content/uploads/2020/08/WhatsApp-Image-2026-10-29-at-6.00.23-PM-1-Photoroom.png",
+      "pagina": "https://tu.mineralin.com.co/producto/gel-de-arnica-y-apitoxina-120-g/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://cdnx.jumpseller.com/mis-vitaminas/image/73280425/_rnica_y_Apitoxina_Gel_120_gr_Mineralin.webp",
+      "pagina": "https://www.misvitaminas.com.co/arnica-y-apitoxina-gel-120-gr-mineralin"
+    }
+  ],
+  "peso_kg": 0.18,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

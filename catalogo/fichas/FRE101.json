@@ -1,0 +1,36 @@
+{
+  "codigo": "FRE101",
+  "nombre": "Hepatodren Natural Freshly x 60 Cápsulas",
+  "presentacion": "Caja x 60 cápsulas en blíster",
+  "tipo": "fitoterapeutico",
+  "registro": "PFM2026-0001977-R1",
+  "descripcion": "Hepatodren de la marca Natural Freshly, producto fitoterapéutico en cápsulas.\nPresentación: caja por 60 cápsulas en blíster.\nComposición: boldo en polvo de hojas 150 mg, cáscara sagrada en polvo de corteza 150 mg, sen en polvo de hojas 50 mg y psyllium en polvo de semillas.\nModo de uso: adultos, tomar 1 cápsula 2 veces al día.\nContraindicaciones: hipersensibilidad a alguno de los componentes, estados inflamatorios u obstructivos del tracto digestivo, apendicitis, obstrucción biliar, embarazo y lactancia.\n\nRegistro sanitario INVIMA: PFM2026-0001977-R1\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://estarbienonline.com/producto/hepatodren-drenador-hepatico-y-digestivo-natural-freshly-blister-x-60-capsulas/",
+    "https://naturalmente.com.co/producto/hepatodren-x-60-caps-caja-natural-freshly/",
+    "https://misnaturales.com/tienda/hepatodren-60-caps-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "3.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0639-hepatodren-triple-accion-60-capsulas-natural-freshly-1-caja-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/hepatodren-60-caps-natural-freshly/"
+    },
+    {
+      "archivo": "1.webp",
+      "url": "https://estarbienonline.com/wp-content/uploads/2025/07/HEPATODREN_DRENADOR_HEPATICO_Blister_x_60_Caps_7707232097671_2_1200x1200_MEDICINANATURAL_natural_freshly_3e6707af-8c16-40d2-baa8-5958975a79d7.webp",
+      "pagina": "https://estarbienonline.com/producto/hepatodren-drenador-hepatico-y-digestivo-natural-freshly-blister-x-60-capsulas/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://naturalmente.com.co/wp-content/uploads/2022/12/HEPATODREN-X-60-CAPS-CAJA-BACK.jpg",
+      "pagina": "https://naturalmente.com.co/producto/hepatodren-x-60-caps-caja-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow) | fotos: Foto 2 deja ver lote con vencimiento 08/2020."
+}

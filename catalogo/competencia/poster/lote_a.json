@@ -1,0 +1,239 @@
+[
+{
+"codigo": "BIO033",
+"bodega": "ILTRAFORCE VITAMIN C *500gr BIOPRONAT",
+"laboratorio": "Biopronat",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://www.hebevital.com.co/product/vitamina-c-zinc-biopronat-500g/"
+],
+"ficha": "catalogo/fichas/BIO033.json"
+},
+{
+"codigo": "FRE021",
+"bodega": "ARTRISAN ANTIARTRITICO-BLIST X20",
+"laboratorio": "Natural Freshly",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://www.mercadolibre.com.co/artrisan-20-capsulas-natural-freshly/up/MCOU3865910753"
+],
+"ficha": "catalogo/fichas/FRE021.json"
+},
+{
+"codigo": "FRE081",
+"bodega": "ESENCIA FLORAL EXAMEN ESTUDIANTE Fco25ml",
+"laboratorio": "Natural Freshly",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://www.mercadolibre.com.co/esencia-floral-x-25-ml-examen-estudiante-natural-freshly/up/MCOU2430295107"
+],
+"ficha": "catalogo/fichas/FRE081.json"
+},
+{
+"codigo": "FRE098",
+"bodega": "GEL ANTI ACNE Tubo x 30g",
+"laboratorio": "Natural Freshly",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://www.mercadolibre.com.co/gel-antiacne-30-gr-freshly/p/MCO39206467"
+],
+"ficha": "catalogo/fichas/FRE098.json"
+},
+{
+"codigo": "FRE151",
+"bodega": "PSYLLIUM FRESLY TARRO x 200 G",
+"laboratorio": "Natural Freshly",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://www.hebevital.com.co/product/psyllium-fibra-natural-freshly/"
+],
+"ficha": "catalogo/fichas/FRE151.json"
+},
+{
+"codigo": "FRE162",
+"bodega": "VINAGRE PLUS * 750ml",
+"laboratorio": "Natural Freshly",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://tiendanaturistavital.com/vinagres/555-vinagre-plus-natural-freshly-.html"
+],
+"ficha": "catalogo/fichas/FRE162.json"
+},
+{
+"codigo": "FRE186",
+"bodega": "CLORURO DE MAGNESIO BLISTER X 30 FRESLY",
+"laboratorio": "Natural Freshly",
+"invima": "con",
+"registro": "SD2024-0002001-R1",
+"paginas": [
+"https://ecofarma.co/producto/cloruro-de-magnesio-cx30capnatural-freshly/",
+"https://www.falabella.com.co/falabella-co/product/146396979/cloruro-de-magnesio-natural-freshly-x-30-unidades"
+],
+"ficha": "catalogo/fichas/FRE186.json"
+},
+{
+"codigo": "FRE204",
+"bodega": "BIOTINA BLISTER FRESLY *30SOF",
+"laboratorio": "Natural Freshly",
+"invima": "con",
+"registro": "SD2026-0002934-R1",
+"paginas": [
+"https://www.falabella.com.co/falabella-co/product/146083529/BIOTINA-+-VITAMINA-E-X-900MCG-NATURAL-FRESHLY"
+],
+"ficha": "catalogo/fichas/FRE204.json"
+},
+{
+"codigo": "FRE238",
+"bodega": "FUNGI REISHI GANODERMA *120gr FRESLY",
+"laboratorio": "Natural Freshly",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://www.locatelcolombia.com/7707772811645-reishi-natural-freshly-x-120g/p"
+],
+"ficha": "catalogo/fichas/FRE238.json"
+},
+{
+"codigo": "FUN005",
+"bodega": "ANTAX PROMOCION 360+170ML",
+"laboratorio": "Funat",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://www.larebajavirtual.com/antax-360-antax-170-precio-especial-120476/p"
+],
+"ficha": "catalogo/fichas/FUN005.json"
+},
+{
+"codigo": "FUN037",
+"bodega": "URIFIN VIRA VIRA GOT *60ml",
+"laboratorio": "Funat",
+"invima": "sin",
+"registro": "",
+"paginas": [
+"https://funat.co/producto/urifin-vira-vira-extracto-60-ml/",
+"https://www.misvitaminas.com.co/urifin-vira-vira-60-ml-funat"
+],
+"ficha": "catalogo/fichas/FUN037.json"
+},
+{
+"codigo": "FUN050",
+"bodega": "COLAGMIN X300 GR FUNAT",
+"laboratorio": "Funat",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://funat.co/producto/bel-colagmin-300-g/"
+],
+"ficha": "catalogo/fichas/FUN050.json"
+},
+{
+"codigo": "FUN073",
+"bodega": "ANTAX BID *240ml FUNAT",
+"laboratorio": "Funat",
+"invima": "sin_verificar",
+"registro": "",
+"paginas": [
+"https://funat.co/producto/antaxbid-240-ml/"
+],
+"ficha": "catalogo/fichas/FUN073.json"
+},
+{
+"codigo": "HTY079",
+"bodega": "SAW PALMETTO 320MG X60 SOF H.A",
+"laboratorio": "Healthy America",
+"invima": "sin",
+"registro": "",
+"paginas": [
+"https://www.locatelcolombia.com/",
+"https://drogueriaverdeynatural.com/tienda/saw-palmetto-healthy-america/",
+"https://estarbienonline.com/producto/standardized-saw-palmetto-320-mg-x-60-caps/",
+"https://www.falabella.com.co/falabella-co/product/154459869/suplemento-saw-palmetto-320mg-x-60-capsulas"
+],
+"ficha": "catalogo/fichas/HTY079.json"
+},
+{
+"codigo": "HTY089",
+"bodega": "VASCUSUR X60 SOF H.A",
+"laboratorio": "Healthy America",
+"invima": "sin",
+"registro": "",
+"paginas": [
+"https://secure.carulla.com/vascusur-healthy-america-100079769-mp/p"
+],
+"ficha": "catalogo/fichas/HTY089.json"
+},
+{
+"codigo": "JQN003",
+"bodega": "ALERHOME X30ML SPRAY",
+"laboratorio": "Jaquin",
+"invima": "sin",
+"registro": "",
+"paginas": [
+"https://misnaturales.com/tienda/alerhome-spray-30-ml-jaquin/",
+"https://www.variedadesel47.co/alerhome-frasco-x-30-ml-jaquin/",
+"https://molinatural.com/producto/alerhome-30-ml-jaquin-de-francia/",
+"https://farmawell.co/producto/alerhome-spray-30-ml-jaquin/"
+],
+"ficha": "catalogo/fichas/JQN003.json"
+},
+{
+"codigo": "JQN004",
+"bodega": "ANSIOHOME X30ML SPRAY",
+"laboratorio": "Jaquin",
+"invima": "sin",
+"registro": "",
+"paginas": [
+"https://misnaturales.com/tienda/asiohome-spray-30-ml-jaquin/",
+"https://www.variedadesel47.co/ansiohome-frasco-x-30-ml-jaquin/",
+"https://farmawell.co/producto/ansiohome-spray-30-ml-jaquin/",
+"https://www.drogueriasanjorge.com/tienda/naturales/sueno-y-descanso/ansiohome-spray-30-ml/"
+],
+"ficha": "catalogo/fichas/JQN004.json"
+},
+{
+"codigo": "JQN006",
+"bodega": "ARTRIHOME X30ML SPRAY",
+"laboratorio": "Jaquin",
+"invima": "sin",
+"registro": "",
+"paginas": [
+"https://drogueriaverdeynatural.com/tienda/artrihome-jaquin-de-francia/"
+],
+"ficha": "catalogo/fichas/JQN006.json"
+},
+{
+"codigo": "JQN028",
+"bodega": "HEPATOQUIN X30ML SPRAY",
+"laboratorio": "Jaquin",
+"invima": "sin",
+"registro": "",
+"paginas": [
+"https://jardinencantadopasto.com/producto/hepatoquin/",
+"https://misnaturales.com/tienda/hepatoquin-spray-30-ml-jaquin/",
+"https://www.variedadesel47.co/hepatoquin-frasco-x-30-ml-jaquin/",
+"https://www.drogueriasanjorge.com/tienda/naturales/digestivos/hepatoquin-gotas-30-ml/"
+],
+"ficha": "catalogo/fichas/JQN028.json"
+},
+{
+"codigo": "JQN029",
+"bodega": "HOMEDOL X30ML SPRAY",
+"laboratorio": "Jaquin",
+"invima": "sin",
+"registro": "",
+"paginas": [
+"https://misnaturales.com/tienda/homedol-spray-30-ml-jaquin/",
+"https://www.variedadesel47.co/homedol-frasco-x-30-ml-jaquin/",
+"https://farmawell.co/producto/homedol-30-ml-jaquin/",
+"https://www.drogueriasanjorge.com/tienda/naturales/control-articular/homedol-gotas-30-ml/"
+],
+"ficha": "catalogo/fichas/JQN029.json"
+}
+]

@@ -1,0 +1,473 @@
+{
+ "3QS029": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "contenido 25x30g=750g, no 500gr"
+   ],
+   [
+    2,
+    "idem, no 500gr"
+   ]
+  ]
+ },
+ "EDV025": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "flechas verdes superpuestas"
+   ]
+  ]
+ },
+ "FIT027": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "envase dice 500 g, no 100gr"
+   ]
+  ]
+ },
+ "FIT030": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "envase dice 400 g, no 100gr"
+   ]
+  ]
+ },
+ "FRE021": {
+  "frente": [
+   2
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "texto del envase redibujado/borroso"
+   ]
+  ]
+ },
+ "FRE057": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "FRE081": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "FRE098": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "FRE104": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "FRE121": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    2,
+    "tamano no confirmado (pagina sin gramos)"
+   ]
+  ]
+ },
+ "FRE151": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    2,
+    "otra marca (Fibra Vida Sanbor)"
+   ],
+   [
+    3,
+    "otra marca (Fibra Vida Sanbor)"
+   ]
+  ]
+ },
+ "FRE162": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "FRE177": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "FRE186": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [],
+  "fuera": []
+ },
+ "FRE204": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [],
+  "fuera": []
+ },
+ "FRE238": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [],
+  "fuera": []
+ },
+ "FUN005": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "FUN008": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "envase dice crema, no gel"
+   ],
+   [
+    2,
+    "envase dice crema, no gel"
+   ]
+  ]
+ },
+ "FUN037": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [],
+  "fuera": []
+ },
+ "FUN050": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [],
+  "fuera": []
+ },
+ "FUN073": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [],
+  "fuera": []
+ },
+ "FUN076": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "blister generico sin marca"
+   ]
+  ]
+ },
+ "HTY079": {
+  "frente": [
+   1,
+   2
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "JQN003": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "JQN004": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "JQN028": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "JQN029": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "JQN035": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "JQN041": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "JQN044": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otra marca (fbh), no Jaquin"
+   ]
+  ]
+ },
+ "JQN050": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "pieza con senales de IA y promesas"
+   ],
+   [
+    2,
+    "pieza con senales de IA y promesas"
+   ],
+   [
+    3,
+    "pieza con senales de IA y promesas"
+   ],
+   [
+    4,
+    "pieza con senales de IA y promesas"
+   ],
+   [
+    5,
+    "pieza con senales de IA y promesas"
+   ]
+  ]
+ },
+ "JQN052": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "imagen IA"
+   ],
+   [
+    2,
+    "render IA y 60 caps, no 50"
+   ],
+   [
+    3,
+    "imagen IA"
+   ]
+  ]
+ },
+ "JQN054": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "envase dice 20 mL, no 30"
+   ],
+   [
+    2,
+    "imagen IA con persona"
+   ],
+   [
+    3,
+    "imagen IA con persona"
+   ],
+   [
+    4,
+    "imagen IA con persona"
+   ],
+   [
+    5,
+    "imagen IA con persona"
+   ],
+   [
+    6,
+    "imagen IA/promesa"
+   ]
+  ]
+ },
+ "LED005": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [],
+  "fuera": [
+   [
+    3,
+    "pieza con promesa previene y elimina"
+   ]
+  ]
+ },
+ "LED010": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [],
+  "fuera": [
+   [
+    3,
+    "pieza con promesa previene y elimina"
+   ]
+  ]
+ },
+ "LED014": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto (magnesio+D3+calcio), sin marca Ledmar"
+   ]
+  ]
+ },
+ "LED030": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ },
+ "LED031": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [
+   5
+  ],
+  "fuera": [
+   [
+    3,
+    "promesa cancer de piel"
+   ],
+   [
+    4,
+    "duplicado menor de 5"
+   ]
+  ]
+ },
+ "LED032": {
+  "frente": [
+   1
+  ],
+  "angulo": [
+   2
+  ],
+  "poster": [],
+  "fuera": [
+   [
+    3,
+    "promesa previene cancer de piel"
+   ]
+  ]
+ },
+ "LED033": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": []
+ }
+}

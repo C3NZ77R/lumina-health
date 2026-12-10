@@ -1,0 +1,37 @@
+{
+  "codigo": "JQN045",
+  "nombre": "Pediatroquin Spray Jaquin de Francia 30 ml",
+  "presentacion": "Spray x 30 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Pediatroquin de Jaquin de Francia, producto de medicina biológica en spray, dirigido a niños a partir del primer año de edad.\nPresentación: frasco en spray de 30 ml.\nConservación: consérvese en ambiente fresco y seco, sin exponerlo a temperaturas superiores a 30 °C. Manténgase alejado de equipos electrónicos.\nAdvertencias: manténgase fuera del alcance de los niños. No utilizar en caso de hipersensibilidad a alguno de sus componentes. Administrar bajo la supervisión de un adulto.",
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/pediatroquin/",
+    "https://misnaturales.com/tienda/7802/",
+    "https://www.variedadesel47.co/pediatroquin-frasco-x-30-ml-jaquin/",
+    "https://www.naturalia.com.co/pediatroquin-30-ml-jaquin-de-francia"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2024/02/PEDIATROQUIN-30ml-JAQUIN.png",
+      "pagina": "https://jardinencantadopasto.com/producto/pediatroquin/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0866-Pediatroquin-spray-30-mL-Jaquin-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/7802/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.variedadesel47.co/wp-content/uploads/2025/12/PEDIATROQUIN-FRASCO-X-30-ML-JAQUIN.jpg",
+      "pagina": "https://www.variedadesel47.co/pediatroquin-frasco-x-30-ml-jaquin/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

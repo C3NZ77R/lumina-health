@@ -1,0 +1,37 @@
+{
+  "codigo": "FRE064",
+  "nombre": "Diuremax Natural Freshly 500 mg x30 Cápsulas",
+  "presentacion": "Blíster x 30 cápsulas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Diuremax de la marca Natural Freshly, fitoterapéutico en cápsulas de 500 mg elaborado con extractos vegetales.\nPresentación: 30 cápsulas en blíster.\nModo de uso: tomar las cápsulas de acuerdo con la dosis indicada en el empaque o según orientación de un profesional de la salud.\nAdvertencias: no exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/diuremax-30-capsulas-natural-freshly/",
+    "https://www.olimpica.com/diuremax-500-mg-caja-x-30-cap-7707232096940-985798/p",
+    "https://www.drogueriasanjorge.com/tienda/naturales/digestivos/diuremax-30-capsulas-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/DIUREMAX_BLISTER_X_30_CAPsulas-diuretico-natural-natural-freshly.webp",
+      "pagina": "https://www.hebevital.com.co/product/diuremax-30-capsulas-natural-freshly/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://olimpica.vteximg.com.br/arquivos/ids/630179/7707232096940.jpg",
+      "pagina": "https://www.olimpica.com/diuremax-500-mg-caja-x-30-cap-7707232096940-985798/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/2024/04/7707232096940-1.jpg",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/naturales/digestivos/diuremax-30-capsulas-freshly/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

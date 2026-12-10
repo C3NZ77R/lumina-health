@@ -1,0 +1,52 @@
+{
+  "codigo": "BOT027",
+  "nombre": "Crema Dental Dentifresh Menta Botanitas 85 g",
+  "presentacion": "Tubo x 85 g",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Dentifresh es una crema dental sabor menta de la marca Botanitas, para la limpieza bucal diaria con sensación de frescura.\nPresentación: tubo por 85 g.\nComposición: fluoruro de sodio (calculado como flúor 0,14 %), glicerina, sorbitol, propilenglicol, dióxido de titanio, carboximetilcelulosa, alantoína y extractos de manzanilla, caléndula y salvia.\nModo de uso: aplicar crema dental sobre el cepillo y cepillar los dientes durante 2 a 3 minutos, al menos tres veces al día.\nAdvertencias: evitar ingerir. Si ocurre irritación, suspender y consultar a un profesional de la salud.",
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/crema-de-dental-85g/",
+    "https://ecofarma.co/producto/botanitas-crema-dental-dentifresh-menta-tx85g-salviacalendulamanzanilla-medick-sas-medick/",
+    "https://drogueriaverdeynatural.com/tienda/dentifresh-85-gr-botanitas/",
+    "https://botanitas.com/products/dentifresh-85g"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/05/crema-dientes.jpg",
+      "pagina": "https://jardinencantadopasto.com/producto/crema-de-dental-85g/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/05/image-37-scaled-7.jpg",
+      "pagina": "https://jardinencantadopasto.com/producto/crema-de-dental-85g/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/05/image-38-scaled-7.jpg",
+      "pagina": "https://jardinencantadopasto.com/producto/crema-de-dental-85g/"
+    },
+    {
+      "archivo": "4.webp",
+      "url": "https://ecofarma.co/wp-content/uploads/2026/05/BOTANITAS-CREMA-DENTAL-DENTIFRESH-MENTA-TX85G-SALVIACALENDULAMANZANILLA-MEDICK-SAS-MEDICK.webp",
+      "pagina": "https://ecofarma.co/producto/botanitas-crema-dental-dentifresh-menta-tx85g-salviacalendulamanzanilla-medick-sas-medick/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/24.jpg",
+      "pagina": "https://botanitas.com/products/dentifresh-85g"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/25.jpg",
+      "pagina": "https://botanitas.com/products/dentifresh-85g"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 18,
+  "ancho_cm": 5,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

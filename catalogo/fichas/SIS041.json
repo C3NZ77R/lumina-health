@@ -1,0 +1,53 @@
+{
+  "codigo": "SIS041",
+  "nombre": "Mitrum Vit Millenium Natural Systems x 120 Softgels",
+  "presentacion": "Frasco x 120 softgels",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Mitrum Vit es un suplemento dietario multivitamínico y multimineral en cápsulas blandas, de la marca Millenium Natural Systems.\nPresentación: frasco por 120 softgels.\nComposición: fórmula de multivitaminas y minerales, formulada para complementar la alimentación diaria.\nModo de uso: tomar la dosis recomendada en el envase, preferiblemente con alimentos.\nAdvertencias: No consumir en estado de embarazo y lactancia. Mantener fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-mitrum-vit-120-softgels-mns/",
+    "https://jardinencantadopasto.com/producto/multivitaminico-mitrum-vit-120-softgels/",
+    "https://www.hebevital.com.co/product/mitrum-vit-millenium-natural-systems-120-softgels-multivitaminico-para-energia-y-bienestar/",
+    "https://naturistaacosta.com/producto/mitrum-vit-multivitaminico-millenium-natural-systems-120-capsulas/",
+    "https://drogueriaverdeynatural.com/tienda/mitrum-vit-natural-systems/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Mitrumvit-x-120-Softgels-vista-frontal.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-mitrum-vit-120-softgels-mns/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Mitrumvit-x-120-Softgels-vista-posterior.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-mitrum-vit-120-softgels-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-08-12-at-8.44.12-AM.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/multivitaminico-mitrum-vit-120-softgels/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-08-12-at-8.44.12-AM-1.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/multivitaminico-mitrum-vit-120-softgels/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/09/WhatsApp-Image-2026-08-12-at-8.44.12-AM-2.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/multivitaminico-mitrum-vit-120-softgels/"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2026/01/Mitrum-Vit-Millenium-Natural-Systems-120-Softgels.jpg",
+      "pagina": "https://www.hebevital.com.co/product/mitrum-vit-millenium-natural-systems-120-softgels-multivitaminico-para-energia-y-bienestar/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

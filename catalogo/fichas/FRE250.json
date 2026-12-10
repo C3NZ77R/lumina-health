@@ -1,0 +1,25 @@
+{
+  "codigo": "FRE250",
+  "nombre": "Pilopront Freshly For Woman x 60 Cápsulas",
+  "presentacion": "60 cápsulas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Pilopront For Woman de la marca Freshly, clasificado por la fuente como suplemento dietario.\nPresentación: 60 cápsulas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.olimpica.com/pilopront-for-woman-frasco-x-60-cap-7707232097480-974799/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://olimpica.vteximg.com.br/arquivos/ids/629723/7707232097480.jpg",
+      "pagina": "https://www.olimpica.com/pilopront-for-woman-frasco-x-60-cap-7707232097480-974799/p"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

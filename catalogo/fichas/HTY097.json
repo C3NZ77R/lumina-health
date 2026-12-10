@@ -1,0 +1,34 @@
+{
+  "codigo": "HTY097",
+  "nombre": "Vitamina E 1000 UI con Selenio Healthy America x 100",
+  "presentacion": "100 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Suplemento dietario en cápsulas blandas de vitamina E 1.000 UI con selenio de la marca Healthy America.\nPresentación: 100 cápsulas blandas.\nComposición por cápsula blanda: vitamina E (como alfa-tocoferol acetato) 1.000 UI; selenio (como levadura de selenio) 20 mcg.\nModo de uso: solo adultos. Tomar 1 cápsula blanda al día con la comida principal. No tomar dentro de la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\nAdvertencias: Puede causar hipersensibilidad. No consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/vit-e-1-000-vitamin-e-1000-iu-with-selenium-100-softgels"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1159-1_VITAMIN_E_1000_IU_WITH_SELENIUM_X100_-_VITAMINA_E.jpg",
+      "pagina": "https://healthy-america.com.co/products/vit-e-1-000-vitamin-e-1000-iu-with-selenium-100-softgels"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1159-2_VITAMIN_E_1000_IU_WITH_SELENIUM_X100_-_VITAMINA_E.jpg",
+      "pagina": "https://healthy-america.com.co/products/vit-e-1-000-vitamin-e-1000-iu-with-selenium-100-softgels"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1159-3_VITAMIN_E_1000_IU_WITH_SELENIUM_X100_-_VITAMINA_E.jpg",
+      "pagina": "https://healthy-america.com.co/products/vit-e-1-000-vitamin-e-1000-iu-with-selenium-100-softgels"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

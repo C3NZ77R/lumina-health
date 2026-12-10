@@ -1,0 +1,35 @@
+{
+  "codigo": "FRE051",
+  "nombre": "Crema de Caléndula Natural Freshly 60 g",
+  "presentacion": "Crema tópica, pote de 60 g",
+  "tipo": "fitoterapeutico",
+  "registro": "PFT2023-0002211-R1",
+  "descripcion": "Crema de Caléndula de la marca Natural Freshly, crema de uso tópico a base de extracto de caléndula.\nPresentación: pote de 60 g.\nComposición: extracto de flores de caléndula.\nCaracterísticas: textura ligera y de rápida absorción.\nModo de uso: aplicar una pequeña cantidad sobre la piel limpia y seca, masajear suavemente hasta su completa absorción y repetir 2 o 3 veces al día según necesidad.\n\nRegistro sanitario INVIMA: PFT2023-0002211-R1\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/crema-calendula-natural-freshly/",
+    "https://molinatural.com/producto/calendula-crema-60-gr-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/193043/7707232090191.png",
+      "pagina": "https://www.locatelcolombia.com/7707232090191-crema-de-calendula-pote-x-60gr-1/p"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/CREMA_CALENDULA_X_60_GR_natural-freshly-antiinflamatoria.webp",
+      "pagina": "https://www.hebevital.com.co/product/crema-calendula-natural-freshly/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/Calendula-crema-Freshly.jpg",
+      "pagina": "https://molinatural.com/producto/calendula-crema-60-gr-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 6,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

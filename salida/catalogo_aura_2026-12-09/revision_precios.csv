@@ -1,0 +1,251 @@
+seccion;sub;id;sku;nombre;costo;mayor;detal;pvp;margen_detal;margen_mayor;sugerido_dropi;disponibilidad;existencia_bodega
+Capilar;Shampoo;2365904;LIS022;Shampo Biosil Anticaida x425ml Lissia;13000;16000;19900;31900;0.531;0.231;31900;Bajo pedido;-29
+Capilar;Shampoo;2366009;LIS128;Shampo Canabis x425ml Lissia;12200;15200;18900;30900;0.549;0.246;30900;Disponible;
+Capilar;Shampoo;2366011;LIS130;Shampo Canabis x850ml Lissia;17000;20000;25900;35900;0.524;0.176;35900;Disponible;
+Capilar;Shampoo;2365907;LIS025;Shampo Cannabis x850ml Lissia;14000;17000;21900;32900;0.564;0.214;32900;Últimas 7 u.;7
+Capilar;Shampoo;2365989;LIS108;Shampo Color Care x 425ml Lissia;12800;15800;19900;30900;0.555;0.234;30900;Últimas 2 u.;2
+Capilar;Shampoo;2365913;LIS031;Shampo Jengibre&miel x425ml Lissia;11200;14200;16900;29900;0.509;0.268;29900;Bajo pedido;-24
+Capilar;Shampoo;2365961;LIS080;Shampo Ker-colg-sab x 425ml Lissia;12200;15200;18900;30900;0.549;0.246;30900;Disponible;60
+Capilar;Shampoo;2365914;LIS032;Shampo Keratina x560ml Lissia;17800;20800;26900;35900;0.511;0.169;35900;Bajo pedido;-14
+Capilar;Shampoo;2366000;LIS119;Shampoo Ajo y Biotina Lissia x 425 ml;12200;15200;18900;30900;0.549;0.246;30900;Disponible;
+Capilar;Shampoo;2365906;LIS024;Shampoo Argán y Sábila x 425 ml;11200;14200;16900;29900;0.509;0.268;29900;Bajo pedido;-21
+Capilar;Shampoo;2365908;LIS026;Shampoo Cebolla y Biotina x 425 ml;12200;15200;18900;30900;0.549;0.246;30900;Disponible;156
+Capilar;Shampoo;2365903;LIS021;Shampoo Cebolla y Biotina x 850 ml;18000;21000;27900;36900;0.55;0.167;36900;Disponible;23
+Capilar;Shampoo;2365909;LIS027;Shampoo Control Caspa x 425 ml;11000;14000;16900;29900;0.536;0.273;29900;Últimas 3 u.;3
+Capilar;Shampoo;2365910;LIS028;Shampoo Crece Pelo x 425 ml;15500;18500;23900;33900;0.542;0.194;33900;Últimas 8 u.;8
+Capilar;Shampoo;2365911;LIS029;Shampoo Embrión de Pato x 425 ml;13000;16000;19900;31900;0.531;0.231;31900;Últimas 6 u.;6
+Capilar;Shampoo;2365912;LIS030;Shampoo Equino x 425 ml;13000;16000;19900;31900;0.531;0.231;31900;Disponible;38
+Capilar;Shampoo;2364997;BOT051;Shampoo Estim Reforce x400ml Botanitas;33200;36200;49900;62900;0.503;0.09;51900;Disponible;
+Capilar;Shampoo;2365992;LIS111;Shampoo Hidroxidil Liposomas 425 ml;16000;19000;24900;34900;0.556;0.188;34900;Disponible;
+Capilar;Shampoo;2365966;LIS085;Shampoo Keratina Colágeno Sábila 425ml;12200;15200;18900;30900;0.549;0.246;30900;Bajo pedido;-41
+Capilar;Shampoo;2365990;LIS109;Shampoo La Bomba 12 Óleos 425 ml;12200;15200;18900;30900;0.549;0.246;30900;Disponible;
+Capilar;Shampoo;2365915;LIS033;Shampoo Mano de Res x 425 ml;13000;16000;19900;31900;0.531;0.231;31900;Disponible;13
+Capilar;Shampoo;2366003;LIS122;Shampoo para Niños Baby Puchini 750 ml;13000;16000;19900;31900;0.531;0.231;31900;Disponible;
+Capilar;Shampoo;2365916;LIS034;Shampoo Petroleo x425ml Lissia;12000;15000;18900;30900;0.575;0.25;30900;Bajo pedido;-9
+Capilar;Shampoo;2366010;LIS129;Shampoo Romero y Quina Lissia x 425 ml;12200;15200;18900;30900;0.549;0.246;30900;Disponible;
+Capilar;Shampoo;2365991;LIS110;Shampoo Ácido Hialurónico 425 ml;12200;15200;18900;30900;0.549;0.246;30900;Disponible;
+Capilar;Shampoo;2365905;LIS023;Sobre Shampo Biosil Anti x90ml Lissia;3200;6200;6900;21900;1.156;0.938;21900;Últimas 5 u.;5
+Capilar;Bálsamos y acondicionadores;2365960;LIS079;Acond Kerat-colg-sab x 425ml Lissia;12200;15200;18900;30900;0.549;0.246;30900;Bajo pedido;0
+Capilar;Bálsamos y acondicionadores;2365889;LIS004;Acond Keratina x560ml Lissia;16500;19500;24900;34900;0.509;0.182;34900;Bajo pedido;-10
+Capilar;Bálsamos y acondicionadores;2365965;LIS084;Acondic Sabila x 425 Lissia;12200;15200;18900;30900;0.549;0.246;30900;Bajo pedido;-3
+Capilar;Bálsamos y acondicionadores;2365994;LIS113;Balsamo Acido Hialuronuco x425ml Lissia;12200;15200;18900;30900;0.549;0.246;30900;Disponible;
+Capilar;Bálsamos y acondicionadores;2365997;LIS116;Balsamo Ajo Biotina x425ml Lissia;12200;15200;18900;30900;0.549;0.246;30900;Disponible;94
+Capilar;Bálsamos y acondicionadores;2365993;LIS112;Balsamo Bomba 12 Oleos x425ml Lissia;12200;15200;18900;30900;0.549;0.246;30900;Disponible;
+Capilar;Bálsamos y acondicionadores;2365958;LIS077;Balsamo Cebolla x 425ml Lissia;12200;15200;18900;30900;0.549;0.246;30900;Disponible;30
+Capilar;Bálsamos y acondicionadores;2365982;LIS101;Balsamo Crece Pelo x 425ml Lissia;13000;16000;19900;31900;0.531;0.231;31900;Disponible;
+Capilar;Bálsamos y acondicionadores;2365891;LIS006;Balsamo Equino x425ml Lissia;13000;16000;19900;31900;0.531;0.231;31900;Disponible;135
+Capilar;Bálsamos y acondicionadores;2365890;LIS005;Bálsamo Embrión de Pato Lissia 425 ml;13000;16000;19900;31900;0.531;0.231;31900;Últimas 5 u.;5
+Capilar;Bálsamos y acondicionadores;2365892;LIS007;Bálsamo Mano de Res Lissia 425 ml;13000;16000;19900;31900;0.531;0.231;31900;Disponible;42
+Capilar;Tratamientos, mascarillas y peinado;2365893;LIS008;Cera Moldeadora Lissia 260 g;16000;19000;24900;34900;0.556;0.188;34900;Últimas 3 u.;3
+Capilar;Tratamientos, mascarillas y peinado;2365896;LIS012;Crema Peinar Acido x260ml Lissia;11500;14500;17900;29900;0.557;0.261;29900;Últimas 7 u.;7
+Capilar;Tratamientos, mascarillas y peinado;2365897;LIS013;Crema Peinar Ajo y Biotina 290 ml;11500;14500;17900;29900;0.557;0.261;29900;Últimas 8 u.;8
+Capilar;Tratamientos, mascarillas y peinado;2365962;LIS081;Repolarizante en Frío 260 ml;7000;10000;11900;25900;0.7;0.429;25900;Bajo pedido;0
+Capilar;Tratamientos, mascarillas y peinado;2366013;LIS132;Sobre Mascarilla Capilar x90gr Lissia;3500;6500;7900;21900;1.257;0.857;21900;Bajo pedido;0
+Capilar;Tratamientos, mascarillas y peinado;2365963;LIS082;Sobre Tratam Biosil x 90gr Lissia;5200;8200;9900;23900;0.904;0.577;23900;Disponible;75
+Capilar;Tratamientos, mascarillas y peinado;2365959;LIS078;Sobre Tratam Capilar x 90gr Lissia;2300;5300;5900;20900;1.565;1.304;20900;Bajo pedido;-191
+Capilar;Tratamientos, mascarillas y peinado;2365988;LIS107;Sobre Tratamiento Fijador x 90gr Lissia;5000;8000;8900;23900;0.78;0.6;23900;Disponible;
+Capilar;Tratamientos, mascarillas y peinado;2366006;LIS125;Tratamiento Ajo Biotina x260gr Lissia;11000;14000;16900;29900;0.536;0.273;29900;Disponible;
+Capilar;Tratamientos, mascarillas y peinado;2365954;LIS072;Tratamiento Biosil x260ml Lissia;14500;17500;21900;32900;0.51;0.207;32900;Bajo pedido;-14
+Capilar;Tratamientos, mascarillas y peinado;2365978;LIS097;Tratamiento Capilar x 260ml Lissia;10000;13000;15900;28900;0.59;0.3;28900;Bajo pedido;-3
+Capilar;Tratamientos, mascarillas y peinado;2365983;LIS102;Tratamiento Crece Pelo x 490gr Lissia;23000;26000;34900;41900;0.517;0.13;41900;Disponible;
+Capilar;Tratamientos, mascarillas y peinado;2365955;LIS074;Tratamiento de Cebolla x260ml Lissia;12000;15000;18900;30900;0.575;0.25;30900;Últimas 2 u.;2
+Capilar;Tratamientos, mascarillas y peinado;2365956;LIS075;Tratamiento Embrión de Pato 260 ml;12000;15000;18900;30900;0.575;0.25;30900;Bajo pedido;-13
+Capilar;Tratamientos, mascarillas y peinado;2365957;LIS076;Tratamiento Keratina y Silicona 560 ml;18000;21000;27900;36900;0.55;0.167;36900;Disponible;30
+Capilar;Ampollas capilares;;COS027;Ampolla Capilar Anticaída · caja;36000;41000;54900;68900;0.525;0.139;61900;Últimas 5 u.;5
+Capilar;Ampollas capilares;;COS024;Ampolla Capilar Embrión de Pato · caja;37500;42500;56900;71900;0.517;0.133;63900;Disponible;24
+Capilar;Ampollas capilares;;COS026;Ampolla Capilar Ortiga · caja;37500;42500;56900;71900;0.517;0.133;63900;Disponible;32
+Capilar;Ampollas capilares;;COS023;Ampolla Capilar Placenta de Ovejo · caja;37500;42500;56900;71900;0.517;0.133;63900;Disponible;40
+Capilar;Ampollas capilares;;COS022;Ampolla Capilar Placenta · caja;37500;42500;56900;71900;0.517;0.133;63900;Disponible;40
+Capilar;Ampollas capilares;;COS025;Ampolla Capilar Semillas de Lino · caja;37500;42500;56900;71900;0.517;0.133;63900;Disponible;19
+Capilar;Ampollas capilares;;COS028;Ampolla Capilar Vitamina E · caja;37500;42500;56900;71900;0.517;0.133;63900;Disponible;39
+Capilar;Ampollas capilares;;LIS138;Ampolla Cebolla + Aminoácidos + Romero Lissia · caja;42000;47000;63900;79900;0.521;0.119;71900;Últimas 4 u.;4
+Capilar;Ampollas capilares;;LIS135;Ampolla Romero + Centella Lissia · caja;42000;47000;63900;79900;0.521;0.119;71900;Últimas 7 u.;7
+Capilar;Ampollas capilares;;LIS136;Ampolla Romero + Keratina + Biotina Lissia · caja;42000;47000;63900;79900;0.521;0.119;71900;Últimas 8 u.;8
+Capilar;Ampollas capilares;;LIS137;Ampolla Romero + Miel Lissia · caja;42000;47000;63900;79900;0.521;0.119;71900;Últimas 7 u.;7
+Capilar;Tónicos y aceites capilares;2365745;LIS001;Aceite Almendras y Semillas Uva 115 ml;8100;11100;12900;26900;0.593;0.37;26900;Disponible;80
+Capilar;Tónicos y aceites capilares;2365979;LIS098;Aceite de Cebolla y Biotina 115 ml;8700;11700;13900;26900;0.598;0.345;26900;Disponible;
+Capilar;Tónicos y aceites capilares;2365887;LIS002;Aceite de Coco Lissia 115 ml;7100;10100;11900;25900;0.676;0.423;25900;Disponible;231
+Capilar;Tónicos y aceites capilares;2364738;FRE228;Aceite de Ricino Freshly 50ml;14500;17500;21900;32900;0.51;0.207;32900;Disponible;
+Capilar;Tónicos y aceites capilares;2365995;LIS114;Aceite de Romero Lissia 115 ml;8700;11700;13900;26900;0.598;0.345;26900;Disponible;87
+Capilar;Tónicos y aceites capilares;2365888;LIS003;Aceite Mano de Res Lissia 115 ml;8700;11700;13900;26900;0.598;0.345;26900;Disponible;176
+Capilar;Tónicos y aceites capilares;2364651;FRE011;Aceite Mano de Res N. Freshly 240 ml;18500;21500;27900;36900;0.508;0.162;36900;Disponible;
+Capilar;Tónicos y aceites capilares;2365987;LIS106;Aceite Recino Pestañina Ligne Lissia;6800;9800;10900;24900;0.603;0.441;24900;Disponible;
+Capilar;Tónicos y aceites capilares;2365968;LIS087;Aceite Recino x 27ml Lissia;7600;10600;11900;25900;0.566;0.395;25900;Disponible;23
+Capilar;Tónicos y aceites capilares;2365163;FRE251;Pilopront Herbal Tonico x150ml Freshly;20000;23000;30900;38900;0.545;0.15;38900;Disponible;
+Capilar;Tónicos y aceites capilares;2363611;SIS049;Renew Hair Argan N.Systems x 60 Cap;45500;48500;66900;83900;0.47;0.066;67900;Disponible;
+Capilar;Tónicos y aceites capilares;2364996;BOT050;Tonico Regen Capilar x100ml Botanitas;29000;32000;43900;54900;0.514;0.103;47900;Disponible;
+Capilar;Tintes y color;2365964;LIS083;Ablandador Canas x 12 Sob Lissia;6000;9000;9900;24900;0.65;0.5;24900;Última unidad;1
+Capilar;Tintes y color;2365999;LIS118;Tinte 5 Minutos Castaño x20gr Lissia;4200;7200;8900;22900;1.119;0.714;22900;Disponible;245
+Capilar;Tintes y color;2366012;LIS131;Tinte 5 Minutos Chocolate x20gr Lissia;4200;7200;8900;22900;1.119;0.714;22900;Disponible;237
+Capilar;Tintes y color;2365998;LIS117;Tinte 5 Minutos Negro x20gr Lissia;4200;7200;8900;22900;1.119;0.714;22900;Disponible;198
+Capilar;Tintes y color;2365940;LIS058;Tinte en Crema Chocolate Mediano 7-7;9000;12000;13900;27900;0.544;0.333;27900;Últimas 3 u.;3
+Capilar;Tintes y color;2365948;LIS066;Tinte en Crema Rojo Cobrizo 8-43 Lissia;9000;12000;13900;27900;0.544;0.333;27900;Últimas 6 u.;6
+Capilar;Tintes y color;2365931;LIS049;Tinte en Crema Rojo Pasión 6-4 Lissia;9000;12000;13900;27900;0.544;0.333;27900;Bajo pedido;-2
+Capilar;Tintes y color;2365943;LIS061;Tinte en Crema Rubio Claro Gris 8-1;9000;12000;13900;27900;0.544;0.333;27900;Bajo pedido;-3
+Capilar;Tintes y color;2365942;LIS060;Tinte en Crema Rubio Claro Natural 8-0;9000;12000;13900;27900;0.544;0.333;27900;Últimas 10 u.;10
+Capilar;Tintes y color;2365933;LIS051;Tinte en Crema Rubio Oscuro Caoba 6-5;9000;12000;13900;27900;0.544;0.333;27900;Últimas 3 u.;3
+Capilar;Tintes y color;2365927;LIS045;Tinte en Crema Rubio Oscuro Natural 6-0;9000;12000;13900;27900;0.544;0.333;27900;Disponible;24
+Capilar;Tintes y color;2365953;LIS071;Tinte Extra Claro Mate Verdemar 9-2;9000;12000;13900;27900;0.544;0.333;27900;Bajo pedido;-16
+Capilar;Tintes y color;2365939;LIS057;Tinte Rubio Avellana Brillante 7-3;9000;12000;13900;27900;0.544;0.333;27900;Últimas 6 u.;6
+Capilar;Tintes y color;2365944;LIS062;Tinte Rubio Ceniza Gris Muy Prof. 8-11;9000;12000;13900;27900;0.544;0.333;27900;Bajo pedido;-6
+Capilar;Tintes y color;2365946;LIS064;Tinte Rubio Claro Dorado Brillante 8-3;9000;12000;13900;27900;0.544;0.333;27900;Bajo pedido;-12
+Capilar;Tintes y color;2365950;LIS068;Tinte Rubio Claro Marrón Cacao 8-7;9000;12000;13900;27900;0.544;0.333;27900;Bajo pedido;-1
+Capilar;Tintes y color;2365945;LIS063;Tinte Rubio Claro Mate Verdemar 8-2;9000;12000;13900;27900;0.544;0.333;27900;Bajo pedido;-4
+Capilar;Tintes y color;2365947;LIS065;Tinte Rubio Claro Rojo Rubí 8-4;9000;12000;13900;27900;0.544;0.333;27900;Últimas 2 u.;2
+Capilar;Tintes y color;2365952;LIS070;Tinte Rubio Extra Claro Gris 9-1;9000;12000;13900;27900;0.544;0.333;27900;Bajo pedido;-6
+Capilar;Tintes y color;2365938;LIS056;Tinte Rubio Mediano Mate Verdemar 7-2;9000;12000;13900;27900;0.544;0.333;27900;Bajo pedido;-3
+Capilar;Tintes y color;2365936;LIS054;Tinte Rubio Mediano Natural 7-0;9000;12000;13900;27900;0.544;0.333;27900;Disponible;49
+Capilar;Tintes y color;2365937;LIS055;Tinte Rubio Medio Ceniza Gris 7-1;9000;12000;13900;27900;0.544;0.333;27900;Bajo pedido;-3
+Capilar;Tintes y color;2365941;LIS059;Tinte Rubio Medio Marrón Intenso 7-77;9000;12000;13900;27900;0.544;0.333;27900;Disponible;13
+Capilar;Tintes y color;2365951;LIS069;Tinte Rubio Muy Claro Natural 9-0;9000;12000;13900;27900;0.544;0.333;27900;Bajo pedido;-3
+Capilar;Tintes y color;2365930;LIS048;Tinte Rubio Oscuro Dorado Brillante 6-3;9000;12000;13900;27900;0.544;0.333;27900;Últimas 8 u.;8
+Capilar;Tintes y color;2365934;LIS052;Tinte Rubio Oscuro Marrón Cacao 6-7;9000;12000;13900;27900;0.544;0.333;27900;Disponible;25
+Capilar;Tintes y color;2365932;LIS050;Tinte Rubio Oscuro Rojizo Caoba 6-45;9000;12000;13900;27900;0.544;0.333;27900;Disponible;13
+Capilar;Tintes y color;2366007;LIS126;Tinte Sin Amon 9-0 Lissia;12000;15000;18900;30900;0.575;0.25;30900;Disponible;
+Capilar;Tintes y color;2365975;LIS094;Tinte Sin Amon. 7-3 Rubio Medio Dorado;12000;15000;18900;30900;0.575;0.25;30900;Disponible;
+Capilar;Tintes y color;2365967;LIS086;Tinte Sin Amoníaco 1-0 Onix;12000;15000;18900;30900;0.575;0.25;30900;Disponible;26
+Capilar;Tintes y color;2365969;LIS088;Tinte Sin Amoníaco 3-0 Castaño Oscuro;12000;15000;18900;30900;0.575;0.25;30900;Disponible;32
+Capilar;Tintes y color;2365970;LIS089;Tinte Sin Amoníaco 4-0 Castaño Medio;12000;15000;18900;30900;0.575;0.25;30900;Disponible;16
+Capilar;Tintes y color;2365971;LIS090;Tinte Sin Amoníaco 5-0 Castaño Claro;12000;15000;18900;30900;0.575;0.25;30900;Disponible;14
+Capilar;Tintes y color;2365977;LIS096;Tinte Sin Amoníaco 5-7 Chocolate Malva;12000;15000;18900;30900;0.575;0.25;30900;Disponible;
+Capilar;Tintes y color;2365980;LIS099;Tinte Sin Amoníaco 6-0 Rubio Oscuro;12000;15000;18900;30900;0.575;0.25;30900;Disponible;
+Capilar;Tintes y color;2365973;LIS092;Tinte Sin Amoníaco 6-2 Rubio Osc. Mate;12000;15000;18900;30900;0.575;0.25;30900;Disponible;25
+Capilar;Tintes y color;2365981;LIS100;Tinte Sin Amoníaco 7-0 Rubio Medio;12000;15000;18900;30900;0.575;0.25;30900;Disponible;
+Capilar;Tintes y color;2365976;LIS095;Tinte Sin Amoníaco 7-44 Rojo Fuego;12000;15000;18900;30900;0.575;0.25;30900;Disponible;
+Capilar;Tintes y color;2365972;LIS091;Tinte Sin Amoníaco 8-0 Rubio Claro;12000;15000;18900;30900;0.575;0.25;30900;Últimas 11 u.;11
+Capilar;Tintes y color;2365974;LIS093;Tinte Sin Amoníaco 8-2 Rubio Claro Mate;12000;15000;18900;30900;0.575;0.25;30900;Disponible;
+Capilar;Tintes y color;2365917;LIS035;Tintes 1-0 Lissia;9000;12000;13900;27900;0.544;0.333;27900;Disponible;226
+Capilar;Tintes y color;2365918;LIS036;Tintes 1-1 Lissia;9000;12000;13900;27900;0.544;0.333;27900;Disponible;12
+Capilar;Tintes y color;2365919;LIS037;Tintes 1-6 Lissia;9000;12000;13900;27900;0.544;0.333;27900;Bajo pedido;-14
+Capilar;Tintes y color;2365920;LIS038;Tintes 3-0 Lissia;9000;12000;13900;27900;0.544;0.333;27900;Disponible;56
+Capilar;Tintes y color;2365921;LIS039;Tintes 4-0 Lissia;9000;12000;13900;27900;0.544;0.333;27900;Últimas 10 u.;10
+Capilar;Tintes y color;2365922;LIS040;Tintes 4-64 Lissia;9000;12000;13900;27900;0.544;0.333;27900;Bajo pedido;-6
+Capilar;Tintes y color;2365923;LIS041;Tintes 5-0 Lissia;9000;12000;13900;27900;0.544;0.333;27900;Disponible;49
+Capilar;Tintes y color;2365924;LIS042;Tintes 5-4 Lissia;9000;12000;13900;27900;0.544;0.333;27900;Últimas 5 u.;5
+Capilar;Tintes y color;2365925;LIS043;Tintes 5-5 Lissia;9000;12000;13900;27900;0.544;0.333;27900;Disponible;16
+Capilar;Tintes y color;2365926;LIS044;Tintes 5-7 Lissia;9000;12000;13900;27900;0.544;0.333;27900;Disponible;19
+Capilar;Tintes y color;2365928;LIS046;Tintes 6-1 Lissia;9000;12000;13900;27900;0.544;0.333;27900;Bajo pedido;0
+Capilar;Tintes y color;2365929;LIS047;Tintes 6-2 Lissia;9000;12000;13900;27900;0.544;0.333;27900;Bajo pedido;-14
+Capilar;Tintes y color;2365935;LIS053;Tintes 6-74 Lissia;9000;12000;13900;27900;0.544;0.333;27900;Bajo pedido;-38
+Capilar;Tintes y color;2365949;LIS067;Tintes 8-46 Lissia;9000;12000;13900;27900;0.544;0.333;27900;Disponible;15
+Skincare;Sérums faciales en aplicaciones;2363765;SIS001;Aloe y Vitamina E N.Systems x 60 Cap;38400;41400;55900;69900;0.456;0.078;56900;Disponible;98
+Skincare;Sérums faciales en aplicaciones;2364989;BOT037;Aplicacion Colageno + Vit x15 Botanitas;15500;18500;23900;33900;0.542;0.194;33900;Disponible;
+Skincare;Sérums faciales en aplicaciones;2364986;BOT035;Aplicacion Vit E + Aloe x15 Botanitas;16600;19600;24900;34900;0.5;0.181;34900;Disponible;
+Skincare;Sérums faciales en aplicaciones;2363614;SIS078;Face Lift Hialurónico N.Systems x60 Cap;66000;69000;95900;119900;0.453;0.045;85900;Disponible;26
+Skincare;Sérums faciales en aplicaciones;2364910;SIS046;Radiant Skin Vit C MNS x30 Caps;42500;45500;61900;77900;0.456;0.071;60900;Bajo pedido;-6
+Skincare;Sérums faciales en aplicaciones;2363772;SIS050;Retinol y Q10 N.Systems x 60 Cap;46500;49500;67900;84900;0.46;0.065;67700;Últimas 4 u.;4
+Skincare;Sérums faciales en aplicaciones;2365452;SIS112;Softy y Young x60 Aplic N.Systems;44700;47700;64900;81900;0.452;0.067;65900;Disponible;
+Skincare;Sérums faciales en aplicaciones;2363610;SIS047;Sérum Vitamina C N.Systems x 60 Cap;53000;56000;76900;96900;0.451;0.057;78900;Bajo pedido;-1
+Skincare;Sérums faciales en aplicaciones;2363622;SIS114;Wrinkle Out N.Systems x 60 Cap;51400;54400;74900;93900;0.457;0.058;75900;Disponible;
+Skincare;Cuidado facial;2363720;FUN079;Aceite de Rosa Mosqueta Funat x 10 ml;29000;32000;43900;54900;0.514;0.103;47900;Disponible;
+Skincare;Cuidado facial;2363713;FUN036;Aceite de Tea Tree Funat x 10 ml;32200;35200;48900;61900;0.519;0.093;50900;Disponible;
+Skincare;Cuidado facial;2365986;LIS105;Agua de Rosas Facial x 240ml Lissia;6000;9000;9900;24900;0.65;0.5;24900;Disponible;
+Skincare;Cuidado facial;2365846;LED006;Ara Dia Pote x60 gr Arawak;28000;31000;42900;53900;0.532;0.107;46900;Disponible;
+Skincare;Cuidado facial;2365845;LED005;Arawak Antiedad Pote x60 gr;35000;38000;52900;66900;0.511;0.086;53900;Disponible;
+Skincare;Cuidado facial;2365844;LED004;Arawak Antiedad x12 Sachet;22000;25000;33900;40900;0.541;0.136;40900;Disponible;
+Skincare;Cuidado facial;2365848;LED009;Arawak Despig Manos x12 Sachet;19000;22000;28900;37900;0.521;0.158;37900;Disponible;
+Skincare;Cuidado facial;2365849;LED010;Arawak Despig Noche Pote x60 gr;35000;38000;52900;66900;0.511;0.086;53900;Disponible;
+Skincare;Cuidado facial;2365850;LED011;Arawak Despig Noche x12 Sachet;25000;28000;37900;43900;0.516;0.12;43900;Disponible;
+Skincare;Cuidado facial;2365855;LED012;Arawak Limp Profunda Pote x50 gr;13500;16500;20900;31900;0.548;0.222;31900;Disponible;
+Skincare;Cuidado facial;2365847;LED008;Arawak Manos Pote x 60 gr;20000;23000;30900;38900;0.545;0.15;38900;Disponible;
+Skincare;Cuidado facial;2365152;FRE231;Biopronabis Triple Accion Crema x50gr;19000;22000;28900;37900;0.521;0.158;37900;Disponible;
+Skincare;Cuidado facial;2365831;HRB057;Cell 2 Gel Regenadora x 60gr Herbeats;40000;43000;58900;73900;0.472;0.075;58900;Disponible;
+Skincare;Cuidado facial;2365985;LIS104;Crema Antiedad x 60gr Lissia;14000;17000;21900;32900;0.564;0.214;32900;Disponible;
+Skincare;Cuidado facial;2363956;FRE050;Crema Azucena Q10 Natural Freshly 60g;20000;23000;30900;38900;0.545;0.15;38900;Disponible;
+Skincare;Cuidado facial;2365001;BOT061;Crema Azucena x30gr Botanitas;24000;27000;36900;42900;0.538;0.125;42900;Disponible;
+Skincare;Cuidado facial;2363606;SIS020;Crema Collagen Elastin N.Systems 8 oz;41000;44000;59900;74900;0.461;0.073;60900;Disponible;
+Skincare;Cuidado facial;2363933;FRE053;Crema Colágeno Elastina Freshly 60g;20000;23000;30900;38900;0.545;0.15;38900;Disponible;
+Skincare;Cuidado facial;2363921;FRE054;Crema Concha de Nácar Freshly 60g;20000;23000;30900;38900;0.545;0.15;38900;Disponible;
+Skincare;Cuidado facial;2365996;LIS115;Espuma Facial Limpiadora x160 ml Lissia;17000;20000;25900;35900;0.524;0.176;35900;Última unidad;1
+Skincare;Cuidado facial;2365084;FRE098;Gel Anti Acne Tubo x 30g Freshly;23500;26500;35900;41900;0.528;0.128;41900;Disponible;
+Skincare;Cuidado facial;2364999;BOT054;Gel Humectante New Ass x15gr Botanitas;28000;31000;42900;53900;0.532;0.107;46900;Disponible;
+Skincare;Cuidado facial;2365002;BOT062;Locion Facial Tea Tree x30ml Botanitas;17400;20400;26900;35900;0.546;0.172;35900;Disponible;
+Skincare;Cuidado facial;2365145;FRE214;Serum Facial Biopronabis AntiAge x50gr;42000;45000;60900;76900;0.45;0.071;60900;Disponible;
+Skincare;Protección solar;2364994;BOT046;Prot Solar SPF40 Spray x100g Botanitas;31000;34000;46900;58900;0.513;0.097;49900;Disponible;
+Skincare;Protección solar;2365008;BOT071;Protector Solar Spf+50 x50g Botanitas;42000;45000;60900;76900;0.45;0.071;60900;Disponible;
+Skincare;Protección solar;2364983;BOT031;Protector Solar Spf61 x50gr Botanitas;35500;38500;53900;67900;0.518;0.085;53900;Disponible;
+Skincare;Protección solar;2365882;LED039;Sobre Sundark Adultos;2500;5500;6900;20900;1.76;1.2;20900;Disponible;
+Skincare;Protección solar;2365884;LED041;Sundark Adultos Pote x 60gr;24000;27000;36900;42900;0.538;0.125;42900;Disponible;
+Skincare;Protección solar;2365874;LED031;Sundark Adultos Pote x120 gr;42000;45000;60900;76900;0.45;0.071;60900;Disponible;
+Skincare;Protección solar;2365873;LED030;Sundark Adultos x12 Sachet;28000;31000;42900;53900;0.532;0.107;46900;Disponible;
+Skincare;Protección solar;2365875;LED032;Sundark Niños Pote x120 gr;33000;36000;49900;62900;0.512;0.091;51900;Disponible;
+Skincare;Protección solar;2365885;LED042;Sundark Niños Pote x60ml;22500;25500;33900;40900;0.507;0.133;40900;Disponible;
+Skincare;Protección solar;2365876;LED033;Sundark Niños x12 Sachet;24000;27000;36900;42900;0.538;0.125;42900;Disponible;
+Skincare;Protección solar;2365881;LED038;Sundark Protec+repelente;35000;38000;52900;66900;0.511;0.086;53900;Disponible;
+Skincare;Jabones artesanales;2365088;FRE104;Jabon Anti Acne x 90gr Freshly;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Jabones artesanales;2365089;FRE113;Jabon Coco Barra 90 gr Freshly;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Jabones artesanales;2365130;FRE192;Jabon Coco Barra x90 gr Freshly;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Jabones artesanales;2365129;FRE189;Jabon Manzanilla Barra x 90gr Freshly;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Jabones artesanales;2365090;FRE120;Jabon Ruda Barra 90 gr Freshly;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Jabones artesanales;2365091;FRE121;Jabon Sabila - Barra x 90g Freshly;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Jabones artesanales;2365092;FRE123;Jabon Tierra Barra 90 gr Freshly;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Jabones artesanales;2363941;FRE103;Jabón Aloe Vera Freshly 90 g;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Jabones artesanales;2364688;FRE115;Jabón Antigné Freshly 90 g;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Jabones artesanales;2363923;FRE105;Jabón Arroz Leche Almendra Freshly 90g;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Jabones artesanales;2363942;FRE108;Jabón Bicarbonato Freshly 90 g;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Jabones artesanales;2363960;FRE109;Jabón Biopronnabis Freshly 90 g;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Jabones artesanales;2363943;FRE110;Jabón Caléndula Freshly 90 g;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Jabones artesanales;2363944;FRE111;Jabón Canela Freshly 90 g;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Jabones artesanales;2363961;FRE112;Jabón Carbón Activado Freshly 90 g;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Jabones artesanales;2363962;FRE114;Jabón Concha de Nácar Freshly 90 g;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Jabones artesanales;2363707;FRE106;Jabón de Avena Natural Freshly x 90 g;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Jabones artesanales;2363708;FRE107;Jabón de Azufre Natural Freshly x 90 g;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Jabones artesanales;2363951;FRE218;Jabón Leche Cabra Almendras Freshly 90g;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Jabones artesanales;2363945;FRE116;Jabón Miel de Abeja Freshly 90 g;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Jabones artesanales;2364689;FRE117;Jabón Ortiga Freshly 90 g;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Jabones artesanales;2363946;FRE118;Jabón Papaya Freshly 90 g;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Jabones artesanales;2364690;FRE119;Jabón Petróleo N. Freshly 90 g;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Jabones artesanales;2364629;BOT055;Jabón Piel Delicada Botanitas 240ml;30500;33500;45900;57900;0.505;0.098;48900;Disponible;
+Skincare;Jabones artesanales;2364691;FRE122;Jabón Sangre de Drago Freshly 90 g;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Jabones artesanales;2364724;FRE190;Jabón Sándalo Natural Freshly 90 g;8500;11500;12900;26900;0.518;0.353;26900;Disponible;
+Skincare;Aceites corporales;2363930;FRE002;Aceite Almendras Vit E Freshly 240ml;18500;21500;27900;36900;0.508;0.162;36900;Disponible;
+Skincare;Aceites corporales;2365052;FRE003;Aceite Biopronnabis Corp Fcox240ml;18500;21500;27900;36900;0.508;0.162;36900;Disponible;
+Skincare;Aceites corporales;2363929;FRE001;Aceite Cannabis Árnica Freshly 240ml;18000;21000;27900;36900;0.55;0.167;36900;Disponible;
+Skincare;Aceites corporales;2364648;FRE004;Aceite Coco Masajes N. Freshly 240 ml;18500;21500;27900;36900;0.508;0.162;36900;Disponible;
+Skincare;Aceites corporales;2365053;FRE005;Aceite Coco Virgen x180gr Freshly;29000;32000;43900;54900;0.514;0.103;47900;Disponible;
+Skincare;Aceites corporales;2365193;FUN070;Aceite Coco x200gr Funat;25000;28000;37900;43900;0.516;0.12;43900;Disponible;
+Skincare;Aceites corporales;2364649;FRE007;Aceite Germen Trigo N. Freshly 240 ml;18500;21500;27900;36900;0.508;0.162;36900;Disponible;
+Skincare;Aceites corporales;2365054;FRE009;Aceite Lavanda Fco x 240 ml Freshly;18500;21500;27900;36900;0.508;0.162;36900;Disponible;
+Skincare;Aceites corporales;2364652;FRE012;Aceite Naranja Caléndula NF 240 ml;18500;21500;27900;36900;0.508;0.162;36900;Disponible;
+Skincare;Aceites corporales;2365120;FRE177;Aceite Palo Santo x 240ml Freshly;18500;21500;27900;36900;0.508;0.162;36900;Disponible;
+Skincare;Aceites corporales;2363909;FUN071;Gel Aloe Vera Verafresh Funat 250 g;34400;37400;51900;64900;0.509;0.087;52900;Disponible;
+Skincare;Cuidado corporal;2366001;LIS120;Colonia Baby Puchini x 250 ml;11300;14300;17900;29900;0.584;0.265;29900;Disponible;
+Skincare;Cuidado corporal;2366004;LIS123;Crema Acido Hialuronico x850gr Lissia;18000;21000;27900;36900;0.55;0.167;36900;Disponible;
+Skincare;Cuidado corporal;2365859;LED016;Crema Anticelulitis Ledmar;17000;20000;25900;35900;0.524;0.176;35900;Disponible;
+Skincare;Cuidado corporal;2365894;LIS010;Crema Avena Lissia x 410 ml;11000;14000;16900;29900;0.536;0.273;29900;Disponible;27
+Skincare;Cuidado corporal;2363920;FRE051;Crema Caléndula Natural Freshly 60g;17500;20500;26900;35900;0.537;0.171;35900;Disponible;
+Skincare;Cuidado corporal;2366002;LIS121;Crema Corporal Baby Puchini x 750 ml;14000;17000;21900;32900;0.564;0.214;32900;Disponible;
+Skincare;Cuidado corporal;2364631;BOT064;Crema de Caléndula Botanitas 60 g;14700;17700;22900;32900;0.558;0.204;32900;Disponible;
+Skincare;Cuidado corporal;2365895;LIS011;Crema Embrión de Pato Lissia x 410 ml;11000;14000;16900;29900;0.536;0.273;29900;Disponible;16
+Skincare;Cuidado corporal;2366008;LIS127;Crema Perfumada Pantenol Lissia 410 ml;11000;14000;16900;29900;0.536;0.273;29900;Disponible;
+Skincare;Cuidado corporal;2365984;LIS103;Crema Piernas Cansadas 410 ml;12800;15800;19900;30900;0.555;0.234;30900;Disponible;
+Skincare;Cuidado corporal;2365898;LIS016;Crema Q10 Dior x410ml Lissia;11500;14500;17900;29900;0.557;0.261;29900;Disponible;17
+Skincare;Cuidado corporal;2364991;BOT040;Crema Urea Caja x24 Sachet Botanitas;64700;67700;93900;117900;0.451;0.046;89900;Disponible;
+Skincare;Cuidado corporal;2364990;BOT039;Crema Urea Pote x120gr Botanitas;29500;32500;44900;56900;0.522;0.102;47900;Disponible;
+Skincare;Cuidado corporal;2364992;BOT041;Crema Urea Sachet x10gr Botanitas;3000;6000;6900;21900;1.3;1.0;21900;Disponible;
+Skincare;Cuidado corporal;2366005;LIS124;Crema Ácido Hialurónico Lissia x 410 ml;11000;14000;16900;29900;0.536;0.273;29900;Disponible;
+Skincare;Cuidado corporal;2365141;FRE207;Esbelt Alfa Crema Reductora x250gr;30000;33000;45900;57900;0.53;0.1;48900;Disponible;
+Skincare;Cuidado corporal;2364040;MRL054;Gel Aloe Vera Compuesto Mineralin 120 g;19000;22000;28900;37900;0.521;0.158;37900;Disponible;
+Skincare;Cuidado corporal;2365901;LIS019;Jabon Liq Antibac Bolsa x400ml Lissia;5000;8000;8900;23900;0.78;0.6;23900;Bajo pedido;0
+Skincare;Cuidado corporal;2365902;LIS020;Jabon Liq Antibac Bolsa x800ml Lissia;7000;10000;11900;25900;0.7;0.429;25900;Bajo pedido;0
+Skincare;Cuidado corporal;2365118;FRE174;Jabón Íntimo Urovital NF 280 ml;16000;19000;24900;34900;0.556;0.188;34900;Disponible;
+Skincare;Cuidado corporal;2364055;SIS122;Marigold Plant Calendula Gel x100ml;36000;39000;54900;68900;0.525;0.083;54900;Disponible;
+Skincare;Cuidado corporal;2363762;NTF027;Pielcalen Crema Naturfar x 180 g;25200;28200;37900;43900;0.504;0.119;43900;Disponible;
+Nutricosmética;Cabello, piel y uñas;2364658;FRE023;BHSN Complex Biotina NF x50 Cáps;28000;31000;42900;53900;0.532;0.107;46900;Disponible;
+Nutricosmética;Cabello, piel y uñas;2364042;SIS006;Biotina 10000mcg Natural Systems x100;53500;56500;77900;97900;0.456;0.056;71900;Disponible;
+Nutricosmética;Cabello, piel y uñas;2364903;SIS007;Biotina 5000mcg N.Systems x100 sg;46000;49000;66900;83900;0.454;0.065;67900;Disponible;
+Nutricosmética;Cabello, piel y uñas;2363724;HTY008;Biotina 900 mcg H.America Blíster x 90;27000;30000;40900;51900;0.515;0.111;45900;Disponible;
+Nutricosmética;Cabello, piel y uñas;2363725;HTY009;Biotina 900 mcg H.America x 120 Sof;30000;33000;45900;57900;0.53;0.1;48900;Disponible;
+Nutricosmética;Cabello, piel y uñas;2364617;BIO038;Biotina 900mcg Biopronat x60 Cáps;27000;30000;40900;51900;0.515;0.111;45900;Disponible;
+Nutricosmética;Cabello, piel y uñas;2363885;BOT067;Biotina 900mcg Botanitas x30 Softgel;21200;24200;31900;39900;0.505;0.142;39900;Disponible;
+Nutricosmética;Cabello, piel y uñas;2363893;FUN010;Biotina 900mcg Funat x60 Softgels;45000;48000;65900;82900;0.464;0.067;63900;Disponible;
+Nutricosmética;Cabello, piel y uñas;2364904;SIS008;Biotina 900mcg MNS x100 Softgels;34000;37000;51900;64900;0.526;0.088;52900;Disponible;
+Nutricosmética;Cabello, piel y uñas;2365138;FRE204;Biotina Blister X30sof Freshly;14000;17000;21900;32900;0.564;0.214;32900;Disponible;
+Nutricosmética;Cabello, piel y uñas;2365273;JQN103;Biotina Compuesta x50 Sof Jaquin;27000;30000;40900;51900;0.515;0.111;45900;Disponible;
+Nutricosmética;Cabello, piel y uñas;2365360;NLB053;Biotina X90sof NT Labs;31000;34000;46900;58900;0.513;0.097;50900;Disponible;
+Nutricosmética;Cabello, piel y uñas;2365407;NTF005;Biotina+zinc X60sof Naturfar;37000;40000;55900;69900;0.511;0.081;55900;Disponible;
+Nutricosmética;Cabello, piel y uñas;2365068;FRE036;Colageno+Biot+Zinc Liq x500ml Freshly;20000;23000;30900;38900;0.545;0.15;38900;Disponible;
+Nutricosmética;Cabello, piel y uñas;2363873;BOT016;Colágeno + Biotina Botanitas x60 Cáps;24500;27500;36900;42900;0.506;0.122;42900;Disponible;
+Nutricosmética;Cabello, piel y uñas;2363901;FUN045;Gomitas Colágeno Biotina Funat x45;22000;25000;33900;40900;0.541;0.136;40900;Disponible;
+Nutricosmética;Cabello, piel y uñas;2365146;FRE215;Milivit Gomitas Colageno-Biotina x50;29000;32000;43900;54900;0.514;0.103;47900;Disponible;
+Nutricosmética;Cabello, piel y uñas;2364877;NMD032;SH-100 Biotina Natural Medy 800g;35000;38000;52900;63900;0.511;0.086;63900;Disponible;

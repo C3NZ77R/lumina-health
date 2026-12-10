@@ -1,0 +1,35 @@
+{
+  "codigo": "FUN038",
+  "nombre": "Valeriana Extracto Gotas Funat x 60 mL",
+  "presentacion": "Frasco gotero x 60 mL",
+  "tipo": "medicamento",
+  "registro": "PFT2021-0002795",
+  "descripcion": "Valeriana Funat es un producto fitoterapéutico en solución oral (gotas) de Laboratorios Funat.\n\nPresentación: frasco por 60 mL.\n\nComposición: cada 1 mL contiene polvo de raíces de valeriana (Valeriana officinalis L.) 200 mg.\n\nPosología: adultos, 20 gotas 3 veces al día. Uso tradicional según la etiqueta: producto fitoterapéutico de uso tradicional como sedante.\n\nAdvertencias de la etiqueta: hipersensibilidad a los componentes de la planta. Embarazo y lactancia. Menores de tres años. Niños de 3 a 12 años: bajo supervisión médica. No prolongar su uso por más de dos meses, ya que puede causar dependencia. No se recomienda en personas que requieran ánimo vigilante. No consumir dosis superiores a las indicadas.\n\nRegistro sanitario INVIMA: PFT2021-0002795\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://funat.co/producto/valeriana-extracto-60ml/",
+    "https://funat.co/wp-content/uploads/2021/08/valeriana-etq-abierta.jpg"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/08/valeriana-frontal.jpg",
+      "pagina": "https://funat.co/producto/valeriana-extracto-60ml/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/08/valeriana-etq-abierta.jpg",
+      "pagina": "https://funat.co/producto/valeriana-extracto-60ml/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/411694/7706849110360_1_Extracto-De-Valeriana-Funat-X-60ml.jpg?v=639238941996170000",
+      "pagina": "https://www.locatelcolombia.com/7706849110360-extracto-de-valeriana-funat-x-60ml/p"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": ""
+}

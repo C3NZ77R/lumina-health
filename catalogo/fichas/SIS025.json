@@ -1,0 +1,39 @@
+{
+  "codigo": "SIS025",
+  "nombre": "Echinacea 250 mg Natural Systems x60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Echinacea 250 mg de Millenium Natural Systems, producto fitoterapéutico de prescripción médica.\nPresentación: frasco por 60 softgels (cápsulas blandas).\nComposición: extracto seco de raíz de Echinacea purpurea L., 250 mg, con no menos de 4% de fenoles totales expresados como ácido chicórico y no menos de 0,025% de isobutilamidas del ácido dodecatetraenoico.\nModo de uso: adultos, una (1) cápsula blanda dos (2) veces al día.\nAdvertencias: por su seguridad, no se automedique.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/echinacea-250-mg-natural-systems/",
+    "https://tienda.sistemanatural.com/producto/fitoterapeutico-echinacea-250-mg-x-60-softgels/",
+    "https://misnaturales.com/tienda/echinacea-250-mg/",
+    "https://molinatural.com/producto/echinacea-250-mg-x-60-sg-natural-systems/",
+    "https://vidanut.com/producto/echinacea-250-mg-60-cap-natural-systems/",
+    "https://www.drogueriasanjorge.com/tienda/naturales/echinacea-250mg-60-perlas-systems/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2025/05/Echinacea-250-mg-x-60-softgels-producto-natural-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/fitoterapeutico-echinacea-250-mg-x-60-softgels/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0115-echinacea-250mg-millenium-natural-systems-60-cap-misnaturales-tienda-naturista-medellin-colombia.png",
+      "pagina": "https://misnaturales.com/tienda/echinacea-250-mg/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2020/05/Echinacea-Systems.jpg",
+      "pagina": "https://vidanut.com/producto/echinacea-250-mg-60-cap-natural-systems/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "venta_bajo_formula",
+  "nota": "desde catálogo (workflow)"
+}

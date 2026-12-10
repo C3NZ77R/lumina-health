@@ -1,0 +1,877 @@
+[
+{
+"codigo": "HTY001",
+"bodega": "ALIVE X60 SOF H.A",
+"nombre": "Alive Ginseng Ginkgo H.America x60"
+},
+{
+"codigo": "HTY039",
+"bodega": "GARLIC 1500MG X100 SOF H.A",
+"nombre": "Aceite Ajo 1500mg H.America x100 Sg"
+},
+{
+"codigo": "HTY041",
+"bodega": "GINKGO BILOBA 60MG X100 SOF H.A",
+"nombre": "Ginkgo Biloba 60mg H.America x100 Sg"
+},
+{
+"codigo": "HTY042",
+"bodega": "GINKGO BILOBA 60MG X60 SOF H.A",
+"nombre": "Ginkgo Biloba 60mg H.America x60 Sg"
+},
+{
+"codigo": "HTY044",
+"bodega": "GINKGO BILOBA 80MG X90 SOF H.A",
+"nombre": "Ginkgo Biloba 80mg H.America x90 Sg"
+},
+{
+"codigo": "HTY114",
+"bodega": "NASTROGEN X60 SOF H.A",
+"nombre": "Nastrogen 800mg H.America x60 Softgels"
+},
+{
+"codigo": "SIS025",
+"bodega": "ECHINACEA 250MG X60 SOF N.S",
+"nombre": "Echinacea 250mg MNS x60 Softgels"
+},
+{
+"codigo": "SIS029",
+"bodega": "GINKGO BILOBA 60MG X60 SOF N.S",
+"nombre": "Ginkgo Biloba 60mg MNS x60 Softgels"
+},
+{
+"codigo": "SIS031",
+"bodega": "GLUCOSAMINA + CHONDRO X60 CAP N.S",
+"nombre": "Glucosamina+Condroitina MNS x60 Cap"
+},
+{
+"codigo": "SIS051",
+"bodega": "SAW PALMETTO 320MG X60 SOF N.S",
+"nombre": "Saw Palmetto 320mg MNS x60 Softgels"
+},
+{
+"codigo": "SIS071",
+"bodega": "SAW PALMETTO 320MG X100 SOF N.S",
+"nombre": "Saw Palmetto 320mg MNS x100 Softgels"
+},
+{
+"codigo": "SIS077",
+"bodega": "GLUCOSAMINA + CHONDRO X100 CAP N.S",
+"nombre": "Glucosam+Condroit 750/600 MNS x100"
+},
+{
+"codigo": "SIS110",
+"bodega": "ST JOHNS WORT 300MG X60 CAP N.S",
+"nombre": "St John's Wort 300mg MNS x60 Caps"
+},
+{
+"codigo": "SIS121",
+"bodega": "GINKGO BILOBA 120MG X100 SOF N.S",
+"nombre": "Ginkgo Biloba 120mg MNS x100"
+},
+{
+"codigo": "MRL011",
+"bodega": "DROSERA GOTAS X30 ML",
+"nombre": "Drosera Mineralin Gotas 30 ml"
+},
+{
+"codigo": "MRL013",
+"bodega": "ECHINACEA POLVO X130 GR",
+"nombre": "Echinacea Polvo Mineralin 130 g"
+},
+{
+"codigo": "FRE182",
+"bodega": "BHSN FORTE X 100 CAP FRESLY",
+"nombre": "BHSN Forte Biotina N. Freshly x100"
+},
+{
+"codigo": "HTY070",
+"bodega": "POLYPEP COLOSTRUM 100MG X60 SOF H.A",
+"nombre": "Polypep Colostrum 100mg x60 H.America"
+},
+{
+"codigo": "SIS012",
+"bodega": "CAL MAG ZINC PLUS X60 SOF N.S",
+"nombre": "Cal Mag Zinc + Vit D MNS x60 Softgels"
+},
+{
+"codigo": "SIS017",
+"bodega": "CLA 1000MG X90 SOF N.S",
+"nombre": "CLA 1000mg MNS x90 Softgels"
+},
+{
+"codigo": "SIS018",
+"bodega": "COENZIMA Q10 100MG + RED YEAST X30 SOF N.S",
+"nombre": "Coenzima Q10 100mg + Red x30 N.Systems"
+},
+{
+"codigo": "SIS039",
+"bodega": "MELATONIN SUBLINGUAL 5MG X100 TAB N.S",
+"nombre": "Melatonin Sublingual 5mg x100 N.Systems"
+},
+{
+"codigo": "SIS042",
+"bodega": "OMEGA 3 1300MG X100 SOF N.S",
+"nombre": "Omega 3 1300mg Natural Sys x100"
+},
+{
+"codigo": "SIS062",
+"bodega": "VITAMIN E400 + ZINC X100 SOF N.S",
+"nombre": "Vit E 400UI + Zinc MNS x100 Softgels"
+},
+{
+"codigo": "SIS063",
+"bodega": "VITAMIN E400 + ZINC X60 SOF N.S",
+"nombre": "Vit E 400UI + Zinc MNS x60 Softgels"
+},
+{
+"codigo": "SIS087",
+"bodega": "ARTRISOLUCION COLAGEN + MSM X32 OZ N.S",
+"nombre": "Artrisolucion Colagen + x32 N.Systems"
+},
+{
+"codigo": "SIS088",
+"bodega": "VITAMIN A PLUS VITAMIN E X100 SOF N.S",
+"nombre": "Vitamina A + E Natural Sys x100"
+},
+{
+"codigo": "SIS098",
+"bodega": "ALPHALIP 500MG X60 SOF N.S",
+"nombre": "Alphalip 500mg Natural Systems x60"
+},
+{
+"codigo": "SIS107",
+"bodega": "RENEWH X100 SOF",
+"nombre": "Renewh Hair MNS x100 Softgels"
+},
+{
+"codigo": "SIS112",
+"bodega": "SOFTY Y YOUNG X60 APLICACIONES N.S",
+"nombre": "Softy y Young x60 N.Systems"
+},
+{
+"codigo": "SIS120",
+"bodega": "NAC N-ACETILCISTEINA X60 SOF N.S",
+"nombre": "NAC 300mg N.Systems x60 softgels"
+},
+{
+"codigo": "SIS127",
+"bodega": "VEGGIE PROTEINA VEGANA SYSTEM X1050GR",
+"nombre": "Veggie Proteina x1050gr N.Systems"
+},
+{
+"codigo": "SIS130",
+"bodega": "SILINAT PLUS GOTAS X60ML N.S",
+"nombre": "Silinat Plus Silicio MNS Gotas 60ml"
+},
+{
+"codigo": "JQN009",
+"bodega": "STOMATIQUE X360ML",
+"nombre": "Stomatique Jaquin 360 ml"
+},
+{
+"codigo": "JQN054",
+"bodega": "RESCATE RQ7 X30ML",
+"nombre": "Rescate RQ7 Esencia Jaquin 30 ml"
+},
+{
+"codigo": "JQN064",
+"bodega": "UROPATIQUE X30ML SPRAY",
+"nombre": "Uropatique Spray 30 ml Jaquin"
+},
+{
+"codigo": "JQN100",
+"bodega": "INMORQUIN FRASCO X200GR JAQUIN",
+"nombre": "Inmorquin Polvo Jaquin 200 g"
+},
+{
+"codigo": "JQN105",
+"bodega": "VITAMINA E400 JAQUIN X50 SOF",
+"nombre": "Vitamina E 400 UI Jaquin 50 cáps"
+},
+{
+"codigo": "BOT036",
+"bodega": "APLICACION BOTANIT ACIDO HIALURONICO X15",
+"nombre": "Aplicacion Acido x15 Botanitas"
+},
+{
+"codigo": "BOT046",
+"bodega": "PROTECTOR SOLAR SPF40 SPRAY X100GR",
+"nombre": "Protector Solar Spf40 x100gr Botanitas"
+},
+{
+"codigo": "BOT049",
+"bodega": "DESIDROL SOLUCION ANTISUDORAL X60ML BOTANITAS",
+"nombre": "Desidrol Solucion x60ml Botanitas"
+},
+{
+"codigo": "BOT050",
+"bodega": "TONICO REGENERADOR CAPILAR X100ML",
+"nombre": "Tonico Regenerador x100ml Botanitas"
+},
+{
+"codigo": "BOT051",
+"bodega": "SHAMPOO ESTIMULANTE REFORCE X400ML",
+"nombre": "Shampoo Estimulante x400ml Botanitas"
+},
+{
+"codigo": "BOT052",
+"bodega": "CREMA SIN VARIC CENTELLA ASIATICA X60GR",
+"nombre": "Crema Sin Varic x60gr Botanitas"
+},
+{
+"codigo": "BOT060",
+"bodega": "ACIDO GLICOLICO DESMANCHADORA X30ML BOTANITAS",
+"nombre": "Acido Glicolico x30ml Botanitas"
+},
+{
+"codigo": "BOT069",
+"bodega": "DESODORANTE NATURAL AZUL X60ML BOTANITAS",
+"nombre": "Desodorante Natural x60ml Botanitas"
+},
+{
+"codigo": "BOT072",
+"bodega": "DESODORANTE ANTITRANSPIRANTE X60ML BOTANITAS",
+"nombre": "Desodorante x60ml Botanitas"
+},
+{
+"codigo": "BOT081",
+"bodega": "PROBIOTICOS Y PREBIOTICOS BOTANITAS X30 SACHETS",
+"nombre": "Probioticos y Prebioticos x30 Botanitas"
+},
+{
+"codigo": "BOT088",
+"bodega": "SOBRE PROBIOTICOS Y PREBIOTICOS BOTANITAS",
+"nombre": "Sobre Probioticos y Botanitas"
+},
+{
+"codigo": "BOT089",
+"bodega": "PANELA JENGIBRE BOTANITAS CAJA X30 SOBRES",
+"nombre": "Panela Jengibre Caja x30 Botanitas"
+},
+{
+"codigo": "FIT004",
+"bodega": "DRETOX VITA X3",
+"nombre": "Dretox Vitta Fitocol 3 x 30 ml"
+},
+{
+"codigo": "FIT023",
+"bodega": "PLATA COLOIDAL FITOCOL *500ML",
+"nombre": "Plata Coloidal x500ml Fitocol"
+},
+{
+"codigo": "FIT025",
+"bodega": "RESVERATROL FITOCOL *60cap",
+"nombre": "Resveratrol X60cap Fitocol"
+},
+{
+"codigo": "FIT027",
+"bodega": "RAPIFIBER *100GR FITOCOL",
+"nombre": "Rapifiber x100gr Fitocol"
+},
+{
+"codigo": "FIT029",
+"bodega": "ASHAWANDA FITOCOL *60cap",
+"nombre": "Ashawanda X60cap Fitocol"
+},
+{
+"codigo": "FIT030",
+"bodega": "VITAGEL *100gr FITOCOL",
+"nombre": "Vitagel x100gr Fitocol"
+},
+{
+"codigo": "FUN017",
+"bodega": "CASTAÑO DE INDIAS *80tab FUNAT",
+"nombre": "Castaño de Indias X80tab Funat"
+},
+{
+"codigo": "FUN022",
+"bodega": "GINGO BILOBA FUNAT *60sof",
+"nombre": "Gingo Biloba X60sof Funat"
+},
+{
+"codigo": "FUN047",
+"bodega": "ANTAX MASTICABLE CALENDULA X100 TAB",
+"nombre": "Antax Masticable Calendula x100 Funat"
+},
+{
+"codigo": "FUN065",
+"bodega": "ESTEVIA FUNAT *250 TABLETAS",
+"nombre": "Estevia Funat x250 Tabletas"
+},
+{
+"codigo": "FUN068",
+"bodega": "HIERBA SAN JUAN FUNAT GOTAS *25ML",
+"nombre": "Hierba San Juan Gotas x25ml Funat"
+},
+{
+"codigo": "FUN070",
+"bodega": "ACEITE COCO FUNAT *200gr",
+"nombre": "Aceite Coco x200gr Funat"
+},
+{
+"codigo": "FUN073",
+"bodega": "ANTAX BID *240ml FUNAT",
+"nombre": "Antax Bid x240ml Funat"
+},
+{
+"codigo": "FUN074",
+"bodega": "CLOROFILA PLUS *240ML FUNAT",
+"nombre": "Clorofila Clorofixa Plus Funat 240 ml"
+},
+{
+"codigo": "FUN076",
+"bodega": "COLAGMIN BLISTER *10tab FUNAT",
+"nombre": "Colagmin Blister X10tab Funat"
+},
+{
+"codigo": "NLB010",
+"bodega": "FIBRA CIRUELA-PIÑA *700GR NT LABS",
+"nombre": "Fibra Ciruela-piña x700gr NT Labs"
+},
+{
+"codigo": "NLB026",
+"bodega": "PROXTEX TOMATE ARBOL ARNDANO JRBE * 500ML NT LABS",
+"nombre": "Proxtex Tomate Arbol 500ml NT Labs"
+},
+{
+"codigo": "NLB031",
+"bodega": "CALOSTREM NT LABS POLVO *700gr",
+"nombre": "Calostrem Polvo x700gr NT Labs"
+},
+{
+"codigo": "NLB035",
+"bodega": "OPTIUM *700gr POLVO NT LABS",
+"nombre": "Optium x700gr Polvo NT Labs"
+},
+{
+"codigo": "NLB036",
+"bodega": "ORIGEN *30tab NT LABS",
+"nombre": "Origen X30tab NT Labs"
+},
+{
+"codigo": "NLB037",
+"bodega": "BIO RESVERATROL NT LABS *500ml",
+"nombre": "Bio Resveratrol x500ml NT Labs"
+},
+{
+"codigo": "NLB038",
+"bodega": "ASHAWANDA ULTRATECK *60sof",
+"nombre": "Ashawanda Ultrateck X60sof NT Labs"
+},
+{
+"codigo": "NLB039",
+"bodega": "NAD+RESVERATROL ULTRATECK *100sof",
+"nombre": "Nad+resveratrol X100sof NT Labs"
+},
+{
+"codigo": "NLB041",
+"bodega": "BISGLICINATO MAGNESIO ULTRATECK *100sof",
+"nombre": "Bisglicinato Magnesio X100sof NT Labs"
+},
+{
+"codigo": "NLB042",
+"bodega": "MELATONINA ULTRATECK *100sof",
+"nombre": "Melatonina Ultrateck X100sof NT Labs"
+},
+{
+"codigo": "NLB043",
+"bodega": "CREATECH ULTRATECK *480gr",
+"nombre": "Createch Ultrateck x480gr NT Labs"
+},
+{
+"codigo": "NLB044",
+"bodega": "ORIGEN *15tab NT LABS",
+"nombre": "Origen X15tab NT Labs"
+},
+{
+"codigo": "NLB045",
+"bodega": "GOMITAS CREATINA *150 unid",
+"nombre": "Gomitas Creatina x150 Unid NT Labs"
+},
+{
+"codigo": "NLB047",
+"bodega": "RESVERATROL NICOTINAMIDA *90sof NT LABS",
+"nombre": "Resveratrol Nicotinamida X90sof NT Labs"
+},
+{
+"codigo": "NLB048",
+"bodega": "PSYLLIUM NT LABS FRASCO *200gr",
+"nombre": "Psyllium Frasco x200gr NT Labs"
+},
+{
+"codigo": "NLB049",
+"bodega": "CREATINA NT BLABS FRASCO *300gr",
+"nombre": "Creatina Frasco x300gr NT Labs"
+},
+{
+"codigo": "NLB050",
+"bodega": "FIBRA TE VERDE CAJA *20sachets",
+"nombre": "Fibra Te Verde Caja X20sachets NT Labs"
+},
+{
+"codigo": "NLB052",
+"bodega": "VITAMINA E1000 *90sof NT LABS",
+"nombre": "Vitamina E1000 X90sof NT Labs"
+},
+{
+"codigo": "NLB053",
+"bodega": "BIOTINA NT LABS *90sof",
+"nombre": "Biotina X90sof NT Labs"
+},
+{
+"codigo": "NLB054",
+"bodega": "OMEGA 3 NT LABS *90sof",
+"nombre": "Omega 3 X90sof NT Labs"
+},
+{
+"codigo": "NLB058",
+"bodega": "OSTEO FLEX JRBE *400ml NT LABS",
+"nombre": "Osteo Flex Jrbe x400ml NT Labs"
+},
+{
+"codigo": "NLB059",
+"bodega": "H-GLOBINA UVA MORA ESP *500ml NT LABS",
+"nombre": "H-globina Uva Mora Esp x500ml NT Labs"
+},
+{
+"codigo": "NTF007",
+"bodega": "CALENDULA X60ML GOTAS NF",
+"nombre": "Caléndula Gotas Naturfar 60 ml"
+},
+{
+"codigo": "NTF019",
+"bodega": "KADEIN X60CAP",
+"nombre": "Kadein Naturfar 60 cápsulas"
+},
+{
+"codigo": "NTF029",
+"bodega": "POMADA CALENDULA NATURFAR *25gr",
+"nombre": "Pomada Calendula x25gr Naturfar"
+},
+{
+"codigo": "MRL010",
+"bodega": "CURCUMA X60GR",
+"nombre": "Cúrcuma Molida Mineralin 60 g"
+},
+{
+"codigo": "MRL016",
+"bodega": "LYCOPODIUM GOTAS *30ml MINERALIM",
+"nombre": "Lycopodium Gotas x30ml Mineralin"
+},
+{
+"codigo": "MRL022",
+"bodega": "SALISBURIA GINGO BILOBA X30 ML GOTAS",
+"nombre": "Salisburia Gingo x30 ml Mineralin"
+},
+{
+"codigo": "MRL025",
+"bodega": "TE VERDE CANELA JENJIBRE BOLSA MINERALIM *300gr",
+"nombre": "Té Verde Jengibre Canela Mineralin 300g"
+},
+{
+"codigo": "MRL031",
+"bodega": "CASTAÑO DE INDIAS 3D MINR X100CAP",
+"nombre": "Castaño de Indias 3d X100cap Mineralin"
+},
+{
+"codigo": "MRL038",
+"bodega": "ACTEA GOTAS X30ML",
+"nombre": "Actea Racemosa 3D Mineralin Gotas 30ml"
+},
+{
+"codigo": "MRL045",
+"bodega": "FIBRAMIN X200GR MINERL",
+"nombre": "Fibramin Psyllium Mineralin 200g"
+},
+{
+"codigo": "MRL058",
+"bodega": "TILO EUROPEA *30ML GOTAS MINERALIM",
+"nombre": "Tilo Europea x30ml Gotas Mineralin"
+},
+{
+"codigo": "MRL059",
+"bodega": "MAGNESIO GOTAS MINERALIN *30ML",
+"nombre": "Magnesio Gotas x30ml Mineralin"
+},
+{
+"codigo": "MRL061",
+"bodega": "SIZIGIUM GOTAS *30ML MIRERALIM",
+"nombre": "Sizigium Gotas x30ml Mineralin"
+},
+{
+"codigo": "MRL066",
+"bodega": "MACA ROJA NEGRA *500gr MINERALIM",
+"nombre": "Maca Roja Negra x500gr Mineralin"
+},
+{
+"codigo": "MRL068",
+"bodega": "SILIMARINA BLISTER *30cap",
+"nombre": "Silimarina Blister X30cap Mineralin"
+},
+{
+"codigo": "BIO018",
+"bodega": "COLAGENO MARINO BOLSA*450gr BIOPRON",
+"nombre": "Colageno Marino Bolsa x450gr Biopronat"
+},
+{
+"codigo": "BIO019",
+"bodega": "FIMICOL FIBRA X450G",
+"nombre": "Fimicol Fibra Estevia Biopronat 450g"
+},
+{
+"codigo": "BIO024",
+"bodega": "BIO XL-S X700GR BIOPRONAT",
+"nombre": "XL-S Spirulina Té Verde Biopronat 700g"
+},
+{
+"codigo": "BIO025",
+"bodega": "COLASTIV COLAGENO BOLSA X450GR BIOPRO",
+"nombre": "Colastiv Colageno x450gr Biopronat"
+},
+{
+"codigo": "BIO033",
+"bodega": "ILTRAFORCE VITAMIN C *500gr BIOPRONAT",
+"nombre": "Iltraforce Vitamin C x500gr Biopronat"
+},
+{
+"codigo": "3QS003",
+"bodega": "COLAGENO 3Q PLASTICO *1000 GR",
+"nombre": "Colageno 3q Plastico x1000 gr 3Q"
+},
+{
+"codigo": "3QS006",
+"bodega": "COLAGENO 3Q HOJALATA *1000 GR",
+"nombre": "Colageno 3q Hojalata x1000 gr 3Q"
+},
+{
+"codigo": "3QS008",
+"bodega": "GINK 3Q PLASTICO *1000 GR",
+"nombre": "Gink 3q Plastico x1000 gr 3Q"
+},
+{
+"codigo": "3QS009",
+"bodega": "FOC3 3Q *1000 GR",
+"nombre": "Foc3 3q x1000 gr 3Q"
+},
+{
+"codigo": "3QS017",
+"bodega": "COLAGENO MARINO 3Q HOJALATA *1000G",
+"nombre": "Colageno Marino 3q Hojalata x1000g 3Q"
+},
+{
+"codigo": "3QS020",
+"bodega": "COL *500ML",
+"nombre": "Col x500ml 3Q"
+},
+{
+"codigo": "3QS025",
+"bodega": "COLAGENO MARINO BOLSA *500gr 3Q",
+"nombre": "Colageno Marino Bolsa x500gr 3q 3Q"
+},
+{
+"codigo": "3QS028",
+"bodega": "OK SURE BOLSA 3Q *500gr",
+"nombre": "Ok Sure Bolsa 3q x500gr 3Q"
+},
+{
+"codigo": "3QS032",
+"bodega": "COLAGENO MARINO 3Q PLASTICO *1000gr",
+"nombre": "Colageno Marino 3q Plastico x1000gr 3Q"
+},
+{
+"codigo": "3QS033",
+"bodega": "PROSURE 3Q PLASTICO *1000gr",
+"nombre": "Prosure 3q Plastico x1000gr 3Q"
+},
+{
+"codigo": "3QS037",
+"bodega": "CITRATO MAGNESIO JRB *1000ml 3Q",
+"nombre": "Citrato Magnesio Jrb x1000ml 3q 3Q"
+},
+{
+"codigo": "3QS040",
+"bodega": "COLAGENO LIQUIDO JRBE *1000ml 3Q",
+"nombre": "Colageno Liquido Jrbe x1000ml 3q 3Q"
+},
+{
+"codigo": "3QS045",
+"bodega": "CLO3Q JRB *1000m",
+"nombre": "Clo3q Jrb X1000m 3Q"
+},
+{
+"codigo": "FRE003",
+"bodega": "ACEITE BIOPRONNABIS CORP Fcox240ml",
+"nombre": "Aceite Biopronnabis Fcox240ml Freshly"
+},
+{
+"codigo": "FRE005",
+"bodega": "ACEITE COCO VIRGEN FRESLY *180gr",
+"nombre": "Aceite Coco Virgen x180gr Freshly"
+},
+{
+"codigo": "FRE021",
+"bodega": "ARTRISAN ANTIARTRITICO-BLIST X20",
+"nombre": "Artrisan x20 Freshly"
+},
+{
+"codigo": "FRE026",
+"bodega": "BUCOCARE CAL-ECH-SALV-MENT 250ml",
+"nombre": "Bucocare 250ml Freshly"
+},
+{
+"codigo": "FRE030",
+"bodega": "CICATRIFORT SOLUCION TOPICO X80GR",
+"nombre": "Cicatrifort Solucion x80gr Freshly"
+},
+{
+"codigo": "FRE036",
+"bodega": "COLAGENO+BIOT+ZINC FRES LIQ X500ml",
+"nombre": "Colageno+biot+zinc Fres x500ml Freshly"
+},
+{
+"codigo": "FRE067",
+"bodega": "ESENCIA FLORAL ADICCIONES FCOX25 ML",
+"nombre": "Esencia Floral Fcox25 ml Freshly"
+},
+{
+"codigo": "FRE069",
+"bodega": "ESENCIA FLORAL APETIT CONTROL Fcox25ml",
+"nombre": "Esencia Floral Apetit Fcox25ml Freshly"
+},
+{
+"codigo": "FRE077",
+"bodega": "ESENCIA FLORAL BUEN GENIO Fco x 25ml",
+"nombre": "Esencia Floral Buen Genio 25ml Freshly"
+},
+{
+"codigo": "FRE081",
+"bodega": "ESENCIA FLORAL EXAMEN ESTUDIANTE Fco25ml",
+"nombre": "Esencia Floral Examen Fco25ml Freshly"
+},
+{
+"codigo": "FRE083",
+"bodega": "ESENCIA FLORAL GRIP OUT Fco 25ml",
+"nombre": "Esencia Floral Grip Out 25ml Freshly"
+},
+{
+"codigo": "FRE099",
+"bodega": "GLUCOSAMINA 1500mg + CHOND x15 SOB",
+"nombre": "Glucosamina 1500mg + Chond x15 Freshly"
+},
+{
+"codigo": "FRE127",
+"bodega": "MIELTERTOS DIA BOMBONERA *25sob",
+"nombre": "Mieltertos Dia Bombonera X25sob Freshly"
+},
+{
+"codigo": "FRE129",
+"bodega": "MIELTERTOS MASTICABLE BOMBONERA *25sob",
+"nombre": "Mieltertos Masticable X25sob Freshly"
+},
+{
+"codigo": "FRE141",
+"bodega": "OMEGA 3 6 9 N. MEDICINE x 50 SOF",
+"nombre": "Omega 3 6 9 N. Medicine x 50 Freshly"
+},
+{
+"codigo": "FRE148",
+"bodega": "PROPOLEO FRESLY Fco x 350g",
+"nombre": "Propóleo Jalea Freshly 350 g"
+},
+{
+"codigo": "FRE149",
+"bodega": "PROPOMIELITO FRESLY x 350g",
+"nombre": "Propomielito Jalea Freshly 350 g"
+},
+{
+"codigo": "FRE150",
+"bodega": "MIELTERTOS GARGANTA GOTAS MAX FORTE X 120mL",
+"nombre": "Mieltertos Garganta Gotas 120ml Freshly"
+},
+{
+"codigo": "FRE157",
+"bodega": "VENASFULL CAJA BLISTER X 30 CAP",
+"nombre": "Venasfull Max Forte 500 mg x30 N.F."
+},
+{
+"codigo": "FRE163",
+"bodega": "VITAMINA A PAGUE 50 lleve 100 Cap",
+"nombre": "Vitamina A Freshly Pague50 Lleve100"
+},
+{
+"codigo": "FRE164",
+"bodega": "VITAMIN E1000 UI N. MEDICINE x 50 SOF",
+"nombre": "Vitamina E 1000 UI N.Medicine x50 Sof"
+},
+{
+"codigo": "FRE166",
+"bodega": "ZIN CAL MAG max forte BLISTER FRESLY *30sof",
+"nombre": "Zin Cal Mag Max Forte X30sof Freshly"
+},
+{
+"codigo": "FRE186",
+"bodega": "CLORURO DE MAGNESIO BLISTER X 30 FRESLY",
+"nombre": "Cloruro de Magnesio N. Freshly x30"
+},
+{
+"codigo": "FRE200",
+"bodega": "ORTIGA FRESLY *100CAP",
+"nombre": "Ortiga 500 mg N. Freshly x100 cáps"
+},
+{
+"codigo": "FRE201",
+"bodega": "DE *50ML",
+"nombre": "de x50ml Freshly"
+},
+{
+"codigo": "FRE204",
+"bodega": "BIOTINA BLISTER FRESLY *30SOF",
+"nombre": "Biotina Blister X30sof Freshly"
+},
+{
+"codigo": "FRE206",
+"bodega": "COLAGENO MARINO FRESLY *500GR",
+"nombre": "Colageno Marino x500gr Freshly"
+},
+{
+"codigo": "FRE207",
+"bodega": "ESBELT ALFA CREMA REDUCTORA *250gr",
+"nombre": "Esbelt Alfa Crema x250gr Freshly"
+},
+{
+"codigo": "FRE212",
+"bodega": "ESENCIA FLORAL BON-STAR *25ml",
+"nombre": "Esencia Floral Bon Star NF 25 ml"
+},
+{
+"codigo": "FRE213",
+"bodega": "CLOROFILA FRESLY BEBEDA FUNCIONAL *500ml",
+"nombre": "Clorofila Bebeda x500ml Freshly"
+},
+{
+"codigo": "FRE214",
+"bodega": "SERUM FACIAL BIOPRONABIS ANTI AGE *50gr",
+"nombre": "Serum Facial Biopronabis x50gr Freshly"
+},
+{
+"codigo": "FRE215",
+"bodega": "MILIVIT GOMITAS COLAGENO-BIOTINA FRESLY *50",
+"nombre": "Milivit Gomitas x50 Freshly"
+},
+{
+"codigo": "FRE217",
+"bodega": "CORTILIP FRASCO *60cap",
+"nombre": "Cortilip Frasco X60cap Freshly"
+},
+{
+"codigo": "FRE225",
+"bodega": "MILIVIT GOMITAS VITAMINA C + ZINC FRESLY *50",
+"nombre": "Milivit Gomitas Vitamina C x50 Freshly"
+},
+{
+"codigo": "FRE226",
+"bodega": "PAPICHULO VIGORIZANTE CAJA *10sobres",
+"nombre": "Papichulo Vigorizante X10sobres Freshly"
+},
+{
+"codigo": "FRE227",
+"bodega": "SOBRE PAPICHULO VIGOTIZANTE *UNIDAD",
+"nombre": "Sobre Papichulo Vigotizante Freshly"
+},
+{
+"codigo": "FRE231",
+"bodega": "BIOPRONABIS TRIPLE ACCION CREMA POTE *50gr",
+"nombre": "Biopronabis Triple Accion x50gr Freshly"
+},
+{
+"codigo": "FRE233",
+"bodega": "CITRATO MAGNESIO FRESLY *60sof",
+"nombre": "Citrato Magnesio X60sof Freshly"
+},
+{
+"codigo": "FRE234",
+"bodega": "PENTAMAGNESIO POLVO FRESLY *400gr",
+"nombre": "Pentamagnesio Polvo x400gr Freshly"
+},
+{
+"codigo": "FRE236",
+"bodega": "ZINC + HIERRO FRESLY *60sof",
+"nombre": "Zinc + Hierro X60sof Freshly"
+},
+{
+"codigo": "FRE237",
+"bodega": "CIRUELFORT MAX FORTE FRASCO *50cap",
+"nombre": "Ciruelfort Max Forte X50cap Freshly"
+},
+{
+"codigo": "FRE238",
+"bodega": "FUNGI REISHI GANODERMA *120gr FRESLY",
+"nombre": "Fungi Reishi Ganoderma x120gr Freshly"
+},
+{
+"codigo": "FRE245",
+"bodega": "ELECTROFORT HIDRATANTE *12 sobres FRESLY",
+"nombre": "Electrofort Hidratante x12 Freshly"
+},
+{
+"codigo": "FRE246",
+"bodega": "CARDO MARIANO FRESLY CAJA *30CAP",
+"nombre": "Cardo Mariano Caja X30cap Freshly"
+},
+{
+"codigo": "FRE249",
+"bodega": "CARTILAGO TIBURON FRESLY *100cap",
+"nombre": "Cartilago Tiburon X100cap Freshly"
+},
+{
+"codigo": "FRE251",
+"bodega": "PILOPRONT HERBAL TONICO FRESLY *150ml",
+"nombre": "Pilopront Herbal Tonico x150ml Freshly"
+},
+{
+"codigo": "FRE252",
+"bodega": "POCIMAX MORADA FRESLY *200gr",
+"nombre": "Pocimax Morada x200gr Freshly"
+},
+{
+"codigo": "FRE253",
+"bodega": "COLAGEN PLUSVIT MEDICINE *60cap",
+"nombre": "Colagen Plusvit Medicine X60cap Freshly"
+},
+{
+"codigo": "FRE254",
+"bodega": "MULTIVITAMINICO MEDICINE *50sof",
+"nombre": "Multivitaminico Medicine X50sof Freshly"
+},
+{
+"codigo": "FRE255",
+"bodega": "ZIN CAL MAG max forte FRASCO *50 FRESLY",
+"nombre": "Zin Cal Mag Max Forte x50 Freshly"
+},
+{
+"codigo": "SIS099",
+"bodega": "RESVERATROL COMPLEX 325MG X100 CAP N.S",
+"nombre": "Resveratrol 325mg x100 N.Systems"
+},
+{
+"codigo": "SIS122",
+"bodega": "MARIGOLD PLANT CALENDULA GEL X100ML",
+"nombre": "Marigold Plant x100ml N.Systems"
+},
+{
+"codigo": "FUN037",
+"bodega": "URIFIN VIRA VIRA GOT *60ml",
+"nombre": "Urifin Vira Vira Got x60ml Funat"
+},
+{
+"codigo": "MRL063",
+"bodega": "SAW PALMETO GOTAS MINERALIM *30ml",
+"nombre": "Saw Palmeto Gotas x30ml Mineralin"
+},
+{
+"codigo": "FRE232",
+"bodega": "PROSTAFORT FORTE *50cap 160mg FRESLY",
+"nombre": "Prostafort Forte X50cap 160mg Freshly"
+}
+]

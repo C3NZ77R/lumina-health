@@ -1,0 +1,37 @@
+{
+  "codigo": "NLB012",
+  "nombre": "Fibra Linaza Psyllium Té Verde NT Labs 700 g",
+  "presentacion": "Tarro x 700 g en polvo",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Fibra de NT Labs: mezcla en polvo de linaza, psyllium, alcachofa, noni, té verde y semillas de chía.\nPresentación: tarro x 700 g en polvo.\nComposición: linaza canadiense, psyllium, alcachofa, noni, té verde y semillas de chía.\nModo de uso: tomar 2 cucharadas soperas (30 g) en un vaso con agua o jugo, una vez al día, revolviendo bien hasta mezclar.\nAdvertencias: no exceder la cantidad recomendada.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/linaza-psyllium-alcachofa-noni-te-verde-semillas-de-chia-nt-labs-700-g-fibra-y-detox-natural/",
+    "https://molinatural.com/producto/linazapsylliumalcachofanonite-verdesemillas-de-chia-700gr-nt-labs-copia/",
+    "https://nutricioncali.com/product/psyllium-alcachofa-noni-te-verde-semillas-de-chia-700gr/",
+    "https://drogueriaverdeynatural.com/tienda/psyllium-alcachofanoni-nt-labs/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://molinatural.com/wp-content/uploads/2025/03/FIbra-1.png",
+      "pagina": "https://molinatural.com/producto/linazapsylliumalcachofanonite-verdesemillas-de-chia-700gr-nt-labs-copia/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://nutricioncali.com/wp-content/uploads/2022/04/psyllium-700gr.jpg",
+      "pagina": "https://nutricioncali.com/product/psyllium-alcachofa-noni-te-verde-semillas-de-chia-700gr/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/PSYLLIUM-ALCACHOFANONI-TE-VERDE-700GR.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/psyllium-alcachofanoni-nt-labs/"
+    }
+  ],
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

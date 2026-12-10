@@ -1,0 +1,25 @@
+{
+  "codigo": "3QS011",
+  "nombre": "OK Sure Omega 3 6 9 sabor Vainilla 3Q polvo 1000 g",
+  "presentacion": "Polvo de 1000 g, sabor vainilla",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "OK Sure con omega 3, 6 y 9, sabor a vainilla, de 3Q: mezcla en polvo para preparar bebida a base de açaí, con maltodextrina, fortificada con vitaminas y minerales.\nPresentación: 1000 g, 50 porciones. Sin azúcar añadida.\nCantidades declaradas: omega 3 (3,4 g), omega 6 (2 g) y omega 9 (2 g). Contiene vitamina E y vitamina C.\nDirigido a adultos y niños mayores de 4 años.",
+  "fuentes_descripcion": [
+    "https://www.misvitaminas.com.co/ok-sure-con-omega-3-6-9-sabor-a-vainilla-1000-gr-3q",
+    "https://alimenticios3q.com/producto/ok-sure-omega-3-6-9/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://cdnx.jumpseller.com/mis-vitaminas/image/73280465/Ok_Sure_con_Omega_3_6_9_Sabor_a_Vainilla_1000_gr_3Q_Mis_Vitaminas_Producto.webp",
+      "pagina": "https://www.misvitaminas.com.co/ok-sure-con-omega-3-6-9-sabor-a-vainilla-1000-gr-3q"
+    }
+  ],
+  "peso_kg": 1.15,
+  "largo_cm": 14,
+  "ancho_cm": 14,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

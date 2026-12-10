@@ -1,0 +1,35 @@
+{
+  "codigo": "FUN058",
+  "nombre": "MacaSource Funat maca y vitaminas x 60 cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "MacaSource de la marca Funat, suplemento alimenticio en cápsulas con maca en polvo y vitaminas.\nPresentación: cada empaque contiene 60 cápsulas.\nComposición: maca en polvo, vitamina C y vitaminas del complejo B (B1, B2 y B6).\nModo de uso: tomar 2 cápsulas al día con abundante agua, como complemento de la dieta diaria.\nAdvertencias: dirigido a adultos y jóvenes a partir de los 12 años.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/150071510/ALIMENTO-CON-VITAMINAS-+-MACA-EN-POLVO-X-60-UNIDADES-MACASOURCE",
+    "https://www.hebevital.com.co/product/macasource-funat-60-capsulas/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/150071511_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/150071510/ALIMENTO-CON-VITAMINAS-+-MACA-EN-POLVO-X-60-UNIDADES-MACASOURCE"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/150071511_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/150071510/ALIMENTO-CON-VITAMINAS-+-MACA-EN-POLVO-X-60-UNIDADES-MACASOURCE"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/macasource-maca-vit-c-complejo-b-funat-60-capsulas.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/macasource-funat-60-capsulas/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

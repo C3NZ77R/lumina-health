@@ -1,0 +1,724 @@
+[
+ {
+  "codigo": "NMD025",
+  "incluir": false,
+  "motivo": "La bodega es jarabe de 360 ml; los candidatos son polvo Gin & Gin Sure de 800 g u otra presentación sin cantidad.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NMD027",
+  "incluir": false,
+  "motivo": "Solo un candidato declara 360 ml y no trae composición con cantidades ni advertencias; datos insuficientes.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NMD029",
+  "incluir": false,
+  "motivo": "Variantes rosado y morado sin distinguir; el único candidato de 360 ml no da datos suficientes.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NMD032",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "SH-100 Biotina Natural Medy 800 g",
+  "nombre_corto": "SH-100 Biotina Natural Medy 800g",
+  "presentacion": "Polvo, 800 g",
+  "tipo": "alimento",
+  "descripcion": "SH-100 Biotina es un producto en polvo de la marca Natural Medy.\nPresentación: 800 g.\nComposición: biotina, colágeno hidrolizado, resveratrol y vitamina E. La fórmula incluye además proteínas, vitaminas y minerales.\nModo de uso: disolver 1 medida dosificadora (aproximadamente 30 g) en un vaso de agua, leche o jugo y consumir 1 vez al día. Se puede mezclar en agua, leche o batidos.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "aprobado": true,
+  "retener_privado": "Sin registro confirmado; composición sin cantidades."
+ },
+ {
+  "codigo": "NMD034",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Shar Calcio y Cloruro de Magnesio Natural Medy 800 g",
+  "nombre_corto": "Shar Calcio y Cloruro Mg N.Medy 800g",
+  "presentacion": "Polvo, 800 g",
+  "tipo": "alimento",
+  "descripcion": "Shar con Calcio y Cloruro de Magnesio es un producto en polvo de la marca Natural Medy.\nPresentación: 800 g.\nComposición: alimento a base de proteína de soya, vitaminas y minerales, con calcio y cloruro de magnesio.\nModo de uso: disolver 1 a 2 cucharadas (aproximadamente 15 g) en un vaso con agua o jugo. Consumir una vez al día, preferiblemente después de una comida principal.",
+  "registro": "RSA-003185-2017",
+  "venta_formula": false,
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "aprobado": true,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NMD035",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Shar Colágeno Hidrolizado y Calcio Natural Medy 800 g",
+  "nombre_corto": "Shar Colágeno y Calcio N.Medy 800g",
+  "presentacion": "Polvo, 800 g",
+  "tipo": "alimento",
+  "descripcion": "Shar con Colágeno Hidrolizado y Calcio es un producto de la marca Natural Medy que viene en polvo para preparar.\nPresentación: envase de 800 g.\nComposición: fórmula con colágeno hidrolizado y calcio.\nModo de uso: disolver 1 a 2 cucharadas (aproximadamente 15 g) en agua, leche o jugo; también se puede mezclar en batidos. Consumir una vez al día, preferiblemente después de una comida.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "aprobado": true,
+  "retener_privado": "Sin registro confirmado; composición sin cantidades."
+ },
+ {
+  "codigo": "NMD036",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "2.Shar-sin-azucar.jpg"
+  ],
+  "nombre": "Shar Calcio + Vitamina D3 Natural Medy 800 g",
+  "nombre_corto": "Shar Calcio + D3 Natural Medy 800g",
+  "presentacion": "Polvo, 800 g",
+  "tipo": "alimento",
+  "descripcion": "Shar con Calcio + D3 es un producto en polvo de la marca Natural Medy.\nPresentación: 800 g.\nComposición: alimento a base de proteína de soya, vitaminas y minerales, con calcio y vitamina D3.\nModo de uso: una vez preparado, consumir inmediatamente.\nAdvertencias: almacenar a una temperatura inferior a 30 °C y 65 % de humedad relativa. Consumir preferiblemente dentro de los 30 días siguientes a la apertura del envase.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "aprobado": true,
+  "retener_privado": "Sin registro confirmado; composición sin cantidades."
+ },
+ {
+  "codigo": "NMD037",
+  "incluir": false,
+  "motivo": "Único candidato válido sin modo de uso (datos insuficientes) y variante omega ambigua.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NMD038",
+  "incluir": false,
+  "motivo": "Ningún candidato es TE 100.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NMD044",
+  "incluir": false,
+  "motivo": "Ningún candidato es VTL 100 x 700 g.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NMD047",
+  "incluir": false,
+  "motivo": "Megavital sin cantidad ni mención de Mamá.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NMD048",
+  "incluir": false,
+  "motivo": "El candidato es Fiber Vital, otro producto.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NMD050",
+  "incluir": false,
+  "motivo": "El candidato no declara 800 g.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NMD053",
+  "incluir": true,
+  "candidatos": [
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "3G Sure Silver con Stevia Natural Medy 500 g",
+  "nombre_corto": "3G Sure Silver Stevia N.Medy 500g",
+  "presentacion": "Polvo sabor vainilla, 500 g",
+  "tipo": "alimento",
+  "descripcion": "3G Sure Silver es un alimento en polvo multivitamínico para adultos, de la marca Natural Medy, endulzado con stevia y con sabor a vainilla.\nPresentación: tarro de 500 g.\nComposición: proteínas, vitaminas, minerales, colágeno hidrolizado y omegas 3, 6 y 9.\nTamaño de porción: 30 g.\nModo de uso: disolver 1 porción (aproximadamente 30 g) en un vaso de agua o leche (250 ml) y mezclar bien. Se puede consumir 1 o 2 veces al día.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "aprobado": true,
+  "retener_privado": "Sin registro confirmado; composición sin cantidades."
+ },
+ {
+  "codigo": "NMD054",
+  "incluir": false,
+  "motivo": "Único candidato con 800 g no alcanza datos para la descripción; los demás no declaran cantidad o son Shar.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NMD055",
+  "incluir": false,
+  "motivo": "El candidato no declara 360 ml.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT001",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Ajo Botanitas 480 mg x 80 cápsulas",
+  "nombre_corto": "Ajo Botanitas 480mg x80 Cápsulas",
+  "presentacion": "Frasco x 80 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Ajo en cápsulas de la marca Botanitas.\nPresentación: frasco por 80 cápsulas.\nComposición: cada cápsula contiene 480 mg de bulbos secos pulverizados de ajo (Allium sativum L.).\nModo de uso: vía oral, 1 a 2 cápsulas al día.\nAdvertencias: usar con precaución en personas que toman anticoagulantes orales o antiplaquetarios, porque puede aumentar los tiempos de sangrado. No usar junto con saquinavir o ritonavir. No se debe suspender la terapia indicada por el médico.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "Registro de invima dudoso (el propuesto es de otro producto y titular); confirmar etiqueta."
+ },
+ {
+  "codigo": "BOT002",
+  "incluir": true,
+  "candidatos": [
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Canela + Magnesio Botanitas x 100 tabletas",
+  "nombre_corto": "Canela + Magnesio Botanitas x100 Tab",
+  "presentacion": "100 tabletas",
+  "tipo": "suplemento",
+  "descripcion": "Canela + Magnesio es un producto en tabletas de la marca Botanitas, de Laboratorios Medick, diseñado para complementar la alimentación.\nPresentación: 100 tabletas.\nComposición por tableta: canela (Cinnamomum zeylanicum) 100 mg; vitamina E al 50 % (alfa tocoferol) 10 mg; óxido de magnesio 66,3 mg, equivalentes a 40 mg de magnesio.\nOtros ingredientes de la tableta: almidón de maíz, CMC, propionato de calcio y estearato de magnesio.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "Registro sin confirmar con etiqueta."
+ },
+ {
+  "codigo": "BOT005",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "LOGO-BOTANITAS.png"
+  ],
+  "nombre": "Citrato de Magnesio Botanitas x 90 cápsulas",
+  "nombre_corto": "Citrato Magnesio Botanitas x90 Cáps",
+  "presentacion": "Frasco x 90 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Citrato de Magnesio en cápsulas de la marca Botanitas, de Laboratorios Medick.\nPresentación: frasco con 90 cápsulas.\nComposición: citrato de magnesio 490 mg por cápsula.\nModo de uso: para mayores de 12 años y adultos, tomar 1 cápsula 3 veces al día con las comidas principales.\nAdvertencias: mantener fuera del alcance de los niños. No consumir en estado de embarazo y lactancia. Consultar al médico antes de usar este producto y evitar automedicarse.",
+  "registro": "SD2026-0003008-R1",
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "Una tienda lista quercetina además del citrato y las tiendas publican el registro anterior; confirmar etiqueta."
+ },
+ {
+  "codigo": "BOT006",
+  "incluir": false,
+  "motivo": "La bodega lista cápsulas y todas las tiendas venden tabletas.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT007",
+  "incluir": false,
+  "motivo": "Datos insuficientes para la descripción.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT008",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2,
+   4
+  ],
+  "imagenes_excluir": [
+   "LOGO-BOTANITAS.png"
+  ],
+  "nombre": "Cáscara Sagrada Botanitas 250 mg x 30 tabletas",
+  "nombre_corto": "Cáscara Sagrada Botanitas x30 Tab",
+  "presentacion": "Frasco x 30 tabletas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Cáscara Sagrada en tabletas de la marca Botanitas.\nPresentación: frasco por 30 tabletas.\nComposición: cada tableta contiene 250 mg de corteza seca en polvo de cáscara sagrada (Rhamnus purshiana), con 17,5 mg de derivados antracénicos.\nProducto de venta libre.\nAdvertencias: no usar en caso de obstrucción intestinal, apendicitis o enfermedad inflamatoria intestinal, ni durante el embarazo. Puede causar cólicos abdominales leves o diarrea; si persisten, suspender y consultar a un profesional de la salud.",
+  "registro": "PFM2021-0001121-R1",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT009",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Complejo B Botanitas x 80 tabletas",
+  "nombre_corto": "Complejo B Botanitas x80 Tabletas",
+  "presentacion": "80 tabletas",
+  "tipo": "suplemento",
+  "descripcion": "Complejo B en tabletas de la marca Botanitas, con vitaminas B1, B2, B6 y levadura.\nPresentación: 80 tabletas.\nComposición de cada tableta: vitamina B1 (como tiamina clorhidrato) 0,75 mg; vitamina B2 (como riboflavina) 0,85 mg; vitamina B6 (piridoxina) 1,0 mg; levadura 475 mg.\nOtros ingredientes de la tableta: almidón de maíz y estearato de magnesio.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "Registro sin confirmar con etiqueta; fuente única."
+ },
+ {
+  "codigo": "BOT010",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "33_fd44f119-0f14-4e83-9ab8-928dd12e187f.jpg",
+   "34_39e41287-0f2a-41e3-8ed7-9aa70a74e9d0.jpg",
+   "35_c4973bd2-0168-4a95-b09d-15d9b55a6284.jpg"
+  ],
+  "nombre": "Complejo B + Vit. C, Calcio y Zinc Botanitas x 60 tab",
+  "nombre_corto": "Complejo B+C+Ca+Zinc Botanitas x60",
+  "presentacion": "60 tabletas",
+  "tipo": "suplemento",
+  "descripcion": "Complejo B + Vitamina C + Calcio + Zinc, en tabletas, de la marca Botanitas.\nPresentación: 60 tabletas.\nComposición por tableta: vitamina B1 0,75 mg; vitamina B2 0,85 mg; vitamina B6 1,0 mg; vitamina B12 3,0 mcg; nicotinamida 10 mg; vitamina C 30 mg; calcio 195 mg (como fosfato bicálcico); zinc 7,5 mg (como sulfato de zinc).\nModo de uso: tomar 2 tabletas al día en una sola toma, preferiblemente en la mañana.\nAdvertencias: mantener fuera del alcance de los niños. Conservar en un lugar fresco y seco.",
+  "registro": "SD2021-0001490-R1",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT011",
+  "incluir": true,
+  "candidatos": [
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "LOGO-BOTANITAS.png"
+  ],
+  "nombre": "Ortiga Botanitas x 80 tabletas",
+  "nombre_corto": "Ortiga Botanitas x80 Tabletas",
+  "presentacion": "Frasco x 80 tabletas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Ortiga en tabletas de la marca Botanitas, producto a base de las hojas de la planta.\nPresentación: un frasco con 80 tabletas.\nComposición: polvo de las hojas secas de ortiga.\nModo de uso: adultos, tomar 1 a 2 tabletas al día.\nProducto de venta libre.\nAdvertencias y contraindicaciones: no consumir durante el embarazo ni la lactancia. No usar en caso de desequilibrio hidroelectrolítico.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "Sin registro vigente confirmado; composición sin cantidades."
+ },
+ {
+  "codigo": "BOT012",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Lecitina de Soya 1200 mg Botanitas x 100 cápsulas blandas",
+  "nombre_corto": "Lecitina Soya 1200mg Botanitas x100",
+  "presentacion": "100 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Lecitina de Soya 1200 mg en cápsulas blandas de la marca Botanitas. La lecitina se obtiene de los granos de soya y es una fuente de fosfolípidos.\nPresentación: 100 cápsulas blandas (softgels).\nComposición: semilla de soya (Glycine soja), lecitina de soya 1200 mg.\nModo de uso: vía oral. Adultos, 2 cápsulas al día con una de las comidas o según recomendación médica.\nAdvertencias: seguir las instrucciones contenidas en la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "Registro dudoso: la ficha oficial reporta marca Hilda Strauss; confirmar etiqueta."
+ },
+ {
+  "codigo": "BOT013",
+  "incluir": false,
+  "motivo": "Sin composición completa ni modo de uso confiable.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT014",
+  "incluir": true,
+  "candidatos": [
+   1,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "LOGO-BOTANITAS.png"
+  ],
+  "nombre": "Omega 3 + Vitamina E Botanitas x 50 cápsulas blandas",
+  "nombre_corto": "Omega 3 + Vit E Botanitas x50 Cáps",
+  "presentacion": "Frasco x 50 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Omega 3 + Vitamina E en cápsulas blandas de la marca Botanitas, de Laboratorios Medick.\nPresentación: frasco por 50 cápsulas blandas.\nComposición por cápsula: ácidos omega 3 al 30 %, 1000 mg (de la especie marina Engraulis ringens), equivalentes a EPA 180 mg y DHA 120 mg; vitamina E 1 mg.\nAdvertencias: puede causar hipersensibilidad. No consumir en estado de embarazo y lactancia. Mantener fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Registro de invima dudoso (otro titular y tiendas publican otro número); confirmar etiqueta."
+ },
+ {
+  "codigo": "BOT015",
+  "incluir": true,
+  "candidatos": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "LOGO-BOTANITAS.png"
+  ],
+  "nombre": "Omega 3 + Vitamina E Botanitas x 100 cápsulas blandas",
+  "nombre_corto": "Omega 3 + Vit E Botanitas x100 Cáps",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Omega 3 + Vitamina E en cápsulas blandas de la marca Botanitas.\nPresentación: frasco por 100 cápsulas blandas.\nComposición por cápsula: aceite de pescado 1000 mg de la especie marina Engraulis ringens (equivalente a EPA 180 mg y DHA 120 mg) y vitamina E 1 mg.\nAdvertencias: no consumir en estado de embarazo y lactancia. Consultar al médico antes de usar este producto y evitar automedicarse.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "Registro de invima dudoso y modo de uso contradictorio entre tiendas; confirmar etiqueta."
+ },
+ {
+  "codigo": "BOT016",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Colágeno Hidrolizado + Biotina Botanitas x 60 cápsulas",
+  "nombre_corto": "Colágeno + Biotina Botanitas x60 Cáps",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Colágeno Hidrolizado + Biotina con vitamina C, en cápsulas, de la marca Botanitas.\nPresentación: frasco con 60 cápsulas.\nComposición por cápsula: colágeno 500 mg, vitamina C 30 mg y biotina 0,25 mg.\nOtros ingredientes: almidón de maíz, celulosa microcristalina, estearato de magnesio, propilparabeno sódico y metilparabeno sódico.\nModo de uso: adultos, tomar 2 cápsulas en la mañana.\nAdvertencias: no consumir en estado de embarazo y lactancia.",
+  "registro": "SD2018-0004321",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Una tienda lista extracto de té verde en la composición; confirmar etiqueta."
+ },
+ {
+  "codigo": "BOT017",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Castaño de Indias Gotas Botanitas 60 ml",
+  "nombre_corto": "Castaño de Indias Gotas Botanitas 60ml",
+  "presentacion": "Frasco x 60 ml en gotas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Castaño de Indias en gotas de la marca Botanitas.\nPresentación: frasco por 60 ml.\nComposición: cada 100 ml contienen 25,0 g de polvo de semillas de castaño de Indias (Aesculus hippocastanum).\nModo de uso: agitar bien antes de usar y consultar a un profesional de la salud.\nAdvertencias: no se recomienda en personas con hipersensibilidad al castaño de Indias, mujeres embarazadas o lactantes ni niños menores de 12 años. Almacenar en un lugar fresco y seco.",
+  "registro": "PFT2026-0002383-R1",
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Sin modo de uso confiable (falta dosis); confirmar etiqueta."
+ },
+ {
+  "codigo": "BOT018",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Boldo, Ruibarbo y Cáscara Sagrada Gotas Botanitas 60 ml",
+  "nombre_corto": "Boldo Ruib Cáscara Gotas Botanitas 60ml",
+  "presentacion": "Frasco x 60 ml en gotas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Gotas de Boldo, Ruibarbo y Cáscara Sagrada de la marca Botanitas, de Laboratorios Medick. Solución oral con extractos vegetales.\nPresentación: frasco por 60 ml.\nComposición por cada 100 ml: extracto de boldo (Peumus boldus) al 20 %, 30 ml; extracto de ruibarbo (Rheum palmatum) al 20 %, 6 ml; extracto de cáscara sagrada (Rhamnus purshiana) al 20 %, 38 ml.\nModo de uso: 50 gotas tres veces al día antes de las comidas, mezcladas con jugo o agua.\nAdvertencias: no usar en caso de hipersensibilidad a los componentes, embarazo, lactancia, menores de 12 años, mayores de 60 años, estados inflamatorios u obstructivos del tracto digestivo, obstrucción biliar, enfermedades del colon, úlcera gastroduodenal o estreñimiento crónico. No exceder la dosis indicada y tomar máximo por una semana. Si los síntomas persisten, consultar al médico. Mantener fuera del alcance de los niños. Almacenar a menos de 30 °C.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Sin registro vigente confirmado; confirmar etiqueta."
+ },
+ {
+  "codigo": "BOT019",
+  "incluir": false,
+  "motivo": "Sin composición con cantidades; el modo de uso solo sale de texto genérico poco confiable.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT025",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Osteocalcio con Magnesio y Vit. D3 Botanitas x 90 cáps",
+  "nombre_corto": "Osteocalcio Mg D3 Botanitas x90 Cáps",
+  "presentacion": "90 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Osteocalcio con Magnesio y Vitamina D3 en cápsulas blandas de la marca Botanitas.\nPresentación: 90 cápsulas blandas.\nComposición por cápsula: carbonato de calcio 489,53 mg, equivalente a 195,7 mg de calcio; vitamina D3 0,133 mg, equivalente a 66,5 UI; citrato de magnesio anhidro 36 mg, equivalente a 4,1 mg de magnesio.\nOtros ingredientes: almidón de maíz y gelatina.",
+  "registro": "SD2016-0003960",
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "aprobado": true,
+  "retener_privado": "Tienda dice cápsulas blandas y la ficha oficial cápsula dura; confirmar etiqueta (registro vence 2027-01-19)."
+ },
+ {
+  "codigo": "BOT026",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Sen Boldo Botanitas x 30 tabletas",
+  "nombre_corto": "Sen Boldo Botanitas x30 Tabletas",
+  "presentacion": "Frasco x 30 tabletas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Sen Boldo es un producto fitoterapéutico en tabletas de la marca Botanitas, elaborado con sen, boldo y manzanilla.\nPresentación: frasco por 30 tabletas.\nComposición por tableta: hojas secas de sen en polvo (Cassia angustifolia) 153 mg, equivalentes a 3,125 mg de senósidos; hojas secas de boldo en polvo (Peumus boldus); flores secas de manzanilla en polvo (Matricaria chamomilla) 220 mg.\nProducto de venta libre.\nAdvertencias: no utilizar durante el embarazo o la lactancia. Contraindicado en niños menores de 12 años y en caso de hipersensibilidad a sus componentes.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Sin registro vigente confirmado; cantidad de boldo contradictoria entre fuentes."
+ },
+ {
+  "codigo": "BOT027",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "LOGO-BOTANITAS.png"
+  ],
+  "nombre": "Crema Dental Dentifresh Menta Botanitas 85 g",
+  "nombre_corto": "Crema Dental Dentifresh Botanitas 85g",
+  "presentacion": "Tubo x 85 g",
+  "tipo": "cosmetico",
+  "descripcion": "Dentifresh es una crema dental sabor menta de la marca Botanitas, para la limpieza bucal diaria con sensación de frescura.\nPresentación: tubo por 85 g.\nComposición: fluoruro de sodio (calculado como flúor 0,14 %), glicerina, sorbitol, propilenglicol, dióxido de titanio, carboximetilcelulosa, alantoína y extractos de manzanilla, caléndula y salvia.\nModo de uso: aplicar crema dental sobre el cepillo y cepillar los dientes durante 2 a 3 minutos, al menos tres veces al día.\nAdvertencias: evitar ingerir. Si ocurre irritación, suspender y consultar a un profesional de la salud.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 18,
+  "ancho_cm": 5,
+  "alto_cm": 4,
+  "aprobado": true,
+  "retener_privado": "Sin registro confirmado para Dentifresh (la ficha oficial solo dice crema dental)."
+ },
+ {
+  "codigo": "BOT038",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Alcachofa Gotas Botanitas 60 ml",
+  "nombre_corto": "Alcachofa Gotas Botanitas 60ml",
+  "presentacion": "Frasco gotero x 60 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Alcachofa en gotas de la marca Botanitas, de Laboratorios Medick. Producto de uso oral elaborado a partir de la hoja de alcachofa.\nPresentación: frasco gotero por 60 ml.\nComposición: hojas de alcachofa (Cynara scolymus).\nModo de uso: tomar de 10 a 20 gotas diluidas en medio vaso de agua, dos veces al día, preferiblemente antes de las comidas principales, o según recomendación médica.\nAdvertencias: no exceder la dosis recomendada.",
+  "registro": "PFM2018-0002609",
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Modo de uso tomado de una sola tienda; composición sin cantidades; confirmar etiqueta."
+ },
+ {
+  "codigo": "BOT043",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "LOGO-BOTANITAS.png"
+  ],
+  "nombre": "Saúco Solución Oral Botanitas 240 ml",
+  "nombre_corto": "Saúco Solución Oral Botanitas 240ml",
+  "presentacion": "Solución oral, frasco x 240 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Solución oral de saúco de la marca Botanitas, elaborada con flores y frutos de saúco (Sambucus nigra). No contiene azúcar.\nPresentación: frasco por 240 ml.\nComposición: extracto de flores y frutos de saúco (Sambucus nigra).\nModo de uso: niños de 3 a 6 años, 1 cucharada cada 8 horas; niños de 6 a 12 años, 2 cucharadas cada 8 horas; adultos, 2 cucharadas cada 8 horas.\nAdvertencias: consultar con un profesional de la salud antes de consumir durante el embarazo, la lactancia o si se utilizan medicamentos.\nProducto de venta libre.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Sin registro confirmado; concentración contradictoria y extracto en alcohol con dosis para niños."
+ },
+ {
+  "codigo": "BOT044",
+  "incluir": false,
+  "motivo": "Composición incoherente (sin proteína) y el otro candidato no declara 250 g.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT045",
+  "incluir": false,
+  "motivo": "Sin composición con cantidades; datos insuficientes y confiables.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT047",
+  "incluir": false,
+  "motivo": "Sin composición con cantidades; el modo de uso solo sale de texto genérico poco confiable.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT048",
+  "incluir": false,
+  "motivo": "Sin composición con cantidades; datos insuficientes y confiables.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT053",
+  "incluir": false,
+  "motivo": "La bodega es blíster; un candidato es frasco y el otro no lo indica, ambos con ficha antigua y pocos datos.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "BOT055",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "LOGO-BOTANITAS.png"
+  ],
+  "nombre": "Jabón Líquido Piel Delicada Botanitas 240 ml",
+  "nombre_corto": "Jabón Piel Delicada Botanitas 240ml",
+  "presentacion": "Frasco x 240 ml con dispensador",
+  "tipo": "cosmetico",
+  "descripcion": "Jabón para piel sensible o delicada de la marca Botanitas, para la limpieza suave de la piel.\nPresentación: frasco de 240 ml con dispensador.\nComposición: aloe vera, hamamelis, manzanilla y caléndula.\nModo de uso: aplicar sobre la piel húmeda durante el baño, masajear suavemente para formar espuma y enjuagar con abundante agua.\nAdvertencias: no usar en caso de hipersensibilidad a los componentes. Evitar el contacto con los ojos; si ocurre, enjuagar con abundante agua.",
+  "registro": "NSOC45239-11CO",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Presentación dudosa: tiendas dicen 240 g (bodega 240 ml) y el fabricante publica 200 g; confirmar etiqueta."
+ },
+ {
+  "codigo": "BOT056",
+  "incluir": false,
+  "motivo": "Único candidato en cápsulas sin composición ni modo de uso; los demás son tabletas o contradictorios.",
+  "aprobado": false,
+  "retener_privado": null
+ }
+]

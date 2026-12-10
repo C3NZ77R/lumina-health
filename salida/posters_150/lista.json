@@ -1,0 +1,2402 @@
+[
+ {
+  "handle": "vit-e-400-selenio-h-america-x-60-sof-hty100",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363747/img_6b09fe7c3d17a7.07048648_0.jpg",
+  "nombre": "Vit E 400 + Selenio",
+  "marca": "Healthy America",
+  "linea": "Vitamina E con selenio",
+  "beneficios": [
+   "400 UI de vitamina E",
+   "Con selenio",
+   "60 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Sunflower seeds and whole almonds scattered on warm cream linen, soft golden morning light.",
+  "acento": "#ffd23f"
+ },
+ {
+  "handle": "bisgly-magnesio-polvo-300-g-jaquin-jqn101",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364819/img_6b0aff63a5b2b6.34729195_0.jpg",
+  "nombre": "Bisgly Magnesio",
+  "marca": "Jaquin",
+  "linea": "Bisglicinato de magnesio en polvo",
+  "beneficios": [
+   "Con vitamina C",
+   "Sabor a piña",
+   "30 porciones por tarro"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Fresh pineapple slices and mango cubes on a pale mint surface, bright clean daylight.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "face-lift-hialuronico-n-systems-x60-cap-sis078",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363614/img_6b09fbd31191a0.66301536_0.webp",
+  "nombre": "Face Lift Hialurónico",
+  "marca": "Natural Systems",
+  "linea": "Crema facial humectante en perlas",
+  "beneficios": [
+   "Con ácido hialurónico",
+   "Con extracto de goji",
+   "60 perlas monodosis"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Dried goji berries and clear water droplets on smooth white marble, soft diffused light.",
+  "acento": "#d9486b"
+ },
+ {
+  "handle": "psyllium-papaya-linaza-3q-1000-ml-3qs041",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364598/img_6b0afca6758322.79488026_0.jpg",
+  "nombre": "Psyllium Papaya Linaza",
+  "marca": "3Q",
+  "linea": "Bebida con psyllium y linaza",
+  "beneficios": [
+   "Con papaya y chía",
+   "Sabor a naranja",
+   "50 porciones"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Ripe papaya halves with small bowls of flax and chia seeds on light stone, morning sunlight.",
+  "acento": "#ff8a3d"
+ },
+ {
+  "handle": "smb-magnesio-nad-glutation-150g-jaquin-jqn097",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364818/img_6b0aff61734180.21177234_0.jpg",
+  "nombre": "SMB Magnesio NAD+ Glutatión",
+  "marca": "Jaquin",
+  "linea": "Alimento en polvo con magnesio",
+  "beneficios": [
+   "Con citrato de magnesio",
+   "Aporta vitaminas C y B3",
+   "Sabor a naranja y piña"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Orange and pineapple slices on a soft mint backdrop with a light swirl of fine powder, bright clean light.",
+  "acento": "#ffd23f"
+ },
+ {
+  "handle": "max-for-men-h-america-x-60-tab-hty052",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363797/img_6b09ffd7a46fc8.92513207_0.jpg",
+  "nombre": "Max For Men",
+  "marca": "Healthy America",
+  "linea": "Multivitamínico para hombre",
+  "beneficios": [
+   "Vitaminas y minerales",
+   "Con extractos vegetales",
+   "60 tabletas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Dark slate stone with fresh green leaves and citrus halves, crisp morning light.",
+  "acento": "#0b3d2e"
+ },
+ {
+  "handle": "fosforo-omega-3-3q-liq-1000-ml-3qs034",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364595/img_6b0afc9ed32d78.97724833_0.jpg",
+  "nombre": "Fósforo + Omega 3",
+  "marca": "3Q",
+  "linea": "Bebida con fósforo y omega-3",
+  "beneficios": [
+   "Con maca y chontaduro",
+   "Aporta zinc y calcio",
+   "Sabor a frutos rojos"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Fresh red berries and ripe chontaduro fruits on light cream linen, soft daylight.",
+  "acento": "#c2185b"
+ },
+ {
+  "handle": "aceite-almendras-y-semillas-uva-115-ml-lis001",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2365745/c1dc61ce-7f23-4f6d-94ce-ef86dfdb2e77.jpg",
+  "nombre": "Aceite Almendras y Uva",
+  "marca": "Lissia",
+  "linea": "Aceite para piel y cabello",
+  "beneficios": [
+   "Almendras y semilla de uva",
+   "Hidrata piel y cabello",
+   "Ideal para masajes"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Whole almonds and green grapes beside a shallow glass dish of golden oil on cream linen, warm soft light.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "creatina-monohidratada-micronizad-3000mg-2359288",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2359288/69d94bc7-f754-4b16-b256-919830204b52.jpg",
+  "nombre": "Creatina Monohidratada",
+  "marca": "Lumina Health",
+  "linea": "Creatina micronizada en polvo",
+  "beneficios": [
+   "Creatina monohidratada",
+   "Micronizada",
+   "3000 mg por porción"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "A small mound of fine white powder and a glass of cold water on light stone against a fresh mint backdrop, bright light.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "crema-collagen-elastin-n-systems-8-oz-sis020",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363606/img_6b09fbbdc22a61.20155586_0.webp",
+  "nombre": "Collagen Elastin Cream",
+  "marca": "Natural Systems",
+  "linea": "Crema humectante corporal",
+  "beneficios": [
+   "Con colágeno y elastina",
+   "Hidrata y refresca",
+   "Para todo tipo de piel"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Soft cream swirls and white orchid petals on a pale mint backdrop, luminous diffused light.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "gomitas-probioticos-funat-x45-fun053",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363905/img_6b0a120aecd6f9.76786419_0.webp",
+  "nombre": "Gomitas Probióticos",
+  "marca": "Funat",
+  "linea": "Gomitas con probióticos",
+  "beneficios": [
+   "Con probióticos",
+   "0 g de azúcar",
+   "45 gomitas"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Colorful gummies next to a small bowl of yogurt with fresh berries on light cream stone, bright morning light.",
+  "acento": "#ff6f91"
+ },
+ {
+  "handle": "shark-cartilage-h-america-x-100-cap-hty080",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363740/img_6b09fe6fb3fc66.57407409_0.jpg",
+  "nombre": "Shark Cartilage 750 mg",
+  "marca": "Healthy America",
+  "linea": "Suplemento de cartílago de tiburón",
+  "beneficios": [
+   "750 mg por cápsula",
+   "Cartílago de tiburón",
+   "100 cápsulas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Smooth ocean pebbles and gentle blue-green water ripples on light stone, airy daylight.",
+  "acento": "#2a7fa8"
+ },
+ {
+  "handle": "kamadeva-h-america-x-30-cap-hty050",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363587/img_6b09fb9a46fa76.62434640_0.jpg",
+  "nombre": "Kamadeva",
+  "marca": "Healthy America",
+  "linea": "Suplemento con maca y aminoácidos",
+  "beneficios": [
+   "Con raíz de maca",
+   "Aporta aminoácidos",
+   "30 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Maca roots and fenugreek seeds on warm sand-colored stone, golden hour light.",
+  "acento": "#c8962e"
+ },
+ {
+  "handle": "te-matcha-freshly-lulo-200g-fre247",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364747/img_6b0afea3c77b06.91822325_0.jpg",
+  "nombre": "Té Matcha Lulo",
+  "marca": "Natural Freshly",
+  "linea": "Té matcha sabor lulo",
+  "beneficios": [
+   "Sabor a lulo",
+   "Frío o caliente",
+   "Polvo de 200 g"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Bright green matcha powder and halved lulo fruits on a soft mint backdrop, morning light.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "milivit-calcio-vit-d3-x50-gomas-fre219",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364733/img_6b0afe8939df23.15178939_0.jpg",
+  "nombre": "Milivit Calcio + D3",
+  "marca": "Natural Freshly",
+  "linea": "Gomas con calcio y D3",
+  "beneficios": [
+   "Aporta calcio",
+   "Con vitamina D3",
+   "50 gomas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "A glass of milk and colorful gummies on a cream surface, sunny kitchen light.",
+  "acento": "#ffd23f"
+ },
+ {
+  "handle": "colageno-pept-1500mg-h-america-x60-sg-hty109",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364778/img_6b0aff0fb801e7.62913163_0.jpg",
+  "nombre": "Colágeno Pept 1500 mg",
+  "marca": "Healthy America",
+  "linea": "Suplemento con colágeno hidrolizado",
+  "beneficios": [
+   "Péptidos de colágeno",
+   "Con vitamina C",
+   "60 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Fresh oranges and orange slices on a soft mint backdrop, morning sunlight.",
+  "acento": "#ff8a3d"
+ },
+ {
+  "handle": "melatonina-10mg-b6-nat-systems-x100-sis036",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364043/img_6b0a22b0c4ab25.13012994_0.webp",
+  "nombre": "Melatonina 10 mg + B6",
+  "marca": "Natural Systems",
+  "linea": "Suplemento de melatonina",
+  "beneficios": [
+   "10 mg de melatonina",
+   "Con vitamina B6",
+   "100 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Lavender sprigs on soft folded linen in calm blue dusk light.",
+  "acento": "#5b6bbf"
+ },
+ {
+  "handle": "vitaton-kids-x60-gomas-h-america-hty101",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2365212/30423e3a-4018-4c9f-9384-cb30ab29ab3d.jpg",
+  "nombre": "Vitaton Kids",
+  "marca": "Healthy America",
+  "linea": "Gomas multivitamínicas para niños",
+  "beneficios": [
+   "Gomas con forma de osito",
+   "Vitaminas A, C, D y E",
+   "60 gomas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Strawberries, orange segments, pineapple chunks and grapes on a cheerful mint backdrop, bright daylight.",
+  "acento": "#ff6f91"
+ },
+ {
+  "handle": "energyton-healthy-america-x-30-sof-hty030",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363794/img_6b09ffd22289d6.20576612_0.jpg",
+  "nombre": "Energyton",
+  "marca": "Healthy America",
+  "linea": "Multivitamínico en cápsulas blandas",
+  "beneficios": [
+   "Vitaminas y minerales",
+   "Con complejo B",
+   "30 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Sunny citrus slices and fresh green leaves on a bright cream backdrop, energetic morning light.",
+  "acento": "#ffd23f"
+ },
+ {
+  "handle": "crema-acido-hialuronico-lissia-x-410-ml-lis124",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2366005/0a20fcf2-2a39-4870-add9-2d97aa864bd1.jpg",
+  "nombre": "Crema Ácido Hialurónico",
+  "marca": "Lissia",
+  "linea": "Crema corporal hidratante",
+  "beneficios": [
+   "Con ácido hialurónico",
+   "Karité y almendras",
+   "Envase de 410 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Shea butter, whole almonds and clear water droplets on a soft mint backdrop, luminous light.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "radiant-skin-vit-c-mns-x30-caps-sis046",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364910/img_6b0b00903421a3.73205196_0.jpg",
+  "nombre": "Radiant Skin Vit C",
+  "marca": "Natural Systems",
+  "linea": "Sérum facial con vitamina C",
+  "beneficios": [
+   "Sérum en cápsulas",
+   "Con vitamina C",
+   "30 aplicaciones"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Sliced oranges and glossy serum droplets on white marble, bright morning light.",
+  "acento": "#ff8a3d"
+ },
+ {
+  "handle": "arth7-healthy-america-x-60-cap-hty004",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363721/img_6b09fe4d6702e0.41665246_0.jpg",
+  "nombre": "Arth7",
+  "marca": "Healthy America",
+  "linea": "Suplemento con colágeno tipo II",
+  "beneficios": [
+   "Colágeno tipo II",
+   "Con vitamina C",
+   "60 cápsulas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Fresh pineapple slices and clean white seashells on light stone, airy daylight.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "betacaroteno-h-america-x-100-sof-hty007",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363628/img_6b09fbedcdc140.23356403_0.jpg",
+  "nombre": "Betacaroteno",
+  "marca": "Healthy America",
+  "linea": "Suplemento con betacaroteno",
+  "beneficios": [
+   "Provitamina A",
+   "Con vitamina E",
+   "100 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Fresh carrots and orange sweet potato slices on cream linen, warm morning light.",
+  "acento": "#ff8a3d"
+ },
+ {
+  "handle": "biotina-900-mcg-h-america-x-120-sof-hty009",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363725/img_6b09fe54534d31.76096191_0.jpg",
+  "nombre": "Biotina 900 mcg",
+  "marca": "Healthy America",
+  "linea": "Suplemento de biotina",
+  "beneficios": [
+   "900 mcg de biotina",
+   "Una cápsula al día",
+   "120 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Whole almonds and oat flakes on a soft mint backdrop, gentle daylight.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "bon-nuit-healthy-america-x-100-cap-hty010",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363629/img_6b09fbefddf6b5.79856753_0.jpg",
+  "nombre": "Bon Nuit",
+  "marca": "Healthy America",
+  "linea": "Suplemento con triptófano y magnesio",
+  "beneficios": [
+   "Con L-triptófano",
+   "Magnesio y calcio",
+   "100 cápsulas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Chamomile flowers and sesame seeds on deep green linen under soft evening light.",
+  "acento": "#0b3d2e"
+ },
+ {
+  "handle": "brainy-healthy-america-x60-softgels-hty011",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363913/img_6b0a121c424176.25065163_0.jpg",
+  "nombre": "Brainy",
+  "marca": "Healthy America",
+  "linea": "Suplemento con fosfatidilserina",
+  "beneficios": [
+   "Con fosfatidilserina",
+   "Vitaminas del complejo B",
+   "60 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Walnuts and fresh blueberries on light stone, clear bright light.",
+  "acento": "#5b6bbf"
+ },
+ {
+  "handle": "calcium-1200-d3-h-america-x-100-sof-hty014",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363726/img_6b09fe56534ee1.87792722_0.jpg",
+  "nombre": "Calcium 1200 + D3",
+  "marca": "Healthy America",
+  "linea": "Calcio con vitamina D3",
+  "beneficios": [
+   "1200 mg por porción",
+   "Con vitamina D3",
+   "100 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "A glass of milk with sesame seeds and almonds on a cream backdrop, soft sunlight.",
+  "acento": "#ffd23f"
+ },
+ {
+  "handle": "chlophyll-100-mg-h-america-x-100-sof-hty016",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363727/img_6b09fe5e37c4d8.96611287_0.jpg",
+  "nombre": "Chlophyll 100 mg",
+  "marca": "Healthy America",
+  "linea": "Suplemento con cobre",
+  "beneficios": [
+   "Aporta cobre",
+   "Con ácido linoleico",
+   "100 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Fresh spinach and mint leaves with water droplets on light stone, clean daylight.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "enterophylus-h-america-x-30-cap-hty032",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363584/img_6b09fb92a137b6.55513593_0.jpg",
+  "nombre": "Enterophylus",
+  "marca": "Healthy America",
+  "linea": "Suplemento con probióticos",
+  "beneficios": [
+   "Mezcla de probióticos",
+   "Con fructooligosacáridos",
+   "30 cápsulas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "A bowl of plain yogurt with oats and green apple slices on a mint backdrop, morning light.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "l-tryptophan-plus-h-america-x-60-cap-hty051",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363588/img_6b09fb9c3a02a4.17854417_0.jpg",
+  "nombre": "L-Tryptophan Plus",
+  "marca": "Healthy America",
+  "linea": "Suplemento de L-triptófano",
+  "beneficios": [
+   "Con L-triptófano",
+   "Magnesio y vitamina B6",
+   "60 cápsulas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Banana slices and pumpkin seeds on a pale lavender-tinted cream backdrop, calm soft light.",
+  "acento": "#5b6bbf"
+ },
+ {
+  "handle": "mega-cranberry-850-h-america-x-60-sof-hty053",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363589/img_6b09fb9e4dac63.73576274_0.jpg",
+  "nombre": "Mega Cranberry 850",
+  "marca": "Healthy America",
+  "linea": "Suplemento con arándano",
+  "beneficios": [
+   "Con fruto de arándano",
+   "Vitaminas C y E",
+   "60 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Fresh cranberries scattered on light cream stone with a few green leaves, bright light.",
+  "acento": "#c2185b"
+ },
+ {
+  "handle": "mega-power-women-h-america-x-60-tab-hty055",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363590/img_6b09fba0848ef3.91797988_0.jpg",
+  "nombre": "Mega Power For Women",
+  "marca": "Healthy America",
+  "linea": "Multivitamínico para mujer",
+  "beneficios": [
+   "Con colágeno",
+   "Vitaminas y minerales",
+   "60 tabletas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Pink grapefruit slices and fresh berries on a soft mint backdrop, morning light.",
+  "acento": "#d9486b"
+ },
+ {
+  "handle": "neuro-serine-elite-h-america-x-30-sof-hty062",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363592/img_6b09fba4c59529.21116009_0.jpg",
+  "nombre": "Neuro Serine Elite",
+  "marca": "Healthy America",
+  "linea": "Suplemento con fosfatidilserina",
+  "beneficios": [
+   "100 mg de fosfatidilserina",
+   "Con vitamina E",
+   "30 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Soybeans and walnuts on light stone, crisp clean light.",
+  "acento": "#5b6bbf"
+ },
+ {
+  "handle": "occus-luteina-h-america-x-60-sof-hty066",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363733/img_6b09fe654f8213.91087981_0.jpg",
+  "nombre": "Occus con Luteína",
+  "marca": "Healthy America",
+  "linea": "Suplemento con luteína",
+  "beneficios": [
+   "Luteína y zeaxantina",
+   "Vitaminas A, C y E",
+   "60 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Fresh spinach, kale and golden corn kernels on cream linen, bright daylight.",
+  "acento": "#ffd23f"
+ },
+ {
+  "handle": "omega-3-1200-mg-h-america-x-100-sof-hty067",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363595/img_6b09fba8a7bc77.20783495_0.jpg",
+  "nombre": "Omega 3 1200 mg",
+  "marca": "Healthy America",
+  "linea": "Aceite de pescado en cápsulas",
+  "beneficios": [
+   "Aporta EPA y DHA",
+   "Salmón, caballa y bacalao",
+   "100 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "A fresh salmon fillet with lemon slices on light stone and crushed ice, cool daylight.",
+  "acento": "#2a7fa8"
+ },
+ {
+  "handle": "potassium-vitaminas-h-america-x-60-sof-hty071",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363734/img_6b09fe672f6101.64406868_0.jpg",
+  "nombre": "Potassium 99 mg",
+  "marca": "Healthy America",
+  "linea": "Potasio con vitaminas y minerales",
+  "beneficios": [
+   "Aporta potasio",
+   "Vitaminas y minerales",
+   "60 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Bananas and avocado halves on a soft mint backdrop, bright morning light.",
+  "acento": "#ffd23f"
+ },
+ {
+  "handle": "red-krill-1000-mg-h-america-x-30-sof-hty075",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363597/img_6b09fbacb0c464.98000185_0.jpg",
+  "nombre": "Red Krill 1000 mg",
+  "marca": "Healthy America",
+  "linea": "Aceite de krill en cápsulas",
+  "beneficios": [
+   "Omega 3 de krill",
+   "Contiene astaxantina",
+   "30 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Deep blue water ripples with coral-red accents on pale stone, cool clean light.",
+  "acento": "#d84a3a"
+ },
+ {
+  "handle": "spirulina-400-mg-h-america-x-90-sof-hty081",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363741/img_6b09fe719252f4.99602333_0.jpg",
+  "nombre": "Spirulina 400 mg",
+  "marca": "Healthy America",
+  "linea": "Suplemento de alga espirulina",
+  "beneficios": [
+   "Alga espirulina",
+   "1200 mg por porción",
+   "90 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Spirulina powder in a ceramic bowl with fresh green leaves on light stone, clean daylight.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "triple-omega-369-h-america-x-60-sof-hty086",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363743/img_6b09fe735d1080.09641199_0.jpg",
+  "nombre": "Triple Omega 3-6-9",
+  "marca": "Healthy America",
+  "linea": "Aceites omega en cápsulas",
+  "beneficios": [
+   "Pescado, linaza y borraja",
+   "Con vitamina E",
+   "60 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Flax seeds, blue borage flowers and golden oil droplets on light stone, soft daylight.",
+  "acento": "#2a7fa8"
+ },
+ {
+  "handle": "vitaday-multivitaminico-h-america-x-60-hty090",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363744/img_6b09fe75434e75.93873429_0.jpg",
+  "nombre": "Vitaday",
+  "marca": "Healthy America",
+  "linea": "Multivitamínico en tabletas",
+  "beneficios": [
+   "Una tableta al día",
+   "Vitaminas y minerales",
+   "60 tabletas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Colorful fresh fruits and vegetables on a cream backdrop, bright morning light.",
+  "acento": "#ffd23f"
+ },
+ {
+  "handle": "vitamina-c-1000-zinc-h-america-x-100-hty093",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363745/img_6b09fe77891aa1.81891781_0.jpg",
+  "nombre": "Vita C 1000 + Zinc",
+  "marca": "Healthy America",
+  "linea": "Vitamina C con zinc",
+  "beneficios": [
+   "1000 mg de vitamina C",
+   "Con zinc y rosa canina",
+   "100 tabletas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Oranges, rose hips and citrus slices on a mint backdrop, morning sun.",
+  "acento": "#ff8a3d"
+ },
+ {
+  "handle": "zinc-quelado-40-mg-h-america-x-100-tab-hty104",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363598/img_6b09fbaec61d96.11352128_0.jpg",
+  "nombre": "Zinc Quelado 40 mg",
+  "marca": "Healthy America",
+  "linea": "Suplemento de zinc",
+  "beneficios": [
+   "40 mg de zinc",
+   "Con calcio",
+   "100 tabletas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Pumpkin seeds and cashews on light stone, crisp daylight.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "coq10-200mg-h-america-x30-softgels-hty106",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364777/img_6b0aff0d6be632.58314238_0.jpg",
+  "nombre": "CoQ10 200 mg",
+  "marca": "Healthy America",
+  "linea": "Suplemento de coenzima Q10",
+  "beneficios": [
+   "200 mg de coenzima Q10",
+   "Uno al día con alimentos",
+   "30 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Warm golden oil droplets and sliced oranges on cream stone, soft light.",
+  "acento": "#ff8a3d"
+ },
+ {
+  "handle": "selenium-200-mcg-h-america-x-100-tab-hty108",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363749/img_6b09fe7fe45783.46325568_0.jpg",
+  "nombre": "Selenium 200 mcg",
+  "marca": "Healthy America",
+  "linea": "Suplemento de selenio",
+  "beneficios": [
+   "200 mcg de selenio",
+   "Levadura de selenio",
+   "100 tabletas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Brazil nuts with a few green leaves on light stone, soft daylight.",
+  "acento": "#0b3d2e"
+ },
+ {
+  "handle": "duovit-d3-k2-h-america-x-100-sof-hty116",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363752/img_6b09fe86cd8478.06620751_0.jpg",
+  "nombre": "DuoVit D3 + K2",
+  "marca": "Healthy America",
+  "linea": "Vitaminas D3 y K2",
+  "beneficios": [
+   "2000 UI de vitamina D3",
+   "Con vitamina K2",
+   "100 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Leafy greens on a sunlit cream backdrop with soft sun rays, warm morning light.",
+  "acento": "#ffd23f"
+ },
+ {
+  "handle": "whitone-l-glutation-500mg-h-a-x30-hty117",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364779/img_6b0aff11cd7187.01708029_0.jpg",
+  "nombre": "Whitone L-Glutatión",
+  "marca": "Healthy America",
+  "linea": "Suplemento con L-glutatión",
+  "beneficios": [
+   "500 mg de L-glutatión",
+   "Con N-acetil cisteína",
+   "30 cápsulas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "White flowers and soft pearls on a pale mint backdrop, luminous light.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "coconut-oil-3000-h-america-x-90-sof-hty121",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363753/img_6b09fe88a5fb98.08256615_0.png",
+  "nombre": "Coconut Oil 3000",
+  "marca": "Healthy America",
+  "linea": "Aceite de coco en cápsulas",
+  "beneficios": [
+   "Coco extra virgen",
+   "Orgánico",
+   "90 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Halved fresh coconuts on light sand-colored stone, tropical bright light.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "b-100-complex-h-america-x-50-tab-hty130",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363600/img_6b09fbb2a64269.81109557_0.png",
+  "nombre": "B-100 Complex",
+  "marca": "Healthy America",
+  "linea": "Vitaminas del complejo B",
+  "beneficios": [
+   "Tiamina y B6 100 mg",
+   "Con ácido fólico",
+   "50 tabletas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Whole grains, oat flakes and sunflower seeds on cream linen, warm daylight.",
+  "acento": "#ffd23f"
+ },
+ {
+  "handle": "collagen-biotin-h-america-x-60-sof-hty020",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363789/img_6b09ffc8a30d79.53322004_0.jpg",
+  "nombre": "Collagen & Biotin",
+  "marca": "Healthy America",
+  "linea": "Suplemento con biotina y vitaminas",
+  "beneficios": [
+   "900 mcg de biotina",
+   "Vitaminas y minerales",
+   "60 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Pink rose petals and almonds on cream marble, soft morning light.",
+  "acento": "#d9486b"
+ },
+ {
+  "handle": "colostrum-650mg-healthy-america-x60-hty021",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364768/img_6b0afefaf35b73.13787997_0.jpg",
+  "nombre": "Colostrum 650 mg",
+  "marca": "Healthy America",
+  "linea": "Suplemento de calostro bovino",
+  "beneficios": [
+   "Calostro bovino",
+   "650 mg por tableta",
+   "60 tabletas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "A glass of fresh milk and oat flakes on a light wooden board against a mint backdrop.",
+  "acento": "#ffd23f"
+ },
+ {
+  "handle": "methyl-b12-2000-h-america-x-100-mast-hty057",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363799/img_6b09ffdb715853.20018051_0.jpg",
+  "nombre": "Methyl B-12 2000",
+  "marca": "Healthy America",
+  "linea": "Vitamina B12 en tabletas masticables",
+  "beneficios": [
+   "Sabor a cereza",
+   "Con B6 y ácido fólico",
+   "100 masticables"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Fresh cherries on soft pink-cream stone, bright clean light.",
+  "acento": "#c2185b"
+ },
+ {
+  "handle": "super-magnesium-400-h-america-x-100-sof-hty083",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363805/img_6b09ffe4c7a7d3.33231367_0.jpg",
+  "nombre": "Super Magnesium 400",
+  "marca": "Healthy America",
+  "linea": "Suplemento de magnesio",
+  "beneficios": [
+   "Citrato de magnesio",
+   "Tres formas de magnesio",
+   "100 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Dark leafy greens, almonds and pumpkin seeds on light stone, fresh daylight.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "absorb-d3-2000-ui-h-america-x-100-sof-hty096",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363810/img_6b09ffee12adc4.95891502_0.jpg",
+  "nombre": "Absorb D3 2000 UI",
+  "marca": "Healthy America",
+  "linea": "Suplemento de vitamina D3",
+  "beneficios": [
+   "2000 UI de vitamina D3",
+   "Una en la mañana",
+   "100 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Warm sunbeams across a cream backdrop with fresh lemons, morning light.",
+  "acento": "#ffd23f"
+ },
+ {
+  "handle": "enzymax-healthy-america-x-60-cap-hty105",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363813/img_6b0a003f40b608.89441252_0.jpg",
+  "nombre": "Enzymax",
+  "marca": "Healthy America",
+  "linea": "Suplemento con enzimas",
+  "beneficios": [
+   "Mezcla de enzimas",
+   "Con papaína y bromelina",
+   "60 cápsulas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Papaya and pineapple slices on light stone, fresh daylight.",
+  "acento": "#ff8a3d"
+ },
+ {
+  "handle": "capell-healthy-america-x-60-cap-hty015",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363788/img_6b09ffc724fa48.91165579_0.jpg",
+  "nombre": "Capell",
+  "marca": "Healthy America",
+  "linea": "Multivitamínico con colágeno y biotina",
+  "beneficios": [
+   "Colágeno hidrolizado",
+   "900 mcg de biotina",
+   "60 cápsulas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "A soft silk ribbon and almonds on a cream backdrop, gentle light.",
+  "acento": "#c8962e"
+ },
+ {
+  "handle": "reswine-260-mg-h-america-x-60-cap-hty078",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363804/img_6b09ffe2e5dca6.46262098_0.jpg",
+  "nombre": "Reswine 260 mg",
+  "marca": "Healthy America",
+  "linea": "Suplemento con extracto de uva",
+  "beneficios": [
+   "Extracto de uva",
+   "260 mg por cápsula",
+   "60 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Dark red grapes and vine leaves on light stone, warm light.",
+  "acento": "#7b2d4f"
+ },
+ {
+  "handle": "sporogenex-h-america-x-30-sof-hty126",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363599/img_6b09fbb0d51812.19278737_0.png",
+  "nombre": "SporoGenex",
+  "marca": "Healthy America",
+  "linea": "Suplemento con probióticos",
+  "beneficios": [
+   "Bacillus coagulans",
+   "Tres cepas probióticas",
+   "30 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "A glass of kefir and green apples on a mint backdrop, clean morning light.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "peptidrol-h-america-x-30-cap-hty122",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363754/img_6b09fe8a4c2d29.80703055_0.jpg",
+  "nombre": "Peptidrol",
+  "marca": "Healthy America",
+  "linea": "Suplemento con betaína y pepsina",
+  "beneficios": [
+   "Betaína clorhidrato",
+   "Con pepsina y zinc",
+   "30 cápsulas vegetales"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Fresh lemons and mint leaves on light stone, crisp daylight.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "aloe-y-vitamina-e-n-systems-x-60-cap-sis001",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363765/img_6b09fea00f87a8.37438766_0.webp",
+  "nombre": "Aloe Vera & Vitamin E",
+  "marca": "Natural Systems",
+  "linea": "Crema humectante en perlas",
+  "beneficios": [
+   "Aloe vera y vitamina E",
+   "Suaviza la piel",
+   "60 perlas monodosis"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Aloe vera leaves with clear gel droplets on white marble, fresh daylight.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "retinol-y-q10-n-systems-x-60-cap-sis050",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363772/img_6b09feaf95ce44.09096523_0.webp",
+  "nombre": "Retinol & Coenzyme Q10",
+  "marca": "Natural Systems",
+  "linea": "Cosmético facial en perlas",
+  "beneficios": [
+   "Retinol y coenzima Q10",
+   "Mantiene la piel suave",
+   "60 perlas monodosis"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Glossy golden droplets and white petals on soft cream marble, luminous light.",
+  "acento": "#c8962e"
+ },
+ {
+  "handle": "renew-hair-argan-n-systems-x-60-cap-sis049",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363611/img_6b09fbcc62f348.89155800_0.webp",
+  "nombre": "Renew Hair Argan",
+  "marca": "Natural Systems",
+  "linea": "Aceite capilar en perlas",
+  "beneficios": [
+   "Aceite de argán",
+   "Con ceramidas",
+   "Cabello suave y sedoso"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Argan nuts and golden oil drops on light stone, warm soft light.",
+  "acento": "#c8962e"
+ },
+ {
+  "handle": "wrinkle-out-n-systems-x-60-cap-sis114",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363622/img_6b09fbe1c8a159.34428913_0.webp",
+  "nombre": "Wrinkle Out",
+  "marca": "Natural Systems",
+  "linea": "Crema facial en perlas",
+  "beneficios": [
+   "Emoliente y humectante",
+   "Para rostro y cuello",
+   "60 perlas monodosis"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "White peony petals and a creamy swirl on a soft mint backdrop, diffused light.",
+  "acento": "#d9486b"
+ },
+ {
+  "handle": "antioxiplus-n-systems-x-60-sof-sis076",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363613/img_6b09fbd12da3c8.16061207_0.webp",
+  "nombre": "Antioxiplus",
+  "marca": "Natural Systems",
+  "linea": "Suplemento con vitaminas y minerales",
+  "beneficios": [
+   "Con astaxantina",
+   "Luteína y L-glutatión",
+   "60 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Blueberries, red bell pepper and citrus slices on light stone, bright light.",
+  "acento": "#5b6bbf"
+ },
+ {
+  "handle": "lsina-n-systems-x-60-sof-sis104",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363620/img_6b09fbdca69201.63565522_0.jpg",
+  "nombre": "Lsina",
+  "marca": "Natural Systems",
+  "linea": "Suplemento de L-lisina",
+  "beneficios": [
+   "700 mg de L-lisina",
+   "Con L-metionina",
+   "60 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Lentils and chickpeas in small ceramic bowls on cream linen, soft daylight.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "lion-s-mane-1000mg-nat-systems-x60-sis124",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364046/img_6b0a22b6be83d2.75828619_0.jpg",
+  "nombre": "Lion's Mane 1000 mg",
+  "marca": "Natural Systems",
+  "linea": "Hongo melena de león",
+  "beneficios": [
+   "Extracto de melena de león",
+   "Con betaglucanos",
+   "60 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "White lion's mane mushrooms on moss and light stone, soft forest light.",
+  "acento": "#c8962e"
+ },
+ {
+  "handle": "shilajit-1000mg-natural-sys-x60-sis125",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364922/img_6b0b00aa7ce085.25521080_0.jpg",
+  "nombre": "Shilajit 1000 mg",
+  "marca": "Natural Systems",
+  "linea": "Suplemento de shilajit",
+  "beneficios": [
+   "Con ácido fúlvico",
+   "Aporta oligoelementos",
+   "60 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Dark mineral rocks and smooth mountain stones on a light stone backdrop, cool clean light.",
+  "acento": "#0b3d2e"
+ },
+ {
+  "handle": "collagen-plus-vit-c-mns-x100-softgels-sis021",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364906/img_6b0b0086796944.75421595_0.jpg",
+  "nombre": "Collagen Plus Vitamin C",
+  "marca": "Natural Systems",
+  "linea": "Colágeno con vitamina C",
+  "beneficios": [
+   "Con colágeno",
+   "Aporta vitamina C",
+   "100 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Orange slices and fresh strawberries on a soft mint backdrop, morning light.",
+  "acento": "#ff8a3d"
+ },
+ {
+  "handle": "l-glutamina-1000-n-systems-x-60-sof-sis086",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363829/img_6b0a00628e6a78.44381098_0.jpg",
+  "nombre": "L-Glutamina 1000 mg",
+  "marca": "Natural Systems",
+  "linea": "Suplemento de L-glutamina",
+  "beneficios": [
+   "1000 mg de L-glutamina",
+   "Aminoácido",
+   "60 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Smooth white stones and fresh mint leaves on light stone, clean bright light.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "bcaa-750mg-mns-x120-softgels-sis090",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364919/img_6b0b00a37a4a94.64325337_0.jpg",
+  "nombre": "BCAA 750 mg",
+  "marca": "Natural Systems",
+  "linea": "Aminoácidos de cadena ramificada",
+  "beneficios": [
+   "Con L-leucina y L-valina",
+   "Vitaminas C y B6",
+   "120 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Fresh lime slices and ice cubes on dark slate with water droplets, crisp energetic light.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "silinat-plus-silicio-mns-gotas-60ml-sis130",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364021/img_6b0a225c60d0a5.50571086_0.jpg",
+  "nombre": "Silinat Plus",
+  "marca": "Natural Systems",
+  "linea": "Suplemento de silicio en gotas",
+  "beneficios": [
+   "Con silicio",
+   "Boro, selenio y zinc",
+   "Frasco de 60 ml"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Clear water droplets and quartz crystals on light stone, bright clean light.",
+  "acento": "#2a7fa8"
+ },
+ {
+  "handle": "macasource-maca-funat-x60-capsulas-fun058",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363906/img_6b0a120d4bbee2.48793865_0.jpg",
+  "nombre": "MacaSource",
+  "marca": "Funat",
+  "linea": "Maca en cápsulas con vitaminas",
+  "beneficios": [
+   "Maca en polvo",
+   "Con vitaminas B y C",
+   "60 cápsulas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Maca roots and maca powder on warm sand-colored stone, golden light.",
+  "acento": "#c8962e"
+ },
+ {
+  "handle": "turmeric-curcuma-1100-funat-x-60-cap-fun067",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363718/img_6b09fe49117ab5.42358129_0.jpg",
+  "nombre": "Turmeric 1100",
+  "marca": "Funat",
+  "linea": "Suplemento de cúrcuma en cápsulas",
+  "beneficios": [
+   "1100 mg de cúrcuma",
+   "Raíz en polvo",
+   "60 cápsulas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Fresh turmeric roots and golden powder on cream linen, warm sunlight.",
+  "acento": "#ffb627"
+ },
+ {
+  "handle": "gomitas-colageno-biotina-funat-x45-fun045",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363901/img_6b0a12022a9019.43990739_0.webp",
+  "nombre": "Gomitas Colágeno Biotina",
+  "marca": "Funat",
+  "linea": "Gomitas con colágeno",
+  "beneficios": [
+   "Colágeno hidrolizado",
+   "Sabor a frutos rojos",
+   "45 gomitas"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Raspberries and strawberries with a few gummies on a soft pink-cream backdrop, bright light.",
+  "acento": "#d9486b"
+ },
+ {
+  "handle": "gomitas-citrato-magnesio-funat-112-5-g-fun082",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364763/img_6b0afec6086168.32188037_0.jpg",
+  "nombre": "Gomitas Citrato Magnesio",
+  "marca": "Funat",
+  "linea": "Gomitas con citrato de magnesio",
+  "beneficios": [
+   "Sabor a limón",
+   "Endulzadas con stevia",
+   "Porción de 3 gomitas"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Lemon slices and a few gummies on a bright mint backdrop, fresh daylight.",
+  "acento": "#ffd23f"
+ },
+ {
+  "handle": "gomitas-vit-c-zinc-funat-x45-fun046",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363902/img_6b0a12047c24d4.84515485_0.webp",
+  "nombre": "Gomitas Vit C + Zinc",
+  "marca": "Funat",
+  "linea": "Gomitas con vitamina C",
+  "beneficios": [
+   "Con zinc",
+   "Sin azúcar",
+   "45 gomitas"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Assorted citrus slices and gummies on a cream backdrop, sunny light.",
+  "acento": "#ff8a3d"
+ },
+ {
+  "handle": "freshlypausia-complex-freshly-x-60-cap-fre090",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363705/img_6b09fe34c87605.45919223_0.jpg",
+  "nombre": "Freshlypausia Complex",
+  "marca": "Natural Freshly",
+  "linea": "Suplemento con isoflavonas de soya",
+  "beneficios": [
+   "Isoflavonas de soya",
+   "Calcio y vitamina D3",
+   "60 cápsulas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Soybeans and soft pink flowers on cream linen, gentle morning light.",
+  "acento": "#d9486b"
+ },
+ {
+  "handle": "aceite-higado-bacalao-freshly-x60-fre008",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364650/img_6b0afd532101c3.04200879_0.jpg",
+  "nombre": "Aceite de Hígado de Bacalao",
+  "marca": "Natural Freshly",
+  "linea": "Suplemento en cápsulas blandas",
+  "beneficios": [
+   "Fuente de vitamina A y D",
+   "1 a 2 cápsulas al día",
+   "60 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Cool ocean-blue water ripples and lemon slices on light stone, clean light.",
+  "acento": "#2a7fa8"
+ },
+ {
+  "handle": "hierro-forte-freshly-x-50-cap-fre196",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364726/img_6b0afe7e1bd069.77011044_0.jpg",
+  "nombre": "Hierro Forte",
+  "marca": "Natural Freshly",
+  "linea": "Suplemento de hierro",
+  "beneficios": [
+   "Aporta hierro",
+   "Para tu rutina diaria",
+   "50 cápsulas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Fresh spinach leaves and lentils on light stone, soft daylight.",
+  "acento": "#a33b3b"
+ },
+ {
+  "handle": "cloruro-de-magnesio-freshly-x-50-cap-fre032",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363704/img_6b09fe31c81f46.59550902_0.jpg",
+  "nombre": "Cloruro de Magnesio",
+  "marca": "Natural Freshly",
+  "linea": "Magnesio con vitamina D",
+  "beneficios": [
+   "100 mg de magnesio",
+   "Con vitamina D",
+   "50 cápsulas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Leafy greens and almonds on a mint backdrop, fresh morning light.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "lecitina-soya-1200mg-botanitas-x100-bot012",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363870/img_6b0a11b2245439.97637827_0.png",
+  "nombre": "Lecitina de Soya 1200 mg",
+  "marca": "Botanitas",
+  "linea": "Lecitina de soya en cápsulas",
+  "beneficios": [
+   "Fuente de fosfolípidos",
+   "1200 mg por cápsula",
+   "100 cápsulas blandas"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Soybeans and golden oil droplets on cream linen, warm light.",
+  "acento": "#ffd23f"
+ },
+ {
+  "handle": "bwell-probiotics-n-systems-x-30-sobres-sis009",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363766/img_6b09fea26dea32.67018300_0.webp",
+  "nombre": "Bwell Probiotics",
+  "marca": "Natural Systems",
+  "linea": "Probióticos y prebióticos en sobres",
+  "beneficios": [
+   "Sabor a fresa",
+   "Probióticos y prebióticos",
+   "30 sobres"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Fresh strawberries and a small bowl of yogurt on a soft mint backdrop, bright light.",
+  "acento": "#d9486b"
+ },
+ {
+  "handle": "colostrum-c-c-vainilla-n-systems-300-g-sis118",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363623/img_6b09fbe473e926.38012706_0.webp",
+  "nombre": "Colostrum + C + C",
+  "marca": "Natural Systems",
+  "linea": "Bebida en polvo sabor vainilla",
+  "beneficios": [
+   "Coco, colágeno y calostro",
+   "Con vitamina C",
+   "20 porciones"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Coconut halves and vanilla pods on cream stone, soft warm light.",
+  "acento": "#c8962e"
+ },
+ {
+  "handle": "mieltertos-noche-nf-25-sobres-x15-g-fre132",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364694/img_6b0afdaca3c5b9.36334441_0.jpg",
+  "nombre": "Mieltertos Noche",
+  "marca": "Natural Freshly",
+  "linea": "Bebida caliente en sobres",
+  "beneficios": [
+   "Panela y limón",
+   "Para tomar caliente",
+   "25 sobres"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "A steaming ceramic cup with lemon halves and panela blocks on deep green linen, warm dusk light.",
+  "acento": "#ffd23f"
+ },
+ {
+  "handle": "citrato-magnesio-n-freshly-400-g-fre205",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364729/img_6b0afe832f5359.60872549_0.jpg",
+  "nombre": "Citrato de Magnesio",
+  "marca": "Natural Freshly",
+  "linea": "Magnesio en polvo para disolver",
+  "beneficios": [
+   "Se disuelve en agua",
+   "Una vez al día",
+   "Envase de 400 g"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "A glass of sparkling water and lemon slices on light stone, crisp daylight.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "citrato-potasio-n-freshly-500-g-fre210",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364732/img_6b0afe88119b44.41025922_0.jpg",
+  "nombre": "Citrato de Potasio",
+  "marca": "Natural Freshly",
+  "linea": "Potasio en polvo para disolver",
+  "beneficios": [
+   "Se disuelve en agua",
+   "Una vez al día",
+   "Envase de 500 g"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Bananas and a glass of water on a soft mint backdrop, bright morning light.",
+  "acento": "#ffd23f"
+ },
+ {
+  "handle": "curkama-curcuma-polvo-170-g-jaquin-jqn083",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364812/img_6b0aff55d1ae33.82576984_0.jpg",
+  "nombre": "Curkama",
+  "marca": "Jaquin",
+  "linea": "Alimento en polvo con cúrcuma",
+  "beneficios": [
+   "Cúrcuma y pimienta negra",
+   "Mezcla de frutas",
+   "Polvo de 170 g"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Turmeric roots, black peppercorns and golden powder on cream linen, warm light.",
+  "acento": "#ffb627"
+ },
+ {
+  "handle": "relacha-roja-polvo-200-g-jaquin-jqn087",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364814/img_6b0aff59da0628.92803665_0.jpg",
+  "nombre": "Relacha Roja",
+  "marca": "Jaquin",
+  "linea": "Alimento en polvo con remolacha",
+  "beneficios": [
+   "Remolacha y frutos rojos",
+   "Con FOS",
+   "13 porciones"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Beetroot slices, blackberries and acai berries on light stone, rich soft light.",
+  "acento": "#a3194b"
+ },
+ {
+  "handle": "fybofort-forte-prebioticos-nf-400-g-fre094",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364687/img_6b0afd9d574a88.66849608_0.jpg",
+  "nombre": "Fybofort Forte",
+  "marca": "Natural Freshly",
+  "linea": "Fibra con prebióticos",
+  "beneficios": [
+   "Salvado, avena y linaza",
+   "Sabor a naranja",
+   "Tarro de 400 g"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Oat flakes, flax seeds and orange slices on cream linen, morning light.",
+  "acento": "#ff8a3d"
+ },
+ {
+  "handle": "stevia-polvo-natural-freshly-200-g-fre153",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363949/img_6b0a14871d38f4.04221560_0.jpg",
+  "nombre": "Stevia en Polvo",
+  "marca": "Natural Freshly",
+  "linea": "Endulzante de stevia",
+  "beneficios": [
+   "Endulza tus bebidas",
+   "Frías o calientes",
+   "Frasco de 200 g"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Fresh stevia leaves and a ceramic teacup on a mint backdrop, clean daylight.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "funasure-reishi-funat-vainilla-400-g-fun075",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364761/img_6b0afec25ed6e3.25736797_0.jpg",
+  "nombre": "Funasure Reishi",
+  "marca": "Funat",
+  "linea": "Mezcla nutricional en polvo",
+  "beneficios": [
+   "Proteína y avena",
+   "Con reishi y maca",
+   "Sabor a vainilla"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Reishi mushrooms, oat flakes and vanilla pods on cream stone, soft light.",
+  "acento": "#c8962e"
+ },
+ {
+  "handle": "pocimax-reino-fungi-nf-200-g-fre221",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364735/img_6b0afe8d726648.03930710_0.jpg",
+  "nombre": "Pocimax Reino Fungi",
+  "marca": "Natural Freshly",
+  "linea": "Bebida en polvo con hongos",
+  "beneficios": [
+   "Reishi y melena de león",
+   "Shiitake y seta de ostra",
+   "Tarro de 200 g"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Assorted fresh mushrooms on moss and light stone, soft forest light.",
+  "acento": "#8a6d3b"
+ },
+ {
+  "handle": "colageno-cutix-nt-labs-700-g-nlb032",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364867/img_6b0affff0a9797.10992423_0.jpg",
+  "nombre": "Colágeno Cutix",
+  "marca": "NT Labs",
+  "linea": "Colágeno hidrolizado en polvo",
+  "beneficios": [
+   "Con biotina",
+   "Resveratrol y magnesio",
+   "Polvo de 700 g"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Pink grapefruit halves and fresh berries on a mint backdrop, bright light.",
+  "acento": "#d9486b"
+ },
+ {
+  "handle": "maxtor-vitaminas-biopronat-600-g-bio020",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364969/670b0fac-c48f-40df-ab3c-3c8f6562ee00.jpg",
+  "nombre": "Maxtor",
+  "marca": "Biopronat",
+  "linea": "Alimento en polvo con vitaminas",
+  "beneficios": [
+   "Con vitaminas",
+   "Para tu rutina diaria",
+   "Polvo de 600 g"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Oat flakes and fresh fruits on cream linen, warm morning light.",
+  "acento": "#ffd23f"
+ },
+ {
+  "handle": "levadura-de-cerveza-funat-polvo-250-g-fun026",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363896/img_6b0a11f816e092.29684314_0.jpg",
+  "nombre": "Levadura de Cerveza",
+  "marca": "Funat",
+  "linea": "Levadura de cerveza en polvo",
+  "beneficios": [
+   "Vitaminas del complejo B",
+   "Fuente de proteína",
+   "Polvo de 250 g"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Golden wheat stalks and a wooden bowl of fine powder on cream linen, warm light.",
+  "acento": "#c8962e"
+ },
+ {
+  "handle": "cre-c-malteada-vainilla-freshly-400g-fre045",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364663/img_6b0afd7136e122.64361304_0.jpg",
+  "nombre": "Cre-C Malteada",
+  "marca": "Natural Freshly",
+  "linea": "Malteada en polvo para niños",
+  "beneficios": [
+   "Sabor a vainilla",
+   "Proteína de soya",
+   "Vitaminas y minerales"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "A glass of vanilla milkshake and vanilla pods on a cheerful mint backdrop, bright light.",
+  "acento": "#ffd23f"
+ },
+ {
+  "handle": "calci-soya-light-vainilla-nf-400-g-fre028",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2365062/1e734125-e7cf-4aec-bd7a-306c79f28de8.jpg",
+  "nombre": "Calci Soya Light",
+  "marca": "Natural Freshly",
+  "linea": "Bebida de soya en polvo",
+  "beneficios": [
+   "Sabor a vainilla",
+   "Calcio y vitamina D",
+   "Con omega 3-6-9"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Soybeans and a glass of plant milk on a cream backdrop, soft morning light.",
+  "acento": "#ffd23f"
+ },
+ {
+  "handle": "fecaquin-fibra-polvo-jaquin-300-g-jqn085",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364813/img_6b0aff57a1e7b9.05953130_0.jpg",
+  "nombre": "FeCaQuin",
+  "marca": "Jaquin",
+  "linea": "Mezcla de fibra en polvo",
+  "beneficios": [
+   "Avena, linaza y psyllium",
+   "Con inulina",
+   "15 porciones"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Oat bran, flax seeds and dried plums on light stone, soft daylight.",
+  "acento": "#8a6d3b"
+ },
+ {
+  "handle": "chlo-green-drink-n-systems-x-960-ml-sis074",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363612/img_6b09fbce73a463.89203102_0.jpg",
+  "nombre": "Chlo Green Drink",
+  "marca": "Natural Systems",
+  "linea": "Concentrado de clorofila con menta",
+  "beneficios": [
+   "Sabor a menta",
+   "Se diluye en agua",
+   "32 porciones"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Fresh mint leaves and a glass of bright green water on light stone, clean daylight.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "v10-chontaduro-borojo-fitocol-360-ml-fit002",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363887/img_6b0a11dfa69f27.85238847_0.webp",
+  "nombre": "V10 Chontaduro Borojó",
+  "marca": "Fitocol",
+  "linea": "Jarabe con vitaminas para niños",
+  "beneficios": [
+   "Chontaduro y borojó",
+   "Con miel de abejas",
+   "Sabor a naranja"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Chontaduro fruits, halved borojo and orange slices on cream linen, warm light.",
+  "acento": "#ff8a3d"
+ },
+ {
+  "handle": "zargucol-jarabe-fitocol-240-ml-fit010",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364640/img_6b0afd06180152.29807662_0.jpg",
+  "nombre": "Zargucol",
+  "marca": "Fitocol",
+  "linea": "Jarabe con apio y chía",
+  "beneficios": [
+   "Apio y chía",
+   "Vitaminas B, C, D y E",
+   "Frasco de 240 ml"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Fresh celery stalks and chia seeds on light stone, crisp daylight.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "top-collagen-plus-nat-systems-960ml-sis053",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364911/img_6b0b0092b8fb24.93421824_0.jpg",
+  "nombre": "Top Collagen Plus",
+  "marca": "Natural Systems",
+  "linea": "Colágeno líquido con biotina",
+  "beneficios": [
+   "Colágeno hidrolizado",
+   "Con biotina",
+   "32 porciones"
+  ],
+  "categoria_legal": "suplemento",
+  "leyenda": "Suplemento dietario. No es un medicamento.",
+  "escena": "Fresh berries and a glass of pink drink on a mint backdrop, bright light.",
+  "acento": "#d9486b"
+ },
+ {
+  "handle": "borochon-fitocol-500-ml-fit001",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364636/img_6b0afcfe546328.22817813_0.jpg",
+  "nombre": "Borochón",
+  "marca": "Fitocol",
+  "linea": "Bebida de borojó y chontaduro",
+  "beneficios": [
+   "Con miel de abejas",
+   "Vitaminas A, B, C y E",
+   "Sabor a guaraná"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Borojo and chontaduro fruits with guarana berries on cream linen, warm light.",
+  "acento": "#8a3b2b"
+ },
+ {
+  "handle": "p-full-multivitaminico-fitocol-360-ml-fit003",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363888/img_6b0a11e2b126f8.73020394_0.webp",
+  "nombre": "P-Full",
+  "marca": "Fitocol",
+  "linea": "Bebida con vitaminas",
+  "beneficios": [
+   "Chontaduro y borojó",
+   "Lista para beber",
+   "Sabor a naranja"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Orange slices and chontaduro fruits on a bright mint backdrop, sunny light.",
+  "acento": "#ff8a3d"
+ },
+ {
+  "handle": "apetifort-jarabe-natural-freshly-240ml-fre020",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363932/img_6b0a1463282484.45139055_0.jpg",
+  "nombre": "Apetifort Jarabe",
+  "marca": "Natural Freshly",
+  "linea": "Jarabe con jalea real",
+  "beneficios": [
+   "Miel, polen y jalea real",
+   "Con vitamina C y zinc",
+   "Frasco de 240 ml"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Honeycomb, bee pollen and a small dish of royal jelly on cream stone, golden light.",
+  "acento": "#ffb627"
+ },
+ {
+  "handle": "mieltertos-ninos-freshly-180-ml-fre131",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363948/img_6b0a14853c1138.39300380_0.png",
+  "nombre": "Mieltertos Niños",
+  "marca": "Natural Freshly",
+  "linea": "Jarabe infantil con miel",
+  "beneficios": [
+   "Miel y propóleo",
+   "Con vitamina C",
+   "Frasco de 180 ml"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "A honey dipper with honeycomb and lemon slices on a mint backdrop, warm light.",
+  "acento": "#ffb627"
+ },
+ {
+  "handle": "vinagre-de-manzana-freshly-750-ml-fre161",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364032/img_6b0a2299c82306.93525924_0.jpg",
+  "nombre": "Vinagre de Manzana",
+  "marca": "Natural Freshly",
+  "linea": "Vinagre de manzana",
+  "beneficios": [
+   "Sin colorantes",
+   "Para bebidas y cocina",
+   "Botella de 750 ml"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Red apples and apple slices on light stone, fresh daylight.",
+  "acento": "#c2185b"
+ },
+ {
+  "handle": "aceite-de-tea-tree-funat-x-10-ml-fun036",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363713/img_6b09fe407bc263.02570063_0.jpg",
+  "nombre": "Aceite de Tea Tree",
+  "marca": "Funat",
+  "linea": "Aceite puro de tea tree",
+  "beneficios": [
+   "Aceite puro",
+   "Aroma herbal",
+   "Frasco de 10 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Fresh tea tree branches on light stone, clean bright light.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "aceite-de-oregano-funat-x-10-ml-fun077",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363582/img_6b09fb8bb1c279.48036422_0.png",
+  "nombre": "Aceite de Orégano",
+  "marca": "Funat",
+  "linea": "Aceite esencial de orégano",
+  "beneficios": [
+   "Aceite esencial puro",
+   "Perfuma la piel",
+   "Frasco de 10 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Fresh oregano sprigs on light stone, soft natural light.",
+  "acento": "#0b3d2e"
+ },
+ {
+  "handle": "aceite-germen-trigo-n-freshly-240-ml-fre007",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364649/img_6b0afd5057cee4.71359888_0.jpg",
+  "nombre": "Aceite Germen de Trigo",
+  "marca": "Natural Freshly",
+  "linea": "Aceite corporal para masajes",
+  "beneficios": [
+   "Con vitamina E",
+   "Hidrata y suaviza",
+   "Frasco de 240 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Golden wheat stalks and oil drops on cream linen, warm light.",
+  "acento": "#c8962e"
+ },
+ {
+  "handle": "aceite-naranja-calendula-nf-240-ml-fre012",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364652/img_6b0afd58daebb4.62289555_0.jpg",
+  "nombre": "Aceite Naranja y Caléndula",
+  "marca": "Natural Freshly",
+  "linea": "Aceite corporal para masajes",
+  "beneficios": [
+   "Naranja amarga y caléndula",
+   "Con vitamina E",
+   "Frasco de 240 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Bitter orange slices and calendula flowers on cream linen, warm sunlight.",
+  "acento": "#ff8a3d"
+ },
+ {
+  "handle": "contorno-ojos-dia-n-freshly-30-g-fre038",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364660/img_6b0afd6acbf677.30613005_0.jpg",
+  "nombre": "Contorno de Ojos Día",
+  "marca": "Natural Freshly",
+  "linea": "Crema para contorno de ojos",
+  "beneficios": [
+   "Con ácido hialurónico",
+   "Extracto de manzanilla",
+   "Pote de 30 g"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Chamomile flowers and water droplets on a soft mint backdrop, luminous light.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "crema-concha-de-nacar-freshly-60g-fre054",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363921/img_6b0a142e8ec8c7.72271971_0.jpg",
+  "nombre": "Crema Concha de Nácar",
+  "marca": "Natural Freshly",
+  "linea": "Crema cosmética emoliente",
+  "beneficios": [
+   "Con concha de nácar",
+   "Con coenzima Q10",
+   "Pote de 60 g"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Mother-of-pearl shells and pearls on white marble, soft luminous light.",
+  "acento": "#8fa8c8"
+ },
+ {
+  "handle": "aceite-de-ricino-freshly-50ml-fre228",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364738/img_6b0afe935c7884.28424495_0.jpg",
+  "nombre": "Aceite de Ricino",
+  "marca": "Natural Freshly",
+  "linea": "Aceite capilar",
+  "beneficios": [
+   "Hidrata el cabello",
+   "Suave y radiante",
+   "Frasco de 50 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Castor seeds and golden oil drops on cream linen, warm light.",
+  "acento": "#c8962e"
+ },
+ {
+  "handle": "gel-aloe-vera-verafresh-funat-250-g-fun071",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363909/img_6b0a12134f77e7.55311302_0.jpg",
+  "nombre": "Gel Aloe Vera Verafresh",
+  "marca": "Funat",
+  "linea": "Gel de aloe vera",
+  "beneficios": [
+   "Hidrata y refresca",
+   "Textura ligera",
+   "Pote de 250 g"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Fresh aloe vera leaves with clear gel on light stone, bright daylight.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "aceite-de-rosa-mosqueta-funat-x-10-ml-fun079",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363720/img_6b09fe4b4fc9c1.19440403_0.jpg",
+  "nombre": "Aceite de Rosa Mosqueta",
+  "marca": "Funat",
+  "linea": "Aceite puro de rosa mosqueta",
+  "beneficios": [
+   "Aceite puro",
+   "Humecta la piel",
+   "Frasco de 10 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Rose hips and pink rose petals on cream marble, soft light.",
+  "acento": "#d9486b"
+ },
+ {
+  "handle": "agua-micelar-natural-freshly-80-ml-fre203",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363924/img_6b0a14368e23d5.38261255_0.jpg",
+  "nombre": "Agua Micelar",
+  "marca": "Natural Freshly",
+  "linea": "Limpiador facial sin enjuague",
+  "beneficios": [
+   "Limpia y desmaquilla",
+   "Con aloe y pepino",
+   "Sin parabenos"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Cucumber slices, rose petals and water droplets on a mint backdrop, fresh light.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "crema-avena-lissia-x-410-ml-lis010",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2365894/7ef418de-c5b7-497e-82e7-2dd6e6924d47.jpg",
+  "nombre": "Crema de Avena",
+  "marca": "Lissia",
+  "linea": "Crema para manos y cuerpo",
+  "beneficios": [
+   "Con avena",
+   "Humecta y suaviza",
+   "Envase de 410 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Oat flakes and oat stalks on cream linen, soft morning light.",
+  "acento": "#c8962e"
+ },
+ {
+  "handle": "crema-embrion-de-pato-lissia-x-410-ml-lis011",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2365895/2a6b94c3-4e41-43bc-8292-a9012aaa95d0.jpg",
+  "nombre": "Crema Embrión de Pato",
+  "marca": "Lissia",
+  "linea": "Crema para manos y cuerpo",
+  "beneficios": [
+   "Con vitamina E",
+   "Suaviza e hidrata",
+   "Envase de 410 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Soft white feathers and cream swirls on a mint backdrop, gentle light.",
+  "acento": "#ffd23f"
+ },
+ {
+  "handle": "crema-corporal-baby-puchini-x-750-ml-lis121",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2366002/33fefa6b-924f-4c7d-9976-e61ae3c1cd14.jpg",
+  "nombre": "Crema Baby Puchini",
+  "marca": "Lissia",
+  "linea": "Crema corporal para niños",
+  "beneficios": [
+   "Glicerina y karité",
+   "Textura ligera",
+   "Envase de 750 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Soft cotton flowers and a fluffy white towel on a pastel mint backdrop, gentle light.",
+  "acento": "#8fc7e8"
+ },
+ {
+  "handle": "crema-perfumada-pantenol-lissia-410-ml-lis127",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2366008/img_6b0b78233e0084.58147029_0.png",
+  "nombre": "Crema Perfumada Pantenol",
+  "marca": "Lissia",
+  "linea": "Crema para manos y cuerpo",
+  "beneficios": [
+   "Con pantenol",
+   "Piel suave y tersa",
+   "Envase de 410 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "White flowers and creamy swirls on a soft cream backdrop, luminous light.",
+  "acento": "#d9486b"
+ },
+ {
+  "handle": "crema-dental-dentifresh-botanitas-85g-bot027",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363877/img_6b0a11c51933c6.87201001_0.jpg",
+  "nombre": "Crema Dental Dentifresh",
+  "marca": "Botanitas",
+  "linea": "Crema dental sabor menta",
+  "beneficios": [
+   "Con flúor",
+   "Manzanilla y caléndula",
+   "Tubo de 85 g"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Fresh mint leaves and chamomile flowers on light stone, clean bright light.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "sweat-clinical-roll-on-n-f-50-ml-fre198",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364728/img_6b0afe81604162.66185018_0.jpg",
+  "nombre": "Sweat Clinical",
+  "marca": "Natural Freshly",
+  "linea": "Antitranspirante en roll-on",
+  "beneficios": [
+   "Control de la sudoración",
+   "Uso diario",
+   "Roll-on de 50 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Clean white cotton and a fresh water splash on a mint backdrop, crisp light.",
+  "acento": "#2a7fa8"
+ },
+ {
+  "handle": "cera-moldeadora-lissia-260-g-lis008",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2365893/c1d55acb-3cf0-4040-bd04-da438693a8c3.jpg",
+  "nombre": "Cera Moldeadora",
+  "marca": "Lissia",
+  "linea": "Cera para el cabello",
+  "beneficios": [
+   "Moldea y fija",
+   "Con keratina",
+   "Pote de 260 g"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Dark slate and smooth stones in clean, crisp studio light.",
+  "acento": "#0b3d2e"
+ },
+ {
+  "handle": "shampoo-embrion-de-pato-x-425-ml-lis029",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2365911/19ea08b0-8be0-4369-baed-f2933d654334.jpg",
+  "nombre": "Shampoo Embrión de Pato",
+  "marca": "Lissia",
+  "linea": "Shampoo libre de sal",
+  "beneficios": [
+   "Brillo y suavidad",
+   "Aporta volumen",
+   "Envase de 425 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Soft white feathers and water droplets on light stone, airy light.",
+  "acento": "#ffd23f"
+ },
+ {
+  "handle": "shampoo-equino-x-425-ml-lis030",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2365912/5cc975eb-f5df-4946-bdd7-15d91e559bed.jpg",
+  "nombre": "Shampoo Equino",
+  "marca": "Lissia",
+  "linea": "Shampoo con 12 extractos",
+  "beneficios": [
+   "Libre de sal",
+   "Con romero y ortiga",
+   "Vitalidad y brillo"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Rosemary, nettle and horsetail sprigs on light stone, fresh daylight.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "shampoo-mano-de-res-x-425-ml-lis033",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2365915/fed6b6b5-b318-4647-b651-5bcb3d7ea68e.jpg",
+  "nombre": "Shampoo Mano de Res",
+  "marca": "Lissia",
+  "linea": "Shampoo con vitamina E",
+  "beneficios": [
+   "Libre de sal",
+   "Brillo y sedosidad",
+   "Envase de 425 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Warm golden oil drops and draped silk on a cream backdrop, soft light.",
+  "acento": "#c8962e"
+ },
+ {
+  "handle": "shampoo-acido-hialuronico-425-ml-lis110",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2365991/5a414ab0-a4f4-4b31-b75d-2bb6d7dd15c8.jpg",
+  "nombre": "Shampoo Ácido Hialurónico",
+  "marca": "Lissia",
+  "linea": "Shampoo con keratina",
+  "beneficios": [
+   "Con ácido hialurónico",
+   "Limpieza suave",
+   "Aporta brillo"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Clear water droplets and white orchids on a mint backdrop, luminous light.",
+  "acento": "#2a7fa8"
+ },
+ {
+  "handle": "shampoo-cebolla-y-biotina-x-425-ml-lis026",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2365908/89476b71-b32e-4e8e-852e-fbad640aaeac.jpg",
+  "nombre": "Shampoo Cebolla y Biotina",
+  "marca": "Lissia",
+  "linea": "Shampoo libre de sal",
+  "beneficios": [
+   "Hidrata el cabello",
+   "Aporta brillo",
+   "Envase de 425 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Red onions and fresh herbs on light stone, clean daylight.",
+  "acento": "#7b2d4f"
+ },
+ {
+  "handle": "shampoo-argan-y-sabila-x-425-ml-lis024",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2365906/558d4943-38fa-4674-8bd5-0432a8c9c5e3.jpg",
+  "nombre": "Shampoo Argán y Sábila",
+  "marca": "Lissia",
+  "linea": "Shampoo libre de sal",
+  "beneficios": [
+   "Hidrata la fibra capilar",
+   "Extra brillo",
+   "Envase de 425 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Argan nuts and aloe vera leaves on light stone, warm soft light.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "shampo-keratina-x560ml-lissia-lis032",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2365914/d3f01343-05aa-452b-8916-482cf233298b.jpg",
+  "nombre": "Shampoo Keratina",
+  "marca": "Lissia",
+  "linea": "Shampoo sin sal ni sulfatos",
+  "beneficios": [
+   "Fácil de peinar",
+   "Da volumen",
+   "Envase de 560 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Draped silky fabric in soft light on a cream backdrop.",
+  "acento": "#c8962e"
+ },
+ {
+  "handle": "shampoo-la-bomba-12-oleos-425-ml-lis109",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2365990/531c5aae-bd23-4bc1-8b00-f2b5ac55f346.jpg",
+  "nombre": "Shampoo La Bomba",
+  "marca": "Lissia",
+  "linea": "Shampoo con 12 aceites",
+  "beneficios": [
+   "12 aceites naturales",
+   "Humecta el cabello",
+   "Envase de 425 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Assorted golden oil drops and botanical seeds on cream stone, warm light.",
+  "acento": "#ff8a3d"
+ },
+ {
+  "handle": "shampoo-romero-y-quina-lissia-x-425-ml-lis129",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2366010/081f86d9-d990-4a28-b02f-ee687fb46bd2.jpg",
+  "nombre": "Shampoo Romero y Quina",
+  "marca": "Lissia",
+  "linea": "Shampoo libre de sal",
+  "beneficios": [
+   "Limpia sin resecar",
+   "Brillo natural",
+   "Envase de 425 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Rosemary sprigs and cinchona bark on light stone, fresh daylight.",
+  "acento": "#0b3d2e"
+ },
+ {
+  "handle": "crema-peinar-ajo-y-biotina-290-ml-lis013",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2365897/7a03fbc0-95ac-4300-903f-09f3292d123f.jpg",
+  "nombre": "Crema Peinar Ajo y Biotina",
+  "marca": "Lissia",
+  "linea": "Crema para peinar",
+  "beneficios": [
+   "Controla el frizz",
+   "Define rizos y ondas",
+   "Envase de 290 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Garlic bulbs and fresh herbs on cream linen, soft daylight.",
+  "acento": "#ffd23f"
+ },
+ {
+  "handle": "tratamiento-embrion-de-pato-260-ml-lis075",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2365956/img_6b0b779093b6e4.95070155_0.png",
+  "nombre": "Embrión de Pato Capilar",
+  "marca": "Lissia",
+  "linea": "Mascarilla capilar de enjuague",
+  "beneficios": [
+   "Brillo y suavidad",
+   "Humecta el cabello",
+   "Envase de 260 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Soft white feathers and creamy swirls on a pale mint backdrop, gentle light.",
+  "acento": "#ffd23f"
+ },
+ {
+  "handle": "aceite-de-cebolla-y-biotina-115-ml-lis098",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2365979/img_6b0b77b8d2d781.58037021_0.png",
+  "nombre": "Aceite Cebolla y Biotina",
+  "marca": "Lissia",
+  "linea": "Aceite capilar",
+  "beneficios": [
+   "Brillo y suavidad",
+   "Aporta elasticidad",
+   "Frasco de 115 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Red onion halves and golden oil drops on light stone, warm light.",
+  "acento": "#7b2d4f"
+ },
+ {
+  "handle": "tratamiento-keratina-y-silicona-560-ml-lis076",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2365957/95c4580e-323d-44a4-80e7-3a62aa8efd03.jpg",
+  "nombre": "Keratina y Silicona",
+  "marca": "Lissia",
+  "linea": "Mascarilla capilar de enjuague",
+  "beneficios": [
+   "12 extractos naturales",
+   "Brillo y textura",
+   "Envase de 560 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Draped silk and botanical extracts on a cream backdrop, soft light.",
+  "acento": "#c8962e"
+ },
+ {
+  "handle": "shampoo-para-ninos-baby-puchini-750-ml-lis122",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2366003/46a61676-3916-49e7-8280-bde28827f0fb.jpg",
+  "nombre": "Shampoo Baby Puchini",
+  "marca": "Lissia",
+  "linea": "Shampoo para niños",
+  "beneficios": [
+   "Con manzanilla",
+   "Cabello suave",
+   "Envase de 750 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Chamomile flowers and soft soap bubbles on a pastel mint backdrop, gentle light.",
+  "acento": "#8fc7e8"
+ },
+ {
+  "handle": "tinte-5-minutos-negro-x20gr-lissia-lis117",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2365998/ae86fbda-38aa-428a-8ae7-a5e17848cfcf.jpg",
+  "nombre": "Tinte 5 Minutos Negro",
+  "marca": "Lissia",
+  "linea": "Tinte capilar en crema",
+  "beneficios": [
+   "Listo en 5 minutos",
+   "Color uniforme",
+   "Sobre de 20 g"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "A glossy black silk ribbon on cream marble, soft studio light.",
+  "acento": "#0b3d2e"
+ },
+ {
+  "handle": "bi-pro-mass-vainilla-x-3-lb-pro020",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2366029/a5094877-b5e0-40ab-9981-08edf1aa1828.jpg",
+  "nombre": "Bi Pro Mass",
+  "marca": "Nutramerican",
+  "linea": "Proteína de suero con avena",
+  "beneficios": [
+   "40 g de proteína",
+   "Sabor a vainilla",
+   "19 porciones"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Oat flakes and vanilla pods beside a glass of creamy shake on light stone, bright light.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "pure-hydrolyzed-whey-funat-5-2-lb-fun049",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364756/img_6b0afeb71976e0.16735673_0.jpg",
+  "nombre": "Pure Hydrolyzed Whey",
+  "marca": "Funat",
+  "linea": "Proteína de suero hidrolizada",
+  "beneficios": [
+   "Con glutamina",
+   "Sin azúcar añadida",
+   "67 porciones"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "A scoop of white protein powder and a glass of ice water on dark slate, crisp light.",
+  "acento": "#0b3d2e"
+ },
+ {
+  "handle": "bi-pro-classic-vainilla-x-2-lb-pro001",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2365747/a0bc1c38-e8e4-471e-9b3f-8fdbd71385d3.jpg",
+  "nombre": "Bi Pro Classic",
+  "marca": "Nutramerican",
+  "linea": "Proteína de suero de leche",
+  "beneficios": [
+   "Sabor a vainilla",
+   "Mínima grasa y lactosa",
+   "Tarro de 2 lb"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Vanilla pods and a glass of creamy shake on a mint backdrop, clean bright light.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "jabon-de-avena-natural-freshly-x-90-g-fre106",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363707/img_6b09fe369c80f9.65469342_0.jpg",
+  "nombre": "Jabón de Avena",
+  "marca": "Natural Freshly",
+  "linea": "Jabón en barra",
+  "beneficios": [
+   "Con avena",
+   "Piel suave y tersa",
+   "Barra de 90 g"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Oat flakes and oat stalks on light stone, soft natural light.",
+  "acento": "#c8962e"
+ },
+ {
+  "handle": "jabon-calendula-freshly-90-g-fre110",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363943/img_6b0a147b6e1fb8.05403452_0.jpg",
+  "nombre": "Jabón de Caléndula",
+  "marca": "Natural Freshly",
+  "linea": "Jabón facial en barra",
+  "beneficios": [
+   "Limpia suavemente",
+   "Libre de alcohol",
+   "Barra de 90 g"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Calendula flowers on cream linen, warm sunlight.",
+  "acento": "#ffb627"
+ },
+ {
+  "handle": "jabon-leche-cabra-almendras-freshly-90g-fre218",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363951/img_6b0a148b31fea7.78641178_0.jpg",
+  "nombre": "Jabón Leche de Cabra",
+  "marca": "Natural Freshly",
+  "linea": "Jabón con leche y almendras",
+  "beneficios": [
+   "Leche de cabra y almendras",
+   "Fragancia frutal",
+   "Barra de 90 g"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Almonds and a gentle milk splash on a cream backdrop, soft light.",
+  "acento": "#c8962e"
+ },
+ {
+  "handle": "jabon-carbon-activado-freshly-90-g-fre112",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363961/img_6b0a153144cc48.31701670_0.jpg",
+  "nombre": "Jabón Carbón Activado",
+  "marca": "Natural Freshly",
+  "linea": "Jabón vegetal en barra",
+  "beneficios": [
+   "Limpia los poros",
+   "Acabado mate",
+   "Barra de 90 g"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Black charcoal pieces and mint leaves on light stone, crisp light.",
+  "acento": "#0b3d2e"
+ },
+ {
+  "handle": "jabon-miel-de-abeja-freshly-90-g-fre116",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363945/img_6b0a147ed661e0.43073334_0.jpg",
+  "nombre": "Jabón Miel de Abeja",
+  "marca": "Natural Freshly",
+  "linea": "Jabón para rostro y cuerpo",
+  "beneficios": [
+   "Limpia sin resecar",
+   "Fragancia frutal",
+   "Barra de 90 g"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Honeycomb and a honey dipper on cream stone, golden light.",
+  "acento": "#ffb627"
+ },
+ {
+  "handle": "jabon-intimo-urovital-nf-280-ml-fre174",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2365118/img_6b0b0225dd1ad5.47435636_0.png",
+  "nombre": "Jabón Íntimo Urovital",
+  "marca": "Natural Freshly",
+  "linea": "Jabón de higiene íntima",
+  "beneficios": [
+   "Con pH balanceado",
+   "Con caléndula",
+   "Frasco de 280 ml"
+  ],
+  "categoria_legal": "cosmetico",
+  "leyenda": "Cosmético. Úsese según indicaciones del empaque.",
+  "escena": "Calendula petals and cranberries on a soft mint backdrop, gentle light.",
+  "acento": "#d9486b"
+ },
+ {
+  "handle": "te-amarillo-funat-x30-tisanas-fun040",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364754/img_6b0afeb2efe440.70363438_0.jpg",
+  "nombre": "Té Amarillo",
+  "marca": "Funat",
+  "linea": "Infusión en tisanas",
+  "beneficios": [
+   "Lulo, canela y anís",
+   "Una tisana al día",
+   "30 tisanas"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Halved lulo fruits, cinnamon sticks and star anise beside a ceramic teacup on light stone, warm light.",
+  "acento": "#ffd23f"
+ },
+ {
+  "handle": "te-blanco-funat-x-30-tisanas-fun035",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2363899/img_6b0a11fd990c63.70354460_0.jpg",
+  "nombre": "Té Blanco",
+  "marca": "Funat",
+  "linea": "Té blanco con hierbas",
+  "beneficios": [
+   "Manzanilla y toronjil",
+   "Con manzana",
+   "30 tisanas"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "White tea leaves, chamomile flowers and apple slices beside a ceramic cup on light stone, soft light.",
+  "acento": "#1fa971"
+ },
+ {
+  "handle": "te-verde-limon-mineralin-300-g-mrl026",
+  "img": "https://d39ru7awumhhs2.cloudfront.net/colombia/products/2364827/img_6b0affb0c3edf1.33811981_0.jpg",
+  "nombre": "Té Verde Limón",
+  "marca": "Mineralin",
+  "linea": "Té verde en polvo",
+  "beneficios": [
+   "Sabor a limón",
+   "Fácil de preparar",
+   "Polvo de 300 g"
+  ],
+  "categoria_legal": "alimento",
+  "leyenda": "Producto alimenticio. No es un medicamento.",
+  "escena": "Green tea leaves and lemon slices beside a glass on light stone, fresh daylight.",
+  "acento": "#1fa971"
+ }
+]

@@ -1,0 +1,53 @@
+{
+  "codigo": "BOT012",
+  "nombre": "Lecitina de Soya 1200 mg Botanitas x 100 cápsulas blandas",
+  "presentacion": "100 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Lecitina de Soya 1200 mg en cápsulas blandas de la marca Botanitas. La lecitina se obtiene de los granos de soya y es una fuente de fosfolípidos.\nPresentación: 100 cápsulas blandas (softgels).\nComposición: semilla de soya (Glycine soja), lecitina de soya 1200 mg.\nModo de uso: vía oral. Adultos, 2 cápsulas al día con una de las comidas o según recomendación médica.\nAdvertencias: seguir las instrucciones contenidas en la etiqueta del producto.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/lecitina-de-soya-1200-mg-x100-cap-botanitas/",
+    "https://farmawell.co/producto/lecitina-de-soya-1200-mg-100-softgels-botanitas/",
+    "https://miproductonatural.com/product/lecitina-de-soya-100-softgels-botanitas/",
+    "https://naturistavirtual.com/producto/lecitina-de-soya-100-softgels-botanitas/",
+    "https://vidanut.com/producto/lecitina-de-soya-1200mg-botanitas-x-100-capsulas/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/11/lecitina-1.png",
+      "pagina": "https://jardinencantadopasto.com/producto/lecitina-de-soya-1200-mg-x100-cap-botanitas/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/11/lecitina-2-png.png",
+      "pagina": "https://jardinencantadopasto.com/producto/lecitina-de-soya-1200-mg-x100-cap-botanitas/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/11/lecitina-3.png",
+      "pagina": "https://jardinencantadopasto.com/producto/lecitina-de-soya-1200-mg-x100-cap-botanitas/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://farmawell.co/wp-content/uploads/2025/05/LECITINA-DE-SOYA-BOTANITAS.jpg",
+      "pagina": "https://farmawell.co/producto/lecitina-de-soya-1200-mg-100-softgels-botanitas/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://miproductonatural.com/wp-content/uploads/2026/06/LECITINA-DE-SOYA-X100.jpg",
+      "pagina": "https://miproductonatural.com/product/lecitina-de-soya-100-softgels-botanitas/"
+    },
+    {
+      "archivo": "6.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-5.17.55-PM-1.jpeg",
+      "pagina": "https://vidanut.com/producto/lecitina-de-soya-1200mg-botanitas-x-100-capsulas/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

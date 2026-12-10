@@ -1,0 +1,38 @@
+{
+  "codigo": "FRE148",
+  "nombre": "Propóleo Jalea Natural Freshly 350 g",
+  "presentacion": "Frasco de 350 g",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Propóleo Jalea de la marca Natural Freshly, mezcla de propóleo con miel de abejas, frutas y plantas en presentación de jalea.\nPresentación: frasco de 350 g.\nComposición: mezcla de propóleo, miel de abejas, marañón, mora silvestre, jengibre y eucalipto.\nModo de consumo: adultos y niños mayores de 4 años, tomar 2 cucharadas al día. Puede tomarse solo, diluido en agua o en bebidas calientes.",
+  "fuentes_descripcion": [
+    "https://secure.carulla.com/propoleo-natural-freshly-fra-1-fra-350-g-100686706/p",
+    "https://molinatural.com/producto/propoleo-jalea-350-gr-natural-freshly/",
+    "https://www.hebevital.com.co/product/propoleo-350g-natural-freshly/",
+    "https://misnaturales.com/tienda/propoleo-jalea-350-gr-natural-freshly/",
+    "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/alimento-endulzantes/propoleo-350-gr-freslhy/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "3.png",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/Agregar-un-titulo-28.png",
+      "pagina": "https://molinatural.com/producto/propoleo-jalea-350-gr-natural-freshly/"
+    },
+    {
+      "archivo": "5.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/PROPOLEO_X_350_GR_natural-freshly.webp",
+      "pagina": "https://www.hebevital.com.co/product/propoleo-350g-natural-freshly/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/Agregar-un-titulo-2-2.png",
+      "pagina": "https://molinatural.com/producto/propoleo-jalea-350-gr-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.55,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 15,
+  "estado": "revisar",
+  "nota": "desde catálogo (workflow) | fotos: Fotos 1, 2 y 6 son otra fórmula (Propóleo con miel / emulsionado: poleo, totumo, borraja), distinta de la versión Jengibre; confirmar cuál hay en bodega."
+}

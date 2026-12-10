@@ -1,0 +1,18 @@
+{
+  "codigo": "LIS027",
+  "nombre": "Shampoo Control Caspa x 425 ml",
+  "presentacion": "Frasco x 425 ml",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Shampoo de la línea Control Caspa. Cosmético de la marca Lissia (Beauty Line from Lissia, Laboratorios Lissia).\nPresentación: 425 ml.\nSegún el fabricante, es una fórmula que hidrata y acondiciona el cabello en el lavado diario, diseñada para la resequedad capilar y los signos visibles de la caspa.\nModo de uso: colócalo en la mano, aplícalo sobre el cabello húmedo, masajea suavemente y luego enjuaga. Repite si es necesario.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/shampoo-control-caspa/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "Registros vencidos según INVIMA: no se incluye número."
+}

@@ -1,0 +1,25 @@
+{
+  "codigo": "3QS041",
+  "nombre": "Psyllium papaya, té verde y linaza 3Q 1000 ml",
+  "presentacion": "1000 ml, 50 porciones",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Psyllium de 3Q con papaya, té verde y linaza, sabor artificial a naranja.\nPresentación: contenido de 1000 ml, correspondiente a 50 porciones.\nContiene además avena y pitahaya.\nComposición declarada: fruto de papaya (4 ml), fruto de pitahaya (3 ml), semillas de chía en polvo (1.000 mg), psyllium en polvo (1.000 mg), linaza en polvo (1.000 mg) y hojas de té verde (1 ml).",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://alimenticios3q.com/producto/psyllium-papaya-te-verde-linaza/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://alimenticios3q.com/wp-content/uploads/2025/08/DSC1996.jpg",
+      "pagina": "https://alimenticios3q.com/producto/psyllium-papaya-te-verde-linaza/"
+    }
+  ],
+  "peso_kg": 1.2,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 27,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

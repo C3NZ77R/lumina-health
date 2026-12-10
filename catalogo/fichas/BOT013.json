@@ -1,0 +1,30 @@
+{
+  "codigo": "BOT013",
+  "nombre": "Multivitamínico con Minerales Botanitas x 30 cápsulas",
+  "presentacion": "30 cápsulas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Multivitamínico con Minerales de Botanitas (Medick), producto en cápsulas con vitaminas y minerales.\nPresentación: 30 cápsulas.\nComposición declarada: vitamina B6 4 mg, zinc 20 mg y cobre 2 mg; contiene además vitamina D, vitamina B1 y vitamina B2.\nOtros ingredientes: gelatina, aceite vegetal, glicerina, dióxido de silicio, metilparabeno sódico, dióxido de titanio, propilparabeno sódico, color rojo No. 40, azul brillante FCF y agua purificada.\nModo de uso: seguir las indicaciones de la etiqueta del producto o de un profesional de la salud.\nAdvertencias: no exceder la dosis indicada. Si tiene condiciones médicas específicas, consume otros suplementos o presenta alergias a componentes de la fórmula, consulte antes de iniciar su uso. Mantener fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://ecofarma.co/producto/botanitas-multivitaminico-con-minerales-fx30-cap-medick-sas-medick/",
+    "https://botanitas.com/products/multivitaminico-con-minerales"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/18_7e5f59a3-e15d-4c86-bfdc-0ee691cb8636.jpg",
+      "pagina": "https://botanitas.com/products/multivitaminico-con-minerales"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/19_3e8ad7cb-1711-4137-a6f3-0c5af9b2b982.jpg",
+      "pagina": "https://botanitas.com/products/multivitaminico-con-minerales"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

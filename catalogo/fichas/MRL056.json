@@ -1,0 +1,32 @@
+{
+  "codigo": "MRL056",
+  "nombre": "Pulsatilla 3D Mineralin Gotas 30 ml",
+  "presentacion": "Frasco en gotas x 30 ml",
+  "tipo": "medicamento",
+  "registro": "",
+  "descripcion": "Pulsatilla 3D de la marca Mineralin, en gotas para tomar por vía oral.\nPresentación: gotas en frasco de 30 ml.\nComposición: Pulsatilla sp., en dilución 3D.\nModo de uso: tomar 10 gotas 3 veces al día, media hora antes de las comidas.\nCondición de venta indicada por el laboratorio: venta libre.\nAdvertencias: para más información consulte a su médico o especialista.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/pulsatilla-x-30-ml-mineralin/",
+    "https://tu.mineralin.com.co/producto/pulsatilla-30-ml-2/",
+    "https://misnaturales.com/tienda/pulsatilla-3d-30-ml-mineralin-2/",
+    "https://misnaturales.com/tienda/pulsatilla-3d-30-ml-mineralin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/PULSATILLA-30-ML-MINERALIN.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/pulsatilla-x-30-ml-mineralin/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0333-pulsatilla-3d-30-ml-mineralin-gotas-misnaturales-tienda-naturista-medellin-colombia-1.png",
+      "pagina": "https://misnaturales.com/tienda/pulsatilla-3d-30-ml-mineralin-2/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "revisar",
+  "nota": "desde catálogo (workflow) | fotos: Foto 2 es 'Pulsatilla Esencia Floral'; se dejó la homeopática 3D según la ficha, pero bodega no distingue la línea: confirmar."
+}

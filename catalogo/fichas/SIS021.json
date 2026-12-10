@@ -1,0 +1,37 @@
+{
+  "codigo": "SIS021",
+  "nombre": "Collagen Plus Vitamin C Natural Systems x 100 softgels",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Collagen Plus Vitamin C de Millenium Natural Systems (MNS), producto en cápsulas blandas formulado con colágeno y vitamina C.\nPresentación: frasco por 100 cápsulas blandas (softgels).\nComposición: colágeno y vitamina C.\nModo de uso: tomar la dosis recomendada en el envase, preferiblemente con alimentos.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://estarbienonline.com/producto/collagen-plus-vitamin-c-x-100-softgels/",
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-collagen-plus-vitamin-c-100-softgels-mns/",
+    "https://www.hebevital.com.co/product/collagen-plus-vitamin-c-natural-systems-100-softgels-piel-articulaciones-y-antioxidante-copia/",
+    "https://www.naturalia.com.co/collagen-plus-vitamina-c-x-100-caps-blanda-natural-systems"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/01/Collagen-Plus-Vitamin-C-x-100-Softgels-producto-natural-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-collagen-plus-vitamin-c-100-softgels-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2026/01/Collagen-Plus-Vitamin-C-100-Softgels-Natural-Systems.jpg",
+      "pagina": "https://www.hebevital.com.co/product/collagen-plus-vitamin-c-natural-systems-100-softgels-piel-articulaciones-y-antioxidante-copia/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://cdnx.jumpseller.com/naturalia-tienda/image/17255691/COLLAGEN_PLUS_VIT_C_x_100_Softgels.png",
+      "pagina": "https://www.naturalia.com.co/collagen-plus-vitamina-c-x-100-caps-blanda-natural-systems"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

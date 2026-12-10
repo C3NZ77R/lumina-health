@@ -1,0 +1,638 @@
+[
+ {
+  "codigo": "FRE094",
+  "incluir": false,
+  "motivo": "Hay fórmulas distintas de Fybofort 400 g entre tiendas (salvado y avena frente a psyllium e inulina) y la fuente coincidente no alcanza para 350 caracteres honestos."
+ },
+ {
+  "codigo": "FRE095",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Gax Off Natural Freshly x 30 Cápsulas",
+  "nombre_corto": "Gax Off Freshly x30 Cápsulas",
+  "presentacion": "Caja x 30 cápsulas en blíster",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Gax Off de la marca Natural Freshly, producto fitoterapéutico en cápsulas.\nPresentación: caja por 30 cápsulas en blíster.\nComposición: limoncillo (hoja), canela (corteza) y yerbabuena. Concentración declarada: 200/150/150 mg.\nModo de uso: vía oral. Consumir las cápsulas según la dosis indicada en el envase, preferiblemente después de las comidas principales.\nAdvertencias: consulte a su médico antes de utilizar este producto, evite automedicarse y no exceda su consumo.",
+  "registro": "PFM2016-0000272-R1",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4
+ },
+ {
+  "codigo": "FRE099",
+  "incluir": false,
+  "motivo": "El único candidato es la caja de 30 sobres; la bodega pide 15."
+ },
+ {
+  "codigo": "FRE100",
+  "incluir": false,
+  "motivo": "Miel registrada como alimento y ofrecida por las tiendas como gotas para los ojos con promesas de salud; riesgo legal y de uso."
+ },
+ {
+  "codigo": "FRE101",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Hepatodren Natural Freshly x 60 Cápsulas",
+  "nombre_corto": "Hepatodren Freshly x60 Cápsulas",
+  "presentacion": "Caja x 60 cápsulas en blíster",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Hepatodren de la marca Natural Freshly, producto fitoterapéutico en cápsulas.\nPresentación: caja por 60 cápsulas en blíster.\nComposición: boldo en polvo de hojas 150 mg, cáscara sagrada en polvo de corteza 150 mg, sen en polvo de hojas 50 mg y psyllium en polvo de semillas.\nModo de uso: adultos, tomar 1 cápsula 2 veces al día.\nContraindicaciones: hipersensibilidad a alguno de los componentes, estados inflamatorios u obstructivos del tracto digestivo, apendicitis, obstrucción biliar, embarazo y lactancia.",
+  "registro": "PFM2026-0001977-R1",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4
+ },
+ {
+  "codigo": "FRE102",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Hepatodren Jarabe Natural Freshly 240 ml",
+  "nombre_corto": "Hepatodren Jarabe Freshly 240 ml",
+  "presentacion": "Frasco de 240 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Hepatodren Jarabe de la marca Natural Freshly, producto fitoterapéutico líquido.\nPresentación: frasco de 240 ml.\nComposición: boldo, cáscara sagrada, sen y psyllium.\nModo de uso: adultos, tomar 2 veces al día la dosis recomendada en el envase, preferiblemente después de las comidas principales. No exceder la cantidad diaria indicada.\nContraindicaciones y advertencias: hipersensibilidad a alguno de los componentes, estados inflamatorios u obstructivos del tracto digestivo, apendicitis, obstrucción biliar, embarazo y lactancia.",
+  "registro": "PFM2026-0002061-R1",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "FRE103",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Jabón en Barra Aloe Vera Natural Freshly 90 g",
+  "nombre_corto": "Jabón Aloe Vera Freshly 90 g",
+  "presentacion": "Barra de 90 g",
+  "tipo": "cosmetico",
+  "descripcion": "Jabón en barra de aloe vera de la marca Natural Freshly, para la limpieza de cara y cuerpo.\nPresentación: barra de 90 g.\nComposición destacada: aloe vera.\nCaracterísticas cosméticas: limpia suavemente, remueve impurezas e hidrata; deja la piel humectada, suave, tersa y sin sensación grasa. Es biohidratante, de fragancia fresca y libre de alcohol. No testeado en animales.\nModo de uso: de uso diario. Humedezca la barra y aplique sobre la piel.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 10,
+  "ancho_cm": 8,
+  "alto_cm": 3
+ },
+ {
+  "codigo": "FRE105",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Jabón Arroz, Leche de Cabra y Almendras Freshly 90 g",
+  "nombre_corto": "Jabón Arroz Cabra Almendra Freshly 90g",
+  "presentacion": "Barra de 90 g",
+  "tipo": "cosmetico",
+  "descripcion": "Jabón corporal en barra de arroz con leche de cabra y almendras, de la marca Natural Freshly.\nPresentación: barra de 90 g.\nComposición destacada: extractos de arroz, leche de cabra y almendras.\nCaracterísticas cosméticas: limpia, humecta y suaviza la piel, con fragancia floral. Pensado para el uso diario en piel seca. No testeado en animales.\nModo de uso: durante el baño, humedezca la piel, frote el jabón hasta formar espuma, aplíquelo con movimientos circulares y enjuague bien.\nAdvertencias: si presenta irritación o alergia, suspenda su uso y consulte a un dermatólogo.",
+  "registro": "NSOC65229-15CO",
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 10,
+  "ancho_cm": 8,
+  "alto_cm": 3
+ },
+ {
+  "codigo": "FRE108",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Jabón en Barra Bicarbonato Natural Freshly 90 g",
+  "nombre_corto": "Jabón Bicarbonato Freshly 90 g",
+  "presentacion": "Barra de 90 g",
+  "tipo": "cosmetico",
+  "descripcion": "Jabón en barra de bicarbonato de sodio de la marca Natural Freshly, para el cuidado de la piel.\nPresentación: barra de 90 g.\nComposición destacada: bicarbonato de sodio.\nCaracterísticas cosméticas: limpia en profundidad, exfolia suavemente, retira impurezas y exceso de grasa, y deja la piel fresca, suave y tersa.\nModo de uso: humedezca la piel, frote el jabón en rostro o cuerpo con masajes suaves, deje actuar unos segundos y enjuague con abundante agua. Usar de 1 a 2 veces al día según necesidad.\nAdvertencias: en caso de irritación, suspenda su uso y consulte a un dermatólogo.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 10,
+  "ancho_cm": 8,
+  "alto_cm": 3
+ },
+ {
+  "codigo": "FRE109",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Jabón en Barra Biopronnabis Natural Freshly 90 g",
+  "nombre_corto": "Jabón Biopronnabis Freshly 90 g",
+  "presentacion": "Barra de 90 g",
+  "tipo": "cosmetico",
+  "descripcion": "Jabón exfoliante en barra Biopronnabis de la marca Natural Freshly, con aceite de semilla de Cannabis sativa y hojas de romero.\nPresentación: barra de 90 g.\nIngredientes: Sodium Palmate, Sodium Palm Kernelate, Cannabis Sativa Seed Oil, Glycerin, Rosmarinus Officinalis Leaf Powder, EDTA, Propylparaben, Parfum, BHT, Water.\nCaracterísticas cosméticas: exfolia, hidrata y suaviza la piel.\nModo de uso: usar 2 a 3 veces por semana sobre piel húmeda, masajeando con la yema de los dedos hasta obtener abundante espuma; luego enjuague.\nAdvertencias: uso externo. Evite el contacto con los ojos. Conservar en un lugar seco y fresco.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 10,
+  "ancho_cm": 8,
+  "alto_cm": 3
+ },
+ {
+  "codigo": "FRE110",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Jabón en Barra Caléndula Natural Freshly 90 g",
+  "nombre_corto": "Jabón Caléndula Freshly 90 g",
+  "presentacion": "Barra de 90 g",
+  "tipo": "cosmetico",
+  "descripcion": "Jabón en barra de caléndula de la marca Natural Freshly, para la limpieza diaria del rostro.\nPresentación: barra de 90 g.\nComposición destacada: extracto de Calendula officinalis.\nCaracterísticas cosméticas: limpia suavemente y humecta sin resecar, para conservar la piel suave y tersa. Es biohidratante, libre de alcohol y de delicada fragancia floral. Producto no testeado en animales.\nModo de uso: uso diario como parte de la rutina de cuidado facial.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 10,
+  "ancho_cm": 8,
+  "alto_cm": 3
+ },
+ {
+  "codigo": "FRE111",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Jabón en Barra Canela Natural Freshly 90 g",
+  "nombre_corto": "Jabón Canela Freshly 90 g",
+  "presentacion": "Barra de 90 g",
+  "tipo": "cosmetico",
+  "descripcion": "Jabón en barra de canela de la marca Natural Freshly, jabón vegetal para el cuidado de la piel.\nPresentación: barra de 90 g.\nComposición destacada: canela.\nCaracterísticas cosméticas: limpia en profundidad, hidrata la piel y la deja suave y tersa, con aroma cálido. Es biohidratante y libre de alcohol. No testeado en animales.\nModo de uso: uso diario sobre la piel.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 10,
+  "ancho_cm": 8,
+  "alto_cm": 3
+ },
+ {
+  "codigo": "FRE112",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Jabón en Barra Carbón Activado Natural Freshly 90 g",
+  "nombre_corto": "Jabón Carbón Activado Freshly 90 g",
+  "presentacion": "Barra de 90 g",
+  "tipo": "cosmetico",
+  "descripcion": "Jabón vegetal en barra con carbón activado de la marca Natural Freshly.\nPresentación: barra de 90 g.\nComposición destacada: carbón activado.\nCaracterísticas cosméticas: limpia los poros, absorbe el exceso de grasa, controla el brillo y deja la piel suave, fresca y de aspecto mate. Pensado para pieles mixtas a grasas.\nModo de uso: humedezca la barra, haga espuma entre las manos o aplíquela sobre la piel húmeda, masajee suavemente en las zonas con brillo y enjuague por completo.\nAdvertencias: puede usarse a diario si la piel lo tolera; en piel sensible, alternar cada dos días.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 10,
+  "ancho_cm": 8,
+  "alto_cm": 3
+ },
+ {
+  "codigo": "FRE113",
+  "incluir": false,
+  "motivo": "Ningún candidato es el jabón de coco."
+ },
+ {
+  "codigo": "FRE114",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Jabón en Barra Concha de Nácar Natural Freshly 90 g",
+  "nombre_corto": "Jabón Concha de Nácar Freshly 90 g",
+  "presentacion": "Barra de 90 g",
+  "tipo": "cosmetico",
+  "descripcion": "Jabón en barra de concha de nácar de la marca Natural Freshly, de uso facial y corporal.\nPresentación: barra de 90 g.\nComposición destacada: concha de nácar.\nCaracterísticas cosméticas: limpia suavemente sin resecar y deja la piel suave y tersa. Es biohidratante, de fragancia floral y libre de alcohol. No testeado en animales.\nModo de uso: humedezca la piel, aplique el jabón con masajes circulares en rostro o cuerpo, deje actuar unos segundos y enjuague con abundante agua. De uso diario.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 10,
+  "ancho_cm": 8,
+  "alto_cm": 3
+ },
+ {
+  "codigo": "FRE115",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Jabón en Barra Antigné Natural Freshly 90 g",
+  "nombre_corto": "Jabón Antigné Freshly 90 g",
+  "presentacion": "Barra de 90 g",
+  "tipo": "cosmetico",
+  "descripcion": "Jabón en barra Antigné de la marca Natural Freshly, elaborado con aceite de árbol de té y pensado para el cuidado de la piel grasa.\nPresentación: barra de 90 g.\nComposición destacada: aceite de árbol de té.\nCaracterísticas cosméticas: limpia en profundidad sin resecar, es biohidratante y brinda una higiene completa de la piel.\nModo de uso: jabón para el uso diario sobre la piel.",
+  "registro": "NSOC90905-19CO",
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 10,
+  "ancho_cm": 8,
+  "alto_cm": 3
+ },
+ {
+  "codigo": "FRE116",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Jabón en Barra Miel de Abeja Natural Freshly 90 g",
+  "nombre_corto": "Jabón Miel de Abeja Freshly 90 g",
+  "presentacion": "Barra de 90 g",
+  "tipo": "cosmetico",
+  "descripcion": "Jabón en barra de miel de abeja de la marca Natural Freshly, para rostro y cuerpo.\nPresentación: barra de 90 g.\nComposición destacada: miel de abejas.\nCaracterísticas cosméticas: limpia sin resecar, remueve impurezas, hidrata y suaviza la piel. Es biohidratante, de fragancia frutal y libre de alcohol. No testeado en animales.\nModo de uso: humedezca la piel con agua tibia, frote el jabón hasta generar espuma, masajee suavemente y enjuague con abundante agua. De uso diario.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 10,
+  "ancho_cm": 8,
+  "alto_cm": 3
+ },
+ {
+  "codigo": "FRE117",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Jabón en Barra Ortiga Natural Freshly 90 g",
+  "nombre_corto": "Jabón Ortiga Freshly 90 g",
+  "presentacion": "Barra de 90 g",
+  "tipo": "cosmetico",
+  "descripcion": "Jabón en barra de ortiga de la marca Natural Freshly, diseñado para el cuidado del rostro.\nPresentación: barra de 90 g.\nComposición destacada: ortiga, en una fórmula con ingredientes naturales.\nCaracterísticas cosméticas: biohidratante; limpia suavemente, remueve las impurezas, evita la acumulación de grasa y conserva la piel suave y tersa, aportándole elasticidad.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 10,
+  "ancho_cm": 8,
+  "alto_cm": 3
+ },
+ {
+  "codigo": "FRE118",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   4
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Jabón en Barra Papaya Natural Freshly 90 g",
+  "nombre_corto": "Jabón Papaya Freshly 90 g",
+  "presentacion": "Barra de 90 g",
+  "tipo": "cosmetico",
+  "descripcion": "Jabón en barra de papaya de la marca Natural Freshly, pensado para el cuidado de la piel grasa.\nPresentación: barra de 90 g.\nComposición destacada: papaya.\nCaracterísticas cosméticas: exfolia, hidrata y suaviza la piel. Es biohidratante, de fragancia frutal y libre de alcohol. No testeado en animales.\nModo de uso: uso diario, una vez al día, sobre la piel.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 10,
+  "ancho_cm": 8,
+  "alto_cm": 3
+ },
+ {
+  "codigo": "FRE119",
+  "incluir": false,
+  "motivo": "Una sola publicación con texto cortado y afirmación anticaspa; no alcanza para 350 caracteres honestos."
+ },
+ {
+  "codigo": "FRE120",
+  "incluir": false,
+  "motivo": "Los textos de los candidatos de ruda solo dan una frase cosmética y un relato mitológico; no alcanza para 350 caracteres honestos."
+ },
+ {
+  "codigo": "FRE121",
+  "incluir": false,
+  "motivo": "Ningún candidato es el jabón de sábila (son ruda, carbón, avena, tierra, miel y nácar)."
+ },
+ {
+  "codigo": "FRE122",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Jabón en Barra Sangre de Drago Natural Freshly 90 g",
+  "nombre_corto": "Jabón Sangre de Drago Freshly 90 g",
+  "presentacion": "Barra de 90 g",
+  "tipo": "cosmetico",
+  "descripcion": "Jabón en barra de sangre de drago de la marca Natural Freshly, jabón de origen vegetal para el cuidado de la piel.\nPresentación: barra de 90 g.\nComposición destacada: sangre de drago.\nCaracterísticas cosméticas: biohidratante; conserva la piel suave y tersa. Libre de alcohol y no testeado en animales.\nModo de uso: de uso diario, aplicar en el rostro una vez al día.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 10,
+  "ancho_cm": 8,
+  "alto_cm": 3
+ },
+ {
+  "codigo": "FRE123",
+  "incluir": false,
+  "motivo": "Textos sin composición ni modo de uso (solo título repetido y relato mitológico); no alcanza para una ficha honesta."
+ },
+ {
+  "codigo": "FRE124",
+  "incluir": false,
+  "motivo": "La única publicación del 2x1 de 50 perlas solo trae el título; las demás son lecitina granulada."
+ },
+ {
+  "codigo": "FRE126",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   4
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Mieltertos Día Panela Naranja Freshly x 6 Sobres",
+  "nombre_corto": "Mieltertos Día Freshly x6 Sobres",
+  "presentacion": "Caja x 6 sobres",
+  "tipo": "alimento",
+  "descripcion": "Mieltertos Día sabor panela-naranja de la marca Natural Freshly, granulado en sobres para preparar una bebida.\nPresentación: caja por 6 sobres.\nComposición: panela 83 %, canela 3,6 %, limón 0,5 %, vitamina C 0,36 %, té verde 0,3 %, mentol 0,2 %, jengibre 0,05 % y mentholyptus.\nModo de uso: disuelva el contenido de un sobre en una taza de agua bien caliente o, si lo prefiere, en agua al clima.\nAdvertencias: no consumir en caso de hipersensibilidad a las plantas que lo componen, durante el embarazo o la lactancia, ni en menores de 12 años.",
+  "registro": "NSA-0014069-2023",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4
+ },
+ {
+  "codigo": "FRE127",
+  "incluir": false,
+  "motivo": "No hay candidato de la bombonera Día x 25 sobres (solo la Noche, sobres sueltos o cajas de 6)."
+ },
+ {
+  "codigo": "FRE128",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Mieltertos Día Panela Naranja Freshly x 24 Sobres",
+  "nombre_corto": "Mieltertos Día Freshly x24 Sobres",
+  "presentacion": "Caja x 24 sobres de 15 g",
+  "tipo": "alimento",
+  "descripcion": "Mieltertos Día panela-naranja de la marca Natural Freshly, bebida instantánea en polvo presentada en sobres.\nPresentación: caja por 24 sobres; cada sobre contiene 15 g.\nComposición: panela, naranja, jengibre, té verde, canela, miel, mentol y vitamina C.\nModo de uso: añada el contenido de un sobre a una taza de agua caliente o fría, remueva bien y disfrute. Ajuste la cantidad de agua según la intensidad de sabor que prefiera.",
+  "registro": "NSA-0014069-2023",
+  "venta_formula": false,
+  "peso_kg": 0.45,
+  "largo_cm": 15,
+  "ancho_cm": 10,
+  "alto_cm": 10
+ },
+ {
+  "codigo": "FRE129",
+  "incluir": false,
+  "motivo": "El candidato más cercano declara 25 unidades, no 25 sobres, y su texto no alcanza para la ficha."
+ },
+ {
+  "codigo": "FRE130",
+  "incluir": false,
+  "motivo": "Las tiendas publican composiciones distintas para la caja de 12 sobres; confirmar con la etiqueta."
+ },
+ {
+  "codigo": "FRE131",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Mieltertos Niños Natural Freshly 180 ml",
+  "nombre_corto": "Mieltertos Niños Freshly 180 ml",
+  "presentacion": "Frasco de 180 ml",
+  "tipo": "alimento",
+  "descripcion": "Mieltertos Niños de la marca Natural Freshly, alimento en jarabe con vitamina C, miel de abejas y propóleo, en presentación infantil.\nPresentación: frasco de 180 ml.\nComposición: miel de abejas, propóleo, vitamina C y extractos vegetales.\nModo de uso: agitar antes de usar. Tomar la dosis indicada según la edad del niño, preferiblemente después de las comidas.\nAdvertencias: no usar en menores de 2 años ni en niños alérgicos a alguno de los ingredientes. En niños con antecedentes de asma, consultar antes con un médico. Ante cualquier reacción adversa, consultar al médico.",
+  "registro": "NSA-0013156-2022",
+  "venta_formula": false,
+  "peso_kg": 0.35,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 16
+ },
+ {
+  "codigo": "FRE132",
+  "incluir": false,
+  "motivo": "Una sola publicación con texto genérico autogenerado y composición incompleta frente a otras presentaciones."
+ },
+ {
+  "codigo": "FRE133",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "0665-mieltertos-noche-6-sobres-240-ml-natural-freshly-1-caja-misnaturales-tienda"
+  ],
+  "nombre": "Mieltertos Noche Natural Freshly x 24 Sobres",
+  "nombre_corto": "Mieltertos Noche Freshly x24 Sobres",
+  "presentacion": "Caja x 24 sobres de 15 g",
+  "tipo": "alimento",
+  "descripcion": "Mieltertos Noche panela-limón de la marca Natural Freshly, producto en sobres para preparar una bebida.\nPresentación: caja por 24 sobres; cada sobre contiene 15 g.\nComposición: panela, limón, jengibre, té verde, canela, miel, mentol y vitamina C.\nModo de uso: disuelva un sobre en agua caliente antes de acostarse. Para adultos y niños mayores de 12 años.\nAdvertencias: puede presentarse malestar estomacal leve o reacción alérgica a alguno de los ingredientes; en ese caso suspenda su uso y consulte a un médico.",
+  "registro": "NSA-0014069-2023",
+  "venta_formula": false,
+  "peso_kg": 0.45,
+  "largo_cm": 15,
+  "ancho_cm": 10,
+  "alto_cm": 10
+ },
+ {
+  "codigo": "FRE136",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "logo-8.jpg"
+  ],
+  "nombre": "Milivit Mamás Vainilla Natural Freshly 400 g",
+  "nombre_corto": "Milivit Mamás Freshly Vainilla 400 g",
+  "presentacion": "Lata de 400 g",
+  "tipo": "alimento",
+  "descripcion": "Milivit Mamás de la marca Natural Freshly, alimento en polvo sabor a vainilla, presentado para la etapa antes y después del embarazo.\nPresentación: lata de 400 g.\nComposición: mezcla en polvo a base de leche descremada, maltodextrina, proteína aislada de soya, lecitina de soya y sabor artificial a vainilla.\nNutrientes declarados: ácido fólico, biotina, hierro, calcio, magnesio, zinc, nicotinamida, vitaminas y minerales.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.55,
+  "largo_cm": 11,
+  "ancho_cm": 11,
+  "alto_cm": 15
+ },
+ {
+  "codigo": "FRE137",
+  "incluir": false,
+  "motivo": "Ningún candidato es Milivit Niños de 400 g."
+ },
+ {
+  "codigo": "FRE140",
+  "incluir": false,
+  "motivo": "Los candidatos de 1000 g solo traen el título, son de un sabor específico o incluyen botilito (combo)."
+ },
+ {
+  "codigo": "FRE141",
+  "incluir": false,
+  "motivo": "No hay Omega 3-6-9 de N. Medicine x 50 individual; solo ofertas 2x1, productos para mascotas u otros."
+ },
+ {
+  "codigo": "FRE142",
+  "incluir": false,
+  "motivo": "No hay Omega 3 x 50 individual de esa referencia; solo ofertas 2x1 o la versión con complejo B."
+ },
+ {
+  "codigo": "FRE143",
+  "incluir": false,
+  "motivo": "Oferta 2x1 sin especificar cuál omega; hay varias referencias distintas."
+ },
+ {
+  "codigo": "FRE144",
+  "incluir": false,
+  "motivo": "Los candidatos son el jarabe de 240 ml, no el blíster de 50 cápsulas."
+ },
+ {
+  "codigo": "FRE147",
+  "incluir": false,
+  "motivo": "Las publicaciones de 400 g mezclan versiones (con almendras, fibra prebiótica) y la composición no es verificable para una sola."
+ },
+ {
+  "codigo": "FRE148",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Propóleo Jalea Natural Freshly 350 g",
+  "nombre_corto": "Propóleo Jalea Freshly 350 g",
+  "presentacion": "Frasco de 350 g",
+  "tipo": "desconocido",
+  "descripcion": "Propóleo Jalea de la marca Natural Freshly, mezcla de propóleo con miel de abejas, frutas y plantas en presentación de jalea.\nPresentación: frasco de 350 g.\nComposición: mezcla de propóleo, miel de abejas, marañón, mora silvestre, jengibre y eucalipto.\nModo de consumo: adultos y niños mayores de 4 años, tomar 2 cucharadas al día. Puede tomarse solo, diluido en agua o en bebidas calientes.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.55,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 15
+ },
+ {
+  "codigo": "FRE149",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   3,
+   5
+  ],
+  "imagenes_excluir": [
+   "logo-8.jpg"
+  ],
+  "nombre": "Propomielito Jalea Natural Freshly 350 g",
+  "nombre_corto": "Propomielito Jalea Freshly 350 g",
+  "presentacion": "Frasco de 350 g",
+  "tipo": "desconocido",
+  "descripcion": "Propomielito de la marca Natural Freshly, jalea a base de propóleo y miel de abeja con frutas, jengibre y eucalipto.\nPresentación: frasco con 350 g de jalea.\nComposición: propóleo, miel de abeja, marañón, mora silvestre, jengibre, azúcar y eucalipto.\nModo de consumo: niños mayores de 4 años, tomar 2 cucharaditas al día.\nCondición de venta: producto de venta libre.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.55,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 15
+ },
+ {
+  "codigo": "FRE150",
+  "incluir": false,
+  "motivo": "Solo una publicación corresponde (spray 120 ml) y trae únicamente el título; sin datos para la ficha y la forma gotas o spray no está clara."
+ },
+ {
+  "codigo": "FRE151",
+  "incluir": false,
+  "motivo": "Varios productos distintos de psyllium 200 g de la misma marca; no se puede saber cuál es el de bodega."
+ }
+]

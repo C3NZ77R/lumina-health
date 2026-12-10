@@ -1,0 +1,48 @@
+{
+  "codigo": "SIS075",
+  "nombre": "Potassium 120 mg Natural Systems x 100 Softgels",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Potassium (potasio) 120 mg es un suplemento dietario en cápsulas blandas de la marca Millenium Natural Systems.\nPresentación: frasco por 100 softgels.\nComposición: gluconato de potasio 120 mg.\nModo de uso: tomar la dosis recomendada en el envase, preferiblemente con alimentos.\nAdvertencias: No consumir en estado de embarazo y lactancia. Mantener fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-potassium-120-mg-100-softgels-mns/",
+    "https://www.hebevital.com.co/product/potassium-120-mg-natural-systems-100-softgels-electrolitos-musculos-y-corazon/",
+    "https://drogueriaverdeynatural.com/tienda/potasio-potassium-systems/",
+    "https://misnaturales.com/tienda/potacio-120-mg/",
+    "https://molinatural.com/producto/potassium-120-mg-100-sg-natural-systems/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2022/11/Potassium-120-mg-x-100-Softgels-producto-Natural-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-potassium-120-mg-100-softgels-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/07/Potassium-120-mg-x-100-Softgels-etiqueta-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-potassium-120-mg-100-softgels-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2026/01/Potassium-120-mg-100-Softgels-Natural-Systems.jpg",
+      "pagina": "https://www.hebevital.com.co/product/potassium-120-mg-natural-systems-100-softgels-electrolitos-musculos-y-corazon/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0053-potasio-potassium-120-mg-100-sg-marca-millenium-natural-systems-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/potacio-120-mg/"
+    },
+    {
+      "archivo": "5.png",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/Agregar-un-titulo-3.png",
+      "pagina": "https://molinatural.com/producto/potassium-120-mg-100-sg-natural-systems/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

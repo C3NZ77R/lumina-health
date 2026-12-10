@@ -1,0 +1,19 @@
+{
+  "codigo": "LIS090",
+  "nombre": "Tinte Sin Amoníaco 5-0 Castaño Claro",
+  "presentacion": "Kit: tinte 60 g + emulsión 60 g + fijador 10 g",
+  "tipo": "cosmético",
+  "registro": "",
+  "descripcion": "Coloración permanente en crema sin amoníaco de Lissia, diseñada con un sistema de difusión de aceites que combina aceite de girasol, maíz y oliva, pensado para una óptima retención del color.\nTono: Castaño Claro Natural 5-0.\nEl kit contiene: tinte 60 g, emulsión reveladora 60 g, fijador de color 10 g, instructivo de preparación y aplicación y guantes. Incluye Phytoscreen Gold, mezcla de aceites naturales con efecto de silicona, aceite de visón y proteína de trigo.\nModo de uso: adicionar el contenido de la coloración en un recipiente plástico y luego la emulsión activadora; mezclar con una brocha hasta que la mezcla sea homogénea. Aplicar sobre el cabello seco, preferiblemente sin lavar (hay un procedimiento para cada caso en el instructivo dentro de la caja) y dejar actuar de 25 a 30 minutos. Enjuagar con abundante agua, aplicar la mascarilla tratante de 2 a 3 minutos y enjuagar de nuevo. Para cabello canoso, mezclar el tinte con la emulsión y agregar el ablandador de canas antes de aplicar.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/tinte-sin-amoniaco-castano-claro-natural-esencia-5-0/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.2,
+  "largo_cm": 11,
+  "ancho_cm": 4,
+  "alto_cm": 15,
+  "estado": "ficha_lista",
+  "nota": "tono tomado de la página oficial (bodega abrevia 'AMON'); la fuente no trae advertencias de uso ni lista de ingredientes (INCI); registro bodega sin verificar: no incluido en el texto; imágenes pendientes (otro equipo) | Revisión 2: quitados «ayudan», «mejoran» y «tratamiento» (flaggeados por PROHIBIDAS/RECLAMOS).",
+  "ficha_corta": false
+}

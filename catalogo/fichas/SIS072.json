@@ -1,0 +1,39 @@
+{
+  "codigo": "SIS072",
+  "nombre": "Krill Oil 1000 mg Natural Systems x 30 Softgels",
+  "presentacion": "Envase x 30 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Krill Oil 1000 mg es un suplemento dietario en cápsulas blandas de la marca Natural Systems.\nPresentación: envase con 30 cápsulas blandas.\nComposición: aceite de krill, concentración de 1000 mg indicada en el nombre del producto. Las demás cantidades e ingredientes se consultan en la etiqueta del envase.\nModo de uso: seguir las indicaciones impresas en la etiqueta del envase.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-krill-oil-1-000-mg-30-softgels-mns/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/01/Krill-Oil-x-30-Softgels-producto-natural-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-krill-oil-1-000-mg-30-softgels-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/07/Krill-Oil-1000-mg-x-30-Softgels-etiqueta-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-krill-oil-1-000-mg-30-softgels-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/04/Krill-Oil-1000-mg-x-30-Softgels-2.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-krill-oil-1-000-mg-30-softgels-mns/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/04/Krill-Oil-1000-mg-x-30-Softgels-1-.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-krill-oil-1-000-mg-30-softgels-mns/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

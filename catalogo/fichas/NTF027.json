@@ -1,0 +1,36 @@
+{
+  "codigo": "NTF027",
+  "nombre": "Pielcalen Crema de Caléndula Naturfar x 180 g",
+  "presentacion": "Tubo colapsable x 180 g",
+  "tipo": "medicamento",
+  "registro": "PFM2018-0000569-R1",
+  "descripcion": "Pielcalen de Laboratorios Naturfar es una crema fitoterapéutica de uso externo a base de caléndula (Calendula officinalis), de venta libre.\n\nPresentación: tubo colapsable por 180 g.\n\nUso terapéutico según el fabricante: antiinflamatorio y cicatrizante.\n\nPosología: aplicar 1 a 3 veces en el día en el área afectada.\n\nContraindicaciones y advertencias: hipersensibilidad a los componentes de la planta. Puede producir irritación. Uso externo. Usar bajo supervisión médica durante el embarazo y la lactancia. No aplicar dosis superiores a las indicadas. Manténgase fuera del alcance de los niños. Almacenar a temperatura inferior a 30 °C.\n\nRegistro sanitario INVIMA: PFM2018-0000569-R1\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://naturfar.co/product/pielcalen-x-180-g/",
+    "https://drogueriaverdeynatural.com/tienda/pielcalen-x-180-gr-naturfar/",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19972568"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://naturfar.co/wp-content/uploads/2023/05/Pielcalen-180.jpg",
+      "pagina": "https://naturfar.co/product/pielcalen-x-180-g/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/412994/PIELCALEN_CREMA_CALENDULA_NATURFAR_X180G1.png?v=639258623033300000",
+      "pagina": "https://www.locatelcolombia.com/7705006011113-pielcalen-crema-calendula-naturfar-x-180g/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/1968/3323/files/pielcalen-crema-de-calendula-naturfar-180gr.jpg?v=1707455237",
+      "pagina": "https://vindo.com.co/products/pielcalen-crema-de-calendula-x-180-gr-laboratorio-naturfar"
+    }
+  ],
+  "peso_kg": 0.22,
+  "largo_cm": 6,
+  "ancho_cm": 5,
+  "alto_cm": 19,
+  "estado": "ficha_lista",
+  "nota": "Concentración de caléndula no publicada. Medidas del tubo estimadas."
+}

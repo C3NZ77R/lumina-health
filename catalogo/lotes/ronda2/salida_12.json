@@ -1,0 +1,447 @@
+[
+ {
+  "codigo": "FRE152",
+  "incluir": false,
+  "motivo": "Ningún candidato es stevia en caja de 50 sobres."
+ },
+ {
+  "codigo": "FRE153",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Stevia Endulzante en Polvo Natural Freshly 200 g",
+  "nombre_corto": "Stevia Polvo Natural Freshly 200 g",
+  "presentacion": "Frasco x 200 g",
+  "tipo": "alimento",
+  "descripcion": "Endulzante de stevia en polvo de la marca Natural Freshly. Es un endulzante natural para las bebidas.\nPresentación: frasco por 200 g de endulzante en polvo.\nComposición: glucósidos de esteviol, que endulzan entre 250 y 300 veces más que el azúcar.\nModo de uso: endulce a su gusto en bebidas frías o calientes.\nConservación: consérvese a temperatura ambiente.",
+  "registro": "NSA-0020637-2025",
+  "venta_formula": false,
+  "peso_kg": 0.3,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "FRE156",
+  "incluir": true,
+  "candidatos": [
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Urovital Cranberry Bebida Natural Freshly 500 ml",
+  "nombre_corto": "Urovital Cranberry N. Freshly 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "descripcion": "Urovital Cranberry es una bebida oral de la marca Natural Freshly, en presentación líquida lista para consumir.\nPresentación: bebida de 500 ml.\nComposición: cranberry, en una formulación a base de extractos naturales.\nModo de uso: tomar 1 a 2 cucharadas al día, solas o diluidas en agua. Consumir preferiblemente en la mañana y en la tarde.\nSabor: herbal suave.\nPara consumo de adultos.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "FRE157",
+  "incluir": true,
+  "candidatos": [
+   0,
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Venasfull Max Forte 500 mg x 30 Cápsulas",
+  "nombre_corto": "Venasfull Max Forte 500 mg x30 N.F.",
+  "presentacion": "Caja x 30 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Venasfull Max Forte 500 mg es un producto en cápsulas de la marca Natural Freshly, elaborado con castaño de indias.\nPresentación: caja por 30 cápsulas, de administración oral.\nComposición: extracto de castaño de indias como ingrediente activo, con excipientes.\nModo de uso: una cápsula al día, preferiblemente en la mañana, con un vaso de agua. Siga la dosis indicada.\nAdvertencias: consulte a un médico o profesional de la salud antes de iniciar su uso, especialmente en caso de embarazo, lactancia o si está bajo manejo médico. Evite automedicarse.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4
+ },
+ {
+  "codigo": "FRE158",
+  "incluir": false,
+  "motivo": "Solo una tienda con nombre y composición mínima; no alcanza para 350 caracteres sin inventar."
+ },
+ {
+  "codigo": "FRE159",
+  "incluir": false,
+  "motivo": "Solo aparece un combo con cápsulas; no hay publicación del tónico x 60 g."
+ },
+ {
+  "codigo": "FRE160",
+  "incluir": false,
+  "motivo": "Textos truncados, sin modo de uso; datos insuficientes para una descripción honesta de 350 caracteres."
+ },
+ {
+  "codigo": "FRE161",
+  "incluir": false,
+  "motivo": "Única publicación de vinagre de manzana 750 ml con texto casi solo promocional; datos insuficientes."
+ },
+ {
+  "codigo": "FRE162",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Vinagre Plus Berenjena Alcachofa Natural Freshly 750 ml",
+  "nombre_corto": "Vinagre Plus Natural Freshly 750 ml",
+  "presentacion": "Botella x 750 ml",
+  "tipo": "alimento",
+  "descripcion": "Vinagre Plus de la marca Natural Freshly, preparado con berenjena, alcachofa, manzana y rábano.\nPresentación: botella de 750 ml.\nComposición: mezcla de berenjena, alcachofa, manzana y rábano. Enriquecido con potasio, fósforo y magnesio.\nModo de uso: tomar 1 a 2 cucharadas diluidas en un vaso de agua, preferiblemente antes de las comidas principales. También puede usarse como aderezo en ensaladas para dar sabor a las preparaciones.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 1.0,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 28
+ },
+ {
+  "codigo": "FRE163",
+  "incluir": false,
+  "motivo": "Ningún candidato es vitamina A (cartílago y omega 3 son otros productos)."
+ },
+ {
+  "codigo": "FRE165",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "logo-8.jpg"
+  ],
+  "nombre": "Zin-Cal-Mag Powerful Natural Freshly 400 g",
+  "nombre_corto": "Zin-Cal-Mag Powerful N. Freshly 400 g",
+  "presentacion": "Frasco x 400 g",
+  "tipo": "alimento",
+  "descripcion": "Zin-Cal-Mag Powerful es un producto en polvo de la marca Natural Freshly.\nPresentación: frasco por 400 g.\nComposición: maltodextrina, sacarosa, crema no láctea, proteína aislada de soya, proteína de suero de leche, fosfato de calcio dibásico, sabor artificial vainilla, óxido de magnesio, vitamina C, sulfato de zinc, vitamina E, nicotinamida, fumarato ferroso, vitamina A, sucralosa (edulcorante), vitamina D, vitamina B6, vitamina B2, vitamina B1, ácido fólico, yoduro de potasio y vitamina B12.",
+  "registro": "RSA-0008725-2019",
+  "venta_formula": false,
+  "peso_kg": 0.55,
+  "largo_cm": 11,
+  "ancho_cm": 11,
+  "alto_cm": 16
+ },
+ {
+  "codigo": "FRE168",
+  "incluir": false,
+  "motivo": "Solo composición de una tienda para el sobre x 4 (las otras son Zero, día o noche); datos insuficientes."
+ },
+ {
+  "codigo": "FRE169",
+  "incluir": false,
+  "motivo": "Sobre individual: solo ingredientes, sin preparación; las demás son cajas de 6 o 24. Datos insuficientes."
+ },
+ {
+  "codigo": "FRE170",
+  "incluir": false,
+  "motivo": "Sobre individual: solo ingredientes, sin preparación; las demás son cajas de 6 o 24. Datos insuficientes."
+ },
+ {
+  "codigo": "FRE173B",
+  "incluir": true,
+  "candidatos": [
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "Pazydol-500mg-x-60-Capsulas-Natural-Freshly.jpg",
+   "logo-8.jpg"
+  ],
+  "nombre": "Pazydol 500 mg Natural Freshly x 30 Cápsulas",
+  "nombre_corto": "Pazydol 500 mg N. Freshly x30 cáps",
+  "presentacion": "Caja blíster x 30 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Pazydol 500 mg es un producto en cápsulas de la marca Natural Freshly, elaborado con caléndula.\nPresentación: blíster por 30 cápsulas.\nComposición: cada cápsula contiene flores de caléndula (Calendula officinalis L.) y excipientes c.s.p.\nModo de uso: tomar una cápsula después del desayuno o de la cena con un vaso de agua. No exceder la dosis recomendada.\nAdvertencias: no debe ser utilizado por personas alérgicas a la caléndula o a cualquier ingrediente del producto, ni por mujeres embarazadas o en período de lactancia sin consultar a un médico.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4
+ },
+ {
+  "codigo": "FRE174B",
+  "incluir": false,
+  "motivo": "Ningún candidato declara 375 ml."
+ },
+ {
+  "codigo": "FRE176",
+  "incluir": false,
+  "motivo": "Ningún candidato es Vinagre Plus de 375 ml."
+ },
+ {
+  "codigo": "FRE178",
+  "incluir": false,
+  "motivo": "Ningún candidato declara vinagre de manzana de 375 ml."
+ },
+ {
+  "codigo": "FRE180",
+  "incluir": false,
+  "motivo": "Ningún candidato es la esencia floral Prodefens."
+ },
+ {
+  "codigo": "FRE182",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "BHSN Forte con Biotina Natural Freshly x 100 Cápsulas",
+  "nombre_corto": "BHSN Forte Biotina N. Freshly x100",
+  "presentacion": "Frasco x 100 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "BHSN Forte con Biotina es un suplemento dietario en cápsulas de la marca Natural Freshly.\nPresentación: frasco por 100 cápsulas.\nComposición: biotina, ácido fólico, niacina, vitamina B2 y otras vitaminas del complejo B, zinc, hierro y otros micronutrientes.\nModo de uso: tomar 2 cápsulas al día, preferiblemente con una comida.\nAdvertencias y conservación: mantener fuera del alcance de los niños. Guardar en un lugar fresco y seco, a menos de 30 °C.",
+  "registro": null,
+  "venta_formula": true,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "FRE184",
+  "incluir": false,
+  "motivo": "Los candidatos son cajas de 12 sobres; ninguno declara 400 g."
+ },
+ {
+  "codigo": "FRE185",
+  "incluir": false,
+  "motivo": "Ningún candidato es stevia en gotas de 60 ml."
+ },
+ {
+  "codigo": "FRE186",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Cloruro de Magnesio Natural Freshly x 30 Cápsulas",
+  "nombre_corto": "Cloruro de Magnesio N. Freshly x30",
+  "presentacion": "Caja x 30 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Cloruro de Magnesio en cápsulas de la marca Natural Freshly, un suplemento mineral.\nPresentación: 30 cápsulas.\nComposición: cloruro de magnesio como ingrediente principal, con excipientes.\nModo de uso: según indicación de su médico o nutricionista. Generalmente una cápsula al día con un vaso de agua, preferiblemente con una comida.\nAdvertencias: pueden presentarse molestias gastrointestinales como diarrea ligera o calambres estomacales. No deben utilizarlo personas con problemas renales severos o que tengan alergias a sus componentes.",
+  "registro": "SD2024-0002001-R1",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4
+ },
+ {
+  "codigo": "FRE187",
+  "incluir": false,
+  "motivo": "Única publicación con texto truncado de promesas; sin composición ni uso."
+ },
+ {
+  "codigo": "FRE188",
+  "incluir": false,
+  "motivo": "La publicación Pyrus no declara 360 ml y la de 360 ml no dice Pyrus."
+ },
+ {
+  "codigo": "FRE189",
+  "incluir": false,
+  "motivo": "Una sola publicación con texto truncado y promocional; datos insuficientes."
+ },
+ {
+  "codigo": "FRE190",
+  "incluir": false,
+  "motivo": "Una sola publicación sin composición ni uso; datos insuficientes."
+ },
+ {
+  "codigo": "FRE191",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "logo-8.jpg"
+  ],
+  "nombre": "Jarabe de Totumo Natural Freshly 240 ml",
+  "nombre_corto": "Jarabe Totumo Natural Freshly 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Jarabe de totumo de la marca Natural Freshly, producto fitoterapéutico de venta libre.\nPresentación: jarabe en frasco por 240 ml.\nComposición: cada 100 ml contienen 38 ml de extracto de pulpa del fruto fresco del totumo (Crescentia cujete), en relación 1:1 en alcohol al 36 %, y vehículo c.s.p. 100 ml.\nAdvertencias: contraindicado en caso de irritación gástrica o de hipersensibilidad a alguno de los componentes. Manténgase fuera del alcance de los niños.",
+  "registro": "PFM2016-0000340-R1",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "FRE192",
+  "incluir": false,
+  "motivo": "Ningún candidato es el jabón de coco."
+ },
+ {
+  "codigo": "FRE193",
+  "incluir": false,
+  "motivo": "Ningún candidato es Ciruelfort jalea (Digestar y jalea real son otros productos)."
+ },
+ {
+  "codigo": "FRE194",
+  "incluir": false,
+  "motivo": "Ningún candidato declara té rojo con arándano x 300 g."
+ },
+ {
+  "codigo": "FRE195",
+  "incluir": false,
+  "motivo": "La publicación de limón no declara 300 g y la de 300 g no declara limón."
+ },
+ {
+  "codigo": "FRE196",
+  "incluir": false,
+  "motivo": "Sin cantidades ni modo de uso confiables; datos insuficientes para 350 caracteres sin promesas ni relleno."
+ },
+ {
+  "codigo": "FRE198",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Sweat Clinical Antitranspirante Natural Freshly 50 ml",
+  "nombre_corto": "Sweat Clinical Roll-On N.F. 50 ml",
+  "presentacion": "Roll-on x 50 ml",
+  "tipo": "cosmetico",
+  "descripcion": "Sweat Clinical es un desodorante antitranspirante en roll-on de la marca Natural Freshly, de uso diario, para el control de la sudoración y la sensación de humedad.\nPresentación: envase roll-on de 50 ml.\nModo de uso: aplicar sobre la piel limpia y seca, deslizando el roll-on de manera uniforme sobre las axilas. Se recomienda usarlo preferiblemente por la mañana y, si lo necesita, reaplicar en el transcurso del día.\nAdvertencias: evite aplicarlo sobre piel irritada o recién depilada.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FRE200",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Ortiga 500 mg Natural Freshly x 100 Cápsulas",
+  "nombre_corto": "Ortiga 500 mg N. Freshly x100 cáps",
+  "presentacion": "Envase x 100 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Ortiga de la marca Natural Freshly, producto en cápsulas elaborado con hoja de ortiga en polvo.\nPresentación: 100 cápsulas.\nComposición: cada cápsula contiene 500 mg de hoja de ortiga en polvo (Urtica urens).\nSobre el ingrediente: la ortiga es una planta que contiene vitaminas A, del grupo B, C y E, además de minerales como hierro y calcio.\nForma de consumo: cápsulas de administración oral, de 500 mg cada una.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "FRE203",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "logo-8.jpg"
+  ],
+  "nombre": "Agua Micelar Natural Freshly 80 ml",
+  "nombre_corto": "Agua Micelar Natural Freshly 80 ml",
+  "presentacion": "Frasco x 80 ml",
+  "tipo": "cosmetico",
+  "descripcion": "Agua micelar de la marca Natural Freshly para la limpieza y el aseo de la piel del rostro.\nPresentación: frasco por 80 ml.\nComposición: contiene aloe vera, rosas, caléndula, salvia y pepino.\nCaracterísticas: humectante, con fragancia floral y fresca, sin alcohol, para todo tipo de piel. De uso unisex.\nModo de uso: uso diario en el rostro, una vez al día.\nRecomendado para mayores de 18 años.",
+  "registro": "NSOC11116-21CO",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 5,
+  "ancho_cm": 5,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "FRE204",
+  "incluir": false,
+  "motivo": "Ningún candidato declara biotina en blíster x 30 softgels."
+ },
+ {
+  "codigo": "FRE205",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Citrato de Magnesio en Polvo Natural Freshly 400 g",
+  "nombre_corto": "Citrato Magnesio N. Freshly 400 g",
+  "presentacion": "Envase x 400 g",
+  "tipo": "alimento",
+  "descripcion": "Citrato de Magnesio en polvo de la marca Natural Freshly, para preparar disuelto en agua.\nPresentación: envase por 400 g.\nComposición: citrato de magnesio como principio activo declarado.\nModo de uso: disolver 1 cuchara dosificadora (10 g) en un vaso con 240 ml de agua fría y mezclar hasta que se disuelva por completo. Consumir una vez al día.\nAdvertencia: consulte a su médico antes de utilizar este producto y evite automedicarse.",
+  "registro": "RSA-0025989-2023",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 11,
+  "ancho_cm": 11,
+  "alto_cm": 16
+ },
+ {
+  "codigo": "FRE206",
+  "incluir": false,
+  "motivo": "Fórmulas distintas entre tiendas (maracuyá limón, con cloruro de magnesio, 25 porciones); identidad dudosa y datos insuficientes."
+ },
+ {
+  "codigo": "FRE208",
+  "incluir": false,
+  "motivo": "Publicación con promesas terapéuticas, registro distinto al verificado y sin composición; datos insuficientes."
+ },
+ {
+  "codigo": "FRE209",
+  "incluir": false,
+  "motivo": "Publicaciones sin composición ni modo de uso; datos insuficientes."
+ },
+ {
+  "codigo": "FRE210",
+  "incluir": true,
+  "candidatos": [
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Citrato de Potasio en Polvo Natural Freshly 500 g",
+  "nombre_corto": "Citrato Potasio N. Freshly 500 g",
+  "presentacion": "Envase x 500 g",
+  "tipo": "alimento",
+  "descripcion": "Citrato de Potasio en polvo de la marca Natural Freshly, para preparar disuelto en agua.\nPresentación: envase por 500 g.\nComposición: citrato de potasio como principio activo declarado.\nModo de uso: disolver 1 cuchara dosificadora (10 g) en un vaso con 240 ml de agua fría, mezclar bien hasta disolver completamente. Consumir una vez al día.\nAdvertencia: consulte a su médico antes de utilizar este producto y evite automedicarse.",
+  "registro": "RSA-0021572-2022",
+  "venta_formula": false,
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18
+ },
+ {
+  "codigo": "FRE211",
+  "incluir": false,
+  "motivo": "No hay Ciruelfort Max Forte x 20; solo x 60 y Digestar."
+ },
+ {
+  "codigo": "FRE212",
+  "incluir": false,
+  "motivo": "La única publicación de Bon Star no declara 25 ml ni trae datos."
+ },
+ {
+  "codigo": "FRE215",
+  "incluir": false,
+  "motivo": "Una sola publicación con texto truncado, sin modo de uso; datos insuficientes."
+ }
+]

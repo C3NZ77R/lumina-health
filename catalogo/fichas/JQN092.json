@@ -1,0 +1,31 @@
+{
+  "codigo": "JQN092",
+  "nombre": "Garpinia en Polvo Jaquin de Francia 200 g",
+  "presentacion": "Tarro 200 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Garpinia es un producto en polvo del laboratorio Jaquin de Francia.\nPresentación: tarro por 200 g.\nComposición: piña fruto en polvo, naranja fruto en polvo, manzana fruto en polvo, pitaya fruto, mangostino fruto en polvo, linaza, sabor idéntico al natural a piña, té verde, glucomanan, dióxido de silicio (anticompactante) y benzoato de sodio.\nModo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/garpinia-jaquin-de-francia-200g/",
+    "https://drogueriaverdeynatural.com/tienda/garpinia-jaquin-de-francia/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/12/Garpinia-200gr-jaquin-de-francia.jpg",
+      "pagina": "https://www.hebevital.com.co/product/garpinia-jaquin-de-francia-200g/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/10/Garpinia-Jaquin-de-Francia.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/garpinia-jaquin-de-francia/"
+    }
+  ],
+  "peso_kg": 0.4,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 14,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

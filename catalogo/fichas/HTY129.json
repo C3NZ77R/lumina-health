@@ -1,0 +1,37 @@
+{
+  "codigo": "HTY129",
+  "nombre": "Geriavital 50+ Multivitamínico Healthy America x 60 Softgels",
+  "presentacion": "Frasco x 60 softgels (cápsulas blandas)",
+  "tipo": "suplemento",
+  "registro": "SD2026-0002402-R1",
+  "descripcion": "Suplemento dietario con vitaminas y minerales en cápsulas blandas, marca Healthy America, línea Geriavital.\n\nPresentación: frasco con 60 cápsulas blandas. Porciones por envase: 30.\n\nInformación nutricional por porción (2 cápsulas blandas): betacaroteno 6 mg; vitamina C 200 mg; vitamina D3 400 UI; vitamina E 300 UI; tiamina 50 mg; riboflavina 40 mg; niacinamida 35 mg; vitamina B6 50 mg; ácido fólico 0,4 mg; vitamina B12 50 mcg; biotina 50 mcg; ácido pantoténico 45,8 mg; calcio 75,28 mg; hierro 14,98 mg; cobre 1,988 mg; fósforo 50 mg; magnesio 49,93 mg; manganeso 9,884 mg; potasio 10,01 mg; zinc 16,018 mg; bitartrato de colina 45,4 mg; inositol 50 mcg; PABA 25 mg; bioflavonoides cítricos 30 mg; boro aminoquelado 20 mg.\n\nModo de uso: para adultos solamente. Tomar dos (2) cápsulas blandas al día con alimentos. No tomar este suplemento durante la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad.\n\nRegistro sanitario INVIMA: SD2026-0002402-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/146722519/SUPLEMENTO-PIRIDOXINA-+-VITAMINAS-X-60-CAP.-GERIAVITAL",
+    "https://media.falabella.com/falabellaCO/146722520_02",
+    "https://mktaddi.vteximg.com.br/arquivos/ids/74895712/image-undefined--1.jpg",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20041819"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://mktaddi.vteximg.com.br/arquivos/ids/113708248/55689855336750.jpg",
+      "pagina": "https://marketplace.addi.com/producto/5779713"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://mktaddi.vteximg.com.br/arquivos/ids/74895711/image-undefined--2.jpg",
+      "pagina": "https://marketplace.addi.com/producto/4194329"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://mktaddi.vteximg.com.br/arquivos/ids/83105362/image-0.png",
+      "pagina": "https://marketplace.addi.com/producto/4371360"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "revisar",
+  "nota": "El envase x60 dice «Geriavital» (el «50+» no aparece en el frente; tiendas lo listan como Geriavital 50+ Platinum). Verificar registro contra el envase físico: Natural Store cita SD2012-0002402 (el mismo expediente, hoy renovado como SD2026-0002402-R1) pero Falabella/Merkapi cita SD2022-0004663. Cantidad de selenio omitida por ser ambigua en la etiqueta (0,025 mcg). Composición y modo de uso leídos de la etiqueta (imagen 2 y respaldo del frasco). | Falabella cita SD2022-0004663: cotejar registro con envase físico"
+}

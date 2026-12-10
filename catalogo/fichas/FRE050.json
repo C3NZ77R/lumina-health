@@ -1,0 +1,36 @@
+{
+  "codigo": "FRE050",
+  "nombre": "Crema de Azucena con Q10 Natural Freshly 60 g",
+  "presentacion": "Crema, 60 g",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Crema de Azucena de la marca Natural Freshly, crema cosmética con extracto de azucena y coenzima Q10 para rostro, cuello y manos.\nPresentación: tarro de 60 g.\nComposición: extracto de pétalos de azucena y coenzima Q10.\nCaracterísticas: hidrata y suaviza la piel; textura ligera, de fácil absorción y sensación sin grasa.\nModo de uso: aplicar una pequeña cantidad sobre la piel limpia y seca, 2 veces al día (mañana y noche), masajeando suavemente en círculos hasta su completa absorción.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/crema-azucena-natural-freshly/",
+    "https://misnaturales.com/tienda/crema-azucena-60-gr-natural-freshly/",
+    "https://naturistaacosta.com/producto/crema-de-azucena-60-gr-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/CREMA_DE_AZUCENA_X_60_GR-natural-freshly.webp",
+      "pagina": "https://www.hebevital.com.co/product/crema-azucena-natural-freshly/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0778-Crema-De-Azucena-60-gr-Natural-Freshly-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/crema-azucena-60-gr-natural-freshly/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/10/Crema-De-Azucena-60-Gr-Freshly.png",
+      "pagina": "https://naturistaacosta.com/producto/crema-de-azucena-60-gr-freshly/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 6,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

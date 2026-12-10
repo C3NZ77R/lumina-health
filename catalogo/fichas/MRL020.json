@@ -1,0 +1,36 @@
+{
+  "codigo": "MRL020",
+  "nombre": "Sales de Schussler Mineralin polvo x 130 g",
+  "presentacion": "Polvo x 130 g",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Sales de Schussler de la marca Mineralin: publicadas como suplemento en polvo con minerales y como esencia mineral.\nPresentación: polvo x 130 g.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://naturistaacosta.com/producto/sales-de-schussler-esencia-mineral-polvo-x-130-g-mineralin/",
+    "https://www.falabella.com.co/falabella-co/product/150319684/suplemento-en-polvo-con-minerales-x-130g-sales-de-schussler"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2026/04/Sales-de-Schussler-Esencia-Mineral-Polvo-x-130-g-Mineralin-0.png",
+      "pagina": "https://naturistaacosta.com/producto/sales-de-schussler-esencia-mineral-polvo-x-130-g-mineralin/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/150319685_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/150319684/suplemento-en-polvo-con-minerales-x-130g-sales-de-schussler"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/150319685_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/150319684/suplemento-en-polvo-con-minerales-x-130g-sales-de-schussler"
+    }
+  ],
+  "peso_kg": 0.2,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 12,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,38 @@
+{
+  "codigo": "HTY076",
+  "nombre": "Collagener Colágeno Líquido con Vitamina C Healthy America x 473 ml (16 oz)",
+  "presentacion": "Frasco x 473 ml (16 fl oz)",
+  "tipo": "suplemento",
+  "registro": "SD2026-0002812-R1",
+  "descripcion": "Collagener Nutrición Pro-Colágeno es un suplemento dietario líquido de Healthy America a base de colágeno hidrolizado con vitamina C.\n\nPresentación: frasco por 473 ml (16 fl oz). Tamaño de la porción: 1 cucharada (15 ml); 31 porciones por envase.\n\nCantidad por porción (15 ml), según la tabla nutricional: calorías 23, carbohidratos totales 2,5 g, vitamina C (como ácido ascórbico) 8,01 mg y colágeno hidrolizado tipo I-II-III 2.250 mg. Cada 100 ml contienen vitamina C 53,4 mg y colágeno hidrolizado tipo I-II-III 15.000 mg.\n\nModo de uso: tomar 1 cucharada (15 ml) al día, preferiblemente en la noche. Puede disolverse en un vaso de agua. No exceder la porción recomendada.\n\nAdvertencias: manténgase fuera del alcance de los niños. Las personas con enfermedades renales o hepáticas, o que deban seguir una dieta baja en proteínas, deben consultar a su médico antes de consumirlo.\n\nRegistro sanitario INVIMA: SD2026-0002812-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/151601272/alimento-con-colageno-vitamina-c-x-473ml-rejuvicare",
+    "https://media.falabella.com/falabellaCO/151601273_02/w=1500",
+    "https://www.drogueriascolsubsidio.com/collagener-pro-collagen-nutrition-851712004349/p",
+    "https://www.locatelcolombia.com/851712004349-collagener-pro-collagen-nutrition-x-473ml-1/p",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20054999"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/151601273_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/151601272/alimento-con-colageno-vitamina-c-x-473ml-rejuvicare"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/151601273_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/151601272/alimento-con-colageno-vitamina-c-x-473ml-rejuvicare"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/147242656_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/147242655/SUPLEMENTO-LIQUIDO-COLAGENO-+-VITAMINA-C-X-473-ML."
+    }
+  ],
+  "peso_kg": 0.565,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 21,
+  "estado": "ficha_lista",
+  "nota": "Tabla nutricional de la imagen del envase en Falabella; modo de uso de Colsubsidio (texto del minorista, no foto de etiqueta). Imagen 1 = etiqueta en español, imagen 3 = etiqueta en inglés del mismo frasco de 473 ml; puede haber dos artes en circulación, confirmar cuál hay en bodega. Vendedores citan otros registros (RSA-0037986-2025, SD2013-0002812). Peso y medidas reales de Locatel."
+}

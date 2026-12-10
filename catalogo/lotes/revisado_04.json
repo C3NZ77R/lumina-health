@@ -1,0 +1,602 @@
+[
+ {
+  "codigo": "FUN016",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Castaño de Indias Gotas Funat 60 ml",
+  "nombre_corto": "Castaño de Indias Gotas Funat 60 ml",
+  "presentacion": "Frasco x 60 ml, solución oral en gotas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Castaño de Indias en gotas, extracto de la marca Funat.\nPresentación: frasco de 60 ml.\nForma farmacéutica: solución oral.\nModo de uso: 20 gotas 3 veces al día.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "La tienda publica un registro vencido; confirmar en etiqueta el registro y el frasco de 60 ml."
+ },
+ {
+  "codigo": "FUN023",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "logo-funat.webp",
+   "630"
+  ],
+  "nombre": "Hepanat Silimarina Funat 30 Cápsulas",
+  "nombre_corto": "Hepanat Silimarina Funat x30 Cápsulas",
+  "presentacion": "Caja x 30 cápsulas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Hepanat Silimarina es un producto de la marca Funat elaborado con extracto estandarizado de cardo mariano (Silybum marianum).\nPresentación: caja por 30 cápsulas.\nComposición: cada cápsula contiene 167 mg de extracto estandarizado de semillas de cardo mariano al 80% de silimarina, equivalente a 133,6 mg de silimarina.\nModo de uso: consultar la etiqueta del producto.\nAdvertencias: consulte a su médico antes de utilizar este producto y evite automedicarse.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "aprobado": true,
+  "retener_privado": "El registro en invima (PFT2024-0002998) es de cápsulas de 300 mg, no de este x30 de 167 mg; tiendas publican otros números.",
+  "ficha_corta": false
+ },
+ {
+  "codigo": "FUN028",
+  "incluir": false,
+  "motivo": "La única publicación es Ortiga Funat en cápsulas; la bodega pide tabletas.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FUN029",
+  "incluir": false,
+  "motivo": "La única publicación es Ortiga Funat x 100 cápsulas; la bodega pide gotas x 60 ml.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "FUN040",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Té Amarillo Funat 30 Tisanas",
+  "nombre_corto": "Té Amarillo Funat x30 Tisanas",
+  "presentacion": "Empaque x 30 tisanas",
+  "tipo": "alimento",
+  "descripcion": "Alimento con té amarillo de la marca Funat, para preparar en infusión.\nPresentación: 30 tisanas.\nIngredientes mencionados: lulo, canela, anís, limonaria y cedrón.\nModo de uso: una tisana al día.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 7,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Ficha corta, una sola fuente y registro sin ficha oficial; confirmar etiqueta."
+ },
+ {
+  "codigo": "FUN065",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Estevia Funat 250 Tabletas",
+  "nombre_corto": "Estevia Funat x250 Tabletas",
+  "presentacion": "Envase x 250 tabletas",
+  "tipo": "alimento",
+  "descripcion": "Estevia Funat en tabletas, endulzante natural a base de stevia que reemplaza el azúcar.\nPresentación: 250 tabletas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Ficha corta, sin composición ni registro confirmado."
+ },
+ {
+  "codigo": "FUN083",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Omega 3 (EPA + DHA) Funat 60 Cápsulas Blandas",
+  "nombre_corto": "Omega 3 Funat x60 Cápsulas Blandas",
+  "presentacion": "Envase x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Omega 3 (EPA + DHA) de la marca Funat, a base de aceite de pescado.\nPresentación: 60 cápsulas blandas.\nComposición: cada cápsula blanda contiene 1000 mg de aceite de pescado (arenque del Pacífico), equivalente a ácidos grasos omega 3: EPA 180 mg y DHA 120 mg.\nModo de uso: adultos, tomar 2 cápsulas blandas al día. Cada porción aporta EPA 360 mg y DHA 240 mg.\nAdvertencias: producto destinado para adultos. Consulte a su médico antes de utilizarlo y evite automedicarse. Mantener en un lugar fresco y seco, con el envase cerrado.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Registro dudoso: SD2019-0004443 publicado no coincide con el de invima; confirmar etiqueta.",
+  "ficha_corta": false
+ },
+ {
+  "codigo": "NLB001",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Aloe Vera Algreen NT Labs 500 ml",
+  "nombre_corto": "Aloe Vera Algreen NT Labs 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "descripcion": "Aloe Vera Algreen de NT Labs, bebida con aloe vera y vitamina C, sabor a limón.\nPresentación: frasco de 500 ml.\nModo de uso: 1 copita 3 veces al día después de las comidas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Ficha corta, sin composición confirmada y registro de tienda sin ficha oficial."
+ },
+ {
+  "codigo": "NLB002",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "A17 Jarabe NT Labs 300 ml sabor fresa",
+  "nombre_corto": "A17 Jarabe NT Labs 300 ml",
+  "presentacion": "Frasco x 300 ml",
+  "tipo": "suplemento",
+  "descripcion": "A17 de NT Labs, bebida con cúrcuma, vitamina B1, citrato de magnesio y gelatina sin sabor.\nPresentación: 300 ml, bebida con sabor a fresa, libre de azúcar y endulzantes.\nModo de uso: consultar la etiqueta del producto.\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Sin cantidades ni registro; la tienda agrupa los nombres A17, AR 17 y Art Full; confirmar etiqueta.",
+  "ficha_corta": false
+ },
+ {
+  "codigo": "NLB003",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Grupo B NT Labs 500 ml",
+  "nombre_corto": "Grupo B NT Labs 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "descripcion": "Grupo B de NT Labs, bebida con complejo B, malta y vitaminas.\nPresentación: 500 ml.\nIngredientes mencionados: malta y vitaminas B2 (riboflavina), B3 (niacina) y B6 (piridoxina).\nModo de uso: 2 copas dosificadoras, dos veces al día.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Ficha corta, sin composición confirmada ni registro."
+ },
+ {
+  "codigo": "NLB005",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Colágeno Hidrolizado NT Labs 500 ml",
+  "nombre_corto": "Colágeno Hidrolizado NT Labs 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "descripcion": "Colágeno Hidrolizado de NT Labs, bebida líquida con biotina y vitamina C, con sabor a durazno.\nPresentación: 500 ml.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Ficha corta sin registro; archivo de foto con otro rótulo (cola-g-miz), confirmar envase."
+ },
+ {
+  "codigo": "NLB007",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "CRX NT Labs 500 ml",
+  "nombre_corto": "CRX NT Labs 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "descripcion": "CRX de NT Labs, bebida con sabor a uva.\nPresentación: 500 ml.\nIngredientes mencionados: espinaca, uva, arándano, fósforo y vitaminas B3, B6 y B12.\nModo de uso: 1 copita, dos veces al día.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Ficha corta, sin composición confirmada ni registro."
+ },
+ {
+  "codigo": "NLB008",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "RD Berry NT Labs 500 ml sabor arándano",
+  "nombre_corto": "RD Berry Arándano NT Labs 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "descripcion": "RD Berry de NT Labs, bebida con sabor a arándano.\nPresentación: frasco de 500 ml.\nIngredientes mencionados: arándano, açaí, apio, perejil y flor de jamaica.\nModo de uso: 1 copita dosificadora al día, en las mañanas o después de las comidas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Ficha corta, sin composición confirmada ni registro."
+ },
+ {
+  "codigo": "NLB010",
+  "incluir": false,
+  "motivo": "La publicación de 700 g tiene la dirección rotulada 450 g y una sola foto: no se puede confirmar la presentación. La otra es Co-Lonax líquido.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NLB013",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "FRC Force NT Labs 500 ml",
+  "nombre_corto": "FRC Force NT Labs 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "descripcion": "FRC Force de NT Labs, bebida elaborada a base de borojó y chontaduro.\nPresentación: 500 ml.\nIngredientes mencionados: borojó y chontaduro.\nModo de uso: una copita dosificadora al día, en las mañanas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Ficha corta, sin composición confirmada ni registro."
+ },
+ {
+  "codigo": "NLB017",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Ginkgo Biloba NT Labs 500 ml",
+  "nombre_corto": "Ginkgo Biloba NT Labs 500 ml",
+  "presentacion": "Presentación líquida x 500 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Ginkgo Biloba de NT Labs, producto en presentación líquida elaborado como extracto de Ginkgo biloba.\nPresentación: 500 ml.\nModo de uso: consumir según las indicaciones del envase o de un profesional de la salud.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": "PFT2021-0002746",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Posible venta bajo fórmula; la tienda lo llama suplemento y no publica registro, confirmar etiqueta del jarabe."
+ },
+ {
+  "codigo": "NLB019",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Vitator VTR NT Labs 500 ml",
+  "nombre_corto": "Vitator VTR NT Labs 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "descripcion": "Vitator (VTR) de NT Labs, bebida con chontaduro y borojó, sabor a frutos rojos.\nPresentación: envase de 500 ml.\nModo de uso: 1 copita, 1 vez al día después de las comidas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Ficha corta, sin composición confirmada ni registro."
+ },
+ {
+  "codigo": "NLB023",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "nt-labs.png"
+  ],
+  "nombre": "Linaza Cranberry Pitahaya Flor de Jamaica NT Labs 450 g",
+  "nombre_corto": "Linaza Cranberry Jamaica NT Labs 450 g",
+  "presentacion": "Bolsa doy pack x 450 g",
+  "tipo": "alimento",
+  "descripcion": "Linaza + Cranberry + Pitahaya + Flor de Jamaica de NT Labs, mezcla en polvo para preparar en agua, jugo o batido.\nPresentación: bolsa doy pack de 450 g.\nComposición: linaza, cranberry (arándano rojo), pitahaya, flor de jamaica y sabor arándano.\nModo de uso: tomar 2 cucharadas soperas en agua, jugo o batido, una vez al día.\nAdvertencias: consultar la etiqueta del producto.",
+  "registro": "NSA-001954-2016",
+  "venta_formula": false,
+  "peso_kg": 0.55,
+  "largo_cm": 18,
+  "ancho_cm": 8,
+  "alto_cm": 25,
+  "aprobado": true,
+  "retener_privado": "Dos registros del laboratorio cubren esta mezcla; confirmar el número en la etiqueta.",
+  "ficha_corta": false
+ },
+ {
+  "codigo": "NLB024",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Ajo Limón Hierbabuena Cebolla Flor de Jamaica Menta NT Labs 500 ml",
+  "nombre_corto": "Ajo Cebolla NT Labs 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "descripcion": "Ajo + Limón + Hierbabuena + Cebolla + Flor de Jamaica + Menta de NT Labs, bebida con sabor a lima limón.\nPresentación: 500 ml.\nModo de uso: 1 copita después de cada comida, hasta 3 veces al día.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Ficha corta, sin composición confirmada ni registro."
+ },
+ {
+  "codigo": "NLB025",
+  "incluir": true,
+  "candidatos": [
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Bio-Gel Colágeno Cúrcuma Manzanilla NT Labs 300 ml",
+  "nombre_corto": "Bgel Colágeno Cúrcuma NT Labs 300 ml",
+  "presentacion": "Envase x 300 ml",
+  "tipo": "alimento",
+  "descripcion": "Bio-Gel (Bgel) Colágeno + Cúrcuma + Manzanilla de NT Labs, bebida funcional con sabor a arándano.\nPresentación: envase de 300 ml.\nIngredientes mencionados: colágeno hidrolizado, cúrcuma, manzanilla y vitamina B1 (tiamina).\nModo de uso: media copita una vez al día después de los alimentos.\nComposición con cantidades y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Sin cantidades ni registro confirmado.",
+  "ficha_corta": false
+ },
+ {
+  "codigo": "NLB028",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Fibra Linaza Berenjena Fenogreco NT Labs 450 g",
+  "nombre_corto": "Fibra Fenogreco Berenjena NT Labs 450g",
+  "presentacion": "Bolsa doy pack x 450 g",
+  "tipo": "alimento",
+  "descripcion": "Fibra de Linaza + Apio + Berenjena + Chía + Fenogreco + Inulina de NT Labs, mezcla en polvo.\nPresentación: bolsa doy pack de 450 g.\nComposición: linaza, apio, berenjena, chía, fenogreco e inulina.\nModo de uso: disolver 2 cucharadas en agua o jugo, 2 veces al día, como parte de una dieta equilibrada.\nAdvertencias: consultar la etiqueta del producto.",
+  "registro": "NSA-0011031-2021",
+  "venta_formula": false,
+  "peso_kg": 0.55,
+  "largo_cm": 18,
+  "ancho_cm": 8,
+  "alto_cm": 25,
+  "aprobado": true,
+  "retener_privado": null,
+  "ficha_corta": false
+ },
+ {
+  "codigo": "NLB029",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Clorofila 100 Plant NT Labs 500 ml",
+  "nombre_corto": "Clorofila 100 Plant NT Labs 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "descripcion": "Clorofila 100 Plant de NT Labs, bebida con clorofila, menta y hierbabuena.\nPresentación: 500 ml.\nModo de uso: 1 copa dosificadora, 3 veces al día después de las comidas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Ficha corta sin registro; la fuente escribe 100 Plan y la foto 100 Plant, confirmar nombre."
+ },
+ {
+  "codigo": "NLB030",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "nt-labs.png"
+  ],
+  "nombre": "Linaza Nopal Toronja Piña Jengibre NT Labs 450 g",
+  "nombre_corto": "Linaza Nopal Jengibre NT Labs 450 g",
+  "presentacion": "Bolsa doy pack x 450 g",
+  "tipo": "alimento",
+  "descripcion": "Linaza + Nopal + Toronja + Piña + Jengibre de NT Labs, mezcla en polvo para preparar en agua, jugo o batido.\nPresentación: bolsa doy pack de 450 g.\nComposición: linaza, nopal, toronja, piña y jengibre.\nModo de uso: disolver 2 cucharadas soperas en agua, jugo o batido, una vez al día.\nAdvertencias: no exceder la cantidad recomendada. Consultar la etiqueta del producto.",
+  "registro": "NSA-0011031-2021",
+  "venta_formula": false,
+  "peso_kg": 0.55,
+  "largo_cm": 18,
+  "ancho_cm": 8,
+  "alto_cm": 25,
+  "aprobado": true,
+  "retener_privado": null,
+  "ficha_corta": false
+ },
+ {
+  "codigo": "NLB032",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Colágeno Hidrolizado Cutix NT Labs 700 g",
+  "nombre_corto": "Colágeno Cutix NT Labs 700 g",
+  "presentacion": "Envase x 700 g en polvo",
+  "tipo": "alimento",
+  "descripcion": "Colágeno Hidrolizado CUTIX de NT Labs, producto en polvo con biotina, resveratrol y citrato de magnesio.\nPresentación: 700 g.\nComposición declarada: colágeno hidrolizado, biotina, resveratrol y citrato de magnesio.\nModo de uso: consumir 2 veces al día, tomando 2 cucharadas soperas disueltas en agua o en la bebida de preferencia.\nAdvertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "aprobado": true,
+  "retener_privado": "Registro publicado es de mezcla a base de suero de leche y almendras, que la fuente no menciona (posibles alérgenos).",
+  "ficha_corta": false
+ },
+ {
+  "codigo": "NLB037",
+  "incluir": false,
+  "motivo": "La única publicación es Bgell colágeno, otro producto; no hay Bio Resveratrol.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NLB048",
+  "incluir": false,
+  "motivo": "Se pide Psyllium frasco 200 g; las publicaciones son de 450/700 g o no declaran cantidad.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NLB056",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "NT Sure NT Labs 700 g",
+  "nombre_corto": "NT Sure NT Labs 700 g",
+  "presentacion": "Envase x 700 g en polvo",
+  "tipo": "desconocido",
+  "descripcion": "NT Sure de NT Labs, producto en polvo que se puede mezclar con bebidas o preparaciones.\nPresentación: 700 g.\nSeguir las indicaciones del fabricante y respetar la porción sugerida.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Sin composición, tipo de producto desconocido y sin registro."
+ },
+ {
+  "codigo": "NTF009",
+  "incluir": false,
+  "motivo": "Las publicaciones son Carbón + Sen + Ruibarbo, que no es el Carbón Activo de la bodega.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NTF014",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Diente de León Naturfar 100 Tabletas",
+  "nombre_corto": "Diente de León Naturfar x100 Tabletas",
+  "presentacion": "Envase x 100 tabletas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Diente de León de la marca Naturfar en tabletas, elaborado a partir de hojas y raíces de la planta.\nPresentación: 100 tabletas.\nModo de uso: tomar 3 tabletas al día.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Ficha corta; registro publicado sin ficha oficial."
+ },
+ {
+  "codigo": "NTF020",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "NATURFAR-LOGO.png",
+   "Kadein-ext-60-ml-naturfar-varices-y-hemorroides.jpg"
+  ],
+  "nombre": "Kadein Extracto Gotas Naturfar 60 ml",
+  "nombre_corto": "Kadein Gotas Naturfar 60 ml",
+  "presentacion": "Frasco gotero x 60 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Kadein Extracto de Naturfar, producto en gotas a base de semilla de castaño de Indias.\nPresentación: frasco de gotas por 60 ml.\nComposición declarada: semilla de castaño de Indias.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Registro dudoso: las tiendas publican números distintos y dosis contradictorias; confirmar etiqueta."
+ }
+]

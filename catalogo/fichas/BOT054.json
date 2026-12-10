@@ -1,0 +1,18 @@
+{
+  "codigo": "BOT054",
+  "nombre": "Gel Humectante y Refrescante New Ass Botanitas x 15 g",
+  "presentacion": "Tubo x 15 g",
+  "tipo": "cosmetico",
+  "registro": "NSOC26637-23CO",
+  "descripcion": "Gel humectante y refrescante New Ass de la marca Botanitas, elaborado por Laboratorios Medick. Producto cosmético de uso externo.\n\nPresentación: tubo por 15 g.\n\nNotificación sanitaria INVIMA: NSOC26637-23CO",
+  "fuentes_descripcion": [
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20267144"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.05,
+  "largo_cm": 4,
+  "ancho_cm": 3,
+  "alto_cm": 12,
+  "estado": "sin_fuente",
+  "nota": "No aparece en botanitas.com (catálogo Shopify completo revisado) ni en Locatel, Colsubsidio, La Rebaja, Cafam, Olímpica, Droguería Verde y Natural o La de Todos. Solo se conoce el nombre del registro INVIMA («Gel humectante y refrescante New Ass»). Sin ingredientes, modo de uso ni fotos; el envase (tubo) es supuesto. La búsqueda web quedó sin cupo durante la sesión."
+}

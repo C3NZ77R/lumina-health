@@ -1,0 +1,31 @@
+{
+  "codigo": "FRE244",
+  "nombre": "Diente de León Natural Freshly x 100 Cápsulas",
+  "presentacion": "100 cápsulas",
+  "tipo": "fitoterapeutico",
+  "registro": "PFT2020-0002702",
+  "descripcion": "Diente de León en cápsulas de la marca Natural Freshly.\nPresentación: 100 cápsulas.\nComposición: cada cápsula contiene hojas pulverizadas de diente de león (Taraxacum officinale W.) 400 mg.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.\n\nRegistro sanitario INVIMA: PFT2020-0002702\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/diente-leon-100-caps-natural-freshly/",
+    "https://molinatural.com/producto/diente-de-leon-100-cap-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0786-Diente-de-Leon-100-caps-Natural-Freshly-tienda-naturista-medellin-colombia-2.jpg",
+      "pagina": "https://misnaturales.com/tienda/diente-leon-100-caps-natural-freshly/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://molinatural.com/wp-content/uploads/2024/06/Agregar-un-titulo-18.png",
+      "pagina": "https://molinatural.com/producto/diente-de-leon-100-cap-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

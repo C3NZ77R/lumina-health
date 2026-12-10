@@ -1,0 +1,20 @@
+{
+  "codigo": "LIS076",
+  "nombre": "Tratamiento Keratina y Silicona 560 ml",
+  "presentacion": "560 ml",
+  "tipo": "cosmético",
+  "registro": "",
+  "descripcion": "Producto capilar de Lissia con keratina y silicona, en presentación de 560 ml.\nSegún el fabricante, combina 12 extractos naturales que brindan vitalidad, brillo y textura al cabello.\nModo de uso: aplicar el producto de medios a puntas, dejar actuar de 3 a 10 minutos como máximo y enjuagar con abundante agua.\nLissia, tienda oficial.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/tratamiento-keratina-y-silicona-560-ml/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.65,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 16,
+  "estado": "ficha_lista",
+  "nota": "omitido 'evitando la caída' (promesa); lista de los 12 extractos no figura en la fuente; registro bodega sin verificar: no incluido en el texto; imágenes pendientes (otro equipo) | Revisión 2: quitados «tratamiento» y «ayuda a devolverle sus propiedades» (RECLAMOS); sin registro (sin_verificar).",
+  "privado": "nombre con promesa: tratamiento",
+  "ficha_corta": false
+}

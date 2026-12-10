@@ -1,0 +1,31 @@
+{
+  "codigo": "JQN025",
+  "nombre": "Glandutiroxquin Spray Jaquin de Francia 30 ml",
+  "presentacion": "Spray x 30 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Glandutiroxquin de Jaquin de Francia, producto de origen botánico en spray.\nPresentación: frasco en spray de 30 ml.\nModo de uso: 3 atomizaciones sublinguales, 3 veces al día. El formato en spray permite una aplicación controlada. Seguir las indicaciones del empaque y consultar con un profesional de la salud en caso de dudas.\nConservación: consérvese en ambiente fresco y seco, sin exponerlo a temperaturas superiores a 30 °C. Manténgase alejado de equipos electrónicos.\nAdvertencias: manténgase fuera del alcance de los niños.",
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/glandutiroxquin-spray-30ml/",
+    "https://www.variedadesel47.co/glandutiroxquin-x-30-ml-jaquin/",
+    "https://www.naturalia.com.co/glandutiroxquin-x-30-ml-jaquin-de-francia"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2023/11/1000236031-1.png",
+      "pagina": "https://jardinencantadopasto.com/producto/glandutiroxquin-spray-30ml/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.variedadesel47.co/wp-content/uploads/2025/12/GLANDUTIROXQUIN-X-30-ML-JAQUIN.jpg",
+      "pagina": "https://www.variedadesel47.co/glandutiroxquin-x-30-ml-jaquin/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

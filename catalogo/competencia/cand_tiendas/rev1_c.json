@@ -1,0 +1,1058 @@
+{
+ "FRE252": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no es la morada"
+   ],
+   [
+    2,
+    "no es la morada"
+   ],
+   [
+    3,
+    "no es la morada"
+   ],
+   [
+    4,
+    "no es la morada"
+   ],
+   [
+    5,
+    "no es la morada"
+   ],
+   [
+    6,
+    "no es la morada"
+   ],
+   [
+    7,
+    "no es la morada"
+   ],
+   [
+    8,
+    "no es la morada"
+   ]
+  ]
+ },
+ "FUN004": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "presentacion 100 caps/tabs, no 60ml"
+   ],
+   [
+    2,
+    "presentacion 100 caps/tabs, no 60ml"
+   ],
+   [
+    3,
+    "presentacion 100 caps/tabs, no 60ml"
+   ],
+   [
+    4,
+    "presentacion 100 caps/tabs, no 60ml"
+   ],
+   [
+    5,
+    "presentacion 100 caps/tabs, no 60ml"
+   ],
+   [
+    6,
+    "presentacion 100 caps/tabs, no 60ml"
+   ],
+   [
+    7,
+    "presentacion 100 caps/tabs, no 60ml"
+   ],
+   [
+    8,
+    "presentacion 100 caps/tabs, no 60ml"
+   ]
+  ]
+ },
+ "FUN005": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no es la promo 360+170"
+   ],
+   [
+    2,
+    "no es la promo 360+170"
+   ],
+   [
+    3,
+    "no es la promo 360+170"
+   ],
+   [
+    4,
+    "no es la promo 360+170"
+   ],
+   [
+    5,
+    "no es la promo 360+170"
+   ],
+   [
+    6,
+    "no es la promo 360+170"
+   ],
+   [
+    7,
+    "no es la promo 360+170"
+   ],
+   [
+    8,
+    "no es la promo 360+170"
+   ]
+  ]
+ },
+ "FUN018": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "contenido 80 g, no 60 g"
+   ],
+   [
+    2,
+    "contenido 80 g, no 60 g"
+   ],
+   [
+    3,
+    "contenido 80 g, no 60 g"
+   ]
+  ]
+ },
+ "FUN025": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "capsulas, no polvo 300g"
+   ],
+   [
+    2,
+    "capsulas, no polvo 300g"
+   ],
+   [
+    3,
+    "capsulas, no polvo 300g"
+   ]
+  ]
+ },
+ "FUN029": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "capsulas, no gotas 60ml"
+   ],
+   [
+    2,
+    "capsulas, no gotas 60ml"
+   ]
+  ]
+ },
+ "FUN031": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no es la promo / sticker nueva imagen"
+   ],
+   [
+    2,
+    "no es la promo / sticker nueva imagen"
+   ],
+   [
+    3,
+    "no es la promo / sticker nueva imagen"
+   ],
+   [
+    4,
+    "no es la promo / sticker nueva imagen"
+   ],
+   [
+    5,
+    "no es la promo / sticker nueva imagen"
+   ],
+   [
+    6,
+    "no es la promo / sticker nueva imagen"
+   ],
+   [
+    7,
+    "no es la promo / sticker nueva imagen"
+   ],
+   [
+    8,
+    "no es la promo / sticker nueva imagen"
+   ]
+  ]
+ },
+ "FUN037": {
+  "frente": [
+   1,
+   2,
+   5,
+   8
+  ],
+  "angulo": [
+   3
+  ],
+  "poster": [],
+  "fuera": [
+   [
+    4,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    6,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    7,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ]
+  ]
+ },
+ "FUN050": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "linea/sabor no confirmable"
+   ],
+   [
+    2,
+    "linea/sabor no confirmable"
+   ],
+   [
+    3,
+    "linea/sabor no confirmable"
+   ],
+   [
+    4,
+    "linea/sabor no confirmable"
+   ],
+   [
+    5,
+    "linea/sabor no confirmable"
+   ],
+   [
+    6,
+    "linea/sabor no confirmable"
+   ],
+   [
+    7,
+    "linea/sabor no confirmable"
+   ],
+   [
+    8,
+    "linea/sabor no confirmable"
+   ]
+  ]
+ },
+ "FUN065": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otra presentacion/marca de agua"
+   ],
+   [
+    2,
+    "otra presentacion/marca de agua"
+   ],
+   [
+    3,
+    "otra presentacion/marca de agua"
+   ],
+   [
+    4,
+    "otra presentacion/marca de agua"
+   ],
+   [
+    5,
+    "otra presentacion/marca de agua"
+   ]
+  ]
+ },
+ "FUN073": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "tamano 360/170, no 240ml"
+   ],
+   [
+    2,
+    "tamano 360/170, no 240ml"
+   ],
+   [
+    3,
+    "tamano 360/170, no 240ml"
+   ],
+   [
+    4,
+    "tamano 360/170, no 240ml"
+   ],
+   [
+    5,
+    "tamano 360/170, no 240ml"
+   ],
+   [
+    6,
+    "tamano 360/170, no 240ml"
+   ],
+   [
+    7,
+    "tamano 360/170, no 240ml"
+   ],
+   [
+    8,
+    "tamano 360/170, no 240ml"
+   ]
+  ]
+ },
+ "FUN076": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "frasco 300g, no blister"
+   ],
+   [
+    2,
+    "frasco 300g, no blister"
+   ],
+   [
+    3,
+    "frasco 300g, no blister"
+   ],
+   [
+    4,
+    "frasco 300g, no blister"
+   ],
+   [
+    5,
+    "frasco 300g, no blister"
+   ],
+   [
+    6,
+    "frasco 300g, no blister"
+   ],
+   [
+    7,
+    "frasco 300g, no blister"
+   ],
+   [
+    8,
+    "frasco 300g, no blister"
+   ]
+  ]
+ },
+ "FUN080": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto/marca"
+   ],
+   [
+    2,
+    "otro producto/marca"
+   ],
+   [
+    3,
+    "otro producto/marca"
+   ],
+   [
+    4,
+    "otro producto/marca"
+   ],
+   [
+    5,
+    "otro producto/marca"
+   ],
+   [
+    6,
+    "otro producto/marca"
+   ],
+   [
+    7,
+    "otro producto/marca"
+   ],
+   [
+    8,
+    "otro producto/marca"
+   ]
+  ]
+ },
+ "HTY079": {
+  "frente": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "angulo": [
+   2,
+   6
+  ],
+  "poster": [],
+  "fuera": [
+   [
+    7,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    8,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ]
+  ]
+ },
+ "HTY089": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    2,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ]
+  ]
+ },
+ "HTY111": {
+  "frente": [
+   1,
+   2
+  ],
+  "angulo": [
+   6
+  ],
+  "poster": [],
+  "fuera": [
+   [
+    3,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    4,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    5,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    7,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    8,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ]
+  ]
+ },
+ "HTY120": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "30/90 softgels o no legible, no 60"
+   ],
+   [
+    2,
+    "30/90 softgels o no legible, no 60"
+   ],
+   [
+    3,
+    "30/90 softgels o no legible, no 60"
+   ],
+   [
+    4,
+    "30/90 softgels o no legible, no 60"
+   ],
+   [
+    5,
+    "30/90 softgels o no legible, no 60"
+   ],
+   [
+    6,
+    "30/90 softgels o no legible, no 60"
+   ],
+   [
+    7,
+    "30/90 softgels o no legible, no 60"
+   ],
+   [
+    8,
+    "30/90 softgels o no legible, no 60"
+   ]
+  ]
+ },
+ "JQN003": {
+  "frente": [
+   4,
+   6
+  ],
+  "angulo": [
+   7,
+   8
+  ],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    2,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    3,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    5,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ]
+  ]
+ },
+ "JQN004": {
+  "frente": [
+   4,
+   6
+  ],
+  "angulo": [
+   5,
+   7,
+   8
+  ],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    2,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    3,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ]
+  ]
+ },
+ "JQN006": {
+  "frente": [
+   1
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    2,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    3,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ]
+  ]
+ },
+ "JQN008": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no es la promo"
+   ],
+   [
+    2,
+    "no es la promo"
+   ],
+   [
+    3,
+    "no es la promo"
+   ],
+   [
+    4,
+    "no es la promo"
+   ],
+   [
+    5,
+    "no es la promo"
+   ],
+   [
+    6,
+    "no es la promo"
+   ],
+   [
+    7,
+    "no es la promo"
+   ],
+   [
+    8,
+    "no es la promo"
+   ]
+  ]
+ },
+ "JQN017": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "foto de ambiente con tarjeta, nombre ilegible"
+   ],
+   [
+    2,
+    "foto de ambiente con tarjeta, nombre ilegible"
+   ],
+   [
+    3,
+    "foto de ambiente con tarjeta, nombre ilegible"
+   ]
+  ]
+ },
+ "JQN028": {
+  "frente": [
+   1,
+   5
+  ],
+  "angulo": [
+   2,
+   4,
+   6
+  ],
+  "poster": [],
+  "fuera": [
+   [
+    3,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    7,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    8,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ]
+  ]
+ },
+ "JQN029": {
+  "frente": [
+   4,
+   6
+  ],
+  "angulo": [
+   7,
+   8
+  ],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    2,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    3,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    5,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ]
+  ]
+ },
+ "JQN035": {
+  "frente": [
+   1,
+   2
+  ],
+  "angulo": [
+   3,
+   4
+  ],
+  "poster": [],
+  "fuera": []
+ },
+ "JQN041": {
+  "frente": [
+   3,
+   5
+  ],
+  "angulo": [
+   6,
+   7,
+   8
+  ],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    2,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    4,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ]
+  ]
+ },
+ "JQN044": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otra marca (fbh)"
+   ]
+  ]
+ },
+ "JQN052": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "60 capsulas, no 50"
+   ]
+  ]
+ },
+ "JQN053": {
+  "frente": [
+   3
+  ],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    2,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    4,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    5,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    6,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    7,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ],
+   [
+    8,
+    "otra variante, ambiente, baja resolucion, collage o no es la foto"
+   ]
+  ]
+ },
+ "JQN054": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "contiene 20 mL, no 30 mL"
+   ],
+   [
+    2,
+    "contiene 20 mL, no 30 mL"
+   ]
+  ]
+ },
+ "JQN065": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "nombre Varon Vital, no coincide"
+   ],
+   [
+    2,
+    "nombre Varon Vital, no coincide"
+   ],
+   [
+    3,
+    "nombre Varon Vital, no coincide"
+   ],
+   [
+    4,
+    "nombre Varon Vital, no coincide"
+   ],
+   [
+    5,
+    "nombre Varon Vital, no coincide"
+   ],
+   [
+    6,
+    "nombre Varon Vital, no coincide"
+   ]
+  ]
+ },
+ "JQN077": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "polvo 300g, no caps"
+   ],
+   [
+    2,
+    "polvo 300g, no caps"
+   ],
+   [
+    3,
+    "polvo 300g, no caps"
+   ],
+   [
+    4,
+    "polvo 300g, no caps"
+   ],
+   [
+    5,
+    "polvo 300g, no caps"
+   ],
+   [
+    6,
+    "polvo 300g, no caps"
+   ],
+   [
+    7,
+    "polvo 300g, no caps"
+   ],
+   [
+    8,
+    "polvo 300g, no caps"
+   ]
+  ]
+ },
+ "JQN098": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto"
+   ],
+   [
+    2,
+    "otro producto"
+   ]
+  ]
+ },
+ "JQN102": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "150 g, no 300 g"
+   ]
+  ]
+ },
+ "LED014": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto"
+   ],
+   [
+    2,
+    "otro producto"
+   ],
+   [
+    3,
+    "otro producto"
+   ]
+  ]
+ },
+ "LED016": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto"
+   ],
+   [
+    2,
+    "otro producto"
+   ],
+   [
+    3,
+    "otro producto"
+   ],
+   [
+    4,
+    "otro producto"
+   ],
+   [
+    5,
+    "otro producto"
+   ],
+   [
+    6,
+    "otro producto"
+   ],
+   [
+    7,
+    "otro producto"
+   ],
+   [
+    8,
+    "otro producto"
+   ]
+  ]
+ },
+ "LED043": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "otro producto"
+   ]
+  ]
+ },
+ "LIS001": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "250 ml, no 115 ml"
+   ]
+  ]
+ },
+ "LIS003": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "250 ml, no 115 ml"
+   ],
+   [
+    2,
+    "250 ml, no 115 ml"
+   ],
+   [
+    3,
+    "250 ml, no 115 ml"
+   ]
+  ]
+ },
+ "LIS004": {
+  "frente": [],
+  "angulo": [],
+  "poster": [],
+  "fuera": [
+   [
+    1,
+    "no es acondicionador"
+   ],
+   [
+    2,
+    "no es acondicionador"
+   ],
+   [
+    3,
+    "no es acondicionador"
+   ],
+   [
+    4,
+    "no es acondicionador"
+   ],
+   [
+    5,
+    "no es acondicionador"
+   ],
+   [
+    6,
+    "no es acondicionador"
+   ],
+   [
+    7,
+    "no es acondicionador"
+   ],
+   [
+    8,
+    "no es acondicionador"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,45 @@
+{
+  "codigo": "BOT058",
+  "nombre": "Goce 100 Botanitas x 60 Cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Goce 100 de Botanitas, suplemento alimenticio en cápsulas con extractos de origen vegetal y vitaminas, entre otros ingredientes.\nPresentación: 60 cápsulas.\nComposición por cápsula: extracto de hojas secas de té verde (Camellia sinensis) 100 mg, chitosán 100 mg, carnitina 100 mg, arginina 75 mg, metionina 75 mg, polvo de frutos secos de naranja agria (Citrus aurantium) 50 mg, vitamina B2 0,85 mg y vitamina B6 1 mg.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/goce-100-formula-natural-para-energia-metabolismo-y-vitalidad-x-60-cap-botanitas/",
+    "https://botanitas.com/products/goce-100"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/11/goce-100-1.png",
+      "pagina": "https://jardinencantadopasto.com/producto/goce-100-formula-natural-para-energia-metabolismo-y-vitalidad-x-60-cap-botanitas/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/11/gocee-100-3.png",
+      "pagina": "https://jardinencantadopasto.com/producto/goce-100-formula-natural-para-energia-metabolismo-y-vitalidad-x-60-cap-botanitas/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/11/goce-100-2.png",
+      "pagina": "https://jardinencantadopasto.com/producto/goce-100-formula-natural-para-energia-metabolismo-y-vitalidad-x-60-cap-botanitas/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/30_9536fd83-bf30-429d-a71a-01a907d10371.jpg",
+      "pagina": "https://botanitas.com/products/goce-100"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/31_b6a6d475-54c7-49ff-b1e7-5a5058c2f010.jpg",
+      "pagina": "https://botanitas.com/products/goce-100"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

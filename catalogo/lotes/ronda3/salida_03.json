@@ -1,0 +1,480 @@
+[
+ {
+  "codigo": "NTF024",
+  "incluir": false,
+  "motivo": "Concentración contradictoria entre tiendas (500 y 550 mg) y datos insuficientes para la descripción."
+ },
+ {
+  "codigo": "NTF025",
+  "incluir": false,
+  "motivo": "Ningún candidato declara 35 ml (solo 60 ml o sin cantidad)."
+ },
+ {
+  "codigo": "NTF028",
+  "incluir": false,
+  "motivo": "Datos insuficientes para 350 caracteres; la presentación de 10 g solo aparece sin texto o como \"10 mg\"."
+ },
+ {
+  "codigo": "NTF029",
+  "incluir": false,
+  "motivo": "Ningún candidato específico de 25 g con datos suficientes; solo listados de varias presentaciones."
+ },
+ {
+  "codigo": "NTF030",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "POMADA_CALENDULA_X_50_GR_naturfar-desinflamatoria.webp",
+   "Pomada_cal_ndula_10_gr.jpeg",
+   "Pomada_Cal_ndula_25_gr.jpeg",
+   "NATURFAR-LOGO.png"
+  ],
+  "nombre": "Pomada de Caléndula Naturfar 50 g",
+  "nombre_corto": "Pomada Caléndula Naturfar 50 g",
+  "presentacion": "Pomada de 50 g",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Pomada de caléndula (Calendula officinalis) de Naturfar, de venta libre.\nPresentación: pomada de 50 g.\nComposición declarada: extracto oleoso de caléndula (equivalente a 3,2 g de flores secas de caléndula), 18 ml.\nModo de uso: aplicar una capa delgada sobre el área de 1 a 3 veces al día.\nAdvertencia: la información de esta ficha es solo para el conocimiento general del producto. Para más información consulte a su médico o especialista.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.1,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 5
+ },
+ {
+  "codigo": "NTF031",
+  "incluir": false,
+  "motivo": "No hay candidato en tabletas x100 (solo gotas 60 ml y cápsulas x70)."
+ },
+ {
+  "codigo": "NTF033",
+  "incluir": false,
+  "motivo": "Ningún candidato declara Valepass de 35 ml (solo 60 ml, Forte o sin cantidad)."
+ },
+ {
+  "codigo": "NTF035",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "imagenes_excluir": [
+   "NATURFAR-LOGO.png"
+  ],
+  "nombre": "Valesan Extracto de Valeriana Naturfar 60 ml gotas",
+  "nombre_corto": "Valesan Valeriana Naturfar Gotas 60 ml",
+  "presentacion": "Frasco gotero de 60 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Valesan es un extracto en gotas de valeriana (Valeriana scandens) del laboratorio Naturfar, de venta libre.\nPresentación: frasco gotero de 60 ml.\nComposición: cada ml contiene valeriana rizomas secos 0,2 g; excipientes c.s.p. 1,0 ml.\nModo de uso: 20 a 30 gotas, 3 veces al día.\nAdvertencia: la información de esta ficha es solo para el conocimiento general del producto. Para más información consulte a su médico o especialista.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "NTF037",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   3
+  ],
+  "imagenes_excluir": [
+   "Jarabe-De-Zerotox-240Ml-NATUFAR.jpg",
+   "NATURFAR-LOGO.png"
+  ],
+  "nombre": "Zerotox Jarabe de Hiedra Naturfar 120 ml",
+  "nombre_corto": "Zerotox Jarabe Hiedra Naturfar 120 ml",
+  "presentacion": "Frasco de 120 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Zerotox es un jarabe de hiedra del laboratorio Naturfar, de venta libre.\nPresentación: frasco de 120 ml.\nComposición: cada 100 ml contiene extracto seco de hiedra (4,8:1) 0,7 g.\nVía de administración: oral.\nAdvertencias: no usar en caso de hipersensibilidad a los componentes de la planta. Consulte a un profesional de la salud antes de usar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+  "registro": "PFM2022-0001933-R1",
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "NTF039",
+  "incluir": false,
+  "motivo": "Único candidato de gel 120 g solo trae indicación terapéutica y posología; datos insuficientes."
+ },
+ {
+  "codigo": "MRL002",
+  "incluir": false,
+  "motivo": "No hay candidato de apitoxina en gotas; solo geles."
+ },
+ {
+  "codigo": "MRL020",
+  "incluir": false,
+  "motivo": "Sin composición del polvo; solo beneficios de salud. Datos insuficientes."
+ },
+ {
+  "codigo": "MRL026",
+  "incluir": false,
+  "motivo": "Los candidatos con datos son de otra variedad (flor de jamaica, matcha, jengibre); el exacto no tiene datos suficientes."
+ },
+ {
+  "codigo": "MRL035",
+  "incluir": false,
+  "motivo": "Solo composición de tres flores y volumen; datos insuficientes y textos con promesas de salud."
+ },
+ {
+  "codigo": "MRL040",
+  "incluir": false,
+  "motivo": "Ningún candidato corresponde a Té Roro."
+ },
+ {
+  "codigo": "MRL041",
+  "incluir": false,
+  "motivo": "Ningún candidato es la esencia Sueño en 60 cápsulas."
+ },
+ {
+  "codigo": "MRL042",
+  "incluir": false,
+  "motivo": "Datos insuficientes: solo composición e indicaciones de salud."
+ },
+ {
+  "codigo": "MRL049",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "Te-Verde-Limon-Y-Te-Matcha-polvo-x-300g-Mineralin-1.png"
+  ],
+  "nombre": "Té Verde Matcha sabor Limón Mineralin polvo 300 g",
+  "nombre_corto": "Té Verde Matcha Limón Mineralin 300 g",
+  "presentacion": "Polvo de 300 g",
+  "tipo": "alimento",
+  "descripcion": "Té verde limón y té matcha de Mineralin: mezcla en polvo lista para preparar bebidas.\nPresentación: 300 g.\nEntre sus ingredientes declarados están: almidón hidrolizado de maíz, aroma de limón (idéntico al natural), extracto de té verde, extracto de té matcha, ácido cítrico (conservante) y ácido ascórbico (antioxidante).\nModo de uso: mezclar una cucharadita en agua caliente o fría. Consumir una o dos veces al día.",
+  "registro": "NSA-0018140-2024",
+  "venta_formula": false,
+  "peso_kg": 0.45,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 15
+ },
+ {
+  "codigo": "MRL053",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Gel Corporal Hidratante Árnica y Apitoxina Mineralin 120 g",
+  "nombre_corto": "Gel Árnica Apitoxina Mineralin 120 g",
+  "presentacion": "Gel de 120 g",
+  "tipo": "cosmetico",
+  "descripcion": "Gel corporal hidratante de árnica y apitoxina, de la marca Mineralin.\nPresentación: gel de 120 g.\nComposición declarada: árnica y apitoxina. La apitoxina es veneno de abeja, que contiene sustancias como melitina, fosfolipasa y apamina.\nModo de uso: aplicar cantidad suficiente después del baño o a cualquier hora del día, con movimientos circulares suaves hasta que se absorba.",
+  "registro": "NSOC40268-25CO",
+  "venta_formula": false,
+  "peso_kg": 0.18,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "MRL054",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Gel Corporal Humectante Aloe Vera Compuesto Mineralin 120 g",
+  "nombre_corto": "Gel Aloe Vera Compuesto Mineralin 120 g",
+  "presentacion": "Gel de 120 g",
+  "tipo": "cosmetico",
+  "descripcion": "Gel corporal humectante de aloe vera compuesto, de la marca Mineralin.\nPresentación: gel de 120 g.\nComposición declarada: aloe vera, alantoína, castaño de indias, sulfato de cobre y ácido salicílico.\nModo de uso: aplicar cantidad suficiente después del baño o a cualquier hora del día, con movimientos circulares suaves hasta que se absorba suavemente.",
+  "registro": "NSOC39772-25CO",
+  "venta_formula": false,
+  "peso_kg": 0.18,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "MRL055",
+  "incluir": false,
+  "motivo": "Datos insuficientes para 350 caracteres."
+ },
+ {
+  "codigo": "MRL062",
+  "incluir": false,
+  "motivo": "Datos insuficientes: solo composición e indicaciones de salud."
+ },
+ {
+  "codigo": "BIO006",
+  "incluir": false,
+  "motivo": "Varias fórmulas distintas de colágeno Biopronat 700 g (soya, arroz, maltodextrina); no se sabe cuál es."
+ },
+ {
+  "codigo": "BIO008",
+  "incluir": false,
+  "motivo": "Tiendas contradicen la base de la fórmula (soya 90 % frente a maltodextrina)."
+ },
+ {
+  "codigo": "BIO017",
+  "incluir": false,
+  "motivo": "Composiciones contradictorias entre tiendas (Colafish frente a colágeno marino con vitamina C o biotina)."
+ },
+ {
+  "codigo": "BIO019",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Bio Fimicol con Estevia Biopronat polvo 450 g",
+  "nombre_corto": "Bio Fimicol Estevia Biopronat 450 g",
+  "presentacion": "Bolsa doypack de 450 g",
+  "tipo": "alimento",
+  "descripcion": "Bio Fimicol con estevia, de Biopronat: producto alimenticio en polvo para adultos y niños mayores de 5 años.\nPresentación: bolsa doypack de 450 g.\nComposición: linaza en polvo, spirulina en polvo, semilla de chía en polvo, germen de trigo, konjac en polvo, psyllium, limón, fibra de manzana verde, probióticos, sabor a limón idéntico al natural, té verde en polvo, sulfato de magnesio y benzoato de sodio.\nModo de uso: mezclar 2 cucharadas en un vaso de agua o jugo y consumir inmediatamente una vez preparado.\nAdvertencias: manténgase fuera del alcance de los niños. Hipersensibilidad a alguno de sus componentes. Consumir antes de la fecha de vencimiento. Una vez abierto, consérvese bien cerrado en un lugar fresco, seco y protegido de la luz. No es un medicamento y no suple una alimentación equilibrada.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18
+ },
+ {
+  "codigo": "BIO024",
+  "incluir": true,
+  "candidatos": [
+   1,
+   4
+  ],
+  "imagenes_excluir": [
+   "XL-S-Biopronat-adelgazar.jpg"
+  ],
+  "nombre": "XL-S Spirulina y Té Verde Biopronat polvo 700 g",
+  "nombre_corto": "XL-S Spirulina Té Verde Biopronat 700 g",
+  "presentacion": "Polvo de 700 g",
+  "tipo": "alimento",
+  "descripcion": "XL-S Spirulina y Té Verde de Biopronat: suplemento alimenticio en polvo.\nPresentación: 700 g.\nComposición declarada: proteína de suero, harina de konjac, spirulina, té verde y picolinato de cromo, con un complejo de 12 vitaminas y 6 minerales.\nModo de uso: disolver una porción (según la indicación del envase) en un vaso con agua o bebida vegetal. Consumir según la indicación del envase o de un profesional de la salud.",
+  "registro": "RSA-0032379-2024",
+  "venta_formula": false,
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18
+ },
+ {
+  "codigo": "BIO027",
+  "incluir": false,
+  "motivo": "Datos insuficientes: textos truncados sin composición ni modo de uso."
+ },
+ {
+  "codigo": "BIO037",
+  "incluir": false,
+  "motivo": "Único candidato solo con texto promocional truncado; sin composición."
+ },
+ {
+  "codigo": "3QS011",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2
+  ],
+  "imagenes_excluir": [
+   "ok-sure-1.png",
+   "ok-sure-2.png",
+   "630"
+  ],
+  "nombre": "OK Sure Omega 3 6 9 sabor Vainilla 3Q polvo 1000 g",
+  "nombre_corto": "OK Sure Omega 3-6-9 Vainilla 3Q 1000 g",
+  "presentacion": "Polvo de 1000 g, sabor vainilla",
+  "tipo": "alimento",
+  "descripcion": "OK Sure con omega 3, 6 y 9, sabor a vainilla, de 3Q: mezcla en polvo para preparar bebida a base de açaí, con maltodextrina, fortificada con vitaminas y minerales.\nPresentación: 1000 g, 50 porciones. Sin azúcar añadida.\nCantidades declaradas: omega 3 (3,4 g), omega 6 (2 g) y omega 9 (2 g). Contiene vitamina E y vitamina C.\nIndicado en la ficha para adultos y niños mayores de 4 años.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 1.15,
+  "largo_cm": 14,
+  "ancho_cm": 14,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "3QS012",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2
+  ],
+  "imagenes_excluir": [
+   "ok-sure-1.png",
+   "ok-sure-2.png",
+   "630"
+  ],
+  "nombre": "OK Sure Omega 3 6 9 sabor Fresa 3Q polvo 1000 g",
+  "nombre_corto": "OK Sure Omega 3-6-9 Fresa 3Q 1000 g",
+  "presentacion": "Polvo de 1000 g, sabor fresa",
+  "tipo": "alimento",
+  "descripcion": "OK Sure con omega 3, 6 y 9, sabor a fresa, de 3Q: mezcla en polvo para preparar bebida a base de açaí, con maltodextrina, fortificada con vitaminas y minerales.\nPresentación: 1000 g, 50 porciones. Sin azúcar añadida.\nCantidades declaradas: omega 3 (3,4 g), omega 6 (2 g) y omega 9 (2 g). Contiene vitamina E y vitamina C.\nIndicado en la ficha para adultos y niños mayores de 4 años.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 1.15,
+  "largo_cm": 14,
+  "ancho_cm": 14,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "3QS037",
+  "incluir": false,
+  "motivo": "Datos insuficientes y cantidad de vitamina B12 contradictoria."
+ },
+ {
+  "codigo": "3QS039",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Resveratrol 5000 mg con Vitamina C Regenew 3Q 1000 ml",
+  "nombre_corto": "Resveratrol Vit C Regenew 3Q 1000 ml",
+  "presentacion": "Líquido de 1000 ml, sabor uva",
+  "tipo": "alimento",
+  "descripcion": "Resveratrol 5000 mg con vitamina C, línea Regenew de 3Q: mezcla para preparar una bebida.\nPresentación: 1000 ml, sabor artificial a uva.\nComposición declarada: aloe vera, resveratrol, colágeno hidrolizado marino, uva en polvo, cúrcuma en polvo, vitamina A, vitamina C, vitamina E, citrato de potasio y cloruro de magnesio.\nProducto sin azúcar añadido.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 1.15,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 27
+ },
+ {
+  "codigo": "3QS042",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Spirulina con Té Verde y Alcachofa Regenew 3Q 1000 ml",
+  "nombre_corto": "Spirulina Té Verde Regenew 3Q 1000 ml",
+  "presentacion": "Líquido de 1000 ml, sabor sandía",
+  "tipo": "alimento",
+  "descripcion": "Spirulina de 3Q, línea Regenew: mezcla concentrada para preparar bebida, fortificada con vitaminas y calcio.\nPresentación: 1000 ml, 50 porciones, sabor artificial a sandía. Sin azúcar añadida.\nComposición declarada: hojas de té verde (Camellia sinensis) 3 ml, raíz de glucomanano (konjac) 3000 mg, hojas de alcachofa 2 ml, fruto de pepino 2 ml y spirulina 2 ml.\nModo de empleo: disolver 20 ml (0,67 oz) del producto en un vaso de 200 ml de agua.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 1.15,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 27
+ },
+ {
+  "codigo": "3QS043",
+  "incluir": false,
+  "motivo": "La bodega no indica cantidad y las fichas se contradicen (200 g frente a 150 g, composición distinta)."
+ },
+ {
+  "codigo": "3QS044",
+  "incluir": false,
+  "motivo": "Datos insuficientes para 350 caracteres."
+ },
+ {
+  "codigo": "3QS046",
+  "incluir": false,
+  "motivo": "Datos insuficientes sin la ficha del fabricante, que contradice las porciones (60 porciones frente a 4 gomas por porción)."
+ },
+ {
+  "codigo": "3QS049",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Aloe Vera y Clorofila sabor Menta Regenew 3Q 1000 ml",
+  "nombre_corto": "Aloe Vera Clorofila Regenew 3Q 1000 ml",
+  "presentacion": "Líquido de 1000 ml, sabor menta",
+  "tipo": "alimento",
+  "descripcion": "Aloe vera y clorofila de 3Q, línea Regenew: mezcla concentrada para preparar bebida, con color natural a clorofila y alta en vitaminas.\nPresentación: 1000 ml, 50 porciones, sabor artificial a menta. Sin azúcar añadida.\nComposición declarada: aloe vera 3,5 ml, uchuva 2,4 ml, flores de manzanilla 2,4 ml, raíz de jengibre 1 ml y flor de jamaica 1 ml.\nModo de empleo: disolver 20 ml (0,67 oz) del producto en un vaso de 200 ml de agua.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 1.15,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 27
+ },
+ {
+  "codigo": "FRE009",
+  "incluir": false,
+  "motivo": "Datos insuficientes; además el registro de la tienda no coincide con el verificado."
+ },
+ {
+  "codigo": "FRE010",
+  "incluir": false,
+  "motivo": "No hay candidato de aceite de linaza."
+ },
+ {
+  "codigo": "FRE022",
+  "incluir": false,
+  "motivo": "Composición y registro contradictorios entre tiendas y datos insuficientes."
+ },
+ {
+  "codigo": "FRE025",
+  "incluir": false,
+  "motivo": "No hay candidato en tisanas x20."
+ },
+ {
+  "codigo": "FRE033",
+  "incluir": false,
+  "motivo": "Nombre ambiguo; hay varias variantes de colágeno en sobres."
+ },
+ {
+  "codigo": "FRE037",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   3
+  ],
+  "imagenes_excluir": [
+   "Colicort-removebg-preview.png"
+  ],
+  "nombre": "Colicort Max Forte 500 mg Natural Freshly x 12 cápsulas",
+  "nombre_corto": "Colicort 500 mg N. Freshly x12 cáps",
+  "presentacion": "Caja por 12 cápsulas de 500 mg",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Colicort Max Forte de Natural Freshly, producto de milenrama en cápsulas.\nPresentación: 12 cápsulas.\nComposición: milenrama en polvo (Achillea millefolium) 500 mg por cápsula.\nVía de administración: oral.\nAdvertencias: consulte a su médico antes de utilizar este producto y evite automedicarse; siga siempre las recomendaciones de un profesional de la salud. Manténgase fuera del alcance de los niños. Almacénese en su envase original, protegido de la luz y el calor, a temperatura inferior a 30 °C y humedad relativa de 65 %.",
+  "registro": "PFT2026-0002306-R1",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4
+ },
+ {
+  "codigo": "FRE042",
+  "incluir": false,
+  "motivo": "No hay candidato de Cre-C colita 60 g."
+ }
+]

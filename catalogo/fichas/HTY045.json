@@ -1,0 +1,35 @@
+{
+  "codigo": "HTY045",
+  "nombre": "Ginseng Complete 420 mg Healthy America x 60 Softgels",
+  "presentacion": "Frasco x 60 softgels",
+  "tipo": "fitoterapeutico",
+  "registro": "PFTI2023-0002915",
+  "descripcion": "Producto fitoterapéutico en cápsulas blandas (softgels) de la marca Healthy America: Ginseng Complete 420 mg.\n\nPresentación: frasco x 60 cápsulas blandas.\n\nComposición: cada cápsula blanda contiene 420 mg de extracto estandarizado de la raíz de Panax ginseng C.A. Meyer (extracto 4:1), estandarizado en ginsenósidos al 4 % (16,8 mg de ginsenósidos por cápsula).\n\nUso terapéutico según la etiqueta: coadyuvante en estados de agotamiento físico, agotamiento mental y astenia.\n\nPosología: adultos solamente. Una (1) cápsula blanda al día.\n\nContraindicaciones y advertencias: hipersensibilidad a alguno de los componentes de la planta. Embarazo y lactancia. Hipertensión, taquicardia, ansiedad y estados febriles. No debe ingerirse en casos de hipertiroidismo. Manténgase fuera del alcance de los niños. Conservar en su envase original, protegido de la luz y el calor, a temperatura inferior a 30 °C.\n\nRegistro sanitario INVIMA: PFTI2023-0002915\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://vindo.com.co/products/ginseng-complete-420mg-60-softgels-healthy-america",
+    "https://marketplace.addi.com/producto/4423626"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/1968/3323/files/ginsengcompletehealthyamerica420mg60softgels_bdcaac38-f08f-4880-a1c2-e26fc6374de8.jpg",
+      "pagina": "https://vindo.com.co/products/ginseng-complete-420mg-60-softgels-healthy-america"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://mktaddi.vteximg.com.br/arquivos/ids/86795623/x.jpg",
+      "pagina": "https://marketplace.addi.com/producto/4423626"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/1968/3323/files/tabla_nutricional_ginseng_complete_healthy_america.jpg",
+      "pagina": "https://vindo.com.co/products/ginseng-complete-420mg-60-softgels-healthy-america"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "La indicación de la etiqueta dice «coadyuvante en el tratamiento de estados de agotamiento…»; se redactó sin la palabra «tratamiento» (prohibida por el validador)."
+}

@@ -1,0 +1,38 @@
+{
+  "codigo": "HTY072",
+  "nombre": "Potassium 99 mg (Gluconato de Potasio) Healthy America x 100 Tabletas",
+  "presentacion": "Frasco x 100 tabletas",
+  "tipo": "suplemento",
+  "registro": "SD2021-0001451-R1",
+  "descripcion": "Potassium 99 mg (Potassium Gluconate) es un suplemento dietario en tabletas de la marca Healthy America que aporta potasio en forma de gluconato de potasio.\n\nPresentación: frasco por 100 tabletas. Tamaño de porción según la etiqueta: 1 tableta.\n\nContenido por tableta: potasio 99 mg (como gluconato de potasio). Es un producto de un solo nutriente; no incluye las vitaminas y minerales adicionales de la versión en cápsulas blandas de la misma marca.\n\nModo de uso: producto para adultos, de administración oral. Seguir la porción y las indicaciones impresas en la etiqueta del frasco y no exceder la porción recomendada.\n\nAdvertencias: manténgase fuera del alcance de los niños. Consulte a su médico antes de consumir este producto, en especial si toma medicamentos o tiene alguna condición médica.\n\nRegistro sanitario INVIMA: SD2021-0001451-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.larebajavirtual.com/chelated-potassium-99-mg-as-potassium-gluconate-652mg-156731/p",
+    "https://copservir.vteximg.com.br/arquivos/ids/1935261/CHELATED-POTASSIUM-99-MG--AS-P_F.png",
+    "https://www.locatelcolombia.com/751273768974-potassium-healthy-america-tableta-99-mg-x100/p",
+    "https://www.falabella.com.co/falabella-co/product/144942459/GLUCONATO-DE-POTASIO-99MG-X-100-TABLETAS",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20019441"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/144942461_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/144942459/GLUCONATO-DE-POTASIO-99MG-X-100-TABLETAS"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/367440/751273768974_1_Potassium-Healthy-America-Tableta-99-mg-X100.png",
+      "pagina": "https://www.locatelcolombia.com/751273768974-potassium-healthy-america-tableta-99-mg-x100/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://copservir.vteximg.com.br/arquivos/ids/1935261/CHELATED-POTASSIUM-99-MG--AS-P_F.png",
+      "pagina": "https://www.larebajavirtual.com/chelated-potassium-99-mg-as-potassium-gluconate-652mg-156731/p"
+    }
+  ],
+  "peso_kg": 0.102,
+  "largo_cm": 12,
+  "ancho_cm": 7,
+  "alto_cm": 7,
+  "estado": "ficha_lista",
+  "nota": "Sin tabla nutricional completa ni modo de uso legible: en la etiqueta (foto La Rebaja) solo se lee porción 1 tableta y potasio como gluconato; la dosis diaria no se incluyó. La imagen de tabla que publica Falabella para este código corresponde a la versión softgel (2 cápsulas blandas) y se descartó. Las 3 imágenes son frente y dos ángulos del frasco x100. Peso y medidas reales de Locatel."
+}

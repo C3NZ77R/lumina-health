@@ -1,0 +1,46 @@
+{
+  "codigo": "HTY044",
+  "nombre": "Ginkgo Biloba 80 mg Healthy America x90 Softgels",
+  "presentacion": "Frasco x 90 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "registro": "PFM2019-0002640",
+  "descripcion": "Ginkgo Biloba 80 mg de Healthy America, producto elaborado a partir de extracto de hojas de Ginkgo biloba.\nPresentación: frasco por 90 cápsulas blandas (softgels).\nComposición: extracto seco estandarizado de hojas de Ginkgo, que contiene flavonglucósidos (origen vegetal). Concentración: 80 mg.\nCondición de venta indicada por el distribuidor: bajo fórmula médica.\nLaboratorio: Healthy America.\n\nRegistro sanitario INVIMA: PFM2019-0002640\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/ginkgo-biloba-80mg-healthy-america-90-softgels/",
+    "https://drogueriaverdeynatural.com/tienda/ginkgo-biloba-80-mg-healthy/",
+    "https://biobazar.com.co/product/gingko-biloba-healthy-america-capsulas-80-mg-2/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/1968/3323/files/ginkgo-biloba-80mg-healthy-america.jpg",
+      "pagina": "https://vindo.com.co/products/ginkgo-biloba-80-mg-90-softgel-healthy-america"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/ginkgo-biloba-80mg-healthy-america-90-softgels-1.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/ginkgo-biloba-80mg-healthy-america-90-softgels/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/ginkgo-biloba-80mg-healthy-america-90-softgels-2.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/ginkgo-biloba-80mg-healthy-america-90-softgels/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/ginkgo-biloba-80mg-healthy-america-90-softgels-3.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/ginkgo-biloba-80mg-healthy-america-90-softgels/"
+    },
+    {
+      "archivo": "5.webp",
+      "url": "https://biobazar.com.co/wp-content/uploads/2025/02/751273778720.webp",
+      "pagina": "https://biobazar.com.co/product/gingko-biloba-healthy-america-capsulas-80-mg-2/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "venta_bajo_formula",
+  "nota": "desde catálogo (workflow)"
+}

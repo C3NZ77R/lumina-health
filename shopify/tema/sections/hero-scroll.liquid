@@ -1,0 +1,63 @@
+{%- comment -%} Hero anclado: una escena por bloque (producto, título corto y colores). Si no hay productos elegidos, usa los primeros del catálogo. {%- endcomment -%}
+{%- assign tonos = '--bg:#0b3d2e;--fg:#fff;--ac:#ffd23f;--acfg:#06140f|--bg:#d9f2a6;--fg:#0b3d2e;--ac:#0b3d2e;--acfg:#fff|--bg:#ffd23f;--fg:#06140f;--ac:#b01e15;--acfg:#fff|--bg:#b91c1c;--fg:#fff;--ac:#fff;--acfg:#b91c1c' | split: '|' -%}
+{%- assign n = 0 -%}
+{%- capture escenas -%}
+  {%- for block in section.blocks -%}
+    {%- assign p = block.settings.producto -%}
+    {%- if p == blank or p.title == blank -%}{%- continue -%}{%- endif -%}
+    {%- capture estilo -%}--bg:{{ block.settings.bg }};--fg:{{ block.settings.fg }};--ac:{{ block.settings.ac }};--acfg:{{ block.settings.acfg }}{%- endcapture -%}
+    {%- assign primera = false -%}{%- if n == 0 -%}{%- assign primera = true -%}{%- endif -%}
+    {%- render 'hero-escena', p: p, titulo: block.settings.titulo, estilo: estilo, primera: primera, attrs: block.shopify_attributes -%}
+    {%- assign n = n | plus: 1 -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- if n == 0 -%}
+  {%- capture escenas -%}
+    {%- for p in collections.all.products limit: 4 -%}
+      {%- assign primera = false -%}{%- if n == 0 -%}{%- assign primera = true -%}{%- endif -%}
+      {%- render 'hero-escena', p: p, titulo: '', estilo: tonos[forloop.index0], primera: primera, attrs: '' -%}
+      {%- assign n = n | plus: 1 -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+{%- endif -%}
+{%- if n > 0 -%}
+<section class="hero-pin" data-section="hero-scroll" aria-label="Productos en portada">
+  <h1 class="solo-lector">{{ section.settings.titulo }}</h1>
+  {{ escenas }}
+  <div class="hud" aria-hidden="true">
+    <div class="wrap">
+      <span class="hud-num"><b>01</b> / <span>{% if n < 10 %}0{% endif %}{{ n }}</span></span>
+      <span class="hud-barra"><i></i></span>
+      <span class="hud-baja">Desliza
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+      </span>
+    </div>
+  </div>
+</section>
+{%- else -%}
+<section class="cat-cab"><div class="wrap"><h1>{{ section.settings.titulo }}</h1></div></section>
+{%- endif -%}
+{% schema %}
+{
+  "name": "Hero con scroll",
+  "settings": [
+    { "type": "text", "id": "titulo", "label": "Título para buscadores", "default": "Lumina Health: productos naturales con pago contra entrega" }
+  ],
+  "blocks": [
+    {
+      "type": "escena",
+      "name": "Escena",
+      "settings": [
+        { "type": "product", "id": "producto", "label": "Producto" },
+        { "type": "text", "id": "titulo", "label": "Título corto" },
+        { "type": "color", "id": "bg", "label": "Fondo", "default": "#0b3d2e" },
+        { "type": "color", "id": "fg", "label": "Texto", "default": "#ffffff" },
+        { "type": "color", "id": "ac", "label": "Acento", "default": "#ffd23f" },
+        { "type": "color", "id": "acfg", "label": "Texto del botón", "default": "#06140f" }
+      ]
+    }
+  ],
+  "max_blocks": 8,
+  "presets": [ { "name": "Hero con scroll" } ]
+}
+{% endschema %}

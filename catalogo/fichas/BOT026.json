@@ -1,0 +1,41 @@
+{
+  "codigo": "BOT026",
+  "nombre": "Sen Boldo Botanitas x 30 tabletas",
+  "presentacion": "Frasco x 30 tabletas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Sen Boldo es un producto fitoterapéutico en tabletas de la marca Botanitas, elaborado con sen, boldo y manzanilla.\nPresentación: frasco por 30 tabletas.\nComposición por tableta: hojas secas de sen en polvo (Cassia angustifolia) 153 mg, equivalentes a 3,125 mg de senósidos; hojas secas de boldo en polvo (Peumus boldus); flores secas de manzanilla en polvo (Matricaria chamomilla) 220 mg.\nProducto de venta libre.\nAdvertencias: no utilizar durante el embarazo o la lactancia. Contraindicado en niños menores de 12 años y en caso de hipersensibilidad a sus componentes.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://secure.carulla.com/botanitas-sen-boldo-purga-purgante-30-tabletas-estrenimiento-100341067-mp/p",
+    "https://jardinencantadopasto.com/producto/sen-boldo-equilibrio-digestivo-y-apoyo-hepatico-natural-x30-cap-botanitas/",
+    "https://botanitas.com/products/sen-boldo"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/16404840/botanitas-sen-boldo-purga-purgante-30-tabletas-estrenimiento.jpg",
+      "pagina": "https://secure.carulla.com/botanitas-sen-boldo-purga-purgante-30-tabletas-estrenimiento-100341067-mp/p"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/11/sen-boldo-2.png",
+      "pagina": "https://jardinencantadopasto.com/producto/sen-boldo-equilibrio-digestivo-y-apoyo-hepatico-natural-x30-cap-botanitas/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/38.jpg",
+      "pagina": "https://botanitas.com/products/sen-boldo"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/37.jpg",
+      "pagina": "https://botanitas.com/products/sen-boldo"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

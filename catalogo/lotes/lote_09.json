@@ -1,0 +1,672 @@
+[
+ {
+  "codigo": "FRE235",
+  "bodega": "VINAGRE MANZANA SOFGEL FRESLY *60",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.67,
+    "titulo": "Vinagre de Manzana Natural Freshly Caramelo X 60 Und",
+    "url": "https://www.locatelcolombia.com/7707772811577-vinagre-de-manzana-natural-freshly-caramelo-x-60-und/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707772811577_1_Vinagre-de-Manzana-Natural-Freshly-Caramelo-X-60-Und.png"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Vit.s b\nRegistro Sanitario: RSA-0037022-2025\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "RSA-0037022-2025",
+      "oficial": {
+       "producto": "CARAMELO BLANDO DE GELATINA CON RELLENO LIQUIDO VARIEDADES:1. CON VITAMINA D3 2.\tCON CITRATO DE MAGNESIO 3.CON CITRATO DE POTASIO 4.CON VINAGRE DE MANZANA 5.\tCON ZINC + HIERRO",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2030-06-17",
+       "presentacion": "",
+       "expediente": "20309495"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.67,
+    "titulo": "Vinagre Natural Freshly Manzana Cidra X 750Ml",
+    "url": "https://www.locatelcolombia.com/7707232092577-vinagre-natural-freshly-manzana-cidra-x-750ml/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7707232092577_1_VINAGRE-NATURAL-FRESHLY-MANZANA-CIDRA-X-750ML.jpg",
+     "7707232092577_2_VINAGRE-NATURAL-FRESHLY-MANZANA-CIDRA-X-750ML.jpg",
+     "7707232092577_3_VINAGRE-NATURAL-FRESHLY-MANZANA-CIDRA-X-750ML.jpg"
+    ],
+    "texto": "VINAGRE NATURAL FRESHLY MANZANA CIDRA X 750ML\nEAN: 7707232092577\n- El Vinagre de Manzana y cidra Natural Freshly, es un producto obtenido de la fermentación natural de manzanas de la más alta calidad; que contiene minerales, potasio, fósforo, magnesio, hierro y calcio. \n- Exquisito complemento de dieta ideal al acompañar comidas frías o calientes.\nNSA-002014-2016",
+    "registros": [
+     {
+      "registro": "NSA-002014-2016",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.67,
+    "titulo": "Vinagre de Manzana Natural x 750 Ml - Natural Freshly",
+    "url": "https://supermercadonaturista.com/vinagre-de-manzana-natural-freshly-290.html",
+    "n_imagenes": 2,
+    "archivos": [
+     "vinagre-de-manzana-natural-freshly.jpg",
+     "vinagre-de-manzana-natural-freshly.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.67,
+    "titulo": "Vinagre de Manzana Natural Freshly",
+    "url": "https://tiendanaturistavital.com/vinagres/556-vinagre-de-manzana-natural-freshly-.html",
+    "n_imagenes": 2,
+    "archivos": [
+     "vinagre-de-manzana-natural-freshly-.jpg",
+     "vinagre-de-manzana-natural-freshly-.jpg"
+    ],
+    "texto": "El vinagre de manzanas es una gran fuente de vitaminas A y B. Además contiene los ácidos grasos más importantes. Es muy rico en muchos minerales, tales como fósforo, taninos, calcio, potasio, magnesio, azufre, sodio, cinc, hierro, flúor, silicio, boro, entre otros. El vinagre de manzanas ayuda a tener un mejor proceso digestivo, pues además de acelerar la digestión, es bueno para disminuir los gases y espasmos estomacales. Funciona también como antiácido. Es un buen desintoxicante del hígado y limpia el tracto urinario, evitando de esta manera infecciones tanto urinarias como de riñones. Regula el pH de la sangre y la limpia por completo, pues elimina toxinas y controla el colesterol. También mejora significativamente la circulación.",
+    "registros": []
+   },
+   {
+    "i": 4,
+    "puntaje": 0.67,
+    "titulo": "Vinagre de Manzana & Cidra Natural Freshly",
+    "url": "https://tiendanaturistavital.com/vinagres/557-vinagre-de-manzana-cidra-natural-freshly-.html",
+    "n_imagenes": 2,
+    "archivos": [
+     "vinagre-de-manzana-cidra-natural-freshly-.jpg",
+     "vinagre-de-manzana-cidra-natural-freshly-.jpg"
+    ],
+    "texto": "El vinagre de manzana y cidra tiene las siguientes propiedades: Analgésico. Antiinflamatorio. Diurético. Antioxidante. Metabolizador de grasas. Protector del corazón",
+    "registros": []
+   },
+   {
+    "i": 5,
+    "puntaje": 0.67,
+    "titulo": "VINAGRE MANZANA Y CIDRA NATURAL FRESHLY",
+    "url": "https://www.larebajavirtual.com/vinagre-manzana-y-cidra-natural-freshly-122566/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "VINAGRE-MANZANA-Y-CIDRA-NATURA_F.png"
+    ],
+    "texto": "VINAGRE MANZANA Y CIDRA NATURAL FRESHLY",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE236",
+  "bodega": "ZINC + HIERRO FRESLY *60sof",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "ALIMENTO CARAMELO BLANDO CON ZINC + HIERRO X 60 UNIDADES/",
+    "url": "https://www.falabella.com.co/falabella-co/product/152883068/alimento-caramelo-blando-con-zinc-hierro-x-60-unidades-natural-freshly",
+    "n_imagenes": 3,
+    "archivos": [
+     "w=1500",
+     "w=1500",
+     "w=1500"
+    ],
+    "texto": "Descubre el Alimento Caramelo Blando con Zinc + Hierro de Natural Freshly, una forma deliciosa y práctica de cuidar tu bienestar. Cada cápsula contiene la combinación de multivitaminicos para ayudarte a mantener una nutrición equilibrada y un estilo ",
+    "registros": [
+     {
+      "registro": "RSA-0038099-2025",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Bebida Concentrada Colageno + Biotina+ Zinc",
+    "url": "https://www.drogueriascolsubsidio.com/bebida-concentrada-colageno--biotina-zinc-7707232094458/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7707232094458-1.jpg.jpg",
+     "7707232094458-2.jpg.jpg",
+     "7707232094458-3.jpg.jpg"
+    ],
+    "texto": "Colágeno+Biotina+Zinc Bebida Pague360 ml Lleve500 ml\n Características y propiedades: \n Previene el envejecimiento prematuro, estrés oxidativo,formula anti-age que proteje la estructura de la piel brindando firmeza, elasticidad e hidratación,favorece ",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Zin-Cal-Mag Powerful 400 g Natrual Freshly",
+    "url": "https://drogueriaverdeynatural.com/tienda/zin-cal-mag-natrual-freshly/",
+    "n_imagenes": 2,
+    "archivos": [
+     "Zin-cal-mag-powerfull-400-g-NATRUAL-FRESHLY.jpg",
+     "logo-8.jpg"
+    ],
+    "texto": "Zin-Cal-Mag Powerful Natrual Freshly \n PRESENTACIÓN:\n Frasco por 400g.\n COMPOSICIÓN: \nMaltodextrina, sacarosa, crema no láctea, proteína asilada de soya, proteína de suero de leche, fosfato de calcio dibasico, sabor artificial vainilla, óxido de magnesio, vitamina C, sulfato de Zinc, vitamina E, nicotinamida, fumarato ferroso, Vitamina A, sucralosa (edulcorante), vitamina D, vitamina B6, Vitamina B2, Vitamina B1, ácido fólico, yoduro de potasio, Vitamina B12.\n LABORATORIO: \nNatural Freshly\n LA INFORMACIÓN FACILITADA ACERCA DE LOS PRODUCTOS SON SÓLO Y EXCLUSIVAMENTE PARA EL CONOCIMIENTO DE MODO GENERAL DEL PRODUCTO. \n PARA MÁS INFORMACIÓN CONSULTE A SU MÉDICO O ESPECIALISTA. \n REGISTRO SANITARIO INVIMA:\n RSA-0008725-2019\n Zin-Cal-Mag Powerful Natrual Freshly \n PRESENTACIÓN:\n Frasco por 400g.\n COMPOSICIÓN: \nMaltodextrina, sacarosa, crema no láctea, proteína asilada de soya, proteína de suero de leche, fosfato de calcio dibasico, sabor artificial vainilla, óxido de magnesio, vitamina C, sulfato de Zinc, vitamina E, nicotinamida, fumarato ferroso, Vitamina A, sucralosa (edulcorante), vitamina D, vitamina B6, Vitamina B2, Vitamina B1, ácido fólico, yoduro de potasio, Vitamina B12.\n LABORATORIO:\n Natural Freshly \n LA INFORMACIÓN FACILITADA ACERCA DE LOS PRODUCTOS SON SÓLO Y EXCLUSIVAMENTE PARA EL CONOCIMIENTO DE MODO GENERAL DEL PRODUCTO. \n PARA MÁS INFORMACIÓN CONSULTE A SU MÉDICO O ESPECIALISTA. \n REGISTRO SANITARIO INVIMA:\n RSA-0008725-2019",
+    "registros": [
+     {
+      "registro": "RSA-0008725-2019",
+      "oficial": {
+       "producto": "ALIMENTO EN POLVO PARA PREPARAR BEBIDA CON PROTEINA DE SOYA, SUERO DE LECHE.SABOR A FRESA O MORA O BANANO,SABOR A VANILLA O CHOCOLATE O MANDARINA O GUANABANA.",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2029-08-26",
+       "presentacion": "",
+       "expediente": "20169495"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "MULTIVITAMINICO CON MAGNESIO ZINC MILIVIT MAMAS X400G",
+    "url": "https://www.falabella.com.co/falabella-co/product/148025133/multivitaminico-con-magnesio-zinc-milivit-mamas-x400g",
+    "n_imagenes": 2,
+    "archivos": [
+     "w=1500",
+     "w=1500"
+    ],
+    "texto": "Impulsa tu bienestar durante el embarazo y la lactancia con el Multivitamínico con Magnesio y Zinc Milivit Mamas de Natural Freshly. Este suplemento en polvo de 400g, con delicioso sabor a vainilla, ha sido formulado para brindar una nutrición completa y balanceada. Aporta los nutrientes esenciales que tú y tu bebé necesitan, como Ácido Fólico, Biotina, Hierro, Calcio, Magnesio, Vitaminas, Minerales, Niacina y Zinc. Milivit Mamas es el aliado perfecto para una alimentación adecuada en esta etapa crucial.\n Fórmula completa: Mezcla en polvo a base de leche descremada, proteína aislada de soya y vitaminas esenciales.\n Nutrición balanceada: Aporta Ácido Fólico, Biotina, Hierro, Calcio, Magnesio, Vitaminas, Minerales, Niacina y Zinc.\n Ideal para el embarazo y la lactancia: Contribuye a una alimentación adecuada antes y después del embarazo.\n Fácil de consumir: Disfruta de su delicioso sabor a vainilla en una práctica presentación en polvo.\n Calidad garantizada: Producto con registro sanitario SD2025-0004915 y garantía de 3 meses.\n OBI DESCRIPTION EMOTIONAL\nCondicion del producto: Nuevo\nInstrucciones de uso: 1 al dia\nModo de fabricación: Industrial\nNombre del fabricante o importador: Natural freshly\nRecomendaciones de uso: 18 años\nCuidado: Normal\nIncluye: 1\nCantidad contenida en el empaque: 1\nRestricciones de uso: 18\nModelo: 1\nCaracterísticas: Natural\nForma farmacéutica: Polvo\nGarantía del proveedor: 3 meses\nDetalle de la garantía: 1 mes\nPeso del producto: 1\nRegistro sanitario: SD2025-0004915\nTipo de vitamina: Multivitaminicos\nCantidad de paquetes: 1",
+    "registros": [
+     {
+      "registro": "SD2025-0004915",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "puntaje": 0.5,
+    "titulo": "CREMA EN GEL CON VITAMINAS, MAGNESIO Y ZINC X 30G FRESHLY PAUSIA V.",
+    "url": "https://www.falabella.com.co/falabella-co/product/152227496/crema-en-gel-con-vitaminas-magnesio-y-zinc-x-30g-freshly-pausia-v",
+    "n_imagenes": 2,
+    "archivos": [
+     "w=1500",
+     "w=1500"
+    ],
+    "texto": "CREMA EN GEL CON VITAMINAS, MAGNESIO Y ZINC X 30G/ FRESHLY PAUSIA V. Con Isoflavonas de soya, vitamina D 3, Calcio Coral, Vitaminea E, colageno, Biotina y Zinc. \n CREMA EN GEL CON VITAMINAS, MAGNESIO Y ZINC X 30G/ FRESHLY PAUSIA V. Con Isoflavonas de",
+    "registros": [
+     {
+      "registro": "NSOC46466-25CO",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "puntaje": 0.5,
+    "titulo": "Zin-cal-mag powerfull (Envíos a Colombia) fco*400 g Natural Freshly",
+    "url": "https://naturlinecolombia.com.co/inicio/1011-zin-cal-mag-powerfull-envios-a-colombia-fco400-g-natural-freshly.html",
+    "n_imagenes": 1,
+    "archivos": [
+     "zin-cal-mag-powerfull-envios-a-colombia-fco400-g-natural-freshly.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE242",
+  "bodega": "ESENCIA FLORAL VALERIANA Fco *25ml",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Esencia Floral Valeriana (25 ml.) Natural Freshly",
+    "url": "https://misnaturales.com/tienda/esencia-floral-valeriana-25-ml-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "0800-Esencia-Floral-Valeriana-25-ml-Natural-Freshly-misnaturales-tienda-naturist"
+    ],
+    "texto": "Presentación: 25 ml.\n Esencia Floral Valeriana (25 ml.) Natural Freshly\n Presentación: Frasco por 25 ml.\n Modo de uso: Niños y adultos de 7 a 13 gotas debajo de la lengua 3 veces al día.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Esencia Floral Valeriana",
+    "url": "https://www.drogueriascolsubsidio.com/esencia-floral-valeriana-7707232092294/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232092294-1.jpg.jpg",
+     "7707232092294-2.jpg.jpg"
+    ],
+    "texto": "Esencia Floral Europea Valeriana Fco x 25ML\n Características y propiedades: \n As esencias florales son vibraciones armónicas que transmiten mensajes a los cuerpos vitales los cuales son recibidos por la consciencia que es la encargada de enviar las órdenes al cuerpo físico\n Modo de uso, posología o indicaciones \n Niños y adultos de 7 a 13 gotas debajo de la lengua 3 veces al día\n Composición, ingredientes o materiales: \n Las esencias florales se remontan a la antigua china descritas por edward barch como medicina vibracional obvio energética reconocida desde 1976 por la oms\n Contraindicaciones, advertencias y Precauciones: \n CONSÉRVESE EN UN LUGAR SECO Y FRESCO MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS\n Marca comercial del producto: \n Esencia floral",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.67,
+    "titulo": "Esencias Florales x 25 ml Natural Freshly",
+    "url": "https://www.naturalia.com.co/duelos-esencia-floral-x-25-ml-natural-freshly",
+    "n_imagenes": 17,
+    "archivos": [
+     "Bon_REscate.jpeg",
+     "Bon_Sleep.jpeg",
+     "Bon_RElax.jpeg",
+     "Bon_Memorix.jpeg",
+     "Bon_Sedant.jpeg",
+     "Bon_Nervin.jpeg",
+     "Bon_Sart.jpeg",
+     "Estrella_de_Belen.jpeg"
+    ],
+    "texto": "Consérvese en lugar seco y fresco.Manténgase fuera del alcance de los niños.Característica: 25 ml&nbsp;Medidas: 11.5 x 5 85 gr",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.67,
+    "titulo": "Esencia Floral Bon Sleep Fco * 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090344-esencia-floral-bon-sleep-fco--25ml-1/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML.jpg",
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML-.jpg"
+    ],
+    "texto": "ESENCIA FLORAL BON SLEEP FCO X 25ML",
+    "registros": []
+   },
+   {
+    "i": 4,
+    "puntaje": 0.67,
+    "titulo": "ALIMENTO/ ESENCIA BON RESCATE X 25 ML./ ESENCIAS FLORALES",
+    "url": "https://www.falabella.com.co/falabella-co/product/135767035/alimento-esencia-bon-rescate-x-25-ml-esencias-florales",
+    "n_imagenes": 2,
+    "archivos": [
+     "w=1500",
+     "w=1500"
+    ],
+    "texto": "Encuentra la armonía que necesitas con la Esencia Bon Rescate de Natural Freshly, un producto diseñado para ofrecerte un apoyo emocional integral. Esta esencia floral de 25 ml, formulada en gotas para una administración precisa, te ayuda a restaurar el equilibrio en momentos de estrés o desequilibrio. Reconocida por la Organización Mundial de la Salud como terapia complementaria, su composición natural es apta para personas mayores de 12 años, garantizando una opción suave y efectiva para tu bienestar.\n Contribuye al alivio del estrés y a la recuperación de la estabilidad emocional.\n Formulada bajo estrictos estándares industriales para asegurar calidad y seguridad.\n Presentada en prácticas gotas para una dosificación fácil y precisa.\n Su fórmula de origen natural es adecuada para mayores de 12 años, brindando un apoyo suave.\n Cuenta con 3 meses de garantía, respaldando la efectividad de esta esencia.\nCondicion del producto: Nuevo\nInstrucciones de uso: 3 al dia\nModo de fabricación: Industrial\nNombre del fabricante o importador: Natural freshly\nRecomendaciones de uso: 12 Años\nCuidado: Normal\nGarantía del proveedor en meses: 1\nIncluye: 1\nCantidad contenida en el empaque: 1\nRestricciones de uso: 12\nModelo: 1p\nCaracterísticas: Natural\nForma farmacéutica: Gotas\nGarantía del proveedor: 3 meses\nDetalle de la garantía: 1 mes\nPeso del producto: 1\nRegistro sanitario: NSA-003011-2017\nCantidad de paquetes: 1",
+    "registros": [
+     {
+      "registro": "NSA-003011-2017",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "puntaje": 0.67,
+    "titulo": "Esencia Floral Bon Rescate Frasco X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090313-esencia-floral-bon-rescate-frasco-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090313.png"
+    ],
+    "texto": "ESENCIA FLORAL BON RESCATE FRASCO x 25ML",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE244",
+  "bodega": "DIENTE LEON *100cap FRESLY",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "con",
+   "registro": "PFT2020-0002702",
+   "tipo": "fitoterapeutico",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Diente de León 100 caps. – Natural Freshly",
+    "url": "https://misnaturales.com/tienda/diente-leon-100-caps-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "0786-Diente-de-Leon-100-caps-Natural-Freshly-tienda-naturista-medellin-colombia-"
+    ],
+    "texto": "Presentación: 100 cápsulas.\n Diente de León 100 caps. – Natural Freshly\n El Diente de León se Usa Para la Falta de Apetito. Las Molestias Estomacales. El Gas Intestinal. Los Cálculos de Los Riñones. El Dolor de Las Articulaciones. Los Dolores Muscula",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Diente de León 100 Cap Natural Freshly",
+    "url": "https://molinatural.com/producto/diente-de-leon-100-cap-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Agregar-un-titulo-18.png"
+    ],
+    "texto": "Composición: Cada cápsula contiene Diente de León Hojas Pulverizadas (Taraxacum officinale W.) 400 mg.",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Diente De León Cápsulas 500 Natural Freshly",
+    "url": "https://drogueriaverdeynatural.com/tienda/diente-de-leon-capsulas/",
+    "n_imagenes": 2,
+    "archivos": [
+     "Diente-de-leon-500-mg-50-capsulas-NATURAL-FRESHLY.jpg",
+     "logo-8.jpg"
+    ],
+    "texto": "Diente De León Cápsulas 500 mg x 50 Natural Freshly \n PRESENTACIÓN:\n Frasco por 50 Cápsulas.\n COMPOSICIÓN: \nCada cápsula contiene Hojas Pulverizadas (Taraxacum officinale W.) 400 mg.\n MODO DE VENTA: \nProducto de Venta Libre.\n LABORATORIO:\n Natural Fr",
+    "registros": [
+     {
+      "registro": "PFT2020-0002702",
+      "oficial": {
+       "producto": "DIENTE DE LEON CAPSULA",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2030-02-27",
+       "presentacion": "FRASCO PASTILLERO X 320 DE PVC ATOXICO DE COLOR BLANCO CON TAPA DE POLIPROPILENÓ LINNER DE SEGURIDAD CON ETIQUETA CON O SIN TERMOENCOGIBLE X 30 50 60 70 75 80 90 100 120 240 Y 300 CÁPSULAS",
+       "expediente": "20175651"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Melena de León Natural Freshly X 120g",
+    "url": "https://www.locatelcolombia.com/7707772811638-melena-de-leon-natural-freshly-x-120g/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707772811638_1_Melena-de-Leon-Natural-Freshly-X-120g.png",
+     "7707772811638_2_Melena-de-Leon-Natural-Freshly-X-120g.png"
+    ],
+    "texto": "Melena de León Natural Freshly X 120g\n Un momento natural para acompañar tu concentración y bienestar diario\nLa melena de león natural Freshly es un suplemento en polvo diseñado para integrarse fácilmente a tu rutina diaria. Su presentación práctica permite disfrutar una preparación sencilla con una sensación de bienestar y acompañamiento en tus momentos de concentración. Descubre una alternativa natural para complementar tus hábitos con equilibrio y confianza .\n Características principales\n Acompaña tu rutina diaria con una experiencia de bienestar natural.\n Ofrece una preparación práctica en polvo para mayor comodidad .\n Se integra fácilmente a tus momentos de concentración y equilibrio .\n Presentación de 120 g ideal para complementar hábitos de consumo diarios .\n Permite disfrutar una alternativa natural con sensación de confianza .\n ¿Cómo preparar Melena de León Natural Freshly X 120g?\n Agregar 3 g del producto en un vaso según la indicación de consumo.\n Mezclar hasta integrar adecuadamente para disfrutar una preparación de calidad .\n Incorporar a la rutina diaria como parte de tus momentos de bienestar .\n Información adicional\n Consumir siguiendo las indicaciones del producto.\n Conservar en un lugar fresco y seco.\n Mantener el envase cerrado para preservar sus características.\n Evitar el uso si presenta sensibilidad al producto.\n Registro sanitario: PSA-1145-2025.\n ¿Por qué comprarlo en Locatel?\n Producto auténtico que brinda confianza en cada compra.\n Compra online práctica para mayor comodidad .\n Encuentra opciones seleccionadas para acompañar tu bienestar .\n Accede ",
+    "registros": [
+     {
+      "registro": "PSA-1145-2025",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "puntaje": 0.5,
+    "titulo": "Melena de León Natural Freshly X 120g",
+    "url": "https://tiendaonline.puntoscolombia.com/melena-de-leon-natural-freshly-x-120g-947002/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "image-f70b940c6ebd48a3938704b3cd0b8b25.jpg",
+     "image-ce3d69531c044428b2db0fa66b7aa1b1.jpg"
+    ],
+    "texto": "Melena de León Natural Freshly X 120g\n Un momento natural para acompañar tu concentración y bienestar diario\nLa melena de león natural Freshly es un suplemento en polvo diseñado para integrarse fácilmente a tu rutina diaria. Su presentación práctica ",
+    "registros": [
+     {
+      "registro": "PSA-1145-2025",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "puntaje": 0.5,
+    "titulo": "Combo Freshly Reishi 120 g + Shiitake 120 g + Melena de León 120 g",
+    "url": "https://www.locatelcolombia.com/6529993105018-combo-freshly-reishi-120-g---shiitake-120-g---melena-de-leon-120-g-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "6529993105018_1_Combo-Freshly-Reishi-120-g---Shiitake-120-g---Melena-de-Leon-120"
+    ],
+    "texto": "Combo Freshly Reishi Natural 120 g + Shiitake Natural 120 g + Melena de León Natural 120 g\nIncorpora variedad a tu rutina diaria con el combo Freshly de Reishi, Shiitake y Melena de León. Esta combinación reúne tres productos en polvo de 120 g cada uno, presentados como alternativas para complementar tus hábitos de bienestar y consumo. Sus formatos prácticos permiten preparar mezclas de manera sencilla y seguir las indicaciones de cada producto para integrarlos responsablemente a la rutina. Características principales\n Reishi Natural Freshly 120 g: suplemento en polvo que puede incorporarse a la rutina diaria siguiendo las indicaciones del producto. Su presentación facilita la preparación y el consumo.\n Shiitake Natural Freshly 120 g: alternativa en polvo para complementar los hábitos de consumo diario, con una preparación práctica.\n Melena de León Natural Freshly 120 g: suplemento en polvo que se integra fácilmente a la rutina diaria y ofrece una opción para diversificar las preparaciones.\n Preparación sencilla: para cada producto, la información suministrada indica agregar 3 g en un vaso y mezclar adecuadamente, respetando las recomendaciones de consumo.\n Presentaciones prácticas: cada envase contiene 120 g, para un total de 360 g de producto en el combo.\n Variedad en una sola compra: reúne tres tipos de hongos naturales en un mismo paquete.\n ¿Cómo preparar el combo Freshly Reishi + Shiitake + Melena de León?\n 1. Reishi Natural Freshly 120 g Agregar 3 g del producto a un vaso, de acuerdo con las indicaciones de consumo.\n Mezclar adecuadamente hasta integrar.\n Seguir las r",
+    "registros": [
+     {
+      "registro": "PSA-1145-2025",
+      "oficial": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "FRE249",
+  "bodega": "CARTILAGO TIBURON FRESLY *100cap",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "con",
+   "registro": "SD2024-0001874-R1",
+   "tipo": "suplemento",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Cartilago De Tiburon Oferta Pague 50 Lleve 100 Capsulas – Natural Freshly",
+    "url": "https://naturistaacosta.com/producto/cartilago-de-tiburon-oferta-pague-50-lleve-100-capsulas-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Cartilago-De-Tiburon-Oferta-Pague-50-Lleve-100-Capsulas-Natural-Freshly.png"
+    ],
+    "texto": "¿Por qué tomar Cartilago De Tiburon Oferta Pague 50 Lleve 100 Capsulas – Natural Freshly ?\n El Cartílago de Tiburón Natural Freshly es un suplemento natural rico en colágeno, calcio y condroitina, ideal para quienes sufren de dolor articular, inflamaciones o desgaste óseo.\n Ayuda a regenerar los tejidos y a mantener las articulaciones lubricadas, devolviendo flexibilidad y bienestar.\n Beneficios principales\n✔ Contribuye al fortalecimiento de huesos, articulaciones y cartílagos.\n✔ Ayuda a disminuir la inflamación y aliviar molestias musculares.\n✔ Favorece la movilidad y flexibilidad articular.\n✔ Apoya la formación natural de colágeno.\n✔ Ideal para deportistas y personas mayores.\n Características destacadas\n✔ Contiene cartílago de tiburón puro y natural.\n✔ Fuente de calcio, fósforo y colágeno natural.\n✔ Presentación económica: pague 50, lleve 100 cápsulas.\n✔ Elaborado bajo BPM (Buenas Prácticas de Manufactura).\n✔ Marca Natural Freshly, sinónimo de calidad y respaldo científico.\n Modo de uso\nTomar 2 cápsulas diarias después de las comidas principales con abundante agua.\nPara un tratamiento intensivo, puede tomarse 1 cápsula tres veces al día.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Cartílago de Tiburon Cápsulas Natural Freshly",
+    "url": "https://drogueriaverdeynatural.com/tienda/cartilago-de-tiburon-freshly/",
+    "n_imagenes": 2,
+    "archivos": [
+     "Cartilago-de-Tiburon-X-50-Capsulas-Natural-Freshly.jpg",
+     "logo-8.jpg"
+    ],
+    "texto": "Cartílago de Tiburon – 50 Cápsulas Natural Freshly \n PRESENTACIÓN:\n Frasco por 50 Cápsulas.\n COMPOSICIÓN: \nCada cápsula aporta: Cartílago de Tiburón (500 mg); Proteínas (256 mg); Carbohidratos (22 g); Calcio (78 mg); Fósforo (65 mg).\n LABORATORIO:\n Natural Freshly\n LEYENDA: \nESTE PRODUCTO ES UN SUPLEMENTO DIETARIO.\nNO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA.\nMANTENGASE FUERA DEL ALCANCE DE LOS NIÑOS.\nPUEDE CAUSAR HIPERSENSIBILIDAD.\nNO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA.\n LA INFORMACIÓN FACILITADA ACERCA DE LOS PRODUCTOS SON SÓLO Y EXCLUSIVAMENTE PARA EL CONOCIMIENTO DE MODO GENERAL DEL PRODUCTO. \n PARA MÁS INFORMACIÓN CONSULTE A SU MÉDICO O ESPECIALISTA. \n REGISTRO SANITARIO INVIMA\n SD20110001874\n Cartílago de Tiburon – 50 Cápsulas Natural Freshly \n PRESENTACIÓN:\n Frasco por 50 Cápsulas.\n COMPOSICIÓN: \nCada cápsula aporta: Cartílago de Tiburón (500 mg); Proteínas (256 mg); Carbohidratos (22 g); Calcio (78 mg); Fósforo (65 mg).\n LABORATORIO:\n Natural Freshly \n LEYENDA: \nESTE PRODUCTO ES UN SUPLEMENTO DIETARIO.\nNO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA.\nMANTENGASE FUERA DEL ALCANCE DE LOS NIÑOS.\nPUEDE CAUSAR HIPERSENSIBILIDAD.\nNO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA.\n LA INFORMACIÓN FACILITADA ACERCA DE LOS PRODUCTOS SON SÓLO Y EXCLUSIVAMENTE PARA EL CONOCIMIENTO DE MODO GENERAL DEL PRODUCTO. \n PARA MÁS INFORMACIÓN CONSULTE A SU MÉDICO O ESPECIALISTA. \n REGISTRO SANITARIO INVIMA\n SD20110001874",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE250",
+  "bodega": "PILOPRONT WOMEN FRESLY *60cap",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "COLAGENO + BIOTINA+VITAMINA C PILOPRONT X 60 UNIDADES",
+    "url": "https://www.falabella.com.co/falabella-co/product/146264787/COLAGENO-+-BIOTINA+VITAMINA-C-PILOPRONT-X-60-CAPSULAS",
+    "n_imagenes": 2,
+    "archivos": [
+     "w=1500",
+     "w=1500"
+    ],
+    "texto": "¡Dale a tu cabello el impulso que necesita con COLÁGENO + BIOTINA + VITAMINA C PILOPRONT de NATURAL FRESHLY ! Estas cápsulas han sido diseñadas para fortalecer tu cabello desde la raíz, previniendo la caída y estimulando un crecimiento saludable. Su fórmula avanzada, con ingredientes naturales y vitaminas esenciales, nutre tu cabello desde el interior, brindándole vitalidad y brillo. ¡Recupera la confianza en tu cabello y luce una melena radiante!\n Fórmula Triple Acción: Colágeno, biotina y vitamina C trabajan sinérgicamente para un cabello fuerte y saludable.\n Cuidado Integral: Fortalece el cabello, previene la caída y estimula el crecimiento.\n Ingredientes Naturales: Elaborado con ingredientes de alta calidad para un cuidado natural y efectivo.\n Fácil de Incorporar: Cápsulas fáciles de ingerir, ideales para tu rutina diaria (2 al día).\n Registro Sanitario: Producto con registro sanitario NSA-0019607-2025, garantizando su seguridad y calidad.\n OBI DESCRIPTION EMOTIONAL\nCondicion del producto: Nuevo\nRegistro sanitario: NSA-0019607-2025\nInstrucciones de uso: 2 al dia\nModo de fabricación: Industrial\nNombre del fabricante o importador: Natural freshly\nRecomendaciones de uso: 18 años\nCuidado: Normal\nRestricciones de uso: 18\nGarantía del proveedor en meses: 1\nIncluye: 1\nCantidad contenida en el empaque: 1\nModelo: 1p\nCaracterísticas: Natural\nForma farmacéutica: Cápsula\nGarantía del proveedor: 3 meses\nDetalle de la garantía: 1 mes\nPeso del producto: 1\nTipo de vitamina: Multivitaminicos\nCantidad de paquetes: 1",
+    "registros": [
+     {
+      "registro": "NSA-0019607-2025",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Pilopront Freshly For Woman X60 Cápsulas",
+    "url": "https://www.olimpica.com/pilopront-for-woman-frasco-x-60-cap-7707232097480-974799/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232097480.jpg"
+    ],
+    "texto": "Descripción: Pilopront Freshly For Woman X60 Cápsulas\n Registro Sanitario INVIMA: SD2011-0001840\nPrincipio Activo: SUPLEMENTOS DIETARIOS\nConcentración: N/A\nForma farmacéutica: TABLETA/CAPSULA",
+    "registros": [
+     {
+      "registro": "SD2011-0001840",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Pilopront Herbal Freshly For Men 150 ML",
+    "url": "https://www.olimpica.com/pilopront-herbal-for-men-frasco-x-150-mililitros-7707232097497-974807/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232097497.jpg"
+    ],
+    "texto": "Descripción: Pilopront Herbal Freshly For Men 150 ML\n Registro Sanitario INVIMA: NSOC46485-12-CO\nPrincipio Activo: \nConcentración: \nForma farmacéutica:",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE251",
+  "bodega": "PILOPRONT HERBAL TONICO FRESLY *150ml",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.67,
+    "titulo": "Pilopront Herbal Freshly For Men 150 ML",
+    "url": "https://www.olimpica.com/pilopront-herbal-for-men-frasco-x-150-mililitros-7707232097497-974807/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232097497.jpg"
+    ],
+    "texto": "Descripción: Pilopront Herbal Freshly For Men 150 ML\n Registro Sanitario INVIMA: NSOC46485-12-CO\nPrincipio Activo: \nConcentración: \nForma farmacéutica:",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE255",
+  "bodega": "ZIN CAL MAG max forte FRASCO *50 FRESLY",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.6,
+    "titulo": "SUPLEMENTO MULTIVITAMINICO X 50 SOFTGELS / ZIN-CAL-MAG/ N.F.",
+    "url": "https://www.falabella.com.co/falabella-co/product/156468594/suplemento-multivitaminico-x-50-softgels-zin-cal-mag-n-f",
+    "n_imagenes": 2,
+    "archivos": [
+     "w=1500",
+     "w=1500"
+    ],
+    "texto": "SUPLEMENTO MULTIVITAMINICO X 50 SOFTGELS / ZIN-CAL-MAG/ NATURAL FRESHLY. SUPLEMENTO MULTIVITAMINICO X 50 SOFTGELS / ZIN-CAL-MAG/ NATURAL FRESHLY.\n SUPLEMENTO MULTIVITAMINICO X 50 SOFTGELS / ZIN-CAL-MAG/ NATURAL FRESHLY. SUPLEMENTO MULTIVITAMINICO X 50 SOFTGELS / ZIN-CAL-MAG/ NATURAL FRESHLY.\n SUPLEMENTO MULTIVITAMINICO X 50 SOFTGELS / ZIN-CAL-MAG/ NATURAL FRESHLY. SUPLEMENTO MULTIVITAMINICO X 50 SOFTGELS / ZIN-CAL-MAG/ NATURAL FRESHLY.\n SUPLEMENTO MULTIVITAMINICO X 50 SOFTGELS / ZIN-CAL-MAG/ NATURAL FRESHLY. SUPLEMENTO MULTIVITAMINICO X 50 SOFTGELS / ZIN-CAL-MAG/ NATURAL FRESHLY.\n SUPLEMENTO MULTIVITAMINICO X 50 SOFTGELS / ZIN-CAL-MAG/ NATURAL FRESHLY. SUPLEMENTO MULTIVITAMINICO X 50 SOFTGELS / ZIN-CAL-MAG/ NATURAL FRESHLY.\n SUPLEMENTO MULTIVITAMINICO X 50 SOFTGELS / ZIN-CAL-MAG/ NATURAL FRESHLY. SUPLEMENTO MULTIVITAMINICO X 50 SOFTGELS / ZIN-CAL-MAG/ NATURAL FRESHLY.\nCondicion del producto: Nuevo\nCantidad de paquetes: 1\nIngredientes: calcio\nModo de fabricación: Industrial\nNombre del fabricante o importador: NATURAL FRESHLY\nRecomendaciones de uso: N/A\nCuidado: N/A\nTipo de dieta: Vegetariana\nTipo de proteína Whey: Whey concéntrate\nGarantía del proveedor en meses: 1\nGrupo INVIMA: Suplemento dietario\nDosis recomendada: Tomar 1 cápsula blanda al día.\nBeneficio Principal: Suplemento nutricional\nIncluye: N/A\nCantidad contenida en el empaque: 1\nModelo: 1p\nCaracterísticas: Natural\nForma farmacéutica: Cápsula\nGarantía del proveedor: 3 meses\nDetalle de la garantía: 1 mes\nPeso del producto: 1\nRegistro sanitario: SD2021-0004607\nTipo: Proteínas",
+    "registros": [
+     {
+      "registro": "SD2021-0004607",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.6,
+    "titulo": "FRESHLY PAUSIA MAX FORTE FX50CAP (ISOFLAVONAS DE SOYA + CALCIO + VITAMINA D3, E + MAGNESIO + COLAGENO + BIOTINA + ZINC)(NATURAL FRESHLY)",
+    "url": "https://ecofarma.co/producto/freshly-pausia-max-forte-fx50cap-isoflavonas-de-soya-calcio-vitamina-d3-e-magnesio-colageno-biotina-zincnatural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "FRESHLY-PAUSIA-MAX-FORTE-FX50CAP-ISOFLAVONAS-DE-SOYA-CALCIO-VITAMINA-D3-E-MAGNES"
+    ],
+    "texto": "Apoya la salud ósea y hormonal con isoflavonas, calcio, magnesio, colágeno y vitaminas, ideal para aliviar síntomas de menopausia.\n Para qué sirve FRESHLY PAUSIA MAX FORTE FX50CAP y cómo funciona?\n FRESHLY PAUSIA MAX FORTE FX50CAP es un complemento multivitamínico diseñado para apoyar la salud hormonal, ósea y de la piel, especialmente indicado para mujeres en la etapa de la menopausia. Contiene una combinación de isoflavonas de soya, calcio, vitamina D3, magnesio, zinc, colágeno y biotina que contribuyen a aliviar los síntomas de la menopausia, mejorar la densidad ósea y mantener el bienestar general.\n ¿Cómo debo usar o tomar FRESHLY PAUSIA MAX FORTE FX50CAP?\n La dosificación recomendada de FRESHLY PAUSIA MAX FORTE FX50CAP es de una cápsula diaria, preferiblemente con una comida para optimizar la absorción de nutrientes. Siempre es importante seguir las indicaciones del envase y consultar a un médico o nutricionista antes de comenzar cualquier suplemento.\n ¿Qué ingredientes contiene FRESHLY PAUSIA MAX FORTE FX50CAP y por qué son importantes?\n FRESHLY PAUSIA MAX FORTE FX50CAP incluye isoflavonas de soya, calcio, vitamina D3, magnesio, zinc, colágeno y biotina. Las isoflavonas de soya ayudan a aliviar los síntomas de la menopausia; el calcio y la vitamina D3 son esenciales para la salud ósea; el magnesio contribuye al funcionamiento normal de los músculos; el zinc apoya el sistema inmunológico; el colágeno beneficia la piel y las biotina favorece la salud capilar.\n ¿Qué efectos secundarios comunes tiene FRESHLY PAUSIA MAX FORTE FX50CAP?\n Los efectos secundarios de FRESHLY PA",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.6,
+    "titulo": "Zin-Cal-Mag Powerful 400 g Natrual Freshly",
+    "url": "https://drogueriaverdeynatural.com/tienda/zin-cal-mag-natrual-freshly/",
+    "n_imagenes": 2,
+    "archivos": [
+     "Zin-cal-mag-powerfull-400-g-NATRUAL-FRESHLY.jpg",
+     "logo-8.jpg"
+    ],
+    "texto": "Zin-Cal-Mag Powerful Natrual Freshly \n PRESENTACIÓN:\n Frasco por 400g.\n COMPOSICIÓN: \nMaltodextrina, sacarosa, crema no láctea, proteína asilada de soya, proteína de suero de leche, fosfato de calcio dibasico, sabor artificial vainilla, óxido de magn",
+    "registros": [
+     {
+      "registro": "RSA-0008725-2019",
+      "oficial": {
+       "producto": "ALIMENTO EN POLVO PARA PREPARAR BEBIDA CON PROTEINA DE SOYA, SUERO DE LECHE.SABOR A FRESA O MORA O BANANO,SABOR A VANILLA O CHOCOLATE O MANDARINA O GUANABANA.",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2029-08-26",
+       "presentacion": "",
+       "expediente": "20169495"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.6,
+    "titulo": "Zin-cal-mag powerfull (Envíos a Colombia) fco*400 g Natural Freshly",
+    "url": "https://naturlinecolombia.com.co/inicio/1011-zin-cal-mag-powerfull-envios-a-colombia-fco400-g-natural-freshly.html",
+    "n_imagenes": 1,
+    "archivos": [
+     "zin-cal-mag-powerfull-envios-a-colombia-fco400-g-natural-freshly.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   },
+   {
+    "i": 4,
+    "puntaje": 0.4,
+    "titulo": "Venasfull Max Forte 50 Cápsulas Natural Freshly ",
+    "url": "https://www.misvitaminas.com.co/venasfull-max-forte-natural-freshly",
+    "n_imagenes": 2,
+    "archivos": [
+     "Venasfull_20Max_20Forte_2050_20C_C3_A1psulas_20Natural_20Freshly_20.webp",
+     "630"
+    ],
+    "texto": "Venasfull Max Forte 50 Cápsulas Natural FreshlyVenasfull Max Forte 50 Cápsulas Natural Freshly es un suplemento dietario presentado en cápsulas para consumo oral. Forma parte del portafolio de productos de Natural Freshly, desarrollado bajo estándare",
+    "registros": []
+   },
+   {
+    "i": 5,
+    "puntaje": 0.4,
+    "titulo": "Venasfull Max Forte Frasco X 50 Cap– Natural  Freshly",
+    "url": "https://supermercadonaturista.com/venasfull-max-forte-frasco-x-50-cap-natural-freshly--1338.html",
+    "n_imagenes": 2,
+    "archivos": [
+     "venasfull-max-forte-frasco-x-50-cap-natural-freshly-.jpg",
+     "venasfull-max-forte-frasco-x-50-cap-natural-freshly-.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   }
+  ]
+ }
+]

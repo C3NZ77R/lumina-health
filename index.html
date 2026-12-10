@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estudio de precios Dropi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sober pricing desk, a newspaper's market-data page.
+   IDEA: a printed price ladder: each product sits on rungs from warehouse cost up to shelf price.
+   PICTURE: per-lab ladder bars (bodega=100) showing where our price lands between cost and market.
+   COLOUR and TYPE: white, ink #121212, red #e3120b for our price, slate #2e6f8e for market; Source Serif 4 + Inter.
+   LAYOUT: red tab, finding headline, figure row, ladder, then the full working table with controls. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#eef2f4);--mute:light-dark(#5b6670,#9fb0bb);--red:#e3120b;--slate:light-dark(#2e6f8e,#6fb3d4);--panel:light-dark(#e3ecf0,#18262d);--rule:light-dark(#d5dde2,#2a3a43);--ok:light-dark(#1f7a4d,#5fd39a);--warn:light-dark(#a35b00,#f0b25a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.tab{display:inline-block;background:var(--red);color:#fff;font-weight:600;font-size:14px;padding:4px 12px;margin-bottom:18px}
+h1{font:600 clamp(30px,4.4vw,48px)/1.08 "Source Serif 4",Georgia,serif;margin:0 0 14px;text-wrap:balance;max-width:24ch}
+h2{font:600 26px/1.15 "Source Serif 4",Georgia,serif;margin:0 0 10px}
+.lede{max-width:68ch;color:var(--mute);margin:0 0 26px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+.figs div{padding:14px 16px 14px 0}
+.figs b{display:block;font:600 clamp(26px,3vw,34px)/1.1 "Source Serif 4",Georgia,serif}
+.figs span{font-size:14px;color:var(--mute)}
+.ladder{margin-top:52px;display:grid;gap:48px}
+.lrow{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;align-items:center}
+.lname{font-weight:600;font-size:15px}.lname small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.track{position:relative;height:46px;background:var(--panel)}
+.seg{position:absolute;top:0;bottom:0;left:0;background:light-dark(#c9d7de,#22343d)}
+.mk{position:absolute;top:0;bottom:0;width:3px;transform:translateX(-1px)}
+.mk i{position:absolute;top:100%;left:50%;transform:translateX(-50%);font:500 12px/1.6 Inter,sans-serif;font-style:normal;white-space:nowrap;color:var(--mute)}
+.mk.us{background:var(--red)}.mk.us i{color:var(--red);top:auto;bottom:100%}
+.mk.pvp{background:var(--slate)}.mk.pvp i{color:var(--slate)}
+.mk.dr{background:light-dark(rgba(18,18,18,.55),rgba(238,242,244,.55))}.mk.dr i{color:var(--ink)}
+td small{display:block;font-size:12px;color:var(--mute);font-weight:400}
+.tag.bc{background:light-dark(#dff3e8,#173528);color:var(--ok)}.tag.cm{background:light-dark(#fde2e0,#3a1614);color:var(--red)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--mute);margin-top:30px}
+.legend i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+.panel{background:var(--panel)}
+.ctrl{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:16px 0 4px}
+label{font-size:14px;color:var(--mute);display:block}
+input,select,button{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:9px 10px;min-height:44px;width:100%}
+input:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(--slate);outline-offset:1px}
+.labs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.labs button{width:auto;cursor:pointer;font-weight:500}
+.labs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-bottom:12px}
+.bar>*{flex:1 1 220px}.bar .chk{flex:0 1 auto;display:flex;gap:8px;align-items:center;min-height:44px}
+.chk input{width:20px;min-height:20px}
+.bar button{flex:0 0 auto;width:auto;cursor:pointer;background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;font-weight:600;border-bottom:2px solid var(--ink);padding:8px 8px;white-space:nowrap;cursor:pointer;position:sticky;top:0;background:var(--bg)}
+td{border-bottom:1px solid var(--rule);padding:7px 8px;vertical-align:top}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+td.us{color:var(--red);font-weight:600}
+.v{color:var(--slate);font-weight:600}.e{color:var(--mute)}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border-radius:10px;white-space:nowrap}
+.tag.ok{background:light-dark(#dff3e8,#173528);color:var(--ok)}.tag.cb{background:light-dark(#fdeccf,#3a2a12);color:var(--warn)}.tag.sp{background:var(--panel);color:var(--mute)}
+.code{font-weight:600;white-space:nowrap}
+.count{font-size:14px;color:var(--mute);margin:4px 0 10px}
+.notes{max-width:72ch}.notes li{margin-bottom:8px}
+details{margin-top:18px}summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+.src{font-size:14px;columns:2 320px}.src a{color:var(--slate);overflow-wrap:anywhere}
+#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:4px;opacity:0;transition:opacity .2s;pointer-events:none}
+@media(prefers-reduced-motion:reduce){#toast{transition:none}}
+@media(max-width:600px){.lrow{grid-template-columns:1fr}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<section class="band"><div class="wrap">
+  <span class="tab">Estudio de mercado · noviembre 2026</span>
+  <h1 id="headline">Comparación real con Dropi</h1>
+  <p class="lede">Busqué cada laboratorio en el catálogo de Dropi el 26 de noviembre de 2026 y crucé cada publicación con los códigos de tus listas. La columna <b>Dropi proveedor</b> es el precio real que cobran hoy los proveedores; si un producto aparece varias veces, se muestra el promedio. Ahora incluye las 13 listas: Healthy America, Natural System, Jaquin, Natural Medy, Botanitas, NT Labs, Funat, Mineralin, Biopronat, 3Q, Natural Freshly, Fitocol y Naturfar. El precio al público viene de Falabella, Farmatodo, Éxito, Locatel, droguerías naturistas y las tiendas de las marcas. Solo la columna «Fuera de Dropi» sigue siendo estimada.</p>
+  <div class="figs" id="figs"></div>
+  <div class="ladder" id="ladder"></div>
+  <div class="legend"><span><i style="background:light-dark(#c9d7de,#22343d)"></i>Costo bodega (=100)</span><span><i style="background:var(--red)"></i>Nuestro precio</span><span><i style="background:var(--ink);opacity:.55"></i>Proveedor Dropi (real, promedio)</span><span><i style="background:var(--slate)"></i>Precio al público</span></div>
+</div></section>
+
+<section class="band panel"><div class="wrap">
+  <h2>Supuestos del cálculo</h2>
+  <p class="lede" style="margin-bottom:0">Cambia cualquier valor y la tabla se recalcula. Donde hay competencia en Dropi, nuestro precio queda un poco por debajo del proveedor más barato, siempre que te deje el margen mínimo. Donde no hay competencia, se usa el margen libre.</p>
+  <div class="ctrl">
+    <div><label for="cut">Bajar vs. proveedor Dropi más barato (%)</label><input id="cut" type="number" step="1" value="3"></div>
+    <div><label for="mm">Margen mínimo sobre bodega (%)</label><input id="mm" type="number" step="1" value="5"></div>
+    <div><label for="m">Margen si no hay competencia (%)</label><input id="m" type="number" step="1" value="20"></div>
+    <div><label for="fe">Proveedor externo est. (× bodega)</label><input id="fe" type="number" step="0.01" value="1.05"></div>
+    <div><label for="fl">Flete + margen mínimo del dropshipper ($)</label><input id="fl" type="number" step="1000" value="15000"></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Tabla comparativa por producto</h2>
+  <div class="labs" id="labs" role="group" aria-label="Laboratorio"></div>
+  <div class="bar">
+    <div><label for="q">Buscar producto o código</label><input id="q" type="search" placeholder="omega, biotina, HTY067…"></div>
+    <div><label for="st">Situación en Dropi</label><select id="st"><option value="">Todas</option><option value="D">Están en Dropi</option><option value="bc">Puedes bajar a la competencia</option><option value="cm">Competencia más barata</option><option value="N">No están en Dropi</option><option value="al">Alerta sanitaria</option></select></div>
+    <label class="chk"><input id="hz" type="checkbox" checked> Ocultar sin precio</label>
+    <button id="copy" type="button">Copiar tabla (Excel)</button>
+  </div>
+  <div class="count" id="count"></div>
+  <div class="scroll"><table class="stack" id="t"><thead><tr>
+    <th data-k="c">Código</th><th data-k="d">Producto</th><th class="n" data-k="b">Precio bodega</th><th class="n" data-k="dr">Precio Dropi</th><th class="n" data-k="ex">Fuera de Dropi est.</th><th class="n" data-k="p">Precio al público</th><th class="n" data-k="u">Nuestro precio</th><th class="n" data-k="g">Ganancia</th><th class="n" data-k="s">Venta sugerida</th><th data-k="x">Estrategia</th>
+  </tr></thead><tbody></tbody></table></div>
+  <p class="count">Precio Dropi: precio real que cobra hoy el proveedor en el catálogo (promedio si hay varias publicaciones); pasa el mouse para ver el proveedor y el precio sugerido de Dropi. <span class="v">Azul</span> = precio al público encontrado en una tienda real · <span class="e">gris</span> = estimado con el factor del laboratorio.</p>
+  <details><summary id="unm-t">Productos de estos laboratorios en Dropi que no están en tus listas</summary><div class="scroll"><table class="stack" id="unm"><thead><tr><th>Laboratorio</th><th>Producto en Dropi</th><th>Proveedor</th><th class="n">Precio proveedor</th><th class="n">Precio sugerido</th></tr></thead><tbody></tbody></table></div></details>
+</div></section>
+
+<section class="band panel"><div class="wrap notes">
+  <h2>Cómo leer y usar estos precios</h2>
+  <ul>
+    <li><b>Dropi proveedor y sugerido (real):</b> leídos en el catálogo de Dropi el 26/11/2026, buscando el nombre de cada laboratorio («healthy», «natural system(s)», «jaquin», «medy», «botanitas», «nt labs», «ultrateck», «funat», «mineralim», «biopronat», «3q», «fresly», «freshly», «mieltertos», «fitocol» y «naturfar»): 240 publicaciones, 178 cruzadas con tus códigos. Casi todas son de un solo proveedor, <b>NS NATURALES</b>. Mineralin y la línea Ultrateck no aparecen en Dropi; de 3Q, Biopronat y Natural Freshly solo hay 1 o 2 productos. El sugerido de Dropi suele ser el doble del precio proveedor. Un producto publicado sin el nombre de la marca en el título pudo quedar por fuera.</li>
+    <li><b>Presentaciones:</b> crucé por nombre. En unos pocos casos la presentación de Dropi no es idéntica a la tuya (por ejemplo VTL 100 x800 g contra x700 g, o gotas x20 ml contra x60 ml); revísalos antes de subir.</li>
+    <li><b>Nuestro precio con competencia:</b> el proveedor más barato de Dropi menos 3%. Si eso te deja menos de 5% sobre bodega, el precio queda en bodega + 5% y la fila se marca «Competencia más barata»: ahí la competencia ya vende a tu costo, y solo vale la pena entrar si consigues mejor precio en la bodega.</li>
+    <li><b>Nuestro precio sin competencia:</b> bodega + 20%. Si entre ese precio y el precio al público no cabe el flete y el margen del dropshipper (unos $15.000), conviene venderlo en combo.</li>
+    <li><b>Venta sugerida:</b> con competencia, el sugerido promedio de Dropi (lo que ya ve el dropshipper); sin competencia, cerca del precio al público.</li>
+    <li><b>Precio al público:</b> <span id="nver"></span> productos verificados en tiendas reales (marcados ✓); los demás con el factor de cada laboratorio sacado de esos verificados: Healthy America 1,45 · Natural System 1,55 · Jaquin 1,5 · Natural Medy 1,9 · Botanitas 1,45 · NT Labs 1,7 · Funat 1,45 · Mineralin 1,8 · Biopronat 1,45 · 3Q 1,45 · Natural Freshly 1,5 · Fitocol 1,6 · Naturfar 1,55. <b>Fuera de Dropi</b> sigue siendo un estimado (bodega × 1,05).</li>
+    <li><b>Alerta sanitaria:</b> el INVIMA publicó la <a href="https://www.invima.gov.co/alertas-sanitarias/magnesium-glycinate-marca-ultrateck">Alerta No. 4-2026</a> sobre el Magnesium Glycinate marca Ultrateck (en tu lista NLB040): se vende sin registro sanitario y el número de la etiqueta no existe. La fila queda marcada «Alerta INVIMA · no vender». Antes de subir el resto de la línea Ultrateck, pide a la bodega el registro sanitario de cada producto.</li>
+    <li><b>Listas nuevas (fotos del 26/11):</b> 622 referencias de NT Labs, Funat, Mineralin, Biopronat, 3Q, Natural Freshly, Fitocol y Naturfar. En la lista de Natural Freshly los códigos FRE173 y FRE174 salen dos veces (una en la página 3 y otra en la 4); los de la página 4 quedaron como FRE173B y FRE174B. NLB051, FRE135, FRE171 y FRE183 no aparecen en las hojas.</li>
+    <li>Tu lista dice «Precio Público». Si en realidad compras con descuento sobre esa lista, tu margen real es mayor que el que se ve aquí.</li>
+  </ul>
+  <details><summary>Fuentes de los precios verificados</summary><div class="src" id="src"></div></details>
+</div></section>
+<div id="toast" role="status"></div>
+
+<script>
+{
+const LABS={HTY:{n:'Healthy America',r:1.45},SIS:{n:'Natural System',r:1.55},JQN:{n:'Jaquin',r:1.5},NMD:{n:'Natural Medy',r:1.9},BOT:{n:'Botanitas',r:1.45},NLB:{n:'NT Labs',r:1.7},FUN:{n:'Funat',r:1.45},MRL:{n:'Mineralin',r:1.8},BIO:{n:'Biopronat',r:1.45},'3QS':{n:'3Q',r:1.45},FRE:{n:'Natural Freshly',r:1.5},FIT:{n:'Fitocol',r:1.6},NTF:{n:'Naturfar',r:1.55}};
+// alertas sanitarias: código -> texto
+const ALERT={NLB040:'INVIMA Alerta 4-2026: Magnesium Glycinate Ultrateck sin registro sanitario. No vender.'};
+// precios al público verificados: código -> [precio, fuente]
+const VER={
+HTY067:[59900,'Falabella'],HTY068:[45000,'Falabella'],HTY056:[47000,'Falabella / Éxito'],HTY009:[41900,'Falabella / Éxito'],HTY083:[66900,'Falabella / Rappi'],HTY079:[59900,'Falabella'],HTY019:[40000,'Falabella'],HTY124:[74800,'Éxito'],HTY125:[49900,'Falabella / Éxito'],HTY107:[84900,'Falabella'],HTY081:[56900,'Falabella'],HTY097:[98900,'Falabella'],HTY116:[73000,'Mercado Libre'],
+SIS042:[59900,'Farmatodo / Falabella'],SIS007:[64990,'Falabella'],SIS073:[35200,'Farmatodo'],SIS035:[59900,'Falabella'],SIS021:[69990,'Falabella'],SIS061:[58990,'Falabella'],SIS077:[79990,'Falabella'],SIS071:[71900,'Falabella'],SIS124:[75900,'Falabella'],SIS066:[56900,'Falabella'],SIS099:[89900,'Falabella'],SIS065:[74900,'Falabella'],
+JQN004:[28000,'Naturista Virtual'],JQN006:[25600,'Misnaturales'],JQN060:[30500,'Falabella'],JQN025:[30500,'Falabella'],JQN028:[30500,'Falabella'],JQN058:[30500,'Falabella'],JQN030:[30700,'Droguería San Jorge'],JQN079:[56900,'Falabella'],JQN088:[39000,'Droguería San Jorge'],
+NMD001:[57900,'naturalmedy.com'],NMD053:[64700,'naturalmedy.com'],NMD015:[30600,'naturalmedy.com'],NMD020:[23600,'naturalmedy.com'],NMD030:[23600,'naturalmedy.com'],NMD032:[70100,'naturalmedy.com'],NMD035:[59000,'naturalmedy.com'],NMD047:[57900,'naturalmedy.com'],NMD039:[15500,'naturalmedy.com'],NMD057:[14000,'naturalmedy.com'],
+BOT001:[33900,'botanitas.com'],BOT005:[58950,'Misvitaminas'],BOT016:[37900,'Misvitaminas / botanitas.com'],BOT015:[59850,'Misvitaminas'],BOT045:[62460,'Misvitaminas'],BOT079:[129900,'botanitas.com'],BOT082:[52900,'botanitas.com'],BOT057:[33700,'Tienda Naturista Colombia'],BOT029:[25020,'Misvitaminas'],BOT004:[14900,'Locatel / botanitas.com'],BOT003:[21600,'Misvitaminas'],BOT081:[66480,'Locatel'],BOT078:[80100,'Misvitaminas'],BOT042:[59940,'Misvitaminas'],BOT039:[40860,'Misvitaminas'],
+NLB049:[62900,'ntlabs.com.co'],NLB045:[105000,'ntlabs.com.co'],NLB047:[65000,'ntlabs.com.co'],NLB012:[38900,'ntlabs.com.co'],NLB033:[65900,'ntlabs.com.co'],NLB056:[53900,'ntlabs.com.co'],NLB031:[67900,'ntlabs.com.co'],NLB030:[27700,'Falabella'],NLB002:[29000,'Falabella'],
+FUN007:[41900,'funat.co'],FUN006:[26200,'funat.co'],FUN012:[30750,'funat.co'],FUN023:[48300,'Éxito'],FUN075:[67600,'funat.co'],FUN056:[16250,'Éxito'],FUN038:[18950,'Farmatodo'],FUN027:[23800,'funat.co'],FUN050:[76900,'funat.co'],
+MRL018:[34000,'tu.mineralin.com.co'],MRL060:[34000,'tu.mineralin.com.co'],MRL012:[44000,'Falabella'],MRL021:[47000,'Falabella'],MRL020:[43000,'Falabella'],MRL066:[42665,'tu.mineralin.com.co'],MRL045:[54000,'tu.mineralin.com.co'],MRL008:[65000,'tu.mineralin.com.co'],MRL033:[39000,'tu.mineralin.com.co'],
+BIO006:[40000,'Variedades El 47'],BIO002:[40000,'Variedades El 47'],BIO034:[54200,'Variedades El 47'],BIO014:[40000,'Variedades El 47'],BIO026:[23500,'Variedades El 47'],BIO025:[35500,'Variedades El 47'],BIO022:[62500,'Variedades El 47'],BIO017:[62500,'Variedades El 47'],BIO019:[29900,'Falabella'],BIO029:[54000,'Tienda Ambrosia'],
+'3QS011':[54000,'Mis Vitaminas'],'3QS042':[27000,'Mis Vitaminas'],
+FRE131:[30050,'Farmatodo'],FRE125:[37100,'Farmatodo'],FRE134:[16300,'Farmatodo'],FRE063:[66950,'Farmatodo'],FRE094:[48200,'Farmatodo'],FRE074:[20950,'Farmatodo'],FRE148:[29400,'Farmatodo'],FRE020:[53000,'Falabella'],FRE031:[23200,'Moli Natural'],FRE222:[42000,'Droguería Ética'],
+FIT001:[52100,'Droguería Verde y Natural'],FIT002:[50300,'Droguería Verde y Natural'],FIT003:[48000,'Falabella'],FIT009:[46700,'Salud Semillas'],FIT011:[42000,'Salud Semillas'],FIT015:[19100,'Droguería Verde y Natural'],FIT014:[19100,'Droguería Verde y Natural'],FIT024:[49300,'Salud Semillas'],FIT027:[24900,'Salud Semillas'],
+NTF019:[56100,'Falabella'],NTF032:[19510,'naturfar.co'],NTF035:[17545,'naturfar.co'],NTF030:[24509,'naturfar.co'],NTF027:[38695,'naturfar.co'],NTF023:[55900,'Falabella'],NTF005:[56222,'naturfar.co'],NTF016:[22500,'naturfar.co']
+};
+const SRC=[['Falabella · Healthy America','https://www.falabella.com.co/falabella-co/brand/HEALTHY%20AMERICA'],['Falabella · Natural System','https://www.falabella.com.co/falabella-co/brand/NATURAL%20SYSTEM'],['Falabella · Jaquin','https://www.falabella.com.co/falabella-co/brand/JAQUIN%20DE%20FRANCIA'],['Farmatodo · Omega 3 Natural Systems','https://www.farmatodo.com.co/producto/500014266-omega-3-epa-dha-1300-mg-x-100-natural-systems-frasco-x-100'],['Farmatodo · Melatonina Natural Systems','https://www.farmatodo.com.co/producto/500014264-melatonina-3-mg-x-60-natural-systems-frasco-x-60'],['Éxito · Biotina Healthy America','https://www.exito.com/biotin-900-mcg-120-softgels-942960/p'],['Éxito · Omega 3 Healthy America','https://www.exito.com/suplemento-omega-3-healthy-america-458-3162225/p'],['Falabella · Super Magnesium HA','https://www.falabella.com.co/falabella-co/product/154604878/super-magnesium-400-mg-healthy-america-suplemento-dietario-de-magnesio-100-softgels/154604879'],['Falabella · Vitamina E HA','https://www.falabella.com.co/falabella-co/product/132563119/Vitamina-E-1000-IU-con-Selenio-x-100-Soft-Healthy-America/132563120'],['Falabella · Omega 3-6-9 System','https://www.falabella.com.co/falabella-co/product/153151713/omega-3-6-9-x90-system/153151714'],['Misnaturales · Artrihome','https://misnaturales.com/tienda/artrihome-spray-30-ml-jaquin/'],['Naturista Virtual · Ansiohome','https://naturistavirtual.com/producto/ansiohome-spray-30ml/'],['Droguería San Jorge · naturales','https://www.drogueriasanjorge.com/categoria-producto/naturales/'],['Natural Medy · tienda oficial','https://naturalmedy.com/tienda/'],['Botanitas · tienda oficial','https://botanitas.com'],['Misvitaminas · Citrato de magnesio Botanitas','https://misvitaminas.com.co/citrato-de-magnesio-90-capsulas-botanitas'],['Misvitaminas · Omega 3 Botanitas','https://misvitaminas.com.co/omega-3-mas-vitamina-e-100-capsulas-botanitas'],['Misvitaminas · Remineral Botanitas','https://misvitaminas.com.co/remineral-con-iones-30-sachets-botanitas'],['Locatel · Botanitas','https://www.locatelcolombia.com/botanitas'],['Tienda Naturista Colombia · Botanitas','https://tiendanaturistacolombia.com/collections/botanitas'],['NT Labs · tienda oficial','https://ntlabs.com.co/products'],['Funat · tienda oficial','https://funat.co'],['Mineralin · tienda oficial','https://tu.mineralin.com.co'],['Variedades El 47 · Biopronat','https://www.variedadesel47.co'],['Mis Vitaminas · 3Q','https://www.misvitaminas.com.co/ok-sure-con-omega-3-6-9-sabor-a-vainilla-1000-gr-3q'],['Farmatodo · Natural Freshly','https://www.farmatodo.com.co/producto/1037451-mieltertos-jarabe-natural-freshly-frasco-x-240-ml'],['Salud Semillas · Fitocol','https://saludsemillas.com.co/collections/fitocol'],['Droguería Verde y Natural · Fitocol','https://drogueriaverdeynatural.com/tienda/v10-jarabe-360-ml-fitocol/'],['Naturfar · tienda oficial','https://naturfar.co'],['INVIMA · Alerta Ultrateck','https://www.invima.gov.co/alertas-sanitarias/magnesium-glycinate-marca-ultrateck']];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=v=>'$'+Math.round(v).toLocaleString('es-CO');
+const r100=v=>Math.round(v/100)*100, c100=v=>Math.ceil(Math.round(v)/100)*100, f100=v=>Math.floor(Math.round(v)/100)*100, c500=v=>Math.ceil(Math.round(v)/500)*500, c900=v=>Math.ceil((Math.round(v)+100)/1000)*1000-100;
+let rows=[],DR={},UNM=[],lab='',sortK='',sortD=1;
+const P=()=>({cut:(+$('cut').value||0)/100,mm:(+$('mm').value||0)/100,m:(+$('m').value||0)/100,fe:+$('fe').value||1.05,fl:+$('fl').value||0});
+function calc(){
+  const p=P();
+  for(const r of rows){
+    const D=DR[r.c]||[];r.nd=D.length;
+    if(D.length){const pp=D.map(x=>x.pp);r.dr=pp.reduce((s,x)=>s+x,0)/pp.length;r.dmin=Math.min(...pp);r.dmax=Math.max(...pp);r.ds=D.reduce((s,x)=>s+x.ps,0)/D.length;r.dprov=[...new Set(D.map(x=>x.prov))].join(', ')}
+    else{r.dr=r.dmin=r.dmax=r.ds=0;r.dprov=''}
+    const b=r.b;if(!b){Object.assign(r,{ex:0,p:0,u:0,g:0,s:0,x:'sp',pv:false});continue}
+    const v=VER[r.c];r.pv=!!v;r.src=v?v[1]:'';
+    r.p=v?v[0]:r100(b*LABS[r.l].r);r.ex=r100(b*p.fe);
+    if(r.nd){
+      const tgt=f100(r.dmin*(1-p.cut)),floor=c100(b*(1+p.mm));
+      if(tgt>=floor){r.u=tgt;r.x='bc'}else{r.u=floor;r.x='cm'}
+      r.s=c900(Math.max(r.ds,r.u+p.fl));
+    }else{
+      r.u=c500(b*(1+p.m));
+      if(r.p-r.u>=p.fl){r.x='ok';r.s=c900(Math.max(r.p*0.95,r.u+p.fl))}else{r.x='cb';r.s=c900(r.u+p.fl)}
+    }
+    r.g=r.u-b;
+    if(ALERT[r.c])r.x='al';
+  }
+}
+function view(){
+  const q=$('q').value.trim().toLowerCase(),st=$('st').value,hz=$('hz').checked;
+  const okSt=r=>!st||(st==='D'?r.nd>0:st==='N'?!r.nd:r.x===st);
+  let v=rows.filter(r=>(!lab||r.l===lab)&&(!hz||r.b)&&okSt(r)&&(!q||(r.c+' '+r.d).toLowerCase().includes(q)));
+  if(sortK)v=v.slice().sort((a,b)=>(a[sortK]>b[sortK]?1:a[sortK]<b[sortK]?-1:0)*sortD);
+  return v;
+}
+const TX={al:'<span class="tag cm" title="Alerta sanitaria del INVIMA">Alerta INVIMA · no vender</span>',bc:'<span class="tag bc">Bajo la competencia</span>',cm:'<span class="tag cm">Competencia más barata</span>',ok:'<span class="tag ok">Sin competencia · venta unitaria</span>',cb:'<span class="tag cb">Sin competencia · mejor en combo</span>',sp:'<span class="tag sp">Sin precio en bodega</span>'};
+const TXT={al:'Alerta INVIMA · no vender',bc:'Bajo la competencia',cm:'Competencia más barata',ok:'Sin competencia · venta unitaria',cb:'Sin competencia · mejor en combo',sp:'Sin precio en bodega'};
+const drCell=r=>r.nd?`${fmt(r.dr)}<small>${r.nd} publ.${r.nd>1&&r.dmin!==r.dmax?' · '+fmt(r.dmin)+'–'+fmt(r.dmax):''}</small>`:'<span class="e">No está</span>';
+function table(){
+  const v=view();
+  $('t').tBodies[0].innerHTML=v.map(r=>`<tr><td class="code">${esc(r.c)}</td><td>${esc(r.d)}</td><td class="n">${r.b?fmt(r.b):'—'}</td><td class="n" title="${esc(r.nd?'Proveedor: '+r.dprov+' · sugerido Dropi '+fmt(r.ds):'')}">${drCell(r)}</td><td class="n e">${r.b?fmt(r.ex):''}</td><td class="n ${r.pv?'v':'e'}" title="${esc(r.src)}">${r.b?fmt(r.p)+(r.pv?' ✓':''):''}</td><td class="n us">${r.b?fmt(r.u):''}</td><td class="n">${r.b?fmt(r.g):''}</td><td class="n">${r.b?fmt(r.s):''}</td><td>${TX[r.x]}</td></tr>`).join('');
+  $('count').textContent=`${v.length} productos en vista · ${v.filter(r=>r.nd).length} están en Dropi · ${v.filter(r=>r.pv).length} con precio al público verificado`;
+}
+function summary(){
+  const pr=rows.filter(r=>r.b),avg=(a,k)=>a.reduce((s,r)=>s+r[k]/r.b,0)/a.length;
+  const inD=pr.filter(r=>r.nd),bc=inD.filter(r=>r.x==='bc').length,cm=inD.filter(r=>r.x==='cm').length;
+  $('headline').textContent=`${inD.length} de tus productos ya están en Dropi: en ${bc} puedes entrar más barato que la competencia y en ${cm} la competencia vende casi a tu costo`;
+  $('figs').innerHTML=[[rows.length,`referencias en tus ${Object.keys(LABS).length} listas`],[inD.length,`están en Dropi (de ${pr.length} con precio)`],['× '+avg(inD,'dr').toFixed(2).replace('.',','),'proveedor Dropi ÷ tu bodega (promedio)'],[bc,'puedes ofrecer más barato que la competencia'],[cm,'sin margen para quedar más barato que la competencia'],[pr.length-inD.length,'sin competencia en Dropi']].map(f=>`<div><b>${esc(f[0])}</b><span>${esc(f[1])}</span></div>`).join('');
+  const parts=Object.keys(LABS).map(k=>{const a=pr.filter(r=>r.l===k),ad=a.filter(r=>r.nd);return a.length?Math.max(avg(a,'p'),ad.length?avg(ad,'dr'):0)+0.15:0});
+  const max=Math.max(1.8,...parts);
+  $('ladder').innerHTML=Object.entries(LABS).map(([k,L])=>{const a=pr.filter(r=>r.l===k);if(!a.length)return'';const ad=a.filter(r=>r.nd),u=avg(a,'u'),p=avg(a,'p'),pc=x=>(x/max*100).toFixed(1)+'%';
+    const dmk=ad.length?`<div class="mk dr" style="left:${pc(avg(ad,'dr'))}"><i>Dropi ${Math.round(avg(ad,'dr')*100)}</i></div>`:'';
+    return `<div class="lrow"><div class="lname">${esc(L.n)}<small>${a.length} productos · ${ad.length} en Dropi</small></div><div class="track"><div class="seg" style="width:${pc(1)}"></div>${dmk}<div class="mk us" style="left:${pc(u)}"><i>nuestro ${Math.round(u*100)}</i></div><div class="mk pvp" style="left:${pc(p)}"><i>público ${Math.round(p*100)}</i></div></div></div>`}).join('');
+  $('nver').textContent=pr.filter(r=>r.pv).length;
+  $('unm-t').textContent=`Productos de estos laboratorios en Dropi que no están en tus listas (${UNM.length})`;
+  $('unm').tBodies[0].innerHTML=UNM.map(x=>`<tr><td>${esc(LABS[x.l]?.n||x.l)}</td><td>${esc(x.n)}</td><td>${esc(x.prov)}</td><td class="n">${fmt(x.pp)}</td><td class="n">${fmt(x.ps)}</td></tr>`).join('');
+}
+function all(){calc();summary();table()}
+$('labs').innerHTML=[['','Todos'],...Object.entries(LABS).map(([k,L])=>[k,L.n+' ('+k+')'])].map(([k,n])=>`<button type="button" data-l="${k}" aria-pressed="${k===''}">${esc(n)}</button>`).join('');
+$('labs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;lab=b.dataset.l;for(const x of $('labs').children)x.setAttribute('aria-pressed',x===b);table()});
+for(const id of['q','st','hz'])$(id).addEventListener('input',table);
+for(const id of['cut','mm','m','fe','fl'])$(id).addEventListener('input',all);
+$('t').tHead.addEventListener('click',e=>{const th=e.target.closest('th');if(!th)return;const k=th.dataset.k;sortD=sortK===k?-sortD:1;sortK=k;table()});
+$('copy').addEventListener('click',async()=>{const h='Código\tProducto\tLaboratorio\tPrecio bodega\tPrecio Dropi\tFuera de Dropi est.\tPrecio al público\tVerificado\tNuestro precio\tGanancia\tVenta sugerida\tEstrategia';
+  const t=view().map(r=>[r.c,r.d,LABS[r.l].n,r.b,r.nd?Math.round(r.dr):'No está',r.ex,r.p,r.pv?r.src:'estimado',r.u,r.g,r.s,TXT[r.x]].join('\t')).join('\n');
+  let msg='Tabla copiada: pégala en Excel o Google Sheets';try{await navigator.clipboard.writeText(h+'\n'+t)}catch(_){msg='Tu navegador no permitió copiar'}
+  const o=$('toast');o.textContent=msg;o.style.opacity=1;setTimeout(()=>o.style.opacity=0,2200)});
+$('src').innerHTML=SRC.map(([n,u])=>`<div><a href="${esc(u)}">${esc(n)}</a></div>`).join('');
+Promise.all(['productos_bodega.csv','dropi_precios.csv'].map(u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.text()}))).then(([txt,dtx])=>{
+  rows=txt.trim().split(/\r?\n/).slice(1).map(l=>{const[c,d,un,b]=l.split(';');return{c,d,un,b:+b||0,l:c.slice(0,3)}});
+  for(const l of dtx.trim().split(/\r?\n/).slice(1)){const[lb,n,prov,pp,ps,c]=l.split(';');const x={l:lb,n,prov,pp:+pp,ps:+ps};if(c&&c.trim())(DR[c.trim()]=DR[c.trim()]||[]).push(x);else UNM.push(x)}
+  all();
+}).catch(()=>{$('count').textContent='No se pudo cargar la lista de productos.'});
+}
+</script>
+</body>
+</html>

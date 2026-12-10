@@ -1,0 +1,2588 @@
+[
+ {
+  "codigo": "3QS044",
+  "bodega": "C BRIDEL 3Q HOJALATA *1000gr",
+  "laboratorio": "3Q",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "C-Bridel ( Fósforo)",
+    "url": "https://alimenticios3q.com/producto/c-bridel-fosforo/",
+    "n_imagenes": 1,
+    "archivos": [
+     "c-bridel.png"
+    ],
+    "texto": "C-Bridel – Fósforo \nSuplemento diseñado para fortalecer la salud ósea, mejorar la memoria y optimizar el rendimiento físico y mental. Su fórmula combina fósforo , esencial para el buen funcionamiento cerebral y la formación de huesos y dientes, con hierro para prevenir la fatiga y favorecer el transporte de oxígeno en la sangre. Además, aporta calcio para mantener huesos y dientes fuertes, vitamina D que mejora la absorción de minerales, y vitamina C con acción antioxidante que fortalece el sistema inmunológico. Un aliado completo para mantener energía, concentración y vitalidad cada día.\n 1000 Gramos \n 50 porciones\n Sabor artificial a vainilla \n Fósforo (196mg)\n Hierro (4.8mg)\n Calcio (393mg)\n Vitamina E (3.5mg)\n Vitamina C (48mg)\n 1000 Gramos \n 50 porciones\n Sabor artificial a vainilla \n Fósforo (196mg)\n Hierro (4.8mg)\n Calcio (393mg)\n Vitamina E (3.5mg)\n Vitamina C (48mg)",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Resveratrol 5000mg con vitamina C 1000 ml Regenew 3Q",
+    "url": "https://www.misvitaminas.com.co/resveratrol-5000mg-x-1000-ml-regenew-3q",
+    "n_imagenes": 2,
+    "archivos": [
+     "resveratrol_20con_20vitamina_20c_20regenew_203q_20mis_20vitaminas_20producto_201",
+     "630"
+    ],
+    "texto": "Mezcla para preparar bebida con aloe vera, resveratrol, colágeno hidrolizado marino, uva en polvo, excelente fuente de vitamina E, sin azúcar añadido, con vitamina A, cúrcuma en polvo, sabor artificial a uva.Con citrato de Potasio, Cloruro de Magnesio.Contenido neto: 1.000 ml 50 porciones.Modo de empleo: En un vaso de 200ml de agua disolver 0.67oz (20ml) de producto.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "3QS047",
+  "bodega": "GOMITAS COLAGENO 3Q *60",
+  "laboratorio": "3Q",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "RSA-0032583-2024",
+   "tipo": "alimento",
+   "nota": "gomas de gelatina con colágeno hidrolizado: coincide con una variedad de un registro vigente del laboratorio, pero el registro no nombra la marca ni la presentación; confirmar el número en la etiqueta."
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Gummy Colageno Gomas 3Q",
+    "url": "https://drogueriaverdeynatural.com/tienda/colageno-gomas-gummy-3q/",
+    "n_imagenes": 2,
+    "archivos": [
+     "Colageno-Resveratrol-y-Biotina-Gummy-3Q.webp",
+     "Logo-Alimenticiios-3Q-Gummy.png"
+    ],
+    "texto": "Gummy Colageno Gomas 3Q. \n PRESENTACIÓN: \nFrasco por 150g (60 Unidades)\n COMPONENTES: \nGummy Colágeno Hidrolizado con Resveratrol y biotina. Fortificado con vitamina C y un delicioso sabor a uva.\n CONTENIDO: \nCada porción 4 gomas contiene: Colágeno hidrolizado 1440 mg, Resveratrol 3.6 mg y Biotina 150 Up.\n LABORATORIO: \n3Q\n LA INFORMACIÓN FACILITADA ACERCA DE LOS PRODUCTOS SON SÓLO Y EXCLUSIVAMENTE PARA EL CONOCIMIENTO DE MODO GENERAL DEL PRODUCTO. \n PARA MÁS INFORMACIÓN CONSULTE A SU MÉDICO O ESPECIALISTA. \n REGISTRO SANITARIO INVIMA: \nRSA-0023307-2023\n Gummy Colageno Gomas 3Q. \n PRESENTACIÓN: \nFrasco por 150g (60 Unidades)\n COMPONENTES: \nGummy Colágeno Hidrolizado con Resveratrol y biotina. Fortificado con vitamina C y un delicioso sabor a uva.\n CONTENIDO: \nCada porción 4 gomas contiene: Colágeno hidrolizado 1440 mg, Resveratrol 3.6 mg y Biotina 150 Up.\n LABORATORIO: \n 3Q \n LA INFORMACIÓN FACILITADA ACERCA DE LOS PRODUCTOS SON SÓLO Y EXCLUSIVAMENTE PARA EL CONOCIMIENTO DE MODO GENERAL DEL PRODUCTO. \n PARA MÁS INFORMACIÓN CONSULTE A SU MÉDICO O ESPECIALISTA. \n REGISTRO SANITARIO INVIMA: \nRSA-0023307-2023",
+    "registros": [
+     {
+      "registro": "RSA-0023307-2023",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Colageno Hidrolizado (Fruto de uva – vitis vinifera)",
+    "url": "https://alimenticios3q.com/producto/colageno-hidrolizado-fruto-de-uva-vitis-vinifera/",
+    "n_imagenes": 1,
+    "archivos": [
+     "COLAG-HIDROLIZADO.png"
+    ],
+    "texto": "Sachet Líquido – Colágeno Hidrolizado con Fruto de Uva \nFórmula líquida de rápida absorción que combina colágeno hidrolizado de origen bovino , extracto de fruto de uva (Vitis vinifera) , cúrcuma en polvo y biotina . Ayuda a mejorar la elasticidad y ",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Colágeno marino (Peptido de colágeno bovino)",
+    "url": "https://alimenticios3q.com/producto/colageno-marino-peptido-de-colageno-bovino/",
+    "n_imagenes": 1,
+    "archivos": [
+     "colag-mar-liqui.png"
+    ],
+    "texto": "Sachet Líquido – Colágeno Marino y Péptidos de Colágeno Bovino \nSuplemento listo para tomar que combina colágeno hidrolizado de origen bovino , extracto de fruto de uva (Vitis vinifera) , cúrcuma en polvo y biotina . Contribuye a la salud de la piel,",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "CGNO ( Con colágeno de origen marino y resveratrol)",
+    "url": "https://alimenticios3q.com/producto/cgno-con-colageno-de-origen-marino-y-resveratrol/",
+    "n_imagenes": 1,
+    "archivos": [
+     "sache-polvo-colag.png"
+    ],
+    "texto": "CGNO – Colágeno Marino con Resveratrol (Sachet en Polvo) \nFórmula práctica en sobres individuales que combina colágeno de origen marino , concentrado de uva en polvo , resveratrol y biotina . Ayuda a mejorar la elasticidad y firmeza de la piel, forta",
+    "registros": []
+   },
+   {
+    "i": 4,
+    "puntaje": 0.5,
+    "titulo": "Organ 100 % ( Colágeno marino)",
+    "url": "https://alimenticios3q.com/producto/organ-100-colageno-marino/",
+    "n_imagenes": 1,
+    "archivos": [
+     "coalgeno-marino-sol.png"
+    ],
+    "texto": "Organ 100% – Colágeno Marino \nSuplemento de alta calidad elaborado con colágeno hidrolizado de origen marino , reconocido por su rápida absorción y eficacia para mejorar la elasticidad de la piel y fortalecer articulaciones. Contiene concentrado de uva en polvo y resveratrol , antioxidantes que combaten el envejecimiento celular y favorecen la salud cardiovascular. Enriquecido con biotina , que promueve un cabello más fuerte, uñas saludables y una piel radiante, es la elección perfecta para quienes buscan bienestar y vitalidad integral.\n 900 gramos \n 45 porciones\n Sabor artificial a vainilla \n Sin azúcar añadida \n Colágeno hidrolizado de origen marino (5.000mg)\n Concentrado de uva en polvo (500mg)\n Resveratrol (7mg)\n Biotina (238 μg)\n 900 gramos \n 45 porciones\n Sabor artificial a vainilla \n Sin azúcar añadida \n Colágeno hidrolizado de origen marino (5.000mg)\n Concentrado de uva en polvo (500mg)\n Resveratrol (7mg)\n Biotina (238 μg)",
+    "registros": []
+   },
+   {
+    "i": 5,
+    "puntaje": 0.5,
+    "titulo": "Organ 100% (Colágeno – Biotina)",
+    "url": "https://alimenticios3q.com/producto/organ-100-colageno-biotina/",
+    "n_imagenes": 1,
+    "archivos": [
+     "colageno-biotina-sol.png"
+    ],
+    "texto": "Organ 100 % – Colágeno Hidrolizado \nFórmula premium que combina colágeno hidrolizado de origen bovino para favorecer la regeneración de tejidos, mejorar la elasticidad y firmeza de la piel, con concentrado de uva en polvo y resveratrol , potentes ant",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "3QS048",
+  "bodega": "GOMITAS TORONJIL CIDRON 3Q *60",
+  "laboratorio": "3Q",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.67,
+    "titulo": "Toronjil, chamomilla, canela y cidron",
+    "url": "https://alimenticios3q.com/producto/toronjil-chamomilla-canela-y-cidron/",
+    "n_imagenes": 1,
+    "archivos": [
+     "CAnel-ay-cidron.png"
+    ],
+    "texto": "Estas gomas masticables sin azúcar añadida combinan el poder natural del toronjil, la chamomilla, la canela y el cidrón para brindarte un momento de calma y bienestar. Su fórmula ayuda a reducir el estrés , mejorar la digestión , promover la relajación y aportar propiedades antioxidantes, todo en una presentación práctica, deliciosa y fácil de consumir en cualquier momento del día.\n 60 porciones \n 150 Gramos\n Toronjil (0,9 ml)\n Manzanilla (Matricaria Chamomilla),(0,9 ml)\n Canela ( 0,36 ml)\n Cidron (0,2 ml)\n L-teonina (4,5 mg)\n 60 porciones \n 150 Gramos\n Toronjil (0,9 ml)\n Manzanilla (Matricaria Chamomilla),(0,9 ml)\n Canela ( 0,36 ml)\n Cidron (0,2 ml)\n L-teonina (4,5 mg)",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE003",
+  "bodega": "ACEITE BIOPRONNABIS CORP Fcox240ml",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.67,
+    "titulo": "Aceite Biopronnabis Canabis-Árnica",
+    "url": "https://www.drogueriascolsubsidio.com/aceite-biopronnabis-canabis-arnica-7707232092584/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232092584-1.jpg.jpg",
+     "7707232092584-2.jpg.jpg"
+    ],
+    "texto": "Aceite Bio Pronnabis Canab+Arn Fcox240m\n Características y propiedades: \n Alivia dolores musculares y articulares.\n Modo de uso, posología o indicaciones \n Masajear en la zona deseada hasta su absorción. Usar 2 veces al día.\n Composición, ingredientes o materiales: \n Paraffinum Liquidum, Triticum Vulgare Germ Oil, Cannabis Sativa Seed Oil, Tocopherol, Bht, Parfum\n Contraindicaciones, advertencias y Precauciones: \n Mantengase fuera del alcance de los niños. Conservese en un lugar seco y fresco.\n Marca comercial del producto: \n ACEITE BIO PRONNABIS CANNABIS\n Medidas: \n 1.LONGITUD NA\n 2.ANCHO 50 mm\n3. ALTO 202 mm\n Peso: \n 240 ml",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE004",
+  "bodega": "ACEITE COCO CORPORAL FCO X 240 ML",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.67,
+    "titulo": "Aceite De Coco Para Masajes X 240Ml",
+    "url": "https://www.locatelcolombia.com/7707232093949-aceite-de-coco-para-masajes-x-240ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232093949-ACEITE-DE-COCO-PARA-MASAJES-X-240ML.png"
+    ],
+    "texto": "ACEITE DE COCO PARA MASAJES X 240ML\nReg.San. Invima NSOC76051-16CO",
+    "registros": [
+     {
+      "registro": "NSOC76051-16CO",
+      "oficial": {
+       "producto": "ACEITE PARA MASAJES COCO CON VITAMINA E",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2030-11-27",
+       "presentacion": "",
+       "expediente": "20120422"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.67,
+    "titulo": "Aceite De Coco X 240 Ml Natural Freshly",
+    "url": "https://miproductonatural.com/product/aceite-de-coco-x-240-ml-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "aceite-de-coco-240-ml.jpg"
+    ],
+    "texto": "SEGUIR LAS INSTRUCCIONES CONTENIDAS EN LA ETIQUETA DEL PRODUCTO",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.67,
+    "titulo": "Aceite De Coco X 240 Ml Natural Freshly",
+    "url": "https://naturistavirtual.com/producto/aceite-de-coco-x-240-ml-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "aceite-de-coco-240-ml.jpg"
+    ],
+    "texto": "SEGUIR LAS INSTRUCCIONES CONTENIDAS EN LA ETIQUETA DEL PRODUCTO\n *Contáctenos para tener el gusto de atenderlo aquí 3043528691 \n REGRESAR A LA TIENDA VIRTUAL \n Síguenos en Facebook, Instagram y YouTube",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.67,
+    "titulo": "Aceite De Coco Natural Freshly X 300G",
+    "url": "https://www.locatelcolombia.com/7707232091921-aceite-de-coco-natural-freshly-x-300g/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7707232091921_1_ACEITE-DE-COCO-NATURAL-FRESHLY-X-300G.jpg",
+     "7707232091921_2_ACEITE-DE-COCO-NATURAL-FRESHLY-X-300G.jpg",
+     "7707232091921_3_ACEITE-DE-COCO-NATURAL-FRESHLY-X-300G.jpg"
+    ],
+    "texto": "ACEITE DE COCO NATURAL FRESHLY X 300G\nEAN: 7707232091921\n- Aceite de coco natural.\n- 0% colesterol.\n- Libre de sodio. \n- Sin azucar añadidos.\nPSA-000671-2016",
+    "registros": [
+     {
+      "registro": "PSA-000671-2016",
+      "oficial": {
+       "producto": "ACEITE DE COCO",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2030-10-24",
+       "presentacion": "",
+       "expediente": "20118586"
+      }
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "puntaje": 0.67,
+    "titulo": "Aceite De Coco Natural Freshly X 300G",
+    "url": "https://tiendaonline.puntoscolombia.com/aceite-de-coco-natural-freshly-x-300g-855399/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "image-faba8b0887fd4c3d87a044eb9997f8d5.jpg",
+     "image-3981ae2cd8174a358e03a1bb5ece1c7b.jpg",
+     "image-00b1c3f0fb1f47e0a3c2d0c61d57b684.jpg"
+    ],
+    "texto": "ACEITE DE COCO NATURAL FRESHLY X 300G\r\nEAN: 7707232091921\r\n- Aceite de coco natural.\r\n- 0% colesterol.\r\n- Libre de sodio. \r\n- Sin azucar añadidos.\r\nPSA-000671-2016",
+    "registros": [
+     {
+      "registro": "PSA-000671-2016",
+      "oficial": {
+       "producto": "ACEITE DE COCO",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2030-10-24",
+       "presentacion": "",
+       "expediente": "20118586"
+      }
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "puntaje": 0.67,
+    "titulo": "SUPLEMENTO CON VITAMINAS + MINERALES X 180GR./ ACEITE DE COCO- NATURAL FRESHLY.",
+    "url": "https://www.falabella.com.co/falabella-co/product/158952198/suplemento-con-vitaminas-minerales-x-180gr-aceite-de-coco-natural-freshly",
+    "n_imagenes": 2,
+    "archivos": [
+     "w=1500",
+     "w=1500"
+    ],
+    "texto": "SUPLEMENTO CON VITAMINAS + MINERALES X 180GR./ ACEITE DE COCO- NATURAL FRESHLY. SUPLEMENTO CON VITAMINAS + MINERALES X 180GR./ ACEITE DE COCO- NATURAL FRESHLY. SUPLEMENTO CON VITAMINAS + MINERALES X 180GR./ ACEITE DE COCO- NATURAL FRESHLY.\n SUPLEMENTO CON VITAMINAS + MINERALES X 180GR./ ACEITE DE COCO- NATURAL FRESHLY. SUPLEMENTO CON VITAMINAS + MINERALES X 180GR./ ACEITE DE COCO- NATURAL FRESHLY. SUPLEMENTO CON VITAMINAS + MINERALES X 180GR./ ACEITE DE COCO- NATURAL FRESHLY.\n SUPLEMENTO CON VITAMINAS + MINERALES X 180GR./ ACEITE DE COCO- NATURAL FRESHLY. SUPLEMENTO CON VITAMINAS + MINERALES X 180GR./ ACEITE DE COCO- NATURAL FRESHLY. SUPLEMENTO CON VITAMINAS + MINERALES X 180GR./ ACEITE DE COCO- NATURAL FRESHLY.\nCondicion del producto: Nuevo\nTipo de vitamina: Multivitaminicos\nModo de fabricación: Industrial\nNombre del fabricante o importador: Natural freshly\nRecomendaciones de uso: +18 \nCuidado: Normal\nGarantía del proveedor en meses: 1\nCantidad contenida en el empaque: 1\nRestricciones de uso: +18\nModelo: 1P\nCaracterísticas: Natural\nForma farmacéutica: Aceite\nPeso del producto: 0.5\nRegistro sanitario: PSA-000671-2016",
+    "registros": [
+     {
+      "registro": "PSA-000671-2016",
+      "oficial": {
+       "producto": "ACEITE DE COCO",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2030-10-24",
+       "presentacion": "",
+       "expediente": "20118586"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "FRE005",
+  "bodega": "ACEITE COCO VIRGEN FRESLY *180gr",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "PSA-000671-2016",
+   "tipo": "alimento",
+   "nota": "permiso sanitario vigente de «aceite de coco» (alimento) de Natural Freshly; falta confirmar que cubre el aceite virgen de esta presentación."
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.67,
+    "titulo": "SUPLEMENTO CON VITAMINAS + MINERALES X 180GR./ ACEITE DE COCO- NATURAL FRESHLY.",
+    "url": "https://www.falabella.com.co/falabella-co/product/158952198/suplemento-con-vitaminas-minerales-x-180gr-aceite-de-coco-natural-freshly",
+    "n_imagenes": 2,
+    "archivos": [
+     "w=1500",
+     "w=1500"
+    ],
+    "texto": "SUPLEMENTO CON VITAMINAS + MINERALES X 180GR./ ACEITE DE COCO- NATURAL FRESHLY. SUPLEMENTO CON VITAMINAS + MINERALES X 180GR./ ACEITE DE COCO- NATURAL FRESHLY. SUPLEMENTO CON VITAMINAS + MINERALES X 180GR./ ACEITE DE COCO- NATURAL FRESHLY.\n SUPLEMENTO CON VITAMINAS + MINERALES X 180GR./ ACEITE DE COCO- NATURAL FRESHLY. SUPLEMENTO CON VITAMINAS + MINERALES X 180GR./ ACEITE DE COCO- NATURAL FRESHLY. SUPLEMENTO CON VITAMINAS + MINERALES X 180GR./ ACEITE DE COCO- NATURAL FRESHLY.\n SUPLEMENTO CON VITAMINAS + MINERALES X 180GR./ ACEITE DE COCO- NATURAL FRESHLY. SUPLEMENTO CON VITAMINAS + MINERALES X 180GR./ ACEITE DE COCO- NATURAL FRESHLY. SUPLEMENTO CON VITAMINAS + MINERALES X 180GR./ ACEITE DE COCO- NATURAL FRESHLY.\nCondicion del producto: Nuevo\nTipo de vitamina: Multivitaminicos\nModo de fabricación: Industrial\nNombre del fabricante o importador: Natural freshly\nRecomendaciones de uso: +18 \nCuidado: Normal\nGarantía del proveedor en meses: 1\nCantidad contenida en el empaque: 1\nRestricciones de uso: +18\nModelo: 1P\nCaracterísticas: Natural\nForma farmacéutica: Aceite\nPeso del producto: 0.5\nRegistro sanitario: PSA-000671-2016",
+    "registros": [
+     {
+      "registro": "PSA-000671-2016",
+      "oficial": {
+       "producto": "ACEITE DE COCO",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2030-10-24",
+       "presentacion": "",
+       "expediente": "20118586"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.67,
+    "titulo": "Aceite De Coco",
+    "url": "https://www.drogueriascolsubsidio.com/aceite-de-coco-7707232093949/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232093949-1.jpg.jpg",
+     "7707232093949-2.jpg.jpg"
+    ],
+    "texto": "Coco Aceite Corporal Fco x 240 ml\n Características y propiedades: \n Excelente humectante ideal para pieles secas o agrietadas. Contribuye a equilibar el ph de la piel facilita el bronceado natural, desmaquillador de impurezas. Exfoliante para tratar afecciones cutaneas como eczema o psoriasis brinda suavidad, elasticidad y lozania\n Modo de uso, posología o indicaciones \n Usos topico:se puede aplicar en las areas especificas del cuerpo como: rostro, cuello ,brazos,abdomen, gluteos, piernas y pies . Aplicar despues de la ducha con la piel ligeramente humeda y masajeando con moviemientos circulares hasta que se absorba . No mancha. En el cabello se puede aplicar como un tratamiento profundo antes del champu, como acondicionar despues del lavado para controlar el frizz .\n Composición, ingredientes o materiales: \n Aciete de coco y vitamina e\n Contraindicaciones, advertencias y Precauciones: \n RECONDACIONES Y ADVERTENCIAS: PUEDE CAUSAR REACCIONES ALERGICAS EN PERSONAS SENSIBLES AL COCO, NO APLIACRLO EN PIEL CON ACNE O ROSACEA,\n Marca comercial del producto: \n Aceite de coco",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.67,
+    "titulo": "Aceite De Coco Para Masajes X 240Ml",
+    "url": "https://www.locatelcolombia.com/7707232093949-aceite-de-coco-para-masajes-x-240ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232093949-ACEITE-DE-COCO-PARA-MASAJES-X-240ML.png"
+    ],
+    "texto": "ACEITE DE COCO PARA MASAJES X 240ML\nReg.San. Invima NSOC76051-16CO",
+    "registros": [
+     {
+      "registro": "NSOC76051-16CO",
+      "oficial": {
+       "producto": "ACEITE PARA MASAJES COCO CON VITAMINA E",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2030-11-27",
+       "presentacion": "",
+       "expediente": "20120422"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.67,
+    "titulo": "Jabón exfoliante aceite de coco – Natural Freshly",
+    "url": "https://misnaturales.com/tienda/jabon-exfoliante-aceite-coco-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "0660-jabon-en-barra-aceite-de-coco-1-jabon-natural-freshly-1-jabon-misnaturales-"
+    ],
+    "texto": "Presentación: jabón en Barra 90 gr.\n Jabón exfoliante aceite de coco – Natural Freshly\n Recomendado para pieles sensibles y delicadas. Conserva la piel sana, suave y tersa, protegiéndola de los factores externos que puedan afectarla. Es exfoliante, r",
+    "registros": []
+   },
+   {
+    "i": 4,
+    "puntaje": 0.67,
+    "titulo": "Aceite De Coco X 240 Ml Natural Freshly",
+    "url": "https://miproductonatural.com/product/aceite-de-coco-x-240-ml-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "aceite-de-coco-240-ml.jpg"
+    ],
+    "texto": "SEGUIR LAS INSTRUCCIONES CONTENIDAS EN LA ETIQUETA DEL PRODUCTO",
+    "registros": []
+   },
+   {
+    "i": 5,
+    "puntaje": 0.67,
+    "titulo": "Aceite De Coco X 240 Ml Natural Freshly",
+    "url": "https://naturistavirtual.com/producto/aceite-de-coco-x-240-ml-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "aceite-de-coco-240-ml.jpg"
+    ],
+    "texto": "SEGUIR LAS INSTRUCCIONES CONTENIDAS EN LA ETIQUETA DEL PRODUCTO\n *Contáctenos para tener el gusto de atenderlo aquí 3043528691 \n REGRESAR A LA TIENDA VIRTUAL \n Síguenos en Facebook, Instagram y YouTube",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE007",
+  "bodega": "ACEITE GERMEN DE TRIGO Fco x 240ml",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Aceite de Germen de Trigo 240 ml Natural Freshly – Nutrición profunda para la piel y masajes relajantes",
+    "url": "https://www.hebevital.com.co/product/aceite-de-germen-de-trigo-240-ml-natural-freshly-nutricion-profunda-para-la-piel-y-masajes-relajantes/",
+    "n_imagenes": 1,
+    "archivos": [
+     "aceite-masajes-germen-de-trigo-natural-freshly-240-ml.jpg.jpg"
+    ],
+    "texto": "Aceite de Germen de Trigo Natural Freshly 240 ml, ideal para masajes relajantes y para nutrir profundamente la piel. Rico en vitamina E, ayuda a mejorar la suavidad, elasticidad e hidratación.\n Aceite de Germen de Trigo x 240 ml de Natural Freshly \n Es un aceite corporal nutritivo elaborado a partir de germen de trigo puro, rico en vitamina E y ácidos grasos esenciales. Su fórmula natural está diseñada para hidratar, suavizar y proteger la piel , siendo ideal para masajes relajantes y rutinas corporales de cuidado diario.\n 🌿 Beneficios principales: \n Hidrata y suaviza profundamente la piel.\n Rico en vitamina E, ayuda a mejorar la elasticidad y apariencia saludable.\n Ideal para masajes relajantes y para aliviar la tensión muscular.\n Favorece la regeneración cutánea y la nutrición celular.\n Ayuda a proteger la piel de la resequedad y el envejecimiento prematuro.\n Aceite natural de rápida absorción y sensación suave al tacto.\n 📌 Modo de uso sugerido: \nAplicar una cantidad adecuada sobre la piel limpia y masajear con movimientos circulares hasta su completa absorción. Apto para uso diario en cuerpo y manos.\n ✨ Con el Aceite de Germen de Trigo Natural Freshly , disfrutarás de un masaje nutritivo, relajante y con un cuidado profundo para mantener tu piel suave, hidratada y llena de vida.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE011",
+  "bodega": "ACEITE MANO DE RES Fco x 240ml",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Aceite Mano De Res Natural Freshly 240Ml",
+    "url": "https://www.locatelcolombia.com/7707232091259-aceite-mano-de-res-natural-freshly-240ml/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232091259-1.png"
+    ],
+    "texto": "ACEITE MANO DE RES NATURAL FRESHLY 240ML",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Aceite de Mano De Res (240 ml.) Natural Freshly",
+    "url": "https://misnaturales.com/tienda/aceite-mano-res-240-ml-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "0941-Aceite-de-Mano-De-Res-240-ml-Natural-Freshly-misnaturales-tienda-naturista-"
+    ],
+    "texto": "Presentación: 240 ml.\n Aceite de Mano De Res (240 ml.) Natural Freshly\n Actúa como revitalizador capilar, antiseborreico e hidratante de la piel. Contribuye a tonificar las piernas, busto, brazos y glúteos.",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Aceite Mano De Res Natural Freshly 240Ml",
+    "url": "https://tiendaonline.puntoscolombia.com/aceite-mano-de-res-natural-freshly-240ml-491739/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "image-863475c3ec2949ebb7caa623385e3ff0.jpg"
+    ],
+    "texto": "ACEITE MANO DE RES NATURAL FRESHLY 240ML",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE012",
+  "bodega": "ACEITE NARANJA Y CALENDULA Fco x 240ml",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "con",
+   "registro": "NSOC35174-24CO",
+   "tipo": "cosmetico",
+   "nota": "presentación no publicada en el dato abierto"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Aceite Naranja Amarga & Caléndula x 240 Ml - Natural Freshly",
+    "url": "https://supermercadonaturista.com/aceite-de-naranja-y-calendula-natural-freshly-370.html",
+    "n_imagenes": 2,
+    "archivos": [
+     "aceite-de-naranja-y-calendula-natural-freshly.jpg",
+     "aceite-de-naranja-y-calendula-natural-freshly.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Aceite Masajes Natural Freshly Naranja Amarga Y Calendula X 240Ml",
+    "url": "https://www.locatelcolombia.com/7707232091792-aceite-masajes-natural-freshly-naranja-amarga-y-calendula-x-240ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232091792_1_ACEITE-MASAJES-NATURAL-FRESHLY-NARANJA-AMARGA-Y-CALENDULA-X-240M"
+    ],
+    "texto": "ACEITE MASAJES NATURAL FRESHLY NARANJA AMARGA Y CALENDULA X 240ML\nAceite para masajes naranja amarga y caléndula con vitamina e.\n-Antiestrías\n-Anticelulítico\n-Masajes reductores y relajantes\nRegistro sanitario: NSOC41573-11CO",
+    "registros": [
+     {
+      "registro": "NSOC41573-11CO",
+      "oficial": {
+       "producto": "ACEITE PARA MASAJES",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A. INSTITUTO FARMACOLOGICO BOTANICO S.A.",
+       "estado_invima": "Vencido",
+       "vence": "2021-09-30",
+       "presentacion": "",
+       "expediente": "20031500"
+      }
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Aceite Masajes Natural Freshly Naranja Amarga Y Calendula X 240Ml",
+    "url": "https://tiendaonline.puntoscolombia.com/aceite-masajes-natural-freshly-naranja-amarga-y-calendula-x-240ml-491812/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "image-63e1281335bb424584b63ca0ef5ed475.jpg"
+    ],
+    "texto": "ACEITE MASAJES NATURAL FRESHLY NARANJA AMARGA Y CALENDULA X 240ML\r\nAceite para masajes naranja amarga y caléndula con vitamina e.\r\n-Antiestrías\r\n-Anticelulítico\r\n-Masajes reductores y relajantes\r\nRegistro sanitario: NSOC41573-11CO",
+    "registros": [
+     {
+      "registro": "NSOC41573-11CO",
+      "oficial": {
+       "producto": "ACEITE PARA MASAJES",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A. INSTITUTO FARMACOLOGICO BOTANICO S.A.",
+       "estado_invima": "Vencido",
+       "vence": "2021-09-30",
+       "presentacion": "",
+       "expediente": "20031500"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "FRE015",
+  "bodega": "ACTIVOX JENGIBRE-UVA-MORA x 6 SOB",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.8,
+    "titulo": "Activox Jengibre Uva-Mora",
+    "url": "https://www.drogueriascolsubsidio.com/activox-jengibre-uva-mora-7707232091358/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232091358-1.jpg.jpg",
+     "7707232091358-2.jpg.jpg"
+    ],
+    "texto": "Activox Jengibre-Uva Con Mora Silvestre x 6 Sobres\n Características y propiedades: \n Alivia la inflamación de las cuerdas vocales , mejora la calidad de la voz, brinda sensación de frescura y alivio . Antihistaminico, reduce la reaccion inflamatoria ",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.4,
+    "titulo": "Activox Jengibre Limón Natural Freshly | 6 sobres para garganta y defensas",
+    "url": "https://www.hebevital.com.co/product/activox-jengibre-limon-natural-freshly-6-sobres-para-garganta-y-defensas/",
+    "n_imagenes": 1,
+    "archivos": [
+     "ACTIVOX_JENGIBRE-LIMON_X_6_SOBRES-natural-freshly-1.jpg"
+    ],
+    "texto": "Activox Jengibre-Limón Natural Freshly (6 sobres) es una bebida en polvo con miel, propóleo, vitamina C y jengibre , ideal para refrescar la garganta, fortalecer defensas y aportar energía natural . \n El Activox Jengibre-Limón de Natural Freshly combina lo mejor de la naturaleza en una práctica presentación en sobres. Su fórmula incluye jengibre, limón, miel, propóleo y vitamina C , ingredientes reconocidos por su acción inmunoestimulante y calmante de la garganta . \n Con un sabor fresco y revitalizante, esta bebida es ideal para quienes desean protegerse de resfriados, aliviar molestias en la garganta o reforzar su sistema inmune de manera práctica y deliciosa. \n 🌿 Beneficios principales: \n Calma y refresca la garganta irritada. \n Refuerza las defensas naturales del organismo. \n Aporta energía y vitalidad gracias al jengibre. \n Con acción antioxidante por su contenido en vitamina C. \n Prácticos sobres individuales fáciles de preparar. \n ✨ Modo de uso recomendado: \n Disolver el contenido de un sobre en agua caliente o fría, mezclar bien y disfrutar. Puede tomarse en cualquier momento del día. \n 👉 Refresca tu garganta y cuida tu sistema inmune con Activox Jengibre-Limón Natural Freshly . ¡Cómpralo ahora en nuestra tienda online!",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.4,
+    "titulo": "ACTIVOX JENGIBRE DURAZNO CX6 SOBRES (NATURAL FRESHLY)",
+    "url": "https://ecofarma.co/producto/activox-jengibre-durazno-cx6-sobres-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "ACTIVOX-JENGIBRE-DURAZNO-POLVO-PARA-SLN-ORAL-CALIENTE-CAJA-x-6-SOBRES-x-15-GR-C-"
+    ],
+    "texto": "Bebida saludable con jengibre y durazno; mejora digestión y aporta antioxidantes.\n Para qué sirve Activox Jengibre Durazno CX6 Sobres y cómo funciona?\n Activox Jengibre Durazno CX6 Sobres es un complemento ideal para quienes buscan una opción saludable en sus bebidas. Este producto combina las propiedades del jengibre, conocido por sus beneficios digestivos y antioxidantes, con el sabor dulce y afrutado del durazno. Perfecto para revitalizar tu cuerpo de manera natural, contribuyendo al bienestar general.\n ¿Cómo debo usar o tomar Activox Jengibre Durazno CX6 Sobres?\n Para disfrutar de Activox Jengibre Durazno, simplemente disuelve un sobre en un vaso de agua caliente o fría según tu preferencia. Se recomienda consumir uno a dos sobres al día. Asegúrate de agitar bien para que el polvo se disuelva completamente, permitiéndote disfrutar de todo su sabor y beneficios.\n ¿Qué ingredientes contiene Activox Jengibre Durazno CX6 Sobres y por qué son importantes?\n Este producto contiene jengibre de origen natural, durazno en polvo seco, y otros ingredientes saludables que actúan como antioxidantes naturales. El jengibre es conocido por apoyar la digestión y mejorar la circulación, mientras que el durazno aporta vitaminas y un sabor refrescante.\n ¿Qué efectos secundarios comunes tiene Activox Jengibre Durazno CX6 Sobres?\n En general, Activox Jengibre Durazno es bien tolerado. Algunos usuarios podrían experimentar molestias digestivas leves debido al jengibre o algún tipo de alergia por el durazno si es el caso. Se recomienda comenzar con una dosis menor para evaluar la tolerancia, es",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.4,
+    "titulo": "Activox Ice Jengibre Tableta Masticable",
+    "url": "https://www.drogueriascolsubsidio.com/activox-ice-jengibre-tableta-masticable-7707232099255/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232099255-1.jpg.jpg",
+     "7707232099255-2.jpg.jpg"
+    ],
+    "texto": "Activox Ice Jengibre-Mentholyp Maticabx1sobx4 Pas\n Características y propiedades: \n Alivia la inflamación de las cuerdas vocales, comabte infecciones respiratorias brinda accion antiinflamatoria ,antimicrobiana, descogestionante, facilita el flujo de",
+    "registros": []
+   },
+   {
+    "i": 4,
+    "puntaje": 0.4,
+    "titulo": "Activox Jengibre Limon",
+    "url": "https://www.drogueriascolsubsidio.com/activox-jengibre-limon-7707232091488/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232091488-1.jpg.jpg",
+     "7707232091488-2.jpg.jpg"
+    ],
+    "texto": "Activox Jengibre-Limon x 6 Sobres \n Características y propiedades: \n Alivia la inflamación de las cuerdas vocales , mejora la calidad de la voz, brinda sensación de frescura y alivio antihistaminico, reduce la reaccion inflamatoria de las alergias,de",
+    "registros": []
+   },
+   {
+    "i": 5,
+    "puntaje": 0.4,
+    "titulo": "Activox Ice Con Jengibre",
+    "url": "https://www.locatelcolombia.com/7707232099095-activox-ice-con-jengibre/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232099095-1.png"
+    ],
+    "texto": "ACTIVOX ICE CON JENGIBRE",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE017",
+  "bodega": "ANTIHEMORROIDA FCO X 50 CAPS",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "con",
+   "registro": "PFT2024-0002293-R1",
+   "tipo": "fitoterapeutico",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "ALIMENTO CON CALENDULA ANTIHEMORROIDAL X 50U",
+    "url": "https://www.falabella.com.co/falabella-co/product/146192318/antihemorroidal-natural-freshly-x-50u",
+    "n_imagenes": 2,
+    "archivos": [
+     "w=1500",
+     "w=1500"
+    ],
+    "texto": "En Natural Freshly, entendemos tu necesidad de bienestar y confort. Por eso, te presentamos el Antihemorroidal Natural Freshly, una solución natural y efectiva para el tratamiento sintomático de hemorroides, venas varicosas e insuficiencia venosa crónica. Su fórmula, enriquecida con extracto de Calendula officinalis, es reconocida por sus propiedades lubricantes, suavizantes y de rápido alivio, devolviéndote la comodidad que mereces.\n Alivio Natural: Formulado con ingredientes naturales, incluyendo extracto de Calendula officinalis, para un alivio suave y efectivo.\n Cuidado Integral: Ideal para el tratamiento sintomático de hemorroides, venas varicosas e insuficiencia venosa crónica.\n Fórmula Suave: Apto para pieles sensibles, sin alcohol y no testeado en animales, garantizando un cuidado respetuoso con tu cuerpo.\n Fácil de Usar: Cápsulas fáciles de ingerir, con una dosis recomendada de una al día, para incorporar fácilmente a tu rutina diaria.\n Bienestar Diario: Disfruta de sus beneficios con una frecuencia de uso diaria, sintiendo la diferencia en tu bienestar y calidad de vida.\n OBI DESCRIPTION EMOTIONAL\nCondicion del producto: Nuevo\nCondiciones de almacenaje: 1\nForma farmacéutica: Cápsula\nPrincipio activo: Calendula officinalis\nRegistro sanitario: SD2025-0004978\nFormato belleza: Pote\nFrecuencia de uso: Diario\nIngredientes: Productos Naturales\nInstrucciones de uso: 1 al dia\nTesteado en animales: No testeado en animales\nHipoalergénico: No\nFragancia perfume: Verde/Herbal\nPosee alcohol: No\nCondición de la piel: Deshidratada\nModo de fabricación: Industrial\nNombre del fabrica",
+    "registros": [
+     {
+      "registro": "SD2025-0004978",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Antihemorroidal Natural Freshly 50 Cápsulas | Alivio Hemorroides",
+    "url": "https://www.hebevital.com.co/product/antihemorroidal-natural-freshly-50-capsulas/",
+    "n_imagenes": 1,
+    "archivos": [
+     "ANTIHEMORROIDAL_BLISTER_X_50_CAP_NATURAL-FRESHLY.webp"
+    ],
+    "texto": "Antihemorroidal Hemorroides Natural Freshly en cápsulas apoya el alivio de molestias asociadas a las hemorroides internas y externas, favoreciendo la circulación y reduciendo la inflamación de forma natural. \n El Antihemorroidal Hemorroides X 50 Cápsulas de Natural Freshly es un suplemento natural diseñado para quienes buscan un alivio seguro y eficaz frente a las molestias ocasionadas por las hemorroides. \n Su fórmula está elaborada con extractos de plantas medicinales reconocidas por sus propiedades antiinflamatorias, venotónicas y calmantes. Ayuda a disminuir la inflamación, aliviar el dolor, reducir la picazón y mejorar la circulación venosa en la zona rectal, favoreciendo una mejor calidad de vida. \n 🌿 Beneficios principales: \n Alivia el dolor y la incomodidad causados por las hemorroides. \n Disminuye la inflamación y la sensación de ardor. \n Favorece la circulación venosa y la tonicidad de los vasos sanguíneos. \n Contribuye al bienestar digestivo y a reducir la presión en el área rectal. \n Suplemento natural fácil de integrar a tu rutina diaria. \n 📌 Modo de uso sugerido: \n Tomar la dosis indicada en el envase o según recomendación profesional. Complementar con una dieta rica en fibra, buena hidratación y hábitos saludables para potenciar los resultados. \n Este producto es una alternativa natural que respalda tu salud venosa y digestiva, ideal para quienes sufren de hemorroides ocasionales o recurrentes.",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Anhmorroida Hemorroides 50 caps – Natural Freshly",
+    "url": "https://misnaturales.com/tienda/anhmorroida-hemorroides-50-caps-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "0761-Anhmorroida-Hemorroides-50-cap-NATURAL-FRESHLY-misnaturales-tienda-naturist"
+    ],
+    "texto": "Producto Natural Freshly\n Anhmorroida Hemorroides 50 caps – Natural Freshly\n Coadyuvante en el tratamiento sintomático de venas varicosas, insuficiencia venosa crónica de las extremidades inferiores y hemorroides.",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 1.0,
+    "titulo": "Antihemorroidal 50 cápsulas – Natural Freshly",
+    "url": "https://naturistaacosta.com/producto/antihemorroidal-50-capsulas-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Antihemorroidal-50-capsulas-Natural-Freshly.png"
+    ],
+    "texto": "¿Por qué Tomar Antihemorroidal 50 cápsulas – Natural Freshly?\n Este complemento natural está diseñado para brindar alivio efectivo a las molestias causadas por las hemorroides internas y externas. Su mezcla de extractos naturales apoya la desinflamac",
+    "registros": []
+   },
+   {
+    "i": 4,
+    "puntaje": 1.0,
+    "titulo": "Anthimorroidal  50capsulas  Natural  Freshly",
+    "url": "https://vidanut.com/producto/anthimorroidal-50capsulas-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "WhatsApp-Image-2026-09-26-at-1.23.21-PM-1-e1790447771379.jpeg"
+    ],
+    "texto": "Anthimorroidal – Natural Freshly\n Anthimorroidal Natural Freshly es un producto natural en cápsulas cuyo componente principal es el extracto seco de semillas de castaño de Indias ( Aesculus hippocastanum L. ) , con 500 mg por cápsula .\n ¿Para qué sir",
+    "registros": [
+     {
+      "registro": "PFT2024-0002293-R1",
+      "oficial": {
+       "producto": "CASTAÑO DE INDIAS CAPSULAS. MARCA  ANHMORROIDA.",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2034-10-22",
+       "presentacion": "FRASCO PASTILLERO PVC BLANCO CON TAPA PUSH DOWN DE POLIPROPILENO COLOR BLANCA POR 10 20 30 40 50 60 70 75 80 90 100 110 120 150 160 170 180 190 200 250 300 400 500 Y 600 CAPSULAS DURAS DE GELATINA",
+       "expediente": "20068711"
+      }
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "puntaje": 1.0,
+    "titulo": "Anhmorroida Hemorroides Freshly X50 Cápsulas",
+    "url": "https://www.olimpica.com/anhmorroida-hemorroide-frasco-x-50-cap-7707232091891-1535536/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232091891.jpg"
+    ],
+    "texto": "Descripción: Anhmorroida Hemorroides Freshly X50 Cápsulas\nRegistro Sanitario INVIMA: PFM2014-0002293\nPrincipio Activo: FITOTERAPEUTICO\nConcentración: N/A\nForma farmacéutica: TABLETA/CAPSULA",
+    "registros": [
+     {
+      "registro": "PFM2014-0002293",
+      "oficial": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "FRE018",
+  "bodega": "APETIFORT BLISTER X 30 CAPS",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "PFM2016-0002542",
+   "tipo": "fitoterapeutico",
+   "nota": "registro vigente (vence 2026-12) de Apetifort cápsulas; el dato abierto no confirma el blíster x30. Pedir foto de etiqueta."
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Apetifort Blister 30 caps – Natural Freshly",
+    "url": "https://misnaturales.com/tienda/apetifort-blister-30-caps-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "0762-Apetifort-Blister-30-caps-Natural-Freshly-misnaturales-tienda-naturista-med"
+    ],
+    "texto": "Producto Natural Freshly\n 30 cápsulas.\n Apetifort Blister 30 caps- Natural Freshly\n Composición: Miel de abejas, polen de abejas, jalea real, Vitamina C, Sulfato de Zinc, Mangostino, Niacina, Vitamina B6, Vitamina B1.\n Indicaciones : Apetifort es una",
+    "registros": [
+     {
+      "registro": "NSA-000527-2016",
+      "oficial": {
+       "producto": "ALIMENTO A BASE DE MIEL DE ABEJAS, POLEN, JALEA REAL Y MANGOSTINO",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2036-03-22",
+       "presentacion": "",
+       "expediente": "20104680"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Apetifort 30 Cápsulas Freshly",
+    "url": "https://www.drogueriasanjorge.com/tienda/naturales/digestivos/apetifort-30-capsulas-freslhy/",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090719-1.jpg"
+    ],
+    "texto": "Fitoterapeutico. \n Registro Sanitario: PFM2016-0002542 \n ES UN FITOTERAPEUTICO. NO EXCEDER SU CONSUMO. LEER INDICACIONES Y CONTRAINDICACIONES. SI LOS SINTOMAS PERSISTEN, CONSULTAR AL MEDICO.",
+    "registros": [
+     {
+      "registro": "PFM2016-0002542",
+      "oficial": {
+       "producto": "MILENRAMA CAPSULAS",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2026-12-21",
+       "presentacion": "BLISTER EN PVC TRANSPARENTE Y FOIL DE ALUMINIO X 2 4 6 8 10 12 CAPSULAS EN CAJA POR 1 2 3 4 5 6 7 8 9 10 BLISTER",
+       "expediente": "20107036"
+      }
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Apetifort 500mg 30 capsulas – Natural Freshly",
+    "url": "https://naturistaacosta.com/producto/apetifort-500mg-30-capsulas-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Apetifort-500mg-30-capsulas-Natural-Freshly.png"
+    ],
+    "texto": "¿Por qué tomar Apetifort 500mg 30 capsulas – Natural Freshly?\n El Apetifort de Natural Freshly es un estimulante natural del apetito formulado para aumentar el deseo de comer, mejorar la absorción de nutrientes y favorecer una subida saludable de peso.\n Ideal para personas con falta de apetito, debilidad o convalecencia que desean recuperar su energía y masa corporal de forma natural. \n Beneficios principales\n✔ Estimula el apetito de manera natural y segura.\n✔ Favorece el aumento de peso y masa corporal saludable.\n✔ Contribuye a una mejor digestión y aprovechamiento de nutrientes.\n✔ Incrementa la energía y vitalidad diaria.\n✔ Ideal para niños, jóvenes y adultos con poco apetito.\n Características destacadas\n✔ Presentación: Caja x 30 cápsulas.\n✔ Contenido: 500 mg por cápsula.\n✔ Marca: Natural Freshly.\n✔ Categoría: Suplementos nutricionales / Estimulantes del apetito.\n✔ Elaborado con extractos vegetales naturales bajo estándares BPM.\n Modo de uso\nTomar 1 cápsula antes de cada comida principal (desayuno, almuerzo y cena) con agua.\nRecomendado para mayores de 12 años.",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 1.0,
+    "titulo": "APETIFORT 500MG CX30CAP(NATURAL FRESHLY)",
+    "url": "https://ecofarma.co/producto/apetifort-500mg-cx30capnatural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "APETIFORT-500MG-CX30CAPNATURAL-FRESHLY-1.jpg"
+    ],
+    "texto": "Apetifort 500mg Natural Freshly, estimula el apetito y mejora la nutrición.\n ¿Para qué sirve APETIFORT 500MG CX30CAP(NATURAL FRESHLY) y cómo funciona?\n Apetifort 500mg Natural Freshly es un suplemento nutricional diseñado para potenciar el apetito y mejorar la nutrición general. Está formulado con ingredientes naturales que estimulan el sistema digestivo, promoviendo un balance saludable y mejorando la absorción de nutrientes. Ideal para personas que buscan subir de peso de manera natural.\n ¿Cómo debo usar o tomar APETIFORT 500MG CX30CAP(NATURAL FRESHLY)?\n Se recomienda tomar una cápsula de Apetifort antes de las comidas principales, dependiendo de las necesidades individuales y las indicaciones del profesional de salud. Seguir la dosis sugerida en el envase para obtener los mejores resultados. Consultar a un médico en caso de dudas específicas.\n ¿Qué ingredientes contiene APETIFORT 500MG CX30CAP(NATURAL FRESHLY) y por qué son importantes?\n Apetifort 500mg está compuesto de extractos naturales de plantas conocidas por sus propiedades estimulantes del apetito, como la vitamina B12 y extracto de Alfalfa. Estos componentes son esenciales para favorecer un aumento saludable de peso y mejorar el rendimiento del organismo.\n ¿Qué efectos secundarios comunes tiene APETIFORT 500MG CX30CAP(NATURAL FRESHLY)?\n Los efectos secundarios del uso de Apetifort suelen ser mínimos, pero en algunos casos pueden incluir molestias digestivas leves o somnolencia. Es importante leer las instrucciones y consultar a un médico ante cualquier sospecha de reacción adversa.\n ¿Quién no debe utilizar APETI",
+    "registros": []
+   },
+   {
+    "i": 4,
+    "puntaje": 1.0,
+    "titulo": "Apetifort Freshly 500 Mg X30 Cápsulas",
+    "url": "https://www.olimpica.com/apetifort-500-mg-caja-x-30-cap-7707232090719-1535531/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090719.jpg"
+    ],
+    "texto": "Descripción: Apetifort Freshly 500 Mg X30 Cápsulas\nRegistro Sanitario INVIMA: PFM2016-0002542\nPrincipio Activo: FITOTERAPEUTICO\nConcentración: N/A\nForma farmacéutica: TABLETA/CAPSULA",
+    "registros": [
+     {
+      "registro": "PFM2016-0002542",
+      "oficial": {
+       "producto": "MILENRAMA CAPSULAS",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2026-12-21",
+       "presentacion": "BLISTER EN PVC TRANSPARENTE Y FOIL DE ALUMINIO X 2 4 6 8 10 12 CAPSULAS EN CAJA POR 1 2 3 4 5 6 7 8 9 10 BLISTER",
+       "expediente": "20107036"
+      }
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "puntaje": 1.0,
+    "titulo": "Jarabe Apetifort Natural Freshly Miel X 240Ml",
+    "url": "https://www.locatelcolombia.com/7707232090986-jarabe-apetifort-natural-freshly-miel-x-240ml/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7707232090986_1_Jarabe-Apetifort-Natural-Freshly-Miel-X-240Ml.jpg",
+     "7707232090986_2_Jarabe-Apetifort-Natural-Freshly-Miel-X-240Ml.jpg",
+     "7707232090986_3_Jarabe-Apetifort-Natural-Freshly-Miel-X-240Ml.jpg"
+    ],
+    "texto": "Jarabe Apetifort Natural Freshly Miel X 240Ml\nEAN: 7707232090986",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE022",
+  "bodega": "ARTRISAN PLUS BLISTER x 20 CAPSULAS",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Artrisán Plus Natural Freshly 20 cápsulas – Apoyo articular",
+    "url": "https://www.hebevital.com.co/product/artrisan-plus-natural-freshly-20-capsulas-apoyo-articular/",
+    "n_imagenes": 1,
+    "archivos": [
+     "ARTRISAN_PLUS_X_20_CAPSULAS-NATURAL-FRESHLY.webp"
+    ],
+    "texto": "El Artrisán Plus de Natural Freshly con 20 cápsulas es un suplemento natural que ayuda a reducir la inflamación, aliviar el dolor y fortalecer las articulaciones en casos de artritis y desgaste articular. \n El Artrisán Plus X 20 cápsulas de Natural Freshly es un suplemento natural formulado para brindar apoyo a la salud articular en personas con artritis, artrosis, osteoartritis reumatoide o problemas de desgaste en cartílagos y articulaciones. \n Su fórmula combina ingredientes naturales con propiedades antiinflamatorias y analgésicas , que ayudan a disminuir el dolor y la rigidez, favoreciendo la movilidad y el bienestar diario. \n ✨ Beneficios principales: \n Reduce la inflamación articular. \n Alivia dolores ocasionados por artritis, artrosis y osteoartritis. \n Favorece la regeneración y protección del cartílago. \n Mejora la movilidad y la flexibilidad de las articulaciones. \n Apoya el bienestar en personas con desgaste articular por la edad o la actividad física. \n 📌 Modo de uso sugerido: \n Consumir según recomendación del médico o especialista en salud natural. No exceder la dosis diaria recomendada. \n Con Artrisán Plus de Natural Freshly , tus articulaciones estarán más fuertes y tu movilidad recuperará su vitalidad. 🌿",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Artrisan Plus 20 Cápsulas Freshly",
+    "url": "https://www.drogueriasanjorge.com/tienda/naturales/control-articular/artrisan-plus-20-capsulas-freslhy/",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232092560-1.jpg"
+    ],
+    "texto": "Registro Sanitario: PFM2012-0001900",
+    "registros": [
+     {
+      "registro": "PFM2012-0001900",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Artrisan Plus Freshly 500 Mg X20 Cápsulas",
+    "url": "https://www.olimpica.com/artrisan-plus-500-mg-caja-x-20-capsulas-7707232092560-1603900/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232092560.jpg"
+    ],
+    "texto": "Descripción: Artrisan Plus Freshly 500 Mg X20 Cápsulas\nRegistro Sanitario INVIMA: RSAD13I24101\nPrincipio Activo: ALCACHOFA/ORTIGA/AJO\nConcentración: 200MG/200MG/100MG\nForma farmacéutica: CAPSULA",
+    "registros": [
+     {
+      "registro": "RSAD13I24101",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 1.0,
+    "titulo": "Natural Freshly Artrisan plus blister (Envios a colombia) caja*20 cápsulas",
+    "url": "https://naturlinecolombia.com.co/inicio/718-natural-freshly-artrisan-plus-blister-envios-a-colombia-caja20-capsulas.html",
+    "n_imagenes": 1,
+    "archivos": [
+     "natural-freshly-artrisan-plus-blister-envios-a-colombia-caja20-capsulas.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   },
+   {
+    "i": 4,
+    "puntaje": 1.0,
+    "titulo": "Artrisán Plus Cápsulas Natural Freshly",
+    "url": "https://drogueriaverdeynatural.com/tienda/artrisan-plus-natural-freshly/",
+    "n_imagenes": 2,
+    "archivos": [
+     "Artrisan-Plus-X-50-Capsulas-Natural-Freshly.jpg",
+     "logo-8.jpg"
+    ],
+    "texto": "Artrisán Plus x 50 Cápsulas Natural Freshly \n PRESENTACIÓN:\n Frasco x 50 Cápsulas.\n COMPOSICIÓN: \nÁcido fólico, fosfato dibásico de calcio, colágeno, biotina, niaminacina, vitamina A, vitamina C, vitamina B1, vitamina B2, vitamina B12, sulfato de zinc, vitamina E, vitamina D3, Uva.\n LABORATORIO:\n Natural Freshly\n LEYENDA: \nESTE PRODUCTO ES UN SUPLEMENTO DIETARIO.\nNO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA.\nMANTENGASE FUERA DEL ALCANCE DE LOS NIÑOS.\nPUEDE CAUSAR HIPERSENSIBILIDAD.\nNO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA.\n LA INFORMACIÓN FACILITADA ACERCA DE LOS PRODUCTOS SON SÓLO Y EXCLUSIVAMENTE PARA EL CONOCIMIENTO DE MODO GENERAL DEL PRODUCTO. \n PARA MÁS INFORMACIÓN CONSULTE A SU MÉDICO O ESPECIALISTA. \n REGISTRO SANITARIO INVIMA:\n SD2011-0001893\n Artrisán Plus x 50 Cápsulas Natural Freshly \n PRESENTACIÓN:\n Frasco x 50 Cápsulas.\n COMPOSICIÓN: \nÁcido fólico, fosfato dibásico de calcio, colágeno, biotina, niaminacina, vitamina A, vitamina C, vitamina B1, vitamina B2, vitamina B12, sulfato de zinc, vitamina E, vitamina D3, Uva.\n LABORATORIO:\n Natural Freshly \n LEYENDA: \nESTE PRODUCTO ES UN SUPLEMENTO DIETARIO.\nNO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA.\nMANTENGASE FUERA DEL ALCANCE DE LOS NIÑOS.\nPUEDE CAUSAR HIPERSENSIBILIDAD.\nNO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA.\n LA INFORMACIÓN FACILITADA ACERCA DE LOS PRODUCTOS SON SÓLO Y EXCLUSIVAMENTE PARA EL CONOCIMIENTO DE MODO GENERAL DEL PRODUCTO. \n PARA MÁS INFORMACIÓN CONSULTE A SU MÉDICO O ESPECIALISTA. \n REGISTRO SANITARIO INVIMA:\n SD2011-0001893",
+    "registros": [
+     {
+      "registro": "SD2011-0001893",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "puntaje": 1.0,
+    "titulo": "Artrisan Plus Cápsulas Natural Freshly",
+    "url": "https://tiendanaturistavital.com/dolor-e-inflamacion/583-509-artrisan-plus-capsulas-natural-freshly-.html",
+    "n_imagenes": 2,
+    "archivos": [
+     "artrisan-plus-capsulas-natural-freshly-.jpg",
+     "artrisan-plus-capsulas-natural-freshly-.jpg"
+    ],
+    "texto": "Es utilizado para el tratamiento de la artrosis, artritis y osteoartritis. Es un constituyente natural de los cartílagos, el cual estimula la producción de los tejidos conectivos del cuerpo, al igual que produce una buena lubricación para los mismos.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE023",
+  "bodega": "B H S N BIOTINA COMPLEX X50SOF USA",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "SUPLEMENTO CON COLAGENO Y BIOTIN + VITAMINAS X 50 UNIDADES/ BHSN COMPLEX",
+    "url": "https://www.falabella.com.co/falabella-co/product/156959185/suplemento-con-colageno-y-biotin-vitaminas-x-50-unidades-bhsn-complex",
+    "n_imagenes": 3,
+    "archivos": [
+     "w=1500",
+     "w=1500",
+     "w=1500"
+    ],
+    "texto": "SUPLEMENTO CON COLAGENO Y BIOTIN + VITAMINAS X 50 UNIDADES/ BHSN COMPLEX. SUPLEMENTO CON COLAGENO Y BIOTIN + VITAMINAS X 50 UNIDADES/ BHSN COMPLEX. SUPLEMENTO CON COLAGENO Y BIOTIN + VITAMINAS X 50 UNIDADES/ BHSN COMPLEX.\n SUPLEMENTO CON COLAGENO Y BIOTIN + VITAMINAS X 50 UNIDADES/ BHSN COMPLEX. SUPLEMENTO CON COLAGENO Y BIOTIN + VITAMINAS X 50 UNIDADES/ BHSN COMPLEX. SUPLEMENTO CON COLAGENO Y BIOTIN + VITAMINAS X 50 UNIDADES/ BHSN COMPLEX.\n SUPLEMENTO CON COLAGENO Y BIOTIN + VITAMINAS X 50 UNIDADES/ BHSN COMPLEX. SUPLEMENTO CON COLAGENO Y BIOTIN + VITAMINAS X 50 UNIDADES/ BHSN COMPLEX. SUPLEMENTO CON COLAGENO Y BIOTIN + VITAMINAS X 50 UNIDADES/ BHSN COMPLEX.\nCondicion del producto: Nuevo\nCantidad de paquetes: 1\nModo de fabricación: Industrial\nNombre del fabricante o importador: NATURAL FRESHLY\nRecomendaciones de uso: +18 \nCuidado: Normal\nTipo de dieta: Convencional\nGrupo INVIMA: Alimento\nDosis recomendada: 50 unidades\nCertificaciones: Hecho en EE. UU.\nHorario de uso: Día\nBeneficio Principal: Belleza (piel,cabello,uñas)\nIncluye: N/A\nCantidad contenida en el empaque: 1\nRestricciones de uso: +18\nModelo: 1\nCaracterísticas: Natural\nForma farmacéutica: Cápsula\nPaís de origen: Estados Unidos\nGarantía del proveedor: 3 meses\nDetalle de la garantía: 1 MES\nPeso del producto: 1\nRegistro sanitario: RSA-0038043-2025\nTipo: Colágeno",
+    "registros": [
+     {
+      "registro": "RSA-0038043-2025",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Suplemento dietario NATURAL FRESHLY BHSN complex con biotina (50  und)",
+    "url": "https://secure.carulla.com/bhsn-biotina-complex-406754/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "BHSN-BIOTINA-COMPLEX-160144_a.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE027",
+  "bodega": "BUCOCARE MENTHOLYPTUS X 250 ML",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "ACTIVOX ICE ZERO CX12 SOBRES PASTILLAS MASTICABLES CON JENGIBRE+MENTHOLYPTUS(NATURAL FRESHLY) – NATURAL FRESHLY",
+    "url": "https://ecofarma.co/producto/activox-ice-zero-cx12-sobres-pastillas-masticables-con-jengibrementholyptusnatural-freshly-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "ACTIVOX-ICE-ZERO-CX12-SOBRES-PASTILLAS-MASTICABLES-CON-JENGIBREMENTHOLYPTUSNATUR"
+    ],
+    "texto": "Pastillas masticables con jengibre y menthol/eucaliptus para refrescar el aliento. Formato en sobres, práctico para llevar.\n Para qué sirve ACTIVOX ICE ZERO CX12 SOBRES PASTILLAS MASTICABLES CON JENGIBRE+MENTHOLYPTUS(NATURAL FRESHLY) – NATURAL FRESHLY y cómo funciona?\n ACTIVOX ICE ZERO CX12 es un producto de cuidado personal en formato de pastillas masticables pensadas para ayudar a refrescar el aliento y aportar una sensación de frescura “ice zero”. Su fórmula combina sabores y componentes de perfil fresco, con jengibre y menthol/eucaliptus, que al masticarse liberan una experiencia aromática intensa y contribuyen a una respiración más agradable durante el día. \n ¿Cómo debo usar o tomar ACTIVOX ICE ZERO CX12 SOBRES PASTILLAS MASTICABLES CON JENGIBRE+MENTHOLYPTUS(NATURAL FRESHLY) – NATURAL FRESHLY?\n Abre un sobre, extrae la pastilla masticable y mastícala lentamente. Puedes tomarla cuando lo necesites, por ejemplo antes de reuniones, después de comer o en cualquier momento que busques un aliento más fresco. No se recomienda exceder la cantidad indicada en el empaque. Al ser masticables, su efectividad está vinculada a masticar y permitir la liberación de sus componentes. \n ¿Qué ingredientes contiene ACTIVOX ICE ZERO CX12 SOBRES PASTILLAS MASTICABLES CON JENGIBRE+MENTHOLYPTUS(NATURAL FRESHLY) – NATURAL FRESHLY y por qué son importantes\n ACTIVOX ICE ZERO CX12 destaca por su combinación de jengibre y menthol/eucaliptus (Natural Freshly). El jengibre aporta un perfil especiado y con carácter, mientras que el menthol y el eucaliptus se asocian con sensaciones refrescantes. Junto",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE028",
+  "bodega": "CALCI SOYA LIGHT 400 GR",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Calci Soya Light Vainilla 400 gr. – Natural Freshly",
+    "url": "https://misnaturales.com/tienda/calci-soya-light-vainilla-400-gr-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "0770-Calci-Soya-Light-Vainilla-400-gr–Natural-Freshly-misnaturales-tienda-naturi"
+    ],
+    "texto": "Producto Natural Freshly\n Tarro de 400 gr. Sabor Vainilla\n Calci Soya Light Vainilla 400 gr. – Natural Freshly\n ALIMENTO A BASE DE LECHE DE SOYA CON OMEGA 3-6-9, ENRIQUECIDO CON VITAMINAS.\n Alimento rico en Calcio, Vitamina D, Hierro, Fibra y Leche d",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Calci Soya Light Vainilla 400 g Freshly",
+    "url": "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/suplementos-dietarios/calci-soya-light-vainilla-400gr-freslhy/",
+    "n_imagenes": 1,
+    "archivos": [
+     "CALCI-SOYA-LIGHT-VAINILLA-400-GR-FRESLHY.jpg"
+    ],
+    "texto": "Calci Soya Light Vainilla 400 g Freshly",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Calci Soya Light Vainilla 400 g Freshly",
+    "url": "https://naturistaacosta.com/producto/calci-soya-light-vainilla-400-g-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Calci-Soya-Light-Vainilla-400-g-Freshly.png"
+    ],
+    "texto": "¿Por qué Tomar Calci Soya Light Vainilla 400 g Freshly?\n Calci-Soya Light de Natural Freshly es una deliciosa mezcla en polvo a base de soya, avena y proteína de suero lácteo, ideal para fortalecer los huesos, mantener una buena digestión y cuidar tu",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.67,
+    "titulo": "Calci-Soya Freshly Coral Calcium Lata 400 G",
+    "url": "https://www.olimpica.com/calci-soya-coral-calcium-lata-x-400-gramos-7707232097176-944959/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232097176.jpg"
+    ],
+    "texto": "Descripción: Calci-Soya Freshly Coral Calcium Lata 400 G\n Registro Sanitario INVIMA: RSAE10I9812\nPrincipio Activo: HOMEOPATICOS\nConcentración: N/A\nForma farmacéutica: POLVO SUSP ORAL",
+    "registros": [
+     {
+      "registro": "RSAE10I9812",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "puntaje": 0.67,
+    "titulo": "CALCIO + VITAMINA D +OMEGA 3 6 9 + VITAMINAS Y MINERALES/CALCI-SOYA",
+    "url": "https://www.falabella.com.co/falabella-co/product/147987551/calcio-vitamina-d-omega-3-6-9-vitaminas-y-minerales-calci-soya",
+    "n_imagenes": 2,
+    "archivos": [
+     "w=1500",
+     "w=1500"
+    ],
+    "texto": "Impulsa tu bienestar diario con Calci-Soya de Natural Freshly, una deliciosa y nutritiva mezcla en polvo sabor vainilla, diseñada para complementar tu alimentación y llenar tu día de vitalidad. Su fórmula única combina soya, proteína de suero de leche y avena, enriquecida con Calcio, Vitamina D, Omega 3-6-9, vitaminas y minerales esenciales para fortalecer tus huesos, apoyar tu sistema inmunológico y promover un óptimo funcionamiento del organismo. Disfruta de una bebida deliciosa, baja en calorías y fácil de preparar, ideal para personas a partir de los 12 años que buscan un estilo de vida saludable y equilibrado. ¡Dale a tu cuerpo el impulso que necesita con Calci-Soya!\n Fórmula completa: Calcio, Vitamina D, Omega 3-6-9, vitaminas y minerales.\n Delicioso sabor vainilla artificial.\n Fácil y rápida preparación en polvo.\n Ideal para complementar una dieta balanceada.\n Registro Sanitario: SD2019-0000625-R1.\n OBI DESCRIPTION EMOTIONAL\nCondicion del producto: Nuevo\nInstrucciones de uso: 2 al dia\nModo de fabricación: Industrial\nNombre del fabricante o importador: Natural freshly\nRegistro SIC: 2411\nRecomendaciones de uso: 12 Años\nCuidado: Normal\nIncluye: 1\nCantidad contenida en el empaque: 1\nModelo: 1P\nCaracterísticas: Natural\nForma farmacéutica: Polvo\nGarantía del proveedor: 3 meses\nDetalle de la garantía: 1 mes\nPeso del producto: 1\nRegistro sanitario: SD2019-0000625-R1\nCantidad de paquetes: 1\nRestricciones de uso: 12",
+    "registros": [
+     {
+      "registro": "SD2019-0000625-R1",
+      "oficial": {
+       "producto": "OMEGA 3-6-9. (LINEAS DE COMERCIALIZACION MILLENIUM NATURAL SYSTEMS) , NF OMEGA 3-6-(LINEAS DE COMERCIALIZACION .NUTRIFIT)",
+       "titular": "NATURAL SYSTEMS INTERNATIONAL S.A.",
+       "estado_invima": "Vigente",
+       "vence": "2029-04-04",
+       "presentacion": "ENVASE DE KODAPACK PET COPOLYESTER 9921 AZUL BLANCO FRASCOS DE 150 CC Y 200 CC CON CAPACIDAD PARA 30/60 SOFGELS CON TAPA DE SEGURIDAD EN HG DE BISAGRA EN POLIETILENO DE BAJA DENSIDAD LDPE COLOR BLANCA LINER METALIZADO",
+       "expediente": "19988072"
+      }
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "puntaje": 0.67,
+    "titulo": "FRESHLY PAUSIA MAX FORTE FX50CAP (ISOFLAVONAS DE SOYA + CALCIO + VITAMINA D3, E + MAGNESIO + COLAGENO + BIOTINA + ZINC)(NATURAL FRESHLY)",
+    "url": "https://ecofarma.co/producto/freshly-pausia-max-forte-fx50cap-isoflavonas-de-soya-calcio-vitamina-d3-e-magnesio-colageno-biotina-zincnatural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "FRESHLY-PAUSIA-MAX-FORTE-FX50CAP-ISOFLAVONAS-DE-SOYA-CALCIO-VITAMINA-D3-E-MAGNES"
+    ],
+    "texto": "Apoya la salud ósea y hormonal con isoflavonas, calcio, magnesio, colágeno y vitaminas, ideal para aliviar síntomas de menopausia.\n Para qué sirve FRESHLY PAUSIA MAX FORTE FX50CAP y cómo funciona?\n FRESHLY PAUSIA MAX FORTE FX50CAP es un complemento multivitamínico diseñado para apoyar la salud hormonal, ósea y de la piel, especialmente indicado para mujeres en la etapa de la menopausia. Contiene una combinación de isoflavonas de soya, calcio, vitamina D3, magnesio, zinc, colágeno y biotina que contribuyen a aliviar los síntomas de la menopausia, mejorar la densidad ósea y mantener el bienestar general.\n ¿Cómo debo usar o tomar FRESHLY PAUSIA MAX FORTE FX50CAP?\n La dosificación recomendada de FRESHLY PAUSIA MAX FORTE FX50CAP es de una cápsula diaria, preferiblemente con una comida para optimizar la absorción de nutrientes. Siempre es importante seguir las indicaciones del envase y consultar a un médico o nutricionista antes de comenzar cualquier suplemento.\n ¿Qué ingredientes contiene FRESHLY PAUSIA MAX FORTE FX50CAP y por qué son importantes?\n FRESHLY PAUSIA MAX FORTE FX50CAP incluye isoflavonas de soya, calcio, vitamina D3, magnesio, zinc, colágeno y biotina. Las isoflavonas de soya ayudan a aliviar los síntomas de la menopausia; el calcio y la vitamina D3 son esenciales para la salud ósea; el magnesio contribuye al funcionamiento normal de los músculos; el zinc apoya el sistema inmunológico; el colágeno beneficia la piel y las biotina favorece la salud capilar.\n ¿Qué efectos secundarios comunes tiene FRESHLY PAUSIA MAX FORTE FX50CAP?\n Los efectos secundarios de FRESHLY PA",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE034",
+  "bodega": "COLAGENO FRESLY X 60 CAP",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "con",
+   "registro": "SD2023-0001840-R1",
+   "tipo": "suplemento",
+   "nota": "número publicado en farmatodo y confirmado vigente en datos abiertos INVIMA; corrige el registro anterior (era de la marca Natural Medicine)"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Colageno Natural Freshly Complex Fra 60 Cap 1 U",
+    "url": "https://secure.carulla.com/colageno-natural-freshly-complex-fra-60-cap-1-u-100688052/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "colageno-natural-freshly-complex-fra-60-cap-1-u.jpg",
+     "colageno-natural-freshly-complex-fra-60-cap-1-u.jpg",
+     "colageno-natural-freshly-complex-fra-60-cap-1-u.jpg"
+    ],
+    "texto": "COLAGENO NATURAL FRESHLY COMPLEX FRA 60 CAP 1 U",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "COLAGENO COMPLEX SUPLEMENTO X 60 UNIDADES/",
+    "url": "https://www.falabella.com.co/falabella-co/product/148225070/COLAGENO-COMPLEX-SUPLEMENTO-X-60-CAPSULAS-NATURAL-FRESHLY",
+    "n_imagenes": 2,
+    "archivos": [
+     "w=1500",
+     "w=1500"
+    ],
+    "texto": "Descubre el Colágeno Complex de NATURAL FRESHLY, el suplemento multivitamínico esencial para quienes buscan un bienestar integral en {CO}. Con 60 cápsulas, este producto industrial está formulado para nutrir tu cuerpo desde el interior, contribuyendo",
+    "registros": [
+     {
+      "registro": "NSA-0021128-2025",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "COLAGENO + BIOTINA+VITAMINA C PILOPRONT X 60 UNIDADES",
+    "url": "https://www.falabella.com.co/falabella-co/product/146264787/COLAGENO-+-BIOTINA+VITAMINA-C-PILOPRONT-X-60-CAPSULAS",
+    "n_imagenes": 2,
+    "archivos": [
+     "w=1500",
+     "w=1500"
+    ],
+    "texto": "¡Dale a tu cabello el impulso que necesita con COLÁGENO + BIOTINA + VITAMINA C PILOPRONT de NATURAL FRESHLY ! Estas cápsulas han sido diseñadas para fortalecer tu cabello desde la raíz, previniendo la caída y estimulando un crecimiento saludable. Su fórmula avanzada, con ingredientes naturales y vitaminas esenciales, nutre tu cabello desde el interior, brindándole vitalidad y brillo. ¡Recupera la confianza en tu cabello y luce una melena radiante!\n Fórmula Triple Acción: Colágeno, biotina y vitamina C trabajan sinérgicamente para un cabello fuerte y saludable.\n Cuidado Integral: Fortalece el cabello, previene la caída y estimula el crecimiento.\n Ingredientes Naturales: Elaborado con ingredientes de alta calidad para un cuidado natural y efectivo.\n Fácil de Incorporar: Cápsulas fáciles de ingerir, ideales para tu rutina diaria (2 al día).\n Registro Sanitario: Producto con registro sanitario NSA-0019607-2025, garantizando su seguridad y calidad.\n OBI DESCRIPTION EMOTIONAL\nCondicion del producto: Nuevo\nRegistro sanitario: NSA-0019607-2025\nInstrucciones de uso: 2 al dia\nModo de fabricación: Industrial\nNombre del fabricante o importador: Natural freshly\nRecomendaciones de uso: 18 años\nCuidado: Normal\nRestricciones de uso: 18\nGarantía del proveedor en meses: 1\nIncluye: 1\nCantidad contenida en el empaque: 1\nModelo: 1p\nCaracterísticas: Natural\nForma farmacéutica: Cápsula\nGarantía del proveedor: 3 meses\nDetalle de la garantía: 1 mes\nPeso del producto: 1\nTipo de vitamina: Multivitaminicos\nCantidad de paquetes: 1",
+    "registros": [
+     {
+      "registro": "NSA-0019607-2025",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 1.0,
+    "titulo": "COLAGENO FORTE/ SUPLEMENTO X 60 UNIDADES/",
+    "url": "https://www.falabella.com.co/falabella-co/product/148228695/colageno-forte-suplemento-x-60-unidades-natural-freshly",
+    "n_imagenes": 2,
+    "archivos": [
+     "w=1500",
+     "w=1500"
+    ],
+    "texto": "¡Fortalece tu belleza desde adentro con Colágeno Forte de Natural Freshly! Este suplemento nutricional es tu aliado perfecto para lucir una piel radiante, un cabello fuerte y unas uñas impecables. Su fórmula avanzada, enriquecida con colágeno hidrolizado, biotina y vitamina C, trabaja sinérgicamente para brindarte resultados visibles y duraderos. Dale a tu cuerpo el impulso que necesita para mantener su vitalidad y juventud.\n Contribuye a mejorar la elasticidad de la piel, disminuyendo la apariencia de arrugas y líneas de expresión.\n Fortalece el cabello y las uñas, promoviendo su crecimiento y resistencia.\n Apoya la salud de las articulaciones, huesos y cartílagos, aportando mayor flexibilidad y movilidad.\n Fórmula con colágeno hidrolizado para una mejor absorción y aprovechamiento de los nutrientes.\n Cada unidad contiene 60 cápsulas, ideal para un tratamiento completo de dos meses (una cápsula al día). Registro sanitario: NSA-0021128-2025.\n OBI DESCRIPTION EMOTIONAL\nCondicion del producto: Nuevo\nInstrucciones de uso: 1 al dia\nModo de fabricación: Industrial\nNombre del fabricante o importador: Natural freshly\nRecomendaciones de uso: 18 años\nCuidado: Normal\nIncluye: 1\nCantidad contenida en el empaque: 1\nRestricciones de uso: 18\nModelo: 1P\nCaracterísticas: Natural\nForma farmacéutica: Cápsula\nGarantía del proveedor: 3 meses\nDetalle de la garantía: 1 mes\nPeso del producto: 0.5\nRegistro sanitario: NSA-0021128-2025\nTipo de vitamina: Multivitaminicos\nCantidad de paquetes: 1",
+    "registros": [
+     {
+      "registro": "NSA-0021128-2025",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "puntaje": 1.0,
+    "titulo": "Colageno Frasco X 60 Capsulas",
+    "url": "https://www.locatelcolombia.com/7707232092256-colageno-frasco-x-60-capsulas-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232092256.png"
+    ],
+    "texto": "COLAGENO FRASCO X 60 CAPSULAS\nReg. San. Nº INVIMA M-SD2011-0001840",
+    "registros": [
+     {
+      "registro": "SD2011-0001840",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "puntaje": 1.0,
+    "titulo": "Colageno Complex Frasco X 60 Capsulas",
+    "url": "https://www.locatelcolombia.com/7707232095882-colageno-complex-frasco-x-60-capsulas-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232095882.png"
+    ],
+    "texto": "Colageno Complex Frasco X 60 Capsulas\nPrincipio: Colageno\nRegistro Sanitario: SD2023-0001840 - R1",
+    "registros": [
+     {
+      "registro": "SD2023-0001840-R1",
+      "oficial": {
+       "producto": "COLAGENO",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2033-09-08",
+       "presentacion": "BLISTER EN PVC TRANSPARENTE Y FOIL DE ALUMINIO POR 2 4 6 8 10 CAPSULAS EN CAJA DE CARTÓN MAULE POR 1 2 3 4 5 6 7 8 9 10 11 12 BLISTER",
+       "expediente": "20031204"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "FRE036",
+  "bodega": "COLAGENO+BIOT+ZINC FRES LIQ X500ml",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.4,
+    "titulo": "Bebida Concentrada Colageno + Biotina+ Zinc",
+    "url": "https://www.drogueriascolsubsidio.com/bebida-concentrada-colageno--biotina-zinc-7707232094458/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7707232094458-1.jpg.jpg",
+     "7707232094458-2.jpg.jpg",
+     "7707232094458-3.jpg.jpg"
+    ],
+    "texto": "Colágeno+Biotina+Zinc Bebida Pague360 ml Lleve500 ml\n Características y propiedades: \n Previene el envejecimiento prematuro, estrés oxidativo,formula anti-age que proteje la estructura de la piel brindando firmeza, elasticidad e hidratación,favorece la salud visual, dolores articulares y musculares ,evitando la degeneración del tejido cartilaginoso.\n Modo de uso, posología o indicaciones \n Posologia : tomar 1 a 2 copas ( 30 ml) dosificadoras disueltas en 1 vaso de agua de (240ml) cuantas veces lo desee, como bebdia refresescante disuelva en agua fria;como bebdia aroimatica disuelva en agua caliente,agitese antes de usar\n Composición, ingredientes o materiales: \n Bebida concentrada con colágeno con fruta – biotina y zinc. 0% grasa, 0% calorías, 0% colesterol, libre de sodio, sin azúcar añadido.\n Contraindicaciones, advertencias y Precauciones: \n CONTRAINDICACIONES Y ADVERTENCIAS: REACCIONES ALERGICAS,HIPERSENSIBILIDAD A ALGUNOS DE LOS COMPONENTES.\n Marca comercial del producto: \n Colágeno",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.4,
+    "titulo": "Colageno + Biotina + Vitamina C Polvo Natural Fresh X 120G",
+    "url": "https://www.locatelcolombia.com/7707232090658-colageno---biotina---vitamina-c-polvo-natural-fresh-x-120g/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090658_1_COLAGENO---BIOTINA---VITAMINA-C-POLVO-NATURAL-FRESH-X-120G.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Colageno y Vit.c y Biotina\nRegistro Sanitario: RSAD12I71111\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de",
+    "registros": [
+     {
+      "registro": "RSAD12I71111",
+      "oficial": {
+       "producto": "MEZCLA EN POLVO PARA PREPARAR BEBIDAS CON PULPA DE FRUTA, LIOFILIZADA VARIEDADES 1 CON COLÁGENO, BIOTINA Y VITAMINA C SABOR A MORA, NARANJA, FRESA, UVA, PIÑA, LIMON, LULO, GUANABANA, FRUTOS ROJOS, FRUTOS AMARILLOS, FRUTOS TROPICALES, FRUTOS VERDES, MANZANA VERDE, DURAZNO, MANDARINA, VAINILLA, PIÑA COLADA, MARACUYÁ, MANGOSTINO, CEREZA, CRANBERRY, TROPICAL Y COCO; VARIEDAD 2 CON ESPIRULINA SABOR A MORA, NARANJA, FRESA, UVA, PIÑA, LIMON, LULO, GUANABANA.",
+       "titular": "C I GLOBAL BUSINESS S.A. EN REORGANIZACION",
+       "estado_invima": "Vencido",
+       "vence": "2021-03-11",
+       "presentacion": "",
+       "expediente": "20030970"
+      }
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.4,
+    "titulo": "FRESHLY PAUSIA MAX FORTE FX50CAP (ISOFLAVONAS DE SOYA + CALCIO + VITAMINA D3, E + MAGNESIO + COLAGENO + BIOTINA + ZINC)(NATURAL FRESHLY)",
+    "url": "https://ecofarma.co/producto/freshly-pausia-max-forte-fx50cap-isoflavonas-de-soya-calcio-vitamina-d3-e-magnesio-colageno-biotina-zincnatural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "FRESHLY-PAUSIA-MAX-FORTE-FX50CAP-ISOFLAVONAS-DE-SOYA-CALCIO-VITAMINA-D3-E-MAGNES"
+    ],
+    "texto": "Apoya la salud ósea y hormonal con isoflavonas, calcio, magnesio, colágeno y vitaminas, ideal para aliviar síntomas de menopausia.\n Para qué sirve FRESHLY PAUSIA MAX FORTE FX50CAP y cómo funciona?\n FRESHLY PAUSIA MAX FORTE FX50CAP es un complemento multivitamínico diseñado para apoyar la salud hormonal, ósea y de la piel, especialmente indicado para mujeres en la etapa de la menopausia. Contiene una combinación de isoflavonas de soya, calcio, vitamina D3, magnesio, zinc, colágeno y biotina que contribuyen a aliviar los síntomas de la menopausia, mejorar la densidad ósea y mantener el bienestar general.\n ¿Cómo debo usar o tomar FRESHLY PAUSIA MAX FORTE FX50CAP?\n La dosificación recomendada de FRESHLY PAUSIA MAX FORTE FX50CAP es de una cápsula diaria, preferiblemente con una comida para optimizar la absorción de nutrientes. Siempre es importante seguir las indicaciones del envase y consultar a un médico o nutricionista antes de comenzar cualquier suplemento.\n ¿Qué ingredientes contiene FRESHLY PAUSIA MAX FORTE FX50CAP y por qué son importantes?\n FRESHLY PAUSIA MAX FORTE FX50CAP incluye isoflavonas de soya, calcio, vitamina D3, magnesio, zinc, colágeno y biotina. Las isoflavonas de soya ayudan a aliviar los síntomas de la menopausia; el calcio y la vitamina D3 son esenciales para la salud ósea; el magnesio contribuye al funcionamiento normal de los músculos; el zinc apoya el sistema inmunológico; el colágeno beneficia la piel y las biotina favorece la salud capilar.\n ¿Qué efectos secundarios comunes tiene FRESHLY PAUSIA MAX FORTE FX50CAP?\n Los efectos secundarios de FRESHLY PA",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE037",
+  "bodega": "COLICORT blister x12Cap 500mg",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "con",
+   "registro": "PFT2026-0002306-R1",
+   "tipo": "fitoterapeutico",
+   "nota": "número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Colicort 500 Mg Max Forte x 12 Cáps Natural freshly",
+    "url": "https://www.naturalia.com.co/colicort-500-mg-max-forte-x-12-caps-natural-freshly",
+    "n_imagenes": 2,
+    "archivos": [
+     "colicort_max_forte-removebg-preview.png",
+     "Colicort-removebg-preview.png"
+    ],
+    "texto": "Manténgase fuera del alcance de los niños.&nbsp;Almacénese en su envase original y protegido de la luz y el calor a temperatura inferior a 30º humedad relativa 65%.&nbsp; Característica: 12 Cápsulas Medidas: 11 x 8 x 2 25 gr&nbsp;Registro: PFM2014-0002306",
+    "registros": [
+     {
+      "registro": "PFM2014-0002306",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Colicort Max Forte 500Mg X 12 Capsulas",
+    "url": "https://www.locatelcolombia.com/7707232091860-colicort-max-forte-500mg-x-12-capsulas/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232091860_1_COLICORT-MAX-FORTE-500MG-X-12-CAPSULAS.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Milenrama\nRegistro Sanitario: PFM2014-0002306\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2014-0002306",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Colicort 500 mg 12 Cápsulas Freshly",
+    "url": "https://www.drogueriasanjorge.com/tienda/naturales/otros/colicort-500mg-12cap-freslhy/",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232092492-7.jpg"
+    ],
+    "texto": "Registro Sanitario: 2003N-0000196 \n ES UN FITOTERAPÉUTICO. NO EXCEDER SU CONSUMO. LEER INDICACIONES Y CONTRAINDICACIONES. SI LOS SÍNTOMAS PERSISTEN, CONSULTAR AL MÉDICO.",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 1.0,
+    "titulo": "Colicort Max Forte 500 Mg Freshly X12 Cápsulas",
+    "url": "https://www.olimpica.com/colicort-natural-freshly-caj-7707232091860-1348170/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232091860.jpg"
+    ],
+    "texto": "Descripción: Colicort Max Forte 500 Mg Freshly X12 Cápsulas\nRegistro Sanitario INVIMA: PFM2014-0002306\nPrincipio Activo: MILENRAMA POLVO/ACHILLEA MILLEFOLIUM/GREEN ARROW\nConcentración: 500MG\nForma farmacéutica: CAPSULA",
+    "registros": [
+     {
+      "registro": "PFM2014-0002306",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "puntaje": 0.5,
+    "titulo": "SUPLEMENTO CON MILENRAMA X 12 UNIDADES/ COLICORT MAX FORTE",
+    "url": "https://www.falabella.com.co/falabella-co/product/152559307/suplemento-con-milenrama-x-12-unidades-colicort-max-forte",
+    "n_imagenes": 3,
+    "archivos": [
+     "w=1500",
+     "w=1500",
+     "w=1500"
+    ],
+    "texto": "SUPLEMENTO CON MILENRAMA X 12 UNIDADES/ COLICORT MAX FORTE. NATURAL FRESHLY. SUPLEMENTO CON MILENRAMA X 12 UNIDADES/ COLICORT MAX FORTE. NATURAL FRESHLY.\n SUPLEMENTO CON MILENRAMA X 12 UNIDADES/ COLICORT MAX FORTE. NATURAL FRESHLY. SUPLEMENTO CON MILENRAMA X 12 UNIDADES/ COLICORT MAX FORTE. NATURAL FRESHLY.\n SUPLEMENTO CON MILENRAMA X 12 UNIDADES/ COLICORT MAX FORTE. NATURAL FRESHLY. SUPLEMENTO CON MILENRAMA X 12 UNIDADES/ COLICORT MAX FORTE. NATURAL FRESHLY.\n SUPLEMENTO CON MILENRAMA X 12 UNIDADES/ COLICORT MAX FORTE. NATURAL FRESHLY. SUPLEMENTO CON MILENRAMA X 12 UNIDADES/ COLICORT MAX FORTE. NATURAL FRESHLY.\nCondicion del producto: Nuevo\nInstrucciones de uso: 1 al dia\nModo de fabricación: Industrial\nNombre del fabricante o importador: Natural freshly\nRecomendaciones de uso: 18 años\nCuidado: Normal\nIncluye: 1\nCantidad contenida en el empaque: 1\nRestricciones de uso: 18\nModelo: 1\nCaracterísticas: Natural\nForma farmacéutica: Cápsula\nGarantía del proveedor: 3 meses\nDetalle de la garantía: 1 mes\nPeso del producto: 1\nRegistro sanitario: PFM2016-0002542\nTipo de vitamina: Multivitaminicos\nCantidad de paquetes: 1",
+    "registros": [
+     {
+      "registro": "PFM2016-0002542",
+      "oficial": {
+       "producto": "MILENRAMA CAPSULAS",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2026-12-21",
+       "presentacion": "BLISTER EN PVC TRANSPARENTE Y FOIL DE ALUMINIO X 2 4 6 8 10 12 CAPSULAS EN CAJA POR 1 2 3 4 5 6 7 8 9 10 BLISTER",
+       "expediente": "20107036"
+      }
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "puntaje": 0.5,
+    "titulo": "Colicort x 12 Cap – Natural Freshly",
+    "url": "https://supermercadonaturista.com/colicort-caja-freshly-458.html",
+    "n_imagenes": 3,
+    "archivos": [
+     "colicort-caja-freshly.jpg",
+     "colicort-caja-freshly.jpg",
+     "colicort-caja-freshly.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE038",
+  "bodega": "CONTORNO OJOS DIA x30 g",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "con",
+   "registro": "NSOC82713-17CO",
+   "tipo": "cosmetico",
+   "nota": "número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Crema Facial Natural Freshly Contorno Ojos Dia X 30G",
+    "url": "https://www.locatelcolombia.com/7707232090764-crema-facial-natural-freshly-contorno-ojos-dia-x-30g/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090764_1_CREMA-FACIAL-NATURAL-FRESHLY-CANNABIS-CONTORNO-OJOS-DIA-X-30G.jp"
+    ],
+    "texto": "CREMA FACIAL NATURAL FRESHLY CONTORNO OJOS DIA X 30G\r\nExclusiva formula con aceite natural de semillas de cannabis sativa, ácido hialurónico, extracto de manzanilla marítima y extracto de helecho que ayudan a recuperar la luminosidad del contorno de los ojos.\r\n- Uso diario día. \r\n- Ofrece tonicidad, firmeza, y atenúa líneas de expresión.\r\nRegistro Sanitario: NSOC82713-17CO",
+    "registros": [
+     {
+      "registro": "NSOC82713-17CO",
+      "oficial": {
+       "producto": "CONTORNO DE OJOS CON CANNABIS SATIVA SEED OIL & ACIDO HIALURONICO",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2031-11-08",
+       "presentacion": "",
+       "expediente": "20137506"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Crema Facial Natural Freshly Contorno Ojos Dia X 30G",
+    "url": "https://tiendaonline.puntoscolombia.com/crema-facial-natural-freshly-contorno-ojos-dia-x-30g-431080/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "image-73c31cb4cf71412a9c23c492b0774813.jpg"
+    ],
+    "texto": "CREMA FACIAL NATURAL FRESHLY CONTORNO OJOS DIA X 30G\r\nExclusiva formula con aceite natural de semillas de cannabis sativa, ácido hialurónico, extracto de manzanilla marítima y extracto de helecho que ayudan a recuperar la luminosidad del contorno de los ojos.\r\n- Uso diario día. \r\n- Ofrece tonicidad, firmeza, y atenúa líneas de expresión.\r\nRegistro Sanitario: NSOC82713-17CO",
+    "registros": [
+     {
+      "registro": "NSOC82713-17CO",
+      "oficial": {
+       "producto": "CONTORNO DE OJOS CON CANNABIS SATIVA SEED OIL & ACIDO HIALURONICO",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2031-11-08",
+       "presentacion": "",
+       "expediente": "20137506"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "FRE039",
+  "bodega": "CONTORNO OJOS NOCHE x30g",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.67,
+    "titulo": "Crema Facial Natural Freshly Contorno Ojos Dia X 30G",
+    "url": "https://www.locatelcolombia.com/7707232090764-crema-facial-natural-freshly-contorno-ojos-dia-x-30g/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090764_1_CREMA-FACIAL-NATURAL-FRESHLY-CANNABIS-CONTORNO-OJOS-DIA-X-30G.jp"
+    ],
+    "texto": "CREMA FACIAL NATURAL FRESHLY CONTORNO OJOS DIA X 30G\r\nExclusiva formula con aceite natural de semillas de cannabis sativa, ácido hialurónico, extracto de manzanilla marítima y extracto de helecho que ayudan a recuperar la luminosidad del contorno de los ojos.\r\n- Uso diario día. \r\n- Ofrece tonicidad, firmeza, y atenúa líneas de expresión.\r\nRegistro Sanitario: NSOC82713-17CO",
+    "registros": [
+     {
+      "registro": "NSOC82713-17CO",
+      "oficial": {
+       "producto": "CONTORNO DE OJOS CON CANNABIS SATIVA SEED OIL & ACIDO HIALURONICO",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2031-11-08",
+       "presentacion": "",
+       "expediente": "20137506"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.67,
+    "titulo": "Crema Facial Natural Freshly Contorno Ojos Dia X 30G",
+    "url": "https://tiendaonline.puntoscolombia.com/crema-facial-natural-freshly-contorno-ojos-dia-x-30g-431080/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "image-73c31cb4cf71412a9c23c492b0774813.jpg"
+    ],
+    "texto": "CREMA FACIAL NATURAL FRESHLY CONTORNO OJOS DIA X 30G\r\nExclusiva formula con aceite natural de semillas de cannabis sativa, ácido hialurónico, extracto de manzanilla marítima y extracto de helecho que ayudan a recuperar la luminosidad del contorno de los ojos.\r\n- Uso diario día. \r\n- Ofrece tonicidad, firmeza, y atenúa líneas de expresión.\r\nRegistro Sanitario: NSOC82713-17CO",
+    "registros": [
+     {
+      "registro": "NSOC82713-17CO",
+      "oficial": {
+       "producto": "CONTORNO DE OJOS CON CANNABIS SATIVA SEED OIL & ACIDO HIALURONICO",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2031-11-08",
+       "presentacion": "",
+       "expediente": "20137506"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "FRE043",
+  "bodega": "CRE-C GOMAS CAJA x 12 SOBRES",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.75,
+    "titulo": "cre c gomitas masticable (Envios a colombia) caja*12 sobres natural freshly",
+    "url": "https://naturlinecolombia.com.co/inicio/790-cre-c-gomitas-masticable-envios-a-colombia-caja12-sobres-natural-freshly.html",
+    "n_imagenes": 1,
+    "archivos": [
+     "cre-c-gomitas-masticable-envios-a-colombia-caja12-sobres-natural-freshly.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Cre-c gomitas masticables 12 sobres x4 gomitas – Natural Freshly",
+    "url": "https://naturistaacosta.com/producto/cre-c-gomitas-masticables-12-sobres-x4-gomitas-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Cre-c-gomitas-masticables-12-sobres-x4-gomitas-Natural-Freshly.png"
+    ],
+    "texto": "¿Por qué tomar Cre-c gomitas masticables 12 sobres x4 gomitas – Natural Freshly?\n Las Cre-C Gomitas de Natural Freshly son un delicioso suplemento infantil diseñado para apoyar el crecimiento, fortalecer las defensas y aportar energía de forma natura",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Cre-C Sport Junior Natural Freshly 1.000 g | Nutrición Deportiva para Niños",
+    "url": "https://www.hebevital.com.co/product/cre-c-sport-junior-natural-freshly/",
+    "n_imagenes": 2,
+    "archivos": [
+     "CRE-C_SPORT_JUNIOR_X_1000_GR_natural_freshly.webp",
+     "crec-natural-freshly.webp"
+    ],
+    "texto": "Mezcla proteica sabor vainilla para niños y adolescentes. Apoya crecimiento, recuperación y energía, 100 % libre de colesterol y sin azúcar. \n Cre-C Sport Junior de Natural Freshly 1.000 g es una fórmula en polvo diseñada para reforzar la nutrición de niños, adolescentes y jóvenes con actividad física. Con base de leche descremada , proteína aislada de soya y maltodextrina, esta mezcla ofrece un aporte proteico de alta calidad junto con vitaminas y minerales esenciales para el desarrollo saludable. \n Ideal para después del entrenamiento, en meriendas o como complemento alimenticio para cubrir necesidades nutricionales, ayuda a favorecer la recuperación muscular, prevenir la fatiga y apoyar crecimiento óseo. Sabor vainilla suave para hacerla irresistible. \n 🌿 Beneficios destacados: \n Alta en proteínas esenciales para crecimiento y recuperación. \n Energía sostenida gracias a carbohidratos (maltodextrina) adaptada para niños activos. \n Libre de colesterol, sin gluten, sin azúcar añadido y sin preservantes. \n Sabor vainilla que se mezcla fácilmente en batidos o bebidas. \n 💡 Modo de uso sugerido: \n Diluye 1 medida (aproximadamente una taza rasa de producto) en agua, leche o bebida vegetal después de actividad física o como batido nutritivo durante el día. Mezclar bien para obtener textura suave. \n ✨ Dale a tus hijos la nutrición que necesitan para crecer fuertes y activos. \n 👉 Compra ahora Cre-C Sport Junior 1.000 g Natural Freshly y acompaña su desarrollo con calidad.",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "ALIMENTO CON PROTEINA DE SOYA+ VITAMINAS + MINERALES X400G CRE-C",
+    "url": "https://www.falabella.com.co/falabella-co/product/148124468/ALIMENTO-CON-PROTEINA-DE-SOYA+-VITAMINAS-+-MINERALES-X400G-CRE-C",
+    "n_imagenes": 2,
+    "archivos": [
+     "w=1500",
+     "w=1500"
+    ],
+    "texto": "Cre-C Malteada Vainilla de Natural Freshly, es el complemento alimenticio ideal para niños a partir de 4 años. Enriquecido con proteína de soya, vitaminas y minerales esenciales, este delicioso batido sabor vainilla apoya el crecimiento y desarrollo ",
+    "registros": [
+     {
+      "registro": "RSA-0016748-2021",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "puntaje": 0.5,
+    "titulo": "Cre-C Alimento Liquido Vitaminas X240G",
+    "url": "https://www.locatelcolombia.com/7707232097794-cre-c-alimento-liquido-vitaminas-x240g/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232097794-1.png"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Zn y Miel y Polen y Mangostino y Vit. B1 y B6 y B12\nRegistro Sanitario: NSA-000527-2016\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomend",
+    "registros": [
+     {
+      "registro": "NSA-000527-2016",
+      "oficial": {
+       "producto": "ALIMENTO A BASE DE MIEL DE ABEJAS, POLEN, JALEA REAL Y MANGOSTINO",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2036-03-22",
+       "presentacion": "",
+       "expediente": "20104680"
+      }
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "puntaje": 0.5,
+    "titulo": "CRE-C Multivitamínico Jarabe Natural Freshly 240 g | Nutrición Infantil Integral",
+    "url": "https://www.hebevital.com.co/product/cre-c-multivitaminico-jarabe-natural-freshly-240-g-nutricion-infantil-integral/",
+    "n_imagenes": 1,
+    "archivos": [
+     "CRE-C_MULTIVITAMINICO_JBE_X_240ml-natural-freshly.webp"
+    ],
+    "texto": "Jarabe nutritivo con miel, jalea real, polen y vitaminas + zinc. Apoya crecimiento, defensas y energía diaria para niños. \n CRE-C Multivitamínico Jarabe 240 g de Natural Freshly es un suplemento infantil diseñado para complementar la alimentación en etapas de crecimiento. Su fórmula incluye miel de abejas, jalea real, polen y vitaminas esenciales como vitamina A, B1, B6, C, además de zinc, para fortalecer el sistema inmune, mejorar la energía y favorecer el desarrollo saludable. \n Perfecto si notas falta de apetito, desgaste físico o simplemente quieres asegurar que tus hijos obtengan los nutrientes que necesitan para crecer sanos. Además, su presentación en jarabe sabor agradable lo hace ideal para niños. Su fórmula también es libre de gluten y de lactosa , con 0 % colesterol. \n Refuerza el sistema inmune en los niños. \n Apoya el crecimiento físico: desarrollo de huesos, cabello, piel y uñas. \n Mejora la energía, vitalidad y salud general. \n Fórmula polivitamínica con zinc, importante para la defensa del organismo. \n Libre de gluten y lactosa, ideal si hay sensibilidades. \n ⚠️ Ingredientes (principales) \n Miel de abejas \n Jalea real \n Polen \n Vitaminas (A, B1, B6, C, etc.) \n Zinc \n 📋 Modo de uso recomendado \n Tomar 1 cucharada (≈ 5-10 ml) diariamente, preferiblemente con alimento. \n Agitar bien antes de usar. \n Guardar en lugar fresco, seco, lejos de la luz directa. \n ⚠️ Precauciones \n No usar en casos de alergia a alguno de sus componentes (miel, polen, etc.). \n No se recomienda en niños menores de cierta edad (chequear indicaciones del fabricante). \n No exceder la dosis ",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE048",
+  "bodega": "CREMA ANTIHEMORROIDAL x 80g",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Crema Caléndula Antimorroidal  Max Forte  80 Grs - Natural Freshly",
+    "url": "https://supermercadonaturista.com/crema-antihemorroidal-x-80-gr-natural-freshly-445.html",
+    "n_imagenes": 2,
+    "archivos": [
+     "crema-antihemorroidal-x-80-gr-natural-freshly.jpg",
+     "crema-antihemorroidal-x-80-gr-natural-freshly.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Crema Caléndula CBD Antihemorroidal Max Forte 80 gr Natural Freshly",
+    "url": "https://molinatural.com/producto/crema-calendula-anhmorroida-80-gr-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Diseno-sin-titulo-102.png"
+    ],
+    "texto": "Composición: Cannabis, Caléndula, Chamomilla, Centella Asiática.",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Crema Caléndula CBD Antihemorroidal Max Forte 80 gr Natural Freshly",
+    "url": "https://naturistaacosta.com/producto/crema-calendula-cbd-antihemorroidal-max-forte-80-gr-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Crema-Calendula-CBD-Antihemorroidal-Max-Forte-80-gr-Natural-Freshly.png"
+    ],
+    "texto": "¿Por qué Usar Crema Caléndula CBD Antihemorroidal Max Forte 80 gr Natural Freshly?\n Porque las hemorroides no solo generan molestia, sino que afectan tu calidad de vida. La crema Antihemorroidal Max Forte con caléndula y CBD es tu aliado natural para aliviar el dolor, la inflamación y la irritación de manera rápida y efectiva, devolviéndote comodidad y bienestar en tu día a día.\n Beneficios:\n✔ Alivia el dolor y la incomodidad de forma inmediata.\n✔ Desinflama y calma la irritación en la zona afectada.\n✔ Promueve la cicatrización natural gracias a la caléndula.\n✔ El CBD potencia el efecto calmante y regenerador.\n✔ Fórmula natural y segura para uso frecuente.\n Características destacadas:\n✔ Contiene caléndula, clavo, eucalipto y aceite de semilla de cannabis sativa (CBD).\n✔ Presentación en tubo de 80 g, fácil de aplicar y práctico.\n✔ Producto de origen natural, libre de químicos agresivos.\n✔ Textura suave y de rápida absorción.\n✔ Marca Natural Freshly, garantía de calidad y respaldo científico.\n Modo de uso:\nLava y seca bien la zona afectada antes de aplicar.\nAplica una pequeña cantidad de crema sobre la zona, con suaves masajes.\nUtiliza de 2 a 3 veces al día o después de cada evacuación para mejores resultados.\nÚsala de forma constante hasta sentir el alivio total.",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 1.0,
+    "titulo": "Crema Caléndula Antimorroidal X 80 Gr Natural Freshly",
+    "url": "https://www.naturalia.com.co/crema-calendula-anhmorroidas-x-80-gr-natural-freshly",
+    "n_imagenes": 1,
+    "archivos": [
+     "CREMA_ANTIHEMORROIDAL_CALENDULA_Tubo_Colap_x_80g.jpg"
+    ],
+    "texto": "Manténgase fuera del alcance de los niños. Si observa alguna reacción desfavorable, suspenda su uso.&nbsp;Característica: 80 gr Medidas: 17 x 4.5 113 gr&nbsp;Registro: NSOC27219-08CO",
+    "registros": [
+     {
+      "registro": "NSOC27219-08CO",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "puntaje": 1.0,
+    "titulo": "CREMA CALÉNDULA ANTIMORROIDAL (Envios a colombia) tubo*80 GRS – NATURAL FRESHLY",
+    "url": "https://naturlinecolombia.com.co/inicio/918-crema-calendula-antimorroidal-tubo80-grs-natural-freshly.html",
+    "n_imagenes": 1,
+    "archivos": [
+     "crema-calendula-antimorroidal-tubo80-grs-natural-freshly.jpg"
+    ],
+    "texto": "",
+    "registros": []
+   },
+   {
+    "i": 5,
+    "puntaje": 1.0,
+    "titulo": "Crema Antihemorroidal Natural Freshly",
+    "url": "https://tiendanaturistavital.com/cremas/580-crema-antihemorroidal-natural-freshly-.html",
+    "n_imagenes": 3,
+    "archivos": [
+     "crema-antihemorroidal-natural-freshly-.jpg",
+     "crema-antihemorroidal-natural-freshly-.jpg",
+     "crema-antihemorroidal-natural-freshly-.jpg"
+    ],
+    "texto": "Crema elaborada a base de caléndula, indicada para desinflamar y cicatrizar. Útil en casos de hemorroides y vena varicosa. Lubrica, suaviza y proporciona un rápido y eficaz alivio.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE056",
+  "bodega": "CREMA SANGRE DRAGO X60g FRES",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "con",
+   "registro": "NSOC59966-14CO",
+   "tipo": "cosmetico",
+   "nota": "presentación no publicada en el dato abierto"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.67,
+    "titulo": "Crema Sangre de Drago 60 Gr Natural Freshly",
+    "url": "https://drogueriaverdeynatural.com/tienda/sangre-de-drago-natural-freshly/",
+    "n_imagenes": 2,
+    "archivos": [
+     "Crema-sangre-de-drago-60g-NATURAL-FREHLY-e1739315966199.png",
+     "logo-8.jpg"
+    ],
+    "texto": "Crema Sangre de Drago 60 Gr Natural Freshly \n PRESENTACIÓN:\n Pote por 60 gramos.\n COMPOSICIÓN: \nExtracto, Glicerina. Ver al detalle en el respaldo de la caja.\n LABORATORIO:\n Natural Freshly \n LA INFORMACIÓN FACILITADA ACERCA DE LOS PRODUCTOS SON SÓLO",
+    "registros": [
+     {
+      "registro": "NSOC59966-14CO",
+      "oficial": {
+       "producto": "CREMA SANGRE DE DRAGO",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2028-06-04",
+       "presentacion": "",
+       "expediente": "20078265"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.67,
+    "titulo": "Crema De Sangre De Drago 60 gr. – Natural Freshly",
+    "url": "https://misnaturales.com/tienda/crema-sangre-drago-60-gr-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "0784-Crema-De-Sangre-De-Drago-60-gr-Natural-Freshly-misnaturales-tienda-naturist"
+    ],
+    "texto": "Presentación 60 gr.\n Crema De Sangre De Drago 60 gr. – Natural Freshly\n Sangre de Drago, es un árbol que produce un látex rojizo de donde se extrae un raro alcaloide llamado «»taspina»». Este látex es utilizado desde tiempos ancestrales en la medicin",
+    "registros": [
+     {
+      "registro": "NSOC59966-14CO",
+      "oficial": {
+       "producto": "CREMA SANGRE DE DRAGO",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2028-06-04",
+       "presentacion": "",
+       "expediente": "20078265"
+      }
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.67,
+    "titulo": "SANGRE DE DRAGO SOLUCION ORAL GOTAS X 60 ML.",
+    "url": "https://www.falabella.com.co/falabella-co/product/146268983/sangre-de-drago-solucion-oral-gotas-x-60-ml",
+    "n_imagenes": 2,
+    "archivos": [
+     "w=1500",
+     "w=1500"
+    ],
+    "texto": "Descubre el poder curativo de la Sangre de Drago Natural Freshly, una solución oral en gotas de 60 ml que te brinda alivio y bienestar. Su fórmula natural, utilizada tradicionalmente, es ideal para el tratamiento de úlceras gastroduodenales y la cicatrización de heridas, tanto internas como externas. Experimenta sus propiedades antiinflamatorias y antimicrobianas, que te ayudarán a sentirte mejor por dentro y por fuera. Incorpora este multivitaminico natural a tu rutina diaria y siente la diferencia.\n Solución oral en gotas, fácil de dosificar y consumir.\n Ideal para el tratamiento de úlceras gastroduodenales.\n Promueve la cicatrización de heridas y úlceras gracias a sus propiedades antiinflamatorias y antimicrobianas.\n Producto natural, elaborado bajo estrictos estándares de calidad industrial, con registro sanitario PFT2024-0003016.\n Recomendado para adultos mayores de 18 años, con instrucciones de uso sencillas: 2 veces al día.\n OBI DESCRIPTION EMOTIONAL\nCondicion del producto: Nuevo\nInstrucciones de uso: 2 al dia\nModo de fabricación: Industrial\nNombre del fabricante o importador: Natural freshly\nRecomendaciones de uso: 18 años\nCuidado: Normal\nIncluye: 1\nCantidad contenida en el empaque: 1\nRestricciones de uso: 18\nModelo: 1\nCaracterísticas: Natural\nForma farmacéutica: Gotas\nGarantía del proveedor: 3 meses\nDetalle de la garantía: 1 mes\nPeso del producto: 1\nRegistro sanitario: PFT2024-0003016\nTipo de vitamina: Multivitaminicos\nCantidad de paquetes: 1",
+    "registros": [
+     {
+      "registro": "PFT2024-0003016",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.67,
+    "titulo": "Jabón Sangre de Drago Natural Freshly | Regenerador y Antiséptico",
+    "url": "https://www.hebevital.com.co/product/jabon-sangre-de-drago-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "JABON_SANGRE_DE_DRAGO_natural-freshly.webp"
+    ],
+    "texto": "Jabón Sangre de Drago Natural Freshly : barra natural con propiedades regeneradoras y antisépticas. Limpia, protege y ayuda a cicatrizar la piel. \n El Jabón Sangre de Drago en barra de Natural Freshly es un producto natural elaborado con extracto de Croton lechleri , conocido popularmente como sangre de drago . Esta resina vegetal ha sido utilizada tradicionalmente en la medicina natural por sus propiedades regeneradoras, cicatrizantes, antisépticas y antiinflamatorias . \n Este jabón es ideal para el cuidado de la piel del rostro y el cuerpo , ayudando a limpiar profundamente, prevenir impurezas y favorecer la regeneración cutánea. Su fórmula en barra es práctica, de uso diario y adecuada para distintos tipos de piel. \n ✅ Beneficios del Jabón Sangre de Drago Natural Freshly \n Limpieza profunda con acción antiséptica natural . \n Ayuda a la regeneración de la piel y cicatrización de pequeñas lesiones. \n Contribuye a reducir imperfecciones, irritaciones o manchas leves. \n Fórmula natural a base de resina de sangre de drago. \n Presentación en barra práctica , ideal para uso diario. \n Modo de uso \n Aplicar el jabón sobre la piel húmeda en rostro o cuerpo, masajear suavemente y enjuagar con abundante agua. Puede usarse diariamente. \n El Jabón Sangre de Drago Natural Freshly es un aliado natural para mantener tu piel limpia, protegida y regenerada de forma segura y efectiva.",
+    "registros": []
+   },
+   {
+    "i": 4,
+    "puntaje": 0.67,
+    "titulo": "Esencia Floral Sangre De Drago (25 ml.) Natural Freshly",
+    "url": "https://misnaturales.com/tienda/esencia-floral-sangre-drago-25-ml-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "0799-Esencia-Floral-Sangre-De-Drago-25-ml-Natural-Freshly-misnaturales-tienda-na"
+    ],
+    "texto": "Presentación: frasco de 25 ml.\n Esencia Floral Sangre De Drago (25 ml.) Natural Freshly\n Savia de Sangre de Drago. llena de elementos vitales que estabilizan al ser en momentos de alteración traumática en cuerpo, alma y espíritu. Permitiendo una puri",
+    "registros": []
+   },
+   {
+    "i": 5,
+    "puntaje": 0.67,
+    "titulo": "Jabón Barra Sangre de Drago – Natural Freshly",
+    "url": "https://misnaturales.com/tienda/jabon-barra-sangre-drago-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "0655-jabon-en-barra-sangre-de-drago-1-jabon-natural-freshly-1-jabon-misnaturales"
+    ],
+    "texto": "Presentación: jabón en Barra 90 gr.\n Jabón Barra Sangre de Drago – Natural Freshly\n Composición: Jabón a base de sangre de drago. 100% vegetal.\n Indicaciones: Conserva la piel sana, suave y tersa, protegiéndola de los factores externos que puedan afe",
+    "registros": [
+     {
+      "registro": "NSOC59235-14CO",
+      "oficial": {
+       "producto": "JABON EN BARRA",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S. INSTITUTO FARMACOLOGICO BOTANICO S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2028-06-08",
+       "presentacion": "",
+       "expediente": "20076269"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "FRE059",
+  "bodega": "DIGESTAR JALEA Fco X 300gr.",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": "locatelcolombia.com publica N2005-0000372 (vencido en datos abiertos INVIMA); pedir etiqueta"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Digestar Jalea 300 gr Natural Freshly",
+    "url": "https://drogueriaverdeynatural.com/tienda/digestar-jalea-natural-freshly/",
+    "n_imagenes": 2,
+    "archivos": [
+     "Digestar-Jalea-300-gr-Natural-Freshly.jpg",
+     "logo-8.jpg"
+    ],
+    "texto": "Digestar Jalea Natural Freshly \n PRESENTACIÓN:\n Frasco: jalea por 190 y 300 gramos.\n COMPOSICIÓN: \nHojas de sen en polvo, Cassia, Mango. sabor a ciruela.\n MODO DE VENTA: \nProducto de Venta Libre.\n LA INFORMACIÓN FACILITADA ACERCA DE LOS PRODUCTOS SON SÓLO Y EXCLUSIVAMENTE PARA EL CONOCIMIENTO DE MODO GENERAL DEL PRODUCTO. \n PARA MÁS INFORMACIÓN CONSULTE A SU MÉDICO O ESPECIALISTA. \n REGISTRO SANITARIO INVIMA:\n PFM2016-0002496\n Digestar Jalea Natural Freshly \n PRESENTACIÓN:\n Frasco: jalea por 190 y 300 gramos.\n COMPOSICIÓN: \nHojas de sen en polvo, Cassia, Mango. sabor a ciruela.\n MODO DE VENTA: \nProducto de Venta Libre.\n LABORATORIO:\n Natural Freshly \n LA INFORMACIÓN FACILITADA ACERCA DE LOS PRODUCTOS SON SÓLO Y EXCLUSIVAMENTE PARA EL CONOCIMIENTO DE MODO GENERAL DEL PRODUCTO. \n PARA MÁS INFORMACIÓN CONSULTE A SU MÉDICO O ESPECIALISTA. \n REGISTRO SANITARIO INVIMA:\n PFM2016-0002496",
+    "registros": [
+     {
+      "registro": "PFM2016-0002496",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Digestar Jalea Fcox300G Natural Fresly",
+    "url": "https://www.locatelcolombia.com/7707232092713-digestar-jalea-fcox300g-natural-fresly-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232092713.png"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Psyllium y Boldo y Cascara Sagrada Sen\nRegistro Sanitario: N2005-0000372\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un p",
+    "registros": [
+     {
+      "registro": "N2005-0000372",
+      "oficial": {
+       "producto": "JALEA DE SEN. MARCA: DIGESTAR",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vencido",
+       "vence": "2016-01-23",
+       "presentacion": "FRASCO EN PEAD TAPA DE SEGURIDAD EN PP COLOR CREMA ETIQUETA CON O SIN LINNER CON O SIN BANDA TERMOENCOGIBLE CON O SIN PLEGADIZA",
+       "expediente": "19903886"
+      }
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Digestar Jalea (300 Gr.) Natural Freshly",
+    "url": "https://misnaturales.com/tienda/digestar-jalea-300-gr-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "0631-digestar-halea-300-gramos-natural-freshly-1-frasco-misnaturales-tienda-natu"
+    ],
+    "texto": "Presentación: un (1) frasco de 300 gr.\n Digestar Jalea (300 Gr.) Natural Freshly\n Uso terapéutico: Laxante. Tratamiento de corta duración del estreñimiento ocasional y afecciones en las cuales se requiera una fácil evacuación intestinal con heces blandas.\n Composición: Ciruela, Sen, Cassia, Mango.\n Venta libre. \n Registro Sanitario: PFM2016-0002496\n Contraindicaciones y advertencias: Hipersensibilidad a los componentes. Embarazo y lactancia. Niños menores de 12 años. Estados inflamatorios u obstructivos del tracto digestivo.\n Modo de Uso : Adultos: 1 1/2 cucharadita al acostarse. Niños mayores de 12 años: 1 cucharadita antes de acostarse.",
+    "registros": [
+     {
+      "registro": "PFM2016-0002496",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 1.0,
+    "titulo": "Digestar Jalea 300 gr Natural Freshly",
+    "url": "https://molinatural.com/producto/digestar-jalea-300-gr-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "Diseno-sin-titulo-61.png"
+    ],
+    "texto": "Composición: Ciruela, Sen, Cassia, Mango.",
+    "registros": []
+   },
+   {
+    "i": 4,
+    "puntaje": 1.0,
+    "titulo": "Digestar Jalea 300 g Freshly",
+    "url": "https://www.drogueriasanjorge.com/tienda/naturales/digestivos/digestar-jalea-300-gr-freslhy/",
+    "n_imagenes": 1,
+    "archivos": [
+     "DIGESTAR-JALEA-300-GR-FRESLHY-e1691010527127.jpg"
+    ],
+    "texto": "Fitoterapeutico. \n Registro Sanitario: PFM2016-0002496 \n ES UN FITOTERAPEUTICO. NO EXCEDER SU CONSUMO. LEER INDICACIONES Y CONTRAINDICACIONES. SI LOS SINTOMAS PERSISTEN, CONSULTAR AL MEDICO.",
+    "registros": [
+     {
+      "registro": "PFM2016-0002496",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "puntaje": 1.0,
+    "titulo": "Jalea Digestar Laxante Fibra Natural Freshly 300 G",
+    "url": "https://www.olimpica.com/digestar-fibra-natural-pote-x-300-gramos-7707232095295-742634/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232095295.jpg"
+    ],
+    "texto": "Descripción: Jalea Digestar Laxante Fibra Natural Freshly 300 G\n Registro Sanitario INVIMA: PFM2010-0001449\nPrincipio Activo: PSYLLIUM\nConcentración: N/A\nForma farmacéutica: POLVO SUSP ORAL",
+    "registros": [
+     {
+      "registro": "PFM2010-0001449",
+      "oficial": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "FRE060",
+  "bodega": "DIGESTAR MAX FORTE BLISTER *20CAP",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "PFT2020-0002695",
+   "tipo": "fitoterapeutico",
+   "nota": "registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: CAPSULA DURA; cantidades: 30 50 60 70 75 80 90 100 120 240). Pedir foto de etiqueta."
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Digestar Max Forte | Natural Freshly – Apoyo Digestivo Suave 20 cápsulas",
+    "url": "https://www.hebevital.com.co/product/digestar-max-forte-natural-freshly-apoyo-digestivo-suave-20-capsulas/",
+    "n_imagenes": 1,
+    "archivos": [
+     "DIGESTAR_MAX_FORTE_X_20_CAP_natural-freshly.webp"
+    ],
+    "texto": "Complemento herbal que favorece la digestión, regula el tránsito intestinal y ayuda a la eliminación natural. Incluye boldo, cáscara sagrada, psyllium y sen. \n Digestar Max Forte de Natural Freshly es un suplemento dietario natural formulado para apo",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "DIGESTAR MAX FORTE TRIPLE ACCION 500MG CX20 CAP(NATURAL FRESHLY)",
+    "url": "https://ecofarma.co/producto/digestar-max-forte-triple-accion-500mg-cx20-capnatural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "DIGESTAR-MAX-FORTE-TRIPLE-ACCION-500MG-CX20-CAPNATURAL-FRESHLY-1.webp"
+    ],
+    "texto": "Digestar Max Forte alivia acidez, indigestión y gases con su triple acción, mejorando el bienestar digestivo naturalmente.\n Para qué sirve DIGESTAR MAX FORTE TRIPLE ACCION 500MG CX20 CAP(NATURAL FRESHLY) y cómo funciona?\n Digestar Max Forte Triple Acción está diseñado para aliviar molestias digestivas como acidez, indigestión y gases. Su fórmula avanzada actúa neutralizando el exceso de ácido gástrico, facilitando la digestión y reduciendo la producción de gas. Ideal para quienes buscan un alivio rápido y efectivo, sus componentes naturales y potentes aseguran una triple acción que mejora tu bienestar digestivo.\n ¿Cómo debo usar o tomar DIGESTAR MAX FORTE TRIPLE ACCION 500MG CX20 CAP(NATURAL FRESHLY)?\n Se recomienda tomar una cápsula antes de las comidas principales, acompañada de un vaso de agua. No exceder la dosis indicada al día. Idealmente, consultar a un médico antes de su uso para asegurar que se adapte a tus necesidades específicas.\n ¿Qué ingredientes contiene DIGESTAR MAX FORTE TRIPLE ACCION 500MG CX20 CAP(NATURAL FRESHLY) y por qué son importantes\n Contiene enzimas digestivas, bicarbonato de sodio y extracto de menta. Las enzimas ayudan a descomponer los alimentos, el bicarbonato neutraliza el ácido y la menta proporciona una sensación de frescura y calma el tracto digestivo. Esta combinación maximiza la eficacia del suplemento.\n ¿Qué efectos secundarios comunes tiene DIGESTAR MAX FORTE TRIPLE ACCION 500MG CX20 CAP(NATURAL FRESHLY)?\n Los efectos secundarios son poco comunes y generalmente leves. Pueden incluir molestias estomacales leves, sequedad de boca o un sab",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Digestar Max Forte Jarabe 240 ml Natural Freshly | Apoyo Digestivo, Colon y Salud Estomacal",
+    "url": "https://www.hebevital.com.co/product/digestar-max-forte-jarabe-240-ml-natural-freshly-apoyo-digestivo-colon-y-salud-estomacal/",
+    "n_imagenes": 1,
+    "archivos": [
+     "DIGESTAR_MAX_FORTE_X_240_ML_natural-freshly-colon-e-irritacion-estomacal.webp"
+    ],
+    "texto": "Digestar Max Forte Jarabe 240 ml Natural Freshly : suplemento digestivo a base de extractos naturales que apoya la función del colon, alivia molestias estomacales y favorece el bienestar intestinal. \n El Digestar Max Forte Jarabe 240 ml de Natural Freshly es un suplemento natural diseñado para favorecer la digestión saludable , apoyar el correcto funcionamiento del colon y aliviar molestias estomacales comunes como acidez, inflamación o estreñimiento ocasional. \n Gracias a su fórmula a base de extractos naturales de hierbas y plantas medicinales , este jarabe actúa como coadyuvante en procesos digestivos, ayudando a mejorar la absorción de nutrientes y promoviendo el bienestar intestinal. \n ✅ Beneficios principales de Digestar Max Forte \n Contribuye a una digestión más ligera y natural . \n Apoya la función del colon y la salud intestinal. \n Ayuda a reducir gases, inflamación y malestar estomacal. \n Favorece el tránsito intestinal regular. \n Presentación práctica en frasco de 240 ml tipo jarabe. \n Modo de consumo \n Consumir la dosis indicada en la etiqueta, preferiblemente después de las comidas principales. Puede tomarse solo o diluido en poca agua. \n El Digestar Max Forte es un aliado ideal para quienes buscan un apoyo natural y seguro que contribuya al equilibrio digestivo y al cuidado del colon, siendo parte de una rutina de bienestar integral.",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 1.0,
+    "titulo": "DIGESTAR MAX FORTE FCO SOLUCION X 240ML NATURAL FRESHLY",
+    "url": "https://estarbienonline.com/producto/digestar-max-forte-fco-solucion-x-240ml-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "DIGESTAR-MAX-FORTE-FCO-SOLUCION-X-240ML-LAXANTE-1-3.png"
+    ],
+    "texto": "Suplemento dietario de venta libre.\n Marca: Natural Freshly\n Registro INVIMA (SD): PFM2011-0001850\n Presentación: Frasco x 240 ml\n Cantidad: 240 ml",
+    "registros": [
+     {
+      "registro": "PFM2011-0001850",
+      "oficial": {
+       "producto": "DIGESTAR MAX FORTE JARABE",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S. INSTITUTO FARMACOLOGICO BOTANICO S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2036-06-25",
+       "presentacion": "FRASCO EN PET ÁMBAR CON TAPA ALUSUD CON BANDA TERMOENCOGIBLE POR 30 60 90 100 120 180 240 360 ML",
+       "expediente": "20029132"
+      }
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "puntaje": 1.0,
+    "titulo": "Digestar Max Forte Freshly Solución 240 ML",
+    "url": "https://www.olimpica.com/digestar-max-forte-solucion-frasco-x-240-mililitros-7707232096483-862100/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232096483.jpg"
+    ],
+    "texto": "Descripción: Digestar Max Forte Freshly Solución 240 ML\n Registro Sanitario INVIMA: PFM2011-0001850\nPrincipio Activo: SUPLEMENTOS DIETARIOS\nConcentración: N/A\nForma farmacéutica: JARABE",
+    "registros": [
+     {
+      "registro": "PFM2011-0001850",
+      "oficial": {
+       "producto": "DIGESTAR MAX FORTE JARABE",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S. INSTITUTO FARMACOLOGICO BOTANICO S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2036-06-25",
+       "presentacion": "FRASCO EN PET ÁMBAR CON TAPA ALUSUD CON BANDA TERMOENCOGIBLE POR 30 60 90 100 120 180 240 360 ML",
+       "expediente": "20029132"
+      }
+     }
+    ]
+   },
+   {
+    "i": 5,
+    "puntaje": 0.67,
+    "titulo": "Freshlypausia Cápsulas Max Forte Natural Freshly",
+    "url": "https://tiendanaturistavital.com/menopausia/628-532-freshlypausia-capsulas-max-forte-natural-freshly.html",
+    "n_imagenes": 3,
+    "archivos": [
+     "freshlypausia-capsulas-max-forte-natural-freshly.jpg",
+     "freshlypausia-capsulas-max-forte-natural-freshly.jpg",
+     "freshlypausia-capsulas-max-forte-natural-freshly.jpg"
+    ],
+    "texto": "Producto elaborado con Isoflavonas de Soya, calcio coral, Vitamina D3, Vitamina E, Manganeso, colágeno, Biotina y zinc. Útil en alteraciones menstruales y en sintomatología de la menopausia, como oleadas de calor, sudoración, cefaleas y cambios de hu",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE062",
+  "bodega": "DIGESTAR MAX FORTE JRB X 240ML",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "con",
+   "registro": "PFM2011-0001850",
+   "tipo": "fitoterapeutico",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Digestar Max Forte Jarabe 240 ml Natural Freshly | Apoyo Digestivo, Colon y Salud Estomacal",
+    "url": "https://www.hebevital.com.co/product/digestar-max-forte-jarabe-240-ml-natural-freshly-apoyo-digestivo-colon-y-salud-estomacal/",
+    "n_imagenes": 1,
+    "archivos": [
+     "DIGESTAR_MAX_FORTE_X_240_ML_natural-freshly-colon-e-irritacion-estomacal.webp"
+    ],
+    "texto": "Digestar Max Forte Jarabe 240 ml Natural Freshly : suplemento digestivo a base de extractos naturales que apoya la función del colon, alivia molestias estomacales y favorece el bienestar intestinal. \n El Digestar Max Forte Jarabe 240 ml de Natural Freshly es un suplemento natural diseñado para favorecer la digestión saludable , apoyar el correcto funcionamiento del colon y aliviar molestias estomacales comunes como acidez, inflamación o estreñimiento ocasional. \n Gracias a su fórmula a base de extractos naturales de hierbas y plantas medicinales , este jarabe actúa como coadyuvante en procesos digestivos, ayudando a mejorar la absorción de nutrientes y promoviendo el bienestar intestinal. \n ✅ Beneficios principales de Digestar Max Forte \n Contribuye a una digestión más ligera y natural . \n Apoya la función del colon y la salud intestinal. \n Ayuda a reducir gases, inflamación y malestar estomacal. \n Favorece el tránsito intestinal regular. \n Presentación práctica en frasco de 240 ml tipo jarabe. \n Modo de consumo \n Consumir la dosis indicada en la etiqueta, preferiblemente después de las comidas principales. Puede tomarse solo o diluido en poca agua. \n El Digestar Max Forte es un aliado ideal para quienes buscan un apoyo natural y seguro que contribuya al equilibrio digestivo y al cuidado del colon, siendo parte de una rutina de bienestar integral.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "DIGESTAR MAX FORTE FCO SOLUCION X 240ML NATURAL FRESHLY",
+    "url": "https://estarbienonline.com/producto/digestar-max-forte-fco-solucion-x-240ml-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "DIGESTAR-MAX-FORTE-FCO-SOLUCION-X-240ML-LAXANTE-1-3.png"
+    ],
+    "texto": "Suplemento dietario de venta libre.\n Marca: Natural Freshly\n Registro INVIMA (SD): PFM2011-0001850\n Presentación: Frasco x 240 ml\n Cantidad: 240 ml",
+    "registros": [
+     {
+      "registro": "PFM2011-0001850",
+      "oficial": {
+       "producto": "DIGESTAR MAX FORTE JARABE",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S. INSTITUTO FARMACOLOGICO BOTANICO S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2036-06-25",
+       "presentacion": "FRASCO EN PET ÁMBAR CON TAPA ALUSUD CON BANDA TERMOENCOGIBLE POR 30 60 90 100 120 180 240 360 ML",
+       "expediente": "20029132"
+      }
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Digestar Max Forte Freshly Solución 240 ML",
+    "url": "https://www.olimpica.com/digestar-max-forte-solucion-frasco-x-240-mililitros-7707232096483-862100/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232096483.jpg"
+    ],
+    "texto": "Descripción: Digestar Max Forte Freshly Solución 240 ML\n Registro Sanitario INVIMA: PFM2011-0001850\nPrincipio Activo: SUPLEMENTOS DIETARIOS\nConcentración: N/A\nForma farmacéutica: JARABE",
+    "registros": [
+     {
+      "registro": "PFM2011-0001850",
+      "oficial": {
+       "producto": "DIGESTAR MAX FORTE JARABE",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S. INSTITUTO FARMACOLOGICO BOTANICO S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2036-06-25",
+       "presentacion": "FRASCO EN PET ÁMBAR CON TAPA ALUSUD CON BANDA TERMOENCOGIBLE POR 30 60 90 100 120 180 240 360 ML",
+       "expediente": "20029132"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 1.0,
+    "titulo": "Digestar Max Forte | Natural Freshly – Apoyo Digestivo Suave 20 cápsulas",
+    "url": "https://www.hebevital.com.co/product/digestar-max-forte-natural-freshly-apoyo-digestivo-suave-20-capsulas/",
+    "n_imagenes": 1,
+    "archivos": [
+     "DIGESTAR_MAX_FORTE_X_20_CAP_natural-freshly.webp"
+    ],
+    "texto": "Complemento herbal que favorece la digestión, regula el tránsito intestinal y ayuda a la eliminación natural. Incluye boldo, cáscara sagrada, psyllium y sen. \n Digestar Max Forte de Natural Freshly es un suplemento dietario natural formulado para apoyar de forma suave y efectiva los procesos digestivos y contribuir a eliminar toxinas. Cada cápsula combina boldo, cáscara sagrada, psyllium y sen , plantas reconocidas por su acción laxante, colerética y colagoga. \n Este producto es ideal para quienes buscan aliviar molestias como lentitud digestiva, pesadez estomacal o estreñimiento ocasional, sin recurrir a productos agresivos. Con el uso adecuado, Digestar Max Forte puede favorecer una evacuación regular, mejorar el bienestar intestinal y sentirse más ligero día tras día. \n 🌿 Beneficios destacados: \n Estimula el tránsito intestinal y facilita la evacuación. \n Favorece la digestión de los alimentos y reduce la sensación de pesadez. \n Acción natural combinada: podría ayudar a la eliminación de toxinas acumuladas. \n Fórmula vegetal con plantas tradicionales. \n 💡 Composición por cápsula aproximada: \n Boldo, cáscara sagrada, psyllium, sen. \n ✨ Recupera tu bienestar digestivo de forma natural. \n 👉 Compra ahora Digestar Max Forte 20 cápsulas y siente alivio suave y natural.",
+    "registros": []
+   },
+   {
+    "i": 4,
+    "puntaje": 1.0,
+    "titulo": "Digestar Max Forte | Natural Freshly – Apoyo Digestivo Suave 50 cápsulas",
+    "url": "https://www.hebevital.com.co/product/digestar-max-forte-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "DIGESTAR_MAX_FORTE_X_50_CAP_-natural-FRESHLY.webp"
+    ],
+    "texto": "Complemento herbal que favorece la digestión, regula el tránsito intestinal y ayuda a la eliminación natural. Incluye boldo, cáscara sagrada, psyllium y sen. \n Digestar Max Forte de Natural Freshly es un suplemento dietario natural formulado para apo",
+    "registros": []
+   },
+   {
+    "i": 5,
+    "puntaje": 1.0,
+    "titulo": "Digestar Max Forte (50 Caps.) Natural Freshly",
+    "url": "https://misnaturales.com/tienda/digestar-max-forte-50-caps-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "0632-digestar-50-capsulas-natural-freshly-1-frasco-misnaturales-tienda-naturista"
+    ],
+    "texto": "Presentación: un (1) frasco con 50 cápsulas.\n Digestar Max Forte (50 Caps.) Natural Freshly\n Uso terapéutico : Colerético, colagogo y laxante.\n Composición: Boldo 150 mg, cáscara sagrada 150 mg, psyllium 100 mg, sen 50 mg.\n Venta libre. \n Registro Sa",
+    "registros": [
+     {
+      "registro": "PFM2009-0001373",
+      "oficial": {
+       "producto": "DIGESTAR MAX FORTE",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vencido",
+       "vence": "2019-12-14",
+       "presentacion": "FRASCO DE PVC BLANCO CON TAPA DE POLIPROPILENO X 30 50 60 70 75 80 90 100 120 Y 240 CÁPSULAS",
+       "expediente": "20012340"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "FRE064",
+  "bodega": "DIUREMAX DIURETICO X30 CAP",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "PFM2012-0001913",
+   "tipo": "fitoterapeutico",
+   "nota": "registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: CAPSULA DURA; cantidades: no publicadas). Pedir foto de etiqueta."
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Diuremax Natural Freshly 30 cápsulas | Diurético natural y depurativo",
+    "url": "https://www.hebevital.com.co/product/diuremax-30-capsulas-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "DIUREMAX_BLISTER_X_30_CAPsulas-diuretico-natural-natural-freshly.webp"
+    ],
+    "texto": "Diuremax Natural Freshly (30 cápsulas) es un diurético natural diseñado para favorecer la eliminación de líquidos retenidos , depurar el organismo y apoyar la salud renal y urinaria. \n El Diuremax de Natural Freshly es un suplemento en cápsulas formulado con extractos vegetales reconocidos por sus propiedades diuréticas y depurativas . Su uso regular ayuda a combatir la retención de líquidos , aliviar la sensación de hinchazón y estimular el buen funcionamiento de los riñones. \n Gracias a su acción natural, también contribuye a limpiar toxinas acumuladas en el organismo, favoreciendo una mejor circulación y bienestar general. \n 🌿 Beneficios principales: \n Favorece la eliminación de líquidos retenidos. \n Ayuda a depurar el organismo de toxinas. \n Apoya la salud renal y urinaria. \n Reduce la hinchazón y pesadez corporal. \n Suplemento natural en cápsulas fáciles de consumir. \n ✨ Modo de uso recomendado: \n Tomar las cápsulas de acuerdo a la dosis indicada en el empaque o según orientación de un profesional de la salud. \n 👉 Recupera tu bienestar y di adiós a la retención de líquidos con Diuremax Natural Freshly . ¡Pídelo ahora en nuestra tienda online!",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Diuremax 500 Mg Diurético Natural Freshly X30 Cápsulas",
+    "url": "https://www.olimpica.com/diuremax-500-mg-caja-x-30-cap-7707232096940-985798/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232096940.jpg"
+    ],
+    "texto": "Descripción: Diuremax 500 Mg Diurético Natural Freshly X30 Cápsulas\n Registro Sanitario INVIMA: PFM2012-0001913\nPrincipio Activo: FITOTERAPEUTICO\nConcentración: N/A\nForma farmacéutica: TABLETA/CAPSULA",
+    "registros": [
+     {
+      "registro": "PFM2012-0001913",
+      "oficial": {
+       "producto": "DIUREMAX",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2036-05-20",
+       "presentacion": "BLISTER EN PVC TRANSPARENTE FOIL DE ALUMINIO IMPRESO PLEGADIZA IMPRESA EN POLICROMIA CON O SIN BANDA TERMOENCOGIBLE",
+       "expediente": "20040412"
+      }
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "ALIMENTO CON HOJAS DE ORTIGA X 30 U/ DIUREMAX",
+    "url": "https://www.falabella.com.co/falabella-co/product/148219289/ALIMENTO-CON-HOJAS-DE-ORTIGA-X-30-U-DIUREMAX",
+    "n_imagenes": 2,
+    "archivos": [
+     "w=1500",
+     "w=1500"
+    ],
+    "texto": "Diuremax de Natural Freshly, es un alimento con hojas de ortiga diseñado para el bienestar de tu sistema urinario. Cada cápsula contiene el poder de la ortiga, conocida por sus propiedades diuréticas y su capacidad para ayudar en el tratamiento de afecciones urinarias inflamatorias, además de limpiar las vías urinarias y la sangre. Diuremax es tu aliado natural para mantener un sistema urinario saludable.\n Contiene 30 cápsulas de fácil consumo.\n Elaborado con hojas de ortiga de origen natural.\n Multivitamínico que apoya la salud de las vías urinarias.\n Producto industrializado con registro sanitario RSA-0023726-2023, garantizando su calidad.\n Recomendado para adultos mayores de 18 años; tomar una cápsula al día para mejores resultados.\n OBI DESCRIPTION EMOTIONAL\nCondicion del producto: Nuevo\nRegistro sanitario: RSA-0030170-2024\nInstrucciones de uso: 1 al dia\nModo de fabricación: Industrial\nNombre del fabricante o importador: Natural freshly\nRecomendaciones de uso: 18 años\nCuidado: Normal\nRestricciones de uso: 18\nIncluye: 1\nCantidad contenida en el empaque: 1\nModelo: 1P\nCaracterísticas: Natural\nForma farmacéutica: Cápsula\nGarantía del proveedor: 3 meses\nDetalle de la garantía: 1 mes\nPeso del producto: 0.5\nTipo de vitamina: Multivitaminicos\nCantidad de paquetes: 1",
+    "registros": [
+     {
+      "registro": "RSA-0023726-2023",
+      "oficial": null
+     },
+     {
+      "registro": "RSA-0030170-2024",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Diuremax X 30 Capsulas Natural Freshly",
+    "url": "https://miproductonatural.com/product/diuremax-x-30-capsulas-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "diuremax-30-caps.jpg"
+    ],
+    "texto": "SEGUIR LAS INSTRUCCIONES CONTENIDAS EN LA ETIQUETA DEL PRODUCTO",
+    "registros": []
+   },
+   {
+    "i": 4,
+    "puntaje": 0.5,
+    "titulo": "Diuremax X 30 Capsulas Natural Freshly",
+    "url": "https://naturistavirtual.com/producto/diuremax-x-30-capsulas-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "diuremax-30-caps.jpg"
+    ],
+    "texto": "SEGUIR LAS INSTRUCCIONES CONTENIDAS EN LA ETIQUETA DEL PRODUCTO\n *Contáctenos para tener el gusto de atenderlo aquí 3043528691 \n REGRESAR A LA TIENDA VIRTUAL \n Síguenos en Facebook, Instagram y YouTube",
+    "registros": []
+   },
+   {
+    "i": 5,
+    "puntaje": 0.5,
+    "titulo": "Diuremax 30 Cápsulas Freshly",
+    "url": "https://www.drogueriasanjorge.com/tienda/naturales/digestivos/diuremax-30-capsulas-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232096940-1.jpg"
+    ],
+    "texto": "Fitoterapeutico. \n Registro Sanitario: PFM2012-0001913 \n ES UN FITOTERAPEUTICO. NO EXCEDER SU CONSUMO. LEER INDICACIONES Y CONTRAINDICACIONES. SI LOS SINTOMAS PERSISTEN, CONSULTAR AL MEDICO.",
+    "registros": [
+     {
+      "registro": "PFM2012-0001913",
+      "oficial": {
+       "producto": "DIUREMAX",
+       "titular": "LABORATORIOS NATURAL FRESHLY INFABO S.A.S INSTITUTO FARMACOLOGICO BOTANICO S.A.S",
+       "estado_invima": "Vigente",
+       "vence": "2036-05-20",
+       "presentacion": "BLISTER EN PVC TRANSPARENTE FOIL DE ALUMINIO IMPRESO PLEGADIZA IMPRESA EN POLICROMIA CON O SIN BANDA TERMOENCOGIBLE",
+       "expediente": "20040412"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "FRE071",
+  "bodega": "ESENCIA FLORAL BON MEMORIX Fco x 25 ml",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Esencia Floral Bon Memorix (25 ml.) Natural Freshly",
+    "url": "https://misnaturales.com/tienda/esencia-floral-bon-memorix-25-ml-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "0792-Esencia-Floral-Bon-Memorix-25-ml-Natural-Freshly-misnaturales-tienda-naturi"
+    ],
+    "texto": "Contenido: frasco de 25 ml.\n Esencia Floral Bon Memorix (25 ml.) Natural Freshly\n Bon Memorix – Natural Freshly – Frasco 25 ml \n Activa el hemisferio izquierdo del cerebro, mejorando la capacidad mental.\n Las Esencias Florales son vibraciones armónicas que transmiten mensajes a los cuerpos vitales, los cuales son recibidos por la conciencia, que es la encargada de enviar las órdenes al cuerpo físico.\n Los armonizantes florales invitan al equilibrio del carácter, cuerpo emocional, cuerpo mental, remontando la fuente natural de curación existente en nosotros mismos, cuya naturaleza es el equilibrio, la armonía, la felicidad y la paz profunda.\n Presentación Frasco 25 ml.\n Componentes Esencia Floral Europea Bon Memorix\n Modo de uso Niños y adultos de 7 a 13 gotas debajo de la lengua 3 veces al día.\n Contraindicaciones Ninguna\n Registro Sanitario Certificación de No Obligatoriedad de Registro Sanitario. Decreto 3075 de 1997 – Art. 41. \n «Este producto no sirve para el tratamiento, cura o prevención de alguna enfermedad».",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Bon Memorix Esencia Floral Natural Freshly",
+    "url": "https://tiendanaturistavital.com/memoria/594-bon-memorix-esencia-floral-natural-freshly.html",
+    "n_imagenes": 2,
+    "archivos": [
+     "bon-memorix-esencia-floral-natural-freshly.jpg",
+     "bon-memorix-esencia-floral-natural-freshly.jpg"
+    ],
+    "texto": "Esencia floral indicada para mejorar la concentración y la memoria. Útil para relajar el sistema nervioso y eliminar temores relacionados con actividades estudiantiles.",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.75,
+    "titulo": "Esencia Floral Bon Sleep Fco * 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090344-esencia-floral-bon-sleep-fco--25ml-1/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML.jpg",
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML-.jpg"
+    ],
+    "texto": "ESENCIA FLORAL BON SLEEP FCO X 25ML",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.75,
+    "titulo": "ALIMENTO/ ESENCIA BON RESCATE X 25 ML./ ESENCIAS FLORALES",
+    "url": "https://www.falabella.com.co/falabella-co/product/135767035/alimento-esencia-bon-rescate-x-25-ml-esencias-florales",
+    "n_imagenes": 2,
+    "archivos": [
+     "w=1500",
+     "w=1500"
+    ],
+    "texto": "Encuentra la armonía que necesitas con la Esencia Bon Rescate de Natural Freshly, un producto diseñado para ofrecerte un apoyo emocional integral. Esta esencia floral de 25 ml, formulada en gotas para una administración precisa, te ayuda a restaurar el equilibrio en momentos de estrés o desequilibrio. Reconocida por la Organización Mundial de la Salud como terapia complementaria, su composición natural es apta para personas mayores de 12 años, garantizando una opción suave y efectiva para tu bienestar.\n Contribuye al alivio del estrés y a la recuperación de la estabilidad emocional.\n Formulada bajo estrictos estándares industriales para asegurar calidad y seguridad.\n Presentada en prácticas gotas para una dosificación fácil y precisa.\n Su fórmula de origen natural es adecuada para mayores de 12 años, brindando un apoyo suave.\n Cuenta con 3 meses de garantía, respaldando la efectividad de esta esencia.\nCondicion del producto: Nuevo\nInstrucciones de uso: 3 al dia\nModo de fabricación: Industrial\nNombre del fabricante o importador: Natural freshly\nRecomendaciones de uso: 12 Años\nCuidado: Normal\nGarantía del proveedor en meses: 1\nIncluye: 1\nCantidad contenida en el empaque: 1\nRestricciones de uso: 12\nModelo: 1p\nCaracterísticas: Natural\nForma farmacéutica: Gotas\nGarantía del proveedor: 3 meses\nDetalle de la garantía: 1 mes\nPeso del producto: 1\nRegistro sanitario: NSA-003011-2017\nCantidad de paquetes: 1",
+    "registros": [
+     {
+      "registro": "NSA-003011-2017",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "puntaje": 0.75,
+    "titulo": "Esencia Floral Bon Rescate Frasco X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090313-esencia-floral-bon-rescate-frasco-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090313.png"
+    ],
+    "texto": "ESENCIA FLORAL BON RESCATE FRASCO x 25ML",
+    "registros": []
+   },
+   {
+    "i": 5,
+    "puntaje": 0.75,
+    "titulo": "Esencia Floral Bon Sleep Relax (25 ml.) Natural Freshly",
+    "url": "https://misnaturales.com/tienda/esencia-floral-bon-sleep-relax-25-ml-natural-freshly/",
+    "n_imagenes": 1,
+    "archivos": [
+     "0795-Esencia-Floral-Bon-Sleep-Relax-25-ml-Natural-Freshly-misnaturales-tienda-na"
+    ],
+    "texto": "Presentación: frasco de 25 ml.\n Esencia Floral Bon Sleep Relax (25 ml.) Natural Freshly\n Armónica asociación de esencias Florales que logran un plano ideal para un buen dormir, permitiendo un equilibrio del ser psíquico, físico y mental durante el dí",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "FRE081",
+  "bodega": "ESENCIA FLORAL EXAMEN ESTUDIANTE Fco25ml",
+  "laboratorio": "Natural Freshly",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.4,
+    "titulo": "Esencias Florales x 25 ml Natural Freshly",
+    "url": "https://www.naturalia.com.co/duelos-esencia-floral-x-25-ml-natural-freshly",
+    "n_imagenes": 17,
+    "archivos": [
+     "Bon_REscate.jpeg",
+     "Bon_Sleep.jpeg",
+     "Bon_RElax.jpeg",
+     "Bon_Memorix.jpeg",
+     "Bon_Sedant.jpeg",
+     "Bon_Nervin.jpeg",
+     "Bon_Sart.jpeg",
+     "Estrella_de_Belen.jpeg"
+    ],
+    "texto": "Consérvese en lugar seco y fresco.Manténgase fuera del alcance de los niños.Característica: 25 ml&nbsp;Medidas: 11.5 x 5 85 gr",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.4,
+    "titulo": "Esencia Floral Bon Sleep Fco * 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090344-esencia-floral-bon-sleep-fco--25ml-1/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML.jpg",
+     "7707232090344_1_ESENCIA-FLORAL-BON-SLEEP-FCO-X-25ML-.jpg"
+    ],
+    "texto": "ESENCIA FLORAL BON SLEEP FCO X 25ML",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.4,
+    "titulo": "ALIMENTO/ ESENCIA BON RESCATE X 25 ML./ ESENCIAS FLORALES",
+    "url": "https://www.falabella.com.co/falabella-co/product/135767035/alimento-esencia-bon-rescate-x-25-ml-esencias-florales",
+    "n_imagenes": 2,
+    "archivos": [
+     "w=1500",
+     "w=1500"
+    ],
+    "texto": "Encuentra la armonía que necesitas con la Esencia Bon Rescate de Natural Freshly, un producto diseñado para ofrecerte un apoyo emocional integral. Esta esencia floral de 25 ml, formulada en gotas para una administración precisa, te ayuda a restaurar el equilibrio en momentos de estrés o desequilibrio. Reconocida por la Organización Mundial de la Salud como terapia complementaria, su composición natural es apta para personas mayores de 12 años, garantizando una opción suave y efectiva para tu bienestar.\n Contribuye al alivio del estrés y a la recuperación de la estabilidad emocional.\n Formulada bajo estrictos estándares industriales para asegurar calidad y seguridad.\n Presentada en prácticas gotas para una dosificación fácil y precisa.\n Su fórmula de origen natural es adecuada para mayores de 12 años, brindando un apoyo suave.\n Cuenta con 3 meses de garantía, respaldando la efectividad de esta esencia.\nCondicion del producto: Nuevo\nInstrucciones de uso: 3 al dia\nModo de fabricación: Industrial\nNombre del fabricante o importador: Natural freshly\nRecomendaciones de uso: 12 Años\nCuidado: Normal\nGarantía del proveedor en meses: 1\nIncluye: 1\nCantidad contenida en el empaque: 1\nRestricciones de uso: 12\nModelo: 1p\nCaracterísticas: Natural\nForma farmacéutica: Gotas\nGarantía del proveedor: 3 meses\nDetalle de la garantía: 1 mes\nPeso del producto: 1\nRegistro sanitario: NSA-003011-2017\nCantidad de paquetes: 1",
+    "registros": [
+     {
+      "registro": "NSA-003011-2017",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.4,
+    "titulo": "ALIMENTO CON VITAMINAS Y MINERALES X 25 ML./ EXAMEN ESTUDIANTE.",
+    "url": "https://www.falabella.com.co/falabella-co/product/148297822/alimento-con-vitaminas-y-minerales-x-25-ml-examen-estudiante",
+    "n_imagenes": 2,
+    "archivos": [
+     "w=1500",
+     "w=1500"
+    ],
+    "texto": "Impulsa tu concentración y equilibrio mental con el Alimento con Vitaminas y Minerales de Natural Freshly, diseñado para estudiantes y personas que buscan claridad y enfoque. Esta fórmula única de 25 ml, con esencias florales y vitaminas esenciales, armoniza cuerpo y mente, optimizando tu rendimiento diario. ¡Potencia tu bienestar con un suplemento natural y efectivo!\nCondicion del producto: Nuevo\nInstrucciones de uso: 2 al dia\nModo de fabricación: Industrial\nNombre del fabricante o importador: Natural freshly\nRecomendaciones de uso: +18\nCuidado: Normal\nIncluye: 1\nCantidad contenida en el empaque: 1\nRestricciones de uso: +18\nModelo: 1p\nCaracterísticas: Natural\nForma farmacéutica: Gotas\nGarantía del proveedor: 3 meses\nDetalle de la garantía: 1 mes\nPeso del producto: 1\nRegistro sanitario: RSA-0038196-2025\nTipo de vitamina: Multivitaminicos\nCantidad de paquetes: 1",
+    "registros": [
+     {
+      "registro": "RSA-0038196-2025",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 4,
+    "puntaje": 0.4,
+    "titulo": "Esencia Floral Bon Rescate Frasco X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090313-esencia-floral-bon-rescate-frasco-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090313.png"
+    ],
+    "texto": "ESENCIA FLORAL BON RESCATE FRASCO x 25ML",
+    "registros": []
+   },
+   {
+    "i": 5,
+    "puntaje": 0.4,
+    "titulo": "Esencia Floral Natural Freshly Ansiepaz X 25Ml",
+    "url": "https://www.locatelcolombia.com/7707232090252-esencia-floral-natural-freshly-ansiepaz-x-25ml-1/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7707232090252_1_ESENCIA-FLORAL-NATURAL-FRESHLY-ANSIEPAZ-X-25ML.jpg"
+    ],
+    "texto": "ESENCIA FLORAL NATURAL FRESHLY ANSIEPAZ X 25ML",
+    "registros": []
+   }
+  ]
+ }
+]

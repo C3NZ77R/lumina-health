@@ -1,0 +1,48 @@
+{
+  "codigo": "BOT066",
+  "nombre": "Jarabe de Jengibre Botanitas 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Jarabe de jengibre de la marca Botanitas, producto de venta libre.\nPresentación: frasco de jarabe por 240 ml.\nComposición: extracto de jengibre.\nModo de uso: adultos, tomar 1 cucharadita 3 veces al día.\nContraindicaciones y advertencias: hipersensibilidad a alguno de sus componentes, embarazo y lactancia, niños menores de 6 años, úlcera péptica y gastritis.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/jengibre-jarabe-240-ml-botanitas/",
+    "https://misnaturales.com/tienda/jengibre-jarabe-240-ml-botanitas/",
+    "https://molinatural.com/producto/jengibre-jarabe-240-ml-botanitas/",
+    "https://tiendaonline.puntoscolombia.com/jarabe-jengibre-botanitas-x-240ml-846490/p",
+    "https://ecofarma.co/producto/botanitas-jarabe-de-jengibre-fx240ml/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/400582/7703286104501_1_Jarabe-Jengibre-Botanitas-X-240ml.jpg",
+      "pagina": "https://www.locatelcolombia.com/7703286104501-jarabe-jengibre-botanitas-x-240ml/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/Jengibre-Jarabe-240-Ml.-Botanitas-e1738879191798.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/jengibre-jarabe-240-ml-botanitas/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0585-jarabe-de-jengibre-240-ml-botanitas-1-jarabe-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/jengibre-jarabe-240-ml-botanitas/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/Diseno-sin-titulo-91.png",
+      "pagina": "https://molinatural.com/producto/jengibre-jarabe-240-ml-botanitas/"
+    },
+    {
+      "archivo": "5.png",
+      "url": "https://ecofarma.co/wp-content/uploads/2024/11/BOTANITAS-JARABE-DE-JENGIBRE-FX240ML-1.png",
+      "pagina": "https://ecofarma.co/producto/botanitas-jarabe-de-jengibre-fx240ml/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

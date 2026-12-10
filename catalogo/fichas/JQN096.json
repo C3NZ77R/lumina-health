@@ -1,0 +1,37 @@
+{
+  "codigo": "JQN096",
+  "nombre": "Enzopro Prebióticos y Probióticos Jaquin 25 sobres",
+  "presentacion": "25 sobres",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Enzopro de Jaquin es un producto de prebióticos y probióticos en sobres.\nPresentación: 25 sobres.\nContiene prebióticos, probióticos y enzimas digestivas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.variedadesel47.co/enzopro-x-25-sobres-jaquin/",
+    "https://molinatural.com/producto/enzopro-prebioticos-y-probioticos-25-sobres-jaquin-de-francia/",
+    "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/alimento-endulzantes/enzopro-prebioticos-y-probioticos-25-sobres-jaquin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.variedadesel47.co/wp-content/uploads/2025/12/ENZOPRO-X-25-SOBRES-JAQUIN.jpg",
+      "pagina": "https://www.variedadesel47.co/enzopro-x-25-sobres-jaquin/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://molinatural.com/wp-content/uploads/2025/09/2.png",
+      "pagina": "https://molinatural.com/producto/enzopro-prebioticos-y-probioticos-25-sobres-jaquin-de-francia/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/Enzopro-Prebioticos-y-Probioticos-25-Sobres-Jaquin.jpg",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/nutricion-y-suplementos/alimento-endulzantes/enzopro-prebioticos-y-probioticos-25-sobres-jaquin/"
+    }
+  ],
+  "peso_kg": 0.2,
+  "largo_cm": 12,
+  "ancho_cm": 9,
+  "alto_cm": 9,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,42 @@
+{
+  "codigo": "HTY102",
+  "nombre": "Wellflex Healthy America x 120 Tabletas Recubiertas",
+  "presentacion": "Caja con frasco x 120 tabletas con cubierta entérica",
+  "tipo": "medicamento",
+  "registro": "INVIMA 2015M-0016722",
+  "descripcion": "Wellflex es un medicamento en tabletas con cubierta entérica, de Healthy America Colombia S.A.S., fabricado por Robinson Pharma, Inc.\n\nPresentación: caja con 1 frasco por 120 tabletas con cubierta entérica.\n\nCada tableta con cubierta entérica contiene: sulfato de glucosamina 2KCl 750 mg; sulfato de condroitina 600 mg; metilsulfonilmetano (MSM) 250 mg. Vía de administración: oral.\n\nModo de uso: venta bajo fórmula médica. Usar únicamente según la dosis y la duración indicadas por el médico; la etiqueta recomienda tomarlo con las comidas principales.\n\nAdvertencias de la etiqueta: puede presentarse intolerancia gástrica transitoria. No usar en menores de 18 años. Manténgase fuera del alcance de los niños. Almacenar a temperatura no mayor a 30 °C en su envase original.\n\nRegistro sanitario INVIMA: INVIMA 2015M-0016722\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.datos.gov.co/resource/i7cb-raxc.json?expediente=20086892",
+    "https://www.drogueriascolsubsidio.com/wellflex-750mg--600mg--250mg-tableta-rcubierta-enterica-751273774456/p",
+    "https://www.larebajavirtual.com/wellflex-tabl-recubierta-healthy-america-156719/p",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20086892"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://colsubsidio.vteximg.com.br/arquivos/ids/207149/751273774456--1.jpg",
+      "pagina": "https://www.drogueriascolsubsidio.com/wellflex-750mg--600mg--250mg-tableta-rcubierta-enterica-751273774456/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/132515643_01/public",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/132515640/WellFlex-Glucosamina-120-Caplets-Healthy-America"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/132515643_02/public",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/132515640/WellFlex-Glucosamina-120-Caplets-Healthy-America"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://exitocol.vteximg.com.br/arquivos/ids/20905983/wellflex-glucosamina-condroitina-msm-120-capsulas.jpg",
+      "pagina": "https://www.exito.com/wellflex-glucosamina-condroitina-msm-120-capsulas-100112762-mp/p"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "venta_bajo_formula",
+  "nota": "NO PUBLICAR sin revisar: la etiqueta dice «Venta bajo fórmula médica» (también Colsubsidio y Cafam lo marcan como de prescripción). Se deja estado distinto de ficha_lista a propósito para que no entre al Excel. No está en la tienda oficial; composición tomada del CUM de INVIMA y de la etiqueta. No se incluye indicación terapéutica."
+}

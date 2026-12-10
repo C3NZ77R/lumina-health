@@ -1,0 +1,25 @@
+{
+  "codigo": "3QS047",
+  "nombre": "Gomitas Colágeno Hidrolizado 3Q x60 sabor uva",
+  "presentacion": "Frasco por 150 g (60 unidades)",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Gomas de colágeno hidrolizado con resveratrol y biotina, marca 3Q, fortificadas con vitamina C y con sabor a uva.\nPresentación: frasco por 150 g (60 unidades).\nLaboratorio: 3Q.\nComposición: cada porción de 4 gomas contiene colágeno hidrolizado 1440 mg, resveratrol 3,6 mg y biotina.\nModo de uso y advertencias: consultar la etiqueta del producto antes de consumirlo.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/colageno-gomas-gummy-3q/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/10/Colageno-Resveratrol-y-Biotina-Gummy-3Q.webp",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/colageno-gomas-gummy-3q/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

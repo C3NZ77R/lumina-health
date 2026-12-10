@@ -1,0 +1,42 @@
+{
+  "codigo": "NTF002",
+  "nombre": "Alcachofa Boldo Ruibarbo Extracto Naturfar Gotas x 60 ml",
+  "presentacion": "Frasco gotero x 60 ml",
+  "tipo": "medicamento",
+  "registro": "PFT2021-00161-R2",
+  "descripcion": "Alcachofa, Boldo y Ruibarbo de Laboratorios Naturfar es un producto fitoterapéutico en extracto (gotas), de venta libre.\n\nPresentación: frasco gotero por 60 ml.\n\nComposición: cada ml contiene 0,3 ml de extracto de boldo (Peumus boldus), 0,3 ml de extracto de ruibarbo (Rheum officinale) y 0,3 ml de extracto de alcachofa (Cynara scolymus).\n\nUso terapéutico según el vendedor: laxante para el estreñimiento ocasional; colerético, colagogo, coadyuvante en dispepsias y disfunciones hepatobiliares menores.\n\nPosología: 20 a 30 gotas 3 veces al día.\n\nContraindicaciones y advertencias: hipersensibilidad a los componentes de la planta. Embarazo y lactancia. Niños menores de 12 años. Estados inflamatorios y obstructivos del tracto digestivo. Úlcera gastroduodenal. Estreñimiento crónico. Obstrucción biliar, colon irritable. Utilizar con precaución en casos de hipertensión. No consumir dosis superiores a las indicadas.\n\nRegistro sanitario INVIMA: PFT2021-00161-R2\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/alcachofa-boldo-ruibarbo/",
+    "https://www.bencos.com.co/products/alcachofa-boldo-ruibardo-x60ml-naturfar",
+    "https://vindo.com.co/products/alcachofa-boldo-ruibarbo-extracto-60-ml-naturfar",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=58887"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/1968/3323/files/alcachofa-boldo-ruibarbo-60-ml-naturfar.jpg?v=1777311357",
+      "pagina": "https://vindo.com.co/products/alcachofa-boldo-ruibarbo-extracto-60-ml-naturfar"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0015/2220/4741/products/WhatsAppImage2020-07-25at9.32.34AM_1_da5eeedc-6b1f-4ee9-b6d0-210cdd97b2f2.jpg?v=1634334039",
+      "pagina": "https://www.bencos.com.co/products/alcachofa-boldo-ruibardo-x60ml-naturfar"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0015/2220/4741/products/WhatsAppImage2020-07-25at9.32.34AM_f7888f91-91de-433d-ac7e-f6970ecb7a27.jpg?v=1634334039",
+      "pagina": "https://www.bencos.com.co/products/alcachofa-boldo-ruibardo-x60ml-naturfar"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0015/2220/4741/products/WhatsAppImage2020-07-25at9.32.33AM_752cb94e-585f-4a3e-9eca-f07fce5c5d53.jpg?v=1634334039",
+      "pagina": "https://www.bencos.com.co/products/alcachofa-boldo-ruibardo-x60ml-naturfar"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "No está en el sitio oficial naturfar.co; composición de Droguería Verde y Natural, uso y contraindicaciones de Bencos/Vindo (tiendas). Imagen 1 empaque nuevo; 2-4 fotos reales con etiqueta anterior. Confirmar indicación con la etiqueta."
+}

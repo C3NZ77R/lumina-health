@@ -1,0 +1,25 @@
+{
+  "codigo": "SIS067",
+  "nombre": "Glucosamina 1500 mg + Condroitina Natural Systems x30 sobres",
+  "presentacion": "Empaque x 30 sobres",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Glucosamine 1500 mg de Millenium Natural Systems, con condroitina, en sobres.\nPresentación: empaque con 30 sobres.\nComposición: glucosamina 1500 mg, condroitina 1200 mg.\nModo de uso publicado: dosis 2 veces por día.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/glucosamine-1500-mg-30-sobres/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0122-glucosamina-1500mg-condroitina-1200mg-millenium-natural-systems-30-sobres-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/glucosamine-1500-mg-30-sobres/"
+    }
+  ],
+  "peso_kg": 0.4,
+  "largo_cm": 15,
+  "ancho_cm": 10,
+  "alto_cm": 10,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

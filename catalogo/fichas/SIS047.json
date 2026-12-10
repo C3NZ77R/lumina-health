@@ -1,0 +1,41 @@
+{
+  "codigo": "SIS047",
+  "nombre": "Radiant Skin Vitamin C 20% Serum Natural Systems x 60 Twist Caps",
+  "presentacion": "Frasco x 60 twist caps (perlas de aplicación tópica)",
+  "tipo": "cosmetico",
+  "registro": "NSOC79494-17CO",
+  "descripcion": "Radiant Skin Vitamin C 20% Serum de Millenium Natural Systems es un suero facial cosmético presentado en perlas de aplicación tópica (twist caps).\n\nPresentación: frasco por 60 twist caps.\n\nIngredientes según la etiqueta: Prunus amygdalus dulcis (sweet almond) oil, ascorbyl tetraisopalmitate, parfum, tocopheryl acetate, bisabolol, farnesol, silica, C12-15 alkyl benzoate, Rubus idaeus leaf extract.\n\nSegún el fabricante, aclara e hidrata la piel y suaviza su textura. Para rostro, codos y rodillas.\n\nModo de uso: corte la punta de la perla para abrirla, vacíe el contenido en la yema de los dedos y aplique uniformemente en el rostro y el cuello con suaves masajes circulares hasta su completa absorción. Se recomienda usarlo en la noche, con la cara bien lavada, y evitar la exposición solar.\n\nAdvertencias: solo para uso externo, no ingerir. Evite el contacto con los ojos. No use si el sello protector falta o está roto. Manténgase fuera del alcance de los niños.\n\nNotificación sanitaria INVIMA: NSOC79494-17CO",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/dermocosmetico-radiant-skin-60-twist-caps-mns/",
+    "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Radiant-Skin-Vitamin-C-Serum-x-60-Twist-Caps-Vista-Posterior.webp",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20129255"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Radiant-Skin-Vitamin-C-Serum-x-60-Twist-Vista-Frontal.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-radiant-skin-60-twist-caps-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Radiant-Skin-Vitamin-C-Serum-x-60-Twist-Caps-Vista-Posterior.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-radiant-skin-60-twist-caps-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Radiant-Skin-Vitamin-C-Serum-x-60-Twist-Caps-Foto-Ambientada.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-radiant-skin-60-twist-caps-mns/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/07/Radiant-Skin-Vitamin-C-Serum-x-60-Twist-Caps-etiqueta-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-radiant-skin-60-twist-caps-mns/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "Fotos 3-4 (ambientada y etiqueta x60) están en la biblioteca de medios del sitio oficial, no en la galería de la página."
+}

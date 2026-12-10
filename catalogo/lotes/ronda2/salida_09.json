@@ -1,0 +1,405 @@
+[
+ {
+  "codigo": "BIO039",
+  "incluir": false,
+  "motivo": "Solo un candidato declara 1000 IU x60 y su texto no da datos suficientes (sin modo de uso ni advertencias) para 350 caracteres honestos; los demás no declaran 1000."
+ },
+ {
+  "codigo": "3QS003",
+  "incluir": false,
+  "motivo": "Ningún candidato es colágeno 3Q x1000 g (hay gomas, sachets, Organ 900 g o líquido)."
+ },
+ {
+  "codigo": "3QS006",
+  "incluir": false,
+  "motivo": "Ningún candidato es colágeno 3Q x1000 g en hojalata."
+ },
+ {
+  "codigo": "3QS011",
+  "incluir": false,
+  "motivo": "La ficha 3Q mezcla vainilla y fresa: no se sabe qué foto es de cada sabor ni se confirma el envase hojalata; el otro candidato no declara 1000 g."
+ },
+ {
+  "codigo": "3QS012",
+  "incluir": false,
+  "motivo": "La ficha 3Q mezcla vainilla y fresa: no se sabe qué foto es de cada sabor ni se confirma el envase hojalata; el otro candidato no declara 1000 g."
+ },
+ {
+  "codigo": "3QS013",
+  "incluir": false,
+  "motivo": "Ningún candidato es Sure Max 3Q 900 g."
+ },
+ {
+  "codigo": "3QS017",
+  "incluir": false,
+  "motivo": "Varios colágenos marinos 3Q distintos (CGNO, Organ 900 g, Colagmarin, líquido); no se identifica el de 1000 g en hojalata."
+ },
+ {
+  "codigo": "3QS025",
+  "incluir": false,
+  "motivo": "Ningún candidato declara 500 g."
+ },
+ {
+  "codigo": "3QS026",
+  "incluir": false,
+  "motivo": "Nombre CO ORGAN ambiguo frente a las variedades Organ; no se identifica cuál es."
+ },
+ {
+  "codigo": "3QS027",
+  "incluir": false,
+  "motivo": "Nombre CAL ORGAN ambiguo frente a las variedades Organ; ningún candidato corresponde con certeza."
+ },
+ {
+  "codigo": "3QS028",
+  "incluir": false,
+  "motivo": "Ningún candidato declara Ok Sure en bolsa de 500 g."
+ },
+ {
+  "codigo": "3QS029",
+  "incluir": false,
+  "motivo": "Ningún candidato es colágeno 3Q en bolsa de 500 g."
+ },
+ {
+  "codigo": "3QS030",
+  "incluir": false,
+  "motivo": "Ningún candidato declara 400 g."
+ },
+ {
+  "codigo": "3QS032",
+  "incluir": false,
+  "motivo": "Varios colágenos marinos 3Q distintos; no se identifica el de 1000 g en envase plástico."
+ },
+ {
+  "codigo": "3QS035",
+  "incluir": true,
+  "candidatos": [
+   4
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Colágeno Hidrolizado Marino Líquido 3Q 1000 ml",
+  "nombre_corto": "Colágeno Marino Líquido 3Q 1000ml",
+  "presentacion": "Líquido x 1000 ml, sabor frutos rojos",
+  "tipo": "desconocido",
+  "descripcion": "Colágeno hidrolizado de origen marino de la marca 3Q, en presentación líquida. La fórmula incluye además péptidos de colágeno bovino.\nPresentación: 1000 ml, 50 porciones. Sabor artificial a frutos rojos.\nComposición declarada: péptidos de colágeno bovino (3.200 mg), colágeno hidrolizado de origen marino (3.200 mg), cúrcuma en polvo (2.900 mg), fruto de uva, Vitis vinifera (2,5 ml), semillas de chía en polvo (1.000 mg), resveratrol (9 mg) y biotina (295 μg).\nLa fórmula también incluye vitaminas E y C, ácido fólico, niacina y cloruro de magnesio.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 1.2,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 26
+ },
+ {
+  "codigo": "3QS036",
+  "incluir": false,
+  "motivo": "El único candidato líquido de 1000 ml trae texto sin datos suficientes para 350 caracteres sin beneficios; el otro es polvo 400 g."
+ },
+ {
+  "codigo": "3QS037",
+  "incluir": false,
+  "motivo": "Datos insuficientes para 350 caracteres sin relleno (sin modo de uso ni advertencias; B12 con cantidades contradictorias)."
+ },
+ {
+  "codigo": "3QS047",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "Logo-Alimenticiios-3Q-Gummy.png"
+  ],
+  "nombre": "Gomitas de Colágeno con Resveratrol y Biotina 3Q x60",
+  "nombre_corto": "Gomitas Colágeno Biotina 3Q x60",
+  "presentacion": "Frasco x 60 gomas (150 g), sabor uva",
+  "tipo": "alimento",
+  "descripcion": "Gomas de colágeno hidrolizado con resveratrol y biotina, de la marca 3Q. Fortificadas con vitamina C y con sabor a uva.\nPresentación: frasco de 150 g con 60 unidades.\nComposición por porción de 4 gomas: colágeno hidrolizado 1440 mg y resveratrol 3,6 mg. Contiene además biotina y vitamina C.\nLaboratorio: 3Q.\nAdvertencia: la información del producto es solo para conocimiento general; para más información consulte a su médico o especialista.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "FRE001",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Aceite para Masajes Cannabis y Árnica Natural Freshly 240ml",
+  "nombre_corto": "Aceite Cannabis Árnica Freshly 240ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "cosmetico",
+  "descripcion": "Aceite para masajes con aceite de semilla de Cannabis sativa, árnica y vitamina E, de la marca Natural Freshly. Referencia Bio Pronnabis Cannabis Árnica.\nPresentación: frasco de 240 ml.\nIngredientes: Paraffinum Liquidum, Triticum Vulgare Germ Oil, Cannabis Sativa Seed Oil, Tocopherol, BHT, Parfum.\nModo de uso: masajear en la zona deseada hasta su absorción. Usar 2 veces al día.\nAdvertencias: manténgase fuera del alcance de los niños. Consérvese en un lugar seco y fresco.",
+  "registro": "NSOC76055-16CO",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "FRE002",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Aceite de Almendras con Vitamina E Natural Freshly 240 ml",
+  "nombre_corto": "Aceite Almendras Vit E Freshly 240ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "cosmetico",
+  "descripcion": "Aceite para masajes de almendras con vitamina E, de la marca Natural Freshly. Hidrata la piel, le aporta suavidad y flexibilidad y se usa como desmaquillante.\nPresentación: frasco de 240 ml.\nComposición: aceite de almendras y vitamina E.\nModo de uso: uso tópico en brazos, abdomen, glúteos y piernas. Aplicar después de la ducha, con la piel ligeramente húmeda, masajeando con movimientos circulares hasta que se absorba. No mancha.\nAdvertencias: tenga precaución si es alérgico a los frutos secos, evite el contacto con los ojos y mantenga fuera del alcance de los niños.",
+  "registro": "NSOC34529-24CO",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "FRE004",
+  "incluir": false,
+  "motivo": "Los candidatos de 240 ml no traen datos (composición, uso) para 350 caracteres; los demás son otra presentación."
+ },
+ {
+  "codigo": "FRE005",
+  "incluir": false,
+  "motivo": "Ningún candidato confirma aceite de coco virgen x180 g con datos suficientes."
+ },
+ {
+  "codigo": "FRE008",
+  "incluir": true,
+  "candidatos": [
+   0,
+   2
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Aceite de Hígado de Bacalao Natural Freshly x60 Cápsulas",
+  "nombre_corto": "Aceite Hígado Bacalao Freshly x60",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Aceite de hígado de bacalao de la marca Natural Freshly, en cápsulas blandas. El aceite de hígado de bacalao es fuente natural de vitaminas A y D.\nPresentación: frasco con 60 cápsulas blandas (softgels).\nComposición: aceite de hígado de bacalao, fuente natural de vitamina A y vitamina D.\nModo de uso: consumir 1 a 2 cápsulas al día, preferiblemente después de las comidas, acompañadas con suficiente agua.\nProducto dirigido a adultos.",
+  "registro": "SD2026-0002205-R1",
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FRE009",
+  "incluir": false,
+  "motivo": "Candidatos sin datos suficientes para la descripción."
+ },
+ {
+  "codigo": "FRE010",
+  "incluir": false,
+  "motivo": "Ningún candidato es aceite de linaza."
+ },
+ {
+  "codigo": "FRE013",
+  "incluir": true,
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Activox Jengibre Durazno Natural Freshly x 6 Sobres",
+  "nombre_corto": "Activox Jengibre Durazno x6 Sobres",
+  "presentacion": "Caja x 6 sobres de 15 g",
+  "tipo": "desconocido",
+  "descripcion": "Activox Jengibre Durazno de la marca Natural Freshly: polvo para preparar una bebida con jengibre y durazno.\nPresentación: caja con 6 sobres de 15 g.\nComposición declarada: jengibre de origen natural, durazno en polvo y otros ingredientes.\nModo de uso: disolver un sobre en un vaso de agua caliente o fría y agitar bien hasta que el polvo se disuelva. Se recomienda consumir de uno a dos sobres al día.\nAdvertencias: puede causar molestias digestivas leves por el jengibre o alergia por el durazno. Se recomienda comenzar con una dosis menor para evaluar la tolerancia.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4
+ },
+ {
+  "codigo": "FRE014",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Activox Jengibre Limón Natural Freshly x 6 Sobres",
+  "nombre_corto": "Activox Jengibre Limón x6 Sobres",
+  "presentacion": "Caja x 6 sobres",
+  "tipo": "desconocido",
+  "descripcion": "Activox Jengibre Limón de la marca Natural Freshly: bebida en polvo con jengibre, limón, miel, propóleo y vitamina C, de sabor fresco.\nPresentación: 6 sobres individuales, prácticos y fáciles de preparar.\nComposición declarada: jengibre, limón, miel, propóleo y vitamina C.\nModo de uso: disolver el contenido de un sobre en agua caliente o fría, mezclar bien y disfrutar. Puede tomarse en cualquier momento del día.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4
+ },
+ {
+  "codigo": "FRE016",
+  "incluir": false,
+  "motivo": "Ningún candidato es Activox Mastic x12 sobres."
+ },
+ {
+  "codigo": "FRE017",
+  "incluir": false,
+  "motivo": "Datos insuficientes para 350 caracteres sin relleno: solo nombre, 50 cápsulas y extracto de castaño de Indias 500 mg; lo demás son indicaciones o beneficios, o es otro producto (caléndula)."
+ },
+ {
+  "codigo": "FRE018",
+  "incluir": false,
+  "motivo": "Composiciones contradictorias entre tiendas (miel y polen, alfalfa, milenrama en el registro); no hay certeza del producto."
+ },
+ {
+  "codigo": "FRE019",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Apetifort Jalea Natural Freshly 300 g",
+  "nombre_corto": "Apetifort Jalea Natural Freshly 300g",
+  "presentacion": "Frasco de jalea x 300 g",
+  "tipo": "alimento",
+  "descripcion": "Apetifort Jalea de la marca Natural Freshly: alimento en jalea a base de miel, polen, jalea real y mangostino.\nPresentación: frasco de 300 g.\nComposición declarada: miel, polen de abejas, jalea real y mangostino.\nModo de uso: consumir una cucharada diaria, preferiblemente en ayunas o entre comidas. Siga las indicaciones del envase o consulte con un profesional de salud antes de iniciar su uso.\nAdvertencias: puede causar reacciones alérgicas en personas sensibles al polen u otros ingredientes. No se recomienda para personas alérgicas al polen o a la miel.",
+  "registro": "NSA-000527-2016",
+  "venta_formula": false,
+  "peso_kg": 0.45,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 12
+ },
+ {
+  "codigo": "FRE020",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Apetifort Jarabe Natural Freshly Miel 240 ml",
+  "nombre_corto": "Apetifort Jarabe Natural Freshly 240ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "alimento",
+  "descripcion": "Apetifort Jarabe de la marca Natural Freshly, alimento líquido con miel de abejas, polen y jalea real.\nPresentación: frasco de 240 ml.\nComposición: miel de abejas, polen de abejas, jalea real, vitamina C, sulfato de zinc, mangostino, niacina, vitamina B6 y vitamina B1.\nModo de uso: adultos, 2 cucharadas al día. Niños mayores de 4 años, 1 cucharada al día. Consumir antes de los alimentos principales y agitar bien antes de usar.\nAdvertencias: mantener en un lugar fresco y seco, fuera del alcance de los niños.",
+  "registro": "NSA-000527-2016",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "FRE022",
+  "incluir": false,
+  "motivo": "Registros y composiciones contradictorios y sin datos propios suficientes del blíster x20."
+ },
+ {
+  "codigo": "FRE023",
+  "incluir": false,
+  "motivo": "Candidatos sin composición ni datos suficientes."
+ },
+ {
+  "codigo": "FRE025",
+  "incluir": false,
+  "motivo": "Ningún candidato es Bon Sleep tisanas x20."
+ },
+ {
+  "codigo": "FRE028",
+  "incluir": false,
+  "motivo": "Datos insuficientes para 350 caracteres sin relleno (sin modo de uso ni advertencias)."
+ },
+ {
+  "codigo": "FRE029",
+  "incluir": false,
+  "motivo": "Ningún candidato es la crema Cicatrifort 80 g de uso humano confirmada (solución líquida o gel para mascotas)."
+ },
+ {
+  "codigo": "FRE031",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Ciruelfort Jalea Natural Freshly 180 g",
+  "nombre_corto": "Ciruelfort Jalea Natural Freshly 180g",
+  "presentacion": "Frasco de jalea x 180 g",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Ciruelfort Jalea de la marca Natural Freshly, jalea con hojas y frutos de sen.\nPresentación: frasco x 180 g.\nComposición por cada 100 g: sen, polvo de hojas (Cassia angustifolia) 4,4 g; frutos de sen de Alejandría (Cassia angustifolia) 4,2 g; excipientes: pulpa de mango, sacarosa y otros, c.s.p. 100 g.\nModo de uso: adultos, 1½ cucharadita (15 g) preferiblemente al acostarse. Niños mayores de 12 años: 1 cucharadita (10 g) preferiblemente antes de acostarse.\nContraindicaciones: hipersensibilidad a los componentes de la planta, embarazo y lactancia, niños menores de 12 años, estados inflamatorios u obstructivos del tracto digestivo, colitis ulcerosa, colon catártico, hemorroides, estreñimiento crónico, apendicitis, obstrucción biliar, cistitis, estados inflamatorios uterinos e insuficiencia hepática, renal y cardíaca.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.3,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 10
+ },
+ {
+  "codigo": "FRE033",
+  "incluir": false,
+  "motivo": "Hay varios colágenos x12 sobres distintos de la marca; no se identifica cuál es."
+ },
+ {
+  "codigo": "FRE034",
+  "incluir": false,
+  "motivo": "Colágeno y Colágeno Complex x60 son referencias distintas y no se sabe cuál es; además sin datos suficientes."
+ },
+ {
+  "codigo": "FRE035",
+  "incluir": false,
+  "motivo": "Varias variedades de colágeno x500 g (biotina, Vita Vida, resveratrol, marino); la bodega no define cuál."
+ },
+ {
+  "codigo": "FRE037",
+  "incluir": false,
+  "motivo": "Colicort y Colicort Max Forte x12 son referencias distintas; sin certeza ni datos suficientes."
+ },
+ {
+  "codigo": "FRE040",
+  "incluir": false,
+  "motivo": "La bodega pide blíster x60 softgel; los candidatos son frasco o no declaran blíster y hay registros contradictorios."
+ },
+ {
+  "codigo": "FRE041",
+  "incluir": true,
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "CRE-C_GOMITAS_MASTICABLES_X_60_UNID-natural-freshly-ninos.webp"
+  ],
+  "nombre": "CRE-C Gomitas Masticables Natural Freshly x60",
+  "nombre_corto": "CRE-C Gomitas Natural Freshly x60",
+  "presentacion": "60 gomitas masticables",
+  "tipo": "suplemento",
+  "descripcion": "CRE-C Gomitas de la marca Natural Freshly: suplemento vitamínico en gomitas masticables.\nPresentación: 60 gomitas.\nComposición declarada: vitamina B12, vitamina C, vitamina D, vitamina E y ácido fólico.\nModo de uso: masticar dos gomitas al día, preferiblemente durante el desayuno.\nAdvertencias: consulte a su médico si está en embarazo, en periodo de lactancia o si toma otros suplementos. Si se presenta malestar estomacal o una reacción alérgica, suspenda el uso y consulte a un médico.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "FRE042",
+  "incluir": false,
+  "motivo": "Ningún candidato es CRE-C Colita 60 g."
+ }
+]

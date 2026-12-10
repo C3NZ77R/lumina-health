@@ -1,0 +1,36 @@
+{
+  "codigo": "JQN064",
+  "nombre": "Uropatique Spray 30 ml Jaquin",
+  "presentacion": "Spray 30 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Uropatique de Jaquin de Francia. Esencia floral en spray sublingual.\nPresentación: frasco en spray por 30 ml.\nComposición: Berberis vulgaris, Urtica urens, Taraxacum officinale y Vaccinium myrtillus.\nModo de uso: aplicar 4 puff debajo de la lengua 3 veces al día (mañana, tarde y noche), preferiblemente con el estómago vacío o antes de cada comida.\nConservar el producto en un lugar fresco y seco.",
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/7732/",
+    "https://www.variedadesel47.co/uropatique-x-30-ml-jaquin/",
+    "https://farmawell.co/producto/uropatique-spray-30-ml-jaquin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0836-Uropatique-spray-30-mL-Jaquin-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/7732/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.variedadesel47.co/wp-content/uploads/2025/12/UROPATIQUE-X-30-ML-JAQUIN.jpg",
+      "pagina": "https://www.variedadesel47.co/uropatique-x-30-ml-jaquin/"
+    },
+    {
+      "archivo": "3.webp",
+      "url": "https://farmawell.co/wp-content/uploads/2025/05/UROPATIQUE-JAQUIN.webp",
+      "pagina": "https://farmawell.co/producto/uropatique-spray-30-ml-jaquin/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

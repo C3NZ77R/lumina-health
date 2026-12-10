@@ -1,0 +1,32 @@
+{
+  "codigo": "SIS051",
+  "nombre": "Saw Palmetto 320 mg Natural Systems x 60 Softgels",
+  "presentacion": "Frasco x 60 softgels",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Saw Palmetto 320 mg es un producto fitoterapéutico en cápsulas blandas de la marca Millenium Natural Systems, elaborado con saw palmetto.\nPresentación: frasco por 60 softgels.\nComposición: saw palmetto 320 mg por cápsula.\nModo de uso: tomar la dosis recomendada en el envase, preferiblemente con alimentos.\nAdvertencias: venta bajo fórmula médica; no se automedique. No exceder su consumo. Leer indicaciones, contraindicaciones y advertencias en la etiqueta.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/fitoterapeutico-saw-palmetto-320-mg-x-60-softgels/",
+    "https://www.hebevital.com.co/product/saw-palmetto-320-mg-natural-systems-60-softgels-salud-prostatica-y-bienestar-masculino/",
+    "https://drogueriaverdeynatural.com/tienda/saw-palmeto-natural-systems/",
+    "https://molinatural.com/producto/saw-palmeto-320-mg-60-sg-natural-systems/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2026/01/Saw-Palmetto-320-mg-60-Softgels-Natural-Systems.jpg",
+      "pagina": "https://www.hebevital.com.co/product/saw-palmetto-320-mg-natural-systems-60-softgels-salud-prostatica-y-bienestar-masculino/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/SAW-PALMETO-320-MG-x-60-CAP-MILLENIUM-NATURAL-SYSTEMS.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/saw-palmeto-natural-systems/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "venta_bajo_formula",
+  "nota": "desde catálogo (workflow)"
+}

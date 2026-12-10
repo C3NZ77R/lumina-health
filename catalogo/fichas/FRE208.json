@@ -1,0 +1,30 @@
+{
+  "codigo": "FRE208",
+  "nombre": "Sangre de Drago Gotas Natural Freshly 60 ml",
+  "presentacion": "Frasco x 60 ml",
+  "tipo": "fitoterapeutico",
+  "registro": "PFM2025-0001745-R1",
+  "descripcion": "Sangre de Drago de la marca Natural Freshly es una solución oral en gotas.\nPresentación: 60 ml.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.\n\nRegistro sanitario INVIMA: PFM2025-0001745-R1\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/146268983/sangre-de-drago-solucion-oral-gotas-x-60-ml"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/146268984_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/146268983/sangre-de-drago-solucion-oral-gotas-x-60-ml"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/146268984_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/146268983/sangre-de-drago-solucion-oral-gotas-x-60-ml"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

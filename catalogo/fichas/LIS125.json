@@ -1,0 +1,19 @@
+{
+  "codigo": "LIS125",
+  "nombre": "Tratamiento Ajo Biotina Lissia x 260 g",
+  "presentacion": "Envase x 260 g",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/mascarilla-ajo-y-biotina/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.3,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 9,
+  "estado": "sin_fuente",
+  "nota": "Lissia no publica un «Tratamiento Ajo y Biotina»; solo Mascarilla Ajo y Biotina 260 g (otro nombre). No se asume equivalencia.",
+  "privado": "nombre con promesa: tratamiento"
+}

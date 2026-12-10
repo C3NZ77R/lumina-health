@@ -1,0 +1,37 @@
+{
+  "codigo": "MRL035",
+  "nombre": "Ansiedad, Angustia y Tranquilidad Mineralin gotas x 30 ml",
+  "presentacion": "Solución oral x 30 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Ansiedad, Angustia y Tranquilidad de la marca Mineralin.\nPresentación: solución oral en gotas x 30 ml. Contiene Dog Rose, Crowea y Waratah.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://tu.mineralin.com.co/producto/ansiedad-angustia-tranquilidad-30-ml/",
+    "https://molinatural.com/producto/ansiedad-angustia-y-tranquilidad-gotas-30-ml-mineralin/",
+    "https://vidanut.com/producto/ansiedad-angustia-y-tranquilidad-gotas-30-ml-mineralin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://tu.mineralin.com.co/wp-content/uploads/2020/08/FLORALESNUEVAIMGAGENweb-1-26.png",
+      "pagina": "https://tu.mineralin.com.co/producto/ansiedad-angustia-tranquilidad-30-ml/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/Diseno-sin-titulo.png",
+      "pagina": "https://molinatural.com/producto/ansiedad-angustia-y-tranquilidad-gotas-30-ml-mineralin/"
+    },
+    {
+      "archivo": "3.webp",
+      "url": "https://vidanut.com/wp-content/uploads/2020/05/ansiedad.webp",
+      "pagina": "https://vidanut.com/producto/ansiedad-angustia-y-tranquilidad-gotas-30-ml-mineralin/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

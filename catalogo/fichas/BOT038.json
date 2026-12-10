@@ -1,0 +1,36 @@
+{
+  "codigo": "BOT038",
+  "nombre": "Alcachofa Gotas Botanitas 60 ml",
+  "presentacion": "Frasco gotero x 60 ml",
+  "tipo": "fitoterapeutico",
+  "registro": "PFM2018-0002609",
+  "descripcion": "Alcachofa en gotas de la marca Botanitas, de Laboratorios Medick. Producto de uso oral elaborado a partir de la hoja de alcachofa.\nPresentación: frasco gotero por 60 ml.\nComposición: hojas de alcachofa (Cynara scolymus).\nModo de uso: tomar de 10 a 20 gotas diluidas en medio vaso de agua, dos veces al día, preferiblemente antes de las comidas principales, o según recomendación médica.\nAdvertencias: no exceder la dosis recomendada.\n\nRegistro sanitario INVIMA: PFM2018-0002609\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/alcachofa-gotas-botanitas-60ml/",
+    "https://farmawell.co/producto/alcachofa-gotas-60-ml-botanitas/",
+    "https://ecofarma.co/producto/botanitas-alcachofa-gotas-orales-fco-x-60-ml/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/8_d0e04e11-6979-4907-be10-dc47da227479.jpg?v=1783614804",
+      "pagina": "https://botanitas.com/products/alcachofa-en-gotas"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/9_2848545c-793a-40fa-b55e-0347ecf4cfa2.jpg?v=1783614804",
+      "pagina": "https://botanitas.com/products/alcachofa-en-gotas"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/ALCACHOFA-GOTAS-60ML-BOTANITAS.jpg",
+      "pagina": "https://www.hebevital.com.co/product/alcachofa-gotas-botanitas-60ml/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

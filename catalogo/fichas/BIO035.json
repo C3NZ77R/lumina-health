@@ -1,0 +1,40 @@
+{
+  "codigo": "BIO035",
+  "nombre": "Complejo B + Zinc Biopronat 60 Cápsulas Blandas",
+  "presentacion": "60 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Complejo B + Zinc de Biopronat: suplemento dietario con vitaminas del complejo B y zinc.\nPresentación: 60 cápsulas blandas.\nComposición declarada: tiamina (vitamina B1) 50 mg, riboflavina (vitamina B2) 20 mg, piridoxina (vitamina B6) 100 mg, niacinamida 30 mg, ácido fólico 800 mcg, cianocobalamina (vitamina B12) 6 mcg y zinc 30 mg.\nModo de uso: vía de administración oral. Tomar 2 cápsulas al día.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/complejo-b-zinc-biopronat-60-capsulas/",
+    "https://naturistaacosta.com/producto/complejo-b-zinc-biopronat-60-capsulas-blandas/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2024/12/WhatsApp-Image-2026-10-14-at-11.33.27-AM.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/complejo-b-zinc-biopronat-60-capsulas/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/07/Complejo-B-zinc-Biopronat-60-Capsulas-Blandas.png",
+      "pagina": "https://naturistaacosta.com/producto/complejo-b-zinc-biopronat-60-capsulas-blandas/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2024/12/WhatsApp-Image-2026-10-14-at-11.33.28-AM.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/complejo-b-zinc-biopronat-60-capsulas/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2024/12/WhatsApp-Image-2026-10-14-at-11.33.28-AM-1.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/complejo-b-zinc-biopronat-60-capsulas/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

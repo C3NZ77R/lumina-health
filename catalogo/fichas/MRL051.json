@@ -1,0 +1,31 @@
+{
+  "codigo": "MRL051",
+  "nombre": "Sello Dorado Mineralin gotas x 30 ml",
+  "presentacion": "Gotas x 30 ml",
+  "tipo": "medicamento",
+  "registro": "",
+  "descripcion": "Sello Dorado (Hydrastis Canadensis) en gotas de la marca Mineralin.\nPresentación: gotas en frasco por 30 ml.\nComposición: Hydrastis sp.\nModo de uso: dosis sugerida por la marca, tomar 10 gotas 3 veces al día, media hora antes de las comidas.\nAdvertencias: es hipertensor y puede elevar la tensión arterial. La posología y las precauciones deben consultarse con su médico.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://tu.mineralin.com.co/producto/sello-dorado-30-ml/",
+    "https://misnaturales.com/tienda/sello-dorado-hydrastis-canadensis-30-ml-mineralin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://tu.mineralin.com.co/wp-content/uploads/2024/03/SELLODORADO.png",
+      "pagina": "https://tu.mineralin.com.co/producto/sello-dorado-30-ml/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0281-sello-dorado-hydrastis-canadensis-30-ml-mineralin-gotas-misnaturales-tienda-naturista-medellin-colombia.png",
+      "pagina": "https://misnaturales.com/tienda/sello-dorado-hydrastis-canadensis-30-ml-mineralin/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

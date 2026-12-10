@@ -1,0 +1,37 @@
+{
+  "codigo": "FIT003",
+  "nombre": "P-Full Chontaduro y Borojó Fitocol 360 ml",
+  "presentacion": "Frasco x 360 ml",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "P-Full de Fitocol, bebida a base de jugo de chontaduro y jugo de borojó, enriquecida con vitaminas.\nPresentación: frasco por 360 ml.\nComposición: chontaduro, borojó, vitamina C, vitamina B1, vitamina B2, vitamina B6 y niacina.\nSabor a naranja, en frasco de 360 ml.\nModo de uso: es una bebida lista para beber; agitar bien antes de usar y consumir directamente.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/p-full-x-360-ml-fitocol/",
+    "https://nutricioncali.com/product/p-full-360ml-fitocol/",
+    "https://www.hebevital.com.co/product/p-full-360-ml-fitocol-bebida-energetica-con-vitaminas-y-minerales-para-el-rendimiento-deportivo/",
+    "https://molinatural.com/producto/p-full-vitaminas-frasco-360-ml-fitocol/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/03/P-FULL-FITOCOL.webp",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/p-full-x-360-ml-fitocol/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://nutricioncali.com/wp-content/uploads/2022/04/p-full-bebida-de-chontaduro-y-borojo-360ml.webp",
+      "pagina": "https://nutricioncali.com/product/p-full-360ml-fitocol/"
+    },
+    {
+      "archivo": "3.webp",
+      "url": "https://nutricioncali.com/wp-content/uploads/2022/04/p-full-bebida-de-chontaduro-y-borojo-x-360-ml.webp",
+      "pagina": "https://nutricioncali.com/product/p-full-360ml-fitocol/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

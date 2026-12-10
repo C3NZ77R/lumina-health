@@ -1,0 +1,26 @@
+{
+  "codigo": "MRL032",
+  "nombre": "Fucus Mineralin gotas x 30 ml",
+  "presentacion": "Gotas x 30 ml",
+  "tipo": "medicamento",
+  "registro": "",
+  "descripcion": "Fucus en gotas de la marca Mineralin.\nPresentación: gotas en frasco por 30 ml.\nComposición: Fucus vesiculosus 3D.\nAdvertencias: por su alto contenido de yodo no es recomendable para todas las personas. No es aconsejable su ingesta en el embarazo. Tampoco se recomienda en personas con trastornos de tiroides, hipertensión o problemas de sangrado, ni en quienes vayan a tener una cirugía próximamente.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/fucus-gotas-x-30-ml-mineralin/",
+    "https://misnaturales.com/tienda/fucus-30-ml-mineralin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0327-fucus-30-ml-mineralin-gotas-misnaturales-tienda-naturista-medellin-colombia-1.png",
+      "pagina": "https://misnaturales.com/tienda/fucus-30-ml-mineralin/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

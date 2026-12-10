@@ -1,0 +1,74 @@
+{
+ "slug": "v3-anuncio",
+ "keep": [
+  [
+   0.3,
+   7.3
+  ],
+  [
+   7.7,
+   25.19
+  ]
+ ],
+ "cola": 4.0,
+ "gancho": {
+  "texto": "YA SOMOS *PROVEEDORES* EN DROPI",
+  "de": 0.3,
+  "a": 5.2
+ },
+ "beats": [
+  {
+   "tipo": "chip",
+   "texto": "Laboratorio nacional",
+   "de": 9.72,
+   "a": 12.5
+  },
+  {
+   "tipo": "chip",
+   "texto": "Productos importados",
+   "de": 12.54,
+   "a": 14.4
+  },
+  {
+   "tipo": "contador",
+   "hasta": 3500,
+   "prefijo": "+",
+   "etiqueta": "REFERENCIAS",
+   "de": 14.54,
+   "tope": 16.32,
+   "a": 17.6
+  },
+  {
+   "tipo": "contacto",
+   "de": 20.86,
+   "a": 25.19
+  }
+ ],
+ "correcciones": {
+  "15.52": "3.500",
+  "15.84": "",
+  "24.22": "de"
+ },
+ "ocultar": [
+  [
+   0.0,
+   1.55
+  ]
+ ],
+ "silenciar": [
+  [
+   0.3,
+   1.55
+  ]
+ ],
+ "sonidos": [
+  {
+   "archivo": "fah.mp3",
+   "t": 0.3,
+   "desde": 0.2,
+   "hasta": 2.4,
+   "vol": 1.8,
+   "fade": 0.9
+  }
+ ]
+}

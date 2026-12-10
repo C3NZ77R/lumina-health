@@ -1,0 +1,1194 @@
+{
+ "productos": [
+  {
+   "codigo": "3QS001",
+   "imagenes": [],
+   "nota": "Almendvid no aparece en el catálogo del fabricante (alimenticios3q.com) ni en tiendas indexadas."
+  },
+  {
+   "codigo": "3QS004",
+   "imagenes": [],
+   "nota": "No encontré ampolletas de colágeno x10 de 3Q. El fabricante solo vende sobres x30 y frascos de 1000 ml."
+  },
+  {
+   "codigo": "3QS005",
+   "imagenes": [],
+   "nota": "Es ambiguo: el fabricante tiene 3 colágenos en caja de 30 sobres (Colágeno hidrolizado con fruto de uva líquido, Colágeno marino/péptido bovino líquido, CGNO en polvo con resveratrol). No sé cuál es; si se confirma, la foto del de uva es https://alimenticios3q.com/wp-content/uploads/2025/08/COLAG-HIDROLIZADO.png"
+  },
+  {
+   "codigo": "3QS007",
+   "imagenes": [],
+   "nota": "Egocal no aparece en el catálogo del fabricante ni en tiendas indexadas."
+  },
+  {
+   "codigo": "3QS009",
+   "imagenes": [],
+   "nota": "FOC3 x1000 g no aparece en el catálogo del fabricante. Existe 'Fósforo con Omega 3' pero sin tamaño claro, no lo asumí."
+  },
+  {
+   "codigo": "3QS014",
+   "imagenes": [],
+   "nota": "Viprocal no está en el catálogo actual del fabricante (40 productos, API WooCommerce) ni en tiendas indexadas."
+  },
+  {
+   "codigo": "3QS015",
+   "imagenes": [],
+   "nota": "Vita C Maxx 600 g de 3Q no encontrado. Las búsquedas solo devuelven Vita C MK, que es otra marca."
+  },
+  {
+   "codigo": "3QS018",
+   "imagenes": [],
+   "nota": "'FOS' no trae tamaño y puede ser Fósforo o FOS (fructooligosacáridos). No identifiqué el producto con seguridad."
+  },
+  {
+   "codigo": "3QS019",
+   "imagenes": [],
+   "nota": "'COL m' no tiene presentación identificable. No se puede emparejar con seguridad."
+  },
+  {
+   "codigo": "3QS020",
+   "imagenes": [],
+   "nota": "El fabricante solo tiene colágenos líquidos de 1000 ml, no de 500 ml. El tamaño no coincide."
+  },
+  {
+   "codigo": "3QS021",
+   "imagenes": [],
+   "nota": "Jarabe 3Q de 500 ml no encontrado en el catálogo del fabricante."
+  },
+  {
+   "codigo": "3QS023",
+   "imagenes": [],
+   "nota": "El fabricante tiene Psyllium (papaya, té verde, linaza) solo en 1000 ml. No hay de 500 ml."
+  },
+  {
+   "codigo": "3QS024",
+   "imagenes": [],
+   "nota": "El fabricante tiene Spirulina (té verde, alcachofa) solo en 1000 ml. No hay de 500 ml."
+  },
+  {
+   "codigo": "3QS031",
+   "imagenes": [],
+   "nota": "El fabricante tiene Ok Sure (vainilla/fresa) solo en 1000 g. No hay de 400 g."
+  },
+  {
+   "codigo": "3QS033",
+   "imagenes": [
+    {
+     "url": "https://alimenticios3q.com/wp-content/uploads/2025/08/pro-sure-1.png",
+     "pagina": "https://alimenticios3q.com/producto/pro-sure-con-omega-3/"
+    }
+   ],
+   "nota": "Del sitio del fabricante, Alimenticios 3Q: Pro Sure con Omega 3 en tarro plástico, 1000 g, 50 porciones. Revisé la foto: es el tarro real con 'Contenido neto 1000g'. No encontré otra tienda."
+  },
+  {
+   "codigo": "3QS040",
+   "imagenes": [],
+   "nota": "No aparece el colágeno líquido 3Q de 1000 ml. En Falabella y Mercado Libre 3Q solo sale en polvo (500 g, 900 g, 1000 g), así que la presentación no coincide."
+  },
+  {
+   "codigo": "3QS045",
+   "imagenes": [],
+   "nota": "No encontré ninguna ficha de CLO3Q jarabe 1000 ml (¿clorofila 3Q?) en Falabella, Rappi ni Mercado Libre."
+  },
+  {
+   "codigo": "BIO016",
+   "imagenes": [],
+   "nota": "Mercado Libre tiene 'Olefit Biopronat 500 ml Aloe Vera', pero el listado devolvió 403 y no pude sacar la imagen. Falabella no lo tiene."
+  },
+  {
+   "codigo": "BIO031",
+   "imagenes": [],
+   "nota": "Biopromiel sale en el listado de Mercado Libre (403, bloqueado) sin un tamaño de 250 ml confirmado. No está en Falabella ni en Rappi."
+  },
+  {
+   "codigo": "BIO040",
+   "imagenes": [],
+   "nota": "No encontré Bioprofit Whey Isolate 2 lb de Biopronat en ninguna tienda (Falabella, Rappi, búsquedas)."
+  },
+  {
+   "codigo": "BOT020",
+   "imagenes": [],
+   "nota": "La línea Esencias Florales del Alma (Botanitas) está en Mercado Libre, que bloqueó con 403. En Falabella 'Adicciones 20 ml' es de Medical Green, otra marca, y no la usé. botanitas.com respondió 429."
+  },
+  {
+   "codigo": "BOT021",
+   "imagenes": [],
+   "nota": "No encontré Ansias de Botanitas 20 ml. botanitas.com respondió 429 y lo dejé."
+  },
+  {
+   "codigo": "BOT022",
+   "imagenes": [],
+   "nota": "No encontré Autoestima de Botanitas 60 ml en ninguna tienda."
+  },
+  {
+   "codigo": "BOT023",
+   "imagenes": [],
+   "nota": "Rappi menciona Duelos de Florales del Alma, pero la página no muestra tamaño ni imágenes. botanitas.com respondió 429."
+  },
+  {
+   "codigo": "BOT024",
+   "imagenes": [],
+   "nota": "Solo encontré Rescate de Florales del Alma/Botanitas en 20 ml (Mercado Libre, Rappi), no la de 60 ml. Las de 60 ml que aparecen son de otras marcas."
+  },
+  {
+   "codigo": "BOT033",
+   "imagenes": [],
+   "nota": "Con 'DES X60ML' no se sabe qué producto es y no encontré nada fiable."
+  },
+  {
+   "codigo": "BOT034",
+   "imagenes": [],
+   "nota": "No encontré el desodorante Botanitas de 60 ml. botanitas.com respondió 429."
+  },
+  {
+   "codigo": "BOT036",
+   "imagenes": [],
+   "nota": "No encontré ampolletas de ácido hialurónico Botanitas x15 en ninguna tienda."
+  },
+  {
+   "codigo": "BOT037",
+   "imagenes": [],
+   "nota": "No encontré ampolletas de colágeno + vitamina E Botanitas x15."
+  },
+  {
+   "codigo": "BOT039",
+   "imagenes": [],
+   "nota": "No encontré la crema de urea Botanitas en pote de 120 g."
+  },
+  {
+   "codigo": "BOT040",
+   "imagenes": [],
+   "nota": "No apareció en búsquedas. botanitas.com (tienda oficial Shopify) respondió 429 al catálogo y la dejé; Mercado Libre y Éxito bloquean (403)."
+  },
+  {
+   "codigo": "BOT042",
+   "imagenes": [],
+   "nota": "Ninguna tienda indexada lista Minoxidil 5% + Procapil 60ml de Botanitas. botanitas.com dio 429 y ML/Éxito dieron 403."
+  },
+  {
+   "codigo": "BOT050",
+   "imagenes": [],
+   "nota": "No apareció en las 3 búsquedas. La tienda oficial devolvió 429 y la dejé."
+  },
+  {
+   "codigo": "BOT051",
+   "imagenes": [],
+   "nota": "No se encontró el Shampoo Reforce 400ml de Botanitas en ninguna tienda accesible."
+  },
+  {
+   "codigo": "BOT052",
+   "imagenes": [],
+   "nota": "Solo aparece Sin Vari-c 120g en Mercado Libre (otra presentación, 403 al abrir). No hay listado confiable de 60gr."
+  },
+  {
+   "codigo": "BOT054",
+   "imagenes": [],
+   "nota": "Sin resultados para el gel New Ass 15gr de Botanitas."
+  },
+  {
+   "codigo": "BOT060",
+   "imagenes": [],
+   "nota": "Sin resultados para el ácido glicólico desmanchador 30ml de Botanitas. Solo salen otras marcas."
+  },
+  {
+   "codigo": "BOT062",
+   "imagenes": [],
+   "nota": "Sin resultados para la loción facial Tea Tree 30ml de Botanitas."
+  },
+  {
+   "codigo": "BOT073",
+   "imagenes": [],
+   "nota": "La descripción 'MEI' es ambigua y no trae presentación, así que no se puede identificar el producto."
+  },
+  {
+   "codigo": "FIT004",
+   "imagenes": [],
+   "nota": "fitocol.com lista 'Dretox Vitta', pero con una imagen genérica reutilizada (adoffFEdit.png, foto de Adoff) y sin indicar presentación x3. No sirve."
+  },
+  {
+   "codigo": "FIT016",
+   "imagenes": [],
+   "nota": "fitocol.com lista 'Citrato de magnesio x 60' con imagen placeholder (foto de otro producto). La biblioteca de medios del sitio no tiene foto propia. No hay otras tiendas."
+  },
+  {
+   "codigo": "FIT018",
+   "imagenes": [],
+   "nota": "No figura en fitocol.com ni en tiendas indexadas."
+  },
+  {
+   "codigo": "FIT019",
+   "imagenes": [],
+   "nota": "No figura en fitocol.com ni en tiendas indexadas. Solo aparece Saw Palmetto de otras marcas."
+  },
+  {
+   "codigo": "FIT020",
+   "imagenes": [],
+   "nota": "No figura en fitocol.com ni en tiendas indexadas."
+  },
+  {
+   "codigo": "FIT023",
+   "imagenes": [],
+   "nota": "No figura en fitocol.com. La búsqueda solo trajo plata coloidal 500ml de otras marcas (Dr. Theiss, Seb)."
+  },
+  {
+   "codigo": "FIT025",
+   "imagenes": [],
+   "nota": "Ninguna tienda indexada muestra Resveratrol Fitocol x60 cap. Las búsquedas solo devolvieron otras marcas (Vitafor, Bioklein) y Locatel no tiene la marca Fitocol."
+  },
+  {
+   "codigo": "FIT029",
+   "imagenes": [],
+   "nota": "No encontré Ashwagandha Fitocol x60. El único resultado parecido fue Fitosol (Ynsadiet, España), que es otra marca."
+  },
+  {
+   "codigo": "FIT030",
+   "imagenes": [],
+   "nota": "No encontré Vitagel Fitocol 100 g. Vitagel aparece como colágeno de Perú (Inkafarma), sin relación con Fitocol."
+  },
+  {
+   "codigo": "FRE021",
+   "imagenes": [],
+   "nota": "No encontré Artrisan blíster x20. Falabella (Merkapi) vende un Artrisan Natural Freshly x50 cápsulas, pero no es la misma presentación y lo descarté."
+  },
+  {
+   "codigo": "FRE026",
+   "imagenes": [],
+   "nota": "No aparece Bucocare 250 ml en buscadores ni en el catálogo de Locatel."
+  },
+  {
+   "codigo": "FRE030",
+   "imagenes": [],
+   "nota": "No aparece Cicatrifort 80 g en buscadores ni en el catálogo de Locatel."
+  },
+  {
+   "codigo": "FRE036",
+   "imagenes": [],
+   "nota": "Solo encontré otras presentaciones de Natural Freshly: polvo 500 g (Locatel), 60 cápsulas (Farmatodo) y 50 unidades (Éxito). No hay líquido x500 ml, así que no usé ninguna."
+  },
+  {
+   "codigo": "FRE081",
+   "imagenes": [],
+   "nota": "Natural Freshly tiene esencias de 25 ml (Bon Sleep, Bon Rescate, Valeriana), pero no encontré la de Examen/Estudiante."
+  },
+  {
+   "codigo": "FRE098",
+   "imagenes": [],
+   "nota": "No encontré el gel anti acné Natural Freshly 30 g. Los resultados eran de Freshly Cosmetics (España), que es otra marca."
+  },
+  {
+   "codigo": "FRE173",
+   "imagenes": [
+    {
+     "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/181075/7707232095141.png",
+     "pagina": "https://www.locatelcolombia.com/7707232095141-artrisan-m-m-80gr-crema-tubo-x-80-grm/p"
+    }
+   ],
+   "nota": "Locatel Colombia: 'Artrisan M&M Crema Tubo x 80 g', marca Natural Freshly, EAN 7707232095141. La ficha lista glucosamina y MSM, así que coincide. Solo encontré esta imagen, sin otras tiendas."
+  },
+  {
+   "codigo": "FRE177",
+   "imagenes": [],
+   "nota": "No encontré aceite de palo santo Natural Freshly 240 ml. Locatel tiene el aceite de almendras 240 ml de la marca, pero no el de palo santo."
+  },
+  {
+   "codigo": "FRE181",
+   "imagenes": [],
+   "nota": "No aparece Peristop blíster x10 en buscadores ni en el catálogo de Locatel."
+  },
+  {
+   "codigo": "FRE201",
+   "imagenes": [],
+   "nota": "El nombre 'DE *50ML' está incompleto y no permite identificar el producto. No lo busqué."
+  },
+  {
+   "codigo": "FRE207",
+   "imagenes": [],
+   "nota": "No encontré Esbelt Alfa crema reductora 250 g. Locatel solo tiene kits y tés Esbelt'Eres."
+  },
+  {
+   "codigo": "FRE213",
+   "imagenes": [],
+   "nota": "No encontré Clorofila Freshly 500 ml. Locatel solo tiene clorofilas de otras marcas (Clorofixa, Fylmut)."
+  },
+  {
+   "codigo": "FRE214",
+   "imagenes": [],
+   "nota": "No aparece en buscadores ni en la tienda de Natural Freshly en Falabella (211 productos revisados). La web de la marca no respondió."
+  },
+  {
+   "codigo": "FRE225",
+   "imagenes": [
+    {
+     "url": "https://media.falabella.com/falabellaCO/150391495_01/public",
+     "pagina": "https://www.falabella.com.co/falabella-co/product/150391494/x"
+    },
+    {
+     "url": "https://media.falabella.com/falabellaCO/150391495_02/public",
+     "pagina": "https://www.falabella.com.co/falabella-co/product/150391494/x"
+    }
+   ],
+   " nota": "",
+   "nota": "Falabella Colombia, vendido por Merkapi: 'Suplemento vitamínico con vitamina C + zinc x 50 gomas / Milivit Natural Freshly'. Misma marca, mismo producto y presentación de 50. Las dos imágenes responden 200 image/jpeg."
+  },
+  {
+   "codigo": "FRE226",
+   "imagenes": [],
+   "nota": "No aparece ningún 'Papichulo' en buscadores, en el listado de Natural Freshly ni en la búsqueda de Falabella. Mercado Libre pidió verificación, así que lo dejé."
+  },
+  {
+   "codigo": "FRE227",
+   "imagenes": [],
+   "nota": "Es el sobre suelto del mismo Papichulo. Tampoco se encontró en ninguna tienda."
+  },
+  {
+   "codigo": "FRE234",
+   "imagenes": [],
+   "nota": "No aparece un Pentamagnesio Freshly de 400 g. Solo salen magnesios de otras marcas (Natural Health, HSN, Elea)."
+  },
+  {
+   "codigo": "FRE238",
+   "imagenes": [],
+   "nota": "No aparece un Reishi/Ganoderma Freshly de 120 g. Solo salen reishi de 120 g de otras marcas."
+  },
+  {
+   "codigo": "FRE246",
+   "imagenes": [],
+   "nota": "No aparece un cardo mariano Freshly de 30 cápsulas. En Falabella solo está el Hepanat de Funat x30, que es otra marca."
+  },
+  {
+   "codigo": "FRE253",
+   "imagenes": [],
+   "nota": "No aparece un 'Colagen Plusvit Medicine' de 60 cápsulas. Los colágenos Freshly que hay en Falabella son otras referencias (Forte x60, Complex, Pilopront)."
+  },
+  {
+   "codigo": "FUN014",
+   "imagenes": [],
+   "nota": "No hay cáscara sagrada Funat x100 tabletas en buscadores, en Farmatodo ni en Falabella. Solo salen otras marcas (GHF, Sotya, Healthy America x60)."
+  },
+  {
+   "codigo": "FUN015",
+   "imagenes": [],
+   "nota": "No hay cáscara sagrada Funat en gotas de 60 ml. Farmatodo y Falabella solo tienen valeriana, passiflora y manzanilla de Funat en 60 ml."
+  },
+  {
+   "codigo": "FUN019",
+   "imagenes": [],
+   "nota": "No hay diente de león Funat en gotas de 60 ml. Solo salen Labfarve (60 ml y cápsulas) y Natural Freshly (cápsulas), que son otras marcas."
+  },
+  {
+   "codigo": "FUN022",
+   "imagenes": [],
+   "nota": "No hay un ginkgo biloba Funat de 60 softgels en buscadores, en Farmatodo ni en Falabella."
+  },
+  {
+   "codigo": "FUN039",
+   "imagenes": [],
+   "nota": "El nombre 'VINa X 200ML' no es claro y no se pudo identificar el producto, así que no se buscaron fotos."
+  },
+  {
+   "codigo": "FUN059",
+   "imagenes": [],
+   "nota": "El nombre 'PAS.' está truncado. Puede ser Passiflora o Passycalm, pero ninguno de los dos indica ser este producto ni su tamaño, así que no se usó."
+  },
+  {
+   "codigo": "FUN061",
+   "imagenes": [],
+   "nota": "Funat tiene esencias florales de 25 ml en Farmatodo, pero no aparece 'Autoestima'. El 'Autoestima' de Addi es de Saludtogénesis (otra marca) y no indica tamaño, así que lo descarté."
+  },
+  {
+   "codigo": "HTY002",
+   "imagenes": [
+    {
+     "url": "https://armonianaturaldietshop.com/wp-content/uploads/2021/04/alluren-healthy-america-1.png",
+     "pagina": "https://armonianaturaldietshop.com/product/alluren-colageno-hidrolizadohealthy-america/"
+    }
+   ],
+   "nota": "Armonia Natural Diet Shop: caja Alluren Hydrolyzed Collagen & Biotin Plus, 60 softgels (tiene marca de agua de misvitaminas). Descarté la imagen de Tienda Xanadu porque es generada por IA."
+  },
+  {
+   "codigo": "HTY013",
+   "imagenes": [
+    {
+     "url": "https://cdnx.jumpseller.com/mis-vitaminas/image/73280171/Cal_20citrate_20120_20tabletas_20mis_20vitaminas_20producto_20healthy_20america.webp",
+     "pagina": "https://www.misvitaminas.com.co/cal-citrate-complete-120-caplets-healthy-america"
+    },
+    {
+     "url": "https://media.falabella.com/falabellaCO/153624589_02/public",
+     "pagina": "https://www.falabella.com.co/falabella-co/product/153624587/cal-citrate-x-120tab"
+    }
+   ],
+   "nota": "Frasco Cal-Citrate Complete de 120 tabletas, en Mis Vitaminas y Falabella. Descarté la imagen _01 de Falabella porque es la tabla nutricional de otro producto (cranberry, 100 softgels)."
+  },
+  {
+   "codigo": "HTY064",
+   "imagenes": [
+    {
+     "url": "https://www.nutriciononline.com.co/wp-content/uploads/2025/02/nova-bela.png",
+     "pagina": "https://www.nutriciononline.com.co/producto-vencido-leer/"
+    }
+   ],
+   "nota": "Nutrición Online: frasco Nova Bela SHN de 60 caplets; la página es de liquidación de un lote vencido, pero la foto sirve. La tienda oficial, Vindo y Divina Ciencia estaban bloqueadas o no cargaron."
+  },
+  {
+   "codigo": "HTY070",
+   "imagenes": [],
+   "nota": "Solo aparece Polypeptides/Poly Peptides Colostrum de 1000 mg x 60 softgels, no de 100 mg. Además, las páginas de Linio, Comprando Natural y Tienda Naturista Colombia no cargaron (DNS, 404 o 429). Sin foto confiable."
+  },
+  {
+   "codigo": "HTY123",
+   "imagenes": [
+    {
+     "url": "https://ecofarma.co/wp-content/uploads/2026/03/DEVAGRASS-CAJA-x-30-CAPS.webp",
+     "pagina": "https://ecofarma.co/producto/devagrass-caja-x-30-caps/"
+    }
+   ],
+   "nota": "EcoFarma: caja Devagrass de 30 cápsulas. La tienda oficial, Estar Bien y Rappi daban 404 o bloqueo, y Mercado Libre redirige."
+  },
+  {
+   "codigo": "JQN009",
+   "imagenes": [
+    {
+     "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/04/Stomatique-Jaquin-de-Francia.png",
+     "pagina": "https://drogueriaverdeynatural.com/tienda/stomatique-jaquin-de-francia/"
+    }
+   ],
+   "nota": "Droguería Verde y Natural: frasco Stomatique Jaquin, Cont. Neto 360 ml (render del fabricante). Giravital respondió 429."
+  },
+  {
+   "codigo": "JQN010",
+   "imagenes": [
+    {
+     "url": "https://baripharma.com/wp-content/uploads/2022/09/cantabis-jaquin-baripharma.jpg",
+     "pagina": "https://baripharma.com/producto/cantabis/"
+    },
+    {
+     "url": "https://nutrinaturalcenter.com/wp-content/uploads/2022/03/2Mesa-de-trabajo-16.png",
+     "pagina": "https://nutrinaturalcenter.com/shop/cantabis-cm-x-100-ml/"
+    },
+    {
+     "url": "https://cdnx.jumpseller.com/naturalia-tienda/image/19429152/image-removebg-preview_-_2021-09-28T124529.996.png",
+     "pagina": "https://www.naturalia.com.co/cantabis-x-100-ml-jaquin-de-francia"
+    },
+    {
+     "url": "https://cdnx.jumpseller.com/naturalia-tienda/image/19429153/image-removebg-preview_-_2021-09-28T124539.845.png",
+     "pagina": "https://www.naturalia.com.co/cantabis-x-100-ml-jaquin-de-francia"
+    }
+   ],
+   "nota": "Cantabis aceite de 100 ml en frasco spray, en Baripharma, NutriNatural Center y Naturalia (frente y reverso). Es la única presentación que vi."
+  },
+  {
+   "codigo": "JQN013",
+   "imagenes": [],
+   "nota": "Solo encontré Celos de Jaquin en 20 ml (gotas o spray), no en spray de 30 ml. No lo usé."
+  },
+  {
+   "codigo": "JQN022",
+   "imagenes": [
+    {
+     "url": "https://www.satiboweb.com/wp-content/uploads/2024/01/feminswiss-gel-jaquin-de-francia_c5889bda-8367-4caf-b298-ac786d0bd755.jpg",
+     "pagina": "https://www.satiboweb.com/product/feminswiss-gel-x-30-gr-jaquin/"
+    },
+    {
+     "url": "https://farmawell.co/wp-content/uploads/2025/11/FEMINSWISS-GEL-30-G-JAQUIN.webp",
+     "pagina": "https://farmawell.co/producto/femin-swiss-gel-jaquin-de-francia/"
+    },
+    {
+     "url": "https://misnaturales.com/wp-content/uploads/2023/07/0868-Femin-Swiss-Gel-30-gr-Jaquin-misnaturales-tienda-naturista-medellin-colombia.jpg",
+     "pagina": "https://misnaturales.com/tienda/femin-swiss-gel-30-gr-jaquin/"
+    }
+   ],
+   "nota": "Femin Swiss gel de 30 g, en Satibo, Farmawell y Misnaturales. Descarté la imagen de Bandar porque es generada con ChatGPT."
+  },
+  {
+   "codigo": "JQN024",
+   "imagenes": [],
+   "nota": "Lo más probable es que sea Gelynaquin Advance x 25 sobres (Giravital y Mercado Libre), pero no lo pude confirmar: Giravital dio 429 y Mercado Libre redirige. Otras tiendas solo tienen 30 sobres o 690 g."
+  },
+  {
+   "codigo": "JQN031",
+   "imagenes": [
+    {
+     "url": "https://misnaturales.com/wp-content/uploads/2023/07/0827-Homeocoksinum-Globulos-Jaquin-misnaturales-tienda-naturista-medellin-colombia-1.jpg",
+     "pagina": "https://misnaturales.com/tienda/homeocoksinum-globulos-jaquin/"
+    }
+   ],
+   "nota": "Misnaturales: una caja Homeocoksinum Jaquin de 6 tubos-dosis de glóbulos. El código es la promo pague 1 lleve 2, y la foto muestra una sola caja; no encontré imagen del pack promocional."
+  },
+  {
+   "codigo": "JQN034",
+   "imagenes": [
+    {
+     "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/04/Inmuproterquin-Jaquin-de-Francia.png",
+     "pagina": "https://drogueriaverdeynatural.com/tienda/inmuproterquin-jaquin-de-francia/"
+    },
+    {
+     "url": "https://cdnx.jumpseller.com/naturalia-tienda/image/17591790/Inmuproterquin-removebg-preview.png",
+     "pagina": "https://www.naturalia.com.co/inmuproterquin-x-50-caps-jaquin"
+    },
+    {
+     "url": "https://misnaturales.com/wp-content/uploads/2023/07/0828-Inmunoproterquin-50-caps-Jaquin-misnaturales-tienda-naturista-medellin-colombia-1.jpg",
+     "pagina": "https://misnaturales.com/tienda/inmunoproterquin-50-caps-jaquin/"
+    }
+   ],
+   "nota": "Inmuproterquin Jaquin de 50 cápsulas, en Droguería Verde y Natural, Naturalia y Misnaturales."
+  },
+  {
+   "codigo": "JQN039",
+   "imagenes": [],
+   "nota": "Solo encontré Malgenio de Jaquin en spray de 20 ml (Baripharma) o gotas de 20 ml (Satibo), no en spray de 30 ml. No lo usé."
+  },
+  {
+   "codigo": "JQN040",
+   "imagenes": [
+    {
+     "url": "https://baripharma.com/wp-content/uploads/2022/09/miedos-jaquin-baripharma.jpg",
+     "pagina": "https://baripharma.com/producto/miedos/"
+    }
+   ],
+   "nota": "Baripharma: Miedos Jaquin en spray x 20 ml; la caja dice Cont. 20 mL. Descarté Farmawell porque es de 30 ml."
+  },
+  {
+   "codigo": "JQN050",
+   "imagenes": [
+    {
+     "url": "https://baripharma.com/wp-content/uploads/2022/09/proxaquin-jaquin-baripharma.png",
+     "pagina": "https://baripharma.com/producto/proxaquin/"
+    },
+    {
+     "url": "https://cdnx.jumpseller.com/naturalia-tienda/image/19428598/image-removebg-preview_-_2021-09-28T124010.791.png",
+     "pagina": "https://www.naturalia.com.co/proxaquin-x-500-ml-jaquin-de-francia"
+    },
+    {
+     "url": "https://cdnx.jumpseller.com/naturalia-tienda/image/19428599/image-removebg-preview_-_2021-09-28T124023.057.png",
+     "pagina": "https://www.naturalia.com.co/proxaquin-x-500-ml-jaquin-de-francia"
+    }
+   ],
+   "nota": "ProxaQuin líquido de 500 ml, en Baripharma y Naturalia (frente y reverso). Es la única presentación que vi."
+  },
+  {
+   "codigo": "JQN051",
+   "imagenes": [
+    {
+     "url": "https://jaquindefrancia.es/wp-content/uploads/2022/02/Quina-300-08.png",
+     "pagina": "https://jaquindefrancia.es/wp-json/wp/v2/media/320"
+    }
+   ],
+   " nota": "",
+   "nota": "Fabricante (jaquindefrancia.es), biblioteca de medios. La imagen muestra frasco y caja de 'Gotas orales, cont. 30 mL', así que coincide. No hay página de producto activa."
+  },
+  {
+   "codigo": "JQN063",
+   "imagenes": [],
+   "nota": "Rechazado. Las únicas imágenes del fabricante (tusa.png, tusa-1) muestran 'Spray cont. 20 mL', no 30 mL. No encontré otra tienda que tuviera foto."
+  },
+  {
+   "codigo": "JQN067",
+   "imagenes": [
+    {
+     "url": "https://jaquindefrancia.es/wp-content/uploads/2022/02/Propolis-300-08.png",
+     "pagina": "https://jaquindefrancia.es/productos/propolis/"
+    }
+   ],
+   "nota": "Fabricante. La ficha de 'Propolis' (jarabe a base de miel) dice 'frasco ámbar x 120gr'. La bodega lo tiene como JRB x120ML: es el mismo producto, pero la unidad no coincide (g en vez de ml). Hay que verificarlo."
+  },
+  {
+   "codigo": "JQN070",
+   "imagenes": [
+    {
+     "url": "https://jaquindefrancia.es/wp-content/uploads/2024/12/ANAS-BARBARIE-foto.png",
+     "pagina": "https://jaquindefrancia.es/productos/anas-barbarie/"
+    }
+   ],
+   "nota": "Fabricante. La ficha dice 'Frasco Ámbar 15g (glóbulos)', así que coincide."
+  },
+  {
+   "codigo": "JQN073",
+   "imagenes": [
+    {
+     "url": "https://jaquindefrancia.es/wp-content/uploads/2024/12/castano-de-indias-nuevo.png",
+     "pagina": "https://jaquindefrancia.es/productos/aesculus-hippocastabum/"
+    }
+   ],
+   "nota": "Fabricante, ficha 'Aesculus Hippocastanum D3' (castaño de Indias). Dice 'Frasco PET x 60 cápsulas', así que coincide."
+  },
+  {
+   "codigo": "JQN075",
+   "imagenes": [
+    {
+     "url": "https://jaquindefrancia.es/wp-content/uploads/2022/02/FEMIN-HARMONY-3D.png",
+     "pagina": "https://jaquindefrancia.es/wp-json/wp/v2/media/229"
+    }
+   ],
+   "nota": "Fabricante, biblioteca de medios. La caja dice 'Femin Harmony Vibra KIT, spray 80 mL'. La imagen es pequeña (300x300). La bodega no indica tamaño; el nombre del kit coincide."
+  },
+  {
+   "codigo": "JQN076",
+   "imagenes": [
+    {
+     "url": "https://jaquindefrancia.es/wp-content/uploads/2024/12/ECHINACEA-ACTUAL.png",
+     "pagina": "https://jaquindefrancia.es/productos/echinacea/"
+    }
+   ],
+   "nota": "Fabricante, ficha 'Echinacea D3'. Dice 'Frasco PET x 60 cápsulas', así que coincide."
+  },
+  {
+   "codigo": "JQN078",
+   "imagenes": [
+    {
+     "url": "https://jaquindefrancia.es/wp-content/uploads/2024/12/centella-nuevo-e1759262861386.png",
+     "pagina": "https://jaquindefrancia.es/productos/centella-asiatica/"
+    }
+   ],
+   "nota": "Fabricante, ficha 'Centella Asiática D3'. Dice 'Frasco PET x 60 cápsulas', así que coincide."
+  },
+  {
+   "codigo": "JQN082",
+   "imagenes": [],
+   "nota": "No aparece en el catálogo ni en la biblioteca de medios del fabricante. Busqué en Mercado Libre y Rappi y no salió nada: Mercado Libre bloqueó con 403 y Rappi no sirve imágenes sin JS."
+  },
+  {
+   "codigo": "JQN086",
+   "imagenes": [
+    {
+     "url": "https://jaquindefrancia.es/wp-content/uploads/2024/09/PROVEGAN-doy-pack-3.png",
+     "pagina": "https://jaquindefrancia.es/productos/provegan/"
+    }
+   ],
+   "nota": "Fabricante. La imagen es la bolsa doy pack y su etiqueta dice 'Cont. neto: 300 g', así que coincide. El texto de la ficha dice 'Frasco PET x 400g', que es otra presentación; me guié por la imagen."
+  },
+  {
+   "codigo": "JQN090",
+   "imagenes": [
+    {
+     "url": "https://jaquindefrancia.es/wp-content/uploads/2024/09/PROTECT.png",
+     "pagina": "https://jaquindefrancia.es/productos/protect/"
+    }
+   ],
+   "nota": "Fabricante, ficha 'Protect' (bebida de malta con pera, licopeno, guayaba y zinc). Dice 'Envase x 360 mL', así que coincide. Supongo que 'PROTEC AL' es este mismo producto ('AL' = alimento)."
+  },
+  {
+   "codigo": "JQN093",
+   "imagenes": [
+    {
+     "url": "https://jaquindefrancia.es/wp-content/uploads/2022/02/quilostasin-2.png",
+     "pagina": "https://jaquindefrancia.es/wp-json/wp/v2/media/274"
+    },
+    {
+     "url": "https://jaquindefrancia.es/wp-content/uploads/2022/02/Quilostasin-300-08.png",
+     "pagina": "https://jaquindefrancia.es/wp-json/wp/v2/media/275"
+    }
+   ],
+   "nota": "Fabricante, biblioteca de medios. La caja dice '60 CÁPSULAS'. La bodega dice X60 TAB: la cantidad coincide, pero la forma es distinta (cápsula, no tableta). Hay que verificarlo."
+  },
+  {
+   "codigo": "JQN094",
+   "imagenes": [],
+   "nota": "No está en la web del fabricante. Mercado Libre muestra 'Proactiv@ Slim Control Apetito' en el filtro de marca Jaquin, pero no pude abrir la publicación (403) ni sacar la imagen."
+  },
+  {
+   "codigo": "JQN095",
+   "imagenes": [
+    {
+     "url": "https://jaquindefrancia.es/wp-content/uploads/2025/01/valeriana-nueva_Mesa-de-trabajo-1_Mesa-de-trabajo-1.png",
+     "pagina": "https://jaquindefrancia.es/productos/valeriana/"
+    }
+   ],
+   "nota": "Fabricante, ficha 'Valeriana' (gotas sublinguales, Valeriana D3). Dice 'Frasco Ámbar 30 ml', así que coincide."
+  },
+  {
+   "codigo": "JQN099",
+   "imagenes": [
+    {
+     "url": "https://jaquindefrancia.es/wp-content/uploads/2026/06/inmorquin.png",
+     "pagina": "https://jaquindefrancia.es/productos/inmorquin/"
+    }
+   ],
+   "nota": "Fabricante. La caja de la imagen dice 'Cont. neto 200g, Porciones 20', así que coincide con 20 sachets. El texto de la ficha dice 'sachets x 150 gr' (otra versión); me guié por la imagen."
+  },
+  {
+   "codigo": "JQN104",
+   "imagenes": [],
+   "nota": "La marca es Jaquin de Francia (aparece en hebevital.com.co), pero ninguna tienda indexada vende Omega Fish Oil x50 softgel. No se encontró una foto confiable."
+  },
+  {
+   "codigo": "MRL007",
+   "imagenes": [],
+   "nota": "Mineralin sí vende polvos de 130 g (Echinacea, Sales de Schussler, Ginseng), pero no se encontró Cartílago polvo 130 g en hebevital, misnaturales, naturistaacosta, nutrivida ni miproductonatural."
+  },
+  {
+   "codigo": "MRL015",
+   "imagenes": [],
+   "nota": "No se encontró HI gotas 30 ml de Mineralin. El nombre es ambiguo y no aparece en las tiendas revisadas."
+  },
+  {
+   "codigo": "MRL027",
+   "imagenes": [],
+   "nota": "Solo apareció un enlace a 'Melatonina 3D 30 ml' en manizalesnaturismo.com, que da 404. La tienda oficial farmaciavirtualmineralin.com no resuelve (DNS)."
+  },
+  {
+   "codigo": "MRL028",
+   "imagenes": [],
+   "nota": "No se encontró F G gotas 30 ml de Mineralin. El nombre es ambiguo y no aparece en las tiendas revisadas."
+  },
+  {
+   "codigo": "MRL046",
+   "imagenes": [],
+   "nota": "Un snippet de farmaciavirtualmineralin.com menciona 'HEPAR SUIS 3D *130 GR', pero el dominio no resuelve y ninguna tienda indexada tiene la foto."
+  },
+  {
+   "codigo": "MRL061",
+   "imagenes": [
+    {
+     "url": "https://misnaturales.com/wp-content/uploads/2023/07/0323-cromo-compositum-syzygium-jambolanum-30-ml-mineralin-1-gotas-misnaturales-tienda-naturista-medellin-colombia.jpg",
+     "pagina": "https://misnaturales.com/tienda/cromo-compositum-syzygium-jambolanum-30-ml-mineralin/"
+    }
+   ],
+   "nota": "Misnaturales (Medellín): Syzygium Jambolanum D3, Mineralin, gotas 30 ml. La imagen se verificó visualmente y muestra caja y gotero Mineralin. La tienda lo titula 'Cromo Compositum - Syzygium', así que conviene confirmar que es el mismo SKU."
+  },
+  {
+   "codigo": "NLB002",
+   "imagenes": [
+    {
+     "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/a17-jarabe-nt-labs-para-huesos-y-articulaciones.webp",
+     "pagina": "https://www.hebevital.com.co/product/art-7-jarabe-nt-labs-300ml/"
+    },
+    {
+     "url": "https://molinatural.com/wp-content/uploads/2026/03/610.webp",
+     "pagina": "https://molinatural.com/producto/a17-bebida-30-ml-nt-labs/"
+    }
+   ],
+   "nota": "Hebevital y Molinatural. Las dos etiquetas se verificaron visualmente: 'A17 NT Labs 300ml'. Molinatural escribe '30 ml' en el título, pero la foto muestra 300 ml."
+  },
+  {
+   "codigo": "NLB006",
+   "imagenes": [
+    {
+     "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/colnax-nt-labs-bebida-digestiva.jpg",
+     "pagina": "https://www.hebevital.com.co/product/co-lonax-nt-labs-500ml/"
+    },
+    {
+     "url": "https://cdnx.jumpseller.com/alimentos-naturales-vida-sana-sas/image/63659186/thumb/1440/1440?1747861041",
+     "pagina": "https://www.alimentosnaturalesvidasana.com/coolsan-jarabe-500ml-nt-labs"
+    }
+   ],
+   "nota": "Hebevital y Alimentos Naturales Vida Sana. Ambas imágenes se verificaron visualmente: botella Colnax de NT Labs, 500 ml, sabor piña. La segunda página se titula 'Coolsan', pero la foto y la descripción son de Co-Lonax."
+  },
+  {
+   "codigo": "NLB014",
+   "imagenes": [],
+   "nota": "No se encontró Red C + Zinc 400 g de NT Labs en hebevital (que tiene unos 30 productos de NT Labs), Farmatodo, molinatural ni drogueriaverdeynatural."
+  },
+  {
+   "codigo": "NLB015",
+   "imagenes": [],
+   "nota": "No aparece en ninguna tienda. Además, una búsqueda citó una alerta sanitaria del INVIMA según la cual Torovitae no tiene registro sanitario y su venta es ilegal; no abrí la alerta para confirmarlo. Conviene revisarlo antes de publicarlo."
+  },
+  {
+   "codigo": "NLB016",
+   "imagenes": [],
+   "nota": "Solo hay un video en el Facebook de NT Labs y un 'Colágeno Hidrolizado NT Labs 500 ml' líquido en hebevital (no es la bolsa de 450 g). No se encontró la presentación correcta."
+  },
+  {
+   "codigo": "NLB018",
+   "imagenes": [],
+   "nota": "No se encontró Calcio Mag-Zinc 700 g de NT Labs en las tiendas revisadas."
+  },
+  {
+   "codigo": "NLB021",
+   "imagenes": [
+    {
+     "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/calostro-bovino-nt-labs.jpg",
+     "pagina": "https://www.hebevital.com.co/product/calostro-bovino-nt-labs-700g/"
+    }
+   ],
+   "nota": "Hebevital: Calostro Bovino NT Labs 700 g. Se verificó visualmente: tarro con '700g'. Supongo que CALOS es Calostro (un distribuidor lo lista como 'CALOSTREM X 700 GR NT LABS')."
+  },
+  {
+   "codigo": "NLB022",
+   "imagenes": [],
+   "nota": "No existe ninguna 'Fibra Azul' 400 g de NT Labs en las tiendas revisadas. Las fibras NT Labs que se venden son de linaza en 450 y 700 g, y ninguna coincide con certeza."
+  },
+  {
+   "codigo": "NLB026",
+   "imagenes": [
+    {
+     "url": "https://ntlabs.com.co/api/uploads/Proxtex.webp",
+     "pagina": "https://www.ntlabs.com.co/producto/licopenonispero"
+    }
+   ],
+   "nota": "Sitio oficial ntlabs.com.co. En la web se vende como 'LICOPENO', pero la imagen se llama Proxtex. Verifiqué la foto: botella de 500 ml cuya etiqueta dice Arándano, Tomate de Árbol, Níspero, Licopeno y Zinc. Dejé fuera LICOPENO.webp porque es una infografía."
+  },
+  {
+   "codigo": "NLB031",
+   "imagenes": [
+    {
+     "url": "https://ntlabs.com.co/api/uploads/calostro-bovino2.webp",
+     "pagina": "https://www.ntlabs.com.co/producto/calostro-bovino-700gr"
+    }
+   ],
+   "nota": "Sitio oficial ntlabs.com.co, 'CALOSTRO BOVINO x700gr'. El pote muestra 700 g. Supongo que CALOSTREM es el nombre de bodega para este producto: el nombre 'Calostrem' no aparece en la web. Dejé fuera la infografía Calostro-bovino.webp."
+  },
+  {
+   "codigo": "NLB034",
+   "imagenes": [],
+   "nota": "No aparece en el sitio de NT Labs ni en tiendas indexadas. No encontré ninguna imagen confiable de Bionix Lactobacilus x60."
+  },
+  {
+   "codigo": "NLB035",
+   "imagenes": [
+    {
+     "url": "https://ntlabs.com.co/api/uploads/Optium.webp",
+     "pagina": "https://www.ntlabs.com.co/producto/optium-700gr"
+    }
+   ],
+   "nota": "Sitio oficial ntlabs.com.co, 'OPTIUM x700gr'. Pote de 700 g verificado (citrato de magnesio). Dejé fuera la infografía OPTIUM.webp."
+  },
+  {
+   "codigo": "NLB036",
+   "imagenes": [],
+   "nota": "Origen x30 tab no está en el catálogo ni en el sitemap de ntlabs.com.co, y no hay resultados en tiendas."
+  },
+  {
+   "codigo": "NLB038",
+   "imagenes": [],
+   "nota": "La línea Ultrateck no aparece en ntlabs.com.co ni en ninguna búsqueda. No encontré nada confiable."
+  },
+  {
+   "codigo": "NLB039",
+   "imagenes": [],
+   "nota": "No hay resultados de NAD+ Resveratrol Ultrateck x100 en la web de NT Labs ni en tiendas."
+  },
+  {
+   "codigo": "NLB041",
+   "imagenes": [],
+   "nota": "No hay resultados de Bisglicinato de Magnesio Ultrateck x100."
+  },
+  {
+   "codigo": "NLB042",
+   "imagenes": [],
+   "nota": "No hay resultados de Melatonina Ultrateck x100. Las melatoninas de 100 softgels que encontré son de otras marcas (Natural System, Healthy America)."
+  },
+  {
+   "codigo": "NLB043",
+   "imagenes": [],
+   "nota": "No hay resultados de Createch Ultrateck 480 g."
+  },
+  {
+   "codigo": "NLB044",
+   "imagenes": [],
+   "nota": "Origen x15 tab no está en el sitio oficial ni en tiendas."
+  },
+  {
+   "codigo": "NLB045",
+   "imagenes": [
+    {
+     "url": "https://ntlabs.com.co/api/uploads/CREATINA-D-N.webp",
+     "pagina": "https://www.ntlabs.com.co/producto/creatina-d-150-gomas-v1"
+    }
+   ],
+   "nota": "Sitio oficial ntlabs.com.co, 'CREATINA D 150 Gomas'. La etiqueta muestra 150 gomas, sabor mora azul."
+  },
+  {
+   "codigo": "NLB046",
+   "imagenes": [
+    {
+     "url": "https://ntlabs.com.co/api/uploads/ASHWAGANDHA-KSM-66.webp",
+     "pagina": "https://www.ntlabs.com.co/producto/ashwagandha-ksm-66"
+    }
+   ],
+   "nota": "Sitio oficial ntlabs.com.co, 'ASHWAGANDHA KSM-66'. El texto de la página no indica el tamaño, pero la etiqueta de la foto dice 'Gomas de gelatina, 90 Gomas', así que coincide con la presentación."
+  },
+  {
+   "codigo": "NLB047",
+   "imagenes": [
+    {
+     "url": "https://ntlabs.com.co/api/uploads/RESVERATROL.webp",
+     "pagina": "https://www.ntlabs.com.co/producto/resveratrol-90-perlas"
+    }
+   ],
+   "nota": "Sitio oficial ntlabs.com.co, 'Resveratrol 90 Perlas'. La etiqueta de la foto dice Resveratrol + Nicotinamida, 90 perlas."
+  },
+  {
+   "codigo": "NLB049",
+   "imagenes": [
+    {
+     "url": "https://ntlabs.com.co/api/uploads/Creatina-monohidratada5.avif",
+     "pagina": "https://www.ntlabs.com.co/producto/creatina-300g-materia-prima"
+    }
+   ],
+   "nota": "Sitio oficial ntlabs.com.co, 'CREATINA 300g MATERIA PRIMA'. La etiqueta muestra 300 g. La imagen está en formato AVIF."
+  },
+  {
+   "codigo": "NLB053",
+   "imagenes": [
+    {
+     "url": "https://ntlabs.com.co/api/uploads/BIOTINA.webp",
+     "pagina": "https://www.ntlabs.com.co/ (API catálogo oficial, slug biotina)"
+    }
+   ],
+   "nota": "Sitio oficial de NT Labs (Golden Pearls). En la etiqueta de la foto se lee 'Contenido neto 90 Perlas', 10.000 µg, INVIMA RSA-0778-2025. No la encontré en otras tiendas."
+  },
+  {
+   "codigo": "NLB054",
+   "imagenes": [
+    {
+     "url": "https://ntlabs.com.co/api/uploads/OMEGA-3.webp",
+     "pagina": "https://www.ntlabs.com.co/ (API catálogo oficial, slug omega-3)"
+    }
+   ],
+   "nota": "Sitio oficial de NT Labs (Golden Pearls). En la etiqueta de la foto se lee 'Contenido neto 90 Perlas', 2000 mg, INVIMA RSA-0567-2025. No la encontré en otras tiendas."
+  },
+  {
+   "codigo": "NLB055",
+   "imagenes": [],
+   "nota": "No aparece en el catálogo oficial de NT Labs, ni en Hebevital ni en Drogueria Verde Natural. Giravital respondió 429. Sin fuente confiable."
+  },
+  {
+   "codigo": "NLB057",
+   "imagenes": [
+    {
+     "url": "https://www.hebevital.com.co/wp-content/uploads/2026/10/melatonina-triptofano-y-magnesio-duerme-bien-x-90-gomas-ntlabs.jpg",
+     "pagina": "https://www.hebevital.com.co/product/melatonina-en-gomitas-x-90-golden-pearls-ntlabs/"
+    },
+    {
+     "url": "https://www.hebevital.com.co/wp-content/uploads/2026/10/melatonina-triptofano-y-magnesio-duerme-bien-x-90-gomas-ntlabs-informacion-nutricional.jpg",
+     "pagina": "https://www.hebevital.com.co/product/melatonina-en-gomitas-x-90-golden-pearls-ntlabs/"
+    }
+   ],
+   "nota": "Hebevital: 'Melatonina en Gomitas x 90 Golden Pearls NTLABS' (con triptófano y magnesio, 90 gomitas). La segunda foto es la tabla nutricional."
+  },
+  {
+   "codigo": "NLB058",
+   "imagenes": [],
+   "nota": "No hay Osteo Flex de 400 ml en el catálogo oficial de NT Labs ni en otras tiendas. Lo más parecido es ART 7 Jarabe 300 ml, que es otro producto. Sin fuente confiable."
+  },
+  {
+   "codigo": "NLB059",
+   "imagenes": [
+    {
+     "url": "https://ntlabs.com.co/api/uploads/H-globina-3-1791047717003.webp",
+     "pagina": "https://www.ntlabs.com.co/ (API catálogo oficial, slug h-globina)"
+    },
+    {
+     "url": "https://ntlabs.com.co/api/uploads/H-GLOBINA.webp",
+     "pagina": "https://www.ntlabs.com.co/ (API catálogo oficial, slug h-globina)"
+    }
+   ],
+   "nota": "Sitio oficial de NT Labs. La descripción dice 'Botella de 500 ml' con base de mora, uva y espinaca. INVIMA RSA-0034545-2024."
+  },
+  {
+   "codigo": "NMD005",
+   "imagenes": [],
+   "nota": "Antes existía la página oficial naturalmedy.com/biofull-embrion-de-pato (800 g), pero hoy da 404 y el producto no está en la tienda oficial ni en Naturista Acosta. Sin imagen verificable."
+  },
+  {
+   "codigo": "NMD008",
+   "imagenes": [],
+   "nota": "No encontré Biofull en ampolletas x20 en la tienda oficial de Natural Medy ni en otras tiendas."
+  },
+  {
+   "codigo": "NMD011",
+   "imagenes": [],
+   "nota": "Cinray no aparece en la tienda oficial de Natural Medy (40 productos) ni en Naturista Acosta. Sin fuente."
+  },
+  {
+   "codigo": "NMD012",
+   "imagenes": [],
+   "nota": "Cinrran no aparece en la tienda oficial de Natural Medy ni en Naturista Acosta. Sin fuente."
+  },
+  {
+   "codigo": "NMD020",
+   "imagenes": [
+    {
+     "url": "https://naturalmedy.sfo2.cdn.digitaloceanspaces.com/1.He-patogn.jpg",
+     "pagina": "https://naturalmedy.com/he-patgn-hepatico/"
+    },
+    {
+     "url": "https://naturalmedy.sfo2.cdn.digitaloceanspaces.com/1-1.He-patogn.jpg",
+     "pagina": "https://naturalmedy.com/he-patgn-hepatico/"
+    },
+    {
+     "url": "https://naturistaacosta.com/wp-content/uploads/2025/08/He-Patogn-360-ml-Natural-Medy.png",
+     "pagina": "https://naturistaacosta.com/producto/he-patogn-360-ml-natural-medy/"
+    }
+   ],
+   "nota": "Sitio oficial de Natural Medy y Naturista Acosta. Allí se escribe 'He-Patogn 360 mL' y es el hepático de la marca. Asumo que es el mismo HEPATOGEN JRB 360 ml."
+  },
+  {
+   "codigo": "NMD022",
+   "imagenes": [],
+   "nota": "Lim Chin Fen no aparece en la tienda oficial de Natural Medy ni en Naturista Acosta. Sin fuente."
+  },
+  {
+   "codigo": "NMD023",
+   "imagenes": [],
+   "nota": "Moringa Medy jarabe 360 ml no aparece en la tienda oficial de Natural Medy ni en Naturista Acosta. Sin fuente."
+  },
+  {
+   "codigo": "NMD024",
+   "imagenes": [],
+   "nota": "No encontré Nutri Gin Gin Blanco x12 ampolletas. Natural Medy solo vende 'Gin & Gin Sure' malteada de 800 g, que es otra presentación."
+  },
+  {
+   "codigo": "NMD026",
+   "imagenes": [],
+   "nota": "No encontré Nutri Gin Gin Rojo x12 ampolletas. Natural Medy solo vende 'Gin & Gin Sure' malteada de 800 g, que es otra presentación."
+  },
+  {
+   "codigo": "NMD030",
+   "imagenes": [
+    {
+     "url": "https://naturalmedy.sfo2.cdn.digitaloceanspaces.com/1.Sangretor.jpg",
+     "pagina": "https://naturalmedy.com/san-gretor-hierro/"
+    },
+    {
+     "url": "https://naturalmedy.sfo2.cdn.digitaloceanspaces.com/4.Sangretor.jpg",
+     "pagina": "https://naturalmedy.com/san-gretor-hierro/"
+    }
+   ],
+   "nota": "Web oficial de Natural Medy, producto San Gretor con presentación 360 ml. La foto frontal muestra 360 mL y la tabla nutricional dice 36 porciones de 10 mL. Dejé fuera el banner de estilo de vida."
+  },
+  {
+   "codigo": "NMD031",
+   "imagenes": [],
+   "nota": "La web oficial de Natural Medy solo tiene San Gretor en 360 ml, no en ampolletas. No encontré ninguna tienda con la presentación de 12 ampolletas."
+  },
+  {
+   "codigo": "NMD039",
+   "imagenes": [
+    {
+     "url": "https://naturalmedy.sfo2.cdn.digitaloceanspaces.com/1.T-tumiel.jpg",
+     "pagina": "https://naturalmedy.com/totumiel-totumo/"
+    },
+    {
+     "url": "https://naturalmedy.sfo2.cdn.digitaloceanspaces.com/4.T-tumiel-1.jpg",
+     "pagina": "https://naturalmedy.com/totumiel-totumo/"
+    }
+   ],
+   "nota": "Web oficial de Natural Medy, donde se llama ToTuMiel. La caja indica 240 mL y la tabla nutricional dice 8 porciones de 30 mL (240 ml). Dejé fuera el banner."
+  },
+  {
+   "codigo": "NMD046",
+   "imagenes": [
+    {
+     "url": "https://naturalmedy.sfo2.cdn.digitaloceanspaces.com/1.Wanpool.jpg",
+     "pagina": "https://naturalmedy.com/wanpool-kids-aceite-de-bacalao/"
+    }
+   ],
+   "nota": "Web oficial de Natural Medy, donde se llama Wanpool Kids. Usé la imagen de la variación de 360 mL: frasco y caja con 360 mL visible. Descarté la foto que mezcla el frasco con los sachets."
+  },
+  {
+   "codigo": "NMD051",
+   "imagenes": [],
+   "nota": "Colavital no aparece en el catálogo de la web oficial (40 productos). Tampoco salió en las búsquedas en Farmatodo, Falabella ni Mercado Libre."
+  },
+  {
+   "codigo": "NMD052",
+   "imagenes": [],
+   "nota": "Cascabel no aparece en el catálogo de la web oficial. Las búsquedas solo dieron productos de cascabel de otras marcas, en México."
+  },
+  {
+   "codigo": "NMD057",
+   "imagenes": [
+    {
+     "url": "https://naturalmedy.sfo2.cdn.digitaloceanspaces.com/1.Pr-polizan.jpg",
+     "pagina": "https://naturalmedy.com/propolizan-propoleo/"
+    },
+    {
+     "url": "https://naturalmedy.sfo2.cdn.digitaloceanspaces.com/4.Pr-polizan-1.jpg",
+     "pagina": "https://naturalmedy.com/propolizan-propoleo/"
+    }
+   ],
+   "nota": "Web oficial de Natural Medy, producto Pr-polizan (alimento de miel con propóleo, sabor eucalipto). La tabla nutricional dice 16 porciones de 15 mL (240 ml) y el banner del sitio muestra el pote con 240 mL."
+  },
+  {
+   "codigo": "NTF022",
+   "imagenes": [],
+   "nota": "No encontré la web oficial de Naturfar (naturfar.com da error de certificado de HostGator). La página de la marca en Falabella tiene 6 productos y Naturfibra no está. Tres búsquedas sin resultado."
+  },
+  {
+   "codigo": "NTF038",
+   "imagenes": [],
+   "nota": "No hay web oficial de Naturfar y su página en Falabella no tiene Propóleo + Miel. Solo salieron jarabes de propóleo de 240 ml de otras marcas (Natural Freshly, Bqnat), así que no los usé."
+  },
+  {
+   "codigo": "SIS018",
+   "imagenes": [],
+   "nota": "La tienda oficial de Millenium Natural Systems (tienda.sistemanatural.com, 192 productos) solo tiene Coenzyme Q10 200 mg x30 y Retinol+Q10. No existe la versión de 100 mg con Red Yeast."
+  },
+  {
+   "codigo": "SIS024",
+   "imagenes": [],
+   "nota": "DHEA no está en la tienda oficial tienda.sistemanatural.com. En las búsquedas solo salió DHEA de otras marcas (Solaray, Life Extension)."
+  },
+  {
+   "codigo": "SIS039",
+   "imagenes": [],
+   "nota": "La tienda oficial solo tiene Melatonina 3 mg en softgels de 60 y 120. No hay una versión sublingual de 5 mg x100, así que no usé esas fotos."
+  },
+  {
+   "codigo": "SIS054",
+   "imagenes": [],
+   "nota": "Urine Flow no está en la tienda oficial tienda.sistemanatural.com. Tres búsquedas solo dieron productos de otras marcas (Natural Factors y otras)."
+  },
+  {
+   "codigo": "SIS068",
+   "imagenes": [],
+   "nota": "Maxi Male no está en la tienda oficial tienda.sistemanatural.com. No apareció en ninguna tienda colombiana en tres búsquedas."
+  },
+  {
+   "codigo": "SIS069",
+   "imagenes": [],
+   "nota": "Maxi Female no está en la tienda oficial tienda.sistemanatural.com. No apareció en ninguna tienda en las búsquedas."
+  },
+  {
+   "codigo": "SIS089",
+   "imagenes": [
+    {
+     "url": "https://media.falabella.com.co/falabellaCO/147444931_01/public",
+     "pagina": "https://www.falabella.com.co/falabella-co/brand/NATURAL%20SYSTEM?page=2"
+    },
+    {
+     "url": "https://media.falabella.com.co/falabellaCO/147444931_02/public",
+     "pagina": "https://www.falabella.com.co/falabella-co/brand/NATURAL%20SYSTEM?page=2"
+    }
+   ],
+   "nota": "Falabella CO (vende Merkapi), producto 147444930, 'Ashwagandha con vitaminas y minerales x60 softgels', Millenium Natural Systems. Revisé la imagen _01: el frasco dice 60 Softgels. La _02 es la segunda foto de la galería y no la abrí."
+  },
+  {
+   "codigo": "SIS094",
+   "imagenes": [],
+   "nota": "No encontré un KLB6 vinagre de manzana x100 de Natural Systems en tiendas. Lo único con KLB6 era de Nature's Bounty, otra marca."
+  },
+  {
+   "codigo": "SIS096",
+   "imagenes": [
+    {
+     "url": "https://mktaddi.vteximg.com.br/arquivos/ids/58091847/image-0.png?v=638967499370230000",
+     "pagina": "https://marketplace.addi.com/producto/456806"
+    },
+    {
+     "url": "https://mktaddi.vteximg.com.br/arquivos/ids/58091872/image-1.png?v=638967499370870000",
+     "pagina": "https://marketplace.addi.com/producto/456806"
+    }
+   ],
+   "nota": "Addi Marketplace (vende Natural Store), 'Flexbon x 60 Softgels Natural System'. Revisé las dos: la primera es el frasco Millenium Natural Systems Flexbon de 60 softgels y la segunda es la tabla nutricional (60 porciones)."
+  },
+  {
+   "codigo": "SIS100",
+   "imagenes": [],
+   "nota": "Ninguna búsqueda devolvió 'Alevitor' de Natural Systems. Tampoco está en el catálogo de la marca en Falabella (revisé 3 páginas)."
+  },
+  {
+   "codigo": "SIS112",
+   "imagenes": [],
+   "nota": "Ninguna búsqueda encontró 'Softy y Young' de Natural Systems, ni aparece en Falabella."
+  },
+  {
+   "codigo": "SIS117",
+   "imagenes": [],
+   "nota": "No encontré un Immune Booster x30 sobres de Natural Systems. Los resultados eran de Herbalife (otra marca, caja de 21 sobres)."
+  }
+ ],
+ "lotes_caidos": []
+}

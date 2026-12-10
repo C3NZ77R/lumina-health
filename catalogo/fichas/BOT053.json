@@ -1,0 +1,25 @@
+{
+  "codigo": "BOT053",
+  "nombre": "Castaño de Indias Botanitas 250 mg x 30 cápsulas",
+  "presentacion": "30 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Castaño de Indias de la marca Botanitas en cápsulas, elaborado a base de extracto de castaño de Indias (Aesculus hippocastanum), planta de uso tradicional.\nPresentación: 30 cápsulas blandas.\nComposición: cada cápsula aporta 250 mg de extracto de castaño de Indias.\nModo de uso: tomar de 1 a 2 perlas al día, antes de las comidas, con suficiente agua y sin masticarlas.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.misvitaminas.com.co/castano-de-indias-250-mg-30-capsulas-botanitas",
+    "https://vidanut.com/producto/castano-de-indias-250-mg-30-cap-botanitas/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://cdnx.jumpseller.com/mis-vitaminas/image/73279310/Casta_o_de_Indias_250_mg_30_C_psulas_Botanitas_Mis_Vitaminas_Producto.webp",
+      "pagina": "https://www.misvitaminas.com.co/castano-de-indias-250-mg-30-capsulas-botanitas"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

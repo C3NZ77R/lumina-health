@@ -1,0 +1,520 @@
+[
+ {
+  "codigo": "JQN055",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Rescate Spray Jaquin 30 ml",
+  "nombre_corto": "Rescate Spray Jaquin 30 ml",
+  "presentacion": "Spray 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Rescate es un producto en spray sublingual de la marca Jaquin.\nPresentación: spray de 30 ml.\nModo de uso: aplicar 4 puff debajo de la lengua 3 veces al día (mañana, tarde y noche), preferiblemente con el estómago vacío o antes de cada comida.\nConservar el producto en un lugar fresco y seco.\nComposición y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Sin composición ni registro verificado."
+ },
+ {
+  "codigo": "JQN056",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Retarquin Spray Jaquin de Francia 30 ml",
+  "nombre_corto": "Retarquin Spray Jaquin 30 ml",
+  "presentacion": "Spray 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Retarquin es un producto en spray de uso sublingual de la marca Jaquin de Francia.\nPresentación: spray de 30 ml.\nModo de uso: aplicar 4 puff debajo de la lengua 3 veces al día (mañana, tarde y noche), preferiblemente con el estómago vacío o antes de cada comida.\nConservar el producto en un lugar fresco y seco.\nComposición y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Sin composición ni registro verificado; las tiendas dan modos de uso distintos."
+ },
+ {
+  "codigo": "JQN059",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "jaquin.png"
+  ],
+  "nombre": "Sognovitta Esencia Floral Jaquin de Francia 30 ml",
+  "nombre_corto": "Sognovitta Esencia Floral Jaquin 30 ml",
+  "presentacion": "Frasco 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Sognovitta es una esencia floral del laboratorio Jaquin de Francia.\nPresentación: frasco por 30 ml.\nComposición: cedrón, Coffea arabica, Gelsenium, Hipericum perforatum, Stramonium, Passiflora y Valeriana officinalis.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Sin registro verificado ni modo de uso; hay variante Ultra y composición de tipo homeopático: confirmar etiqueta."
+ },
+ {
+  "codigo": "JQN066",
+  "incluir": false,
+  "motivo": "Las tiendas publican VeinoJaquin y la bodega dice Veinoquin; además citan registros distintos. Producto no confirmado.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "JQN068",
+  "incluir": false,
+  "motivo": "Ningún candidato declara spray nasal de Alerovitta 30 ml (solo spray o 30 ml; Allergius es otro producto).",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "JQN069",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Apetique Control Spray Jaquin 30 ml",
+  "nombre_corto": "Apetique Control Spray Jaquin 30 ml",
+  "presentacion": "Spray 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Apetique Control es una fórmula complementaria de origen botánico en spray, de la marca Jaquin.\nPresentación: spray de 30 ml.\nConservación: consérvese en ambiente fresco y seco. No se exponga a temperaturas superiores a 30 °C. Manténgase alejado de equipos eléctricos.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Sin composición ni registro verificado; nombre alusivo a control del apetito."
+ },
+ {
+  "codigo": "JQN071",
+  "incluir": false,
+  "motivo": "No hay Colanoquin x15 sobres: solo polvo 196 g y Colagoquin spray.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "JQN072",
+  "incluir": false,
+  "motivo": "Ningún candidato declara kit de 3 gotas; se publican como kit de 90 ml o sin presentación.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "JQN074",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Chancapiedra Phyllanthus CH5 Jaquin 60 cápsulas",
+  "nombre_corto": "Chancapiedra CH5 Jaquin 60 cápsulas",
+  "presentacion": "60 cápsulas",
+  "tipo": "medicamento",
+  "descripcion": "Phyllanthus CH5 Chancapiedra (Phyllanthus niruri) es un medicamento homeopático de Jaquin de Francia.\nPresentación: 60 cápsulas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Medicamento homeopático sin registro ni composición; posible venta bajo fórmula; confirmar etiqueta."
+ },
+ {
+  "codigo": "JQN080",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Melatonina D3 Jaquin de Francia 60 cápsulas",
+  "nombre_corto": "Melatonina D3 Jaquin 60 cápsulas",
+  "presentacion": "Frasco 60 cápsulas",
+  "tipo": "medicamento",
+  "descripcion": "Melatonina D3 de Jaquin de Francia (FBH) es un medicamento homeopático.\nPresentación: frasco por 60 cápsulas.\nComposición: Melatonina D3 (formulación homeopática oficial HPUS).\nModo de uso: tomar 1 cápsula antes de dormir, preferiblemente 30 minutos antes de acostarse, o según indicación médica.\nAntes de consumirlo, consultar en la etiqueta del producto las advertencias.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Medicamento homeopático sin registro verificado; posible venta bajo fórmula."
+ },
+ {
+  "codigo": "JQN084",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Ginkgo Biloba D3 Jaquin de Francia 60 cápsulas",
+  "nombre_corto": "Ginkgo Biloba D3 Jaquin 60 cápsulas",
+  "presentacion": "60 cápsulas",
+  "tipo": "medicamento",
+  "descripcion": "Ginkgo Biloba D3 FBH de Jaquin de Francia es un medicamento homeopático.\nPresentación: 60 cápsulas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Medicamento homeopático sin registro ni composición; posible venta bajo fórmula."
+ },
+ {
+  "codigo": "JQN085",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "jaquin-de-francia-productos.png"
+  ],
+  "nombre": "FeCaQuin Fibra en Polvo Jaquin de Francia 300 g",
+  "nombre_corto": "FeCaQuin Fibra Polvo Jaquin 300 g",
+  "presentacion": "Bolsa doy pack 300 g (15 porciones)",
+  "tipo": "alimento",
+  "descripcion": "FeCaQuin es una mezcla en polvo del laboratorio Jaquin de Francia.\nPresentación: bolsa doy pack de 300 g (15 porciones).\nComposición: salvado de avena, linaza, germen de trigo, pitaya, psyllium, ciruela, ácido cítrico e inulina.\nModo de uso: producto en polvo que se puede mezclar en agua, jugos u otras bebidas.\nAdvertencias: revisar la información de la etiqueta del producto antes de consumirlo.",
+  "registro": "NSA-0014641-2023",
+  "venta_formula": false,
+  "peso_kg": 0.4,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 14,
+  "aprobado": true,
+  "retener_privado": "La composición de una tienda incluye pitaya y ciruela, no citadas en el registro: confirmar etiqueta."
+ },
+ {
+  "codigo": "JQN089",
+  "incluir": false,
+  "motivo": "Solo hay Citra Soave de 200 g; la bodega pide 300 g.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "JQN090",
+  "incluir": false,
+  "motivo": "Protect Licopeno no confirma ser Protec AL; Magnemin es otro producto.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "JQN092",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "jaquin-de-francia-productos.png"
+  ],
+  "nombre": "Garpinia en Polvo Jaquin de Francia 200 g",
+  "nombre_corto": "Garpinia Polvo Jaquin 200 g",
+  "presentacion": "Tarro 200 g",
+  "tipo": "alimento",
+  "descripcion": "Garpinia es un producto en polvo del laboratorio Jaquin de Francia.\nPresentación: tarro por 200 g.\nComposición: piña fruto en polvo, naranja fruto en polvo, manzana fruto en polvo, pitaya fruto, mangostino fruto en polvo, linaza, sabor idéntico al natural a piña, té verde, glucomanan, dióxido de silicio (anticompactante) y benzoato de sodio.\nModo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": "NSA-0015125-2023",
+  "venta_formula": false,
+  "peso_kg": 0.4,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 14,
+  "aprobado": true,
+  "retener_privado": "Falta confirmar en la etiqueta que el registro es de este producto."
+ },
+ {
+  "codigo": "JQN093",
+  "incluir": false,
+  "motivo": "La bodega pide tabletas y el único candidato es en cápsulas.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "JQN096",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   5
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Enzopro Prebióticos y Probióticos Jaquin 25 sobres",
+  "nombre_corto": "Enzopro Jaquin 25 sobres",
+  "presentacion": "25 sobres",
+  "tipo": "alimento",
+  "descripcion": "Enzopro de Jaquin es un producto de prebióticos y probióticos en sobres.\nPresentación: 25 sobres.\nContiene prebióticos, probióticos y enzimas digestivas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.2,
+  "largo_cm": 12,
+  "ancho_cm": 9,
+  "alto_cm": 9,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Registro hallado es de otro titular y la composición no está detallada."
+ },
+ {
+  "codigo": "JQN098",
+  "incluir": false,
+  "motivo": "Solo hay Omega 3 en cápsulas; la bodega pide jarabe 240 ml.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "JQN100",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "jaquin-de-francia-productos.png"
+  ],
+  "nombre": "Inmorquin en Polvo Jaquin de Francia 200 g",
+  "nombre_corto": "Inmorquin Polvo Jaquin 200 g",
+  "presentacion": "Pote 200 g (20 porciones)",
+  "tipo": "alimento",
+  "descripcion": "Inmorquin es un alimento en polvo a base de fruta, del laboratorio Jaquin de Francia.\nPresentación: pote con 200 g de polvo (20 porciones).\nComposición: fruta micropulverizada de mango, fruta micropulverizada de fresa, betaglucanos de Ganoderma lucidum, calostro bovino, shiitake, maitake, melena de león, sabor idéntico a vainilla (saborizante) y dióxido de silicio (anticompactante).\nModo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.4,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 14,
+  "aprobado": true,
+  "retener_privado": "El registro publicado es de otro titular (Indroxa): confirmar etiqueta."
+ },
+ {
+  "codigo": "JQN102",
+  "incluir": false,
+  "motivo": "Solo hay Resveratrol Gionova de 150 g; la bodega pide 300 g.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "JQN103",
+  "incluir": false,
+  "motivo": "El candidato es Biotina 900 mcg, no se identifica como Biotina Compuesta.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "JQN105",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   1
+  ],
+  "imagenes_excluir": [
+   "jaquin-de-francia-productos.png"
+  ],
+  "nombre": "Vitamina E 400 UI Jaquin 50 cápsulas blandas",
+  "nombre_corto": "Vitamina E 400 UI Jaquin 50 cáps",
+  "presentacion": "Frasco 50 cápsulas blandas",
+  "tipo": "suplemento",
+  "descripcion": "Vitamina E 400 UI del laboratorio Jaquin de Francia, en cápsulas blandas.\nPresentación: frasco por 50 cápsulas blandas.\nComposición, cantidad por porción: vitamina E (como D-alfa-tocoferol) 800 UI y aceite de semillas de calabaza (Cucurbita maxima) 1000 mg. Otros ingredientes: gelatina, glicerina, metilparabeno, propilparabeno, dióxido de titanio y agua purificada.\nModo de uso: consultar la etiqueta del producto.\nAdvertencias: mantener fuera del alcance de los niños. Puede causar hipersensibilidad. No consumir en estado de embarazo y lactancia.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "aprobado": true,
+  "retener_privado": "Dice 400 UI pero declara 800 UI por porción sin definirla; registro no verificado."
+ },
+ {
+  "codigo": "NMD001",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "3G Sure Gold Natural Medy 800 g",
+  "nombre_corto": "3G Sure Gold Natural Medy 800 g",
+  "presentacion": "800 g",
+  "tipo": "alimento",
+  "descripcion": "3G Sure Gold de Natural Medy es un alimento a base de proteína con vitaminas, minerales y omega 3.\nPresentación: 800 g.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": "RSA-0014892-2021",
+  "venta_formula": false,
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Sin composición detallada."
+ },
+ {
+  "codigo": "NMD002",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Alovay Aloe Vera Natural Medy 360 ml",
+  "nombre_corto": "Alovay Aloe Vera Natural Medy 360 ml",
+  "presentacion": "Líquido 360 ml",
+  "tipo": "desconocido",
+  "descripcion": "Alovay de Natural Medy es una bebida elaborada con aloe vera.\nPresentación: líquido de 360 ml, listo para consumir.\nComposición: elaborada con aloe vera. Sabor suave, libre de colorantes y conservantes artificiales.\nModo de uso: tomar 1 a 2 cucharadas al día, solas o diluidas en agua o jugo, preferiblemente en ayunas.\nAdvertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Sin composición completa ni registro verificado."
+ },
+ {
+  "codigo": "NMD003",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Bilogen Jarabe Ginkgo Biloba Natural Medy 360 ml",
+  "nombre_corto": "Bilogen Ginkgo Natural Medy 360 ml",
+  "presentacion": "Jarabe 360 ml",
+  "tipo": "desconocido",
+  "descripcion": "Bilogen de Natural Medy es un jarabe a base de Ginkgo biloba.\nPresentación: líquido de 360 ml.\nComposición: formulado con extracto de Ginkgo biloba. Libre de colorantes y conservantes artificiales.\nModo de uso: adultos, 1 a 2 cucharadas al día, preferiblemente en la mañana. Puede tomarse solo o diluido en agua o jugo.\nAdvertencias: producto para consumo adulto. Revisar la etiqueta antes de consumirlo.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Sin composición completa ni registro verificado."
+ },
+ {
+  "codigo": "NMD004",
+  "incluir": false,
+  "motivo": "Solo hay jarabe 360 ml; la bodega pide 12 ampollas.",
+  "aprobado": false,
+  "retener_privado": null
+ },
+ {
+  "codigo": "NMD017",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Gin & Gin Sure Natural Medy 800 g",
+  "nombre_corto": "Gin & Gin Sure Natural Medy 800 g",
+  "presentacion": "Polvo 800 g",
+  "tipo": "alimento",
+  "descripcion": "Gin & Gin Sure de Natural Medy es un producto en polvo.\nPresentación: 800 g.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "ficha_corta": true,
+  "aprobado": true,
+  "retener_privado": "Sin composición ni registro; la página de la marca describe otra composición (jalea real y guaraná)."
+ },
+ {
+  "codigo": "NMD021",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "N-Fitin Kids Jarabe Natural Medy 360 ml",
+  "nombre_corto": "N-Fitin Kids Natural Medy 360 ml",
+  "presentacion": "Jarabe 360 ml",
+  "tipo": "suplemento",
+  "descripcion": "N-Fitin Kids de Natural Medy es un jarabe para niños con vitaminas, minerales y extractos naturales.\nPresentación: líquido de 360 ml.\nComposición: vitaminas, minerales y extractos naturales. Sabor dulce, libre de colorantes y conservantes artificiales.\nModo de uso: niños de 4 a 12 años, 1 cucharada al día, preferiblemente en la mañana. Puede tomarse sola o diluida en agua o jugo.\nAdvertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Producto infantil sin composición detallada ni registro verificado."
+ },
+ {
+  "codigo": "NMD027",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Nutricer Natural Medy 360 ml",
+  "nombre_corto": "Nutricer Natural Medy 360 ml",
+  "presentacion": "Frasco 360 ml",
+  "tipo": "suplemento",
+  "descripcion": "Nutricer de Natural Medy es un suplemento líquido con vitaminas, minerales y extractos vegetales.\nPresentación: frasco de 360 ml.\nComposición: combinación de vitaminas, minerales y extractos naturales.\nModo de uso: tomar de 1 a 2 cucharadas (15 ml), solas o diluidas en agua o jugo natural, 1 a 2 veces al día.\nAdvertencias: consultar la etiqueta del producto antes de consumirlo.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Sin composición ni registro; la página de la marca indica extracto de uva con etanol y advertencias no incluidas."
+ },
+ {
+  "codigo": "NMD029",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Salfem Bebida Espinaca y Jamaica Natural Medy 360 ml",
+  "nombre_corto": "Salfem Natural Medy 360 ml",
+  "presentacion": "Líquido 360 ml",
+  "tipo": "desconocido",
+  "descripcion": "Salfem de Natural Medy es una bebida con espinaca y flor de Jamaica.\nPresentación: líquido de 360 ml, listo para beber.\nComposición: elaborada con espinaca y flor de Jamaica. Libre de colorantes y conservantes artificiales.\nModo de uso: tomar 1 a 2 cucharadas al día, solas o diluidas en agua. Puede consumirse fría o a temperatura ambiente.\nAdvertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "aprobado": true,
+  "retener_privado": "Sin registro ni composición completa; la marca tiene variantes de Salfem: confirmar etiqueta."
+ }
+]

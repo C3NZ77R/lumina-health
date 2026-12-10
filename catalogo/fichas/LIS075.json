@@ -1,0 +1,20 @@
+{
+  "codigo": "LIS075",
+  "nombre": "Tratamiento Embrión de Pato 260 ml",
+  "presentacion": "260 ml",
+  "registro": "NSOC07680-02CO",
+  "descripcion": "Embrión de Pato de Lissia, producto capilar, con extracto de embrión de pato, diseñado según el fabricante para cuidar cabellos secos y maltratados, dejándolos suaves y brillantes.\nPresentación: 260 ml (el fabricante también lo ofrece en 490 ml).\nHumecta el cabello y le da brillo, suavidad y sedosidad natural. Forma parte de la línea Embrión de Pato de Lissia.\nModo de uso: aplicar el producto de medios a puntas, dejar actuar de 3 a 10 minutos como máximo y enjuagar con abundante agua.\nNotificación sanitaria INVIMA: NSOC07680-02CO",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/tratamiento-embrion-de-pato/"
+  ],
+  "peso_kg": 0.35,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 15,
+  "estado": "ficha_lista",
+  "privado": "nombre con promesa: tratamiento",
+  "nota": "La página de Lissia también habla de 'prevenir la caída' y 'estimular su crecimiento': omitido por no ser efecto cosmético. Peso y medidas estimados. La descripción es corta (<500) porque la fuente no trae más. | Revisión 2: quitado «tratamiento» del texto (PROHIBIDAS); queda solo en el nombre (privado).",
+  "imagenes": [],
+  "tipo": "cosmetico",
+  "ficha_corta": false
+}

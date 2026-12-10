@@ -1,0 +1,18 @@
+{
+  "codigo": "LIS008",
+  "nombre": "Cera Moldeadora Lissia 260 g",
+  "presentacion": "Pote x 260 g",
+  "tipo": "cosmético",
+  "registro": "",
+  "descripcion": "Cera moldeadora para caballero de Lissia, producto cosmético para el cabello.\nPresentación: pote de 260 g.\nSegún el fabricante, moldea y fija todo tipo de cabello, ideal para peinados elaborados, y deja un estilo moderno de larga duración con keratina.\nModo de uso: aplicar sobre el cabello húmedo y moldear de acuerdo con el estilo deseado. Dejar secar.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/cera-moldeadora-260-ml/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.32,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 6,
+  "estado": "ficha_lista",
+  "nota": "bodega dice 260ML, la página oficial dice 260 Gr: se usa g; registro bodega sin verificar, no incluido"
+}

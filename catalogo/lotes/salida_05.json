@@ -1,0 +1,622 @@
+[
+ {
+  "codigo": "NTF028",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Pomada de Caléndula Naturfar x 10 g",
+  "nombre_corto": "Pomada Caléndula Naturfar 10 g",
+  "presentacion": "Pomada x 10 g",
+  "tipo": "desconocido",
+  "descripcion": "Pomada de caléndula (Calendula) de la marca Naturfar.\nPresentación: pomada x 10 g.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.03,
+  "largo_cm": 5,
+  "ancho_cm": 5,
+  "alto_cm": 3,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "NTF029",
+  "incluir": false,
+  "motivo": "Ningún candidato es claramente la pomada de 25 g: uno es la publicación de 50 g con fotos de varios tamaños, otro declara '10 mg, 25 mg y 50 mg' con foto de 50 g y el resto no declara cantidad."
+ },
+ {
+  "codigo": "NTF036",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "NATURFAR-LOGO.png"
+  ],
+  "nombre": "Vira Vira Naturfar gotas x 60 ml",
+  "nombre_corto": "Vira Vira Naturfar Gotas 60 ml",
+  "presentacion": "Frasco gotero x 60 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Vira Vira en gotas de la marca Naturfar, publicado también como Vira Vira Extracto.\nPresentación: frasco cuentagotas por 60 ml.\nComposición: cada 1 ml contiene polvo de hojas 250 mg.\nModo de uso: tomar de 20 a 30 gotas, 3 veces al día.\nAdvertencias: producto de venta libre. Para más información consulte a su médico o especialista y lea la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "MRL003",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "Logo-Laboratorio-Mineralin.png",
+   "Arnica-Esencia-Floral-x-30-ml-Mineralin-1.png"
+  ],
+  "nombre": "Árnica Mineralin gotas x 30 ml",
+  "nombre_corto": "Árnica Mineralin Gotas 30 ml",
+  "presentacion": "Gotas x 30 ml",
+  "tipo": "medicamento",
+  "descripcion": "Árnica en gotas de la marca Mineralin, publicada también como Árnica Montana y como esencia floral de árnica.\nPresentación: gotas en frasco por 30 ml. Líquido homogéneo, sin partículas suspendidas.\nComposición: Árnica sp. (Árnica Montana).\nModo de uso: dosis sugerida por la marca, tomar 10 gotas 3 veces al día, media hora antes de las comidas.\nAdvertencias: antes de consumir, leer la etiqueta del producto y consultar a su médico.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "MRL005",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "Logo-Laboratorio-Mineralin.png"
+  ],
+  "nombre": "Silimarina Carduus Marianus Mineralin gotas x 30 ml",
+  "nombre_corto": "Silimarina Mineralin Gotas 30 ml",
+  "presentacion": "Gotas x 30 ml",
+  "tipo": "medicamento",
+  "descripcion": "Silimarina (Carduus Marianus) en gotas de la marca Mineralin, publicada también como esencia floral.\nPresentación: gotas en frasco por 30 ml.\nComposición: Carduus Marianus sp.\nModo de uso: 10 gotas en agua, 3 veces al día.\nAdvertencias: manténgase fuera del alcance de los niños. Conservar el producto protegido del calor, la luz y la humedad. Para más información, consulte a su médico o especialista.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "MRL011",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "Logo-Laboratorio-Mineralin.png"
+  ],
+  "nombre": "Drosera Rossolis Mineralin gotas x 30 ml",
+  "nombre_corto": "Drosera Mineralin Gotas 30 ml",
+  "presentacion": "Gotas x 30 ml",
+  "tipo": "medicamento",
+  "descripcion": "Drosera (Drosera Rossolis Rotundifolia) en gotas de la marca Mineralin.\nPresentación: gotas en frasco por 30 ml.\nComposición: Rossolis Rotundifolia 3D.\nModo de uso: dosis sugerida por la marca, tomar 10 gotas 3 veces al día, media hora antes de las comidas.\nAdvertencias: venta bajo fórmula médica según una de las fuentes. Consulte a su médico o especialista y lea la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": true,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "MRL013",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "Echinacea-Esencia-Floral-polvo-x-130-g-Mineralin-1.png"
+  ],
+  "nombre": "Echinacea en polvo Mineralin x 130 g",
+  "nombre_corto": "Echinacea Polvo Mineralin 130 g",
+  "presentacion": "Frasco x 130 g de polvo",
+  "tipo": "medicamento",
+  "descripcion": "Echinacea en polvo de la marca Mineralin, publicada también como esencia floral en polvo.\nPresentación: frasco con 130 g.\nComposición: Echinacea Angustifolia.\nModo de uso: mezclar una pequeña porción en agua, jugos o bebidas y consumir una o dos veces al día, preferiblemente en ayunas.\nAdvertencias: seguir las instrucciones de la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": true,
+  "peso_kg": 0.2,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 12
+ },
+ {
+  "codigo": "MRL016",
+  "incluir": false,
+  "motivo": "La única fuente es una preparación de farmacia homeopática que declara no requerir registro sanitario; por riesgo legal se descarta."
+ },
+ {
+  "codigo": "MRL017",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Litio (Lithii) Mineralin gotas x 30 ml",
+  "nombre_corto": "Litio Lithii Mineralin Gotas 30 ml",
+  "presentacion": "Solución oral x 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Esencia mineral Lithii (Litio) de la marca Mineralin.\nPresentación: solución oral x 30 ml. Contiene Lithium carbonicum.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "MRL018",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "Logo-Laboratorio-Mineralin.png"
+  ],
+  "nombre": "Nueve Gemas Mineralin gotas x 30 ml",
+  "nombre_corto": "Nueve Gemas Mineralin Gotas 30 ml",
+  "presentacion": "Solución oral x 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Nueve Gemas, esencia mineral de la marca Mineralin.\nPresentación: solución oral en frasco por 30 ml.\nComposición: ojo de gato, rubí, perla, coral, esmeralda, topacio azul, diamante, zafiro y ónix, preparadas en forma homeopática.\nModo de uso: se empieza con 2 a 3 gotas con agua al día, hasta llegar a 10 gotas en el día.\nAdvertencias: antes de consumir, leer la etiqueta del producto y consultar a su médico.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "MRL020",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "Sales-de-Schussler-Esencia-Mineral-Polvo-x-130-g-Mineralin-1.png"
+  ],
+  "nombre": "Sales de Schussler Mineralin polvo x 130 g",
+  "nombre_corto": "Sales Schussler Mineralin Polvo 130 g",
+  "presentacion": "Polvo x 130 g",
+  "tipo": "suplemento",
+  "descripcion": "Sales de Schussler de la marca Mineralin: suplemento en polvo con minerales.\nPresentación: polvo x 130 g.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.2,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 12,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "MRL026",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   4
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Té Verde Limón Mineralin mezcla en polvo x 300 g",
+  "nombre_corto": "Té Verde Limón Mineralin 300 g",
+  "presentacion": "Mezcla en polvo x 300 g",
+  "tipo": "alimento",
+  "descripcion": "Té Verde Limón de la marca Mineralin: mezcla en polvo de té verde para preparar bebida.\nPresentación: x 300 g.\nPreparación: verter una cucharadita en un vaso con agua, agitar y tomar.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": "NSA-002647-2017",
+  "venta_formula": false,
+  "peso_kg": 0.4,
+  "largo_cm": 14,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "MRL032",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "Logo-Laboratorio-Mineralin.png"
+  ],
+  "nombre": "Fucus Mineralin gotas x 30 ml",
+  "nombre_corto": "Fucus Mineralin Gotas 30 ml",
+  "presentacion": "Gotas x 30 ml",
+  "tipo": "medicamento",
+  "descripcion": "Fucus en gotas de la marca Mineralin.\nPresentación: gotas en frasco por 30 ml.\nComposición: Fucus vesiculosus 3D.\nAdvertencias: por su contenido de yodo no es para todas las personas. No se recomienda en embarazo, en personas con trastornos de tiroides, hipertensión o problemas de sangrado, ni antes de una cirugía. Consulte a su médico o especialista.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "MRL034",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Equisetum Arvense Mineralin gotas x 30 ml",
+  "nombre_corto": "Equisetum Mineralin Gotas 30 ml",
+  "presentacion": "Gotas x 30 ml",
+  "tipo": "medicamento",
+  "descripcion": "Equisetum (Equisetum Arvense, cola de caballo) en gotas de la marca Mineralin.\nPresentación: gotas en frasco por 30 ml.\nComposición: Equisetum arvense 3D.\nModo de uso: tomar 10 gotas en agua, 3 veces al día.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "MRL035",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   2,
+   3
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Ansiedad, Angustia y Tranquilidad Mineralin gotas x 30 ml",
+  "nombre_corto": "Ansiedad Angustia Mineralin Gotas 30 ml",
+  "presentacion": "Solución oral x 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Ansiedad, Angustia y Tranquilidad, esencia floral de la marca Mineralin.\nPresentación: solución oral en gotas x 30 ml. Contiene Dog Rose, Crowea y Waratah.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "MRL039",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   4
+  ],
+  "imagenes_excluir": [
+   "Logo-Laboratorio-Mineralin.png"
+  ],
+  "nombre": "Saúco esencia floral Mineralin gotas x 30 ml",
+  "nombre_corto": "Saúco Mineralin Gotas 30 ml",
+  "presentacion": "Solución oral x 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Saúco, esencia floral de la marca Mineralin.\nPresentación: solución oral en frasco por 30 ml. Contiene Sambucus vulgaris 3x 0,1 g.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "MRL042",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   3
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Ansiedad esencia floral Mineralin x 60 cápsulas",
+  "nombre_corto": "Ansiedad Mineralin x 60 Cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "desconocido",
+  "descripcion": "Ansiedad, esencia floral de la marca Mineralin, producto homeopático a base de Dog rose, Crowea y Waratah.\nPresentación: 60 cápsulas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "MRL043",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Sulphur (Azufre) Mineralin gotas x 30 ml",
+  "nombre_corto": "Sulphur Azufre Mineralin Gotas 30 ml",
+  "presentacion": "Solución oral x 30 ml",
+  "tipo": "desconocido",
+  "descripcion": "Sulphur (Azufre) de la marca Mineralin.\nPresentación: solución oral x 30 ml. Contiene azufre.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "MRL047",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Echinacea Mineralin x 100 cápsulas",
+  "nombre_corto": "Echinacea Mineralin x 100 Cápsulas",
+  "presentacion": "Frasco x 100 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Echinacea de la marca Mineralin: complemento natural elaborado a base de equinácea.\nPresentación: 100 cápsulas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "MRL048",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "image-48-scaled-1.jpg",
+   "image-49-scaled-1.jpg"
+  ],
+  "nombre": "Alcachofa Mineralin x 100 cápsulas",
+  "nombre_corto": "Alcachofa Mineralin x 100 Cápsulas",
+  "presentacion": "Frasco x 100 cápsulas",
+  "tipo": "suplemento",
+  "descripcion": "Alcachofa de la marca Mineralin, suplemento natural en cápsulas elaborado con la planta alcachofa.\nPresentación: 100 cápsulas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "MRL051",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Sello Dorado Mineralin gotas x 30 ml",
+  "nombre_corto": "Sello Dorado Mineralin Gotas 30 ml",
+  "presentacion": "Gotas x 30 ml",
+  "tipo": "medicamento",
+  "descripcion": "Sello Dorado (Hydrastis Canadensis) en gotas de la marca Mineralin.\nPresentación: gotas en frasco por 30 ml.\nComposición: Hydrastis sp.\nModo de uso: dosis sugerida por la marca, tomar 10 gotas 3 veces al día, media hora antes de las comidas.\nAdvertencias: según una de las fuentes, puede elevar la tensión arterial; la posología y las precauciones deben consultarse con su médico.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "MRL055",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Citrato de Potasio Mineralin x 60 cápsulas",
+  "nombre_corto": "Citrato Potasio Mineralin x 60 Cáps",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "desconocido",
+  "descripcion": "Citrato de Potasio, esencia mineral de la marca Mineralin.\nPresentación: frasco x 60 cápsulas.\nComposición: Potassium citrate (citrato de potasio) como esencia mineral. La fuente no indica la cantidad por cápsula.\nModo de uso: tomar una cápsula media hora antes de las comidas, 3 veces al día.\nAdvertencias: antes de consumir, leer la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "MRL062",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Rescate esencia floral Mineralin x 60 cápsulas",
+  "nombre_corto": "Rescate Mineralin x 60 Cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "desconocido",
+  "descripcion": "Rescate, esencia floral de la marca Mineralin en cápsulas, a base de Clemátide, Cerasfire, Heliantemo y Estrella de Belén.\nPresentación: 60 cápsulas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "ficha_corta": true
+ },
+ {
+  "codigo": "MRL064",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Romi Colágeno Marino Hidrolizado Mineralin x 500 g",
+  "nombre_corto": "Romi Colágeno Marino Mineralin 500 g",
+  "presentacion": "Bolsa x 500 g",
+  "tipo": "alimento",
+  "descripcion": "Romi Colágeno Marino Hidrolizado de la marca Mineralin.\nPresentación: x 500 g de mezcla en polvo granulado para preparar bebida.\nComposición: colágeno hidrolizado marino tipo 1 y 2, péptidos de colágeno, biotina, vitamina E, FOS, luteína, glicina, resveratrol, vitamina C, niacina, calcio, magnesio, vitamina D3, cloruro de magnesio, vitaminas A, B1, B2, B6, B12, D3 y stevia.\nModo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.55,
+  "largo_cm": 18,
+  "ancho_cm": 8,
+  "alto_cm": 26
+ },
+ {
+  "codigo": "MRL065",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Romi Colágeno Marino Hidrolizado Mineralin x 250 g",
+  "nombre_corto": "Romi Colágeno Marino Mineralin 250 g",
+  "presentacion": "Bolsa x 250 g",
+  "tipo": "alimento",
+  "descripcion": "Romi Colágeno Marino Hidrolizado de la marca Mineralin.\nPresentación: x 250 g de mezcla en polvo para preparar bebida.\nComposición: colágeno hidrolizado marino tipo 1 y 2, péptidos de colágeno, biotina, vitamina E, FOS, luteína, glicina, resveratrol, vitamina C, niacina, calcio, magnesio, vitamina D3, cloruro de magnesio, vitaminas A, B1, B2, B6, B12, D3 y stevia.\nModo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.3,
+  "largo_cm": 15,
+  "ancho_cm": 6,
+  "alto_cm": 22
+ },
+ {
+  "codigo": "MRL066",
+  "incluir": false,
+  "motivo": "Hay dos mezclas distintas de Mineralin de maca negra y roja de 500 g (Romi y Zoi) con composición diferente y la bodega no indica cuál."
+ },
+ {
+  "codigo": "MRL067",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Romi Colágeno Marino Hidrolizado Mineralin x 1000 g",
+  "nombre_corto": "Romi Colágeno Marino Mineralin 1000 g",
+  "presentacion": "Bolsa x 1000 g",
+  "tipo": "alimento",
+  "descripcion": "Romi Colágeno Marino Hidrolizado de la marca Mineralin.\nPresentación: x 1000 g de mezcla en polvo granulado para preparar bebida.\nComposición: colágeno hidrolizado marino tipo 1 y 2, péptidos de colágeno, biotina, vitamina E, FOS, luteína, glicina, resveratrol, vitamina C, niacina, calcio, magnesio, vitamina D3, cloruro de magnesio, vitaminas A, B1, B2, B6, B12, D3 y stevia.\nModo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 1.1,
+  "largo_cm": 22,
+  "ancho_cm": 10,
+  "alto_cm": 32
+ },
+ {
+  "codigo": "BIO001",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Binergy Biopronat x 700 g",
+  "nombre_corto": "Binergy Biopronat 700 g",
+  "presentacion": "Polvo x 700 g",
+  "tipo": "alimento",
+  "descripcion": "Binergy de la marca Biopronat, complemento nutricional en polvo.\nPresentación: x 700 g.\nComposición: contiene maca, chontaduro, borojó, noni, jalea real, guaraná, polen, vitaminas A, B1, B2, B6, niacina, hierro, magnesio y zinc.\nModo de uso: en licuadora o batidora, mezclar 2 cucharadas dosificadoras en un vaso de leche, agua o jugo durante 3 minutos. Si prefiere, agregue 6 cubos de hielo.\nAdvertencias: leer la etiqueta del producto antes de consumir.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18
+ },
+ {
+  "codigo": "BIO002",
+  "incluir": false,
+  "motivo": "Ningún candidato es claramente la versión Adultos: uno es Bioprosure genérico para niños, jóvenes y adultos, otro es Bioprosure + Calostro y el resto son Kids."
+ },
+ {
+  "codigo": "BIO003",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "WhatsApp-Image-2026-08-12-at-2.54.49-PM.jpeg",
+   "WhatsApp-Image-2026-08-12-at-2.54.50-PM-1.jpeg"
+  ],
+  "nombre": "Bioprosure Kids Biopronat x 700 g",
+  "nombre_corto": "Bioprosure Kids Biopronat 700 g",
+  "presentacion": "Polvo x 700 g",
+  "tipo": "suplemento",
+  "descripcion": "Bioprosure Kids de la marca Biopronat, suplemento nutricional infantil con proteínas, vitaminas y minerales.\nPresentación: x 700 g.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "ficha_corta": true
+ }
+]

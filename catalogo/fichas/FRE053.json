@@ -1,0 +1,42 @@
+{
+  "codigo": "FRE053",
+  "nombre": "Crema Colágeno y Elastina Natural Freshly 60 g",
+  "presentacion": "Crema, 60 g",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Crema de Colágeno y Elastina de la marca Natural Freshly, crema cosmética para rostro, manos y cuerpo.\nPresentación: frasco de 60 g.\nComposición publicada: extracto de Ricinus communis (higuerilla), ubiquinona, colágeno, elastina, biotina y queratina.\nCaracterísticas: hidrata la piel; fórmula ligera, de rápida absorción y fácil aplicación.\nModo de uso: aplicar una cantidad moderada en rostro, manos o cuerpo, con movimientos circulares y masaje suave hasta su total absorción. Puede usarse en la rutina de día y de noche.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/151303888/crema-de-colageno-y-elastina-x-60-gr-natural-freshly",
+    "https://www.hebevital.com.co/product/rema-colageno-elastina-60g-natural-freshly/",
+    "https://misnaturales.com/tienda/7587/",
+    "https://naturistaacosta.com/producto/crema-de-colageno-y-elastina-60-gr-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/151303889_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/151303888/crema-de-colageno-y-elastina-x-60-gr-natural-freshly"
+    },
+    {
+      "archivo": "3.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/CREMA_COLAGENO_ELASTINA_-natural-freshly.webp",
+      "pagina": "https://www.hebevital.com.co/product/rema-colageno-elastina-60g-natural-freshly/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0780-Crema-De-Colageno-Y-Elastina-60-gr-Natural-Freshly-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/7587/"
+    },
+    {
+      "archivo": "5.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/10/Crema-De-Colageno-y-Elastina-60-Gr-Freshly.png",
+      "pagina": "https://naturistaacosta.com/producto/crema-de-colageno-y-elastina-60-gr-freshly/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 6,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow) | fotos: Foto 2 es un letrero de solo texto (composición y uso)."
+}

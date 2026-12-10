@@ -1,0 +1,153 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero-scroll",
+      "blocks": {
+        "escena1": {
+          "type": "escena",
+          "settings": {
+            "producto": "omega-3-1200-mg-h-america-x-100-sof-hty067",
+            "titulo": "Omega 3",
+            "bg": "#0b3d2e",
+            "fg": "#ffffff",
+            "ac": "#ffd23f",
+            "acfg": "#06140f"
+          }
+        },
+        "escena2": {
+          "type": "escena",
+          "settings": {
+            "producto": "alcachofa-naturfar-x-100-tab-ntf001",
+            "titulo": "Alcachofa",
+            "bg": "#d9f2a6",
+            "fg": "#0b3d2e",
+            "ac": "#0b3d2e",
+            "acfg": "#ffffff"
+          }
+        },
+        "escena3": {
+          "type": "escena",
+          "settings": {
+            "producto": "sangre-de-drago-gotas-funat-x-60-ml-fun034",
+            "titulo": "Sangre de Drago",
+            "bg": "#ffd23f",
+            "fg": "#06140f",
+            "ac": "#b01e15",
+            "acfg": "#ffffff"
+          }
+        },
+        "escena4": {
+          "type": "escena",
+          "settings": {
+            "producto": "red-krill-1000-mg-h-america-x-30-sof-hty075",
+            "titulo": "Red Krill",
+            "bg": "#b91c1c",
+            "fg": "#ffffff",
+            "ac": "#ffffff",
+            "acfg": "#b91c1c"
+          }
+        }
+      },
+      "block_order": [
+        "escena1",
+        "escena2",
+        "escena3",
+        "escena4"
+      ],
+      "settings": {
+        "titulo": "Lumina Health: productos naturales con pago contra entrega"
+      }
+    },
+    "marcas": {
+      "type": "marcas",
+      "settings": {}
+    },
+    "categorias": {
+      "type": "categorias",
+      "settings": {
+        "titulo": "Productos por tipo"
+      }
+    },
+    "galeria": {
+      "type": "galeria",
+      "blocks": {
+        "producto1": {
+          "type": "producto",
+          "settings": {
+            "producto": "alcachofa-botanitas-x-100-tab-bot003"
+          }
+        },
+        "producto2": {
+          "type": "producto",
+          "settings": {
+            "producto": "aceite-de-oregano-funat-x-10-ml-fun077"
+          }
+        },
+        "producto3": {
+          "type": "producto",
+          "settings": {
+            "producto": "arth7-healthy-america-x-60-cap-hty004"
+          }
+        },
+        "producto4": {
+          "type": "producto",
+          "settings": {
+            "producto": "agua-micelar-natural-freshly-80-ml-fre203"
+          }
+        },
+        "producto5": {
+          "type": "producto",
+          "settings": {
+            "producto": "bolden-jarabe-natural-medy-x-360-ml-nmd009"
+          }
+        },
+        "producto6": {
+          "type": "producto",
+          "settings": {
+            "producto": "aloe-y-vitamina-e-n-systems-x-60-cap-sis001"
+          }
+        },
+        "producto7": {
+          "type": "producto",
+          "settings": {
+            "producto": "alcachofa-boldo-gotas-naturfar-x-60-ml-ntf002"
+          }
+        },
+        "producto8": {
+          "type": "producto",
+          "settings": {
+            "producto": "alcachofa-y-boldo-botanitas-x-100-cap-bot030"
+          }
+        }
+      },
+      "block_order": [
+        "producto1",
+        "producto2",
+        "producto3",
+        "producto4",
+        "producto5",
+        "producto6",
+        "producto7",
+        "producto8"
+      ],
+      "settings": {
+        "titulo": "Productos de cada laboratorio"
+      }
+    },
+    "cierre": {
+      "type": "cierre",
+      "settings": {
+        "titulo": "Catálogo completo",
+        "texto": "Pagas en efectivo cuando recibes.",
+        "boton": "Ver el catálogo"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "marcas",
+    "categorias",
+    "galeria",
+    "cierre"
+  ]
+}

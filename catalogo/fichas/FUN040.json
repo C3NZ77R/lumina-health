@@ -1,0 +1,30 @@
+{
+  "codigo": "FUN040",
+  "nombre": "Té Amarillo Funat 30 Tisanas",
+  "presentacion": "Empaque x 30 tisanas",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Alimento con té amarillo de la marca Funat, para preparar en infusión.\nPresentación: 30 tisanas.\nIngredientes mencionados: lulo, canela, anís, limonaria y cedrón.\nModo de uso: una tisana al día.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/149163184/ALIMENTO-CON-TE-AMARILLO-X-30-TISANAS-FUNAT"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/149163186_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/149163184/ALIMENTO-CON-TE-AMARILLO-X-30-TISANAS-FUNAT"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/149163186_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/149163184/ALIMENTO-CON-TE-AMARILLO-X-30-TISANAS-FUNAT"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 7,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

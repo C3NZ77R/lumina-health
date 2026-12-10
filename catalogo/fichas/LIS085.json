@@ -1,0 +1,19 @@
+{
+  "codigo": "LIS085",
+  "nombre": "Shampoo Keratina Colágeno Sábila 425ml",
+  "presentacion": "425 ml",
+  "tipo": "cosmético",
+  "registro": "",
+  "descripcion": "Shampoo de Lissia con sábila, keratina y colágeno, en presentación de 425 ml.\nSegún el fabricante, proporciona la limpieza adecuada del cabello sin ocasionar acartonamiento o resequedad, brindando hidratación, y retira las impurezas de la piel cabelluda y de la fibra capilar sin maltratarla.\nModo de uso: colocar en la mano, aplicar sobre el cabello húmedo, masajear suavemente y enjuagar. Repetir si es necesario.\nLissia, tienda oficial.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/shampoo-keratina-colageno-y-sabila/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.5,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 19,
+  "estado": "ficha_lista",
+  "nota": "la página dice 'libre de sal*' sin aclarar el asterisco; registro bodega sin verificar: no incluido en el texto; imágenes pendientes (otro equipo) | Revisión 2: quitado «libre de sal» (la fuente lo marca con asterisco sin aclarar).",
+  "ficha_corta": false
+}

@@ -1,0 +1,857 @@
+[
+{
+"codigo": "3QS001",
+"producto_bodega": "ALMEND VID 3Q X900 GR",
+"laboratorio": "3Q"
+},
+{
+"codigo": "3QS004",
+"producto_bodega": "AMP COLG X10 3Q",
+"laboratorio": "3Q"
+},
+{
+"codigo": "3QS005",
+"producto_bodega": "COLG SOBRES X30 3Q",
+"laboratorio": "3Q"
+},
+{
+"codigo": "3QS007",
+"producto_bodega": "EGOCAL 3Q X900 GR",
+"laboratorio": "3Q"
+},
+{
+"codigo": "3QS009",
+"producto_bodega": "FOC3 3Q *1000 GR",
+"laboratorio": "3Q"
+},
+{
+"codigo": "3QS014",
+"producto_bodega": "VIPROCAL 3Q X900 GR",
+"laboratorio": "3Q"
+},
+{
+"codigo": "3QS015",
+"producto_bodega": "VITA C MAXX X600 GR",
+"laboratorio": "3Q"
+},
+{
+"codigo": "3QS018",
+"producto_bodega": "FOS 3Q",
+"laboratorio": "3Q"
+},
+{
+"codigo": "3QS019",
+"producto_bodega": "COL m",
+"laboratorio": "3Q"
+},
+{
+"codigo": "3QS020",
+"producto_bodega": "COL *500ML",
+"laboratorio": "3Q"
+},
+{
+"codigo": "3QS021",
+"producto_bodega": "JAR X 500 ML",
+"laboratorio": "3Q"
+},
+{
+"codigo": "3QS023",
+"producto_bodega": "PSY 500ML",
+"laboratorio": "3Q"
+},
+{
+"codigo": "3QS024",
+"producto_bodega": "SPIR X 500ML",
+"laboratorio": "3Q"
+},
+{
+"codigo": "3QS031",
+"producto_bodega": "OK S400 GR FRE",
+"laboratorio": "3Q"
+},
+{
+"codigo": "3QS033",
+"producto_bodega": "PROSURE 3Q PLASTICO *1000gr",
+"laboratorio": "3Q"
+},
+{
+"codigo": "3QS040",
+"producto_bodega": "COLAGENO LIQUIDO JRBE *1000ml 3Q",
+"laboratorio": "3Q"
+},
+{
+"codigo": "3QS045",
+"producto_bodega": "CLO3Q JRB *1000m",
+"laboratorio": "3Q"
+},
+{
+"codigo": "BIO016",
+"producto_bodega": "ALOEFIT X500ML BIOPRONAT",
+"laboratorio": "Biopronat"
+},
+{
+"codigo": "BIO031",
+"producto_bodega": "BIOPROMIEL X250ML BIOPRONAT",
+"laboratorio": "Biopronat"
+},
+{
+"codigo": "BIO040",
+"producto_bodega": "BIOPROFIT WHEY ISOLATE 2 LB",
+"laboratorio": "Biopronat"
+},
+{
+"codigo": "BOT020",
+"producto_bodega": "ADICCIONES BOTANIT GOTAS X20ML",
+"laboratorio": "Botanitas"
+},
+{
+"codigo": "BOT021",
+"producto_bodega": "ANSIAS BOTANIT GOTAS X20ML",
+"laboratorio": "Botanitas"
+},
+{
+"codigo": "BOT022",
+"producto_bodega": "AUTOESTIMA BOTANIT GOTAS X60ML",
+"laboratorio": "Botanitas"
+},
+{
+"codigo": "BOT023",
+"producto_bodega": "DUELOS BOTANIT GOTAS X20ML",
+"laboratorio": "Botanitas"
+},
+{
+"codigo": "BOT024",
+"producto_bodega": "RESCATE BOTANIT GOTAS X60ML",
+"laboratorio": "Botanitas"
+},
+{
+"codigo": "BOT033",
+"producto_bodega": "DES X60ML",
+"laboratorio": "Botanitas"
+},
+{
+"codigo": "BOT034",
+"producto_bodega": "DESOD X60ML",
+"laboratorio": "Botanitas"
+},
+{
+"codigo": "BOT036",
+"producto_bodega": "APLICACION BOTANIT ACIDO HIALURONICO X15",
+"laboratorio": "Botanitas"
+},
+{
+"codigo": "BOT037",
+"producto_bodega": "APLICACION BOTANIT COLAGENO + VIT E X15",
+"laboratorio": "Botanitas"
+},
+{
+"codigo": "BOT039",
+"producto_bodega": "CREMA UREA POTE X120GR",
+"laboratorio": "Botanitas"
+},
+{
+"codigo": "BOT040",
+"producto_bodega": "CREMA UREA CAJA X24 SACHET",
+"laboratorio": "Botanitas"
+},
+{
+"codigo": "BOT042",
+"producto_bodega": "MINOXIDIL 5% + PROCAPIL 60ML",
+"laboratorio": "Botanitas"
+},
+{
+"codigo": "BOT050",
+"producto_bodega": "TONICO REGENERADOR CAPILAR X100ML",
+"laboratorio": "Botanitas"
+},
+{
+"codigo": "BOT051",
+"producto_bodega": "SHAMPOO ESTIMULANTE REFORCE X400ML",
+"laboratorio": "Botanitas"
+},
+{
+"codigo": "BOT052",
+"producto_bodega": "CREMA SIN VARIC CENTELLA ASIATICA X60GR",
+"laboratorio": "Botanitas"
+},
+{
+"codigo": "BOT054",
+"producto_bodega": "GEL HUMECTANTE NEW ASS X15GR BOTANITAS",
+"laboratorio": "Botanitas"
+},
+{
+"codigo": "BOT060",
+"producto_bodega": "ACIDO GLICOLICO DESMANCHADORA X30ML BOTANITAS",
+"laboratorio": "Botanitas"
+},
+{
+"codigo": "BOT062",
+"producto_bodega": "LOCION FACIAL TEA TREE X30ML BOTANITAS",
+"laboratorio": "Botanitas"
+},
+{
+"codigo": "BOT073",
+"producto_bodega": "MEI",
+"laboratorio": "Botanitas"
+},
+{
+"codigo": "FIT004",
+"producto_bodega": "DRETOX VITA X3",
+"laboratorio": "Fitocol"
+},
+{
+"codigo": "FIT016",
+"producto_bodega": "CITRATO MAGNESIO FITOCOL *60 CAP",
+"laboratorio": "Fitocol"
+},
+{
+"codigo": "FIT018",
+"producto_bodega": "ALCACHOFA FITOCOL *60 CAP",
+"laboratorio": "Fitocol"
+},
+{
+"codigo": "FIT019",
+"producto_bodega": "SAW PALMETO FITOCOL *60 CAP",
+"laboratorio": "Fitocol"
+},
+{
+"codigo": "FIT020",
+"producto_bodega": "MELATONINA FITOCOL *60 CAP",
+"laboratorio": "Fitocol"
+},
+{
+"codigo": "FIT023",
+"producto_bodega": "PLATA COLOIDAL FITOCOL *500ML",
+"laboratorio": "Fitocol"
+},
+{
+"codigo": "FIT025",
+"producto_bodega": "RESVERATROL FITOCOL *60cap",
+"laboratorio": "Fitocol"
+},
+{
+"codigo": "FIT029",
+"producto_bodega": "ASHAWANDA FITOCOL *60cap",
+"laboratorio": "Fitocol"
+},
+{
+"codigo": "FIT030",
+"producto_bodega": "VITAGEL *100gr FITOCOL",
+"laboratorio": "Fitocol"
+},
+{
+"codigo": "FRE021",
+"producto_bodega": "ARTRISAN ANTIARTRITICO-BLIST X20",
+"laboratorio": "Natural Freshly"
+},
+{
+"codigo": "FRE026",
+"producto_bodega": "BUCOCARE CAL-ECH-SALV-MENT 250ml",
+"laboratorio": "Natural Freshly"
+},
+{
+"codigo": "FRE030",
+"producto_bodega": "CICATRIFORT SOLUCION TOPICO X80GR",
+"laboratorio": "Natural Freshly"
+},
+{
+"codigo": "FRE036",
+"producto_bodega": "COLAGENO+BIOT+ZINC FRES LIQ X500ml",
+"laboratorio": "Natural Freshly"
+},
+{
+"codigo": "FRE081",
+"producto_bodega": "ESENCIA FLORAL EXAMEN ESTUDIANTE Fco25ml",
+"laboratorio": "Natural Freshly"
+},
+{
+"codigo": "FRE098",
+"producto_bodega": "GEL ANTI ACNE Tubo x 30g",
+"laboratorio": "Natural Freshly"
+},
+{
+"codigo": "FRE173",
+"producto_bodega": "ARTRISAN CREMA MSM+GLCOS X80GR",
+"laboratorio": "Natural Freshly"
+},
+{
+"codigo": "FRE177",
+"producto_bodega": "ACEITE PALO SANTO X 240ML",
+"laboratorio": "Natural Freshly"
+},
+{
+"codigo": "FRE181",
+"producto_bodega": "PERISTOP BLISTER X 10CAP",
+"laboratorio": "Natural Freshly"
+},
+{
+"codigo": "FRE201",
+"producto_bodega": "DE *50ML",
+"laboratorio": "Natural Freshly"
+},
+{
+"codigo": "FRE207",
+"producto_bodega": "ESBELT ALFA CREMA REDUCTORA *250gr",
+"laboratorio": "Natural Freshly"
+},
+{
+"codigo": "FRE213",
+"producto_bodega": "CLOROFILA FRESLY BEBEDA FUNCIONAL *500ml",
+"laboratorio": "Natural Freshly"
+},
+{
+"codigo": "FRE214",
+"producto_bodega": "SERUM FACIAL BIOPRONABIS ANTI AGE *50gr",
+"laboratorio": "Natural Freshly"
+},
+{
+"codigo": "FRE225",
+"producto_bodega": "MILIVIT GOMITAS VITAMINA C + ZINC FRESLY *50",
+"laboratorio": "Natural Freshly"
+},
+{
+"codigo": "FRE226",
+"producto_bodega": "PAPICHULO VIGORIZANTE CAJA *10sobres",
+"laboratorio": "Natural Freshly"
+},
+{
+"codigo": "FRE227",
+"producto_bodega": "SOBRE PAPICHULO VIGOTIZANTE *UNIDAD",
+"laboratorio": "Natural Freshly"
+},
+{
+"codigo": "FRE234",
+"producto_bodega": "PENTAMAGNESIO POLVO FRESLY *400gr",
+"laboratorio": "Natural Freshly"
+},
+{
+"codigo": "FRE238",
+"producto_bodega": "FUNGI REISHI GANODERMA *120gr FRESLY",
+"laboratorio": "Natural Freshly"
+},
+{
+"codigo": "FRE246",
+"producto_bodega": "CARDO MARIANO FRESLY CAJA *30CAP",
+"laboratorio": "Natural Freshly"
+},
+{
+"codigo": "FRE253",
+"producto_bodega": "COLAGEN PLUSVIT MEDICINE *60cap",
+"laboratorio": "Natural Freshly"
+},
+{
+"codigo": "FUN014",
+"producto_bodega": "CASCARA SAGRADA X100TAB",
+"laboratorio": "Funat"
+},
+{
+"codigo": "FUN015",
+"producto_bodega": "CASCARA SAGRADA GOT X60ML",
+"laboratorio": "Funat"
+},
+{
+"codigo": "FUN019",
+"producto_bodega": "DIENTE LEON GOTAS X60ML FUN",
+"laboratorio": "Funat"
+},
+{
+"codigo": "FUN022",
+"producto_bodega": "GINGO BILOBA FUNAT *60sof",
+"laboratorio": "Funat"
+},
+{
+"codigo": "FUN039",
+"producto_bodega": "VINa X 200ML",
+"laboratorio": "Funat"
+},
+{
+"codigo": "FUN059",
+"producto_bodega": "PAS.",
+"laboratorio": "Funat"
+},
+{
+"codigo": "FUN061",
+"producto_bodega": "AUTOESTIMA FUNAT *25 ML GOTAS",
+"laboratorio": "Funat"
+},
+{
+"codigo": "HTY002",
+"producto_bodega": "ALLUREN X60 SOF",
+"laboratorio": "Healthy America"
+},
+{
+"codigo": "HTY013",
+"producto_bodega": "CALCITRATE X120 TAB H.A",
+"laboratorio": "Healthy America"
+},
+{
+"codigo": "HTY064",
+"producto_bodega": "NOVA BELA X60 CAP H.A",
+"laboratorio": "Healthy America"
+},
+{
+"codigo": "HTY070",
+"producto_bodega": "POLYPEP COLOSTRUM 100MG X60 SOF H.A",
+"laboratorio": "Healthy America"
+},
+{
+"codigo": "HTY123",
+"producto_bodega": "DEVAGRASS X30 CAP H.A",
+"laboratorio": "Healthy America"
+},
+{
+"codigo": "JQN009",
+"producto_bodega": "STOMATIQUE X360ML",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN010",
+"producto_bodega": "CANTABIS ACEITE",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN013",
+"producto_bodega": "CELOS X30ML SPRAY",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN022",
+"producto_bodega": "FEMINSWISS X30GR GEL",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN024",
+"producto_bodega": "GELY X25 SOBRES",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN031",
+"producto_bodega": "HOMEOCOKSINUM PAG1 LLEV2",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN034",
+"producto_bodega": "INMUNO PROTERQUIN X50 CAP",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN039",
+"producto_bodega": "MALGENIO X30ML SPRAY",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN040",
+"producto_bodega": "MIEDOS X20ML SPRAY",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN050",
+"producto_bodega": "PROXAQUIN LIQ",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN051",
+"producto_bodega": "QUINA GOTAS X30ML",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN063",
+"producto_bodega": "TUSA X30ML SPRAY",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN067",
+"producto_bodega": "PROPOLEO JRB X120ML JQN",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN070",
+"producto_bodega": "ANAS BARBARIE X15GR",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN073",
+"producto_bodega": "CASTANO DE INDIAS JAQUIN X60 CAP",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN075",
+"producto_bodega": "FEMIN HARMONY KIT",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN076",
+"producto_bodega": "ECHINACEA JAQUIN X60 CAP",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN078",
+"producto_bodega": "CENTELLA ASIATICA JAQUIN X60 CAP",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN082",
+"producto_bodega": "INTERFERON GOTAS X30ML",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN086",
+"producto_bodega": "PROVEGAN X300GR BOLSA JAQUIN",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN090",
+"producto_bodega": "PROTEC AL X360ML JARABE JAQUIN",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN093",
+"producto_bodega": "QUILOSTASIN X60 TAB JAQUIN",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN094",
+"producto_bodega": "PROACTIV@ SLIM KIT JAQUIN",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN095",
+"producto_bodega": "VALERIANA JAQUIN GOTAS X30ML",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN099",
+"producto_bodega": "INMORQUIN CAJA X20 SACHETS JAQUIN",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "JQN104",
+"producto_bodega": "OMEGA FISH OIL X50 SOF JAQUIN",
+"laboratorio": "Jaquin"
+},
+{
+"codigo": "MRL007",
+"producto_bodega": "CARTILAGO POLVO X130 GR MNR",
+"laboratorio": "Mineralin"
+},
+{
+"codigo": "MRL015",
+"producto_bodega": "HI GOT X30ML",
+"laboratorio": "Mineralin"
+},
+{
+"codigo": "MRL027",
+"producto_bodega": "MELATONINA GOT X30ML",
+"laboratorio": "Mineralin"
+},
+{
+"codigo": "MRL028",
+"producto_bodega": "F G MRL X30ML",
+"laboratorio": "Mineralin"
+},
+{
+"codigo": "MRL046",
+"producto_bodega": "HEPAR SUIS X130 GR",
+"laboratorio": "Mineralin"
+},
+{
+"codigo": "MRL061",
+"producto_bodega": "SIZIGIUM GOTAS *30ML MIRERALIM",
+"laboratorio": "Mineralin"
+},
+{
+"codigo": "NLB002",
+"producto_bodega": "A17 JARABE *300 ML",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB006",
+"producto_bodega": "COLONAX NT LABS X500ML",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB014",
+"producto_bodega": "RED C + ZINC X400GR",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB015",
+"producto_bodega": "TOROVITAE NT LABS X500ML",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB016",
+"producto_bodega": "COLAGMIX BOLSA X 450GR",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB018",
+"producto_bodega": "CALCIO MAG-ZINC NT LABS X700 GR",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB021",
+"producto_bodega": "CALOS X 700GR",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB022",
+"producto_bodega": "FIBRA AZUL X 400 GR",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB026",
+"producto_bodega": "PROXTEX TOMATE ARBOL ARNDANO JRBE * 500ML NT LABS",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB031",
+"producto_bodega": "CALOSTREM NT LABS POLVO *700gr",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB034",
+"producto_bodega": "BIONIX LACTOBACILUS *60 NT LABS",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB035",
+"producto_bodega": "OPTIUM *700gr POLVO NT LABS",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB036",
+"producto_bodega": "ORIGEN *30tab NT LABS",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB038",
+"producto_bodega": "ASHAWANDA ULTRATECK *60sof",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB039",
+"producto_bodega": "NAD+RESVERATROL ULTRATECK *100sof",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB041",
+"producto_bodega": "BISGLICINATO MAGNESIO ULTRATECK *100sof",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB042",
+"producto_bodega": "MELATONINA ULTRATECK *100sof",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB043",
+"producto_bodega": "CREATECH ULTRATECK *480gr",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB044",
+"producto_bodega": "ORIGEN *15tab NT LABS",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB045",
+"producto_bodega": "GOMITAS CREATINA *150 unid",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB046",
+"producto_bodega": "GOMITAS ASHAWANDA *90 NT LABS",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB047",
+"producto_bodega": "RESVERATROL NICOTINAMIDA *90sof NT LABS",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB049",
+"producto_bodega": "CREATINA NT BLABS FRASCO *300gr",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB053",
+"producto_bodega": "BIOTINA NT LABS *90sof",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB054",
+"producto_bodega": "OMEGA 3 NT LABS *90sof",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB055",
+"producto_bodega": "GOMITAS ACEITE OREGANO *90 NT LABS",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB057",
+"producto_bodega": "GOMITAS MELATONINA *90 NT LABS",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB058",
+"producto_bodega": "OSTEO FLEX JRBE *400ml NT LABS",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NLB059",
+"producto_bodega": "H-GLOBINA UVA MORA ESP *500ml NT LABS",
+"laboratorio": "NT Labs"
+},
+{
+"codigo": "NMD005",
+"producto_bodega": "BIOFULL X800GR",
+"laboratorio": "Natural Medy"
+},
+{
+"codigo": "NMD008",
+"producto_bodega": "BIOFULL X20 AMP",
+"laboratorio": "Natural Medy"
+},
+{
+"codigo": "NMD011",
+"producto_bodega": "CINRAY JRB X360ML",
+"laboratorio": "Natural Medy"
+},
+{
+"codigo": "NMD012",
+"producto_bodega": "CINRRAN JRB X360ML",
+"laboratorio": "Natural Medy"
+},
+{
+"codigo": "NMD020",
+"producto_bodega": "HEPATOGEN JRB X360ML",
+"laboratorio": "Natural Medy"
+},
+{
+"codigo": "NMD022",
+"producto_bodega": "LIM CHIN FEN JRB X360ML",
+"laboratorio": "Natural Medy"
+},
+{
+"codigo": "NMD023",
+"producto_bodega": "MORINGA MEDY JRB X360ML",
+"laboratorio": "Natural Medy"
+},
+{
+"codigo": "NMD024",
+"producto_bodega": "NUTRI GIN GIN BLANCO X12 AMP",
+"laboratorio": "Natural Medy"
+},
+{
+"codigo": "NMD026",
+"producto_bodega": "NUTRI GIN GIN ROJO X12 AMP",
+"laboratorio": "Natural Medy"
+},
+{
+"codigo": "NMD030",
+"producto_bodega": "SANGRETOR JRB X360ML",
+"laboratorio": "Natural Medy"
+},
+{
+"codigo": "NMD031",
+"producto_bodega": "SANGRETOR X12 AMP",
+"laboratorio": "Natural Medy"
+},
+{
+"codigo": "NMD039",
+"producto_bodega": "TOTUMEL JRB X240ML",
+"laboratorio": "Natural Medy"
+},
+{
+"codigo": "NMD046",
+"producto_bodega": "WAN POOL JRB X360ML",
+"laboratorio": "Natural Medy"
+},
+{
+"codigo": "NMD051",
+"producto_bodega": "COLAVITAL X700GR",
+"laboratorio": "Natural Medy"
+},
+{
+"codigo": "NMD052",
+"producto_bodega": "CASCABEL X30 CAP",
+"laboratorio": "Natural Medy"
+},
+{
+"codigo": "NMD057",
+"producto_bodega": "PROPOLIZAN JALEA MEDY X240ML",
+"laboratorio": "Natural Medy"
+},
+{
+"codigo": "NTF022",
+"producto_bodega": "NATURFIBRA X200 GR",
+"laboratorio": "Naturfar"
+},
+{
+"codigo": "NTF038",
+"producto_bodega": "PROPOLEO + MIEL NFAR X 240ML",
+"laboratorio": "Naturfar"
+},
+{
+"codigo": "SIS018",
+"producto_bodega": "COENZIMA Q10 100MG + RED YEAST X30 SOF N.S",
+"laboratorio": "Natural System"
+},
+{
+"codigo": "SIS024",
+"producto_bodega": "DHEA 50MG X60 SOF N.S",
+"laboratorio": "Natural System"
+},
+{
+"codigo": "SIS039",
+"producto_bodega": "MELATONIN SUBLINGUAL 5MG X100 TAB N.S",
+"laboratorio": "Natural System"
+},
+{
+"codigo": "SIS054",
+"producto_bodega": "URINE FLOW 450MG X60 CAP N.S",
+"laboratorio": "Natural System"
+},
+{
+"codigo": "SIS068",
+"producto_bodega": "MAXI MALE X60 CAP N.S",
+"laboratorio": "Natural System"
+},
+{
+"codigo": "SIS069",
+"producto_bodega": "MAXI FEMALE X60 CAP N.S",
+"laboratorio": "Natural System"
+},
+{
+"codigo": "SIS089",
+"producto_bodega": "ASHWAGANDHA X60 SOF N.S",
+"laboratorio": "Natural System"
+},
+{
+"codigo": "SIS094",
+"producto_bodega": "KLB6 VINAGRE MANZANA X100 SOF",
+"laboratorio": "Natural System"
+},
+{
+"codigo": "SIS096",
+"producto_bodega": "FLEX BON X60 SOF N.S",
+"laboratorio": "Natural System"
+},
+{
+"codigo": "SIS100",
+"producto_bodega": "ALEVITOR X60 CAP N.S",
+"laboratorio": "Natural System"
+},
+{
+"codigo": "SIS112",
+"producto_bodega": "SOFTY Y YOUNG X60 APLICACIONES N.S",
+"laboratorio": "Natural System"
+},
+{
+"codigo": "SIS117",
+"producto_bodega": "IMMUNE BOOSTER CAJA X30 SOB N.S",
+"laboratorio": "Natural System"
+}
+]

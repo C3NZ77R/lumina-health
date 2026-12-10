@@ -1,0 +1,35 @@
+{
+  "codigo": "MRL008",
+  "nombre": "Citrato de Magnesio Mineralin x 90 Cápsulas",
+  "presentacion": "90 cápsulas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Suplemento dietario de citrato de magnesio en cápsulas, de la marca Mineralin.\nPresentación: 90 cápsulas.\nComposición por cada cápsula: magnesio 80 mg y vitamina C 20 mg.\nModo de uso: antes de usar el producto, revise las indicaciones en la etiqueta del envase.\nAdvertencias: lea la etiqueta del envase antes de usar el producto y consulte en ella las precauciones y la forma de conservarlo.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tu.mineralin.com.co/producto/citrato-de-magnesio-90-capsulas/",
+    "https://www.locatelcolombia.com/7707019876758-citrato-magnesio-mineralin-x-90-capsulas/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://tu.mineralin.com.co/wp-content/uploads/2020/08/147.png",
+      "pagina": "https://tu.mineralin.com.co/producto/citrato-de-magnesio-90-capsulas/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://tu.mineralin.com.co/wp-content/uploads/2020/08/147-1.png",
+      "pagina": "https://tu.mineralin.com.co/producto/citrato-de-magnesio-90-capsulas/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/400612/7707019876758_1_Citrato-Magnesio-Mineralin-X-90-Capsulas.jpg",
+      "pagina": "https://www.locatelcolombia.com/7707019876758-citrato-magnesio-mineralin-x-90-capsulas/p"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

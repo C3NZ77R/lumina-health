@@ -1,0 +1,29 @@
+{
+  "codigo": "JQN042",
+  "nombre": "Kit Neutraneuraquin Spray 80 ml Jaquin",
+  "presentacion": "Kit en spray, 80 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Kit Neutraneuraquin de Jaquin de Francia. Kit de productos complementarios en spray.\nPresentación: kit en spray de 80 ml.\nContenido del kit: Ansiohome Essence, Rescate y Somniaquin.\nModo de uso:\nAnsiohome Essence: 4 sprays en ayunas y repetir a las 10:00 a. m.\nRescate: 4 sprays a las 4:00 p. m. y repetir a las 5:30 p. m.\nSomniaquin: 4 sprays 1 hora antes (ver envase).",
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/kit-neutraneuraquin-spray-80-ml-jaquin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0834-kit-Neutraneuraquin-spray-80-mL-Jaquin-misnaturales-tienda-naturista-medellin-colombia-1.jpg",
+      "pagina": "https://misnaturales.com/tienda/kit-neutraneuraquin-spray-80-ml-jaquin/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0834-kit-Neutraneuraquin-spray-80-mL-Jaquin-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/kit-neutraneuraquin-spray-80-ml-jaquin/"
+    }
+  ],
+  "peso_kg": 0.35,
+  "largo_cm": 13,
+  "ancho_cm": 5,
+  "alto_cm": 12,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

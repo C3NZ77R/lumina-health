@@ -1,0 +1,25 @@
+{
+  "codigo": "JQN059",
+  "nombre": "Sognovitta Esencia Floral Jaquin de Francia 30 ml",
+  "presentacion": "Frasco 30 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Sognovitta es una esencia floral del laboratorio Jaquin de Francia.\nPresentación: frasco por 30 ml.\nComposición: cedrón, Coffea arabica, Gelsenium, Hipericum perforatum, Stramonium, Passiflora y Valeriana officinalis.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/sognovitta-jaquin-de-francia/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/04/Sognovitta-300-08-Jaquin-de-Francia.png",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/sognovitta-jaquin-de-francia/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,18 @@
+{
+  "codigo": "FUN068",
+  "nombre": "Hierba de San Juan Gotas Funat x 25 mL",
+  "presentacion": "Frasco gotero x 25 mL (no confirmado)",
+  "tipo": "medicamento",
+  "registro": "PFM2021-0001102-R1",
+  "descripcion": "Hierba de San Juan Funat, solución oral.\n\nRegistro sanitario INVIMA: PFM2021-0001102-R1\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=19990792"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.08,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 9,
+  "estado": "sin_fuente",
+  "nota": "Funat solo muestra Hierba de San Juan solución oral en frasco de 60 mL (banner); no hay ficha ni foto de 25 mL. Un frasco de 25 mL en Funat suele ser esencia floral (otro producto, sin este PFM). Confirmar presentación y registro con la etiqueta."
+}

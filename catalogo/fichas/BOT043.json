@@ -1,0 +1,46 @@
+{
+  "codigo": "BOT043",
+  "nombre": "Saúco Solución Oral Botanitas 240 ml",
+  "presentacion": "Solución oral, frasco x 240 ml",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Solución oral de saúco de la marca Botanitas, elaborada con flores y frutos de saúco (Sambucus nigra). No contiene azúcar.\nPresentación: frasco por 240 ml.\nComposición: extracto de flores y frutos de saúco (Sambucus nigra).\nModo de uso: niños de 3 a 6 años, 1 cucharada cada 8 horas; niños de 6 a 12 años, 2 cucharadas cada 8 horas; adultos, 2 cucharadas cada 8 horas.\nAdvertencias: consultar con un profesional de la salud antes de consumir durante el embarazo, la lactancia o si se utilizan medicamentos.\nProducto de venta libre.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/solucion-oral-de-sauco-240ml-botanitas/",
+    "https://drogueriaverdeynatural.com/tienda/solucion-oral-de-sauco-botanitas/",
+    "https://molinatural.com/producto/sauco-jr-240-ml-medick/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/11/1000335912.jpg",
+      "pagina": "https://jardinencantadopasto.com/producto/solucion-oral-de-sauco-240ml-botanitas/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/11/1000335913.jpg",
+      "pagina": "https://jardinencantadopasto.com/producto/solucion-oral-de-sauco-240ml-botanitas/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2026/11/1000335914.jpg",
+      "pagina": "https://jardinencantadopasto.com/producto/solucion-oral-de-sauco-240ml-botanitas/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/Solucion-Oral-De-Sauco-X-240-Ml-Botanitas.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/solucion-oral-de-sauco-botanitas/"
+    },
+    {
+      "archivo": "5.png",
+      "url": "https://molinatural.com/wp-content/uploads/2023/11/1.png",
+      "pagina": "https://molinatural.com/producto/sauco-jr-240-ml-medick/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

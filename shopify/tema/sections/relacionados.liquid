@@ -1,0 +1,17 @@
+{%- comment -%} Recomendados de Shopify: se piden por JS a la ruta de recomendaciones con esta misma sección. {%- endcomment -%}
+<div class="relacionados" data-relacionados data-url="{{ routes.product_recommendations_url }}?section_id={{ section.id }}&product_id={{ product.id }}&limit=4">
+  {%- if recommendations.performed and recommendations.products_count > 0 -%}
+    <div class="wrap">
+      <h2>{{ section.settings.titulo }}</h2>
+      <div class="rejilla">
+        {%- for p in recommendations.products -%}{%- render 'product-card', product: p -%}{%- endfor -%}
+      </div>
+    </div>
+  {%- endif -%}
+</div>
+{% schema %}
+{
+  "name": "Productos relacionados",
+  "settings": [ { "type": "text", "id": "titulo", "label": "Título", "default": "También te puede servir" } ]
+}
+{% endschema %}

@@ -1,0 +1,35 @@
+{
+  "codigo": "FUN066",
+  "nombre": "Citrato de Magnesio en Polvo Sabor a Limón Funat x 240 g",
+  "presentacion": "Pote x 240 g",
+  "tipo": "alimento",
+  "registro": "RSA-0030793-2024",
+  "descripcion": "Mezcla en polvo para preparar bebida fortificada con citrato de magnesio, sabor a limón, de la marca Funat. Sin endulzantes ni colorantes.\n\nPresentación: pote por 240 g (aprox. 30 porciones).\n\nIngredientes: fruta en polvo (limón), inulina (fibra prebiótica), citrato de magnesio, sólidos de coco, ácido ascórbico (vitamina C), limón (sabor idéntico al natural), hongo deshidratado melena de león (Hericium erinaceus), ácido cítrico, dióxido de silicio y triptófano. Contiene 10000 mg de citrato de magnesio por 100 g. Por porción de 180 mL: magnesio 104,56 mg, fibra dietaria 1,9 g, 38 kcal, 0 g de azúcares añadidos.\n\nModo de preparación: agregue 1 o 2 cucharaditas a 3/4 de vaso (180 mL) de agua, mezcle y consuma inmediatamente. Endulzar al gusto.\n\nAlérgenos: elaborado en una planta que procesa leche, soya, maní, avena, huevo, nueces del árbol y ajonjolí.\n\nRegistro sanitario INVIMA: RSA-0030793-2024",
+  "fuentes_descripcion": [
+    "https://funat.co/producto/citrato-de-magnesio-en-polvo-240gr/",
+    "https://funat.co/wp-content/uploads/2024/05/Montaje-citrato-de-magnesio-abierto.png"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://funat.co/wp-content/uploads/2024/05/citratodemagnesio240gr_7706849110377_1_1200x1200_ALIMENTACIONSALUDABLE_funat_col.jpg",
+      "pagina": "https://funat.co/producto/citrato-de-magnesio-en-polvo-240gr/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://funat.co/wp-content/uploads/2024/05/Montaje-citrato-de-magnesio-abierto.png",
+      "pagina": "https://funat.co/?attachment_id=84749"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://funat.co/wp-content/uploads/2024/05/montaje-citrato-de-mag-scaled.jpg",
+      "pagina": "https://funat.co/?attachment_id=81033"
+    }
+  ],
+  "peso_kg": 0.35,
+  "largo_cm": 11,
+  "ancho_cm": 11,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "Foto 3 es el diseño anterior del pote (mismo producto 240 g, misma RSA)."
+}

@@ -1,0 +1,30 @@
+{
+  "codigo": "SIS088",
+  "nombre": "Vitamin A Plus Vitamin E Natural Systems x 100 softgels",
+  "presentacion": "Frasco x 100 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Vitamin A Plus Vitamin E de Millenium Natural Systems, producto en cápsulas blandas con vitamina A y vitamina E.\nPresentación: frasco por 100 cápsulas.\nComposición por cápsula: vitamina A 3 mg (10.000 UI), vitamina E 66,66 mg (100 UI) y aceite de cártamo 50 mg.\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-vitamin-a-plus-vitamin-e-100-softgels-mns/",
+    "https://drogueriaverdeynatural.com/tienda/vitamin-a-plus-natural-systems/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/01/Vitamin-A-Plus-Vitamin-E-x-100-Softgels-producto-natural-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-vitamin-a-plus-vitamin-e-100-softgels-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/07/Vitamin-A-Plus-Vitamin-E-x-100-Softgels-etiqueta-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-vitamin-a-plus-vitamin-e-100-softgels-mns/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

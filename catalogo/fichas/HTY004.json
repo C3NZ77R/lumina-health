@@ -1,0 +1,36 @@
+{
+  "codigo": "HTY004",
+  "nombre": "Arth7 Healthy America x 60 Cápsulas",
+  "presentacion": "Caja x 60 cápsulas",
+  "tipo": "suplemento",
+  "registro": "SD2023-0002222-R1",
+  "descripcion": "Arth7 es un suplemento dietario en cápsulas de la marca Healthy America, con colágeno tipo II, vitamina C, enzimas y proteínas aisladas de origen marino.\n\nPresentación: caja por 60 cápsulas (30 porciones de 2 cápsulas).\n\nContenido por porción de 2 cápsulas, según la tabla de información nutricional: vitamina C (como ácido ascórbico) 140 mg; colágeno tipo II (pollo) 200 mg; lipasa (de Rhyzopus oryzae) 60 mg; bromelina (Ananas sativus) 100 mg; proteína aislada de crustáceo de camarón (Calinectes sapidus, 50 % proteína) 500 mg; proteína aislada y estandarizada de bacalao (Gadus morhua, 60 % proteína) 300 mg.\n\nModo de uso: adultos solamente. Seguir la porción y las indicaciones impresas en el empaque. No exceder la porción recomendada.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños. Contiene proteína de camarón (marisco) y de pescado.\n\nRegistro sanitario INVIMA: SD2023-0002222-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/arth7%E2%84%A2-60-capsules",
+    "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/ARP6-2_ARTH7_60_CAPSULAS.jpg?v=1783113618",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20038251"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/ARP6-1_ARTH7_60_CAPSULAS_81e62e86-6dfd-45c6-a4ba-00d89d04a97f.jpg?v=1783113618",
+      "pagina": "https://healthy-america.com.co/products/arth7%E2%84%A2-60-capsules"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/ARP6-2_ARTH7_60_CAPSULAS.jpg?v=1783113618",
+      "pagina": "https://healthy-america.com.co/products/arth7%E2%84%A2-60-capsules"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.lunanueva.com.co/wp-content/uploads/2021/02/arth7-articulaciones-healthy-america-60-capsulas-luna-nueva-tienda-naturista.jpg",
+      "pagina": "https://www.lunanueva.com.co/producto/arth7-articulaciones-healthy-america-60-capsulas/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "Sitio oficial solo trae 2 fotos (frente y tabla); la 3.ª es el panel de advertencias del empaque anterior (diseño azul), mismo producto x60. No se puso dosis diaria: el sitio oficial no la publica y Falabella (2 cápsulas dos veces al día) describe la fórmula anterior con cúrcuma."
+}

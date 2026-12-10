@@ -1,0 +1,25 @@
+{
+  "codigo": "3QS038",
+  "nombre": "3Q Grip jengibre, marañón y menta 240 ml",
+  "presentacion": "240 ml, 12 porciones",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "3Q Grip, de 3Q, con jengibre, marañón, hojas de menta, propóleo y miel en polvo, sabor artificial a naranja.\nPresentación: contenido de 240 ml, correspondiente a 12 porciones.\nComposición declarada: miel en polvo (2.400 mg), panela en polvo (2.400 mg), fruto de marañón (2,4 ml), raíz de jengibre (2,4 ml), hojas de menta o hierbabuena (2,4 ml) y propóleo (2,4 ml).",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://alimenticios3q.com/producto/3q-grip-jengibre-maranon-hojas-de-menta/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://alimenticios3q.com/wp-content/uploads/2025/08/DSC2007-scaled.jpg",
+      "pagina": "https://alimenticios3q.com/producto/3q-grip-jengibre-maranon-hojas-de-menta/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

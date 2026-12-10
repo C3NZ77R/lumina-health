@@ -1,0 +1,40 @@
+{
+  "codigo": "MRL013",
+  "nombre": "Echinacea en polvo Mineralin x 130 g",
+  "presentacion": "Frasco x 130 g de polvo",
+  "tipo": "medicamento",
+  "registro": "",
+  "descripcion": "Echinacea en polvo de la marca Mineralin, publicada también como esencia floral en polvo.\nPresentación: frasco con 130 g.\nComposición: Echinacea Angustifolia.\nModo de uso: mezclar una pequeña porción en agua, jugos o bebidas y consumir una o dos veces al día, preferiblemente en ayunas.\nAdvertencias: seguir las instrucciones de la etiqueta del producto.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://naturistaacosta.com/producto/echinacea-esencia-floral-polvo-x-130-g-mineralin/",
+    "https://misnaturales.com/tienda/echinacea-polvo-130-gr-mineralin-2/",
+    "https://misnaturales.com/tienda/echinacea-polvo-130-gr-mineralin/",
+    "https://molinatural.com/producto/echinacea-130-gr-mineralin/",
+    "https://miproductonatural.com/product/echinacea-polvo-mineralin-130gr/",
+    "https://naturistavirtual.com/producto/echinacea-polvo-mineralin-130gr/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2026/04/Echinacea-Esencia-Floral-polvo-x-130-g-Mineralin-0.png",
+      "pagina": "https://naturistaacosta.com/producto/echinacea-esencia-floral-polvo-x-130-g-mineralin/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0316-echinacea-polvo-130-gramos-mineralin-gel-misnaturales-tienda-naturista-medellin-colombia-1.png",
+      "pagina": "https://misnaturales.com/tienda/echinacea-polvo-130-gr-mineralin-2/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://molinatural.com/wp-content/uploads/2026/01/Echinacea-130-gr-Mineralin.png",
+      "pagina": "https://molinatural.com/producto/echinacea-130-gr-mineralin/"
+    }
+  ],
+  "peso_kg": 0.2,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 12,
+  "estado": "venta_bajo_formula",
+  "nota": "desde catálogo (workflow)"
+}

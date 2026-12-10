@@ -1,0 +1,36 @@
+{
+  "codigo": "SIS095",
+  "nombre": "Vitamina B12 + B6 Natural Systems x 100 Softgels",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Vitamin B12 Plus Vitamin B6 (vitamina B12 + vitamina B6) es un suplemento en cápsulas blandas de la marca Natural Systems (Millenium Natural Systems), con vitaminas del complejo B.\nPresentación: frasco por 100 softgels.\nComposición: vitamina B12 y vitamina B6.\nModo de uso: adultos, tomar una cápsula al día con una comida, o la dosis recomendada en el envase.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/vitamin-b12-plus-vitamin-b6-natural-systems-100-softgels-energia-y-sistema-nervioso/",
+    "https://molinatural.com/producto/vitamina-b12-plus-vit-b6-100-sg-natural-systems/",
+    "https://misnaturales.com/tienda/vit-b12-vit-b6-100-softgels/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2026/01/Vitamin-B12-Plus-Vitamin-B6-Natural-System-100-Softgels.jpg",
+      "pagina": "https://www.hebevital.com.co/product/vitamin-b12-plus-vitamin-b6-natural-systems-100-softgels-energia-y-sistema-nervioso/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/Diseno-sin-titulo-96-1.png",
+      "pagina": "https://molinatural.com/producto/vitamina-b12-plus-vit-b6-100-sg-natural-systems/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0163-vitamina-b12-plus-vitamina-b6-millenium-natural-systems-100-cap-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/vit-b12-vit-b6-100-softgels/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

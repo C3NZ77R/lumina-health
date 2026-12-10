@@ -1,0 +1,53 @@
+{
+  "codigo": "HTY023",
+  "nombre": "Defense Healthy America x60 Cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Defense de Healthy America, suplemento a base de calostro bovino, hongos y extractos vegetales.\nPresentación: frasco por 60 cápsulas.\nComposición declarada: calostro bovino seco 200 mg, Ganoderma lucidum (reishi) 50 mg, ashwagandha (Withania somnifera) 60 mg, cordyceps 15 mg, hongo shiitake 50 mg y hongo maitake 50 mg.\nModo de uso: consumir 1 cápsula 2 veces al día, junto con las comidas principales.\nAdvertencias: no consumir en caso de hipersensibilidad a alguno de sus componentes. Si está embarazada o en período de lactancia, consulte con un profesional de la salud antes de consumirlo.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/defensa-60-cap-healthy/",
+    "https://drogueriaverdeynatural.com/tienda/defense-capsulas-healthy-america/",
+    "https://www.hebevital.com.co/product/defense-healthy-america-60-capsulas/",
+    "https://www.falabella.com.co/falabella-co/product/132596095/Defense-60-Capsulas-Healthy-America",
+    "https://molinatural.com/producto/defense-defensas-60-capsulas-healthy-america/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1683-1_DEFENSE_60_CAPSULAS_966b0d34-25ce-478d-b5b6-3c0009f043d8.jpg",
+      "pagina": "https://healthy-america.com.co/products/defense™-60-capsules"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1683-2_DEFENSE_60_CAPSULAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/defense™-60-capsules"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/02/WhatsApp-Image-2026-09-21-at-11.58.44-AM.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/defensa-60-cap-healthy/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/02/WhatsApp-Image-2026-09-21-at-11.58.44-AM-1.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/defensa-60-cap-healthy/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/02/WhatsApp-Image-2026-09-21-at-11.58.45-AM.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/defensa-60-cap-healthy/"
+    },
+    {
+      "archivo": "6.png",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/10/DEFENSE-HEALTHY-AMERIA.png",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/defense-capsulas-healthy-america/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

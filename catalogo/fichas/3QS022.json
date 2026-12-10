@@ -1,0 +1,25 @@
+{
+  "codigo": "3QS022",
+  "nombre": "Factor Jr calostro bovino 3Q vainilla 1000 g",
+  "presentacion": "1000 g, 50 porciones",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Factor Jr de 3Q, suplemento formulado con calostro bovino, sabor artificial a vainilla, sin azúcar añadida.\nPresentación: contenido de 1000 gramos, correspondiente a 50 porciones.\nComposición: calostro bovino (4,1 g), avena en hojuelas (60 mg) y hongo shiitake (40 mg). La ficha del laboratorio menciona además hongo ganoderma, vitamina C y maltodextrina.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://alimenticios3q.com/producto/factor-jr-calostro-bovino/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://alimenticios3q.com/wp-content/uploads/2025/08/factor-jr.png",
+      "pagina": "https://alimenticios3q.com/producto/factor-jr-calostro-bovino/"
+    }
+  ],
+  "peso_kg": 1.15,
+  "largo_cm": 14,
+  "ancho_cm": 14,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

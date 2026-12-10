@@ -1,0 +1,36 @@
+{
+  "codigo": "BIO034",
+  "nombre": "Bioprosure +50 Biopronat Adulto Mayor 1000 g",
+  "presentacion": "Frasco x 1000 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Bioprosure +50 de Biopronat: suplemento nutricional en polvo formulado para complementar la alimentación de adultos mayores de 50 años.\nPresentación: frasco x 1000 g.\nComponentes principales: calostro bovino, moringa, maca, yacón y vitamina C. Aporta además proteínas, vitaminas y minerales.\nModo de uso: disolver 2 cucharadas (aprox. 20 g) en agua, leche o batido. Consumir una o dos veces al día según necesidad o recomendación profesional.",
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/bioprosure-50/",
+    "https://www.hebevital.com.co/product/bioprosure-50-biopronat-1000-g-energia-masa-y-defensas/",
+    "https://naturistaacosta.com/producto/bioprosur50-biopronat-1000g/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2024/08/BIOPROSURE-50.png",
+      "pagina": "https://jardinencantadopasto.com/producto/bioprosure-50/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/bioprosur50-biopronat.jpg",
+      "pagina": "https://www.hebevital.com.co/product/bioprosure-50-biopronat-1000-g-energia-masa-y-defensas/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/07/Bioprosur50-Biopronat-1000g.png",
+      "pagina": "https://naturistaacosta.com/producto/bioprosur50-biopronat-1000g/"
+    }
+  ],
+  "peso_kg": 1.2,
+  "largo_cm": 15,
+  "ancho_cm": 15,
+  "alto_cm": 22,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow) | fotos: Foto 1 y foto 2 muestran diseños de lata distintos (ambos 1000 g)."
+}

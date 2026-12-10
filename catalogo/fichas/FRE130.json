@@ -1,0 +1,37 @@
+{
+  "codigo": "FRE130",
+  "nombre": "Mieltertos Pastillas Masticables Natural Freshly x 12 sobres",
+  "presentacion": "Caja x 12 sobres",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Mieltertos es un producto en pastillas masticables con miel y propóleo, de la marca Natural Freshly.\nPresentación: caja por 12 sobres.\nComposición: azúcar, glucosa, miel de abejas natural, polen, propóleo, mentol, vitamina C, vitamina A, sabor artificial y color artificial.\nModo de uso: masticar lentamente 1 pastilla según necesidad, sin exceder la dosis sugerida en el empaque.\nAdvertencias: si tiene condiciones especiales, consulte a un profesional de la salud antes de usarlo.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://molinatural.com/producto/mieltertos-pastillas-masticables-caja-x-12-sobres-natural-freshly/",
+    "https://naturlinecolombia.com.co/inicio/811-mieltertos-natural-freshly-envios-a-colombia-caja12-sobres-tabletas-masticables.html",
+    "https://ecofarma.co/producto/mieltertos-cx12-sobres-pastillas-masticables-con-miel-y-propoleo-natural-freshly-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://molinatural.com/wp-content/uploads/2023/07/Agregar-un-titulo-1.png",
+      "pagina": "https://molinatural.com/producto/mieltertos-pastillas-masticables-caja-x-12-sobres-natural-freshly/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://molinatural.com/wp-content/uploads/2023/07/Agregar-un-titulo-2.png",
+      "pagina": "https://molinatural.com/producto/mieltertos-pastillas-masticables-caja-x-12-sobres-natural-freshly/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://naturlinecolombia.com.co/1344-large_default/mieltertos-natural-freshly-envios-a-colombia-caja12-sobres-tabletas-masticables.jpg",
+      "pagina": "https://naturlinecolombia.com.co/inicio/811-mieltertos-natural-freshly-envios-a-colombia-caja12-sobres-tabletas-masticables.html"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 13,
+  "ancho_cm": 10,
+  "alto_cm": 8,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,55 @@
+{
+  "codigo": "FUN023",
+  "nombre": "Hepanat Silimarina Funat 30 Cápsulas",
+  "presentacion": "Caja x 30 cápsulas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Hepanat Silimarina es un producto de la marca Funat elaborado con extracto estandarizado de cardo mariano (Silybum marianum).\nPresentación: caja por 30 cápsulas.\nComposición: cada cápsula contiene 167 mg de extracto estandarizado de semillas de cardo mariano al 80% de silimarina, equivalente a 133,6 mg de silimarina.\nModo de uso: consultar la etiqueta del producto.\nAdvertencias: consulte a su médico antes de utilizar este producto y evite automedicarse.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/hepanat-silimarina-funat/",
+    "https://www.falabella.com.co/falabella-co/product/149714826/SUPLEMENTO-CON-CARDO-MARIANO-SILIMARINA-X-30-CAPSULAS-HEPANAT",
+    "https://www.misvitaminas.com.co/hepanat-silimarina-30-capsulas-funat",
+    "https://www.locatelcolombia.com/7706849115921-hepanat-funat-silimarina-x-30-capsulas/p",
+    "https://www.hebevital.com.co/product/silimarina-hepanat-funat-30-softgels/",
+    "https://naturistaacosta.com/producto/hepanat-silimarina-30-capsulas-funat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/04/Hepanat-silimarina-30-softgels.webp",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/hepanat-silimarina-funat/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/149714827_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/149714826/SUPLEMENTO-CON-CARDO-MARIANO-SILIMARINA-X-30-CAPSULAS-HEPANAT"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://media.falabella.com/falabellaCO/149714827_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/149714826/SUPLEMENTO-CON-CARDO-MARIANO-SILIMARINA-X-30-CAPSULAS-HEPANAT"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/412171/7706849115921_1_Hepanat-Funat-Silimarina-X-30-Capsulas.jpg",
+      "pagina": "https://www.locatelcolombia.com/7706849115921-hepanat-funat-silimarina-x-30-capsulas/p"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/hepanat-silimarina-funat-30-capsulas.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/silimarina-hepanat-funat-30-softgels/"
+    },
+    {
+      "archivo": "6.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/08/Hepanat-Silimarina-30-Capsulas-Funat.png",
+      "pagina": "https://naturistaacosta.com/producto/hepanat-silimarina-30-capsulas-funat/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

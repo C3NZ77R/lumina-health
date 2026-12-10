@@ -1,0 +1,37 @@
+{
+  "codigo": "HTY069",
+  "nombre": "P-Natal con DHA Healthy America x 60 Softgels",
+  "presentacion": "Caja x 60 cápsulas blandas (softgels)",
+  "tipo": "medicamento",
+  "registro": "INVIMA 2016M-0016999",
+  "descripcion": "P-Natal es un medicamento en cápsulas blandas de Healthy America. El empaque lo presenta como fórmula de vitaminas y minerales con DHA para mujeres antes, durante y después del embarazo.\n\nPresentación: caja por 60 cápsulas blandas (softgels).\n\nCada cápsula blanda contiene, según el empaque: vitamina A 2.664 UI, vitamina D3 400 UI, vitamina E 10 UI, ácido ascórbico (vitamina C) 70 mg, tiamina (B1) 3 mg, riboflavina (B2) 3,4 mg, nicotinamida 17 mg, piridoxina (B6) 4 mg, ácido fólico 0,6 mg, vitamina B12 2,2 mcg, hierro 30 mg (como fumarato ferroso), calcio 125 mg (como carbonato de calcio), zinc 15 mg (como óxido de zinc) y DHA (ácido docosahexaenoico) 150 mg.\n\nModo de uso: tomar 1 cápsula blanda después del desayuno, o según indicación médica.\n\nAdvertencias: puede causar hipersensibilidad. Manténgase fuera del alcance de los niños. Conservar en su envase original, protegido de la luz y el calor, a temperatura inferior a 30 °C.\n\nRegistro sanitario: INVIMA 2016M-0016999\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/132592846/P-Natal-60-Capsulas-Healthy-America",
+    "https://media.falabella.com/falabellaCO/132592848_02/w=1500",
+    "https://www.locatelcolombia.com/751273783687-p-natal-con-dha-x-60-softgels/p",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20098323"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/132592848_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/132592846/P-Natal-60-Capsulas-Healthy-America"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/132592848_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/132592846/P-Natal-60-Capsulas-Healthy-America"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/336042/751273783687_1_P-Natal-Con-Dha-X-60-Softgels.jpg",
+      "pagina": "https://www.locatelcolombia.com/751273783687-p-natal-con-dha-x-60-softgels/p"
+    }
+  ],
+  "peso_kg": 0.172,
+  "largo_cm": 11,
+  "ancho_cm": 7,
+  "alto_cm": 8,
+  "estado": "ficha_lista",
+  "nota": "Sitio oficial (healthyamerica.co / healthy-america.co) no disponible: dominio estacionado; fuentes: Falabella y Locatel. Peso y medidas reales de Locatel. Imágenes 1 y 3 son dos renders frontales distintos de la caja (no hay foto lateral disponible); la 2 es el panel de composición. Modo de uso tomado del vendedor en Falabella, no del registro."
+}

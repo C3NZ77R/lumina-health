@@ -1,0 +1,18 @@
+{
+  "codigo": "EDV027",
+  "nombre": "Kmastron Malteada Edervit 500 g",
+  "presentacion": "Polvo x 500 g",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Kmastron malteada de Edervit.\nPresentación: 500 gramos.\nAdvertencias según la ficha del producto: contenido elevado de cafeína, no es recomendable para personas sensibles a esta. No se recomienda mezclar con bebidas embriagantes. Producto para mayores de 14 años.\nProducto de la marca Edervit.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/157769943/kmastron-malteada-edervit-x-500-gramos"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.6,
+  "largo_cm": 11,
+  "ancho_cm": 11,
+  "alto_cm": 16,
+  "estado": "ficha_lista",
+  "nota": "bodega dice 500ML, la fuente dice 500 gramos: se usa g; bodega escribe Kamastron, la fuente Kmastron; sin ingredientes ni modo de uso en la fuente; registro sin verificar, no incluido"
+}

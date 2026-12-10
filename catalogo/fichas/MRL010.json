@@ -1,0 +1,36 @@
+{
+  "codigo": "MRL010",
+  "nombre": "Cúrcuma Molida Mineralin 60 g",
+  "presentacion": "Bolsa de 60 g",
+  "tipo": "alimento",
+  "registro": "NSA-005172-2018",
+  "descripcion": "Cúrcuma molida pura de la marca Mineralin, alimento en polvo. La cúrcuma, también llamada azafrán de la India, es una planta nativa del suroeste de la India, de la misma familia del jengibre.\nPresentación: 60 g.\nIngredientes: cúrcuma molida pura, sin conservantes ni colorantes.\nModo de uso: para dar color y sabor a carnes, sopas, guisos, salsas, pastas, vinagretas, arroz, ensaladas y platos tradicionales.\n\nNotificación sanitario INVIMA: NSA-005172-2018",
+  "fuentes_descripcion": [
+    "https://tu.mineralin.com.co/producto/curcuma-60-g/",
+    "https://misnaturales.com/tienda/curcuma-60-gramos-mineralin-2/",
+    "https://misnaturales.com/tienda/curcuma-60-gramos-mineralin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://tu.mineralin.com.co/wp-content/uploads/2020/08/901.png",
+      "pagina": "https://tu.mineralin.com.co/producto/curcuma-60-g/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://tu.mineralin.com.co/wp-content/uploads/2020/08/901-1.png",
+      "pagina": "https://tu.mineralin.com.co/producto/curcuma-60-g/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0296-curcuma-60-gramos-mineralin-1-bolsa-misnaturales-tienda-naturista-medellin-colombia-1.jpg",
+      "pagina": "https://misnaturales.com/tienda/curcuma-60-gramos-mineralin-2/"
+    }
+  ],
+  "peso_kg": 0.1,
+  "largo_cm": 12,
+  "ancho_cm": 4,
+  "alto_cm": 16,
+  "estado": "revisar",
+  "nota": "desde catálogo (workflow) | solo hay una foto real; otra es un letrero y otra repetida"
+}

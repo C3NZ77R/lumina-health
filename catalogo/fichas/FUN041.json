@@ -1,0 +1,31 @@
+{
+  "codigo": "FUN041",
+  "nombre": "Zinc Plus Funat x 30 tabletas",
+  "presentacion": "Frasco x 30 tabletas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Zinc Plus de Funat: suplemento dietario en tabletas que aporta zinc en forma de óxido de zinc, un mineral esencial.\nPresentación: frasco con 30 tabletas.\nComposición: zinc en forma de óxido de zinc. Libre de colorantes y conservantes artificiales.\nModo de uso: tomar 1 tableta al día, preferiblemente con una comida principal.\nPara adultos y adultos mayores.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://naturistaacosta.com/producto/zinc-plus-30-tabletas-funat/",
+    "https://www.misvitaminas.com.co/zinc-plus-funat-oxido",
+    "https://secure.carulla.com/suplemento-funat-fortalece-las-defensas-30-und-3193023/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/08/Zinc-plus-30-tabletas-Funat.png",
+      "pagina": "https://naturistaacosta.com/producto/zinc-plus-30-tabletas-funat/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/25265387/Suplemento-FUNAT-Fortalece-Las-Defensas-30-und-3628474_a.jpg",
+      "pagina": "https://secure.carulla.com/suplemento-funat-fortalece-las-defensas-30-und-3193023/p"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

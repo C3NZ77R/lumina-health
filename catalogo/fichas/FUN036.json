@@ -1,0 +1,34 @@
+{
+  "codigo": "FUN036",
+  "nombre": "Aceite Puro de Tea Tree Funat x 10 mL",
+  "presentacion": "Frasco x 10 mL",
+  "tipo": "cosmetico",
+  "registro": "NSOC52256-26CO",
+  "descripcion": "Aceite puro de tea tree (árbol de té) de la línea de dermocosméticos naturales de Funat.\n\nPresentación: frasco por 10 mL.\n\nIngrediente: Melaleuca alternifolia leaf oil. Aceite puro, sin diluciones en aceite mineral, sin colorantes ni fragancias añadidas.\n\nSegún el fabricante, es un aceite con agradable aroma herbal característico, ideal para perfumar la piel.\n\nModo de uso: incorporar algunas gotas del aceite en su producto cosmético de preferencia.\n\nPrecauciones: hipersensibilidad a alguno de los componentes. No utilizar directamente sobre la piel. Evitar el contacto con los ojos y zonas sensibles. Si nota alguna reacción desfavorable, suspenda su uso y acuda a su médico. Mantener herméticamente cerrado, en su empaque original y fuera del alcance de los niños. Uso externo únicamente.\n\nNotificación sanitaria INVIMA: NSOC52256-26CO",
+  "fuentes_descripcion": [
+    "https://funat.co/producto/tea-tree-oil-10-ml/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/ACEITE-TEATREE-1200X1200.jpg",
+      "pagina": "https://funat.co/producto/tea-tree-oil-10-ml/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://funat.co/wp-content/uploads/2021/07/MONTAJE_ACEITE-DE-TEATREE.png",
+      "pagina": "https://funat.co/producto/tea-tree-oil-10-ml/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/19001648/aceite-de-tea-tree-10-ml.jpg?v=638711716297000000",
+      "pagina": "https://secure.carulla.com/aceite-de-tea-tree-10-ml-100612619-mp/p"
+    }
+  ],
+  "peso_kg": 0.06,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 9,
+  "estado": "ficha_lista",
+  "nota": "Foto 1 es el diseño anterior (blanco); 2 y 3 el actual (verde). El sitio cita la NSOC35679-09CO anterior; se usó la verificada NSOC52256-26CO."
+}

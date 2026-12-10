@@ -1,0 +1,19 @@
+{
+  "codigo": "LIS103",
+  "nombre": "Crema Piernas Cansadas 410 ml",
+  "presentacion": "410 ml",
+  "tipo": "cosmético",
+  "registro": "",
+  "descripcion": "Crema corporal Piernas Cansadas de Lissia, en presentación de 410 ml, con extracto de árnica.\nSegún el fabricante, deja las piernas frescas, suaves y humectadas, con efecto en frío y de relax.\nLissia, tienda oficial.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/crema-piernas-cansadas/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.5,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 15,
+  "estado": "ficha_lista",
+  "nota": "sin modo de uso ni ingredientes en la fuente (solo árnica); omitido 'no más piernas cansadas'; registro bodega con dos candidatos, sin verificar: no incluido; imágenes pendientes (otro equipo)",
+  "ficha_corta": true
+}

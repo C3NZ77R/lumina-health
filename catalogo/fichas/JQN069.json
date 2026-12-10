@@ -1,0 +1,36 @@
+{
+  "codigo": "JQN069",
+  "nombre": "Apetique Control Spray Jaquin 30 ml",
+  "presentacion": "Spray 30 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Apetique Control es una fórmula complementaria de origen botánico en spray, de la marca Jaquin.\nPresentación: spray de 30 ml.\nConservación: consérvese en ambiente fresco y seco. No se exponga a temperaturas superiores a 30 °C. Manténgase alejado de equipos eléctricos.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/apetique-spray-30ml/",
+    "https://misnaturales.com/tienda/apetique-control-esencia-spray-30-ml-jaquin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2023/11/1000235981.png",
+      "pagina": "https://jardinencantadopasto.com/producto/apetique-spray-30ml/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2023/11/1000235983.png",
+      "pagina": "https://jardinencantadopasto.com/producto/apetique-spray-30ml/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0871-Apetique-Control-Esencia-spray-30-mL-Jaquin-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/apetique-control-esencia-spray-30-ml-jaquin/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

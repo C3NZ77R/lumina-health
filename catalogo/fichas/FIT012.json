@@ -1,0 +1,26 @@
+{
+  "codigo": "FIT012",
+  "nombre": "L-Carchite L-Carnitina Fitocol x 60 cápsulas",
+  "presentacion": "Frasco x 60 cápsulas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "L-Carchite L-Carnitina de la marca Fitocol, en cápsulas.\nPresentación: frasco por 60 cápsulas.\nIngredientes: polvo de semillas de linaza, polvo de semillas de psyllium, polvo deshidratado de hojas de té verde, polvo seco del fruto de berenjena, polvo seco de chitosan, L-carnitina, vitamina C, yoduro de potasio y cloruro de cromo.\nModo de uso: 3 cápsulas al día.\nAdvertencias: no consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños. Puede causar hipersensibilidad; no usar en caso de hipersensibilidad a alguno de sus componentes.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://nutricioncali.com/product/l-carchite-l-carnitina/",
+    "https://drogueriaverdeynatural.com/tienda/l-carchite-l-carnitina-fitocol/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/03/L-Carchite-L-Carnitina-FITOCOL.webp",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/l-carchite-l-carnitina-fitocol/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

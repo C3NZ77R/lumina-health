@@ -1,0 +1,26 @@
+{
+  "codigo": "FRE241",
+  "nombre": "Propóleo + Vitamina C Max Forte Natural Freshly 50 ml",
+  "presentacion": "Frasco x 50 ml en gotas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Propóleo + Vitamina C Max Forte de la marca Natural Freshly, en gotas.\nPresentación: frasco por 50 ml.\nComponentes: propóleo, vitamina C, propilenglicol, metilparabeno, propilparabeno, alcohol etílico, agua purificada y color caramelo.\nModo de uso: tomar las gotas según la dosis indicada en el envase. Pueden diluirse en agua o jugos, o tomarse directamente.\nAdvertencias: manténgase fuera del alcance de los niños. Puede causar hipersensibilidad. No consumir en estado de embarazo y lactancia.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/propoleo-max-forte-freshly/",
+    "https://www.locatelcolombia.com/7707232095653-propoleo-vit-c-max-forte-fra-x-50-ml/p",
+    "https://www.hebevital.com.co/product/propoleo-vitamina-c-max-forte-50ml-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/Propoleo-max-forte-50-ml-Natural-Freshly.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/propoleo-max-forte-freshly/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

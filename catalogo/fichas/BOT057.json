@@ -1,0 +1,35 @@
+{
+  "codigo": "BOT057",
+  "nombre": "Reishi (Ganoderma) Jarabe 240 ml Botanitas",
+  "presentacion": "Frasco de 240 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Reishi (Ganoderma) de Botanitas en forma de jarabe, elaborado a base de Ganoderma lucidum (Reishi) en polvo.\nPresentación: frasco de 240 ml de jarabe, marca Botanitas.\nComposición: cada 100 ml contiene Ganoderma lucidum al 90 % en polvo, 24 g.\nForma: jarabe. Es una opción práctica para incorporar este ingrediente de origen natural a la rutina diaria.",
+  "fuentes_descripcion": [
+    "https://molinatural.com/producto/reishi-jarabe-240-ml-medick/",
+    "https://vidanut.com/producto/reishi-240ml-botanitas/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://molinatural.com/wp-content/uploads/2023/10/Agregar-un-titulo.png",
+      "pagina": "https://molinatural.com/producto/reishi-jarabe-240-ml-medick/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://molinatural.com/wp-content/uploads/2023/10/Agregar-un-titulo-3.png",
+      "pagina": "https://molinatural.com/producto/reishi-jarabe-240-ml-medick/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-12-at-9.56.20-AM-2-e1789231226170.jpeg",
+      "pagina": "https://vidanut.com/producto/reishi-240ml-botanitas/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,30 @@
+{
+  "codigo": "FRE223",
+  "nombre": "Pocimax Roja Natural Freshly polvo 200 g",
+  "presentacion": "Envase x 200 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Pocimax Roja es un alimento en polvo con frutas y verduras de la marca Natural Freshly, endulzado con stevia.\nPresentación: 200 g.\nComposición: frutas, verduras y colágeno hidrolizado; 9 principios activos que incluyen remolacha, tomate, arándano y mora liofilizada.\nModo de uso: una porción al día.\nAdvertencias: recomendado a partir de los 12 años. Consultar la etiqueta del producto.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/148124998/ALIMENTO-EN-POLVO-CON-FRUTAS-Y-VERDURAS-X-200-G.-POCIMAX-ROJA"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/148124999_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/148124998/ALIMENTO-EN-POLVO-CON-FRUTAS-Y-VERDURAS-X-200-G.-POCIMAX-ROJA"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/148124999_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/148124998/ALIMENTO-EN-POLVO-CON-FRUTAS-Y-VERDURAS-X-200-G.-POCIMAX-ROJA"
+    }
+  ],
+  "peso_kg": 0.35,
+  "largo_cm": 9,
+  "ancho_cm": 9,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

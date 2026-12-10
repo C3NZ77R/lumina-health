@@ -1,0 +1,42 @@
+{
+  "codigo": "HTY126",
+  "nombre": "Sporogenex Probiótico Healthy America x 30 Softgels",
+  "presentacion": "Caja x 30 softgels (cápsulas blandas)",
+  "tipo": "suplemento",
+  "registro": "SD2023-0004692",
+  "descripcion": "Suplemento dietario en cápsulas blandas (softgels) a base de Bacillus coagulans, marca Healthy America, línea SporoGenex.\n\nPresentación: caja con 30 cápsulas blandas. Tamaño de la porción: 1 cápsula blanda. Porciones por envase: 30.\n\nInformación nutricional por porción (1 cápsula blanda): Bacillus coagulans (Lactobacillus sporogenes) 3.000 millones de UFC; Bifidobacterium longum 1.000 millones de UFC; Lactobacillus rhamnosus 1.000 millones de UFC. Otros ingredientes: cera de abeja, fosfatidilcolina de soya, dióxido de silicio, triglicéridos de cadena media de aceite de coco, aceite de linaza.\n\nModo de uso: adultos solamente. Tomar una (1) cápsula blanda al día con o sin alimentos. No mastique ni triture. No tome este suplemento dentro de la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. No apto para menores de 18 años. Manténgase fuera del alcance de los niños. Contiene soya y coco.\n\nRegistro sanitario INVIMA: SD2023-0004692\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/143159824/SPOROGENEX-WITH-BACILUS-X-30-CAPSULAS-BLANDAS",
+    "https://media.falabella.com/falabellaCO/143159825_02",
+    "https://mktaddi.vteximg.com.br/arquivos/ids/109645841/image-1.png",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20192581"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://mktaddi.vteximg.com.br/arquivos/ids/109645845/image-0.png",
+      "pagina": "https://marketplace.addi.com/producto/4425379"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://mktaddi.vteximg.com.br/arquivos/ids/109645840/image-2.png",
+      "pagina": "https://marketplace.addi.com/producto/4425379"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://mktaddi.vteximg.com.br/arquivos/ids/109645841/image-1.png",
+      "pagina": "https://marketplace.addi.com/producto/4425379"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://mktaddi.vteximg.com.br/arquivos/ids/97003473/image-2.png",
+      "pagina": "https://marketplace.addi.com/producto/3590175"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "Composición de la tabla nutricional (imagen 2); modo de uso y advertencias leídos del respaldo de la caja (imagen 3)."
+}

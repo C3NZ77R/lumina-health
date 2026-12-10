@@ -1,0 +1,24 @@
+{
+  "codigo": "FUN055",
+  "nombre": "Estevia endulzante Funat en polvo 200 g",
+  "presentacion": "Polvo x 200 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Estevia de Funat: endulzante de origen vegetal a base de hojas de Stevia rebaudiana.\nPresentación: 200 g en polvo.\nComposición: endulzante a base de hojas de Stevia rebaudiana. Libre de calorías, conservantes y saborizantes artificiales.\nModo de uso: añadir la cantidad deseada para endulzar bebidas, jugos, infusiones, café, postres o preparaciones. Una pequeña porción equivale a varias cucharaditas de azúcar.",
+  "fuentes_descripcion": [
+    "https://naturistaacosta.com/producto/estevia-endulzante-natural-x-200gr-funat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/08/Estevia-Endulzante-Natural-X-200Gr-Funat.png",
+      "pagina": "https://naturistaacosta.com/producto/estevia-endulzante-natural-x-200gr-funat/"
+    }
+  ],
+  "peso_kg": 0.3,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

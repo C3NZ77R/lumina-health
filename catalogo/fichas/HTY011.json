@@ -1,0 +1,47 @@
+{
+  "codigo": "HTY011",
+  "nombre": "Brainy Healthy America x60 Softgels",
+  "presentacion": "Frasco x 60 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Brainy de Healthy America, suplemento dietario en cápsulas blandas.\nPresentación: frasco por 60 softgels.\nIngredientes: fosfatidilserina (de lecitina de soya), L-cisteína HCl, ácido linoleico (como aceite de soya), acetil L-carnitina HCl, L-fenilalanina, L-tirosina, ácido L-glutámico, L-glutamina, colina, ácido pantoténico, ácido fólico, niacinamida, riboflavina, tiamina y vitaminas B6, B12, C y E.\nCantidades declaradas por cápsula, entre otras: fosfatidilserina 25 mg, L-cisteína HCl 1,50 mg, ácido linoleico 312 mg y acetil L-carnitina HCl 16 mg.\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/brainy-healthy-america/",
+    "https://www.hebevital.com.co/product/brainy-healthy-america-60-softgels/",
+    "https://nutricioncali.com/product/brainy-x-60-softgels-healthy-america/",
+    "https://www.falabella.com.co/falabella-co/product/157770645/brainy-60-softgels-healthy-america"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/BRAINY-x-60-CAPSULAS-HEALTHY-AMERICA.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/brainy-healthy-america/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/brainy-healthy-america-60-softgels-1.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/brainy-healthy-america-60-softgels/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/brainy-healthy-america-60-softgels-2.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/brainy-healthy-america-60-softgels/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://nutricioncali.com/wp-content/uploads/2022/04/brainy-60-softgels.jpg",
+      "pagina": "https://nutricioncali.com/product/brainy-x-60-softgels-healthy-america/"
+    },
+    {
+      "archivo": "5.png",
+      "url": "https://nutricioncali.com/wp-content/uploads/2022/04/tabla-nutricional-brainy-60-softgels.png",
+      "pagina": "https://nutricioncali.com/product/brainy-x-60-softgels-healthy-america/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

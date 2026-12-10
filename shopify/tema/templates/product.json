@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "settings": {}
+    },
+    "relacionados": {
+      "type": "relacionados",
+      "settings": {}
+    }
+  },
+  "order": [
+    "main",
+    "relacionados"
+  ]
+}

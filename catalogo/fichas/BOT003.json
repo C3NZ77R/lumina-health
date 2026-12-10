@@ -1,0 +1,42 @@
+{
+  "codigo": "BOT003",
+  "nombre": "Alcachofa Botanitas x 100 Tabletas",
+  "presentacion": "Frasco x 100 tabletas",
+  "tipo": "fitoterapeutico",
+  "registro": "PFM2017-0002576",
+  "descripcion": "Alcachofa Botanitas es un producto fitoterapéutico en tabletas, elaborado por Laboratorios Medick.\n\nPresentación: frasco por 100 tabletas.\n\nComposición: cada tableta contiene polvo de las hojas secas de alcachofa (Cynara scolymus L.) 500 mg.\n\nUso terapéutico según la etiqueta: colerético y colagogo.\n\nDosis según la etiqueta: 2 a 4 tabletas, 3 veces al día. No consumir dosis superiores a las indicadas.\n\nContraindicaciones y advertencias de la etiqueta: hipersensibilidad a los componentes de la planta; embarazo y lactancia; niños menores de 12 años; obstrucción biliar. Utilizar con precaución en caso de hipertensión. Manténgase fuera del alcance de los niños. Almacenar a temperatura inferior a 30 °C, protegido de la luz. Venta sin fórmula médica.\n\nRegistro sanitario INVIMA: PFM2017-0002576\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://botanitas.com/products/alcachofa",
+    "https://www.locatelcolombia.com/7703286111653-alcachofa-botanitas-capsulas-x-100und/p",
+    "https://locatelcolombia.vteximg.com.br/arquivos/ids/393857/7703286111653_3_Alcachofa-Botanitas-Capsulas-X-100Und.jpg",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20115401"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/3_f5a47661-76d5-44d0-915f-4b289aaf2ea3.jpg?v=1783614507",
+      "pagina": "https://botanitas.com/products/alcachofa"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/4_d01b2650-3837-4a63-9762-11cb3980b830.jpg?v=1783614507",
+      "pagina": "https://botanitas.com/products/alcachofa"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/393857/7703286111653_3_Alcachofa-Botanitas-Capsulas-X-100Und.jpg?v=638935485918970000",
+      "pagina": "https://www.locatelcolombia.com/7703286111653-alcachofa-botanitas-capsulas-x-100und/p"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/393856/7703286111653_2_Alcachofa-Botanitas-Capsulas-X-100Und.jpg?v=638935485918670000",
+      "pagina": "https://www.locatelcolombia.com/7703286111653-alcachofa-botanitas-capsulas-x-100und/p"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "Composición, dosis y advertencias leídas en la foto de la etiqueta (Locatel). La etiqueta además dice «coadyuvante en el tratamiento de dispepsias y disfunciones hepatobiliares menores»; se omitió porque «tratamiento» es palabra bloqueada. Locatel titula el producto «cápsulas» por error; la etiqueta dice tabletas."
+}

@@ -1,0 +1,167 @@
+{
+ "LIS": {
+  "laboratorio": "Lissia Laboratorios",
+  "trozos": [
+   "LISSIA LABORATORIOS"
+  ],
+  "evidencia": [
+   {
+    "titular": "LISSIA LABORATORIOS ESTABLECIMIENTO DE COMERCIO PROPIEDAD DE CARLOS BUITRAGO BUITRAGO",
+    "grupo": "COSMETICOS",
+    "vigentes": 1046,
+    "vencidos": 242,
+    "consulta": "titular like LISSIA"
+   },
+   {
+    "titular": "CARLOS BUITRAGO BUITRAGO PROPIETARIO DEL ESTABLECIMIENTO DE COMERCIO LISSIA LABORATORIOS (2 grafias)",
+    "grupo": "COSMETICOS",
+    "vigentes": 0,
+    "vencidos": 65,
+    "consulta": "titular like LISSIA"
+   },
+   {
+    "titular": "LISSIA LABORATORIOS ... (aseo y limpieza)",
+    "grupo": "ASEO Y LIMPIEZA",
+    "vigentes": 1,
+    "vencidos": 4,
+    "consulta": "titular like LISSIA"
+   }
+  ],
+  "nota": "Confirmado (b): etiqueta posterior del Shampoo Mano de Res Lissia (tiendanaturistavital.com, imagen 772) dice 'Elaborado en Colombia por Laboratorios Lissia Bogota D.C. Notificacion Sanitaria NSOC36202-97CO'. Todas las variantes del titular contienen 'LISSIA LABORATORIOS', incluida la invertida. Solo cosmeticos NSOC (y 1 aseo); ningun suplemento."
+ },
+ "HRB": {
+  "laboratorio": "Herbeats / Natural's Herbeat's",
+  "trozos": [],
+  "evidencia": [
+   {
+    "titular": "HERBEATS PHARMACEUTICAL S.A.S",
+    "grupo": "ALIMENTOS",
+    "vigentes": 7,
+    "vencidos": 0,
+    "consulta": "titular/nombrerol like HERBEAT"
+   },
+   {
+    "titular": "CESAR ANDRES HERNANDEZ MANRIQUE PROPIETARIO ... NATURAL'S HERBEAT'S (varias grafias)",
+    "grupo": "COSMETICOS",
+    "vigentes": 5,
+    "vencidos": 5,
+    "consulta": "titular like HERBEAT"
+   },
+   {
+    "titular": "CESAR ANDRES HERNANDEZ MANRIQUE ... NATURAL'S HERBEAT'S (varias grafias)",
+    "grupo": "ALIMENTOS",
+    "vigentes": 3,
+    "vencidos": 12,
+    "consulta": "titular like HERBEAT"
+   }
+  ],
+  "nota": "Sin confirmar (b): no se hallo foto de etiqueta (tiendas oficial y distribuidores solo muestran frente o nada; naturalemporium y tienda.naturalsherbeats.co sin texto de titular). Dos titulares candidatos; 'producto like HERBEAT' no devolvio nada. Prefijo queda sin_verificar y privado hasta ver etiquetas posteriores (jarabes: dice Herbeats Pharmaceutical o Natural's Herbeat's?)."
+ },
+ "LED": {
+  "laboratorio": "Ledmar / Arawak / Sundark (Pronabell)",
+  "trozos": [],
+  "evidencia": [
+   {
+    "titular": "LABORATORIOS PRONABELL S.A.S.",
+    "grupo": "FITOTERAPEUTICO",
+    "vigentes": 0,
+    "vencidos": 6,
+    "consulta": "producto like LEDMAR"
+   },
+   {
+    "titular": "LABORATORIOS PRONABELL S.A.S.",
+    "grupo": "COSMETICOS",
+    "vigentes": 0,
+    "vencidos": 3,
+    "consulta": "producto like LEDMAR"
+   },
+   {
+    "titular": "LABORATORIOS PRONABELL S.A.S.",
+    "grupo": "SUPLEMENTO DIETARIO",
+    "vigentes": 2,
+    "vencidos": 0,
+    "consulta": "producto like LEDMAR"
+   },
+   {
+    "titular": "LABORATORIOS PRONABELL LTDA",
+    "grupo": "FITOTERAPEUTICO/HOMEOPATICOS",
+    "vigentes": 0,
+    "vencidos": 2,
+    "consulta": "producto like LEDMAR"
+   },
+   {
+    "titular": "LABORATORIOS PRONABELL S.A.S./LTDA (varias grafias)",
+    "grupo": "COSMETICOS",
+    "vigentes": 0,
+    "vencidos": 13,
+    "consulta": "producto like ARAWAK"
+   }
+  ],
+  "nota": "Sin confirmar (b) por etiqueta: la caja de Cloruro de Magnesio Ledmar (drogueriasanjorge) solo muestra logo Ledmar en el frente, sin cara posterior. Evidencia indirecta (no etiqueta): tiendas listan 'Fabricante: PRONABELL LABORATORIOS', Justia: LEDMAR es marca de LABORATORIOS PRONABELL S.A.S., X oficial @LabsPronabell dice 'padre de Arawak, Ledmar y Sundark', suplemento Cloruro de Magnesio SD2010-0001383. Ningun titular se llama Ledmar. SUNDARK no aparece en datos abiertos. Casi todos vencidos. Candidato: PRONABELL (cuatro grafias: LABORATORIOS PRONABELL)."
+ },
+ "EDV": {
+  "laboratorio": "Edervit",
+  "trozos": [],
+  "evidencia": [
+   {
+    "titular": "EDERVIT SALUD Y NUTRICION S.A.S",
+    "grupo": "COSMETICOS",
+    "vigentes": 26,
+    "vencidos": 0,
+    "consulta": "titular like EDERVIT"
+   },
+   {
+    "titular": "EDERVIT SALUD Y NUTRICION S.A.S",
+    "grupo": "FITOTERAPEUTICO",
+    "vigentes": 1,
+    "vencidos": 0,
+    "consulta": "titular like EDERVIT"
+   },
+   {
+    "titular": "JG PHARMA LAB S.A.S.",
+    "grupo": "ALIMENTOS",
+    "vigentes": 3,
+    "vencidos": 0,
+    "consulta": "producto like EDERVIT"
+   },
+   {
+    "titular": "MIGUEL ANGEL TRULLO VALENCIA PROPIETARIO DEL ESTABLECIMIENTO COMERCIALIZADORA BIOHEL",
+    "grupo": "ALIMENTOS",
+    "vigentes": 3,
+    "vencidos": 0,
+    "consulta": "producto like EDERVIT"
+   }
+  ],
+  "nota": "Sin confirmar (b): no se hallo foto de etiqueta posterior (edervit.com en construccion; tiendas edervit.com/comprar, falabella, natural-store tienen fotos que no se abrieron). Los alimentos/suplementos (polvos, jarabes) probablemente van a nombre de JG PHARMA LAB o BIOHEL; EDERVIT SALUD Y NUTRICION solo tiene cosmeticos y 1 fitoterapeutico. Prefijo sin_verificar."
+ },
+ "PRO": {
+  "laboratorio": "Bi Pro / Mega Plex / Nitro Tech / 1UP / Stack / Tri Carbs / Pancake (importados, varios)",
+  "trozos": [
+   "NUTRAMERICAN PHARMA"
+  ],
+  "evidencia": [
+   {
+    "titular": "NUTRAMERICAN PHARMA S.A.S (RSA-0007428-2019 Bi Pro Classic; RSA-0030639-2024 Bi Pro Mass)",
+    "grupo": "ALIMENTOS",
+    "vigentes": 25,
+    "vencidos": 13,
+    "consulta": "consulta por rsynso citado en tiendas/alerta INVIMA 267-2026; titular like NUTRAMERICAN"
+   },
+   {
+    "titular": "BODYLICIOUS SAS (RSA-0023674-2023, whey Nitro Tech segun Falabella; importador, fabricante Sports Nutrition Distributors)",
+    "grupo": "ALIMENTOS",
+    "vigentes": 25,
+    "vencidos": 0,
+    "consulta": "rsynso; titular like BODYLICIOUS"
+   },
+   {
+    "titular": "UNITED STATES NUTRITION, INC. / CEZA SAS / C.I NUTREO S.A.S",
+    "grupo": "ALIMENTOS",
+    "vigentes": 2,
+    "vencidos": 3,
+    "consulta": "producto like PROTEIN PANCAKE (sin confirmar que sean el Pancake de la lista)"
+   }
+  ],
+  "nota": "Solo Bi Pro confirmado: el empaque Bi Pro Classic 3 lb (nutrysport.co) muestra 'NUTRAMERICAN Pharma LLC USA' en frente y lateral; RSA-0007428-2019 y RSA-0030639-2024 vigentes a nombre de NUTRAMERICAN PHARMA S.A.S. (las consultas por producto/titular like BI PRO no devuelven nada: el dato abierto no nombra la marca, se llega por numero RSA). MEGA PLEX: Forbes Colombia y Farmatodo la atribuyen a Nutramerican Pharma (RSA-0007426-2019, no hallado en datos abiertos) pero sin foto de etiqueta; no confirmado. NITRO TECH (MuscleTech): RSA-0024691-2023 en muscletech.com.co no esta en datos abiertos; RSA-0023674-2023 (BODYLICIOUS SAS) lo cita Falabella para Nitro-Tech Whey; sin etiqueta, NO entra a trozos. 1UP, BURNER/CREA STACK, TRI CARBS, PANCAKE: sin hallazgo. Usar el trozo solo para productos Bi Pro (PRO001, 008, 009, 013-017, 020)."
+ }
+}

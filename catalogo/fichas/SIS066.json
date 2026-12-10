@@ -1,0 +1,49 @@
+{
+  "codigo": "SIS066",
+  "nombre": "Spirulina 800 mg Natural Systems x 100 Tabletas",
+  "presentacion": "Frasco x 100 tabletas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Spirulina 800 mg es un suplemento dietario en tabletas de la marca Millenium Natural Systems, elaborado a partir de la microalga espirulina.\nPresentación: frasco por 100 tabletas.\nComposición: spirulina 800 mg por tableta.\nModo de uso: tomar la dosis recomendada en el envase, preferiblemente con las comidas.\nAdvertencias: No consumir en estado de embarazo y lactancia. Mantener fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-spirulina-800-mg-100-tabletas-mns/",
+    "https://www.hebevital.com.co/product/spirulina-800-mg-millenium-natural-systems-100-tabletas-energia-detox-y-nutricion/",
+    "https://misnaturales.com/tienda/spirulina-800-mg-100-tabletas-3/",
+    "https://misnaturales.com/tienda/spirulina-800-mg-100-tabletas/",
+    "https://molinatural.com/producto/spirulina-800-mg-100-tab-natural-systems/",
+    "https://www.drogueriasanjorge.com/tienda/naturales/otros/spirulina-800-mg-100-tabletas-natural-systems/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2023/01/Spirulina-800-mg-x-100-Tabletas-producto-natural-MNS.jpg",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-spirulina-800-mg-100-tabletas-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2026/01/Spirulina-800-mg-100-Tabletas-Millenium-Natural-Systems.jpg",
+      "pagina": "https://www.hebevital.com.co/product/spirulina-800-mg-millenium-natural-systems-100-tabletas-energia-detox-y-nutricion/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0157-espirulina-800mg-millenium-natural-systems-100-tabletas-misnaturales-tienda-naturista-medellin-colombia-1.jpg",
+      "pagina": "https://misnaturales.com/tienda/spirulina-800-mg-100-tabletas-3/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/Spirulina-Espirulina-800-Mg-100-Tab-Natural-Systems.png",
+      "pagina": "https://molinatural.com/producto/spirulina-800-mg-100-tab-natural-systems/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/2022/05/SPIRULINA-800-MG-100-TABLETAS.jpg",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/naturales/otros/spirulina-800-mg-100-tabletas-natural-systems/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

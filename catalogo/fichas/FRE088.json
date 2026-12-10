@@ -1,0 +1,31 @@
+{
+  "codigo": "FRE088",
+  "nombre": "Flex Artrit 500 mg Natural Freshly x 30 cápsulas",
+  "presentacion": "Caja x 30 cápsulas de 500 mg",
+  "tipo": "fitoterapeutico",
+  "registro": "PFT2025-0001699-R1",
+  "descripcion": "Flex Artrit (Flexartrit) 500 mg es un producto fitoterapéutico en cápsulas de la marca Natural Freshly.\nPresentación: caja por 30 cápsulas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.\n\nRegistro sanitario INVIMA: PFT2025-0001699-R1\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.drogueriasanjorge.com/tienda/naturales/control-articular/artrit-flex-500mg-30caps-freslhy/",
+    "https://misnaturales.com/tienda/flex-artrit-500-mg-caja-30-caps-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/2024/04/7707232096421-7.jpg",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/naturales/control-articular/artrit-flex-500mg-30caps-freslhy/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0804-Flex-Artrit-500-MG-Caja-30-caps-Natural-Freshly-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/flex-artrit-500-mg-caja-30-caps-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

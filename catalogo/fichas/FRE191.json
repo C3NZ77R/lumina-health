@@ -1,0 +1,25 @@
+{
+  "codigo": "FRE191",
+  "nombre": "Jarabe de Totumo Natural Freshly 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "fitoterapeutico",
+  "registro": "PFM2016-0000340-R1",
+  "descripcion": "Jarabe Totumo es un producto en jarabe de la marca Natural Freshly, elaborado con extracto de pulpa del fruto fresco del totumo.\nPresentación: frasco por 240 ml.\nComposición: cada 100 ml contienen 38 ml de extracto de pulpa del fruto fresco del totumo (Crescentia cujete), relación 1:1 en alcohol al 36 %; vehículo c.s.p. 100 ml.\nModo de uso y advertencias: consultar la etiqueta del producto.\n\nRegistro sanitario INVIMA: PFM2016-0000340-R1\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/jarabe-totumo-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2023/08/JARABE-TOTUMO-240-mL-Natural-Freshly.jpg",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/jarabe-totumo-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

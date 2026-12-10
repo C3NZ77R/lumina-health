@@ -1,0 +1,37 @@
+{
+  "codigo": "NTF016",
+  "nombre": "Jarabe de jengibre Naturfar 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "fitoterapeutico",
+  "registro": "PFT2023-0002933",
+  "descripcion": "Jarabe de jengibre de Naturfar, producto fitoterapéutico elaborado con jengibre (Zingiber officinale).\nPresentación: frasco de jarabe por 240 ml.\nComposición: extracto hidroalcohólico de jengibre (Zingiber officinale).\nModo de uso: tomar 1 cucharada (15 ml) tres veces al día.\nProducto de venta libre. Laboratorio: Naturfar. Frasco de jarabe con extracto de jengibre.\n\nRegistro sanitario INVIMA: PFT2023-0002933\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/jarabe-de-jengibre-naturfar/",
+    "https://supermercadonaturista.com/jarabe-jengibre-fco-x-240-ml-naturfar-1266.html",
+    "https://www.hebevital.com.co/product/jarabe-de-jengibre-naturfar-240ml/",
+    "https://naturfar.co/product/jarabe-de-jengibre-x-240-ml/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://naturfar.co/wp-content/uploads/2023/05/Jarabe-Jengibre-240.jpg",
+      "pagina": "https://naturfar.co/product/jarabe-de-jengibre-x-240-ml/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/1968/3323/files/jarabe-de-jengibre-240ml-naturfar.jpg?v=1737130851",
+      "pagina": "https://vindo.com.co/products/jarabe-de-jengibre-natural-por-240ml-laboratorios-naturfar"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://supermercadonaturista.com/4009-large_default/jarabe-jengibre-fco-x-240-ml-naturfar.jpg",
+      "pagina": "https://supermercadonaturista.com/jarabe-jengibre-fco-x-240-ml-naturfar-1266.html"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

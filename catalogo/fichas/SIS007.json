@@ -1,0 +1,30 @@
+{
+  "codigo": "SIS007",
+  "nombre": "Biotina 5.000 mcg Natural Systems x100 softgels",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Alimento con biotina 5.000 mcg (Biotin) de Natural Systems.\nPresentación: 100 softgels.\nInstrucciones de uso publicadas: 1 al día. Para mayores de 18 años.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/152640231/alimento-con-biotina-5-000-mcg-x-100-softgels-biotin"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/152640232_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/152640231/alimento-con-biotina-5-000-mcg-x-100-softgels-biotin"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/152640232_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/152640231/alimento-con-biotina-5-000-mcg-x-100-softgels-biotin"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

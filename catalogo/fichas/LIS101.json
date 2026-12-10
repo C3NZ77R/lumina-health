@@ -1,0 +1,20 @@
+{
+  "codigo": "LIS101",
+  "nombre": "Acondicionador Crece Pelo 425 ml",
+  "presentacion": "425 ml",
+  "tipo": "cosmético",
+  "registro": "",
+  "descripcion": "Acondicionador Crece Pelo de Lissia, en presentación de 425 ml.\nSegún el fabricante, es un acondicionador con un complejo de 11 extractos vegetales (entre ellos menta, salvia, ortiga, avena y cola de caballo) usados en cosmética capilar por su acción acondicionadora y nutritiva.\nModo de uso: colocar en la mano, aplicar sobre el cabello, reforzar en las puntas, masajear suavemente y enjuagar con abundante agua.\nLissia, tienda oficial.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/acondicionador-crece-pelo-425-ml/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.5,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 19,
+  "estado": "sin_fuente",
+  "nota": "bodega dice 'bálsamo'; la tienda lo vende como 'Acondicionador Crece Pelo 425 ml'; el nombre del producto trae 'Crece'; registro bodega sin verificar: no incluido en el texto; imágenes pendientes (otro equipo) | Revisión 2: el código de bodega es BÁLSAMO y la única fuente es un ACONDICIONADOR: regla del controlador, no es fuente del código.",
+  "privado": "nombre con promesa: crece",
+  "ficha_corta": false
+}

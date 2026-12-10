@@ -1,0 +1,41 @@
+{
+  "codigo": "NTF021",
+  "nombre": "Laxplux Naturfar 8 Tabletas",
+  "presentacion": "Blíster por 8 tabletas",
+  "tipo": "fitoterapeutico",
+  "registro": "PFM2026-0000228-R2",
+  "descripcion": "Laxplux de la marca Naturfar, producto fitoterapéutico en tabletas elaborado con plantas.\nPresentación: blíster por 8 tabletas.\nComposición: boldo (Peumus boldus), cáscara sagrada (Rhamnus purshiana), ruibarbo (Rheum officinale) y sen (Cassia angustifolia).\nModo de uso: tomar 2 tabletas en la mañana y 2 tabletas en la noche, durante 2 días.\nCondición de venta: producto de venta libre.\nAdvertencias: para más información consulte a su médico o especialista.\n\nRegistro sanitario INVIMA: PFM2026-0000228-R2\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/laxplux-naturfar-8-tabletas/",
+    "https://naturfar.co/product/laxplux-tabletas-x-8/",
+    "https://drogueriaverdeynatural.com/tienda/laxplux-8-tabletas-naturfar/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://naturfar.co/wp-content/uploads/2023/05/Laxplux.png",
+      "pagina": "https://naturfar.co/product/laxplux-tabletas-x-8/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://cdn.shopify.com/s/files/1/0563/0309/1809/files/laxaplus.png?v=1787864604",
+      "pagina": "https://www.nuhacolombia.com/products/naturfar-laxplux-8-tabletas"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/LAXPLUX-NATURFAR-8-TABLETAS.jpg",
+      "pagina": "https://www.hebevital.com.co/product/laxplux-naturfar-8-tabletas/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/07/Laxplux-Tabletas-x-8.png",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/laxplux-8-tabletas-naturfar/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

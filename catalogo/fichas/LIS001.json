@@ -1,0 +1,18 @@
+{
+  "codigo": "LIS001",
+  "nombre": "Aceite Almendras y Semillas Uva 115 ml",
+  "presentacion": "115 ml",
+  "tipo": "cosmético",
+  "registro": "",
+  "descripcion": "Aceite de almendras y semillas de uva de Lissia, producto cosmético para piel y cabello.\nPresentación: 115 ml.\nSegún el fabricante, es reconocido por sus propiedades emolientes e hidratantes, ideal para nutrir la piel y el cabello. Su fórmula ligera es perfecta para todo tipo de masajes y deja una sensación de frescura y bienestar. Actúa como emoliente y humectante.\nLissia, tienda oficial.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/aceite-de-almendras-y-semillas-de-uva/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.2,
+  "largo_cm": 5,
+  "ancho_cm": 5,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "el nombre de bodega no trae 'semillas de uva' pero la página oficial lo nombra así; sin modo de uso en la fuente; registro bodega sin verificar, no incluido; omitido 'estimula la circulación'"
+}

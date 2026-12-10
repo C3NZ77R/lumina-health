@@ -1,0 +1,24 @@
+<footer class="pie" data-section="footer">
+  <div class="wrap">
+    <div class="pie-txt">
+      <p><b>{{ section.settings.pago }}</b></p>
+      <p>{{ section.settings.leyenda }}</p>
+    </div>
+    <nav aria-label="Pie">
+      <a href="{{ routes.root_url }}">Inicio</a>
+      <a href="{{ routes.all_products_collection_url }}">Catálogo</a>
+      {%- for politica in shop.policies -%}
+        <a href="{{ politica.url }}">{{ politica.title }}</a>
+      {%- endfor -%}
+    </nav>
+  </div>
+</footer>
+{% schema %}
+{
+  "name": "Pie",
+  "settings": [
+    { "type": "text", "id": "pago", "label": "Frase de pago y envío", "default": "Pago contra entrega y envío gratis en toda Colombia." },
+    { "type": "textarea", "id": "leyenda", "label": "Leyenda legal", "default": "Los suplementos dietarios no son medicamentos y no suplen una alimentación equilibrada." }
+  ]
+}
+{% endschema %}

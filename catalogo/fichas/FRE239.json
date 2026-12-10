@@ -1,0 +1,30 @@
+{
+  "codigo": "FRE239",
+  "nombre": "Shiitake Natural Freshly polvo 120 g",
+  "presentacion": "Envase x 120 g en polvo",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Shiitake de la marca Natural Freshly, producto en polvo para preparar una bebida sencilla e integrarlo a la rutina diaria de consumo.\nPresentación: envase de 120 g.\nModo de uso: agregar 3 g del producto en un vaso, mezclar adecuadamente e incorporar a la rutina diaria.\nAdvertencias: consumir siguiendo las indicaciones del producto. Mantener el envase cerrado y almacenar en un lugar fresco y seco.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7707772811652-shiitake-natural-freshly-x-120g/p",
+    "https://tiendaonline.puntoscolombia.com/shiitake-natural-freshly-x-120g-946395/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/410717/7707772811652_1_Shiitake-Natural-Freshly-X-120g.png",
+      "pagina": "https://www.locatelcolombia.com/7707772811652-shiitake-natural-freshly-x-120g/p"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/410718/7707772811652_2_Shiitake-Natural-Freshly-X-120g.png",
+      "pagina": "https://www.locatelcolombia.com/7707772811652-shiitake-natural-freshly-x-120g/p"
+    }
+  ],
+  "peso_kg": 0.2,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 12,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

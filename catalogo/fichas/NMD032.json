@@ -1,0 +1,30 @@
+{
+  "codigo": "NMD032",
+  "nombre": "SH-100 Biotina Natural Medy 800 g",
+  "presentacion": "Polvo, 800 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "SH-100 Biotina es un producto en polvo de la marca Natural Medy.\nPresentación: 800 g.\nComposición: biotina, colágeno hidrolizado, resveratrol y vitamina E. La fórmula incluye además proteínas, vitaminas y minerales.\nModo de uso: disolver 1 medida dosificadora (aproximadamente 30 g) en un vaso de agua, leche o jugo y consumir 1 vez al día. Se puede mezclar en agua, leche o batidos.",
+  "fuentes_descripcion": [
+    "https://naturistaacosta.com/producto/sh-100-biotina-800g-natural-medy/",
+    "https://vidanut.com/producto/biotina/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/09/SH-100-Biotina-800g-Natural-Medy.png",
+      "pagina": "https://naturistaacosta.com/producto/sh-100-biotina-800g-natural-medy/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2019/12/WhatsApp-Image-2019-12-06-at-6.13.21-PM.jpeg",
+      "pagina": "https://vidanut.com/producto/biotina/"
+    }
+  ],
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

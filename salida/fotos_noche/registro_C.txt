@@ -1,0 +1,67 @@
+LIS092	sin_foto	solo hay muestra de color del cabello, sin envase
+MRL068	sin_foto	solo silimarina en gotas/cápsulas, no blister x30
+NMD005	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+NMD006	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+NMD008	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+LIS098	sin_foto	la foto de Lissia es de 55 ml, el producto es de 115 ml
+LIS127	sin_foto	la foto de Lissia es de 750 ml, el producto es de 410 ml
+LIS075	sin_foto	la foto de Lissia es de 490 g, el producto es de 260 ml
+LIS021	sin_foto	la foto de Lissia es de 425 ml, el producto es de 850 ml
+MRL002	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+NMD055	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+NTF025	sin_foto	Passiflora Naturfar 60 ml, no 35 ml
+NTF031	sin_foto	tiendas solo tienen Sagrax 70 cápsulas, no 100 tab
+LIS081	sin_foto	la foto de Lissia es de 490 g, el producto es de 260 ml
+NTF033	sin_foto	tiendas solo tienen Valepass 60 ml, no 35 ml
+NTF038	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+SIS003	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+SIS018	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+SIS056	ok	foto de https://tienda.sistemanatural.com/producto/suplementos-dietarios-vitamin-e-1000-ui-zinc-60-softgels-mns/
+SIS068	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+SIS069	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+SIS070	sin_foto	solo Pros Formula en cápsulas, no Formula sof
+SIS100	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+LIS043	sin_foto	solo muestra de color, sin envase
+LIS046	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+LIS047	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+LIS053	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+LIS074	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+LIS077	ok	foto de https://lissia.com.co/producto/acondicionador-cebolla-y-biotina/
+MRL041	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+MRL046	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+MRL061	ok	foto de https://tu.mineralin.com.co/producto/syzygium-30-ml/
+MRL066	ok	foto de https://tu.mineralin.com.co/producto/romi-macca-negra-y-roja-500gr/
+NMD004	sin_foto	solo Bilogen jarabe 360 ml, no ampollas
+NMD052	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+NTF017	sin_foto	tiendas solo tienen gel 120 ml, no 60 gr
+NTF022	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+SIS030	sin_foto	solo glucosamina+condroitina en cápsulas
+SIS039	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+SIS054	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+SIS087	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+SIS094	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+SIS108	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+SIS112	ok	foto de https://tienda.sistemanatural.com/producto/dermocosmetico-soft-young-x-60-twist-caps-mns/
+LIS072	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+LIS078	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+FUN004	sin_foto	la foto es Alcachofa sola 60 ml, no alcachofa+boldo
+FUN008	sin_foto	solo Artritend cápsulas, no gel
+FUN018	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+FUN019	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+FUN025	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+FUN029	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+FUN031	sin_foto	solo foto de tienda con sellos de otra tienda (nutricioncali/naturistaacosta)
+FUN039	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+FUN042	sin_foto	Hepanat solo en 30 y 80 cápsulas
+FUN059	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+FUN061	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+FUN065	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+FUN014	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+FUN015	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+NMD051	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+LIS058	sin_foto	solo muestra de color, sin envase
+LIS057	sin_foto	solo muestra de color, sin envase
+LIS062	sin_foto	solo muestra de color, sin envase
+FUN022	sin_foto	sin coincidencia exacta en la web del laboratorio ni en 8 tiendas (catálogo de ~3600 productos cruzado); no se encontró
+FUN076	sin_foto	foto de blister genérico sin marca
+FUN080	sin_foto	la foto de Funat es Elite Max Glicinato con colágeno, otro producto

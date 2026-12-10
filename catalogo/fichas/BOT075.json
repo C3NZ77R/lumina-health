@@ -1,0 +1,40 @@
+{
+  "codigo": "BOT075",
+  "nombre": "Melena de León con Magnesio Botanitas x 30 Sobres de 5 g",
+  "presentacion": "Caja x 30 sachets de 5 g",
+  "tipo": "alimento",
+  "registro": "RSA-0035989-2025",
+  "descripcion": "Mezcla en polvo sabor limón con glicinato de magnesio, melena de león y vitamina B6, de la marca Botanitas.\nPresentación: caja x 30 sachets de 5 g.\nIngredientes: zumo de limón en polvo (zumo de limón, dextrosa monohidratada), glicinato de magnesio, acidulante (ácido cítrico), fibra prebiótica (inulina), melena de león (Hericium erinaceus), edulcorante artificial (sucralosa) y vitamina B6 (piridoxina).\nModo de uso: siga las instrucciones de preparación del empaque.\nAdvertencias: conservar en un lugar fresco y seco, bien cerrado. Consumir preferiblemente antes de la fecha indicada en el empaque.\n\nRegistro sanitario INVIMA: RSA-0035989-2025",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7703286122505-melena-leon-botanitas-polvo-limon-sobre-x-30-x-5g/p",
+    "https://botanitas.com/products/glicinato-de-magnesio-con-melena-de-leon-sachet"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/413145/7703286122505_3_Melena-Leon-Botanitas-Polvo-Limon-Sobre-X-30-X-5g.jpg",
+      "pagina": "https://www.locatelcolombia.com/7703286122505-melena-leon-botanitas-polvo-limon-sobre-x-30-x-5g/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/413146/7703286122505_1_Melena-Leon-Botanitas-Polvo-Limon-Sobre-X-30-X-5g.jpg",
+      "pagina": "https://www.locatelcolombia.com/7703286122505-melena-leon-botanitas-polvo-limon-sobre-x-30-x-5g/p"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/413147/7703286122505_2_Melena-Leon-Botanitas-Polvo-Limon-Sobre-X-30-X-5g.jpg",
+      "pagina": "https://www.locatelcolombia.com/7703286122505-melena-leon-botanitas-polvo-limon-sobre-x-30-x-5g/p"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0716/0152/0898/files/1_f152bfb1-b3ed-4cd0-b455-a9668f1a536f.jpg",
+      "pagina": "https://botanitas.com/products/glicinato-de-magnesio-con-melena-de-leon-sachet"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 12,
+  "ancho_cm": 9,
+  "alto_cm": 12,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

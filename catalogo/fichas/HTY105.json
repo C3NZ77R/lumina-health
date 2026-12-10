@@ -1,0 +1,35 @@
+{
+  "codigo": "HTY105",
+  "nombre": "Enzymax Healthy America x 60 Cápsulas",
+  "presentacion": "Envase x 60 cápsulas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Enzymax es un suplemento dietario en cápsulas de la marca Healthy America, con enzimas.\nPresentación: 60 cápsulas.\nComposición por cápsula: lipasa 50 mg; lactasa 60 mg; pancreatina 30 mg; celulasa 20 mg; alfa amilasa 60 mg; malta 20 mg; papaína en polvo 40 mg; proteasa fúngica 50 mg; bromelina 15 mg; fructooligosacáridos 15 mg; Piper nigrum (fruto) 1 mg; Lactobacillus acidophilus 5 mg.\nModo de uso: solo adultos. Tomar una cápsula tres veces al día con las comidas. Tomar este suplemento una hora después de tomar medicamentos. No exceder la porción recomendada.\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/enzimax™-60-capsules",
+    "https://secure.carulla.com/enzymax-enzimas-digestivas-healthy-america-100112761-mp/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1713-1_ENZYMAX_60_SOFTGELS_ENZIMAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/enzimax™-60-capsules"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1713-2_ENZYMAX_60_SOFTGELS_ENZIMAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/enzimax™-60-capsules"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1713-3_ENZYMAX_60_SOFTGELS_ENZIMAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/enzimax™-60-capsules"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

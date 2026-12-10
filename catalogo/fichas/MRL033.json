@@ -1,0 +1,41 @@
+{
+  "codigo": "MRL033",
+  "nombre": "Vitamina D3 2000 UI con Magnesio Mineralin 60 Cápsulas",
+  "presentacion": "60 cápsulas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Vitamina D3 2000 UI con Magnesio de Laboratorio Mineralin, suplemento dietario en cápsulas formulado para complementar la alimentación con estos dos nutrientes.\nPresentación: 60 cápsulas.\nComposición por cápsula: vitamina D3 2000 UI y magnesio 80 mg.\nVía de administración: oral, en cápsulas, dentro de la rutina diaria.\nAdvertencias: tomar alejada 2 horas de los medicamentos recetados por el médico.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tu.mineralin.com.co/producto/vitamina-d3-60-capsulas/",
+    "https://www.hebevital.com.co/product/vitamina-d3-2000-ui-con-magnesio-x-60-capsulas-mineralin-salud-osea-e-inmunitaria/",
+    "https://misnaturales.com/tienda/vitamina-d3-2000-ui-60-caps-mineralin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://tu.mineralin.com.co/wp-content/uploads/2020/08/10704.png",
+      "pagina": "https://tu.mineralin.com.co/producto/vitamina-d3-60-capsulas/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://tu.mineralin.com.co/wp-content/uploads/2020/08/10704-1.png",
+      "pagina": "https://tu.mineralin.com.co/producto/vitamina-d3-60-capsulas/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2026/07/vitamina-D3-2000-ui-magnesio-mineralin-x-60-capsulas-.jpg",
+      "pagina": "https://www.hebevital.com.co/product/vitamina-d3-2000-ui-con-magnesio-x-60-capsulas-mineralin-salud-osea-e-inmunitaria/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0295-vitamina-d3-60-tab-mineralin-1-frasco-misnaturales-tienda-naturista-medellin-colombia.png",
+      "pagina": "https://misnaturales.com/tienda/vitamina-d3-2000-ui-60-caps-mineralin/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

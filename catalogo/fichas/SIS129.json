@@ -1,0 +1,37 @@
+{
+  "codigo": "SIS129",
+  "nombre": "Sun Blockers SPF 70 Millenium Natural Systems x 60 Twist Caps",
+  "presentacion": "Frasco x 60 aplicaciones (twist caps / perlas monodosis)",
+  "tipo": "cosmetico",
+  "registro": "NSOC85102-18CO",
+  "descripcion": "Sun Blockers es un protector solar facial en perlas monodosis (twist caps) de la marca Millenium Natural Systems, con SPF 70+ y protección UVA/UVB según el fabricante.\n\nPresentación: frasco por 60 twist caps (aplicaciones individuales).\n\nSegún el fabricante: hasta 8 horas de protección sin exposición al agua y 3 horas a prueba de agua y sudor; deja una película uniforme e invisible, sin residuos blancos.\n\nIngredientes según la etiqueta: cyclopentasiloxane, cyclopentasiloxane (and) dimethiconol, C12-15 alkyl benzoate, ethylhexyl methoxycinnamate, ethylhexyl methoxydibenzoylmethane, butyl methoxydibenzoylmethane, sorbitan stearate, tocopheryl acetate, parfum, bisabolol, phenoxyethanol.\n\nModo de uso: recorte o gire la punta de la perla, vacíe el contenido en la yema de los dedos y aplique uniformemente en rostro, cuello y manos con suaves masajes circulares, antes de exponerse al sol.\n\nPrecauciones: para uso externo solamente, no ingerir. Evite el contacto con los ojos; si ocurre, lave con abundante agua. Manténgase fuera del alcance de los niños.\n\nNotificación sanitaria INVIMA: NSOC85102-18CO",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/dermocosmetico-sun-blockers-60-twist-caps-mns/",
+    "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Sun-Blockers-x-60-Twist-Caps-vista-posterior.webp",
+    "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Sun-Blockers-x-60-Twist-Caps-infografia.webp",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20144041"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Sun-Blockers-x-60-Twist-Caps-vista-frontal.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-sun-blockers-60-twist-caps-mns/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Sun-Blockers-x-60-Twist-Caps-vista-posterior.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-sun-blockers-60-twist-caps-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Sun-Blockers-x-60-Twist-Caps-infografia.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/dermocosmetico-sun-blockers-60-twist-caps-mns/"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "Fotos y datos de la tienda oficial (x60 twist caps). SPF y horas de protección tomados textualmente del fabricante."
+}

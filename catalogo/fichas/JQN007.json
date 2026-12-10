@@ -1,0 +1,43 @@
+{
+  "codigo": "JQN007",
+  "nombre": "Brontostique Jarabe Jaquin de Francia 120 ml",
+  "presentacion": "Frasco x 120 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Brontostique de Jaquin de Francia, jarabe elaborado con extractos vegetales.\nPresentación: jarabe en frasco de 120 ml.\nModo de uso: 1 cucharadita 3 veces al día.\nConservación: consérvese en ambiente fresco y seco, sin exponerlo a temperaturas superiores a 30 °C. Manténgase alejado de equipos electrónicos.\nAdvertencias: manténgase fuera del alcance de los niños.",
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/brontostique-jarabe-120-ml/",
+    "https://misnaturales.com/tienda/brontostisque-jarabe-120-ml-jaquin/",
+    "https://www.variedadesel47.co/brontostique-jb-x-120-ml-jaquin/",
+    "https://www.drogueriasanjorge.com/tienda/naturales/manejo-resfriados/brontostique-jarabe-120ml-jaquin/",
+    "https://www.naturalia.com.co/brontostique-x-120-ml-jaquin-de-francia-1"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2025/06/WhatsApp-Image-2026-08-14-at-4.45.23-PM.jpeg",
+      "pagina": "https://jardinencantadopasto.com/producto/brontostique-jarabe-120-ml/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0823-Brontostisque-Jarabe-120-mL-Jaquin-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/brontostisque-jarabe-120-ml-jaquin/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.variedadesel47.co/wp-content/uploads/2025/12/BRONTOSTIQUE-JB-X-120-ML-JAQUIN.jpg",
+      "pagina": "https://www.variedadesel47.co/brontostique-jb-x-120-ml-jaquin/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/BRONTOSTIQUE-FONDO-BLANCO.png",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/naturales/manejo-resfriados/brontostique-jarabe-120ml-jaquin/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

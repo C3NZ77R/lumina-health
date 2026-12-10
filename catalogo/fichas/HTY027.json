@@ -1,0 +1,47 @@
+{
+  "codigo": "HTY027",
+  "nombre": "Echinacea Purpurea 250 mg Healthy America x100 Cápsulas",
+  "presentacion": "Frasco x 100 cápsulas",
+  "tipo": "fitoterapeutico",
+  "registro": "",
+  "descripcion": "Echinacea (equinácea) 250 mg de Healthy America, producto fitoterapéutico elaborado a base de extracto natural de equinácea en cápsulas.\nPresentación: frasco por 100 cápsulas.\nComposición: extracto estandarizado de raíz de Echinacea purpurea L. con un contenido de 4% de fenoles (origen vegetal). Concentración declarada: 250 mg.\nPara más información sobre este producto consulte a su médico o especialista.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/echinacea-purpurea-250mg-healthy-america-100-capsulas/",
+    "https://molinatural.com/producto/echinacea-250-mg-100-cap-healthy-america/",
+    "https://estarbienonline.com/producto/echinacea-purpurea-250mg-x-100-caps-healthy-america/",
+    "https://drogueriaverdeynatural.com/tienda/echinacea-250-mg-healthy-america/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/echinacea-purpurea-250mg-healthy-america-100-capsulas-1.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/echinacea-purpurea-250mg-healthy-america-100-capsulas/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/echinacea-purpurea-250mg-healthy-america-100-capsulas-2.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/echinacea-purpurea-250mg-healthy-america-100-capsulas/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/echinacea-purpurea-250mg-healthy-america-100-capsulas-3.jpg.jpg",
+      "pagina": "https://www.hebevital.com.co/product/echinacea-purpurea-250mg-healthy-america-100-capsulas/"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://molinatural.com/wp-content/uploads/2026/01/Agregar-un-titulo-1.png",
+      "pagina": "https://molinatural.com/producto/echinacea-250-mg-100-cap-healthy-america/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://estarbienonline.com/wp-content/uploads/2023/09/Echinacea-250mg.jpg",
+      "pagina": "https://estarbienonline.com/producto/echinacea-purpurea-250mg-x-100-caps-healthy-america/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "venta_bajo_formula",
+  "nota": "desde catálogo (workflow)"
+}

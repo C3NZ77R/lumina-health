@@ -1,0 +1,26 @@
+{
+  "codigo": "NTF037",
+  "nombre": "Zerotox Jarabe de Hiedra Naturfar 120 ml",
+  "presentacion": "Frasco de 120 ml",
+  "tipo": "fitoterapeutico",
+  "registro": "PFM2022-0001933-R1",
+  "descripcion": "Zerotox es un jarabe de hiedra del laboratorio Naturfar, de venta libre.\nPresentación: frasco de 120 ml.\nComposición: cada 100 ml contiene extracto seco de hiedra (4,8:1) 0,7 g.\nVía de administración: oral.\nAdvertencias: no usar en caso de hipersensibilidad a los componentes de la planta. Consulte a un profesional de la salud antes de usar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.\n\nRegistro sanitario INVIMA: PFM2022-0001933-R1\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://www.locatelcolombia.com/7705006012776-zerotox-jarabe-hiedra-naturfar-x120ml/p",
+    "https://tiendaonline.puntoscolombia.com/zerotox-jarabe-hiedra-naturfar-x120ml-962809/p",
+    "https://drogueriaverdeynatural.com/tienda/jarabe-de-zerotox-240-ml-natufar/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/412913/7705006012776_1_Zerotox-Jarabe-Hiedra-Naturfar-X120ml.jpg?v=639256927900430000",
+      "pagina": "https://www.locatelcolombia.com/7705006012776-zerotox-jarabe-hiedra-naturfar-x120ml/p"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,41 @@
+{
+  "codigo": "FRE032",
+  "nombre": "Cloruro de magnesio Natural Freshly x 50 cápsulas",
+  "presentacion": "Frasco x 50 cápsulas",
+  "tipo": "suplemento",
+  "registro": "SD2024-0002001-R1",
+  "descripcion": "Cloruro de magnesio en cápsulas para consumo oral, de la marca Natural Freshly (Laboratorio Natural Freshly Infabo).\nPresentación: frasco x 50 cápsulas.\nComposición: cloruro de magnesio.\nConsulte en la etiqueta del envase la composición completa, el modo de uso y las advertencias antes de usarlo.\nVerifique en el empaque la fecha de vencimiento, las indicaciones de conservación y que el nombre y el contenido coincidan con esta presentación.\n\nRegistro sanitario INVIMA: SD2024-0002001-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://secure.carulla.com/cloruro-de-magnesio-natural-freshly-fra-50-cap-1-u-100685991-mp/p",
+    "https://www.locatelcolombia.com/7707232096186-cloruro-de-magnesio-frasco-x-50-capsulas-1/p",
+    "https://secure.carulla.com/cloruro-de-magnesio-capsu-205356/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/16382260/cloruro-de-magnesio-natural-freshly-fra-50-cap-1-u.jpg",
+      "pagina": "https://secure.carulla.com/cloruro-de-magnesio-natural-freshly-fra-50-cap-1-u-100685991-mp/p"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/16382261/cloruro-de-magnesio-natural-freshly-fra-50-cap-1-u.jpg",
+      "pagina": "https://secure.carulla.com/cloruro-de-magnesio-natural-freshly-fra-50-cap-1-u-100685991-mp/p"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/191610/7707232096186.png",
+      "pagina": "https://www.locatelcolombia.com/7707232096186-cloruro-de-magnesio-frasco-x-50-capsulas-1/p"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/25263503/Cloruro-De-Magnesio-Capsu-555266_a.jpg",
+      "pagina": "https://secure.carulla.com/cloruro-de-magnesio-capsu-205356/p"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

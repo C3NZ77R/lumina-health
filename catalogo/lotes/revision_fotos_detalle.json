@@ -1,0 +1,3676 @@
+{
+ "MRL021": {
+  "codigo": "MRL021",
+  "buenas": [
+   3,
+   2,
+   1,
+   4
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "MRL023": {
+  "codigo": "MRL023",
+  "buenas": [
+   4,
+   5,
+   1
+  ],
+  "malas": [
+   2,
+   3
+  ],
+  "repetidas": [],
+  "motivo": "Fotos 2 y 3 con tarjeta visible de otra tienda (Jardín Encantado)."
+ },
+ "MRL026": {
+  "codigo": "MRL026",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "MRL032": {
+  "codigo": "MRL032",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "MRL033": {
+  "codigo": "MRL033",
+  "buenas": [
+   3,
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [
+   4
+  ],
+  "motivo": ""
+ },
+ "MRL034": {
+  "codigo": "MRL034",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "MRL035": {
+  "codigo": "MRL035",
+  "buenas": [
+   3,
+   2
+  ],
+  "malas": [
+   1
+  ],
+  "repetidas": [],
+  "motivo": "Foto 1 no dice Ansiedad: la caja lista los ingredientes de Rescate (Clemátide, Cerasífera, Heliantemo, Impaciencia, Estrella de Belén)."
+ },
+ "MRL036": {
+  "codigo": "MRL036",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [
+   3
+  ],
+  "repetidas": [],
+  "motivo": "Foto 3 parece generada o retocada con IA: logo de la caja deformado y fondo de montaje."
+ },
+ "MRL039": {
+  "codigo": "MRL039",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "MRL042": {
+  "codigo": "MRL042",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "MRL043": {
+  "codigo": "MRL043",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "MRL044": {
+  "codigo": "MRL044",
+  "buenas": [
+   1
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [],
+  "motivo": "Foto 2 es Crataegus Oxyacanthoides 3D homeopático, otro producto que la esencia floral Espino Albar."
+ },
+ "MRL047": {
+  "codigo": "MRL047",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "MRL048": {
+  "codigo": "MRL048",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "MRL049": {
+  "codigo": "MRL049",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "MRL050": {
+  "codigo": "MRL050",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "MRL051": {
+  "codigo": "MRL051",
+  "buenas": [
+   1
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [],
+  "motivo": "Foto 2 es Hydrastis Canadensis homeopático, otro producto que la esencia floral Sello Dorado."
+ },
+ "MRL052": {
+  "codigo": "MRL052",
+  "buenas": [
+   1
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [],
+  "motivo": "Foto 2 lleva la marca CosMetik en el tubo, sin logo Mineralin."
+ },
+ "MRL053": {
+  "codigo": "MRL053",
+  "buenas": [
+   1
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [],
+  "motivo": "Foto 2 lleva la marca CosMetik en el tubo, sin logo Mineralin."
+ },
+ "MRL054": {
+  "codigo": "MRL054",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "MRL055": {
+  "codigo": "MRL055",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "MRL057": {
+  "codigo": "MRL057",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "MRL062": {
+  "codigo": "MRL062",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "MRL064": {
+  "codigo": "MRL064",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "MRL065": {
+  "codigo": "MRL065",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "MRL067": {
+  "codigo": "MRL067",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NLB001": {
+  "codigo": "NLB001",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NLB003": {
+  "codigo": "NLB003",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NLB005": {
+  "codigo": "NLB005",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NLB007": {
+  "codigo": "NLB007",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NLB008": {
+  "codigo": "NLB008",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NLB009": {
+  "codigo": "NLB009",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NLB011": {
+  "codigo": "NLB011",
+  "buenas": [
+   1
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [],
+  "motivo": "Foto 2 es un montaje recortado: logo deformado sin NT Labs, sin gramaje y etiqueta distinta (Stevia)."
+ },
+ "NLB012": {
+  "codigo": "NLB012",
+  "buenas": [
+   1
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [
+   3
+  ],
+  "motivo": "Foto 2 es un banner publicitario con eslogan."
+ },
+ "NLB013": {
+  "codigo": "NLB013",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NLB017": {
+  "codigo": "NLB017",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NLB019": {
+  "codigo": "NLB019",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "NLB023": {
+  "codigo": "NLB023",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "NLB024": {
+  "codigo": "NLB024",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NLB025": {
+  "codigo": "NLB025",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NLB027": {
+  "codigo": "NLB027",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NLB028": {
+  "codigo": "NLB028",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NLB029": {
+  "codigo": "NLB029",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NLB030": {
+  "codigo": "NLB030",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "NLB032": {
+  "codigo": "NLB032",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NLB033": {
+  "codigo": "NLB033",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NLB056": {
+  "codigo": "NLB056",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NMD001": {
+  "codigo": "NMD001",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NMD002": {
+  "codigo": "NMD002",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NMD003": {
+  "codigo": "NMD003",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NMD015": {
+  "codigo": "NMD015",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NMD017": {
+  "codigo": "NMD017",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NMD021": {
+  "codigo": "NMD021",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NMD027": {
+  "codigo": "NMD027",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "HTY034": {
+  "codigo": "HTY034",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "HTY036": {
+  "codigo": "HTY036",
+  "buenas": [
+   2,
+   4,
+   1,
+   3
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "HTY037": {
+  "codigo": "HTY037",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "HTY046": {
+  "codigo": "HTY046",
+  "buenas": [
+   1,
+   3,
+   5,
+   6,
+   2
+  ],
+  "malas": [
+   4
+  ],
+  "repetidas": [],
+  "motivo": "4 es infografia publicitaria"
+ },
+ "HTY047": {
+  "codigo": "HTY047",
+  "buenas": [
+   4,
+   3,
+   2
+  ],
+  "malas": [
+   5
+  ],
+  "repetidas": [
+   1
+  ],
+  "motivo": "5 es infografia publicitaria"
+ },
+ "HTY058": {
+  "codigo": "HTY058",
+  "buenas": [
+   4,
+   1,
+   3,
+   2
+  ],
+  "malas": [
+   5
+  ],
+  "repetidas": [
+   6
+  ],
+  "motivo": "5 es infografia publicitaria"
+ },
+ "HTY059": {
+  "codigo": "HTY059",
+  "buenas": [
+   5,
+   4,
+   1,
+   2,
+   3
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "HTY065": {
+  "codigo": "HTY065",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [
+   3,
+   4
+  ],
+  "repetidas": [
+   5
+  ],
+  "motivo": "3 caja alterada (texto truncado, sin \"Dietario\"); 4 es infografia"
+ },
+ "HTY088": {
+  "codigo": "HTY088",
+  "buenas": [],
+  "malas": [
+   1,
+   2
+  ],
+  "repetidas": [],
+  "motivo": "parecen regeneradas por IA (\"Capsulas Capsulas\", \"colagene\"); el nombre coincide, pedir foto real"
+ },
+ "HTY106": {
+  "codigo": "HTY106",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "HTY109": {
+  "codigo": "HTY109",
+  "buenas": [
+   5,
+   1,
+   3,
+   2,
+   4
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "HTY117": {
+  "codigo": "HTY117",
+  "buenas": [
+   3,
+   2
+  ],
+  "malas": [],
+  "repetidas": [
+   1,
+   4,
+   5
+  ],
+  "motivo": ""
+ },
+ "HTY128": {
+  "codigo": "HTY128",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [
+   3
+  ],
+  "motivo": ""
+ },
+ "JQN005": {
+  "codigo": "JQN005",
+  "buenas": [
+   1,
+   2,
+   3
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "JQN007": {
+  "codigo": "JQN007",
+  "buenas": [
+   3,
+   2
+  ],
+  "malas": [
+   1
+  ],
+  "repetidas": [
+   4
+  ],
+  "motivo": "1 alterada: el logo dice \"de France\""
+ },
+ "JQN012": {
+  "codigo": "JQN012",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [
+   3
+  ],
+  "motivo": ""
+ },
+ "JQN014": {
+  "codigo": "JQN014",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "JQN015": {
+  "codigo": "JQN015",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "JQN016": {
+  "codigo": "JQN016",
+  "buenas": [
+   1,
+   3
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "JQN018": {
+  "codigo": "JQN018",
+  "buenas": [
+   1,
+   3
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [],
+  "motivo": "2 es solo texto de composicion de un componente (Hepatoquin)"
+ },
+ "JQN019": {
+  "codigo": "JQN019",
+  "buenas": [
+   3,
+   5
+  ],
+  "malas": [
+   1,
+   2
+  ],
+  "repetidas": [
+   4
+  ],
+  "motivo": "tarjetas de otra tienda (Jardin Encantado) en la foto"
+ },
+ "JQN020": {
+  "codigo": "JQN020",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "JQN021": {
+  "codigo": "JQN021",
+  "buenas": [
+   5
+  ],
+  "malas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "repetidas": [
+   6
+  ],
+  "motivo": "2-4 tarjetas de otra tienda (Jardin Encantado) en la foto; 1 alterada (la caja dice \"Suplemento dietario\" y la real \"Dietary supplement\")"
+ },
+ "JQN023": {
+  "codigo": "JQN023",
+  "buenas": [
+   6,
+   5,
+   4,
+   1
+  ],
+  "malas": [
+   2,
+   3
+  ],
+  "repetidas": [],
+  "motivo": "tarjetas de otra tienda (Jardin Encantado) en la foto"
+ },
+ "JQN025": {
+  "codigo": "JQN025",
+  "buenas": [
+   2
+  ],
+  "malas": [
+   1
+  ],
+  "repetidas": [],
+  "motivo": "tarjetas de otra tienda (Jardin Encantado) en la foto"
+ },
+ "JQN026": {
+  "codigo": "JQN026",
+  "buenas": [
+   4,
+   3
+  ],
+  "malas": [
+   1,
+   2
+  ],
+  "repetidas": [
+   5
+  ],
+  "motivo": "tarjetas de otra tienda (Jardin Encantado) en la foto"
+ },
+ "JQN027": {
+  "codigo": "JQN027",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "JQN030": {
+  "codigo": "JQN030",
+  "buenas": [
+   4,
+   3
+  ],
+  "malas": [
+   1,
+   2
+  ],
+  "repetidas": [
+   5
+  ],
+  "motivo": "dicen \"Homemin\" (no Homelmin) y tarjetas de otra tienda (Jardin Encantado) en la foto"
+ },
+ "JQN036": {
+  "codigo": "JQN036",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "JQN038": {
+  "codigo": "JQN038",
+  "buenas": [
+   2
+  ],
+  "malas": [],
+  "repetidas": [
+   1
+  ],
+  "motivo": ""
+ },
+ "JQN042": {
+  "codigo": "JQN042",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "JQN043": {
+  "codigo": "JQN043",
+  "buenas": [
+   6,
+   5
+  ],
+  "malas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "repetidas": [],
+  "motivo": "2-4 tarjetas de otra tienda (Jardin Encantado) en la foto; 1 alterada (el frasco no coincide con el de la foto 6)"
+ },
+ "JQN044": {
+  "codigo": "JQN044",
+  "buenas": [],
+  "malas": [
+   1
+  ],
+  "repetidas": [],
+  "motivo": "frasco con marca fbh, no se lee Jaquin (fbh figura como elaborador en cajas Jaquin: probable correcta, confirmar con proveedor)"
+ },
+ "JQN045": {
+  "codigo": "JQN045",
+  "buenas": [
+   3,
+   2
+  ],
+  "malas": [
+   1
+  ],
+  "repetidas": [],
+  "motivo": "1 regenerada por IA (texto lateral deformado)"
+ },
+ "JQN055": {
+  "codigo": "JQN055",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "JQN056": {
+  "codigo": "JQN056",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "JQN058": {
+  "codigo": "JQN058",
+  "buenas": [],
+  "malas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "repetidas": [],
+  "motivo": "1-5 generadas por IA (texto inventado en la caja y escenas); 6 tarjetas de otra tienda (Jardin Encantado) en la foto"
+ },
+ "JQN059": {
+  "codigo": "JQN059",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "JQN060": {
+  "codigo": "JQN060",
+  "buenas": [
+   6
+  ],
+  "malas": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "repetidas": [],
+  "motivo": "1-5 serie generada por IA (escenas, texto lateral deformado)"
+ },
+ "JQN061": {
+  "codigo": "JQN061",
+  "buenas": [
+   2,
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   3
+  ],
+  "motivo": ""
+ },
+ "JQN062": {
+  "codigo": "JQN062",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [
+   3,
+   4
+  ],
+  "motivo": ""
+ },
+ "JQN069": {
+  "codigo": "JQN069",
+  "buenas": [
+   3
+  ],
+  "malas": [
+   1,
+   2
+  ],
+  "repetidas": [],
+  "motivo": "tarjetas de otra tienda (Jardin Encantado) en la foto"
+ },
+ "JQN074": {
+  "codigo": "JQN074",
+  "buenas": [],
+  "malas": [
+   1
+  ],
+  "repetidas": [],
+  "motivo": "frasco con marca fbh, no se lee Jaquin (fbh figura como elaborador en cajas Jaquin: probable correcta, confirmar con proveedor)"
+ },
+ "JQN079": {
+  "codigo": "JQN079",
+  "buenas": [
+   6
+  ],
+  "malas": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "repetidas": [],
+  "motivo": "1,2,5 IA con texto deformado; 3 vaso generico; 4 publicidad; solo queda la tabla, falta foto frontal real"
+ },
+ "JQN080": {
+  "codigo": "JQN080",
+  "buenas": [],
+  "malas": [
+   1
+  ],
+  "repetidas": [],
+  "motivo": "frasco con marca fbh, no se lee Jaquin (fbh figura como elaborador en cajas Jaquin: probable correcta, confirmar con proveedor); dice Melatonina D3"
+ },
+ "JQN081": {
+  "codigo": "JQN081",
+  "buenas": [
+   1,
+   3
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "JQN083": {
+  "codigo": "JQN083",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2,
+   3
+  ],
+  "motivo": ""
+ },
+ "JQN084": {
+  "codigo": "JQN084",
+  "buenas": [],
+  "malas": [
+   1
+  ],
+  "repetidas": [],
+  "motivo": "frasco con marca fbh, no se lee Jaquin (fbh figura como elaborador en cajas Jaquin: probable correcta, confirmar con proveedor)"
+ },
+ "JQN085": {
+  "codigo": "JQN085",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "JQN087": {
+  "codigo": "JQN087",
+  "buenas": [
+   2
+  ],
+  "malas": [],
+  "repetidas": [
+   1,
+   3,
+   4
+  ],
+  "motivo": ""
+ },
+ "JQN091": {
+  "codigo": "JQN091",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "JQN092": {
+  "codigo": "JQN092",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "JQN096": {
+  "codigo": "JQN096",
+  "buenas": [
+   3,
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "JQN097": {
+  "codigo": "JQN097",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [
+   3
+  ],
+  "repetidas": [],
+  "motivo": "3 alterada: el logo dice \"La Tienda\" en vez de \"de Francia\""
+ },
+ "JQN101": {
+  "codigo": "JQN101",
+  "buenas": [
+   1
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [],
+  "motivo": "2 regenerada por IA (logo deformado)"
+ },
+ "MRL003": {
+  "codigo": "MRL003",
+  "buenas": [
+   3,
+   4
+  ],
+  "malas": [
+   1,
+   6
+  ],
+  "repetidas": [
+   2,
+   5
+  ],
+  "motivo": "hay dos productos distintos: se dejo Esencia Floral; 1 y 6 son Arnica Montana homeopatico. Confirmar cual tiene la bodega"
+ },
+ "MRL005": {
+  "codigo": "MRL005",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "MRL017": {
+  "codigo": "MRL017",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "MRL018": {
+  "codigo": "MRL018",
+  "buenas": [
+   1
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [],
+  "motivo": "2 es otra presentacion (diseno de esencias florales); se dejo Esencia Mineral, confirmar"
+ },
+ "MRL020": {
+  "codigo": "MRL020",
+  "buenas": [
+   2,
+   3,
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "3QS002": {
+  "codigo": "3QS002",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "3QS010": {
+  "codigo": "3QS010",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "3QS011": {
+  "codigo": "3QS011",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "3QS012": {
+  "codigo": "3QS012",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "3QS022": {
+  "codigo": "3QS022",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "3QS034": {
+  "codigo": "3QS034",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "3QS035": {
+  "codigo": "3QS035",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "3QS036": {
+  "codigo": "3QS036",
+  "buenas": [],
+  "malas": [
+   1
+  ],
+  "repetidas": [],
+  "motivo": "La foto es Fósforo + Omega 3 (la misma botella de 3QS034), no Citrato de Potasio."
+ },
+ "3QS038": {
+  "codigo": "3QS038",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "3QS039": {
+  "codigo": "3QS039",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "3QS041": {
+  "codigo": "3QS041",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "3QS042": {
+  "codigo": "3QS042",
+  "buenas": [
+   2,
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "3QS044": {
+  "codigo": "3QS044",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "3QS047": {
+  "codigo": "3QS047",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "3QS048": {
+  "codigo": "3QS048",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "3QS049": {
+  "codigo": "3QS049",
+  "buenas": [
+   2,
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BIO001": {
+  "codigo": "BIO001",
+  "buenas": [
+   2
+  ],
+  "malas": [
+   1
+  ],
+  "repetidas": [],
+  "motivo": "Foto 1 recreada por IA: letra pequeña y sello deformados."
+ },
+ "BIO003": {
+  "codigo": "BIO003",
+  "buenas": [
+   2,
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BIO004": {
+  "codigo": "BIO004",
+  "buenas": [],
+  "malas": [
+   1
+  ],
+  "repetidas": [],
+  "motivo": "Foto con tarjeta de la tienda Jardín Encantado a la vista y texto deformado propio de IA."
+ },
+ "BIO005": {
+  "codigo": "BIO005",
+  "buenas": [
+   2
+  ],
+  "malas": [],
+  "repetidas": [
+   1
+  ],
+  "motivo": ""
+ },
+ "BIO010": {
+  "codigo": "BIO010",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BIO011": {
+  "codigo": "BIO011",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BIO012": {
+  "codigo": "BIO012",
+  "buenas": [],
+  "malas": [
+   1,
+   2
+  ],
+  "repetidas": [],
+  "motivo": "Parecen recreadas por IA (nombre botánico 'Sabdariffafa', sello e íconos alterados); confirmar a ojo."
+ },
+ "BIO013": {
+  "codigo": "BIO013",
+  "buenas": [],
+  "malas": [
+   1,
+   2
+  ],
+  "repetidas": [],
+  "motivo": "Parecen recreadas por IA: sello ilegible y letras deformadas en la etiqueta; confirmar a ojo."
+ },
+ "BIO014": {
+  "codigo": "BIO014",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BIO015": {
+  "codigo": "BIO015",
+  "buenas": [
+   1
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [],
+  "motivo": "Foto 2 con marca de agua de otra tienda (Variedades El 47)."
+ },
+ "BIO020": {
+  "codigo": "BIO020",
+  "buenas": [],
+  "malas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "repetidas": [],
+  "motivo": "1 difiere del envase real (sin 600 g, cinta 'Nueva fórmula'); 2-4 son el producto correcto pero con tarjeta de la tienda Jardín Encantado a la vista (se podrían recortar)."
+ },
+ "BIO022": {
+  "codigo": "BIO022",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "BIO023": {
+  "codigo": "BIO023",
+  "buenas": [],
+  "malas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "repetidas": [],
+  "motivo": "1 dice sabor fresa (el envase real es Berries); 2-4 producto correcto pero con tarjeta de la tienda Jardín Encantado a la vista (recortable); 5-6 marca de agua Vital Place."
+ },
+ "BIO026": {
+  "codigo": "BIO026",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BIO027": {
+  "codigo": "BIO027",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "BIO028": {
+  "codigo": "BIO028",
+  "buenas": [],
+  "malas": [
+   1
+  ],
+  "repetidas": [],
+  "motivo": "Marca de agua de otra tienda (Vital Place)."
+ },
+ "BIO029": {
+  "codigo": "BIO029",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BIO030": {
+  "codigo": "BIO030",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BIO032": {
+  "codigo": "BIO032",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BIO036": {
+  "codigo": "BIO036",
+  "buenas": [
+   1
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [],
+  "motivo": "Foto 2 con marca de agua de otra tienda (Healthy Place)."
+ },
+ "BIO037": {
+  "codigo": "BIO037",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BIO038": {
+  "codigo": "BIO038",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BIO039": {
+  "codigo": "BIO039",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BOT001": {
+  "codigo": "BOT001",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BOT007": {
+  "codigo": "BOT007",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BOT008": {
+  "codigo": "BOT008",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BOT009": {
+  "codigo": "BOT009",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BOT010": {
+  "codigo": "BOT010",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BOT011": {
+  "codigo": "BOT011",
+  "buenas": [
+   4,
+   3
+  ],
+  "malas": [],
+  "repetidas": [
+   1,
+   2
+  ],
+  "motivo": ""
+ },
+ "BOT013": {
+  "codigo": "BOT013",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BOT019": {
+  "codigo": "BOT019",
+  "buenas": [
+   1
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [
+   3
+  ],
+  "motivo": "Foto 2 es un montaje generado por IA."
+ },
+ "BOT025": {
+  "codigo": "BOT025",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BOT028": {
+  "codigo": "BOT028",
+  "buenas": [
+   1,
+   2,
+   3
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BOT044": {
+  "codigo": "BOT044",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BOT045": {
+  "codigo": "BOT045",
+  "buenas": [
+   1
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [
+   3
+  ],
+  "motivo": "Foto 2 es otra fórmula de 300 g (con potasio, zinc y vitaminas), no la de 250 g coco."
+ },
+ "BOT047": {
+  "codigo": "BOT047",
+  "buenas": [
+   2
+  ],
+  "malas": [
+   1
+  ],
+  "repetidas": [],
+  "motivo": "Foto 1 es un montaje generado por IA."
+ },
+ "BOT048": {
+  "codigo": "BOT048",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "BOT053": {
+  "codigo": "BOT053",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BOT055": {
+  "codigo": "BOT055",
+  "buenas": [
+   2
+  ],
+  "malas": [],
+  "repetidas": [
+   1
+  ],
+  "motivo": ""
+ },
+ "BOT056": {
+  "codigo": "BOT056",
+  "buenas": [
+   1
+  ],
+  "malas": [
+   2,
+   3
+  ],
+  "repetidas": [],
+  "motivo": "Fotos 2 y 3 con tarjeta de la tienda Jardín Encantado a la vista."
+ },
+ "BOT064": {
+  "codigo": "BOT064",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BOT068": {
+  "codigo": "BOT068",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BOT077": {
+  "codigo": "BOT077",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "BOT078": {
+  "codigo": "BOT078",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NMD029": {
+  "codigo": "NMD029",
+  "buenas": [],
+  "malas": [
+   1
+  ],
+  "repetidas": [],
+  "motivo": "La caja y el frasco dicen 375 mL; la bodega dice x360 ml."
+ },
+ "NMD032": {
+  "codigo": "NMD032",
+  "buenas": [
+   1
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [],
+  "motivo": "Foto 2 es el tarro de 700 g; la bodega dice 800 g."
+ },
+ "NMD034": {
+  "codigo": "NMD034",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "NMD035": {
+  "codigo": "NMD035",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NMD036": {
+  "codigo": "NMD036",
+  "buenas": [
+   1,
+   3
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [],
+  "motivo": "Foto 2 es un banner publicitario."
+ },
+ "NMD053": {
+  "codigo": "NMD053",
+  "buenas": [
+   1
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [],
+  "motivo": "Foto 2 muestra dos latas (1000 g y 500 g)."
+ },
+ "NTF004": {
+  "codigo": "NTF004",
+  "buenas": [
+   2,
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NTF006": {
+  "codigo": "NTF006",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NTF010": {
+  "codigo": "NTF010",
+  "buenas": [
+   2,
+   3,
+   1
+  ],
+  "malas": [
+   4,
+   5
+  ],
+  "repetidas": [],
+  "motivo": "Foto 4 es solo texto sin producto; foto 5 parece generada por IA (letras deformadas: 'naturlar', 'Fitoterapoitica')."
+ },
+ "NTF013": {
+  "codigo": "NTF013",
+  "buenas": [
+   2,
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NTF014": {
+  "codigo": "NTF014",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NTF016": {
+  "codigo": "NTF016",
+  "buenas": [
+   2,
+   1,
+   3
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NTF018": {
+  "codigo": "NTF018",
+  "buenas": [
+   2,
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   3,
+   4
+  ],
+  "motivo": ""
+ },
+ "NTF020": {
+  "codigo": "NTF020",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NTF021": {
+  "codigo": "NTF021",
+  "buenas": [
+   2,
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   3,
+   4
+  ],
+  "motivo": ""
+ },
+ "NTF024": {
+  "codigo": "NTF024",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NTF028": {
+  "codigo": "NTF028",
+  "buenas": [
+   1
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [],
+  "motivo": "Foto 2 es solo un cuadro de texto, sin marca ni nombre del producto."
+ },
+ "NTF030": {
+  "codigo": "NTF030",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2,
+   3
+  ],
+  "motivo": ""
+ },
+ "NTF032": {
+  "codigo": "NTF032",
+  "buenas": [
+   1,
+   3
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "NTF035": {
+  "codigo": "NTF035",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [
+   3
+  ],
+  "motivo": ""
+ },
+ "NTF036": {
+  "codigo": "NTF036",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "NTF037": {
+  "codigo": "NTF037",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "SIS002": {
+  "codigo": "SIS002",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "SIS004": {
+  "codigo": "SIS004",
+  "buenas": [
+   1
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [],
+  "motivo": "Foto 2 es un reverso que no muestra nombre ni composición; no se puede confirmar que sea astaxantina."
+ },
+ "SIS005": {
+  "codigo": "SIS005",
+  "buenas": [
+   4,
+   1,
+   2,
+   5
+  ],
+  "malas": [],
+  "repetidas": [
+   3
+  ],
+  "motivo": ""
+ },
+ "SIS006": {
+  "codigo": "SIS006",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "SIS007": {
+  "codigo": "SIS007",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "SIS008": {
+  "codigo": "SIS008",
+  "buenas": [
+   4,
+   1,
+   5
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [
+   3,
+   6
+  ],
+  "motivo": "Foto 2 tiene la cantidad borrosa y se lee 160 softgels en vez de 100."
+ },
+ "SIS015": {
+  "codigo": "SIS015",
+  "buenas": [
+   4,
+   1,
+   3,
+   5
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "SIS021": {
+  "codigo": "SIS021",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2,
+   3
+  ],
+  "motivo": ""
+ },
+ "SIS032": {
+  "codigo": "SIS032",
+  "buenas": [
+   3,
+   2
+  ],
+  "malas": [],
+  "repetidas": [
+   1,
+   4
+  ],
+  "motivo": ""
+ },
+ "SIS036": {
+  "codigo": "SIS036",
+  "buenas": [
+   2
+  ],
+  "malas": [
+   1
+  ],
+  "repetidas": [],
+  "motivo": "Foto 1 tiene marca de agua de otra tienda (misvitaminas)."
+ },
+ "SIS041": {
+  "codigo": "SIS041",
+  "buenas": [
+   1,
+   4,
+   6,
+   2,
+   3,
+   5
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "SIS043": {
+  "codigo": "SIS043",
+  "buenas": [
+   1,
+   3,
+   5,
+   2,
+   4
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "SIS046": {
+  "codigo": "SIS046",
+  "buenas": [
+   2,
+   4,
+   1,
+   3
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "SIS053": {
+  "codigo": "SIS053",
+  "buenas": [
+   1,
+   3,
+   2
+  ],
+  "malas": [
+   4
+  ],
+  "repetidas": [
+   5
+  ],
+  "motivo": "Foto 4 es Top Collagen Plus de 480 ml, otra variante y cantidad."
+ },
+ "SIS057": {
+  "codigo": "SIS057",
+  "buenas": [
+   4,
+   1,
+   3,
+   5
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "SIS061": {
+  "codigo": "SIS061",
+  "buenas": [
+   1,
+   3,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "SIS064": {
+  "codigo": "SIS064",
+  "buenas": [
+   4,
+   1,
+   3,
+   2,
+   5
+  ],
+  "malas": [],
+  "repetidas": [
+   6
+  ],
+  "motivo": ""
+ },
+ "SIS066": {
+  "codigo": "SIS066",
+  "buenas": [
+   4,
+   2,
+   3
+  ],
+  "malas": [],
+  "repetidas": [
+   1,
+   5
+  ],
+  "motivo": ""
+ },
+ "SIS067": {
+  "codigo": "SIS067",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "SIS075": {
+  "codigo": "SIS075",
+  "buenas": [
+   1,
+   2,
+   5
+  ],
+  "malas": [],
+  "repetidas": [
+   3,
+   4
+  ],
+  "motivo": ""
+ },
+ "SIS080": {
+  "codigo": "SIS080",
+  "buenas": [
+   2,
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "SIS082": {
+  "codigo": "SIS082",
+  "buenas": [
+   4,
+   2
+  ],
+  "malas": [],
+  "repetidas": [
+   1,
+   3
+  ],
+  "motivo": ""
+ },
+ "SIS083": {
+  "codigo": "SIS083",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "SIS090": {
+  "codigo": "SIS090",
+  "buenas": [
+   4,
+   2,
+   1
+  ],
+  "malas": [
+   5
+  ],
+  "repetidas": [
+   3
+  ],
+  "motivo": "Foto 5 es el reverso de otro producto: la tabla dice Omega 3 (aceite de salmón), no BCAA."
+ },
+ "SIS095": {
+  "codigo": "SIS095",
+  "buenas": [
+   1,
+   3
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "SIS116": {
+  "codigo": "SIS116",
+  "buenas": [
+   1,
+   4,
+   5
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [
+   3,
+   6
+  ],
+  "motivo": "Foto 2 tiene una tabla nutricional que no coincide con la etiqueta (foto 5): cambia vitamina E, zinc, luteína y zeaxantina y pone ácido fólico en vez de arándano; parece regenerada por IA."
+ },
+ "SIS124": {
+  "codigo": "SIS124",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "SIS125": {
+  "codigo": "SIS125",
+  "buenas": [
+   2,
+   1,
+   3
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE132": {
+  "codigo": "FRE132",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE133": {
+  "codigo": "FRE133",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE146": {
+  "codigo": "FRE146",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE147": {
+  "codigo": "FRE147",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE160": {
+  "codigo": "FRE160",
+  "buenas": [
+   2
+  ],
+  "malas": [],
+  "repetidas": [
+   1
+  ],
+  "motivo": ""
+ },
+ "FRE161": {
+  "codigo": "FRE161",
+  "buenas": [
+   2
+  ],
+  "malas": [],
+  "repetidas": [
+   1
+  ],
+  "motivo": ""
+ },
+ "FRE162": {
+  "codigo": "FRE162",
+  "buenas": [],
+  "malas": [
+   1
+  ],
+  "repetidas": [],
+  "motivo": "La etiqueta dice 375 ml y bodega pide 750 ml."
+ },
+ "FRE165": {
+  "codigo": "FRE165",
+  "buenas": [
+   2
+  ],
+  "malas": [],
+  "repetidas": [
+   1
+  ],
+  "motivo": ""
+ },
+ "FRE168": {
+  "codigo": "FRE168",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE172": {
+  "codigo": "FRE172",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE174": {
+  "codigo": "FRE174",
+  "buenas": [],
+  "malas": [
+   1
+  ],
+  "repetidas": [],
+  "motivo": "Muestra dos envases juntos (45 ml y 280 ml); no es la unidad sola de 280 ml."
+ },
+ "FRE175": {
+  "codigo": "FRE175",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "FRE187": {
+  "codigo": "FRE187",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE190": {
+  "codigo": "FRE190",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE191": {
+  "codigo": "FRE191",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE196": {
+  "codigo": "FRE196",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE197": {
+  "codigo": "FRE197",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE198": {
+  "codigo": "FRE198",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE205": {
+  "codigo": "FRE205",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE208": {
+  "codigo": "FRE208",
+  "buenas": [
+   1
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [],
+  "motivo": "La 2 es otra etiqueta: sin marca, dice Gastrointestinales y no Gastroduodenales."
+ },
+ "FRE209": {
+  "codigo": "FRE209",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "FRE210": {
+  "codigo": "FRE210",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE219": {
+  "codigo": "FRE219",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE220": {
+  "codigo": "FRE220",
+  "buenas": [
+   1
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [],
+  "motivo": "La 2 es otra variante: gomitas y tapa naranja, sabor naranja; el frente es cereza."
+ },
+ "FRE221": {
+  "codigo": "FRE221",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE223": {
+  "codigo": "FRE223",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE224": {
+  "codigo": "FRE224",
+  "buenas": [
+   1
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [],
+  "motivo": "La 2 es un cartel de solo texto sin marca ni contenido."
+ },
+ "FRE228": {
+  "codigo": "FRE228",
+  "buenas": [
+   1
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [],
+  "motivo": "La 2 lista coco, almendra, vitamina E y aroma; el frente dice sin aditivos ni fragancia y solo ricino."
+ },
+ "FRE229": {
+  "codigo": "FRE229",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE230": {
+  "codigo": "FRE230",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE239": {
+  "codigo": "FRE239",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE240": {
+  "codigo": "FRE240",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE241": {
+  "codigo": "FRE241",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE242": {
+  "codigo": "FRE242",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE243": {
+  "codigo": "FRE243",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE244": {
+  "codigo": "FRE244",
+  "buenas": [],
+  "malas": [
+   1,
+   2
+  ],
+  "repetidas": [],
+  "motivo": "Las etiquetas imprimen 50 CAPSULAS (con sello promocional de 100) y bodega pide 100; la 1 ademas tiene marca de agua. Confirmar presentacion fisica."
+ },
+ "FRE247": {
+  "codigo": "FRE247",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE250": {
+  "codigo": "FRE250",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FUN002": {
+  "codigo": "FUN002",
+  "buenas": [
+   1,
+   3
+  ],
+  "malas": [
+   5
+  ],
+  "repetidas": [
+   2,
+   4
+  ],
+  "motivo": "La 5 es otro envase (frasco blanco con sello Nueva imagen) frente al gotero ambar; confirmar cual se despacha."
+ },
+ "FUN003": {
+  "codigo": "FUN003",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "FUN013": {
+  "codigo": "FUN013",
+  "buenas": [
+   3,
+   4
+  ],
+  "malas": [
+   5
+  ],
+  "repetidas": [
+   1,
+   2,
+   6
+  ],
+  "motivo": "La 5 es el envase y etiqueta anteriores (frasco blanco)."
+ },
+ "FUN016": {
+  "codigo": "FUN016",
+  "buenas": [
+   1
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [
+   3
+  ],
+  "motivo": "La 2 es un cartel de solo texto. La 1 lleva sello Nueva imagen superpuesto."
+ },
+ "FUN023": {
+  "codigo": "FUN023",
+  "buenas": [
+   5,
+   4,
+   3
+  ],
+  "malas": [
+   2,
+   6
+  ],
+  "repetidas": [
+   1
+  ],
+  "motivo": "La 2 es caja sin sello Imported (otra version); la 6 es montaje de dos cajas y blisters."
+ },
+ "FUN040": {
+  "codigo": "FUN040",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FUN041": {
+  "codigo": "FUN041",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "FUN043": {
+  "codigo": "FUN043",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FUN048": {
+  "codigo": "FUN048",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FUN049": {
+  "codigo": "FUN049",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FUN055": {
+  "codigo": "FUN055",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FUN056": {
+  "codigo": "FUN056",
+  "buenas": [
+   1,
+   3
+  ],
+  "malas": [
+   2,
+   4
+  ],
+  "repetidas": [],
+  "motivo": "La 2 es Control Apetito; la 4 es escena que parece generada por IA."
+ },
+ "FUN062": {
+  "codigo": "FUN062",
+  "buenas": [
+   1,
+   3,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FUN063": {
+  "codigo": "FUN063",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FUN075": {
+  "codigo": "FUN075",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FUN078": {
+  "codigo": "FUN078",
+  "buenas": [
+   1,
+   3,
+   4,
+   5
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [],
+  "motivo": "La 2 es escena retocada o de IA con texto FORMULA ORIGINAL que no esta en las otras cajas."
+ },
+ "FUN082": {
+  "codigo": "FUN082",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FUN083": {
+  "codigo": "FUN083",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "HTY018": {
+  "codigo": "HTY018",
+  "buenas": [
+   1,
+   2,
+   3
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "HTY019": {
+  "codigo": "HTY019",
+  "buenas": [
+   1,
+   2,
+   3
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "HTY021": {
+  "codigo": "HTY021",
+  "buenas": [
+   1,
+   3
+  ],
+  "malas": [],
+  "repetidas": [
+   2,
+   4
+  ],
+  "motivo": ""
+ },
+ "HTY025": {
+  "codigo": "HTY025",
+  "buenas": [
+   4,
+   6,
+   5
+  ],
+  "malas": [
+   1
+  ],
+  "repetidas": [
+   2,
+   3
+  ],
+  "motivo": "La 1 es un lateral de caja donde no se lee el nombre del producto."
+ },
+ "BOT079": {
+  "codigo": "BOT079",
+  "buenas": [
+   2
+  ],
+  "malas": [],
+  "repetidas": [
+   1
+  ],
+  "motivo": ""
+ },
+ "BOT085": {
+  "codigo": "BOT085",
+  "buenas": [
+   3,
+   1,
+   4,
+   5
+  ],
+  "malas": [
+   6
+  ],
+  "repetidas": [
+   2
+  ],
+  "motivo": "6: escena de ambientación que parece generada o retocada con IA; el rótulo cambia \"Diurético\" por \"Diente de León\"."
+ },
+ "BOT087": {
+  "codigo": "BOT087",
+  "buenas": [
+   1
+  ],
+  "malas": [
+   3
+  ],
+  "repetidas": [
+   2
+  ],
+  "motivo": "3: texto del envase deformado (marca del laboratorio y \"cápsulas duras\" ilegibles), reescalado con IA."
+ },
+ "FIT001": {
+  "codigo": "FIT001",
+  "buenas": [
+   2
+  ],
+  "malas": [],
+  "repetidas": [
+   1
+  ],
+  "motivo": ""
+ },
+ "FIT005": {
+  "codigo": "FIT005",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FIT006": {
+  "codigo": "FIT006",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "FIT008": {
+  "codigo": "FIT008",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FIT010": {
+  "codigo": "FIT010",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "FIT012": {
+  "codigo": "FIT012",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FIT013": {
+  "codigo": "FIT013",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "FIT014": {
+  "codigo": "FIT014",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FIT015": {
+  "codigo": "FIT015",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FIT022": {
+  "codigo": "FIT022",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FIT026": {
+  "codigo": "FIT026",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FIT028": {
+  "codigo": "FIT028",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE004": {
+  "codigo": "FRE004",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE007": {
+  "codigo": "FRE007",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE008": {
+  "codigo": "FRE008",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "FRE011": {
+  "codigo": "FRE011",
+  "buenas": [
+   2
+  ],
+  "malas": [
+   1
+  ],
+  "repetidas": [],
+  "motivo": "1: pie de etiqueta dice \"Natural Products\"; no se lee Natural Freshly."
+ },
+ "FRE012": {
+  "codigo": "FRE012",
+  "buenas": [
+   2
+  ],
+  "malas": [
+   1
+  ],
+  "repetidas": [],
+  "motivo": "1: presentación distinta (tapa naranja sin atomizador, etiqueta antigua)."
+ },
+ "FRE013": {
+  "codigo": "FRE013",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE015": {
+  "codigo": "FRE015",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE017": {
+  "codigo": "FRE017",
+  "buenas": [
+   1
+  ],
+  "malas": [
+   2
+  ],
+  "repetidas": [
+   3
+  ],
+  "motivo": "2: fondo y rótulo aparentan IA; etiqueta distinta con promesas de salud."
+ },
+ "FRE019": {
+  "codigo": "FRE019",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "FRE022": {
+  "codigo": "FRE022",
+  "buenas": [
+   1,
+   3,
+   2,
+   4
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE023": {
+  "codigo": "FRE023",
+  "buenas": [
+   1,
+   2,
+   3
+  ],
+  "malas": [
+   4
+  ],
+  "repetidas": [],
+  "motivo": "4: otra etiqueta y otra tapa; no se lee Natural Freshly."
+ },
+ "FRE028": {
+  "codigo": "FRE028",
+  "buenas": [],
+  "malas": [
+   1,
+   2,
+   3
+  ],
+  "repetidas": [],
+  "motivo": "1: etiqueta distinta (vitamina D 1250 U.I. frente a 445) sin marca ni 400 g visibles; 2 y 3: combo con un segundo frasco (Soy Protein)."
+ },
+ "FRE031": {
+  "codigo": "FRE031",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE038": {
+  "codigo": "FRE038",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE041": {
+  "codigo": "FRE041",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "FRE043": {
+  "codigo": "FRE043",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "FRE045": {
+  "codigo": "FRE045",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE047": {
+  "codigo": "FRE047",
+  "buenas": [
+   2,
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE049": {
+  "codigo": "FRE049",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE055": {
+  "codigo": "FRE055",
+  "buenas": [
+   1,
+   2,
+   3
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE056": {
+  "codigo": "FRE056",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE059": {
+  "codigo": "FRE059",
+  "buenas": [
+   4
+  ],
+  "malas": [],
+  "repetidas": [
+   1,
+   2,
+   3
+  ],
+  "motivo": ""
+ },
+ "FRE060": {
+  "codigo": "FRE060",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE061": {
+  "codigo": "FRE061",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE062": {
+  "codigo": "FRE062",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2,
+   3
+  ],
+  "motivo": ""
+ },
+ "FRE063": {
+  "codigo": "FRE063",
+  "buenas": [
+   2,
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE064": {
+  "codigo": "FRE064",
+  "buenas": [
+   1,
+   3
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "FRE066": {
+  "codigo": "FRE066",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [
+   3
+  ],
+  "motivo": ""
+ },
+ "FRE070": {
+  "codigo": "FRE070",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE071": {
+  "codigo": "FRE071",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE072": {
+  "codigo": "FRE072",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE078": {
+  "codigo": "FRE078",
+  "buenas": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE079": {
+  "codigo": "FRE079",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "FRE080": {
+  "codigo": "FRE080",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE082": {
+  "codigo": "FRE082",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE084": {
+  "codigo": "FRE084",
+  "buenas": [
+   2
+  ],
+  "malas": [
+   1
+  ],
+  "repetidas": [],
+  "motivo": "1: Finacid antiinflamatorio sin la variante ReFl (reflujo)."
+ },
+ "FRE085": {
+  "codigo": "FRE085",
+  "buenas": [
+   2
+  ],
+  "malas": [],
+  "repetidas": [
+   1
+  ],
+  "motivo": ""
+ },
+ "FRE088": {
+  "codigo": "FRE088",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE094": {
+  "codigo": "FRE094",
+  "buenas": [
+   2
+  ],
+  "malas": [
+   1
+  ],
+  "repetidas": [],
+  "motivo": "1: etiqueta anterior, sin Psyllium; no coincide con la presentación actual de la foto 2."
+ },
+ "FRE115": {
+  "codigo": "FRE115",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [
+   2
+  ],
+  "motivo": ""
+ },
+ "FRE117": {
+  "codigo": "FRE117",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE119": {
+  "codigo": "FRE119",
+  "buenas": [
+   1
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE122": {
+  "codigo": "FRE122",
+  "buenas": [
+   1,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ },
+ "FRE128": {
+  "codigo": "FRE128",
+  "buenas": [
+   2
+  ],
+  "malas": [
+   1
+  ],
+  "repetidas": [],
+  "motivo": "1: un solo sobre de 15 g, no la caja x24."
+ },
+ "FRE130": {
+  "codigo": "FRE130",
+  "buenas": [
+   1,
+   3,
+   2
+  ],
+  "malas": [],
+  "repetidas": [],
+  "motivo": ""
+ }
+}

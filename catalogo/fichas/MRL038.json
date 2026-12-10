@@ -1,0 +1,34 @@
+{
+  "codigo": "MRL038",
+  "nombre": "Actea Racemosa 3D Mineralin Gotas 30 ml",
+  "presentacion": "Frasco en gotas x 30 ml",
+  "tipo": "medicamento",
+  "registro": "",
+  "descripcion": "Actea (Actaea racemosa 3D) de Mineralin: medicamento homeopático simple en gotas.\nPresentación: frasco en gotas de 30 ml.\nComposición: extracto de Actaea racemosa, planta conocida también como Cimicifuga racemosa o black cohosh.\nModo de uso: tomar 10 gotas en un pocillo con agua, 3 veces al día, preferiblemente antes de las comidas o según indicación profesional.\nCondición de venta indicada por el laboratorio: venta libre.\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://drogueriaverdeynatural.com/tienda/actaea-racemosa-mineralin/",
+    "https://naturistaacosta.com/producto/actaea-racemosa-3d-medicamento-homeopatico-simple-x-30ml-mineralin/",
+    "https://tu.mineralin.com.co/producto/actaea-30-ml/",
+    "https://misnaturales.com/tienda/actea-actaea-racemosa-30-ml-mineralin-2/",
+    "https://misnaturales.com/tienda/actea-actaea-racemosa-30-ml-mineralin/",
+    "https://vidanut.com/producto/actea-30-ml-mineralin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2026/04/Actaea-Racemosa-3D-Medicamento-Homeopatico-simple-x-30ml-Mineralin-0.png",
+      "pagina": "https://naturistaacosta.com/producto/actaea-racemosa-3d-medicamento-homeopatico-simple-x-30ml-mineralin/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://tu.mineralin.com.co/wp-content/uploads/2024/03/ACTEA.png",
+      "pagina": "https://tu.mineralin.com.co/producto/actaea-30-ml/"
+    }
+  ],
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11,
+  "estado": "revisar",
+  "nota": "desde catálogo (workflow) | fotos: Hay dos productos: 'Actea Esencia Floral' (1, 2) y 'Actaea Racemosa 3D' homeopático (3). Se eligió el que coincide literal con bodega, pero la ficha dice Racemosa 3D: confirmar."
+}

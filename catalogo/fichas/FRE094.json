@@ -1,0 +1,32 @@
+{
+  "codigo": "FRE094",
+  "nombre": "Fybofort Complex Forte con Prebióticos Natural Freshly 400 g",
+  "presentacion": "Tarro x 400 g",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Fybofort Complex Forte con Prebióticos, de Natural Freshly, es un alimento a base de salvado de trigo, avena y linaza, con fibra de manzana, trigo, naranja y avena, sabor naranja.\nPresentación: tarro por 400 g.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://misnaturales.com/tienda/fybofort-complex-forte-prebioticos-400-gr-natural-freshly/",
+    "https://molinatural.com/producto/fybofort-complex-forte-con-prebioticos-400-gr-natural-freshly/",
+    "https://naturlinecolombia.com.co/inicio/1034-fybofort-complex-forte-con-prebioticos-natural-freshly-envios-a-colombia-tarro400-gr.html"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0636-fybofort-complex-forte-400-gramos-natural-freshly-1-tarro-misnaturales-tienda-naturista-medellin-colombia.jpg",
+      "pagina": "https://misnaturales.com/tienda/fybofort-complex-forte-prebioticos-400-gr-natural-freshly/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://molinatural.com/wp-content/uploads/2021/02/Agregar-un-titulo-7-1.png",
+      "pagina": "https://molinatural.com/producto/fybofort-complex-forte-con-prebioticos-400-gr-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 11,
+  "ancho_cm": 11,
+  "alto_cm": 16,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

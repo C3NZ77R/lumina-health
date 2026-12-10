@@ -1,0 +1,34 @@
+{
+  "codigo": "HTY073",
+  "nombre": "Prover Healthy America x 60 cápsulas blandas",
+  "presentacion": "60 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Suplemento dietario en cápsulas blandas Prover de la marca Healthy America.\nPresentación: 60 cápsulas blandas.\nComposición por cápsula: vitamina C 50 mg; zinc 5 mg; fruto de arándano europeo 60 mg; luteína 9 mg; licopeno de tomate 5 mg; manzana en polvo (10% quercetina) 25 mg; fruto de Citrus aurantium (80% bioflavonoides cítricos) 50 mg; L-taurina 50 mg; betacaroteno 3 mg. También contiene zeaxantina.\nModo de uso: solo adultos. Tomar 2 cápsulas al día con la comida principal. No consumir dentro de la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\nAdvertencias: No consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/prover-60-capsules"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/2046_1_PROVER_60_CAPSULES.jpg",
+      "pagina": "https://healthy-america.com.co/products/prover-60-capsules"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/2046_2_PROVER_60_CAPSULES.jpg",
+      "pagina": "https://healthy-america.com.co/products/prover-60-capsules"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/2046_3_PROVER_60_CAPSULES.jpg",
+      "pagina": "https://healthy-america.com.co/products/prover-60-capsules"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

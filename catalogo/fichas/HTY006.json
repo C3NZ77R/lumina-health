@@ -1,0 +1,37 @@
+{
+  "codigo": "HTY006",
+  "nombre": "Belly Cuts Healthy America x 60 Softgels",
+  "presentacion": "Frasco x 60 softgels",
+  "tipo": "suplemento",
+  "registro": "SD2026-0002923-R1",
+  "descripcion": "Belly Cuts es un suplemento dietario en cápsulas blandas (softgels) de la marca Healthy America, a base de café verde, frambuesa, ácido linoleico conjugado, cromo y lecitina de soya.\n\nPresentación: frasco por 60 cápsulas blandas (30 porciones de 2 cápsulas).\n\nContenido por porción de 2 cápsulas blandas, según la tabla de información nutricional: grano de café verde (Coffea robusta) 800 mg; frambuesa (Rubus arcticus) 100 mg; ácido linoleico conjugado al 80 % (CLA) 800 mg; cromo (como picolinato de cromo) 200 mcg; fosfatidilcolina (de lecitina de soya) 40 mg; lecitina de soya 40 mg.\n\nModo de uso: adultos solamente. Tomar dos (2) cápsulas blandas al día con una comida principal. No tomar este suplemento dentro de la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\n\nAdvertencias: no consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2026-0002923-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://supermercadonaturista.com/belly-cuts-healthy-america-199.html",
+    "https://supermercadonaturista.com/3251/belly-cuts-healthy-america.jpg",
+    "https://www.falabella.com.co/falabella-co/product/129196146/Belly-Cuts-Healthy-America-X60/129196147",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20058096"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://acdn-us.mitiendanube.com/stores/232/602/products/belly-cuts1-e8c40bc55899d12c4515384285593939-1024-1024.webp",
+      "pagina": "https://natural-store.com.co/productos/belly-cuts-cafe-verde-cla-ketones-x60-softgels"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://supermercadonaturista.com/3251/belly-cuts-healthy-america.jpg",
+      "pagina": "https://supermercadonaturista.com/belly-cuts-healthy-america-199.html"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://supermercadonaturista.com/1831/belly-cuts-healthy-america.jpg",
+      "pagina": "https://supermercadonaturista.com/belly-cuts-healthy-america-199.html"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "No está en el sitio oficial (healthy-america.com.co). Composición leída de la foto de la tabla nutricional (imagen 2) y coincide con Falabella; modo de uso igual en Falabella y Supermercado Naturista. Las páginas citan el registro anterior SD2013-0002923 (hoy renovado -R1). Imagen 1 es .webp en origen (guardada como jpg)."
+}

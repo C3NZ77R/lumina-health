@@ -1,0 +1,18 @@
+{
+  "codigo": "LIS033",
+  "nombre": "Shampoo Mano de Res x 425 ml",
+  "presentacion": "Frasco x 425 ml",
+  "tipo": "cosmetico",
+  "registro": "NSOC36202-97CO",
+  "descripcion": "Shampoo libre de sal con aceite de mano de res y vitamina E, línea Mano de Res. Cosmético de la marca Lissia (Beauty Line from Lissia, Laboratorios Lissia).\nPresentación: 425 ml.\nSegún el fabricante, limpia el cabello y lo deja visiblemente más sano, con gran brillo y sedosidad.\nModo de uso: colócalo en la mano, aplícalo sobre el cabello húmedo, masajea suavemente y luego enjuaga. Repite si es necesario.\nNotificación sanitaria INVIMA: NSOC36202-97CO",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/shampoo-con-aceite-mano-de-res/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "ficha_lista",
+  "nota": ""
+}

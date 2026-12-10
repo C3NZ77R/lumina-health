@@ -1,0 +1,18 @@
+{
+  "codigo": "LED019",
+  "nombre": "Emulsión Ledmar Tropical x 250 ml",
+  "presentacion": "Frasco x 250 ml",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Emulsión de Ledmar, sabor tropical.\nPresentación: 250 ml.\nSegún la fuente, aporta vitaminas A y D, calcio y fósforo.\nProducto de la marca Ledmar. Consulte la etiqueta del envase para la dosis y el modo de uso.",
+  "fuentes_descripcion": [
+    "https://vidanut.com/producto/emilsion-250gr/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.4,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 17,
+  "estado": "ficha_lista",
+  "nota": "sin dosis ni modo de uso; indicaciones de la tienda omitidas; sabor tropical viene de la tienda (bodega no lo dice); registro sin verificar"
+}

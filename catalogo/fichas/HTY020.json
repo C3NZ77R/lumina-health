@@ -1,0 +1,45 @@
+{
+  "codigo": "HTY020",
+  "nombre": "Collagen & Biotin Complex Healthy America x 60 softgels",
+  "presentacion": "60 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Suplemento dietario en cápsulas blandas Collagen & Biotin Complex de la marca Healthy America.\nPresentación: 60 cápsulas blandas.\nComposición por cápsula: vitamina A 5.000 UI; vitamina C 120 mg; vitamina D3 200 UI; vitamina E 30 UI; riboflavina 1,70 mg; tiamina 1,50 mg; niacina 20 mg; ácido fólico 200 mcg; biotina 900 mcg; ácido pantoténico 20 mg; calcio (carbonato) 100 mg; calcio (fosfato dibásico) 100 mg; fósforo 77,35 mg; zinc 15 mg; boro 1 mg; L-cisteína 100 mg; L-glutatión 50 mg; L-metionina 50 mg; aceite de salvado de arroz 100 mg; extracto de crestas de gallo 200 mg; colágeno hidrolizado porcino y marino 200 mg; extracto de hojas de té verde 10 mg.\nModo de uso: solo adultos. Tomar 1 cápsula blanda al día con una comida principal. No tomar durante la primera hora de tomar medicamentos. No exceder la porción recomendada.\nAdvertencias: No consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/collagen-biotin-complex-60-softgels",
+    "https://secure.carulla.com/collagen-y-biotin-complex-60-soft-2263/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/2045-COLLAGEN_BIOTIN_COMPLEX_60S.jpg",
+      "pagina": "https://healthy-america.com.co/products/collagen-biotin-complex-60-softgels"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/2045-COLLAGEN_BIOTIN_COMPLEX_60S_POSTERIOR.jpg",
+      "pagina": "https://healthy-america.com.co/products/collagen-biotin-complex-60-softgels"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/2045-COLLAGEN_BIOTIN_COMPLEX_60S_VOLANDO2.jpg",
+      "pagina": "https://healthy-america.com.co/products/collagen-biotin-complex-60-softgels"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/2045-3_COLLAGEN_BIOTIN_COMPLEX_60_CAPSULAS_BLANDAS.jpg",
+      "pagina": "https://healthy-america.com.co/products/collagen-biotin-complex-60-softgels"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/25718923/Collagen-y-Biotin-Complex-60-Soft-1591047_a.jpg",
+      "pagina": "https://secure.carulla.com/collagen-y-biotin-complex-60-soft-2263/p"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

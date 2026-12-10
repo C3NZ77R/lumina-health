@@ -1,0 +1,2378 @@
+[
+ {
+  "codigo": "SIS084",
+  "bodega": "COLOSTRUM 1000MG X90 SOF N.S",
+  "laboratorio": "Natural System",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Colostrum 1000 mg x 90 Softgels",
+    "url": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-colostrum-1-000-mg-90-softgels-mns/",
+    "n_imagenes": 3,
+    "archivos": [
+     "Colostrum-1000-mg-x-90-Softgels-vista-frontal.webp",
+     "Colostrum-1000-mg-x-90-Softgels-vista-posterior.webp",
+     "Colostrum-1000-mg-x-90-SoftgelsI-infografia.webp"
+    ],
+    "texto": "REGISTRO INVIMA: SD2014-0003150\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.",
+    "registros": [
+     {
+      "registro": "SD2014-0003150",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "CLA 1000 mg x 90 Softgels",
+    "url": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-cla-1000-mg-90-softgels-mns/",
+    "n_imagenes": 3,
+    "archivos": [
+     "CLA-1000-mg-x-90-Softgels-vista-frontal.webp",
+     "Calcium-600-Vitamin-D-x-100-Softgels-vista-posterior.webp",
+     "CLA-1000-mg-x-90-Softgels-infografia.webp"
+    ],
+    "texto": "REGISTRO INVIMA: SD2013-0003020\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.",
+    "registros": [
+     {
+      "registro": "SD2013-0003020",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Colostro 1000 Mg 90 Capsulas",
+    "url": "https://secure.carulla.com/colostro-1000-mg-90-capsulas-105582838-mp/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "colostro-1000-mg-90-capsulas.jpg",
+     "colostro-1000-mg-90-capsulas.jpg"
+    ],
+    "texto": "Descripción\n El Calostro es un coadyuvante para mantener y fortalecer el sistema inmunológico, proteger la salud intestinal y proporcionar una nutrición concentrada.\n También proporciona energía para aquellos que sufren de agotamiento y cansancio.\n Servicios:90.\n Presentación:90 Capsulas.\n Laboratorio: Natural System.\n Inmunidad, energía y recuperación con respaldo natural.\n El Calostro Bovino de Natural Systems es un suplemento dietario de alta pureza, formulado para adultos que desean fortalecer su sistema inmunológico y apoyar procesos de recuperación y regeneración del organismo. Cada cápsula blanda contiene 1.000 mg de calostro bovino, una sustancia biológicamente activa rica en factores de crecimiento, inmunoglobulinas y compuestos bioactivos que promueven el equilibrio y la vitalidad general.\n ✅ Beneficios clave:\n Fortalece el sistema inmunológico de forma natural.\n Apoya la regeneración de tejidos y el sistema nervioso.\n Puede mejorar la energía, vitalidad y recuperación física.\n Aporta propiedades antimicrobianas, antioxidantes y antiinflamatorias.\n Uso potencial en prevención de afecciones como osteoporosis, artritis y desgaste celular.\n El calostro es la primera sustancia producida por las glándulas mamarias de los mamíferos, diseñada para transferir inmunidad pasiva al recién nacido. Su riqueza en factores de crecimiento y defensas naturales lo convierte en un aliado clave para el bienestar adulto.\n Composición por cápsula blanda:\n Calostro bovino: 1.000 mg\n Otros ingredientes: Aceite de girasol, aceite de cártamo, gelatina vegetal, glicerina, agua purificada.\n Modo de uso sugerido: Tomar 1 cápsula blanda en la mañana y 1 cápsula en la noche, preferiblemente con las comidas principales. No exceder la dosis recomendada.\n ¿A quién está dirigido?\n Adultos que ",
+    "registros": [
+     {
+      "registro": "SD2014-0003150",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "VITAMINA C 1000 MG + RH",
+    "url": "https://www.larebajavirtual.com/vitamina-c-1000-mg-rh-156118/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "VITAMINA-C-1000-MG---RH_F.png"
+    ],
+    "texto": "VITAMINA C 1000 MG + RH",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "SIS085",
+  "bodega": "CARDO MARIANO 2D X250 ML N.S",
+  "laboratorio": "Natural System",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.67,
+    "titulo": "Esencia Floral Cardo Mariano Boldo 250 ml",
+    "url": "https://tienda.sistemanatural.com/producto/esencia-floral-cardo-mariano-boldo-250-ml-mns/",
+    "n_imagenes": 3,
+    "archivos": [
+     "Cardo-mariano-boldo-esencia-floral-250-ml-vista-frontal.webp",
+     "Cardo-mariano-boldo-esencia-floral-250-ml-vista-posterior.webp",
+     "Cardo-mariano-boldo-esencia-floral-250-ml-Infografia.webp"
+    ],
+    "texto": "CERTIFICACIÓN INVIMA 2024038317\n Coadyuvante, puede acompañar procesos de equilibrio digestivo y hepático. Elaborada a partir de cardo mariano y boldo mediante métodos tradicionales.\n LA ESENCIA FLORAL NO REQUIERE DE REGISTRO SANITARIO. SE OTORGA CERTIFICADO DE NO OBLIGATORIEDAD.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "SIS086",
+  "bodega": "L GLUTAMINA 1000MG X60 SOF N.S",
+  "laboratorio": "Natural System",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "L-Glutamina 1000 mg x 60 Softgels",
+    "url": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-l-glutamina-1000-mg-60-softgels-mns/",
+    "n_imagenes": 4,
+    "archivos": [
+     "L-Glutamina-1000-mg-x-60-Softgels-producto-natural-MNS.jpg",
+     "L-Glutamina-1000-mg-x-60-Softgels-etiqueta-MNS.jpg",
+     "L-Glutamina-1000-mg-x-60-Softgels-2.jpg",
+     "L-Glutamina-1000-mg-x-60-Softgels.jpg"
+    ],
+    "texto": "REGISTRO INVIMA: SD2015-0003450\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.",
+    "registros": [
+     {
+      "registro": "SD2015-0003450",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.67,
+    "titulo": "L-Arginina 1000 mg x 60 Softgels",
+    "url": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-l-arginina-1-000-mg-60-softgels-mns/",
+    "n_imagenes": 1,
+    "archivos": [
+     "L-Arginina-1000-mg-x-60-Softgels-producto-natural-MNS.jpg"
+    ],
+    "texto": "REGISTRO INVIMA: SD2014-0003417\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.",
+    "registros": [
+     {
+      "registro": "SD2014-0003417",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.67,
+    "titulo": "L Arginina 1000Mg 60 Capsulas",
+    "url": "https://secure.carulla.com/l-arginina-1000mg-60-capsulas-105582836-mp/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "l-arginina-1000mg-60-capsulas.jpg"
+    ],
+    "texto": "L-ARGININA 1000 MG – NATURAL SYSTEMS\n Descripción\n Suplemento dietario elaborado a base de L-Arginina, un aminoácido que participa en la síntesis de proteínas y es precursor del óxido nítrico, una molécula involucrada en la regulación del flujo sanguíneo. Es una alternativa para complementar la alimentación de personas que realizan actividad física y buscan apoyar su rendimiento y bienestar muscular.\n ¿Para qué sirve?\n Participa en la producción de óxido nítrico en el organismo.\n Contribuye a los procesos relacionados con la circulación sanguínea.\n Participa en la síntesis de proteínas.\n Complementa los requerimientos de aminoácidos de la alimentación.\n Puede formar parte de una rutina de nutrición deportiva.\n Características:\n Marca: Millenium Natural Systems.\n Ingrediente principal: L-Arginina.\n Concentración: 1.000 mg por cápsula blanda.\n Presentación: 60 o 100 softgels, según referencia.\n Registro INVIMA: SD2014-0003417.\n Modo de uso: Para adultos, consumir 1 cápsula blanda al día, preferiblemente con alimentos, siguiendo las indicaciones del fabricante.\n Advertencias: Este producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada. No consumir durante el embarazo o la lactancia. Mantener fuera del alcance de los niños. Puede causar hipersensibilidad a alguno de sus componentes.",
+    "registros": [
+     {
+      "registro": "SD2014-0003417",
+      "oficial": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "SIS088",
+  "bodega": "VITAMIN A PLUS VITAMIN E X100 SOF N.S",
+  "laboratorio": "Natural System",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Vitamin A Plus Vitamin E x 100 Softgels",
+    "url": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-vitamin-a-plus-vitamin-e-100-softgels-mns/",
+    "n_imagenes": 2,
+    "archivos": [
+     "Vitamin-A-Plus-Vitamin-E-x-100-Softgels-producto-natural-MNS.jpg",
+     "Vitamin-A-Plus-Vitamin-E-x-100-Softgels-etiqueta-MNS.jpg"
+    ],
+    "texto": "REGISTRO INVIMA: SD2013-0003038\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.",
+    "registros": [
+     {
+      "registro": "SD2013-0003038",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.67,
+    "titulo": "Cal Mag Zinc Plus Vitamin D x 100 Softgels",
+    "url": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-cal-mag-zinc-plus-vitamina-d-100-softgels-mns/",
+    "n_imagenes": 3,
+    "archivos": [
+     "Cal-Mag-Zinc-Plus-Vitamin-D-x-100-Softgels-vista-frontal.webp",
+     "Cal-Mag-Zinc-Plus-Vitamin-D-x-100-Softgels-vista-posterior.webp",
+     "Cal-Mag-Zinc-Plus-Vitamin-D-x-100-SoftgelsI-infografia.webp"
+    ],
+    "texto": "REGISTRO INVIMA: SD2014-0003152\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.",
+    "registros": [
+     {
+      "registro": "SD2014-0003152",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.67,
+    "titulo": "Vitamin D3 Plus 2000 UI Magnesium x 100 Softgels",
+    "url": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-vitamin-d3-plus-2000-iu-magnesium-100-softgels-mns/",
+    "n_imagenes": 3,
+    "archivos": [
+     "Vitamin-D3-Plus-2000-UI-Magnesium-x-100-Softgels-vista-frontal.webp",
+     "Vitamin-D3-Plus-2000-UI-Magnesium-x-100-Softgels-vista-posterior.webp",
+     "Vitamin-D3-Plus-2000-UI-Magnesium-x-100-Softgels-infografiawebp.webp"
+    ],
+    "texto": "REGISTRO INVIMA: SD2014-0003102\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.",
+    "registros": [
+     {
+      "registro": "SD2014-0003102",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.67,
+    "titulo": "Vitamin E 400 UI + Zinc x 100 Softgels",
+    "url": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-vitamin-e-400-ui-zinc-100-softgels-mns/",
+    "n_imagenes": 3,
+    "archivos": [
+     "Vitamin-E-400-UI-Zinc-x-100-Softgels-vista-frontal.webp",
+     "Vitamin-E-400-UI-Zinc-x-100-Softgels-vista-posterior.webp",
+     "Vitamin-E-400-UI-Zinc-x-100-Softgels-infografia.webp"
+    ],
+    "texto": "REGISTRO INVIMA: SD2016-000770-R1\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.",
+    "registros": [
+     {
+      "registro": "SD2016-000770-R1",
+      "oficial": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "SIS090",
+  "bodega": "BCAA 750MG X120 SOF N.S",
+  "laboratorio": "Natural System",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "BCAA 750 mg x 120 Softgels",
+    "url": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-bcaa-750-mg-120-softgels-mns/",
+    "n_imagenes": 3,
+    "archivos": [
+     "BCAA-750-mg-x-120-Softgels-vista-frontal.webp",
+     "BCAA-750-mg-x-120-Softgels-vista-posterior.webp",
+     "BCAA-750-mg-x-120-Softgels-infografia.webp"
+    ],
+    "texto": "REGISTRO INVIMA: SD2013-0003089\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.",
+    "registros": [
+     {
+      "registro": "SD2013-0003089",
+      "oficial": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "SIS091",
+  "bodega": "BETACAROTENO 7500UI X100 SOF N.S",
+  "laboratorio": "Natural System",
+  "invima": {
+   "estado": "con",
+   "registro": "SD2019-0000679-R1",
+   "tipo": "suplemento",
+   "nota": "número publicado en farmatodo y confirmado vigente en datos abiertos INVIMA"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Betacaroteno 7500 UI x 100 Softgels",
+    "url": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-betacaroteno-7500-ui-100-softgels-mns/",
+    "n_imagenes": 3,
+    "archivos": [
+     "Betacaroteno-7500-UI-x-100-Softgels-vista-frontal.webp",
+     "Betacaroteno-7500-UI-x-100-Softgels-vista-posterior.webp",
+     "Betacaroteno-7500-UI-x-100-Softgels-infografia.webp"
+    ],
+    "texto": "REGISTRO INVIMA: SD2019-0000679-R1\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.",
+    "registros": [
+     {
+      "registro": "SD2019-0000679-R1",
+      "oficial": {
+       "producto": "BETACAROTENO 7500 U.I (LINEA DE COMERCIALIZACIÓN:  MILLENIUM NATURAL SYSTEMS)  Y NF BETACAROTENO 7500 U.I LINEA DE COMERCIALIZACIÓN NUTRIFIT)",
+       "titular": "NATURAL SYSTEMS INTERNATIONAL S.A.",
+       "estado_invima": "Vigente",
+       "vence": "2029-05-15",
+       "presentacion": "ENVASE DE KODAPACK PET COPOLYESTER 9921 COLORES AZUL Y BLANCO FRASCOS DE 150 CC Y 200 CC CON CAPACIDAD PARA 30/60 SOFTGELS CON TAPA DE SEGURIDAD EN HG DE BISAGRA EN POLIETILENO DE BAJA DENSIDAD LDPE COLOR BLANCA LINER METALIZADO FRASCOS DE 250 CC",
+       "expediente": "19987618"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Betacaroteno 7.500 Ui X 100 Soft Natural Systems",
+    "url": "https://secure.carulla.com/betacaroteno-7500-ui-x-100-soft-natural-systems-105546368-mp/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "betacaroteno-7500-ui-x-100-soft-natural-systems.jpg",
+     "betacaroteno-7500-ui-x-100-soft-natural-systems.jpg",
+     "betacaroteno-7500-ui-x-100-soft-natural-systems.jpg"
+    ],
+    "texto": "Es un suplemento dietario que aporta provitamina A, la cual el organismo convierte según sus necesidades y que es útil para el mantenimiento de una visión normal y el cuidado de la retina.\n Actua como antioxidante ayudando a proteger a las células frente al daño causado por el estrés oxidativo y los radicales libres\n Registro Invima: SD2019-0000679-R1\n Es un suplemento dietario, no un medicamento y no reemplaza una alimentación equilibrada. No se recomienda su consumo durante el embarazo y la lactancia.",
+    "registros": [
+     {
+      "registro": "SD2019-0000679-R1",
+      "oficial": {
+       "producto": "BETACAROTENO 7500 U.I (LINEA DE COMERCIALIZACIÓN:  MILLENIUM NATURAL SYSTEMS)  Y NF BETACAROTENO 7500 U.I LINEA DE COMERCIALIZACIÓN NUTRIFIT)",
+       "titular": "NATURAL SYSTEMS INTERNATIONAL S.A.",
+       "estado_invima": "Vigente",
+       "vence": "2029-05-15",
+       "presentacion": "ENVASE DE KODAPACK PET COPOLYESTER 9921 COLORES AZUL Y BLANCO FRASCOS DE 150 CC Y 200 CC CON CAPACIDAD PARA 30/60 SOFTGELS CON TAPA DE SEGURIDAD EN HG DE BISAGRA EN POLIETILENO DE BAJA DENSIDAD LDPE COLOR BLANCA LINER METALIZADO FRASCOS DE 250 CC",
+       "expediente": "19987618"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "SIS093",
+  "bodega": "ISOLATE WHEY PROTEIN X3 LB N.S",
+  "laboratorio": "Natural System",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.75,
+    "titulo": "Isolate Whey Protein Sabor Chocolate  x 3 Lbs",
+    "url": "https://tienda.sistemanatural.com/producto/isolate-whey-protein-sabor-chocolate-x-3-lbs-mns/",
+    "n_imagenes": 2,
+    "archivos": [
+     "Isolate-Whey-Protein-Chocolate-3-Lbs-producto-natural-MNS-1.jpg",
+     "Isolate-Whey-Protein-Sabor-Chocoate-x-3-Lbs-atras.jpg"
+    ],
+    "texto": "REGISTRO INVIMA: RSA-003202-2017\n Mezcla en polvo a base de proteína aislada de suero con CLA, vitaminas, minerales y aminoácidos para preparar bebida. \n CARACTERÍSTICAS \n 30 gramos de Proteína \n 27 Servicios \n Libre de gluten, soya y sodio \n No-GMO",
+    "registros": [
+     {
+      "registro": "RSA-003202-2017",
+      "oficial": {
+       "producto": "MEZCLA EN POLVO A BASE DE PROTEINA AISLADA DE SUERO CON CLA, VITAMINAS, MINERALES Y AMINOACIDOS(L-GLUTAMINA, L-LEUCINA, L-ISOLEUCINA, L-VALINA, L-CITRULINA), PARA PREPARAR BEBIDA, SABORES A VAINILLA GOURMET, CAFÉ, CHOCOLATE.",
+       "titular": "NATURAL SYSTEMS INTERNATIONAL S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2031-10-01",
+       "presentacion": "",
+       "expediente": "20125376"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.75,
+    "titulo": "Isolate Whey Protein Sabor Café  x 3 Lbs",
+    "url": "https://tienda.sistemanatural.com/producto/alimentos-isolate-whey-protein-sabor-cafe-3-lbs-mns/",
+    "n_imagenes": 2,
+    "archivos": [
+     "Isolate-Whey-Protein-Cafe-3-Lbs-producto-natural-MNS.jpg",
+     "Isolate-Whey-Protein-Sabor-Cafe-x-3-Lbs-atras.jpg"
+    ],
+    "texto": "REGISTRO INVIMA: RSA-003202-2017\n Mezcla en polvo a base de proteína aislada de suero con CLA, vitaminas, minerales y aminoácidos para preparar bebida. \n CARACTERÍSTICAS \n 30 gramos de Proteína \n 27 Servicios \n Libre de gluten, soya y sodio \n No-GMO",
+    "registros": [
+     {
+      "registro": "RSA-003202-2017",
+      "oficial": {
+       "producto": "MEZCLA EN POLVO A BASE DE PROTEINA AISLADA DE SUERO CON CLA, VITAMINAS, MINERALES Y AMINOACIDOS(L-GLUTAMINA, L-LEUCINA, L-ISOLEUCINA, L-VALINA, L-CITRULINA), PARA PREPARAR BEBIDA, SABORES A VAINILLA GOURMET, CAFÉ, CHOCOLATE.",
+       "titular": "NATURAL SYSTEMS INTERNATIONAL S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2031-10-01",
+       "presentacion": "",
+       "expediente": "20125376"
+      }
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.75,
+    "titulo": "Isolate Whey Protein Sabor Vainilla  x 3 Lbs",
+    "url": "https://tienda.sistemanatural.com/producto/alimentos-isolate-whey-protein-sabor-vainilla-gourmet-3-lbs-mns/",
+    "n_imagenes": 2,
+    "archivos": [
+     "Isolate-Whey-Protein-Vainilla-Gourmet-3-Lbs-producto-natural-MNS-.jpg",
+     "Isolate-Whey-Protein-Sabor-Vainilla-x-3-Lbs-atras-Millenium-Natural-Systems.jpg"
+    ],
+    "texto": "REGISTRO INVIMA: RSA-003202-2017\n Mezcla en polvo a base de proteína aislada de suero con CLA, vitaminas, minerales y aminoácidos para preparar bebida. \n CARACTERÍSTICAS \n 30 gramos de Proteína \n 27 Servicios \n Libre de gluten, soya y sodio \n No-GMO",
+    "registros": [
+     {
+      "registro": "RSA-003202-2017",
+      "oficial": {
+       "producto": "MEZCLA EN POLVO A BASE DE PROTEINA AISLADA DE SUERO CON CLA, VITAMINAS, MINERALES Y AMINOACIDOS(L-GLUTAMINA, L-LEUCINA, L-ISOLEUCINA, L-VALINA, L-CITRULINA), PARA PREPARAR BEBIDA, SABORES A VAINILLA GOURMET, CAFÉ, CHOCOLATE.",
+       "titular": "NATURAL SYSTEMS INTERNATIONAL S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2031-10-01",
+       "presentacion": "",
+       "expediente": "20125376"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.75,
+    "titulo": "Isolate Whey Protein Sabor Chocolate  Sachet 50 g",
+    "url": "https://tienda.sistemanatural.com/producto/alimento-isolate-whey-protein-sabor-chocolate-sachet-50-g-mns/",
+    "n_imagenes": 2,
+    "archivos": [
+     "Isolate-Whet-Protein-Sabor-Chocolate-Sachet-50-g-producto-natural-MNS.jpg",
+     "Isolate-Whey-Protein-Sabor-Chocolate-Sachet-50-g-Tabla-Nutricional-Millenium-Nat"
+    ],
+    "texto": "REGISTRO INVIMA: RSA-003202-2017\n Mezcla en polvo a base de proteína aislada de suero con CLA, vitaminas, minerales y aminoácidos para preparar bebida. \n CARACTERÍSTICAS \n 30 gramos de Proteína \n Libre de gluten, soya y sodio \n No-GMO",
+    "registros": [
+     {
+      "registro": "RSA-003202-2017",
+      "oficial": {
+       "producto": "MEZCLA EN POLVO A BASE DE PROTEINA AISLADA DE SUERO CON CLA, VITAMINAS, MINERALES Y AMINOACIDOS(L-GLUTAMINA, L-LEUCINA, L-ISOLEUCINA, L-VALINA, L-CITRULINA), PARA PREPARAR BEBIDA, SABORES A VAINILLA GOURMET, CAFÉ, CHOCOLATE.",
+       "titular": "NATURAL SYSTEMS INTERNATIONAL S.A.S.",
+       "estado_invima": "Vigente",
+       "vence": "2031-10-01",
+       "presentacion": "",
+       "expediente": "20125376"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "SIS097",
+  "bodega": "SELENIUM 250MCG X100 SOF N.S",
+  "laboratorio": "Natural System",
+  "invima": {
+   "estado": "con",
+   "registro": "SD2026-0003037-R1",
+   "tipo": "suplemento",
+   "nota": "número publicado en farmatodo y confirmado vigente en datos abiertos INVIMA; la tienda publica SD2013-0003037; renovado como SD2026-0003037-R1"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Selenium 250 mcg x 100 Softgels",
+    "url": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-selenium-250-mcg-100-capsulas-mns/",
+    "n_imagenes": 2,
+    "archivos": [
+     "Selenium-250-mcg-x-100-Softgels-producto-natural-MNS.jpg",
+     "Selenium-250-mcg-x-100-Softgels-etiqueta-MNS.jpg"
+    ],
+    "texto": "REGISTRO INVIMA: SD2013-0003037\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.",
+    "registros": [
+     {
+      "registro": "SD2013-0003037",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Selenium 250 Mcg Natutal Systems 100 Capsulas",
+    "url": "https://secure.carulla.com/selenium-250-mcg-natutal-systems-100-capsulas-105582845-mp/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "selenium-250-mcg-natutal-systems-100-capsulas.jpg"
+    ],
+    "texto": "El Selenio mineral con capacidad antioxidante, acompañado con una alimentación saludable protege al sistema inmune, ayuda a mantener un buen estado de ánimo, contribuye al mantenimiento de las uñas y el cabello en condiciones normales.\n Servicios:100.\n Presentación:100 cápsulas.\n Laboratorio:Sistema Natural.\n El Selenio es un mineral esencial con poder antioxidante, que contribuye a proteger las células frente al daño oxidativo, fortalecer el sistema inmune y favorecer la salud cardiovascular y tiroidea.\n 🌱 Beneficios principales:\n ☘️ Potente antioxidante que ayuda a neutralizar los radicales libres.\n ☘️ Contribuye al fortalecimiento del sistema inmune.\n ☘️ Favorece el buen funcionamiento de la glándula tiroides.\n ☘️ Apoya la salud cardiovascular.\n ☘️ Promueve la salud de la piel, el cabello y las uñas.\n 🧬 Composición (por cápsula blanda):\n Selenio: 250 mcg.\n Aceite de cártamo: 50 mg.\n 💊 Modo de uso:\n Adultos: Tomar 1 cápsula blanda al día, preferiblemente con una comida.\n No consumir dentro de la hora siguiente a la ingesta de medicamentos.\n No exceda la dosis recomendada.\n ⚠️ Advertencias y recomendaciones:\n Este producto es un suplemento dietético, no es un medicamento y no reemplaza una alimentación equilibrada.\n No consumir en embarazo ni lactancia.\n Contraindicado en personas con hipersensibilidad a alguno de sus componentes.\n Si está bajo tratamiento médico o tiene una condición de salud, consulte a su médico antes de usarlo.\n Conservar en su envase original, protegido de la luz y el calor, a temperatura inferior a 30 °C.\n No lo use si falta el sello externo, está roto o dañado.\n Mantenga fuera del alcance de los niños.\n ✅ En resumen:El Selenio 250 mcg Natural Systems es un suplemento antioxidante clave para apoyar defensas, proteger el organismo contra el estrés",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Vitamin E 400 UI + Selenium x 100 Softgels",
+    "url": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-vitamin-e-400-iu-with-selenium-100-softgels-mns/",
+    "n_imagenes": 2,
+    "archivos": [
+     "Vitamin-E-400-UI-With-Selenium-x-100-Softgels-producto-natural-MNS.jpg",
+     "Vitamin-E-400-UI-Selenium-x-60-Softgels.jpg"
+    ],
+    "texto": "REGISTRO INVIMA: SD2016-0000093-R1\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.",
+    "registros": [
+     {
+      "registro": "SD2016-0000093-R1",
+      "oficial": {
+       "producto": "VITAMIN  E  400  UI WITH SELENIUM",
+       "titular": "NATURAL SYSTEMS INTERNATIONAL S.A.",
+       "estado_invima": "Vigente",
+       "vence": "2027-01-19",
+       "presentacion": "FRASCO DE KODAPACK PET COPOLYESTER 9921 AZUL CON TAPA EN HG BISAGRA DE POLIETILENO DE BAJA DENSIDAD COLOR BLANCA LINER FOAM METALIZAD X 30 60 90 100 Y 120 SOFTGELS",
+       "expediente": "19971315"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "VITAMINA E 400UI + SELENIUM",
+    "url": "https://www.larebajavirtual.com/vitamina-e-400ui-selenium-156124/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "VITAMINA-E-400UI---SELENIUM_F.png"
+    ],
+    "texto": "VITAMINA E 400UI + SELENIUM",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "SIS098",
+  "bodega": "ALPHALIP 500MG X60 SOF N.S",
+  "laboratorio": "Natural System",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Maca 500 mg + Vitamin C x 60 Cápsulas",
+    "url": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-maca-500-mg-vitamin-c-60-capsulas-mns/",
+    "n_imagenes": 4,
+    "archivos": [
+     "Maca-500-mg-Vitamin-C-x-60-Capsulas-producto-natural-MNS.jpg",
+     "Maca-500-mg-Vitamin-C-x-60-Capsulas-etiqueta-MNS.jpg",
+     "Maca-500-mg-Vitamin-C-x-60-Capsulas.jpg",
+     "Maca-500-mg-Vitamin-C-x-60-Capsulas-2-.jpg"
+    ],
+    "texto": "REGISTRO INVIMA: SD2012-0002597\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.",
+    "registros": [
+     {
+      "registro": "SD2012-0002597",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Castaño De Indias 500 mg x 60 Cápsulas",
+    "url": "https://tienda.sistemanatural.com/producto/fitoterapeuticos-castano-de-indias-500-mg-60-capsulas-mns/",
+    "n_imagenes": 3,
+    "archivos": [
+     "Castano-De-Indias-500-mg-60-Capsulas.webp",
+     "Castano-De-Indias-500-mg-60-capsulas-vista-posteriorwebp.webp",
+     "Castano-De-Indias-500-mg-60-capsulas-infografia.webp"
+    ],
+    "texto": "REGISTRO INVIMA: PFM2021-0001732-R1\nCoadyuvante en el tratamiento sintomático de venas varicosas, insuficiencia venosa crónica de las extremidades inferiores y hemorroides.\n ES UN FITOTERAPÉUTICO. NO EXCEDER SU CONSUMO. LEER INDICACIONES Y CONTRAINDICACIONES Y ADVERTENCIAS EN LA ETIQUETA. SI LOS SÍNTOMAS PERSISTEN, CONSULTAR AL MÉDICO.",
+    "registros": [
+     {
+      "registro": "PFM2021-0001732-R1",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Cáscara Sagrada 500 mg x 60 Softgels",
+    "url": "https://tienda.sistemanatural.com/producto/fitoterapeuticos-cascara-sagrada-500-mg-60-softgels-mns/",
+    "n_imagenes": 3,
+    "archivos": [
+     "Cascara-sagrada-500-mg-x-60-softgels-producto-natural-MNS.jpg",
+     "Cascara-Sagrada-500-mg-x-60-Softgels-MNS-2.jpg",
+     "Cascara-Sagrada-500-mg-x-60-Softgels-MNS-1.jpg"
+    ],
+    "texto": "REGISTRO INVIMA: PFM2015-0002481\n Laxante. Coadyuvante en el tratamiento de corta duración del estreñimiento ocasional y afecciones en las cuales se requiera una fácil evacuación intestinal con heces blandas. \n ES UN FITOTERAPÉUTICO. NO EXCEDER SU CONSUMO. LEER INDICACIONES Y CONTRAINDICACIONES Y ADVERTENCIAS EN LA ETIQUETA. SI LOS SÍNTOMAS PERSISTEN, CONSULTAR AL MÉDICO.",
+    "registros": [
+     {
+      "registro": "PFM2015-0002481",
+      "oficial": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "SIS105",
+  "bodega": "NEURO FORMULA X60 SOF N.S",
+  "laboratorio": "Natural System",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Neur Formula x 60 Softgels",
+    "url": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-neur-formula-60-softgels-mns/",
+    "n_imagenes": 4,
+    "archivos": [
+     "Neur-Formula-x-60-Softgels-producto-natural-MNS.jpg",
+     "Neur-Formula-x-60-Softgels-etiqueta-MNS.jpg",
+     "Neur-Formula-x-60-Softgels-.jpg",
+     "Neur-Formula-x-60-Softgels-2.jpg"
+    ],
+    "texto": "REGISTRO INVIMA: SD2015-0003466\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.",
+    "registros": [
+     {
+      "registro": "SD2015-0003466",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Thermogenesis Formula x 60 Cápsulas",
+    "url": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-thermogenesis-formula-60-capsulas-mns/",
+    "n_imagenes": 4,
+    "archivos": [
+     "Thermogenesis-Formula-x-60-Capsulas-producto-natural-MNS.jpg",
+     "Thermogenesis-Formula-x-60-Capsulas-etiqueta-MNS-1.jpg",
+     "Thermogenesis-Formula-x-60-Capsulas-MNS-1.jpg",
+     "Thermogenesis-Formula-x-60-Capsulas-MNS-2.jpg"
+    ],
+    "texto": "REGISTRO INVIMA: SD20180000481-R1\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Menop Formula x 60 Cápsulas",
+    "url": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-menop-formula-60-capsulas-mns/",
+    "n_imagenes": 4,
+    "archivos": [
+     "Menop-Formula-x-60-Capsulas-producto-natural-MNS.jpg",
+     "Menop-Formula-x-60-Capsulas-etiquets-MNS.jpg",
+     "Menop-Formula-x-60-Capsulas-2.jpg",
+     "Menop-Formula-x-60-Capsulas.jpg"
+    ],
+    "texto": "REGISTRO INVIMA: SD2019-0000757-R1\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.",
+    "registros": [
+     {
+      "registro": "SD2019-0000757-R1",
+      "oficial": {
+       "producto": "MENOP - FORMULA  LINEA DE COMERCIALIZACIÓN MILLENIUM NATURAL SISTEM Y NF MENOP - FORMULA  LINEA DE COMERCIALIZACIÓN NUTRIFIT)",
+       "titular": "NATURAL SYSTEMS INTERNATIONAL S.A.",
+       "estado_invima": "Vigente",
+       "vence": "2029-04-25",
+       "presentacion": "LINEA DE COMERCIALIZACION DE ORIGEN EMPRESARIAL MILLENIUM NATURAL SYSTEMS ENVASE DE KODAPACK PET COPOLYESTER 9921 AZUL FRASCOS DE 150 CC Y 200 CC CON CAPACIDAD PARA 30/60 CÁPSULAS CON TAPA DE SEGURIDAD EN HG DE BISAGRA EN POLIETILENO DE BAJA DENSIDAD",
+       "expediente": "19981344"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Pros Formula x 60 Cápsulas",
+    "url": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-pros-formula-60-capsulas-mns/",
+    "n_imagenes": 3,
+    "archivos": [
+     "Pros-Formula-60-Capsulas-producto-natural-MNS-1.jpg",
+     "Pros-Formula-x-60-Capsulas.jpg",
+     "Pros-Formula-x-60-Capsulas-2.jpg"
+    ],
+    "texto": "REGISTRO INVIMA: SD2018-0004319\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.",
+    "registros": [
+     {
+      "registro": "SD2018-0004319",
+      "oficial": {
+       "producto": "SUPLEMENTO DIETARIO CON VITAMINA E, SELENIO, ZINC Y FRUTO SECO DE SAW PALMETO MARCAS PROS-FORMULA (LINEA DE COMERCIALIZACION NATURAL SYSTEM), NF PROS FORMULA (LINEA DE COMERCIALIZACION NUTRIFIT)",
+       "titular": "NATURAL SYSTEMS INTERNATIONAL S.A.",
+       "estado_invima": "Vigente",
+       "vence": "2028-12-27",
+       "presentacion": "LINEA DE COMERCIALIZACION DE ORIGEN EMPRESARIAL MILLENIUM NATURAL SYSTEM MARCA PROS FORMULA ENVASE DE KODAPACK PET COPOLYESTER 9921 AZUL FRASCOS DE 150 CC Y 200 CC CON CAPACIDAD PARA 30/60 CAPSULAS DE ORIGEN VEGETAL CON TAPA DE SEGURIDAD EN HG",
+       "expediente": "20138424"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "SIS106",
+  "bodega": "ACID HYALURONIC X60 SOF N.S",
+  "laboratorio": "Natural System",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Face Lift Hyaluronic Acid  x 60 Twist Caps",
+    "url": "https://tienda.sistemanatural.com/producto/dermocosmetico-face-lift-hyaluronic-acid-with-goji-60-twist-caps-mns/",
+    "n_imagenes": 3,
+    "archivos": [
+     "Face-Lift-Hyaluronic-Acid-x-60-Twist-Caps-Vista-Frontal.webp",
+     "Face-Lift-Hyaluronic-Acid-x-60-Twist-Caps-Vista-Posterior.webp",
+     "Face-Lift-Hyaluronic-Acid-x-60-Twist-Caps-Infografia.webp"
+    ],
+    "texto": "REGISTRO INVIMA: NSOC93341-19CO\n Crema humectante, suaviza las arrugas o líneas de expresión.\n Otorga una mejora notable en el aspecto y textura de la piel.\n Mantiene la piel joven por su alto contenido antoxiodante (GOJI).\n SOLO PARA USO EXTERNO, NO INGERIR. EVITE EL CONTACTO CON LOS OJOS.",
+    "registros": [
+     {
+      "registro": "NSOC93341-19CO",
+      "oficial": {
+       "producto": "FACE LIFT HYALURONIC ACID WITH GOJI",
+       "titular": "NATURAL SYSTEMS INTERNATIONAL S. A. S.",
+       "estado_invima": "Vigente",
+       "vence": "2033-06-06",
+       "presentacion": "",
+       "expediente": "20164231"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "SIS109",
+  "bodega": "KRILL OIL X60 SOF N.S",
+  "laboratorio": "Natural System",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Krill Oil 1000 mg x 60 Softgels",
+    "url": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-krill-oil-1000-mg-60-softgels-mns/",
+    "n_imagenes": 4,
+    "archivos": [
+     "Krill-Oil-1000-mg-x-60-softgels-producto-natural-MNS.jpg",
+     "Krill-Oil-1000-mg-x-60-Softgels-etiqueta-MNS.jpg",
+     "Krill-Oil-1000-mg-x-60-Softgels-2.jpg",
+     "Krill-Oil-1000-mg-x-60-Softgels.jpg"
+    ],
+    "texto": "REGISTRO INVIMA: SD2013-0002972\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.",
+    "registros": [
+     {
+      "registro": "SD2013-0002972",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Sweet Dreams Essencial Oil Blend 10 ml",
+    "url": "https://tienda.sistemanatural.com/producto/aceite-esencial-sweet-dreams-essencial-oil-blend-10-ml-mns/",
+    "n_imagenes": 3,
+    "archivos": [
+     "Sweet-Dreams-Essencial-Oil-Blend-10-ml-producto-natural-MNS.jpg",
+     "Aceite-Esencial-Sweet-Dreams-10-ml.jpg",
+     "Sweet-Dreams-Essencial-Oil-Blend-10-ml-MNS-1.jpg"
+    ],
+    "texto": "REGISTRO INVIMA NSOC07564-21CO\n Es una mezcla de aceites esenciales naturales que: \n Favorece el descanso. \n Brinda beneficios relajantes. \n Promueve un sueño reparador. \n SOLO PARA USO EXTERNO, NO INGERIR. EVITE EL CONTACTO CON LOS OJOS",
+    "registros": [
+     {
+      "registro": "NSOC07564-21CO",
+      "oficial": {
+       "producto": "SWEET DREAMS - ESSENTIAL OIL BLEND / SWEET DREAMS - MEZCLA DE ACEITES ESENCIALES",
+       "titular": "NATURAL SYSTEMS INTERNATIONAL S.A.",
+       "estado_invima": "Vigente",
+       "vence": "2028-07-28",
+       "presentacion": "",
+       "expediente": "20207364"
+      }
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Stress Relief Essencial Oil Blend 10 ml",
+    "url": "https://tienda.sistemanatural.com/producto/aceite-esencial-stress-relief-essencial-oil-blend-10-ml-mns/",
+    "n_imagenes": 3,
+    "archivos": [
+     "Stress-Relief-Essencial-Oil-Blend-10-ml-producto-natural-MNS.jpg",
+     "Aceite-Esencial-Strees-Relief-10-ml.jpg",
+     "Stress-Relief-Essencial-Oil-Blend-10-ml-MNS-1.jpg"
+    ],
+    "texto": "REGISTRO INVIMA NSOC07622-21CO\n Es una combinación de aceites esenciales naturales que: \n Eleva el estado de ánimo. \n Promueve el bienestar emocional. \n Aporta una sensación relajante y reconfortante. \n Permite afrontar los desafíos con mayor tranquilidad y serenidad. \n Facilita la liberación de la ansiedad, tensiones y preocupaciones. \n SOLO PARA USO EXTERNO, NO INGERIR. EVITE EL CONTACTO CON LOS OJOS",
+    "registros": [
+     {
+      "registro": "NSOC07622-21CO",
+      "oficial": {
+       "producto": "STRESS RELIEF - ESSENTIAL OIL BLEND / STRESS RELIEF -MEZCLA DE ACEITES ESENCIALES",
+       "titular": "NATURAL SYSTEMS INTERNATIONAL S.A.",
+       "estado_invima": "Vigente",
+       "vence": "2028-07-29",
+       "presentacion": "",
+       "expediente": "20207477"
+      }
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Activator Essencial Oil Blend 10 ml",
+    "url": "https://tienda.sistemanatural.com/producto/aceite-esencial-activator-essencial-oil-blend-10-ml-mns/",
+    "n_imagenes": 3,
+    "archivos": [
+     "Activator-Essencial-Oil-Blend-10-ml-producto-natural-MNS.jpg",
+     "Aceite-Esencial-Activator-10-ml.jpg",
+     "Activator-Essencial-Oil-Blend-10-ml-MNS-1.jpg"
+    ],
+    "texto": "REGISTRO INVIMA NSOC07610-21CO\n Es una mezcla de aceites esenciales que: \n Promueve la concentración. \n Favorece la motivación. \n Mejora el ánimo. \n Reactiva la energía. \n SOLO PARA USO EXTERNO, NO INGERIR. EVITE EL CONTACTO CON LOS OJOS",
+    "registros": [
+     {
+      "registro": "NSOC07610-21CO",
+      "oficial": {
+       "producto": "ACTIVATOR- ESSENTIAL OIL BLEND / ACTIVATOR-MEZCLA DE ACEITES ESENCIALES",
+       "titular": "NATURAL SYSTEMS INTERNATIONAL S.A.",
+       "estado_invima": "Vigente",
+       "vence": "2028-07-28",
+       "presentacion": "",
+       "expediente": "20207424"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "SIS119",
+  "bodega": "CROMIUN PICOLINATE 400MCG X100 SOF N.S",
+  "laboratorio": "Natural System",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.67,
+    "titulo": "Chromium Picolinate 400 mcg x 100 Softgels",
+    "url": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-chromium-picolinate-400-mcg-100-softgels-mns/",
+    "n_imagenes": 4,
+    "archivos": [
+     "Chromium-Picolinate-400-mcg-x-100-Softgels-producto-natural-MNS.jpg",
+     "Chromium-Picolinate-400-mcg-x-100-Softgels.jpg",
+     "Chromium-Picolinate-400-mcg-x-100-Softgels-MNS-2-1.jpg",
+     "Chromium-Picolinate-400-mcg-x-100-Softgels-MNS-1-1.jpg"
+    ],
+    "texto": "REGISTRO INVIMA: SD2014-0003111\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.",
+    "registros": [
+     {
+      "registro": "SD2014-0003111",
+      "oficial": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "SIS126",
+  "bodega": "LECITINA SYSTEM X100 SOF N.S",
+  "laboratorio": "Natural System",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": "farmatodo publica SD2016-0000008-R1 (no existe en datos abiertos INVIMA); pedir etiqueta"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Lecitina 1200 mg x 100 Softgels",
+    "url": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-lecitina-1200-mg-100-softgels-mns/",
+    "n_imagenes": 4,
+    "archivos": [
+     "Lecitina-1200-mg-x-100-softgels-producto-natural-MNS.jpg",
+     "Lecitina-1200-mg-x-100-Softgels.jpg",
+     "Lecitina-1200-mg-x-100-Softgels-3.jpg",
+     "Lecitina-1200-mg-x-100-Softgels-2.jpg"
+    ],
+    "texto": "REGISTRO INVIMA: SD2016-0000008-R1\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.",
+    "registros": [
+     {
+      "registro": "SD2016-0000008-R1",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Betacaroteno 7.500 Ui X 100 Soft Natural Systems",
+    "url": "https://secure.carulla.com/betacaroteno-7500-ui-x-100-soft-natural-systems-105546368-mp/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "betacaroteno-7500-ui-x-100-soft-natural-systems.jpg",
+     "betacaroteno-7500-ui-x-100-soft-natural-systems.jpg",
+     "betacaroteno-7500-ui-x-100-soft-natural-systems.jpg"
+    ],
+    "texto": "Es un suplemento dietario que aporta provitamina A, la cual el organismo convierte según sus necesidades y que es útil para el mantenimiento de una visión normal y el cuidado de la retina.\n Actua como antioxidante ayudando a proteger a las células frente al daño causado por el estrés oxidativo y los radicales libres\n Registro Invima: SD2019-0000679-R1\n Es un suplemento dietario, no un medicamento y no reemplaza una alimentación equilibrada. No se recomienda su consumo durante el embarazo y la lactancia.",
+    "registros": [
+     {
+      "registro": "SD2019-0000679-R1",
+      "oficial": {
+       "producto": "BETACAROTENO 7500 U.I (LINEA DE COMERCIALIZACIÓN:  MILLENIUM NATURAL SYSTEMS)  Y NF BETACAROTENO 7500 U.I LINEA DE COMERCIALIZACIÓN NUTRIFIT)",
+       "titular": "NATURAL SYSTEMS INTERNATIONAL S.A.",
+       "estado_invima": "Vigente",
+       "vence": "2029-05-15",
+       "presentacion": "ENVASE DE KODAPACK PET COPOLYESTER 9921 COLORES AZUL Y BLANCO FRASCOS DE 150 CC Y 200 CC CON CAPACIDAD PARA 30/60 SOFTGELS CON TAPA DE SEGURIDAD EN HG DE BISAGRA EN POLIETILENO DE BAJA DENSIDAD LDPE COLOR BLANCA LINER METALIZADO FRASCOS DE 250 CC",
+       "expediente": "19987618"
+      }
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Vitamina C 1000 Mg X 100 Cap Natural Systems",
+    "url": "https://secure.carulla.com/vitamina-c-1000-mg-x-100-cap-natural-systems-105543890-mp/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "vitamina-c-1000-mg-x-100-cap-natural-systems.jpg",
+     "vitamina-c-1000-mg-x-100-cap-natural-systems.jpg",
+     "vitamina-c-1000-mg-x-100-cap-natural-systems.jpg"
+    ],
+    "texto": "Es un suplemento dietario que ayuda a proteger las células contra el daño de los radicales libres tambien es esencial para la formación de colágeno, lo que beneficia la salud de la piel, huesos, cartílagos, dientes y vasos sanguíneos.\n Registro Invima: SD2013-0002920\n Este producto es un suplemento dietario, no es un medicamente y no suple una alimentacion equilibrada.",
+    "registros": [
+     {
+      "registro": "SD2013-0002920",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Glucosamina Condroitina X 100 Cap Natural Systems",
+    "url": "https://secure.carulla.com/glucosamina-condroitina-x-100-cap-natural-systems-105543889-mp/p",
+    "n_imagenes": 2,
+    "archivos": [
+     "glucosamina-condroitina-x-100-cap-natural-systems.jpg",
+     "glucosamina-condroitina-x-100-cap-natural-systems.jpg"
+    ],
+    "texto": "Es un producto utilizado como coadyuvante en el mantenimiento y recuperación del cartílago articular.\n Se utiliza para apoyar el bienestar de las articulaciones y mejorar la movilidad.\n Registro Invima : 2008M-0008295E.T.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "SIS128",
+  "bodega": "KOREAN GINSENG 820MG X60 SOF",
+  "laboratorio": "Natural System",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Korean Ginseng 820 mg x 60 Softgels",
+    "url": "https://tienda.sistemanatural.com/producto/fitoterapeuticos-korean-ginseng-820-mg-60-softgels-mns/",
+    "n_imagenes": 4,
+    "archivos": [
+     "Korean-Ginseng-x-60-softgels-producto-natural-MNS.jpg",
+     "Korean-Ginseng-820-mg-x-60-softgels-etiqueta-MNS.jpg",
+     "Korean-Ginseng-820-mg-x-60-Softgels-1.jpg",
+     "Korean-Ginseng-820-mg-x-60-Softgels-2.jpg"
+    ],
+    "texto": "REGISTRO INVIMA: PFM2014-0002323\n Coadyuvante en el tratamiento de estados de agotamiento físico o mental y astenia. \n ES UN FITOTERAPÉUTICO. NO EXCEDER SU CONSUMO. LEER INDICACIONES Y CONTRAINDICACIONES Y ADVERTENCIAS EN LA ETIQUETA. SI LOS SÍNTOMAS PERSISTEN, CONSULTAR AL MÉDICO.",
+    "registros": [
+     {
+      "registro": "PFM2014-0002323",
+      "oficial": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "SIS130",
+  "bodega": "SILINAT PLUS GOTAS X60ML N.S",
+  "laboratorio": "Natural System",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "SD2018-0004284",
+   "tipo": "suplemento",
+   "nota": "registro vigente hallado para este producto; el dato abierto no confirma la presentación de bodega (forma: SOLUCION ORAL; cantidades: no publicadas). Pedir foto de etiqueta."
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Sili Nat Plus (Silicio) 60 ml",
+    "url": "https://tienda.sistemanatural.com/producto/suplemento-dietario-sili-nat-plus-silicio-60-ml-mns/",
+    "n_imagenes": 2,
+    "archivos": [
+     "Sili-Nat-Plus-Silicio9-60-ml-producto-natural-MNS.jpg",
+     "Sili-Nat-Plus-Silicio-60-ml-informacion-nutricional-Millenium-Natural-Systems.jp"
+    ],
+    "texto": "REGISTRO INVIMA: SD2018-0004284\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.",
+    "registros": [
+     {
+      "registro": "SD2018-0004284",
+      "oficial": {
+       "producto": "SILI NAT PLUS (LINEA DE COMERCIALIZACION MILLENIUM NATURAL SYSTEMS) NF SILINAT PLUS (LINEA DE COMERCIALIZACION NUTRIFIT)",
+       "titular": "NATURAL SYSTEMS INTERNATIONAL S.A.",
+       "estado_invima": "Vigente",
+       "vence": "2028-11-07",
+       "presentacion": "LINEA DE COMERCIALIZACION MILLENIUM NATURAL SYSTEMS FRASCO EN VIDRIO TIPO I COLOR AZUL CON TAPA GOTERO EN POLIPROPILENO COLOR NEGRO EN CAJA PLEGADIZA CAPACIDAD 30ML Y 60ML",
+       "expediente": "20133914"
+      }
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Collagen Plus Vitamin C x 60 Softgels",
+    "url": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-collagen-plus-vitamin-c-60-softgels-mns/",
+    "n_imagenes": 4,
+    "archivos": [
+     "Collagen-Plus-Vitamin-C-x-60-softgels-producto-natural-MNS.jpg",
+     "Collagen-Plus-Vitamin-C-x-60-Softgels.jpg",
+     "Collagen-Plus-Vitamin-C-x-60-Softgels.jpg",
+     "Collagen-Plus-Vitamin-C-x-60-Softgels-MNS-1.jpg"
+    ],
+    "texto": "REGISTRO INVIMA: SD2014-0003176\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.",
+    "registros": [
+     {
+      "registro": "SD2014-0003176",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Green Coffee Plus L Carnitine x 60 Softgels",
+    "url": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-coffee-plus-l-carnitine-60-softgels-mns/",
+    "n_imagenes": 4,
+    "archivos": [
+     "Green-Coffee-Plus-L-Carnitine-x-60-Softgels-producto-natural-MNS.jpg",
+     "Green-Coffee-Plus-L-Carnitine-x-60-Softgels-etiqueta-MNS-.jpg",
+     "Green-Coffee-Plus-L-Carnitine-x-60-Softgels.jpg",
+     "Green-Coffee-Plus-L-Carnitine-x-60-Softgels-2.jpg"
+    ],
+    "texto": "REGISTRO INVIMA: SD2014-0003177\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.",
+    "registros": [
+     {
+      "registro": "SD2014-0003177",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Cal Mag Zinc Plus Vitamin D x 60 Softgels",
+    "url": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-cal-mag-zinc-plus-vitamina-d-60-softgels-mns/",
+    "n_imagenes": 3,
+    "archivos": [
+     "Cal-Mag-Zinc-Plus-Vitamin-D-x-60-Softgels-vista-frontal.webp",
+     "Cal-Mag-Zinc-Plus-Vitamin-D-x-60-Softgels-vista-posterior.webp",
+     "Cal-Mag-Zinc-Plus-Vitamin-D-x-60-Softgels-infografia.webp"
+    ],
+    "texto": "REGISTRO INVIMA: SD2014-0003152\n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. MANTÉNGASE FUERA DEL ALCANCE DE LOS NIÑOS.",
+    "registros": [
+     {
+      "registro": "SD2014-0003152",
+      "oficial": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "codigo": "NMD001",
+  "bodega": "3G SURE GOLD X800GR",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "3G Sure Gold",
+    "url": "https://naturalmedy.com/3g-sure-gold-proteina/",
+    "n_imagenes": 3,
+    "archivos": [
+     "3G-SURE-GOLD-2.jpg",
+     "2.3G-sure-gold.jpg",
+     "3.3G-sure-gold.jpg"
+    ],
+    "texto": "Alimento a base de proteína con vitaminas, minerales y omega 3.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.67,
+    "titulo": "3G Sure Silver (endulzado con stevia)",
+    "url": "https://naturalmedy.com/3g-sure-silver-proteina-sin-azucar/",
+    "n_imagenes": 4,
+    "archivos": [
+     "3G-SURE-SILVER.jpg",
+     "2.3g-sure-silver.jpg",
+     "4.3g-sure-silver.jpg",
+     "3.3g-sure-silver.jpg"
+    ],
+    "texto": "Alimento a base de maltodextrina con vitaminas, minerales, colágeno hidrolizado y estevia.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "NMD006",
+  "bodega": "BIO PAT X12 AMP",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "H-Pat",
+    "url": "https://naturalmedy.com/h-pat-alcachofa/",
+    "n_imagenes": 3,
+    "archivos": [
+     "1.H-pat.jpg",
+     "2.H-pat.jpg",
+     "H-pat.jpg"
+    ],
+    "texto": "Suplemento dietario con alcachofa, manzana y berenjena.\n Este producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada, almacenar a una temperatura inferior a 30°c. y 65% H.R. manténgase fuera del alcance de los niños.\n No consumir en estado de embarazo y lactancia.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "NMD007",
+  "bodega": "BIO PAT X800GR",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "H-Pat",
+    "url": "https://naturalmedy.com/h-pat-alcachofa/",
+    "n_imagenes": 3,
+    "archivos": [
+     "1.H-pat.jpg",
+     "2.H-pat.jpg",
+     "H-pat.jpg"
+    ],
+    "texto": "Suplemento dietario con alcachofa, manzana y berenjena.\n Este producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada, almacenar a una temperatura inferior a 30°c. y 65% H.R. manténgase fuera del alcance de los niños.\n No consumir en estado de embarazo y lactancia.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "NMD010",
+  "bodega": "CALENDULA MEDY JRB X360ML",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "PFT2026-0003119",
+   "tipo": "fitoterapeutico",
+   "nota": "registro vigente de «extracto de flores de caléndula» de Natural Medy; falta confirmar que es este jarabe."
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Extracto de Flores de Caléndula",
+    "url": "https://naturalmedy.com/extracto-de-flores-de-calendula/",
+    "n_imagenes": 4,
+    "archivos": [
+     "1.Calendula.jpg",
+     "4.Calendula.jpg",
+     "3.Calendula.jpg",
+     "2.Calendula.jpg"
+    ],
+    "texto": "Extractos de flores de caléndula 1:1 en alcohol al 36%\n Este producto es un Fitoterapeutico; no exceder su consumo, leer indicaciones y contraindicaciones en la etiqueta. Si los síntomas persisten, consultar al médico.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Extracto de caléndula",
+    "url": "https://naturalmedy.com/gaxtrin-calendula/",
+    "n_imagenes": 2,
+    "archivos": [
+     "2.Gaxtrin.jpg",
+     "1.Gaxtrin.jpg"
+    ],
+    "texto": "Extractos de flores de caléndula 1:1 en alcohol al 36%\n Este producto es un Fitoterapeutico; no exceder su consumo, leer indicaciones y contraindicaciones en la etiqueta. Si los síntomas persisten, consultar al médico.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "NMD013",
+  "bodega": "CLOROMED JRB X360ML",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Cloromed",
+    "url": "https://naturalmedy.com/cloromed-clorofila/",
+    "n_imagenes": 3,
+    "archivos": [
+     "1.-Cloromed.jpg",
+     "2.-Cloromed.jpg",
+     "Cloromed.jpg"
+    ],
+    "texto": "Suplemento dietario con espinaca en polvo, vitamina C.\n Este producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada, almacenar a una temperatura inferior a 30°c. y 65% H.R. manténgase fuera del alcance de los niños.\n No consumir en estado de embarazo y lactancia.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "NMD016",
+  "bodega": "FOSGEN JRB X360ML",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Fosgen-H",
+    "url": "https://naturalmedy.com/fosgen-h-hierro/",
+    "n_imagenes": 3,
+    "archivos": [
+     "1.Fosgen-H.jpg",
+     "2.Fosgen-H.jpg",
+     "Fosgen-H.jpg"
+    ],
+    "texto": "Suplemento dietario a base de hierro y complejo B.\n Este producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada, almacenar a una temperatura inferior a 30°c. y 65% H.R. manténgase fuera del alcance de los niños.\n No consumir en estado de embarazo y lactancia.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "NMD017",
+  "bodega": "GIN GIN X800GR",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Gin & Gin Sure",
+    "url": "https://naturalmedy.com/gin-gin-sure-malteada/",
+    "n_imagenes": 5,
+    "archivos": [
+     "1.Gin-gin.jpg",
+     "2.Gin-gin.jpg",
+     "3.Gin-gin.jpg",
+     "4.Gin-gin.jpg",
+     "5.Gin-gin.jpg"
+    ],
+    "texto": "Alimento a base de Proteína con Vitaminas, Minerales, Jalea Real y Guaraná.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "NMD018",
+  "bodega": "G-STAR X500GR",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "G-Star",
+    "url": "https://naturalmedy.com/g-star-embarazo-y-lactancia/",
+    "n_imagenes": 3,
+    "archivos": [
+     "1.G-star.jpg",
+     "2.G-star.jpg",
+     "3.G-star.jpg"
+    ],
+    "texto": "Alimento a base de proteína de Soya, con calcio, hierro y ácido fólico.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "NMD021",
+  "bodega": "N-FITIN KIDS JRB X360ML",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "N-Fitin Kids",
+    "url": "https://naturalmedy.com/n-fitin-kids-multivitaminico-ninos/",
+    "n_imagenes": 4,
+    "archivos": [
+     "1.N-fitin.jpg",
+     "2.N-fitin.jpg",
+     "3.N-fitin.jpg",
+     "4.N-fitin.jpg"
+    ],
+    "texto": "Suplemento Dietario infantil con Vitaminas y Minerales.\n Incluye:\n Complejo B: que ayuda a obtener la energía que necesitas a partir de los alimentos. Contribuye al funcionamiento normal del cerebro.\n Zinc: una ingesta adecuada de zinc, ayuda a fortalecer las defensas del organismo.\n Vitamina C: Antioxidante\n Hierro: es un factor en la formación de glóbulos rojos.\n Este producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada, almacenar a una temperatura inferior a 30°c. y 65% H.R. manténgase fuera del alcance de los niños.\n No consumir en estado de embarazo y lactancia.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Wanpool Kids",
+    "url": "https://naturalmedy.com/wanpool-kids-aceite-de-bacalao/",
+    "n_imagenes": 2,
+    "archivos": [
+     "5.Wanpool.jpg",
+     "Sach-Wanpool-Sachet.jpg"
+    ],
+    "texto": "Suplemento Dietario infantil con Vitaminas y minerales.\n Incluye:\n Complejo B: ayuda a obtener la energía que necesitas a partir de los alimentos. Contribuye al funcionamiento normal del cerebro.\n Zinc: una ingesta adecuada de zinc ayuda a fortalecer las defensas del organismo.\n Vitamina C: Antioxidante\n Hierro: es un factor en la formación de glóbulos rojos.\n Este producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada, almacenar a una temperatura inferior a 30°c. y 65% H.R. manténgase fuera del alcance de los niños.\n No consumir en estado de embarazo y lactancia.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "NMD025",
+  "bodega": "NUTRI GIN GIN JRB X360ML",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Gin & Gin Sure",
+    "url": "https://naturalmedy.com/gin-gin-sure-malteada/",
+    "n_imagenes": 5,
+    "archivos": [
+     "1.Gin-gin.jpg",
+     "2.Gin-gin.jpg",
+     "3.Gin-gin.jpg",
+     "4.Gin-gin.jpg",
+     "5.Gin-gin.jpg"
+    ],
+    "texto": "Alimento a base de Proteína con Vitaminas, Minerales, Jalea Real y Guaraná.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "NMD027",
+  "bodega": "NUTRICER JRB X360ML",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Nutricer",
+    "url": "https://naturalmedy.com/nutricer-vino-nutricerebral/",
+    "n_imagenes": 3,
+    "archivos": [
+     "1.Nutricer.jpg",
+     "2.Nutricer.jpg",
+     "Nutricer.jpg"
+    ],
+    "texto": "Suplemento dietario con extracto de uva (1:7 etanol 36%), vitamina C, vitamina B1, Taurina, vitamina B6, nicotinamida.\n Incluye:\n Vitamina C: Antioxidante\n Vitamina B1: Necesaria para obtención de energía a partir de carbohidratos.\n Vitamina B3: Necesaria para obtención de energía a partir de proteínas, grasas y carbohidratos.\n Este producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada, almacenar a una temperatura inferior a 30°c. y 65% H.R. manténgase fuera del alcance de los niños.\n No consumir en estado de embarazo y lactancia.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "NMD029",
+  "bodega": "SALFEM JRB X360ML",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Salfem (SM)",
+    "url": "https://naturalmedy.com/salfem/",
+    "n_imagenes": 4,
+    "archivos": [
+     "1.Salfem-rosado.jpg",
+     "4.Salfem-rosado.jpg",
+     "3.Salfem-rosado.jpg",
+     "2.Salfem-rosado.jpg"
+    ],
+    "texto": "Bebida con espinaca y flor de Jamaica, sabor canela.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Se puede guardar en la nevera.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Salfem Morado",
+    "url": "https://naturalmedy.com/salfem-colicos-y-menopausia/",
+    "n_imagenes": 4,
+    "archivos": [
+     "SALFEM-MORADOX-375ML.jpg",
+     "4.Salfem-morado.jpg",
+     "3.Salfem-morado.jpg",
+     "2.Salfem-morado.jpg"
+    ],
+    "texto": "Bebida con espinaca, flor de Jamaica e isoflavonas de soya sabor canela.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Se puede guardar en la nevera.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "NMD032",
+  "bodega": "SH100 BIOTINA X800GR",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "SH-100 Biotina",
+    "url": "https://naturalmedy.com/sh-100-biotina/",
+    "n_imagenes": 4,
+    "archivos": [
+     "1.SH-Biotina.jpg",
+     "2.SH-Biotina.jpg",
+     "4.SH-Biotina.jpg",
+     "3.SH-Biotina.jpg"
+    ],
+    "texto": "Alimento a base de proteína de soya con vitaminas, minerales, colágeno hidrolizado, resveratrol y vitamina E.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "NMD034",
+  "bodega": "SHAR + CLORURO MAG X800GR",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.67,
+    "titulo": "Shar con Calcio y Cloruro de Magnesio",
+    "url": "https://naturalmedy.com/shar-con-calcio-y-cloruro-de-magnesio/",
+    "n_imagenes": 4,
+    "archivos": [
+     "SHAR-CALCIO-Y-CLORURO-MG.jpg",
+     "2.Shar-cloruro-de-magnesio.jpg",
+     "4.Shar-cloruro-de-magnesio.jpg",
+     "3.Shar-cloruro-de-magnesio.jpg"
+    ],
+    "texto": "Alimento a base de Proteína de Soya, Vitaminas y Minerales.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "NMD035",
+  "bodega": "SHAR + COLAGENO X800GR",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Shar con Colágeno Hidrolizado y Calcio",
+    "url": "https://naturalmedy.com/shar-con-colageno-hidrolizado-y-calcio/",
+    "n_imagenes": 3,
+    "archivos": [
+     "SHAR-CON-COLAGENO.jpg",
+     "2.Shar-colageno.jpg",
+     "Shar-colageno.jpg"
+    ],
+    "texto": "Alimento a base de proteína de soya, vitaminas y minerales con colágeno hidrolizado.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "SH-100 Colágeno",
+    "url": "https://naturalmedy.com/sh-100-colageno/",
+    "n_imagenes": 5,
+    "archivos": [
+     "SH-100-colageno.jpg",
+     "2.SH-100-colageno.jpg",
+     "3.SH-100-colageno-1.jpg",
+     "4.SH-100-colageno-1.jpg",
+     "5.SH-100-colageno-1.jpg"
+    ],
+    "texto": "Alimento a base de proteína de soya, vitaminas, minerales y colágeno hidrolizado.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Shar con Calcio y Cloruro de Magnesio",
+    "url": "https://naturalmedy.com/shar-con-calcio-y-cloruro-de-magnesio/",
+    "n_imagenes": 4,
+    "archivos": [
+     "SHAR-CALCIO-Y-CLORURO-MG.jpg",
+     "2.Shar-cloruro-de-magnesio.jpg",
+     "4.Shar-cloruro-de-magnesio.jpg",
+     "3.Shar-cloruro-de-magnesio.jpg"
+    ],
+    "texto": "Alimento a base de Proteína de Soya, Vitaminas y Minerales.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Shar Con Calcio + D3",
+    "url": "https://naturalmedy.com/shar-con-calcio-linea/",
+    "n_imagenes": 3,
+    "archivos": [
+     "SHAR-CALCIOD3-X-800GR.jpg",
+     "2.Shar-sin-azucar.jpg",
+     "Shar-D3.jpg"
+    ],
+    "texto": "Alimento a base de Proteína de Soya, Vitaminas y Minerales.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "NMD036",
+  "bodega": "SHAR + D3 X800GR",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Shar Con Calcio + D3",
+    "url": "https://naturalmedy.com/shar-con-calcio-linea/",
+    "n_imagenes": 3,
+    "archivos": [
+     "SHAR-CALCIOD3-X-800GR.jpg",
+     "2.Shar-sin-azucar.jpg",
+     "Shar-D3.jpg"
+    ],
+    "texto": "Alimento a base de Proteína de Soya, Vitaminas y Minerales.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Shar con Calcio y Cloruro de Magnesio",
+    "url": "https://naturalmedy.com/shar-con-calcio-y-cloruro-de-magnesio/",
+    "n_imagenes": 4,
+    "archivos": [
+     "SHAR-CALCIO-Y-CLORURO-MG.jpg",
+     "2.Shar-cloruro-de-magnesio.jpg",
+     "4.Shar-cloruro-de-magnesio.jpg",
+     "3.Shar-cloruro-de-magnesio.jpg"
+    ],
+    "texto": "Alimento a base de Proteína de Soya, Vitaminas y Minerales.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Shar con Calcio y Omega 3",
+    "url": "https://naturalmedy.com/shar-con-calcio-omega-3-6-y-9/",
+    "n_imagenes": 3,
+    "archivos": [
+     "SHAR-CALCIO-Y-OMEGA_.jpg",
+     "2.Shar-Calcio-Omega-3.jpg",
+     "Shar-Calcio-Omega-3.jpg"
+    ],
+    "texto": "Alimento a base de proteína de soya, vitaminas, minerales con omega 3.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Shar con Colágeno Hidrolizado y Calcio",
+    "url": "https://naturalmedy.com/shar-con-colageno-hidrolizado-y-calcio/",
+    "n_imagenes": 3,
+    "archivos": [
+     "SHAR-CON-COLAGENO.jpg",
+     "2.Shar-colageno.jpg",
+     "Shar-colageno.jpg"
+    ],
+    "texto": "Alimento a base de proteína de soya, vitaminas y minerales con colágeno hidrolizado.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "NMD037",
+  "bodega": "SHAR + OMEGA X800GR",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Shar con Calcio y Omega 3",
+    "url": "https://naturalmedy.com/shar-con-calcio-omega-3-6-y-9/",
+    "n_imagenes": 3,
+    "archivos": [
+     "SHAR-CALCIO-Y-OMEGA_.jpg",
+     "2.Shar-Calcio-Omega-3.jpg",
+     "Shar-Calcio-Omega-3.jpg"
+    ],
+    "texto": "Alimento a base de proteína de soya, vitaminas, minerales con omega 3.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Shar con Omega 3 sin Azúcar  (endulzado con stevia)",
+    "url": "https://naturalmedy.com/shar-sin-azucar-con-omega-3-6-y-9/",
+    "n_imagenes": 2,
+    "archivos": [
+     "SHAR-OMEGA-3-SIN-AZUCAR.jpg",
+     "2.Shar-sin-azucar.jpg"
+    ],
+    "texto": "Alimento a base de proteína de soya, vitaminas, minerales con omega endulzado con estevia.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Shar con Calcio y Cloruro de Magnesio",
+    "url": "https://naturalmedy.com/shar-con-calcio-y-cloruro-de-magnesio/",
+    "n_imagenes": 4,
+    "archivos": [
+     "SHAR-CALCIO-Y-CLORURO-MG.jpg",
+     "2.Shar-cloruro-de-magnesio.jpg",
+     "4.Shar-cloruro-de-magnesio.jpg",
+     "3.Shar-cloruro-de-magnesio.jpg"
+    ],
+    "texto": "Alimento a base de Proteína de Soya, Vitaminas y Minerales.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Shar Con Calcio + D3",
+    "url": "https://naturalmedy.com/shar-con-calcio-linea/",
+    "n_imagenes": 3,
+    "archivos": [
+     "SHAR-CALCIOD3-X-800GR.jpg",
+     "2.Shar-sin-azucar.jpg",
+     "Shar-D3.jpg"
+    ],
+    "texto": "Alimento a base de Proteína de Soya, Vitaminas y Minerales.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "NMD038",
+  "bodega": "TE 100 X800GR",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "SH-100 Colágeno",
+    "url": "https://naturalmedy.com/sh-100-colageno/",
+    "n_imagenes": 5,
+    "archivos": [
+     "SH-100-colageno.jpg",
+     "2.SH-100-colageno.jpg",
+     "3.SH-100-colageno-1.jpg",
+     "4.SH-100-colageno-1.jpg",
+     "5.SH-100-colageno-1.jpg"
+    ],
+    "texto": "Alimento a base de proteína de soya, vitaminas, minerales y colágeno hidrolizado.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "SH-100 Biotina",
+    "url": "https://naturalmedy.com/sh-100-biotina/",
+    "n_imagenes": 4,
+    "archivos": [
+     "1.SH-Biotina.jpg",
+     "2.SH-Biotina.jpg",
+     "4.SH-Biotina.jpg",
+     "3.SH-Biotina.jpg"
+    ],
+    "texto": "Alimento a base de proteína de soya con vitaminas, minerales, colágeno hidrolizado, resveratrol y vitamina E.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "CLG-100 – Colágeno Hidrolizado",
+    "url": "https://naturalmedy.com/clg-100-colageno/",
+    "n_imagenes": 1,
+    "archivos": [
+     "5.Clg-100.jpg"
+    ],
+    "texto": "Bebida con té verde y colágeno hidrolizado\n Almacenar a una temperatura inferior a 30°C y 65% H.R\n Se puede guardar en la nevera.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "NMD044",
+  "bodega": "VTL 100 X700GR",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "SH-100 Colágeno",
+    "url": "https://naturalmedy.com/sh-100-colageno/",
+    "n_imagenes": 5,
+    "archivos": [
+     "SH-100-colageno.jpg",
+     "2.SH-100-colageno.jpg",
+     "3.SH-100-colageno-1.jpg",
+     "4.SH-100-colageno-1.jpg",
+     "5.SH-100-colageno-1.jpg"
+    ],
+    "texto": "Alimento a base de proteína de soya, vitaminas, minerales y colágeno hidrolizado.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "SH-100 Biotina",
+    "url": "https://naturalmedy.com/sh-100-biotina/",
+    "n_imagenes": 4,
+    "archivos": [
+     "1.SH-Biotina.jpg",
+     "2.SH-Biotina.jpg",
+     "4.SH-Biotina.jpg",
+     "3.SH-Biotina.jpg"
+    ],
+    "texto": "Alimento a base de proteína de soya con vitaminas, minerales, colágeno hidrolizado, resveratrol y vitamina E.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "CLG-100 – Colágeno Hidrolizado",
+    "url": "https://naturalmedy.com/clg-100-colageno/",
+    "n_imagenes": 1,
+    "archivos": [
+     "5.Clg-100.jpg"
+    ],
+    "texto": "Bebida con té verde y colágeno hidrolizado\n Almacenar a una temperatura inferior a 30°C y 65% H.R\n Se puede guardar en la nevera.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "NMD047",
+  "bodega": "MEGAVITAL MAMA X800GR",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Megavital",
+    "url": "https://naturalmedy.com/megavital-mama-embarazo-y-lactancia/",
+    "n_imagenes": 3,
+    "archivos": [
+     "Megavital-1.jpg",
+     "2.Megavital.jpg",
+     "3.Megavital-2.jpg"
+    ],
+    "texto": "Alimento a base de proteína de soya con calcio, hierro y ácido fólico.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "NMD048",
+  "bodega": "KINDER VITAL X800GR MEDY",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "Fiber Vital",
+    "url": "https://naturalmedy.com/fiber-vital-fibra/",
+    "n_imagenes": 4,
+    "archivos": [
+     "FIBER-VITAL.jpg",
+     "4.Fiber_.jpg",
+     "3.Fiber_.jpg",
+     "2.Fiber_.jpg"
+    ],
+    "texto": "Bebida con ciruela, pitaya zanahoria, fibra de manzana, fibra de avena.\n Almacenar a una temperatura inferior a 30°C y 65% H.R\n Se puede guardar en la nevera.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "NMD050",
+  "bodega": "VITACALZIN X800GR MEDY",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Vitacalzim",
+    "url": "https://naturalmedy.com/vitacalzim-d3-vitalidad/",
+    "n_imagenes": 3,
+    "archivos": [
+     "VITACALZIM-1.jpg",
+     "2.Vitacalzim.jpg",
+     "Vitacalzim.jpg"
+    ],
+    "texto": "Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "NMD053",
+  "bodega": "3G SURE SILVER X500GR",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "3G Sure Silver (endulzado con stevia)",
+    "url": "https://naturalmedy.com/3g-sure-silver-proteina-sin-azucar/",
+    "n_imagenes": 4,
+    "archivos": [
+     "3G-SURE-SILVER.jpg",
+     "2.3g-sure-silver.jpg",
+     "4.3g-sure-silver.jpg",
+     "3.3g-sure-silver.jpg"
+    ],
+    "texto": "Alimento a base de maltodextrina con vitaminas, minerales, colágeno hidrolizado y estevia.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.67,
+    "titulo": "3G Sure Gold",
+    "url": "https://naturalmedy.com/3g-sure-gold-proteina/",
+    "n_imagenes": 3,
+    "archivos": [
+     "3G-SURE-GOLD-2.jpg",
+     "2.3G-sure-gold.jpg",
+     "3.3G-sure-gold.jpg"
+    ],
+    "texto": "Alimento a base de proteína con vitaminas, minerales y omega 3.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "NMD054",
+  "bodega": "SH100 COLAGENO X800GR",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 0.5,
+    "titulo": "SH-100 Colágeno",
+    "url": "https://naturalmedy.com/sh-100-colageno/",
+    "n_imagenes": 5,
+    "archivos": [
+     "SH-100-colageno.jpg",
+     "2.SH-100-colageno.jpg",
+     "3.SH-100-colageno-1.jpg",
+     "4.SH-100-colageno-1.jpg",
+     "5.SH-100-colageno-1.jpg"
+    ],
+    "texto": "Alimento a base de proteína de soya, vitaminas, minerales y colágeno hidrolizado.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Shar con Colágeno Hidrolizado y Calcio",
+    "url": "https://naturalmedy.com/shar-con-colageno-hidrolizado-y-calcio/",
+    "n_imagenes": 3,
+    "archivos": [
+     "SHAR-CON-COLAGENO.jpg",
+     "2.Shar-colageno.jpg",
+     "Shar-colageno.jpg"
+    ],
+    "texto": "Alimento a base de proteína de soya, vitaminas y minerales con colágeno hidrolizado.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "CLG-100 – Colágeno Hidrolizado",
+    "url": "https://naturalmedy.com/clg-100-colageno/",
+    "n_imagenes": 1,
+    "archivos": [
+     "5.Clg-100.jpg"
+    ],
+    "texto": "Bebida con té verde y colágeno hidrolizado\n Almacenar a una temperatura inferior a 30°C y 65% H.R\n Se puede guardar en la nevera.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "NMD055",
+  "bodega": "CLG-100 COLAGENO MEDY X360ML",
+  "laboratorio": "Natural Medy",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": ""
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "CLG-100 – Colágeno Hidrolizado",
+    "url": "https://naturalmedy.com/clg-100-colageno/",
+    "n_imagenes": 1,
+    "archivos": [
+     "5.Clg-100.jpg"
+    ],
+    "texto": "Bebida con té verde y colágeno hidrolizado\n Almacenar a una temperatura inferior a 30°C y 65% H.R\n Se puede guardar en la nevera.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.67,
+    "titulo": "SH-100 Colágeno",
+    "url": "https://naturalmedy.com/sh-100-colageno/",
+    "n_imagenes": 5,
+    "archivos": [
+     "SH-100-colageno.jpg",
+     "2.SH-100-colageno.jpg",
+     "3.SH-100-colageno-1.jpg",
+     "4.SH-100-colageno-1.jpg",
+     "5.SH-100-colageno-1.jpg"
+    ],
+    "texto": "Alimento a base de proteína de soya, vitaminas, minerales y colágeno hidrolizado.\n Una vez preparado el producto consumirse inmediatamente.\n Almacenar a una temperatura inferior a 30°C y 65% H.R.\n Consumirse preferiblemente dentro de los 30 días siguientes después de haber sido abierto el envase.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT002",
+  "bodega": "CANELA + MAGNESIO X100 TAB",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "SD2019-0001150-R1",
+   "tipo": "suplemento",
+   "nota": "registro vigente del titular de la marca Botanitas para este producto, pero el dato abierto no publica la marca; confirmar con etiqueta."
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "CANELA + MAGNESIO",
+    "url": "https://botanitas.com/products/canela-magnesio",
+    "n_imagenes": 2,
+    "archivos": [
+     "44_f5366970-fb51-4344-a020-8c62178d293e.jpg",
+     "45.jpg"
+    ],
+    "texto": "Presentación: 100 tabletas \n Cada Tableta Contiene: \n Canela (Cinnamomun zeylanicum Ness) 100mg, Vitamina E al 50% (Alfatocorerol) 10mg, Oxido de Magnesio 66.3mg (equivalentes a 40mg de Magnesio).\n Otros Ingredientes de la Tableta: \n Almidón de maíz, CMC, Propionato de Calcio, Estearato de Magnesio.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 0.5,
+    "titulo": "Glicinato de Magnesio con Melena de Leon",
+    "url": "https://botanitas.com/products/glicinato-de-magnesio-con-melena-de-leon",
+    "n_imagenes": 5,
+    "archivos": [
+     "4_6b15661a-0374-4ac4-8ce7-62ad81b25059.jpg",
+     "TAMANOS_LANDING-30.png",
+     "TAMANOS_LANDING-36_53c40241-c4dd-4047-a741-c5a61dd3e76d.png",
+     "TAMANOS_LANDING-35.png",
+     "TAMANOS_LANDING-37_f1d0a5cb-2938-4c68-8821-5e558b5afa65.png"
+    ],
+    "texto": "Nuestra fórmula natural combina Glicinato de Magnesio, Melena de León y Vitamina B6 en un formato práctico, delicioso y fácil de integrar en tu día.\nCada uno de sus ingredientes ha sido cuidadosamente seleccionado por su calidad y por el papel que desempeñan en el bienestar diario, creando una experiencia que equilibra ciencia, sabor y naturalidad.\n El Glicinato de Magnesio es una fuente de magnesio reconocida por su excelente asimilación y pureza; la Melena de León , un hongo ampliamente valorado por su contenido de compuestos bioactivos naturales; y la Vitamina B6 , un nutriente esencial presente en diversas funciones del organismo.\nJuntos, conforman una mezcla diseñada para acompañarte en los momentos de mayor concentración, ayudarte a mantener una sensación de equilibrio y aportar un toque funcional a tu rutina diaria.\n PRECAUCIONES Y ADVETEN CIAS: \n Consérvese en un lugar fresco y seco, alejado de la luz directa del sol. Después de abierto consúmase en el menor tiempo posible.",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 0.5,
+    "titulo": "Citrato De Magnesio Gratis Alcachofa",
+    "url": "https://secure.carulla.com/citrato-de-magnesio-gratis-alcachofa-102097725-mp/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "citrato-de-magnesio-gratis-alcachofa.jpg",
+     "citrato-de-magnesio-gratis-alcachofa.jpg",
+     "citrato-de-magnesio-gratis-alcachofa.jpg"
+    ],
+    "texto": "Cada cápsula contiene: Citrato de magnesio (490 mg), \n equivalentes a 79,4 mg de magnesio. \n Dosis: Adultos – Tomar 1 cápsula 3 veces al día \n con una de las comidas principales. \n Presentación: 2 Tarro C/U Por 90 cápsulas blandas \n El magnesio es un mineral que se encuentra en la tierra, el mar, las plantas, los animales y los seres humanos. Alrededor del 60% de magnesio en el cuerpo se encuentra en los huesos, mientras que el resto se encuentra en los músculos, los tejidos blandos y fluidos, incluyendo sangre. \n De hecho, cada célula de tu cuerpo lo contiene, y lo necesita para funcionar. Una de las principales funciones del magnesio está actuando como un cofactor o “molécula ayudante” en las reacciones bioquímicas realizadas de forma continua por las enzimas. y también puede reducir la retención de líquidos y otros síntomas. \n El magnesio es absolutamente esencial para una buena salud. La ingesta diaria recomendada es de 400-420 mg por día para los hombres, y de 310-320 mg por día para las mujeres. Puede obtenerse de alimentos y suplementos. \n Obtener suficiente magnesio es esencial para mantener una buena salud. Asegúrate de comer suficientes alimentos ricos en magnesio, o tomar un suplemento si no puedes obtener suficiente de tu dieta por sí sola. Sin la cantidad necesaria de este mineral, tu cuerpo simplemente no puede funcionar de manera óptima. \n Reg. San INVIMA: SD2013-0003008 \n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. \n NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. \n ACOMPAÑADO CON UNA DIETA BALANCEADA Y EJERCICIO REGULAR.",
+    "registros": [
+     {
+      "registro": "SD2013-0003008",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 0.5,
+    "titulo": "Citrato de Magnesio",
+    "url": "https://botanitas.com/products/magnesium-citrate-polvo-sachet",
+    "n_imagenes": 2,
+    "archivos": [
+     "alimentos1.jpg",
+     "alimentos_2.jpg"
+    ],
+    "texto": "La bebida de magnesio más deliciosa que hayas probado. Nuestra mezcla en polvo a base de zumo de frutas con Citrato de Magnesio y sabor Limonada de Coco es el complemento perfecto para tu rutina de bienestar.\n Una experiencia refrescante y práctica que aporta 1.680 mg de Citrato de Magnesio por porción . El Citrato de Magnesio es una forma de este mineral esencial, reconocida en la nutrición moderna, y nuestra fórmula incluye fibra prebiótica (inulina) para enriquecer tu alimentación diaria.\n Con un agradable sabor natural a Limonada de Coco , esta bebida soluble te permite preparar opciones en frío o caliente, adaptándose a tu preferencia. Su presentación en polvo facilita una dosificación personalizada y se integra fácilmente en tu día a día.",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT004",
+  "bodega": "VALERIANA + PASIFLORA BOTANIT GOTAS X60ML",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "",
+   "tipo": "desconocido",
+   "nota": "locatelcolombia.com publica PFM2022-0001888-R1 (no existe en datos abiertos INVIMA); pedir etiqueta"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Gotas Valeriana Botanitas + Pasiflora X 60ml",
+    "url": "https://www.locatelcolombia.com/7703286111752-gotas-valeriana-botanitas---pasiflora-x-60ml/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "7703286111752_1_Gotas-Valeriana-Botanitas---Pasiflora-X-60ml.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Valeriana\nRegistro Sanitario: PFM2022-0001888-R1\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "PFM2022-0001888-R1",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "GOTAS DE VALERIANA + PASIFLORA",
+    "url": "https://botanitas.com/products/gotas-de-valeriana-pasiflora",
+    "n_imagenes": 2,
+    "archivos": [
+     "24_6223fbc2-87a1-4a1c-82aa-47da547e3d4a.jpg",
+     "25_b5e695be-12ab-473c-a8a8-880444162cef.jpg"
+    ],
+    "texto": "Presentación: 60ml\n Composición: \n Cada 100 mL de solución oral contienen: Extracto de Raíz de Valeriana (Valeriana officinalis) al 22,22% en solución hidroalcohólica al 50% 45,00 g Extracto de Hojas de Pasiflora (Passiflora mollisima) al 22,22% en solución hidroalcohólica al 50% 45,00 g",
+    "registros": []
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Botanitas Valeriana Pasiflora Calmante Dormir Ansiedad Sueño",
+    "url": "https://secure.carulla.com/botanitas-valeriana-pasiflora-calmante-dormir-ansiedad-sueno-100341076-mp/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "botanitas-valeriana-pasiflora-calmante-dormir-ansiedad-sueno.jpg"
+    ],
+    "texto": "NOMBRE DEL PRODUCTO: GOTAS DE VALERIANA + PASIFLORA\r\nCLASIFICACIÓN: FITOTERAPEUTICO\r\nINDICACIÓN: SEDANTE \r\nNUMERO DE REGISTRO INVIMA: PFM2012-0001888\r\nPRESENTACIÓN COMERCIAL: FRASCO POR 60 L.\r\nINGREDIENTES ACTIVOS: cada 100 ml contiene: extracto de valeriana (valeriana officinalis raíz) al 22,22% en solución hidroalcoholica al 50% 45 g. extracto de pasiflora (pasiflora mollisima hojas) al 22,22% en solución hidroalcoholica al 50% 45 g. \r\nPROPIEDADES DEL PRODUCTO:\r\n La valeriana tiene propiedades sedantes, antiespasmódicas, carminativas e hipotensoras. Tradicionalmente se ha usado en el tratamiento de los estados de excitabilidad, insomnio, y específicamente en trastornos con excitabilidad nerviosa. \r\nSon pocos los estudios controlados realizados con valeriana; pero, los resultados disponibles sugieren que su empleo facilita la reestructuración del sueño después de varias semanas de tratamiento mejorando su calidad. También hay indicios que señalan que desempeña un papel importante en la disminución del estrés y la ansiedad en aquellos pacientes donde esta condición interfiere con el inicio y el mantenimiento del sueño\r\nLa pasiflora tiene propiedades sedantes, hipnóticas, antiespasmódicas. Tradicionalmente se ha usado en el tratamiento del insomnio. La comisión E alemana autorizo su uso interno para la agitación nerviosa. \r\nOTRAS PROPIEDADES:\r\n• La valeriana mejora el sueño y disminuye el tiempo en que los pacientes se quedan dormidos, principalmente en personas que duermen poco, sin afectar el recuerdo del sueño o provocar somnolencia en la mañana.\r\n• La pasiflora se usa en combinación con la raíz de valeriana en trastornos de inquietud y cuando hay dificultades para conciliar el sueño a causa del nerviosismo. \r\nMODO DE USO: 30 gotas 3 a 4 veces al día.\r\nCONTRAINDICACIO",
+    "registros": [
+     {
+      "registro": "PFM2012-0001888",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 3,
+    "puntaje": 1.0,
+    "titulo": "VALERIANA + PASSIFLORA GOTAS BOTANITAS (MEDICK)",
+    "url": "https://www.larebajavirtual.com/valeriana-passiflora-gotas-botanitas-medick-20674/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "VALERIANA---PASSIFLORA-GOTAS-B_F.png"
+    ],
+    "texto": "VALERIANA + PASSIFLORA GOTAS BOTANITAS (MEDICK)",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT005",
+  "bodega": "CITRATO MAGNESIO BOTANIT X90 CAP",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "con",
+   "registro": "SD2026-0003008-R1",
+   "tipo": "suplemento",
+   "nota": "número publicado en locatelcolombia.com y confirmado vigente en datos abiertos INVIMA"
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "Citrato De Magnesio Botanitas Capsulas X 90Und",
+    "url": "https://www.locatelcolombia.com/7703286115101-citrato-de-magnesio-botanitas-capsulas-x-90und/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "7703286115101_1_CITRATO_DE_MAGNESIO_BOTANITAS_CAP.X90.jpg.jpg",
+     "7703286115101_2_CITRATO_DE_MAGNESIO_BOTANITAS_CAP.X901.jpg.jpg",
+     "7703286115101_3_CITRATO_DE_MAGNESIO_BOTANITAS_CAP.X902.jpg.jpg"
+    ],
+    "texto": "Vía de administración: Oral\nPrincipios activos: Quercitina y Citrato De Magnesio\nRegistro Sanitario: SD2013-0003008\nAdvertencia: Consulte a su médico antes de utilizar este producto y evite automedicarse. Siga siempre las recomendaciones de un profesional de la salud.",
+    "registros": [
+     {
+      "registro": "SD2013-0003008",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "Citrato De Magnesio Gratis Alcachofa",
+    "url": "https://secure.carulla.com/citrato-de-magnesio-gratis-alcachofa-102097725-mp/p",
+    "n_imagenes": 3,
+    "archivos": [
+     "citrato-de-magnesio-gratis-alcachofa.jpg",
+     "citrato-de-magnesio-gratis-alcachofa.jpg",
+     "citrato-de-magnesio-gratis-alcachofa.jpg"
+    ],
+    "texto": "Cada cápsula contiene: Citrato de magnesio (490 mg), \n equivalentes a 79,4 mg de magnesio. \n Dosis: Adultos – Tomar 1 cápsula 3 veces al día \n con una de las comidas principales. \n Presentación: 2 Tarro C/U Por 90 cápsulas blandas \n El magnesio es un mineral que se encuentra en la tierra, el mar, las plantas, los animales y los seres humanos. Alrededor del 60% de magnesio en el cuerpo se encuentra en los huesos, mientras que el resto se encuentra en los músculos, los tejidos blandos y fluidos, incluyendo sangre. \n De hecho, cada célula de tu cuerpo lo contiene, y lo necesita para funcionar. Una de las principales funciones del magnesio está actuando como un cofactor o “molécula ayudante” en las reacciones bioquímicas realizadas de forma continua por las enzimas. y también puede reducir la retención de líquidos y otros síntomas. \n El magnesio es absolutamente esencial para una buena salud. La ingesta diaria recomendada es de 400-420 mg por día para los hombres, y de 310-320 mg por día para las mujeres. Puede obtenerse de alimentos y suplementos. \n Obtener suficiente magnesio es esencial para mantener una buena salud. Asegúrate de comer suficientes alimentos ricos en magnesio, o tomar un suplemento si no puedes obtener suficiente de tu dieta por sí sola. Sin la cantidad necesaria de este mineral, tu cuerpo simplemente no puede funcionar de manera óptima. \n Reg. San INVIMA: SD2013-0003008 \n ESTE PRODUCTO ES UN SUPLEMENTO DIETARIO, NO ES UN MEDICAMENTO Y NO SUPLE UNA ALIMENTACIÓN EQUILIBRADA. \n NO CONSUMIR EN ESTADO DE EMBARAZO Y LACTANCIA. \n ACOMPAÑADO CON UNA DIETA BALANCEADA Y EJERCICIO REGULAR.",
+    "registros": [
+     {
+      "registro": "SD2013-0003008",
+      "oficial": null
+     }
+    ]
+   },
+   {
+    "i": 2,
+    "puntaje": 1.0,
+    "titulo": "Citrato de Magnesio",
+    "url": "https://botanitas.com/products/magnesium-citrate-polvo-sachet",
+    "n_imagenes": 2,
+    "archivos": [
+     "alimentos1.jpg",
+     "alimentos_2.jpg"
+    ],
+    "texto": "La bebida de magnesio más deliciosa que hayas probado. Nuestra mezcla en polvo a base de zumo de frutas con Citrato de Magnesio y sabor Limonada de Coco es el complemento perfecto para tu rutina de bienestar.\n Una experiencia refrescante y práctica que aporta 1.680 mg de Citrato de Magnesio por porción . El Citrato de Magnesio es una forma de este mineral esencial, reconocida en la nutrición moderna, y nuestra fórmula incluye fibra prebiótica (inulina) para enriquecer tu alimentación diaria.\n Con un agradable sabor natural a Limonada de Coco , esta bebida soluble te permite preparar opciones en frío o caliente, adaptándose a tu preferencia. Su presentación en polvo facilita una dosificación personalizada y se integra fácilmente en tu día a día.",
+    "registros": []
+   },
+   {
+    "i": 3,
+    "puntaje": 1.0,
+    "titulo": "CITRATO DE MAGNESIO",
+    "url": "https://botanitas.com/products/citrato-de-magnesio",
+    "n_imagenes": 2,
+    "archivos": [
+     "SUPLEMENTOS_f4f872a7-15a3-43da-818f-e4bf745d1c1b.jpg",
+     "43_9eb1262c-8c14-4d34-aa08-bceb98f77672.jpg"
+    ],
+    "texto": "Presentación: 90 cápsulas\n \"El magnesio promueve la absorción y retención del Calcio\"",
+    "registros": []
+   }
+  ]
+ },
+ {
+  "codigo": "BOT006",
+  "bodega": "LEVADURA CERVEZA BOTANIT X100 CAP",
+  "laboratorio": "Botanitas",
+  "invima": {
+   "estado": "sin_verificar",
+   "registro": "SD2018-0000389-R1",
+   "tipo": "suplemento",
+   "nota": "registro vigente de levadura de cerveza en tableta; la bodega lo lista en cápsula y la marca no está publicada. Confirmar con etiqueta."
+  },
+  "candidatos": [
+   {
+    "i": 0,
+    "puntaje": 1.0,
+    "titulo": "LEVADURA DE CERVEZA",
+    "url": "https://botanitas.com/products/levadura-de-cerveza",
+    "n_imagenes": 2,
+    "archivos": [
+     "22_d0aec84c-3587-44c6-b780-2b7719b9ec7d.jpg",
+     "23_21c2d642-2468-4bf9-af31-d5e0173383a1.jpg"
+    ],
+    "texto": "Presentación: 100 tabletas \n Cada tableta contiene: \n Levadura de Cerveza (Saccharomyces cereviceae) 475 mg.\n Otros ingredientes: \n Agua purificada, Alcohol etílico, Carboximetilcelulosa Sódica, Dióxido de Silico, Estearato de Magnesio, Almidón de maíz, Propionato de Calcio, Polivinilpirrolidona, Talco.",
+    "registros": []
+   },
+   {
+    "i": 1,
+    "puntaje": 1.0,
+    "titulo": "LEVADURA DE CERVEZA BOTANITAS",
+    "url": "https://www.larebajavirtual.com/levadura-de-cerveza-botanitas-115702/p",
+    "n_imagenes": 1,
+    "archivos": [
+     "LEVADURA-DE-CERVEZA_F.jpg"
+    ],
+    "texto": "LEVADURA DE CERVEZA BOTANITAS",
+    "registros": []
+   }
+  ]
+ }
+]

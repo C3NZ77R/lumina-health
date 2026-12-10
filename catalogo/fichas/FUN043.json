@@ -1,0 +1,30 @@
+{
+  "codigo": "FUN043",
+  "nombre": "Vinagre de sidra de manzana Funat 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Vinagre de sidra de manzana de Funat, elaborado a partir de la fermentación natural de manzanas seleccionadas, con la madre del vinagre.\nPresentación: botella de 500 ml.\nComposición: vinagre de sidra de manzana con la madre, componente que se forma durante la fermentación y conserva las características propias del producto.\nModo de uso: puede usarse en la cocina como aderezo para ensaladas, en preparaciones culinarias y como ingrediente en marinados y recetas.",
+  "fuentes_descripcion": [
+    "https://estarbienonline.com/producto/vinagre-de-sidra-de-manzana-fermentado-natural-de-manzana-funat-500-ml/",
+    "https://www.misvitaminas.com.co/vinagre-de-sidra-de-manzana-funat-500-ml"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://estarbienonline.com/wp-content/uploads/2025/08/Img_Mesa-de-trabajo-1-copia-14-scaled-1.webp",
+      "pagina": "https://estarbienonline.com/producto/vinagre-de-sidra-de-manzana-fermentado-natural-de-manzana-funat-500-ml/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://estarbienonline.com/wp-content/uploads/2025/08/Img_Mesa-de-trabajo-1-copia-15-600x600-1.jpg",
+      "pagina": "https://estarbienonline.com/producto/vinagre-de-sidra-de-manzana-fermentado-natural-de-manzana-funat-500-ml/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

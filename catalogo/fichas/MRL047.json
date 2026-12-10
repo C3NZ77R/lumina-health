@@ -1,0 +1,25 @@
+{
+  "codigo": "MRL047",
+  "nombre": "Echinacea Mineralin x 100 cápsulas",
+  "presentacion": "x 100 cápsulas",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Echinacea de la marca Mineralin: complemento natural elaborado a base de equinácea.\nPresentación: 100 cápsulas.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/echinacea-mineralin/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.png",
+      "url": "https://jardinencantadopasto.com/wp-content/uploads/2024/05/ECHINACEA-CAPSULAS-MINERALIN.png",
+      "pagina": "https://jardinencantadopasto.com/producto/echinacea-mineralin/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

@@ -1,0 +1,31 @@
+{
+  "codigo": "FRE197",
+  "nombre": "Mieltertos Zero Masticables Natural Freshly x 12 sobres",
+  "presentacion": "Caja x 12 sobres",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Mieltertos Zero es un producto en pastillas masticables de la marca Natural Freshly, sin azúcar añadida.\nPresentación: 12 sobres de pastillas masticables.\nEntre sus ingredientes están el propóleo y la stevia como endulzante.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://ecofarma.co/producto/mieltertos-zero-cx12-sobres-pastillas-masticablesnatural-freshly/",
+    "https://www.hebevital.com.co/product/mieltertos-zero-pastillas-masticables-12sobres-natural-freshly/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://ecofarma.co/wp-content/uploads/2024/11/MIELTERTOS-ZERO-CX12-SOBRES-PASTILLAS-MASTICABLESNATURAL-FRESHLY-1.webp",
+      "pagina": "https://ecofarma.co/producto/mieltertos-zero-cx12-sobres-pastillas-masticablesnatural-freshly/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/MIELTERTOS_ZERO_PASTILLAS_MASTICABLES_X_12_SOB-natural-freshly.webp",
+      "pagina": "https://www.hebevital.com.co/product/mieltertos-zero-pastillas-masticables-12sobres-natural-freshly/"
+    }
+  ],
+  "peso_kg": 0.2,
+  "largo_cm": 13,
+  "ancho_cm": 10,
+  "alto_cm": 8,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

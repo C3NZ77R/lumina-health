@@ -1,0 +1,43 @@
+{
+  "codigo": "FRE022",
+  "nombre": "Artrisan Plus Natural Freshly x20 Cápsulas",
+  "presentacion": "Blíster x 20 cápsulas",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Artrisan Plus de la marca Natural Freshly, producto en cápsulas.\nPresentación: caja por 20 cápsulas en blíster.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/artrisan-plus-natural-freshly-20-capsulas-apoyo-articular/",
+    "https://www.drogueriasanjorge.com/tienda/naturales/control-articular/artrisan-plus-20-capsulas-freslhy/",
+    "https://www.olimpica.com/artrisan-plus-500-mg-caja-x-20-capsulas-7707232092560-1603900/p",
+    "https://naturlinecolombia.com.co/inicio/718-natural-freshly-artrisan-plus-blister-envios-a-colombia-caja20-capsulas.html"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/09/ARTRISAN_PLUS_X_20_CAPSULAS-NATURAL-FRESHLY.webp",
+      "pagina": "https://www.hebevital.com.co/product/artrisan-plus-natural-freshly-20-capsulas-apoyo-articular/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://www.drogueriasanjorge.com/wp-content/uploads/2024/04/7707232092560-1.jpg",
+      "pagina": "https://www.drogueriasanjorge.com/tienda/naturales/control-articular/artrisan-plus-20-capsulas-freslhy/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://olimpica.vteximg.com.br/arquivos/ids/643742/7707232092560.jpg",
+      "pagina": "https://www.olimpica.com/artrisan-plus-500-mg-caja-x-20-capsulas-7707232092560-1603900/p"
+    },
+    {
+      "archivo": "4.png",
+      "url": "https://naturlinecolombia.com.co/1251-large_default/natural-freshly-artrisan-plus-blister-envios-a-colombia-caja20-capsulas.jpg",
+      "pagina": "https://naturlinecolombia.com.co/inicio/718-natural-freshly-artrisan-plus-blister-envios-a-colombia-caja20-capsulas.html"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

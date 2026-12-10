@@ -1,0 +1,37 @@
+{
+  "codigo": "HTY081",
+  "nombre": "Spirulina 400 mg Healthy America x 90 Softgels",
+  "presentacion": "Frasco x 90 cápsulas blandas (softgels)",
+  "tipo": "suplemento",
+  "registro": "SD2023-0002164-R1",
+  "descripcion": "NaturAlgae Spirulina es un suplemento dietario en cápsulas blandas de la marca Healthy America, elaborado con polvo de alga espirulina.\n\nPresentación: frasco por 90 cápsulas blandas (softgels). Tamaño de porción: 3 cápsulas blandas; 30 porciones por envase.\n\nCantidad por porción (3 cápsulas blandas), según la tabla nutricional: polvo de espirulina, alga (Arthrospira platensis) 1.200 mg, es decir, 400 mg por cápsula. Ingredientes: polvo de espirulina, alga (Arthrospira platensis). La etiqueta indica que es un producto sin OGM (Non GMO) y hecho en Estados Unidos.\n\nModo de uso: como suplemento dietario, tomar tres (3) cápsulas blandas al día, preferiblemente con una comida.\n\nAdvertencias: mantener fuera del alcance de los niños. Almacenar en un lugar fresco y seco.\n\nRegistro sanitario INVIMA: SD2023-0002164-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://www.falabella.com.co/falabella-co/product/147788064/SUPLEMENTO-DIETARIO-ESPIRULINA-X-90-UNIDADES.",
+    "https://media.falabella.com/falabellaCO/147788065_02/w=1500",
+    "https://www.locatelcolombia.com/751273778133-spirulina-healthy-america-1200mg-x-90-capsulas/p",
+    "https://www.datos.gov.co/resource/ui32-p9f2.json?expediente=20034734"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://media.falabella.com/falabellaCO/147788065_01/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/147788064/SUPLEMENTO-DIETARIO-ESPIRULINA-X-90-UNIDADES."
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://media.falabella.com/falabellaCO/147788065_02/w=1500",
+      "pagina": "https://www.falabella.com.co/falabella-co/product/147788064/SUPLEMENTO-DIETARIO-ESPIRULINA-X-90-UNIDADES."
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://locatelcolombia.vteximg.com.br/arquivos/ids/409607/751273778133_1_Spirulina%20Healthy%20America%201200Mg%20X%2090%20Capsulas.jpg",
+      "pagina": "https://www.locatelcolombia.com/751273778133-spirulina-healthy-america-1200mg-x-90-capsulas/p"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "El frasco dice «Spirulina 1200 mg (Per Serving)», 90 softgels: porción de 3 cápsulas = 400 mg c/u, coincide con el código x90 de 400 mg. Composición y uso leídos de la foto de la etiqueta (Falabella). El texto del vendedor en Falabella trae promesas no permitidas y otro registro (SD2024-0004844); no se usó. Peso y medidas estimados según brief."
+}

@@ -1,0 +1,38 @@
+{%- comment -%} Barra de búsqueda, tipo, orden y laboratorios. Uso: {% render 'filtros', collection: collection, q: '' %} {%- endcomment -%}
+<div class="filtros">
+  <div class="wrap">
+    <div class="fila">
+      <form action="{{ routes.search_url }}" method="get" role="search">
+        <input class="campo" type="search" name="q" value="{{ q | escape }}" placeholder="Buscar por nombre o laboratorio" aria-label="Buscar productos">
+        <input type="hidden" name="type" value="product">
+        <input type="hidden" name="options[prefix]" value="last">
+      </form>
+      <select class="campo" id="tipo" aria-label="Tipo de producto" data-ir>
+        <option value="{{ routes.all_products_collection_url }}">Todos los tipos</option>
+        {%- for c in collections -%}
+          {%- if c.handle == 'frontpage' or c.products_count == 0 -%}{%- continue -%}{%- endif -%}
+          <option value="{{ c.url }}"{% if collection and c.handle == collection.handle %} selected{% endif %}>{{ c.title }}</option>
+        {%- endfor -%}
+      </select>
+      {%- if collection -%}
+      {%- assign orden = collection.sort_by | default: collection.default_sort_by -%}
+      <select class="campo" id="orden" aria-label="Ordenar" data-orden>
+        <option value="manual"{% if orden == 'manual' %} selected{% endif %}>Destacados</option>
+        <option value="best-selling"{% if orden == 'best-selling' %} selected{% endif %}>Más vendidos</option>
+        <option value="title-ascending"{% if orden == 'title-ascending' %} selected{% endif %}>Nombre A-Z</option>
+        <option value="price-ascending"{% if orden == 'price-ascending' %} selected{% endif %}>Precio: menor a mayor</option>
+        <option value="price-descending"{% if orden == 'price-descending' %} selected{% endif %}>Precio: mayor a menor</option>
+        <option value="created-descending"{% if orden == 'created-descending' %} selected{% endif %}>Más recientes</option>
+      </select>
+      {%- endif -%}
+    </div>
+    <div class="chips" role="group" aria-label="Filtrar por laboratorio">
+      {%- assign lab = '' -%}{%- if collection -%}{%- assign lab = collection.current_vendor -%}{%- endif -%}
+      <a class="chip{% if lab == blank %} activo{% endif %}" href="{{ routes.all_products_collection_url }}">Todos</a>
+      {%- for v in shop.vendors -%}
+        {%- if v == shop.name -%}{%- continue -%}{%- endif -%}
+        <a class="chip{% if lab == v %} activo{% endif %}" href="{{ v | url_for_vendor }}">{{ v | escape }}</a>
+      {%- endfor -%}
+    </div>
+  </div>
+</div>

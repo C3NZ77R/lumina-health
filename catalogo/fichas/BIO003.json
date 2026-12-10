@@ -1,0 +1,33 @@
+{
+  "codigo": "BIO003",
+  "nombre": "Bioprosure Kids Biopronat x 700 g",
+  "presentacion": "Polvo x 700 g",
+  "tipo": "desconocido",
+  "registro": "",
+  "descripcion": "Bioprosure Kids de la marca Biopronat, suplemento nutricional infantil con proteínas, vitaminas y minerales.\nPresentación: x 700 g.\nComposición, modo de uso y advertencias: consultar la etiqueta del producto.",
+  "ficha_corta": true,
+  "fuentes_descripcion": [
+    "https://jardinencantadopasto.com/producto/bioprosure-kids-700gr-biopronat/",
+    "https://miproductonatural.com/product/bioprosure-kids-x-700-gr-biopronat/",
+    "https://naturistavirtual.com/producto/bioprosure-kids-x-700-gr-biopronat/",
+    "https://naturistaacosta.com/producto/bioprosure-kids-biopronat-700g/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://miproductonatural.com/wp-content/uploads/2026/06/biopresure-kids-700-g-biopronat.jpg",
+      "pagina": "https://miproductonatural.com/product/bioprosure-kids-x-700-gr-biopronat/"
+    },
+    {
+      "archivo": "2.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/07/Bioprosure-Kids-Biopronat-700g.png",
+      "pagina": "https://naturistaacosta.com/producto/bioprosure-kids-biopronat-700g/"
+    }
+  ],
+  "peso_kg": 0.9,
+  "largo_cm": 13,
+  "ancho_cm": 13,
+  "alto_cm": 18,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

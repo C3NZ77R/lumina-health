@@ -1,0 +1,18 @@
+{
+  "codigo": "LIS010",
+  "nombre": "Crema Avena Lissia x 410 ml",
+  "presentacion": "Frasco x 410 ml",
+  "tipo": "cosmetico",
+  "registro": "",
+  "descripcion": "Crema con avena para manos y cuerpo. Cosmético de la marca Lissia (Beauty Line from Lissia, Laboratorios Lissia).\nPresentación: 410 ml.\nSegún el fabricante, es ideal para mantener el cuerpo y las manos humectados y suaves, por su alto contenido de emolientes y humectantes.\nModo de uso: se recomienda utilizar el producto diariamente después del baño, aplicándolo sobre todo el cuerpo, especialmente sobre codos, tobillos y talones.\nLa tienda del fabricante lista esta crema en tamaños de 410 ml y 750 ml; este producto corresponde a la presentación de 410 ml.",
+  "fuentes_descripcion": [
+    "https://lissia.com.co/producto/crema-con-avena/"
+  ],
+  "imagenes": [],
+  "peso_kg": 0.5,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 18,
+  "estado": "ficha_lista",
+  "nota": "Ficha del fabricante no lista ingredientes de la avena (su texto de ingredientes es el de la crema Q10); se omitió. Tamaño por confirmar en el envase."
+}

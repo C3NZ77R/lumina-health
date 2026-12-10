@@ -1,0 +1,25 @@
+{
+  "codigo": "BIO011",
+  "nombre": "Finicol jarabe Biopronat 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "registro": "RSA-003386-2017",
+  "descripcion": "Finicol de Biopronat en jarabe.\nPresentación: frasco x 500 ml.\nIngredientes principales: papaya, ciruela, pitahaya, semilla de chía y sabor natural a ciruela.\nModo de consumo: tomar 2 cucharadas (30 ml) al día, preferiblemente en ayunas o antes de dormir. Puede diluirse en agua o jugo.\nConservación: en un lugar fresco, protegido de la luz solar directa. Una vez abierto, mantener refrigerado.\n\nRegistro sanitario INVIMA: RSA-003386-2017",
+  "ficha_corta": false,
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/finicol-jarabe-biopronat-500ml/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/FINICOL-JARABE-X-500-ML-BIPRONAT.webp",
+      "pagina": "https://www.hebevital.com.co/product/finicol-jarabe-biopronat-500ml/"
+    }
+  ],
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow)"
+}

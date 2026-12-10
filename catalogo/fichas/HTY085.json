@@ -1,0 +1,40 @@
+{
+  "codigo": "HTY085",
+  "nombre": "Sylbin+ Healthy America x 60 cápsulas blandas",
+  "presentacion": "60 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Suplemento dietario en cápsulas blandas Sylbin+ de la marca Healthy America.\nPresentación: 60 cápsulas blandas.\nComposición por cápsula: vitamina C 6 mg; berenjena 150 mg; alcachofa, remolacha, rábano y frambuesa 31,25 mg de cada una; lecitina de soya 50 mg; pancreatina porcina 25 mg; ácido L-glutámico 50 mg; L-cisteína 50 mg; glicina 50 mg; piel de uva (80% polifenoles) 50 mg; hojas de diente de león 50 mg; L-carnitina 25 mg; fruto de Schisandra chinensis 25 mg; raíz de cúrcuma 15 mg; L-metionina 5 mg.\nModo de uso: solo adultos. Tomar 2 cápsulas blandas al día con alimentos. No tomar dentro de la hora siguiente al consumo de medicamentos. No exceder la porción recomendada.\nAdvertencias: No consumir en estado de embarazo y lactancia. Puede causar hipersensibilidad. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/sylbin-™-60-softgels",
+    "https://secure.carulla.com/sylbin-60-softgels-942893/p"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1682_-_SYLBIN_X_60_CAPSULAS_BLANDAS_1.jpg",
+      "pagina": "https://healthy-america.com.co/products/sylbin-™-60-softgels"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1682_-_SYLBIN_X_60_CAPSULAS_BLANDAS_2.jpg",
+      "pagina": "https://healthy-america.com.co/products/sylbin-™-60-softgels"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1682_-_SYLBIN_X_60_CAPSULAS_BLANDAS_3.jpg",
+      "pagina": "https://healthy-america.com.co/products/sylbin-™-60-softgels"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://carulla.vteximg.com.br/arquivos/ids/25082434/Sylbin-60-Softgels-1325087_a.jpg",
+      "pagina": "https://secure.carulla.com/sylbin-60-softgels-942893/p"
+    }
+  ],
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

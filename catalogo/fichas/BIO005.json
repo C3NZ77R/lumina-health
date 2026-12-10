@@ -1,0 +1,31 @@
+{
+  "codigo": "BIO005",
+  "nombre": "Clorofila Líquida Biopronat 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "registro": "",
+  "descripcion": "Clorofila Líquida de Biopronat: bebida en presentación líquida.\nPresentación: frasco de 500 ml.\nIngredientes declarados: té verde, espinaca, spirulina y vitaminas B1, B6 y B12. Endulzada con stevia, sin azúcar añadida. Sabor a clorofila.\nModo de uso: agitar antes de usar. Tomar 1 o 2 cucharadas (15 ml) disueltas en un vaso de agua (200 ml), una o dos veces al día. Se puede tomar fría o al tiempo.\nConservación: mantener refrigerada una vez abierta.",
+  "fuentes_descripcion": [
+    "https://www.hebevital.com.co/product/clorofila-liquida-biopronat-500ml/",
+    "https://www.variedadesel47.co/clorofila-jbe-x-500-ml-biopronat/",
+    "https://naturistaacosta.com/producto/clorofila-500-ml-biopronat/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2025/10/clorofila-biopronat.webp",
+      "pagina": "https://www.hebevital.com.co/product/clorofila-liquida-biopronat-500ml/"
+    },
+    {
+      "archivo": "3.png",
+      "url": "https://naturistaacosta.com/wp-content/uploads/2025/10/Clorofila-500-Ml-Biopronat.png",
+      "pagina": "https://naturistaacosta.com/producto/clorofila-500-ml-biopronat/"
+    }
+  ],
+  "peso_kg": 0.65,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 22,
+  "estado": "sin_imagenes",
+  "nota": "desde catálogo (workflow) | fotos: Foto 2 es otro diseño de etiqueta (500 ml) y tiene marca de agua de otra tienda."
+}

@@ -1,0 +1,29 @@
+{
+  "codigo": "FUN003",
+  "nombre": "Alcachofa Funat x 100 Tabletas",
+  "presentacion": "Frasco x 100 tabletas",
+  "tipo": "medicamento",
+  "registro": "PFT2019-000143-R2",
+  "descripcion": "Alcachofa Funat es un producto fitoterapéutico en tabletas de Laboratorios Funat.\n\nPresentación: frasco por 100 tabletas.\n\nComposición: cada tableta contiene hojas secas y pulverizadas de alcachofa (Cynara scolymus L.) 500 mg.\n\nDosis recomendada: 2 tabletas 3 veces al día. Uso aprobado: colerético, colagogo.\n\nLeer en la etiqueta las indicaciones completas, contraindicaciones y advertencias antes de usar.\n\nRegistro sanitario INVIMA: PFT2019-000143-R2\n\nEs un medicamento. No exceder su consumo. Leer indicaciones y contraindicaciones. Si los síntomas persisten, consultar al médico.",
+  "fuentes_descripcion": [
+    "https://funat.co/producto/alcachofa-100-tabletas/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/ALCACHOFA-TABLETAS.jpg",
+      "pagina": "https://funat.co/producto/alcachofa-100-tabletas/"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://funat.co/wp-content/uploads/2021/07/alcachofa100tabletas_7706849110391_1_1200x1200_MEDICINANATURAL_funat_col.jpg",
+      "pagina": "https://funat.co/producto/alcachofa-100-tabletas/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "sin_imagenes",
+  "nota": "Solo 2 imágenes (dos renders frontales del sitio oficial). Farmatodo muestra Alcachofa Compuesta en la ficha de tabletas: descartada. Falta foto de etiqueta."
+}

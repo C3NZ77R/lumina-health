@@ -1,0 +1,589 @@
+[
+ {
+  "codigo": "BOT019",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Ortiga en gotas Botanitas 60 ml",
+  "nombre_corto": "Ortiga Gotas Botanitas 60 ml",
+  "presentacion": "Frasco en gotas x 60 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Ortiga en gotas de la marca Botanitas (Laboratorios Medick): extracto líquido elaborado a partir de ortiga (Urtica dioica L.).\nPresentación: frasco de 60 ml en gotas, formato líquido.\nComposición: extracto de ortiga (Urtica dioica L.).\nModo de uso: de 10 a 15 gotas diluidas en agua o directamente debajo de la lengua, de 2 a 3 veces al día. Siga las instrucciones del fabricante o las recomendaciones de un profesional de la salud.\nAdvertencias: en algunos casos puede causar molestias estomacales leves o reacciones alérgicas en personas sensibles a la ortiga.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "BOT028",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Enjuague bucal de salvia Botanitas 240 ml",
+  "nombre_corto": "Enjuague Bucal Salvia Botanitas 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "cosmetico",
+  "descripcion": "Enjuague bucal de salvia Botanitas, con aceite esencial de menta y extracto de cardamomo. Sin alcohol y sin parabenos. Deja sensación de frescura, limpieza y aliento fresco.\nPresentación: 240 ml.\nIngredientes: Salvia officinalis extract, Mentha piperita oil, Elettaria cardamomum seed extract, citric acid, glycerin, sodium benzoate, potassium sorbate, sorbitol, polysorbate 80, sodium saccharin, aqua, CI19140, CI42090.\nModo de uso: después del cepillado, enjuagar la boca con una pequeña cantidad durante 20 a 30 segundos y escupir.\nAdvertencias: no ingerir.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "BOT041",
+  "incluir": false,
+  "motivo": "Ningún candidato es crema de urea en sachet de 10 g."
+ },
+ {
+  "codigo": "BOT045",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Citrato de magnesio en polvo Botanitas 250 g coco",
+  "nombre_corto": "Citrato Magnesio Botanitas Polvo 250 g",
+  "presentacion": "Polvo x 250 g, sabor limonada de coco",
+  "tipo": "alimento",
+  "descripcion": "Citrato de magnesio en polvo de la marca Botanitas, sabor a limonada de coco. Mezcla a base de zumo de frutas en polvo para preparar bebida.\nPresentación: 250 g, 50 porciones por envase.\nComposición: citrato de magnesio, zumo de frutas en polvo y saborizante natural de coco.\nModo de uso: mezclar una cucharada del polvo en un vaso de agua o en su bebida favorita, preferiblemente después de una comida. Ajustar la cantidad según las recomendaciones de un profesional de la salud.\nAdvertencias: puede causar malestar gastrointestinal en algunas personas. Si presenta diarrea o calambres estomacales, disminuya la cantidad y consulte con un profesional de la salud.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.35,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "BOT047",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Caléndula en gotas Botanitas 60 ml",
+  "nombre_corto": "Caléndula Gotas Botanitas 60 ml",
+  "presentacion": "Frasco en gotas x 60 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Caléndula en gotas de la marca Botanitas (Laboratorios Medick): solución oral elaborada a base de caléndula (Calendula officinalis).\nPresentación: frasco de 60 ml en gotas.\nComposición: extracto de caléndula.\nModo de uso: 10 gotas dos veces al día, diluidas en agua o jugo. Agitar bien antes de usar. Consulte a un profesional de la salud antes de su consumo.\nAdvertencias: no se recomienda para personas alérgicas a plantas de la familia Asteraceae, ni en embarazo o lactancia sin supervisión médica. Puede presentar molestias gástricas leves; en ese caso consulte a su médico. Almacenar en lugar fresco y seco.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "BOT048",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Citrato de potasio Botanitas polvo 250 g limón",
+  "nombre_corto": "Citrato Potasio Botanitas Polvo 250 g",
+  "presentacion": "Polvo x 250 g, sabor limón",
+  "tipo": "alimento",
+  "descripcion": "K-Citrate Botanitas: citrato de potasio en mezcla en polvo para preparar bebida a base de zumo de frutas, con sabor a limonada.\nPresentación: envase de 250 g, 50 porciones por envase.\nComposición: citrato de potasio, zumo de frutas y sabor a limón.\nModo de uso: disolver una cucharada del polvo en un vaso de agua (aproximadamente 200 ml), mezclar hasta completa disolución y beber de inmediato. Se recomienda tomar una vez al día en la mañana o según las indicaciones de un profesional de la salud.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.35,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "BOT053",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   2
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Castaño de Indias Botanitas 250 mg x 30 cápsulas",
+  "nombre_corto": "Castaño Indias Botanitas 250mg x30 cáps",
+  "presentacion": "30 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Castaño de Indias de la marca Botanitas en cápsulas, elaborado a base de extracto de castaño de Indias (Aesculus hippocastanum), planta de uso tradicional.\nPresentación: 30 cápsulas blandas.\nComposición: cada cápsula aporta 250 mg de extracto de castaño de Indias.\nModo de uso: tomar de 1 a 2 perlas al día, antes de las comidas, con suficiente agua y sin masticarlas.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4
+ },
+ {
+  "codigo": "BOT056",
+  "incluir": false,
+  "motivo": "Solo una publicación es en cápsulas x100 y no trae composición, modo de uso ni advertencias suficientes para una ficha honesta."
+ },
+ {
+  "codigo": "BOT068",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "630",
+   "LOGO-BOTANITAS.png"
+  ],
+  "nombre": "Melena de león con magnesio y B6 Botanitas 250 g",
+  "nombre_corto": "Melena de León Botanitas Polvo 250 g",
+  "presentacion": "Polvo x 250 g, sabor limón",
+  "tipo": "alimento",
+  "descripcion": "Melena de León Botanitas: mezcla en polvo para preparar bebida con melena de león, glicinato de magnesio y vitamina B6, sabor limón.\nPresentación: 250 g, 50 porciones por envase.\nComposición: melena de león, zumo de limón en polvo, glicinato de magnesio, acidulante, fibra prebiótica (inulina) y vitamina B6. Cantidades publicadas: glicinato de magnesio 3990 mg y vitamina B6 26 mg.\nModo de uso: disolver una porción en agua o leche vegetal y mezclar hasta integrar. Puede tomarse una vez al día; ajuste la porción según la etiqueta.\nAdvertencias: si es sensible a algún componente, inicie con una cantidad menor. En embarazo o con condiciones especiales, consulte a un profesional de la salud.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.35,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "BOT069",
+  "incluir": false,
+  "motivo": "Ningún candidato es el desodorante azul de 60 ml (los hallados no lo declaran)."
+ },
+ {
+  "codigo": "BOT078",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Remineral con iones Botanitas x 30 sachets",
+  "nombre_corto": "Remineral Iones Botanitas x30 sachets",
+  "presentacion": "Caja x 30 sachets, sabor maracuyá",
+  "tipo": "desconocido",
+  "descripcion": "Remineral con Iones de la marca Botanitas: bebida en polvo de preparación instantánea con sabor a maracuyá, con minerales y electrolitos.\nPresentación: caja x 30 sachets individuales.\nComposición: la fórmula combina sodio, potasio, magnesio y calcio.\nModo de uso: mezclar el contenido de un sobre en agua. Su formato en sobres permite llevarlo al trabajo, al gimnasio o de viaje, sin necesidad de medir cantidades.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.4,
+  "largo_cm": 15,
+  "ancho_cm": 10,
+  "alto_cm": 10
+ },
+ {
+  "codigo": "BOT080",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Remineral con iones Botanitas sobre 10 g",
+  "nombre_corto": "Remineral Iones Botanitas Sobre 10 g",
+  "presentacion": "Sobre individual x 10 g, sabor maracuyá",
+  "tipo": "desconocido",
+  "descripcion": "Remineral con Iones de la marca Botanitas: mezcla en polvo a base de zumo de fruta y minerales para preparar una bebida con sabor natural a maracuyá.\nPresentación: un sobre individual de 10 g.\nComposición: aporta cuatro electrolitos: sodio, potasio, magnesio y calcio, además de zumo de fruta.\nModo de uso: preparar la bebida con el contenido del sobre. Dirigido a adultos que desean complementar su alimentación con electrolitos.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.03,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 1
+ },
+ {
+  "codigo": "BOT081",
+  "incluir": false,
+  "motivo": "Las tiendas declaran sachets de 6 g y el fabricante de 5 g; no se puede saber qué presentación es la de bodega."
+ },
+ {
+  "codigo": "BOT082",
+  "incluir": false,
+  "motivo": "Ningún candidato es Biocolágeno 240 ml."
+ },
+ {
+  "codigo": "BOT084",
+  "incluir": false,
+  "motivo": "Ningún candidato es multivitamínico en jarabe 240 ml (solo cápsulas y otros jarabes)."
+ },
+ {
+  "codigo": "FUN001",
+  "incluir": false,
+  "motivo": "La bodega lista tabletas y los candidatos son cápsulas."
+ },
+ {
+  "codigo": "FUN003",
+  "incluir": false,
+  "motivo": "La bodega lista alcachofa en tabletas; los candidatos son cápsulas o alcachofa compuesta."
+ },
+ {
+  "codigo": "FUN004",
+  "incluir": false,
+  "motivo": "La publicación con boldo no declara 60 ml y las de 60 ml no incluyen boldo."
+ },
+ {
+  "codigo": "FUN005",
+  "incluir": false,
+  "motivo": "Es un combo 360+170 ml y ningún candidato lo es."
+ },
+ {
+  "codigo": "FUN016",
+  "incluir": false,
+  "motivo": "Las publicaciones de 60 ml no traen datos suficientes para 350 caracteres honestos (sin composición)."
+ },
+ {
+  "codigo": "FUN017",
+  "incluir": false,
+  "motivo": "La bodega lista tabletas x80 y los candidatos son cápsulas."
+ },
+ {
+  "codigo": "FUN018",
+  "incluir": false,
+  "motivo": "Ningún candidato declara desodorante antibacterial de 60 g."
+ },
+ {
+  "codigo": "FUN023",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "630",
+   "logo-funat.webp"
+  ],
+  "nombre": "Hepanat Silimarina Funat x 30 cápsulas",
+  "nombre_corto": "Hepanat Silimarina Funat x30 cápsulas",
+  "presentacion": "Caja x 30 cápsulas blandas",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Hepanat Silimarina de Funat: cápsulas elaboradas con extracto estandarizado de cardo mariano (Silybum marianum).\nPresentación: caja por 30 cápsulas blandas (softgels).\nComposición: cada cápsula contiene 167 mg de extracto de semillas de cardo mariano estandarizado al 80% de silimarina, equivalente a 133,6 mg de silimarina.\nModo de uso: consumir tres cápsulas al día, preferiblemente con alimentos, o según recomendación del fabricante.\nAdvertencias: consulte a su médico antes de utilizar este producto y evite automedicarse.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 12,
+  "ancho_cm": 8,
+  "alto_cm": 4
+ },
+ {
+  "codigo": "FUN025",
+  "incluir": false,
+  "motivo": "La bodega es lecitina en polvo 300 g; los candidatos son cápsulas."
+ },
+ {
+  "codigo": "FUN031",
+  "incluir": false,
+  "motivo": "Es una promoción castaño más gel y ningún candidato es ese combo."
+ },
+ {
+  "codigo": "FUN041",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Zinc Plus Funat x 30 tabletas",
+  "nombre_corto": "Zinc Plus Funat x 30 tabletas",
+  "presentacion": "Frasco x 30 tabletas",
+  "tipo": "suplemento",
+  "descripcion": "Zinc Plus de Funat: suplemento dietario en tabletas que aporta zinc en forma de óxido de zinc, un mineral esencial que forma parte de múltiples procesos nutricionales del organismo.\nPresentación: frasco con 30 tabletas.\nComposición: zinc en forma de óxido de zinc.\nModo de uso: tomar 1 tableta al día, preferiblemente con una comida principal.\nDirigido a adultos y adultos mayores que desean complementar su alimentación con zinc.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.15,
+  "largo_cm": 6,
+  "ancho_cm": 6,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FUN042",
+  "incluir": false,
+  "motivo": "Ningún candidato declara Hepanat x60 cápsulas."
+ },
+ {
+  "codigo": "FUN043",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   3,
+   5
+  ],
+  "imagenes_excluir": [
+   "630"
+  ],
+  "nombre": "Vinagre de sidra de manzana Funat 500 ml",
+  "nombre_corto": "Vinagre Sidra Manzana Funat 500 ml",
+  "presentacion": "Frasco x 500 ml",
+  "tipo": "alimento",
+  "descripcion": "Vinagre de sidra de manzana de Funat, elaborado a partir de la fermentación natural de manzanas seleccionadas, con la madre del vinagre.\nPresentación: botella de 500 ml.\nComposición: vinagre de sidra de manzana con la madre, componente que se forma durante la fermentación y conserva las características propias del producto.\nModo de uso: puede usarse en la cocina como aderezo para ensaladas, en preparaciones culinarias y como ingrediente en marinados y recetas.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "FUN047",
+  "incluir": false,
+  "motivo": "Ningún candidato confirma a la vez masticable y x100 tabletas."
+ },
+ {
+  "codigo": "FUN048",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Endulnat estevia líquida Funat 25 ml",
+  "nombre_corto": "Endulnat Estevia Funat Gotas 25 ml",
+  "presentacion": "Frasco cuentagotas x 25 ml",
+  "tipo": "alimento",
+  "descripcion": "Endulnat de Funat: endulzante líquido elaborado con estevia orgánica (extracto de Stevia rebaudiana).\nPresentación: frasco cuentagotas de 25 ml, con aproximadamente 60 porciones por envase.\nComposición: estevia orgánica líquida. Sin gluten, sin calorías y sin colorantes.\nModo de uso: agregar de 2 a 3 gotas a la bebida o preparación favorita y ajustar la cantidad según la preferencia de dulzor. Sirve para endulzar café, jugos, postres, batidos o infusiones.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FUN050",
+  "incluir": false,
+  "motivo": "La bodega no indica variedad ni sabor y hay varios Bel Colagmin de 300 g distintos."
+ },
+ {
+  "codigo": "FUN055",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0
+  ],
+  "imagenes_excluir": [],
+  "nombre": "Estevia endulzante Funat en polvo 200 g",
+  "nombre_corto": "Estevia Funat Polvo 200 g",
+  "presentacion": "Polvo x 200 g",
+  "tipo": "alimento",
+  "descripcion": "Estevia de Funat: endulzante de origen vegetal a base de hojas de Stevia rebaudiana.\nPresentación: 200 g en polvo.\nComposición: endulzante a base de hojas de Stevia rebaudiana. Libre de calorías, conservantes y saborizantes artificiales.\nModo de uso: añadir la cantidad deseada para endulzar bebidas, jugos, infusiones, café, postres o preparaciones. Una pequeña porción equivale a varias cucharaditas de azúcar.\nPuede usarse en bebidas frías o calientes, postres y recetas.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.3,
+  "largo_cm": 10,
+  "ancho_cm": 10,
+  "alto_cm": 13
+ },
+ {
+  "codigo": "FUN056",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "630",
+   "logo-funat.webp"
+  ],
+  "nombre": "Esencia floral Dulces Sueños Funat 25 ml",
+  "nombre_corto": "Esencia Dulces Sueños Funat 25 ml",
+  "presentacion": "Frasco gotero x 25 ml",
+  "tipo": "desconocido",
+  "descripcion": "Dulces Sueños de Funat: esencia floral en gotas, preparada a partir de macerados de flores silvestres en segunda dilución.\nPresentación: frasco con gotero de 25 ml.\nComposición: esencia extraída de flores silvestres.\nModo de uso: niños y adultos, de 7 a 13 gotas debajo de la lengua antes de dormir, o según recomendación del fabricante.\nLas esencias florales se utilizan tradicionalmente dentro de prácticas de bienestar y equilibrio personal.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FUN062",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "630",
+   "funat-2.png"
+  ],
+  "nombre": "Esencia floral Libido Funat gotas 25 ml",
+  "nombre_corto": "Esencia Floral Libido Funat 25 ml",
+  "presentacion": "Frasco gotero x 25 ml",
+  "tipo": "desconocido",
+  "descripcion": "Libido de Funat: esencia floral en gotas, preparada mediante maceración de flores en segunda dilución.\nPresentación: caja con frasco gotero de 25 ml.\nComposición: esencia floral de damiana en vehículo hidroalcohólico.\nModo de uso: tomar de 7 a 13 gotas debajo de la lengua, tres veces al día, o según indicaciones del producto. Agitar suavemente el frasco antes de consumir.\nAdvertencias: no exceder la dosis recomendada.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "FUN063",
+  "incluir": false,
+  "motivo": "La bodega es Bronquinat con miel; los candidatos son totumo sin azúcar."
+ },
+ {
+  "codigo": "FUN065",
+  "incluir": false,
+  "motivo": "Datos insuficientes para 350 caracteres sin afirmaciones de salud."
+ },
+ {
+  "codigo": "FUN073",
+  "incluir": false,
+  "motivo": "Ningún candidato es Antax BID 240 ml."
+ },
+ {
+  "codigo": "FUN078",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "imagenes_excluir": [
+   "630",
+   "funat-2.png"
+  ],
+  "nombre": "Esencia floral Echinacea Funat gotas 25 ml",
+  "nombre_corto": "Esencia Floral Echinacea Funat 25 ml",
+  "presentacion": "Frasco gotero x 25 ml",
+  "tipo": "desconocido",
+  "descripcion": "Echinacea de Funat: esencia floral en gotas elaborada bajo procesos de maceración natural, parte de la línea de esencias florales de la marca.\nPresentación: frasco con gotero de 25 ml.\nComposición: esencia floral de echinacea, macerado de flores en segunda dilución.\nModo de uso: aplicar de 7 a 13 gotas debajo de la lengua, tres veces al día, o según indicación del profesional de salud.",
+  "registro": null,
+  "venta_formula": false,
+  "peso_kg": 0.12,
+  "largo_cm": 4,
+  "ancho_cm": 4,
+  "alto_cm": 11
+ },
+ {
+  "codigo": "NTF006",
+  "incluir": false,
+  "motivo": "La publicación exacta no trae datos suficientes para 350 caracteres honestos."
+ },
+ {
+  "codigo": "NTF010",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "imagenes_excluir": [
+   "Cicalen-Gel-Oral-360ml-Naturfar.jpg",
+   "NATURFAR-LOGO.png"
+  ],
+  "nombre": "Cicalen gel oral de caléndula Naturfar 240 ml",
+  "nombre_corto": "Cicalen Gel Oral Naturfar 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Cicalen de Naturfar: gel oral elaborado con extracto de flores de caléndula.\nPresentación: frasco de 240 ml.\nComposición: cada 100 ml contienen extracto hidroalcohólico 1:1 de flores de caléndula 20 g.\nModo de uso: 1 cucharadita (5 ml) 3 o 4 veces al día, o según la recomendación de un profesional de la salud.\nProducto de venta libre del laboratorio Naturfar.",
+  "registro": "PFT2022-0000046-R2",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "NTF012",
+  "incluir": false,
+  "motivo": "La bodega dice cloruro de magnesio y los candidatos son con colágeno y vitamina C; confirmar con etiqueta."
+ },
+ {
+  "codigo": "NTF014",
+  "incluir": false,
+  "motivo": "Datos insuficientes para 350 caracteres sin afirmaciones de salud."
+ },
+ {
+  "codigo": "NTF016",
+  "incluir": true,
+  "motivo": "",
+  "candidatos": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "imagenes_excluir": [
+   "NATURFAR-LOGO.png"
+  ],
+  "nombre": "Jarabe de jengibre Naturfar 240 ml",
+  "nombre_corto": "Jarabe de Jengibre Naturfar 240 ml",
+  "presentacion": "Frasco x 240 ml",
+  "tipo": "fitoterapeutico",
+  "descripcion": "Jarabe de jengibre de Naturfar, producto fitoterapéutico elaborado con jengibre (Zingiber officinale).\nPresentación: frasco de jarabe por 240 ml.\nComposición: extracto hidroalcohólico de jengibre (Zingiber officinale).\nModo de uso: tomar 1 cucharada (15 ml) tres veces al día.\nProducto de venta libre. Laboratorio: Naturfar. Frasco de jarabe con extracto de jengibre.",
+  "registro": "PFT2023-0002933",
+  "venta_formula": false,
+  "peso_kg": 0.6,
+  "largo_cm": 8,
+  "ancho_cm": 8,
+  "alto_cm": 20
+ },
+ {
+  "codigo": "NTF017",
+  "incluir": false,
+  "motivo": "Ningún candidato es Kadein en gel 60 g."
+ },
+ {
+  "codigo": "NTF020",
+  "incluir": false,
+  "motivo": "Posología contradictoria entre tiendas y datos insuficientes para 350 caracteres honestos."
+ }
+]

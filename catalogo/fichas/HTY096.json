@@ -1,0 +1,34 @@
+{
+  "codigo": "HTY096",
+  "nombre": "Absorb D3 Vitamina D3 2000 UI Healthy America x 100",
+  "presentacion": "100 cápsulas blandas",
+  "tipo": "suplemento",
+  "registro": "",
+  "descripcion": "Suplemento dietario en cápsulas blandas Absorb D3, vitamina D3 de 2.000 UI, de la marca Healthy America.\nPresentación: 100 cápsulas blandas.\nComposición por cápsula: vitamina D3 equivalente a 2.000 UI; lecitina de soya 50 mg; aceite de soya 100 mg.\nModo de uso: solo adultos. Tomar 1 cápsula blanda en la mañana. Tomar este suplemento una hora después de tomar medicamentos. No exceder la porción recomendada.\nAdvertencias: Ingestas superiores a 50 mcg al día de vitamina D pueden causar hipervitaminosis. Puede causar hipersensibilidad. No consumir en estado de embarazo y lactancia. Manténgase fuera del alcance de los niños.\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://healthy-america.com.co/products/absorb-d3-2-000-iu-vitamin-d3-2-000-iu-100-softgels-1"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1874-1_VITAMIN_D3_2.000_IU_PLUS_100_CAPSULAS_BLANDAS_VITAMINA_D3.jpg",
+      "pagina": "https://healthy-america.com.co/products/absorb-d3-2-000-iu-vitamin-d3-2-000-iu-100-softgels-1"
+    },
+    {
+      "archivo": "2.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1874-2_VITAMIN_D3_2.000_IU_PLUS_100_CAPSULAS_BLANDAS_VITAMINA_D3.jpg",
+      "pagina": "https://healthy-america.com.co/products/absorb-d3-2-000-iu-vitamin-d3-2-000-iu-100-softgels-1"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://cdn.shopify.com/s/files/1/0944/4242/2564/files/1874-3_VITAMIN_D3_2.000_IU_PLUS_100_CAPSULAS_BLANDAS_VITAMINA_D3_3.jpg",
+      "pagina": "https://healthy-america.com.co/products/absorb-d3-2-000-iu-vitamin-d3-2-000-iu-100-softgels-1"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}

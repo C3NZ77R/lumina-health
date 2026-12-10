@@ -1,0 +1,54 @@
+{
+  "codigo": "SIS064",
+  "nombre": "Zinc Gluconate 120 mg Natural Systems x 100 Softgels",
+  "presentacion": "Frasco x 100 softgels",
+  "tipo": "suplemento",
+  "registro": "SD2026-0003103-R1",
+  "descripcion": "Zinc Gluconate 120 mg es un suplemento dietario de zinc en forma de gluconato, en cápsulas blandas, de la marca Millenium Natural Systems.\nPresentación: frasco por 100 softgels.\nComposición: zinc 120 mg (gluconato de zinc).\nModo de uso: adultos, tomar 1 softgel al día como suplemento nutricional.\nAdvertencias: No consumir en estado de embarazo y lactancia. Mantener fuera del alcance de los niños.\n\nRegistro sanitario INVIMA: SD2026-0003103-R1\n\nEste producto es un suplemento dietario, no es un medicamento y no suple una alimentación equilibrada.",
+  "fuentes_descripcion": [
+    "https://tienda.sistemanatural.com/producto/suplementos-dietarios-zinc-gluconate-120-mg-100-softgels-mns/",
+    "https://www.hebevital.com.co/product/zinc-gluconate-120-mg-natural-systems-100-softgels-inmunidad-piel-y-bienestar/",
+    "https://misnaturales.com/tienda/zinc-gluconate-120-mg-100-softgels-3/",
+    "https://misnaturales.com/tienda/zinc-gluconate-120-mg-100-softgels/",
+    "https://vidanut.com/producto/zinc-gluconate/",
+    "https://drogueriaverdeynatural.com/tienda/zinc-gluconate-120-mg-systems/"
+  ],
+  "imagenes": [
+    {
+      "archivo": "1.webp",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Zinc-Gluconate-120-mg-x-100-Softgels-vista-frontal.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-zinc-gluconate-120-mg-100-softgels-mns/"
+    },
+    {
+      "archivo": "2.webp",
+      "url": "https://tienda.sistemanatural.com/wp-content/uploads/2026/10/Zinc-Gluconate-120-mg-x-100-Softgels-vista-posterior.webp",
+      "pagina": "https://tienda.sistemanatural.com/producto/suplementos-dietarios-zinc-gluconate-120-mg-100-softgels-mns/"
+    },
+    {
+      "archivo": "3.jpg",
+      "url": "https://www.hebevital.com.co/wp-content/uploads/2026/01/Zinc-Gluconate-120-mg-100-Softgels-Natural-Systems.jpg",
+      "pagina": "https://www.hebevital.com.co/product/zinc-gluconate-120-mg-natural-systems-100-softgels-inmunidad-piel-y-bienestar/"
+    },
+    {
+      "archivo": "4.jpg",
+      "url": "https://misnaturales.com/wp-content/uploads/2023/07/0169-zinc-gluconate-120-mg-millenium-natural-systems-100-cap-misnaturales-tienda-naturista-medellin-colombia-1.jpg",
+      "pagina": "https://misnaturales.com/tienda/zinc-gluconate-120-mg-100-softgels-3/"
+    },
+    {
+      "archivo": "5.jpg",
+      "url": "https://vidanut.com/wp-content/uploads/2019/10/Zinc-Systems.jpg",
+      "pagina": "https://vidanut.com/producto/zinc-gluconate/"
+    },
+    {
+      "archivo": "6.png",
+      "url": "https://drogueriaverdeynatural.com/wp-content/uploads/2024/08/Zinc-Gluconate-120-Mg-100-Sg-Natural-Systems.png",
+      "pagina": "https://drogueriaverdeynatural.com/tienda/zinc-gluconate-120-mg-systems/"
+    }
+  ],
+  "peso_kg": 0.25,
+  "largo_cm": 7,
+  "ancho_cm": 7,
+  "alto_cm": 13,
+  "estado": "ficha_lista",
+  "nota": "desde catálogo (workflow)"
+}
