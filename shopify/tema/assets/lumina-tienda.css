@@ -13,9 +13,8 @@ a.chip{text-decoration:none}
 .card-sin{display:grid;place-items:center;aspect-ratio:1;border-radius:14px;background:var(--bg);color:var(--green-t);font:400 22px/1.1 var(--display);text-transform:uppercase;text-align:center;padding:12px}
 .card-sin.grande{font-size:clamp(28px,4vw,48px)}
 
-/* Pie con políticas */
-.pie-txt{display:grid;gap:6px}
-.pie nav{flex-wrap:wrap;gap:4px 20px}
+/* En Shopify los productos llegan pintados: no hay que reservar alto (dejaba un hueco en colecciones cortas) */
+.cat-lista{min-height:0}
 
 /* Carrito en la cabecera */
 .cab nav a.carro{display:flex;align-items:center;gap:6px}
@@ -24,8 +23,8 @@ a.chip{text-decoration:none}
 .cab nav a[aria-current] b{background:#fff;color:var(--ink)}
 
 /* Producto */
-.migas{font-size:14px;color:var(--ink-2);margin-bottom:18px}
-.migas a{text-underline-offset:4px}
+.migas{font-size:14px;color:var(--ink-2);margin-bottom:6px}
+.migas a{display:inline-block;padding-block:12px;text-underline-offset:4px}   /* alto de dedo */
 .prod-in{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(24px,4vw,56px);align-items:start}
 .prod-img{position:sticky;top:96px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(18px,3vw,40px)}
 .prod-img > img{width:100%;aspect-ratio:1;object-fit:contain}
@@ -34,13 +33,13 @@ a.chip{text-decoration:none}
 .prod-minis img{width:100%;height:100%;object-fit:contain}
 .prod-txt{display:grid;gap:16px;align-content:start}
 .prod-txt h1{font-size:clamp(32px,4.2vw,58px)}
-.prod-txt .card-lab{font-size:14px;text-decoration:none;justify-self:start}
+.prod-txt .card-lab{font-size:14px;text-decoration:none;justify-self:start;padding-block:10px;margin-block:-10px}
 .precio-fila{display:flex;align-items:baseline;gap:12px}
 .precio-fila .precio{font-size:clamp(34px,4vw,48px)}
 .precio-fila s{color:var(--ink-2)}
 .compra{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
 .cant{display:grid;gap:4px;font-size:13px;font-weight:600;color:var(--ink-2)}
-.cant .campo{flex:none;width:92px;text-align:center}
+.cant .campo{flex:none;width:92px;text-align:center;font-size:16px}   /* 16 px: con menos, iOS hace zoom al tocar el campo */
 .cant select.campo{width:auto;text-align:left}
 .compra .btn{flex:1 1 190px;justify-content:center}
 .btn[disabled]{opacity:.5;cursor:not-allowed}
@@ -53,9 +52,10 @@ a.chip{text-decoration:none}
 .rte h2,.rte h3{font-size:26px;color:var(--ink);margin-top:10px}
 .rte a{text-underline-offset:4px}
 .rte article{display:grid;gap:6px;padding-block:14px;border-bottom:1px solid var(--line)}
+.wa-prod{justify-self:start}
 .relacionados .wrap{padding-bottom:80px;display:grid;gap:22px}
 .relacionados h2{font-size:clamp(30px,4vw,48px)}
-.aviso{position:fixed;left:50%;bottom:24px;translate:-50% 0;z-index:40;display:flex;align-items:center;gap:14px;padding:12px 14px 12px 20px;border-radius:999px;background:var(--ink);color:#fff;font-weight:600;box-shadow:0 18px 40px -16px rgba(6,20,15,.6);max-width:calc(100vw - 24px)}
+.aviso{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));translate:-50% 0;z-index:40;display:flex;align-items:center;gap:14px;padding:12px 14px 12px 20px;border-radius:999px;background:var(--ink);color:#fff;font-weight:600;box-shadow:0 18px 40px -16px rgba(6,20,15,.6);max-width:calc(100vw - 24px)}
 .aviso a{flex:none;padding:8px 14px;border-radius:999px;background:var(--sun);color:var(--deep);text-decoration:none}
 
 /* Carrito */
@@ -85,4 +85,6 @@ a.chip{text-decoration:none}
   .carro-lista .precio{grid-area:precio;justify-self:end}.quitar{grid-area:quitar}
   .carro-botones,.carro-botones .btn{width:100%;justify-content:center}
   .cab nav a.carro{padding-inline:10px}
+  .fila form{flex:1 1 100%}   /* el buscador ocupa su fila; tipo y orden se reparten la siguiente */
+  .quitar{width:44px;height:44px}
 }

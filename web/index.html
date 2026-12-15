@@ -33,7 +33,7 @@
 <main>
 <!-- Shopify: sections/hero-scroll.liquid (un bloque por escena: producto, título corto y tres colores) -->
 <section class="hero-pin" data-section="hero-scroll" aria-label="Productos en portada">
-  <h1 class="solo-lector">Lumina Health: productos naturales con registro INVIMA</h1>
+  <div class="lema"><div class="wrap"><h1>Lumina Health: productos naturales con pago contra entrega</h1></div></div>
   <article class="esc" data-sku="HTY067" data-titulo="Omega 3" style="--bg:#0b3d2e;--fg:#fff;--ac:#ffd23f;--acfg:#06140f"></article>
   <article class="esc" data-sku="NTF001" data-titulo="Alcachofa" style="--bg:#d9f2a6;--fg:#0b3d2e;--ac:#0b3d2e;--acfg:#fff"></article>
   <article class="esc" data-sku="FUN034" data-titulo="Sangre de Drago" style="--bg:#ffd23f;--fg:#06140f;--ac:#b01e15;--acfg:#fff"></article>
@@ -46,6 +46,16 @@
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
       </span>
     </div>
+  </div>
+</section>
+
+<!-- Shopify: sections/confianza.liquid (un bloque por dato) -->
+<section class="confia" data-section="confianza" aria-label="Cómo comprar">
+  <div class="wrap">
+    <ul>
+      <li><b>Pagas cuando recibes</b><span>En efectivo, al momento de la entrega.</span></li>
+      <li><b>Envío a toda Colombia</b><span>El precio que ves ya incluye el envío.</span></li>
+    </ul>
   </div>
 </section>
 
@@ -90,8 +100,24 @@
 <!-- Shopify: sections/footer.liquid -->
 <footer class="pie" data-section="footer">
   <div class="wrap">
-    <p>Los suplementos dietarios no son medicamentos y no suplen una alimentación equilibrada.</p>
-    <nav aria-label="Pie"><a href="index.html">Inicio</a><a href="catalogo.html">Catálogo</a></nav>
+    <div class="pie-cols">
+      <div class="pie-marca">
+        <a class="logo" href="index.html"><i></i><span class="logo-txt"><span>Lumina</span> Health</span></a>
+        <p>Pago contra entrega y envío gratis en toda Colombia.</p>
+      </div>
+      <nav aria-label="Tienda">
+        <p class="pie-tit">Tienda</p>
+        <a href="catalogo.html">Todos los productos</a>
+        <a href="catalogo.html?tipo=Suplemento%20dietario">Suplementos</a>
+        <a href="catalogo.html?tipo=Producto%20fitoterap%C3%A9utico">Fitoterapéuticos</a>
+        <a href="catalogo.html?tipo=Cosm%C3%A9tico">Cosméticos</a>
+        <a href="catalogo.html?tipo=Alimento">Alimentos</a>
+      </nav>
+    </div>
+    <div class="pie-base">
+      <p>Los suplementos dietarios no son medicamentos y no suplen una alimentación equilibrada.</p>
+      <p>© 2026 Lumina Health</p>
+    </div>
   </div>
 </footer>
 

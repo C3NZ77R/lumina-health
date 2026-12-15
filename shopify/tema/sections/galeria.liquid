@@ -15,10 +15,8 @@
 {%- endif -%}
 {%- if n > 0 -%}
 <section class="galeria" data-section="galeria" aria-label="Productos destacados">
+  <div class="wrap gal-intro"><h2>{{ section.settings.titulo }}</h2></div>
   <div class="gal-pista">
-    <div class="gal-intro">
-      <h2>{{ section.settings.titulo }}</h2>
-    </div>
     {{ tarjetas }}
     <a class="gal-fin" href="{{ routes.all_products_collection_url }}">Ver los {{ collections.all.products_count }} productos</a>
   </div>

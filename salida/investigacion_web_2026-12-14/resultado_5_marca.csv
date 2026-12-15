@@ -1,0 +1,73 @@
+dropi_id,sku,titulo,busquedas,urls_encontradas,urls_muestra,precio_min,precio_mediana,marketplaces,senales_pauta,tiktok,demanda,veredicto,motivo
+2365825,HRB051,Val Pass Jrb x 360ml Herbeats,0,0,,,,,no,no,sin_evidencia,RED,"Dato de búsqueda de marca; Herbeats no aparece, sin evidencia"
+2364644,FIT015,Valeriana Compuesta Fitocol 60 ml,0,0,,,,,no,no,sin_evidencia,RED,"Dato de búsqueda de marca; Fitocol valeriana no aparece, sin evidencia"
+2363786,BOT004,Valeriana Pasiflora Botanitas x 60 ml,0,3,https://www.exito.com/botanitas-valeriana-pasiflora-calmante-dormir-ansiedad-sueno-100341076-mp/p | https://www.rappi.com.co/tiendas/900164813-larebaja/salud-nutricional | https://www.farmatodo.com.co/producto/500030142-valeriana-60ml-natural-health-envase-x-60ml,15000,16400,Éxito | Rappi | Farmatodo,no,no,media,RED,"Dato de búsqueda de marca; Botanitas 60ml vale 15-16 mil, nuestro precio 3 veces más"
+2365110,FRE159,Venasfull Tonico Piernas x60gr Freshly,0,0,,,,,no,no,sin_evidencia,RED,"Dato de búsqueda de marca; Venasfull no apareció, sin evidencia"
+2364719,FRE160,Vinagre de Manzana Freshly x 750 ml,0,1,https://www.falabella.com.co/falabella-co/product/125962877/Vinagre-Natural-Freshly-Manzana-Cidra-X-750Ml/125962878,21600,21600,Falabella | Mercado Libre,no,si (clips ML),media,RED,Dato de búsqueda de marca; mismo Freshly 750ml a 21.600
+2363883,BOT065,Vinagre de Manzana Botanitas 500 ml,0,0,,,,,no,no,media,RED,"Dato de búsqueda de marca; vinagre abundante en mercado pero sin precio Botanitas, muy competido"
+2363911,FUN081,Vinagre Manzana Alcachofa Funat 500 ml,0,2,https://www.falabella.com.co/falabella-co/product/139580281/Vinagre-de-manzana-con-alcachofa-x-500mL/139580282 | https://www.mercadolibre.com.co/shorts/clips/fvQezt/de-manzana-alcachofa-funat,32200,32200,Falabella | Mercado Libre | Éxito,no,si (clips ML Funat alcachofa),media,RED,"Dato de búsqueda de marca; Funat 500ml cerca de 32 mil, nuestro 54.900 casi 1,7 veces"
+2365184,FUN039,Vina x 200ml Funat,0,0,,,,,no,no,sin_evidencia,RED,Vina Funat 200ml no apareció en búsquedas de Funat; sin evidencia de demanda
+2365111,FRE162,Vinagre Plus Natural Freshly 750 ml,0,0,,,,Mercado Libre,no,si (clips ML Vinagre Plus),media,RED,"Dato de búsqueda de marca; Vinagre Plus en ML sin precio, Freshly vinagre se vende barato"
+2365119,FRE176,Vinagre Plus x 375ml Freshly,0,1,https://www.mercadolibre.com.co/vinagre-berenjena-alcachofa-man/p/MCO49348347,,,Mercado Libre,no,si (clips ML Vinagre Plus 375ml),media,RED,Dato de búsqueda de marca; Vinagre Plus 375ml en ML sin precio; mercado barato
+2365821,HRB047,Vitakal Emforms Jrb x360ml Herbeats,0,0,,,,,no,no,sin_evidencia,RED,Herbeats casi no aparece; sin evidencia
+2365400,NMD049,Vitalcerbina x12 Amp N.Medy,0,0,,,,,no,no,sin_evidencia,RED,Dato de búsqueda de marca; ampollas Vitalcerbina Natural Medy no aparecen
+2365762,EDV014,Vitamax x 20amp Edervit,0,0,,,,,no,no,sin_evidencia,RED,Vitamax Edervit no apareció en búsqueda; sin evidencia
+2365397,NMD046,Wan Pool Jrb x360ml N.Medy,0,0,,,,,no,no,sin_evidencia,RED,Dato de búsqueda de marca; Wan Pool no aparece en Natural Medy
+2364640,FIT010,Zargucol Jarabe Fitocol 240 ml,0,0,,,,,no,no,sin_evidencia,RED,Fitocol casi no indexada; sin evidencia de Zargucol
+2363604,NMD045,Zarzil Jarabe Natural Medy x 360 ml,0,0,,,,,no,no,sin_evidencia,RED,"Dato de búsqueda de marca; Zarzil no aparece, solo otras zarzaparrillas a 26 mil"
+2364898,NTF037,Zerotox Jarabe Hiedra Naturfar 120 ml,0,0,,,,,no,no,sin_evidencia,RED,Zerotox Naturfar no aparece; sin evidencia de demanda
+2364881,NMD053,3G Sure Silver Stevia N.Medy 500g,0,0,,,,,no,no,sin_evidencia,RED,Dato de búsqueda de marca; 3G Sure Silver no aparece
+2364874,NMD017,Gin & Gin Sure Natural Medy 800 g,0,0,,,,,no,no,sin_evidencia,RED,Dato de búsqueda de marca; Gin & Gin Sure no aparece
+2363931,FRE014,Activox Jengibre Limón x6 Sobres,0,0,,,,,no,no,sin_evidencia,RED,Dato de búsqueda de marca; Activox no aparece
+2364654,FRE015,Activox Jengibre Uva-Mora x6 Sobres,0,0,,,,,no,no,sin_evidencia,RED,Dato de búsqueda de marca; Activox no aparece
+2364722,FRE172,Activox Pastillas NF sobre x 4,0,0,,,,,no,no,sin_evidencia,RED,Dato de búsqueda de marca; Activox pastillas no aparece
+2365784,HRB006,Bio Mega x700 gr Herbeats,0,0,,,,,no,no,sin_evidencia,RED,"Herbeats casi no indexado; dato de búsqueda de marca, sin evidencia"
+2365785,HRB007,Biofit x750gr Herbeats,0,0,,,,,no,no,sin_evidencia,RED,"Herbeats casi no indexado; dato de búsqueda de marca, sin evidencia"
+2365786,HRB008,Bioforpat x400 gr Herbeats,0,0,,,,,no,no,sin_evidencia,RED,"Herbeats casi no indexado; dato de búsqueda de marca, sin evidencia"
+2365787,HRB009,Bioforpat x750gr Herbeats,0,0,,,,,no,no,sin_evidencia,RED,"Herbeats casi no indexado; dato de búsqueda de marca, sin evidencia"
+2365789,HRB011,Cebrina Bnp x400 gr Herbeats,0,0,,,,,no,no,sin_evidencia,RED,"Herbeats casi no indexado; dato de búsqueda de marca, sin evidencia"
+2365793,HRB017,Colageno Bnp x750 gr Herbeats,0,0,,,,,no,no,sin_evidencia,RED,"Herbeats casi no indexado; dato de búsqueda de marca, sin evidencia"
+2365796,HRB020,Emforms Kids x400 gr Herbeats,0,0,,,,,no,no,sin_evidencia,RED,"Herbeats casi no indexado; dato de búsqueda de marca, sin evidencia"
+2365837,HRB064,Emforms Kids x750gr Herbeats,0,0,,,,,no,no,sin_evidencia,RED,"Herbeats casi no indexado; dato de búsqueda de marca, sin evidencia"
+2365798,HRB022,Emfors x750gr Herbeats,0,0,,,,,no,no,sin_evidencia,RED,"Herbeats casi no indexado; dato de búsqueda de marca, sin evidencia"
+2364971,BIO024,Bio XL-S x700gr Biopronat,0,1,https://listado.mercadolibre.com.co/bioprosure,,,Mercado Libre,si,no,media,DUDA,"Dato de búsqueda de marca; Bio XL-S sin precio exacto, Biopronat 700g ronda 48-54 mil"
+2364614,BIO032,Biomak Biopronat 700 g,0,1,https://listado.mercadolibre.com.co/bioprosure,,,Mercado Libre,si,no,media,DUDA,"Dato de búsqueda de marca; Biomak sin precio exacto, Biopronat 700g ronda 48-54 mil"
+2363955,BIO034,Bioprosure +50 Biopronat 1000g,0,1,https://listado.mercadolibre.com.co/bioprosure,70000,70000,Mercado Libre,si,no,media,EXCLUSIVO,"Bioprosure +50 1kg a 70 mil en ML; nuestro 76.900 es 1,1 veces; hay demanda"
+2364958,BIO002,Bioprosure Adu x700gr Biopronat,0,1,https://listado.mercadolibre.com.co/bioprosure,47975,50500,Mercado Libre,si (varias tiendas ML),no,media,EXCLUSIVO,"Bioprosure 700g entre 47.975 y 54.000 en ML; nuestro 62.900 es 1,31 veces el mínimo"
+2364603,BIO003,Bioprosure Kids Biopronat 700 g,0,1,https://listado.mercadolibre.com.co/bioprosure,47975,50500,Mercado Libre,si,no,media,DUDA,"Versión Kids no aparece exacta; Bioprosure adulto a 47.975 en ML, hay demanda de marca"
+2364960,BIO006,Colageno x700gr Biopronat,0,1,https://listado.mercadolibre.com.co/bio-colageno,41578,49900,Mercado Libre,si,no,media,DUDA,"Colágeno Biopronat 700g desde 41.578; nuestro 62.900 es 1,51 veces, justo en el límite"
+2364961,BIO008,Colageno Peptidos x700gr Biopronat,0,1,https://listado.mercadolibre.com.co/bio-colageno,41578,49900,Mercado Libre,si,no,media,DUDA,"Péptidos 700g sin precio exacto; colágeno Biopronat desde 41.578, nuestro 63.900 es 1,54 veces"
+2364605,BIO010,Factorvit Biopronat Vainilla 700g,0,1,https://listado.mercadolibre.com.co/bioprosure,,,Mercado Libre,si,no,media,DUDA,"Factorvit existe en ML pero sin precio individual; combo a 120 mil, sin dato comparable"
+2364965,BIO017,Colageno Marino x800gr Biopronat,0,0,,,,Mercado Libre,no,no,baja,DUDA,"Dato de búsqueda de marca; marino 800g Biopronat sin precio; marino 1kg ronda 70 mil, nuestro 83.900"
+2364966,BIO018,Colageno Marino Bolsa x450gr Biopronat,0,0,,,,Mercado Libre,no,no,baja,DUDA,Dato de búsqueda de marca; marino 450g sin precio exacto; nuestro 62.900 parece alto
+2364968,BIO019,Fimicol Fibra x450g Biopronat,0,0,,,,,no,no,sin_evidencia,RED,Dato de búsqueda de marca; Fimicol Fibra no apareció
+2364609,BIO022,Colastiv Colágeno Biopronat 800 g,0,1,https://listado.mercadolibre.com.co/bio-colageno,41578,49900,Mercado Libre,si,no,media,RED,Colastiv 800g a 82.900 frente a colágeno Biopronat 700g de 41-50 mil; muy caro
+2364970,BIO023,Gelicol Colágeno Biopronat 1000 g,0,1,https://listado.mercadolibre.com.co/bio-colageno,41578,49900,Mercado Libre,si,no,media,RED,Gelicol 1000g a 76.900 vs colágeno Biopronat 700g desde 41.578 en ML; precio alto
+2364972,BIO025,Colastiv Colageno x450gr Biopronat,0,1,https://listado.mercadolibre.com.co/bio-colageno,41578,49900,Mercado Libre,si,no,media,DUDA,"Colastiv 450g sin precio exacto; colágeno Biopronat 700g desde 41.578, nuestro 61.900 alto"
+2364973,BIO028,FactorVit Advance Biopronat 1000g,0,1,https://listado.mercadolibre.com.co/bioprosure,70000,70000,Mercado Libre,si,no,media,EXCLUSIVO,"FactorVit Advance 1kg: Bioprosure+50 1kg a 70 mil, nuestro 76.900 es 1,1 veces"
+2364950,3QS032,Colageno Marino 3q Plastico x1000gr 3Q,0,1,https://listado.mercadolibre.com.co/colageno-marino-hidrolizado,70000,65000,Mercado Libre,si,si,alta,EXCLUSIVO,"Dato de búsqueda de marca; marino 3Q 1kg a 70 mil, nuestro 72.900 es 1,04 veces"
+2364927,3QS006,Colageno 3q Hojalata x1000 gr 3Q,0,1,https://listado.mercadolibre.com.co/colageno,70000,65000,Mercado Libre,si,si,alta,EXCLUSIVO,"Dato de búsqueda de marca; colágeno 3Q 1kg a 70 mil, nuestro 74.900 es 1,07 veces"
+2364942,3QS025,Colageno Marino Bolsa x500gr 3q 3Q,0,0,,,,Mercado Libre,si,si,media,DUDA,"Dato de búsqueda de marca; marino 3Q 500g sin precio exacto, nuestro 56.900"
+2364947,3QS029,Colageno Bolsa 500gr 3q 3Q,0,0,,,,Mercado Libre,si,si,media,DUDA,"Dato de búsqueda de marca; colágeno 3Q 500g sin precio exacto, nuestro 56.900"
+2364599,3QS044,C-Bridel Fósforo 3Q 1000 g Vainilla,0,0,,,,,no,no,sin_evidencia,RED,Dato de búsqueda de marca; C-Bridel 3Q no apareció
+2364944,3QS027,Cal Organ x 900gr 3q 3Q,0,0,,,,,no,no,sin_evidencia,RED,Dato de búsqueda de marca; Cal Organ 3Q no apareció
+2364581,3QS002,Calostrum Shiitake 3Q 1000 g,0,0,,,,,no,no,sin_evidencia,RED,Dato de búsqueda de marca; Calostrum Shiitake 3Q no apareció
+2364943,3QS026,Co Organ x 900gr 3q 3Q,0,0,,,,,no,no,sin_evidencia,RED,Dato de búsqueda de marca; Co Organ 3Q no apareció
+2364594,3QS022,Factor Jr Calostro 3Q 1000 g,0,0,,,,,no,no,sin_evidencia,RED,Dato de búsqueda de marca; Factor Jr 3Q no apareció
+2364929,3QS008,Gink 3q Plastico x1000 gr 3Q,0,0,,,,,no,no,sin_evidencia,RED,Dato de búsqueda de marca; Gink 3Q no apareció
+2364868,NLB033,Colágeno Marino Collagen-O NT Labs 700g,0,1,https://www.farmatodo.com.co/producto/500029516-collagen-o-marino-hidrolizado-pote-x-700-gr-nt-labs-pote--x-1,,,Farmatodo,no,no,media,DUDA,Dato de búsqueda de marca; Collagen-O marino 700g en Farmatodo sin precio; nuestro 71.900
+2364867,NLB032,Colágeno Cutix NT Labs 700 g,0,0,,,,,no,no,baja,DUDA,"Dato de búsqueda de marca; Cutix no apareció, colágeno NT Labs sí existe en Farmatodo"
+2365335,NLB016,Colagmix Bolsa x 450gr NT Labs,0,0,,,,,no,no,baja,RED,"Dato de búsqueda de marca; Colagmix no aparece, sin evidencia"
+2365327,NLB010,Fibra Ciruela-piña x700gr NT Labs,0,1,https://listado.mercadolibre.com.co/fibra,32445,32445,Mercado Libre,no,no,media,RED,"Fibra NT Labs 700g a 32.445 en ML; nuestro 60.900 es 1,9 veces"
+2364856,NLB012,Fibra Psyllium Té Verde NT Labs 700g,0,1,https://listado.mercadolibre.com.co/fibra,32445,32445,Mercado Libre,no,no,media,RED,"Fibra NT Labs 700g a 32.445 en ML; nuestro 61.900 es 1,9 veces"
+2364855,NLB011,Fibra Psyllium Té Verde NT Labs 450g,0,1,https://listado.mercadolibre.com.co/fibra,32445,32445,Mercado Libre,no,no,media,RED,"Dato de búsqueda de marca; fibra NT Labs 700g a 32.445 en ML, nuestro 51.900 muy caro"
+2364854,NLB009,Fibra Linaza Ciruela Piña NT Labs 450g,0,1,https://listado.mercadolibre.com.co/fibra,32445,32445,Mercado Libre,no,no,media,RED,"Dato de búsqueda de marca; fibra NT Labs 700g a 32.445 en ML, nuestro 51.900 muy caro"
+2364863,NLB027,Fibra Linaza Té Matcha NT Labs 450g,0,1,https://listado.mercadolibre.com.co/fibra,32445,32445,Mercado Libre,no,no,media,RED,"Dato de búsqueda de marca; fibra NT Labs 700g a 32.445 en ML, nuestro 53.900 muy caro"
+2364864,NLB028,Fibra Fenogreco Berenjena NT Labs 450g,0,1,https://listado.mercadolibre.com.co/fibra,32445,32445,Mercado Libre,no,no,media,RED,"Dato de búsqueda de marca; fibra NT Labs 700g a 32.445 en ML, nuestro 51.900 muy caro"
+2365339,NLB022,Fibra Azul x 400 gr NT Labs,0,1,https://listado.mercadolibre.com.co/fibra,32445,32445,Mercado Libre,no,no,media,RED,"Dato de búsqueda de marca; fibra NT Labs 700g a 32.445 en ML, nuestro 50.900 muy caro"
+2365358,NLB050,Fibra Te Verde Caja X20sachets NT Labs,0,1,https://listado.mercadolibre.com.co/fibra,32445,32445,Mercado Libre,no,no,media,RED,"Dato de búsqueda de marca; fibra NT Labs 700g a 32.445 en ML, nuestro 72.900 muy caro"
+2365336,NLB018,Calcio Mag-zinc x700 gr NT Labs,0,0,,,,,no,no,sin_evidencia,RED,Dato de búsqueda de marca; Calcio Mag-zinc NT Labs no apareció
+2365338,NLB021,Calos x 700gr NT Labs,0,0,,,,,no,no,sin_evidencia,RED,Dato de búsqueda de marca; Calos NT Labs no apareció
+2365341,NLB031,Calostrem Polvo x700gr NT Labs,0,0,,,,,no,no,sin_evidencia,RED,Dato de búsqueda de marca; Calostrem NT Labs no apareció
+2365351,NLB043,Createch Ultrateck x480gr NT Labs,0,0,,,,,no,no,sin_evidencia,RED,Dato de búsqueda de marca; Createch NT Labs no apareció
+2364819,JQN101,Bisgly Magnesio Polvo 300 g Jaquin,0,2,https://www.farmatodo.com.co/producto/500034386-nh-calm-bisglicinato-y-citrato-de-magnesio-natural-health-relajacion-calma-descanso-x450g-natural-health-polvo-x-450gr | https://www.mercadolibre.com.co/shorts/clips/pCI4dE/maxcalm-magnesio-bisglicinato-citrato-polvo-424g,47400,47400,Farmatodo | Mercado Libre,si,no,alta,DUDA,"Bisglicinato polvo: NH Calm 450g a 47.400; nuestro 74.900 es 1,58 veces, mucha competencia"

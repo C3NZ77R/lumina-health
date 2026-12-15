@@ -1,16 +1,42 @@
 <footer class="pie" data-section="footer">
   <div class="wrap">
-    <div class="pie-txt">
-      <p><b>{{ section.settings.pago }}</b></p>
-      <p>{{ section.settings.leyenda }}</p>
+    <div class="pie-cols">
+      <div class="pie-marca">
+        <a class="logo" href="{{ routes.root_url }}"><i></i><span class="logo-txt"><span>Lumina</span> Health</span></a>
+        {%- if section.settings.pago != blank -%}<p>{{ section.settings.pago }}</p>{%- endif -%}
+      </div>
+      <nav class="pie-tienda" aria-label="Tienda">
+        <p class="pie-tit">Tienda</p>
+        <a href="{{ routes.all_products_collection_url }}">Todos los productos</a>
+        {%- for c in collections -%}
+          {%- if c.handle == 'frontpage' or c.products_count == 0 -%}{%- continue -%}{%- endif -%}
+          <a href="{{ c.url }}">{{ c.title }}</a>
+        {%- endfor -%}
+      </nav>
+      {%- if shop.policies.size > 0 -%}
+      <nav aria-label="Ayuda">
+        <p class="pie-tit">Ayuda</p>
+        {%- for politica in shop.policies -%}
+          <a href="{{ politica.url }}">{{ politica.title }}</a>
+        {%- endfor -%}
+      </nav>
+      {%- endif -%}
+      {%- if settings.whatsapp != blank or settings.correo != blank or settings.instagram != blank or settings.tiktok != blank or settings.facebook != blank -%}
+      <div>
+        <p class="pie-tit">Contacto</p>
+        {%- if settings.whatsapp != blank -%}<a href="{% render 'wa-url', texto: settings.whatsapp_mensaje %}" target="_blank" rel="noopener">WhatsApp</a>{%- endif -%}
+        {%- if settings.correo != blank -%}<a href="mailto:{{ settings.correo }}">{{ settings.correo }}</a>{%- endif -%}
+        {%- if settings.instagram != blank -%}<a href="{{ settings.instagram }}" target="_blank" rel="noopener">Instagram</a>{%- endif -%}
+        {%- if settings.tiktok != blank -%}<a href="{{ settings.tiktok }}" target="_blank" rel="noopener">TikTok</a>{%- endif -%}
+        {%- if settings.facebook != blank -%}<a href="{{ settings.facebook }}" target="_blank" rel="noopener">Facebook</a>{%- endif -%}
+        {%- if settings.horario != blank -%}<p style="margin-top:8px">{{ settings.horario }}</p>{%- endif -%}
+      </div>
+      {%- endif -%}
     </div>
-    <nav aria-label="Pie">
-      <a href="{{ routes.root_url }}">Inicio</a>
-      <a href="{{ routes.all_products_collection_url }}">Catálogo</a>
-      {%- for politica in shop.policies -%}
-        <a href="{{ politica.url }}">{{ politica.title }}</a>
-      {%- endfor -%}
-    </nav>
+    <div class="pie-base">
+      <p>{{ section.settings.leyenda }}</p>
+      <p>© {{ 'now' | date: '%Y' }} {{ settings.razon_social | default: shop.name }}{% if settings.nit != blank %} · NIT {{ settings.nit }}{% endif %}{% if settings.ciudad != blank %} · {{ settings.ciudad }}{% endif %}</p>
+    </div>
   </div>
 </footer>
 {% schema %}

@@ -1,16 +1,15 @@
 {%- comment -%} Tarjeta de producto: mismo HTML de la web. Uso: {% render 'product-card', product: product %} {%- endcomment -%}
+{%- comment -%} Sin foto no hay tarjeta: la tienda no muestra productos sin imagen. {%- endcomment -%}
+{%- if product.featured_image -%}
 <a class="card" href="{{ product.url }}">
   <div class="card-img">
-    {%- if product.featured_image -%}
-      <img src="{{ product.featured_image | image_url: width: 320 }}" srcset="{{ product.featured_image | image_url: width: 320 }} 320w, {{ product.featured_image | image_url: width: 640 }} 640w" sizes="(max-width: 820px) 45vw, 320px" alt="{{ product.title | escape }}" loading="lazy" width="320" height="320">
-    {%- else -%}
-      <span class="card-sin">{{ product.vendor }}</span>
-    {%- endif -%}
+      <img src="{{ product.featured_image | image_url: width: 320 }}" srcset="{{ product.featured_image | image_url: width: 320 }} 320w, {{ product.featured_image | image_url: width: 640 }} 640w" sizes="(max-width: 820px) 45vw, 320px" alt="{{ product.title | remove: '"' | escape }}" loading="lazy" width="320" height="320">
   </div>
   <div class="card-txt">
     <span class="card-lab">{{ product.vendor }}</span>
-    <span class="card-nom">{{ product.title }}</span>
+    <span class="card-nom">{{ product.title | remove: '"' }}</span>
     <span class="card-pre">{{ product.type }}</span>
     <div class="card-pie"><span class="precio">{{ product.price | money_without_trailing_zeros }}</span><span class="card-ver">Ver ficha</span></div>
   </div>
 </a>
+{%- endif -%}

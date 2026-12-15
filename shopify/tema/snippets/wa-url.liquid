@@ -1,0 +1,3 @@
+{%- comment -%} Dirección de WhatsApp con mensaje. Uso: href="{% render 'wa-url', texto: 'Hola' %}" {%- endcomment -%}
+{%- assign wa_num = settings.whatsapp | remove: ' ' | remove: '+' | remove: '-' -%}
+{{- 'https://wa.me/' | append: wa_num | append: '?text=' -}}{{- texto | default: settings.whatsapp_mensaje | url_encode -}}

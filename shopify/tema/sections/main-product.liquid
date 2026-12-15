@@ -20,7 +20,7 @@
       </div>
       <div class="prod-txt">
         <a class="card-lab" href="{{ product.vendor | url_for_vendor }}">{{ product.vendor }}</a>
-        <h1>{{ product.title }}</h1>
+        <h1>{{ product.title | remove: '"' }}</h1>
         <div class="precio-fila">
           <span class="precio">{{ variante.price | money_without_trailing_zeros }}</span>
           {%- if variante.compare_at_price > variante.price -%}<s>{{ variante.compare_at_price | money_without_trailing_zeros }}</s>{%- endif -%}
@@ -47,6 +47,10 @@
             <button class="btn" type="button" disabled>Agotado</button>
           {%- endif -%}
         {%- endform -%}
+        {%- if settings.whatsapp != blank -%}
+          {%- capture pregunta -%}Hola, quiero saber más de {{ product.title }}.{%- endcapture -%}
+          <a class="enlace wa-prod" href="{% render 'wa-url', texto: pregunta %}" target="_blank" rel="noopener">Preguntar por WhatsApp</a>
+        {%- endif -%}
         <ul class="ventajas">
           {%- if section.settings.ventaja1 != blank -%}<li>{{ section.settings.ventaja1 }}</li>{%- endif -%}
           {%- if section.settings.ventaja2 != blank -%}<li>{{ section.settings.ventaja2 }}</li>{%- endif -%}

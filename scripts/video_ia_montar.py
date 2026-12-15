@@ -33,8 +33,9 @@ def main(spec_path):
              f":line_spacing=10:x=(w-text_w)/2:y=h*0.40:text_align=center:enable='gte(t,{dur})'")
     f.append(f"drawtext=fontfile={FONT}:textfile={tf(s['leyenda'], d)}:fontsize=28:fontcolor=white:borderw=2:bordercolor=black"
              f":line_spacing=6:x=(w-text_w)/2:y=h*0.80:text_align=center:enable='gte(t,{dur})'")
-    f.append(f"drawtext=fontfile={FONT}:text='Imágenes creadas con IA':fontsize=22:fontcolor=white@0.9"
-             f":box=1:boxcolor=black@0.45:boxborderw=8:x=w-text_w-24:y=40")
+    if s.get("etiqueta_ia", True):  # el dueño la quitó en los combos de Navidad (10/12)
+        f.append(f"drawtext=fontfile={FONT}:text='Imágenes creadas con IA':fontsize=22:fontcolor=white@0.9"
+                 f":box=1:boxcolor=black@0.45:boxborderw=8:x=w-text_w-24:y=40")
     a = f"apad=pad_dur={cola},afade=t=out:st={dur - 0.5}:d=1"
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", s["entrada"], "-vf", ",".join(f), "-af", a,
            "-t", f"{total}", "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-pix_fmt", "yuv420p",

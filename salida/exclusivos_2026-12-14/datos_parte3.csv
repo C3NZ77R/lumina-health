@@ -1,0 +1,452 @@
+dropi_id,sku,titulo,nicho,colecciones,precio_tienda,costo,margen_ecom,mercado_min,tiendas_mercado,precio_vs_mercado,invima,con_foto,lista_juan,estado_tienda
+2364038,MRL049,Té Verde Matcha Limón Mineralin 300g,Tés e infusiones,nec-infusiones|nec-plantas,71900,39000,32900,84000,2,0.86,con,si,,active
+2364763,FUN082,"""Gomitas Citrato Magnesio Funat 112,5 g""",Vitaminas y suplementos,nec-vitaminas,70900,38000,32900,41310,3,1.72,sin_verificar,si,,active
+2363810,HTY096,Absorb D3 2000 UI H.America x 100 Sof,Vitaminas y suplementos,nec-vitaminas,63900,31000,32900,34500,14,1.85,sin_verificar,si,,active
+2364650,FRE008,Aceite Hígado Bacalao Freshly x60,Vitaminas y suplementos,nec-vitaminas,63900,31500,32400,37000,1,1.73,con,si,,active
+2364739,FRE229,Aceite Hígado Bacalao NF x200 softgels,Vitaminas y suplementos,nec-vitaminas,108900,76000,32900,,,,sin_verificar,si,,active
+2365448,SIS106,Acid Hyaluronic x60 Sof N.Systems,Vitaminas y suplementos,,75900,43200,32700,,,,sin_verificar,si,,active
+2365056,FRE016,Activox Mastic Caja x 12 Sob Freshly,Vitaminas y suplementos,,56900,24000,32900,,,,sin_verificar,si,,active
+2364773,HTY047,Advance HGH H.America x60 Softgels,Vitaminas y suplementos,,92900,60000,32900,59400,5,1.56,sin_verificar,si,,active
+2364619,BOT001,Ajo Botanitas 480mg x80 Cápsulas,Vitaminas y suplementos,nec-plantas,56900,24500,32400,33900,1,1.68,sin_verificar,si,,active
+2363710,FRE199,Alcachofa 500 mg Freshly x 75 Cap,Vitaminas y suplementos,nec-plantas,57900,25000,32900,23300,3,2.48,con,si,,active
+2363698,BOT003,Alcachofa Botanitas x 100 Tab,Vitaminas y suplementos,nec-plantas,49900,17300,32600,17800,9,2.8,con,si,,active
+2365169,FUN001,Alcachofa Compuesta X100tab Funat,Vitaminas y suplementos,nec-plantas,58900,26300,32600,22000,9,2.68,sin_verificar,si,,active
+2364750,FUN003,Alcachofa Funat x 100 Tabletas,Vitaminas y suplementos,nec-plantas,52900,20500,32400,22000,9,2.4,con,si,,active
+2364839,MRL048,Alcachofa Mineralin x 100 Cápsulas,Vitaminas y suplementos,nec-plantas,60900,28500,32400,42000,1,1.45,sin_verificar,si,,active
+2363756,NTF001,Alcachofa Naturfar x 100 Tab,Vitaminas y suplementos,nec-plantas,50900,18700,32200,31400,4,1.62,con,si,,active
+2365044,FIT018,Alcachofa x60 Cap Fitocol,Vitaminas y suplementos,nec-plantas,58900,26500,32400,39800,1,1.48,sin_verificar,si,,draft
+2363702,BOT030,Alcachofa y Boldo Botanitas x 100 Cap,Vitaminas y suplementos,nec-plantas,54900,22000,32900,28100,5,1.95,con,si,,active
+2365447,SIS100,Alevitor x60 Cap N.Systems,Vitaminas y suplementos,,81900,49000,32900,,,,sin_verificar,si,,draft
+2365198,HTY001,Alive H.America x60 Sof,Vitaminas y suplementos,nec-plantas,85900,53000,32900,66000,3,1.3,sin_verificar,si,,active
+2365199,HTY002,Alluren x60 Sof H.America,Vitaminas y suplementos,,74900,42000,32900,,,,sin_verificar,si,,draft
+2363765,SIS001,Aloe y Vitamina E N.Systems x 60 Cap,Vitaminas y suplementos,nec-piel,73900,41400,32500,53600,1,1.38,con,si,,active
+2365446,SIS098,Alphalip 500mg Natural Systems x60 Sof,Vitaminas y suplementos,,84900,52000,32900,,,,sin_verificar,si,,active
+2363626,HTY003,AM-PM Healthy America x 30+30 Tab,Vitaminas y suplementos,,84900,52000,32900,54000,4,1.57,sin_verificar,si,,active
+2365040,FIT011,Amebacol x 24 Cap Fitocol,Vitaminas y suplementos,,60900,28500,32400,28200,2,2.16,con,si,,active
+2364655,FRE017,Anhmorroida N. Freshly 500mg x50 Cáps,Vitaminas y suplementos,,62900,30500,32400,33000,6,1.91,con,si,,active
+2364835,MRL042,Ansiedad Mineralin x 60 Cápsulas,Vitaminas y suplementos,nec-sueno,60900,28500,32400,,,,sin_verificar,si,,active
+2363900,FUN044,Antax Caléndula Funat Blíster x10 Tab,Vitaminas y suplementos,nec-plantas,38900,6000,32900,,,,con,si,,active
+2365186,FUN047,Antax Masticable Calendula x100 Funat,Vitaminas y suplementos,nec-plantas,59900,27000,32900,,,,sin_verificar,si,,active
+2363613,SIS076,Antioxiplus N.Systems x 60 Sof,Vitaminas y suplementos,nec-vitaminas,78900,46400,32500,49000,4,1.61,con,si,,active
+2365057,FRE018,Apetifort Blister x 30 Caps Freshly,Vitaminas y suplementos,,58900,26000,32900,32400,5,1.82,con,si,,active
+2363721,HTY004,Arth7 Healthy America x 60 Cap,Vitaminas y suplementos,,95900,63000,32900,74000,1,1.3,con,si,,active
+2365880,LED037,Arthri-rheumin x 30 Cap Ledmar,Vitaminas y suplementos,,62900,30000,32900,,,,sin_verificar,si,,draft
+2364781,JQN005,Arthro Patique Jaquin x30 cápsulas,Vitaminas y suplementos,nec-plantas,68900,36000,32900,,,,sin_verificar,si,,active
+2365058,FRE021,Artrisan Antiartritico Blist x20,Vitaminas y suplementos,,50900,18000,32900,,,,sin_verificar,si,,active
+2364657,FRE022,Artrisan Plus N. Freshly x20 Cápsulas,Vitaminas y suplementos,,48900,16000,32900,16700,2,2.93,con,si,,active
+2365347,NLB038,Ashawanda Ultrateck X60sof NT Labs,Vitaminas y suplementos,nec-plantas,60900,28000,32900,,,,sin_verificar,si,,draft
+2365050,FIT029,Ashawanda X60cap Fitocol,Vitaminas y suplementos,nec-plantas,69900,37000,32900,,,,sin_verificar,si,,draft
+2365262,JQN088,Ashwagandha D3 x60 Cap Jaquin,Vitaminas y suplementos,nec-plantas,57900,25500,32400,32300,3,1.79,sin_verificar,si,,active
+2365442,SIS089,Ashwagandha x60 Sof N.Systems,Vitaminas y suplementos,nec-plantas,79900,47500,32400,72900,1,1.1,sin_verificar,si,,active
+2365418,SIS003,Astaxanthin 25000mcg x60 Sof N.Systems,Vitaminas y suplementos,,83900,51000,32900,,,,sin_verificar,si,,draft
+2364900,SIS004,Astaxanthin 250mg N.Systems x30 sg,Vitaminas y suplementos,,107900,75600,32300,93000,1,1.16,sin_verificar,si,,active
+2363600,HTY130,B-100 Complex H.America x 50 Tab,Vitaminas y suplementos,nec-vitaminas,87900,55000,32900,69000,3,1.27,con,si,,active
+2363722,HTY005,B-Complex B12 H.America x 90 Tab,Vitaminas y suplementos,nec-vitaminas,64900,32000,32900,34000,8,1.91,con,si,,active
+2364901,SIS005,Balanced B Complex MNS x100 Softgels,Vitaminas y suplementos,nec-vitaminas,67900,35000,32900,32200,7,2.11,sin_verificar,si,,active
+2364919,SIS090,BCAA 750mg MNS x120 Softgels,Vitaminas y suplementos,nec-gym,96900,64500,32400,65000,5,1.49,sin_verificar,si,,active
+2365216,HTY112,Beautonic Shn x60 Cap H.America,Vitaminas y suplementos,,68900,36000,32900,,,,sin_verificar,si,,active
+2363583,HTY006,Belly Cuts Healthy America x 60 Sof,Vitaminas y suplementos,,79900,47000,32900,,,,con,si,,active
+2363773,SIS091,Betacaroteno 7500 N.Systems x 100 Sof,Vitaminas y suplementos,nec-vitaminas,70900,38700,32200,51765,1,1.37,con,si,,active
+2363628,HTY007,Betacaroteno H.America x 100 Sof,Vitaminas y suplementos,nec-vitaminas,55900,23800,32100,36550,2,1.53,con,si,,active
+2364658,FRE023,BHSN Complex Biotina NF x50 Cáps,Vitaminas y suplementos,nec-vitaminas,63900,31000,32900,,,,sin_verificar,si,,active
+2365124,FRE182,BHSN Forte N.Freshly x100 Cap,Vitaminas y suplementos,,60900,28000,32900,31400,1,1.94,sin_verificar,si,,active
+2365342,NLB034,Bionix Lactobacilus x60 NT Labs,Vitaminas y suplementos,nec-digestion,55900,23000,32900,,,,sin_verificar,si,,active
+2364042,SIS006,Biotina 10000mcg Natural Systems x100,Vitaminas y suplementos,nec-vitaminas,88900,56500,32400,73000,1,1.22,sin_verificar,si,,active
+2364903,SIS007,Biotina 5000mcg N.Systems x100 sg,Vitaminas y suplementos,nec-vitaminas,81900,49000,32900,,,,sin_verificar,si,,active
+2363724,HTY008,Biotina 900 mcg H.America Blíster x 90,Vitaminas y suplementos,nec-vitaminas,62900,30000,32900,37600,3,1.67,con,si,,active
+2363725,HTY009,Biotina 900 mcg H.America x 120 Sof,Vitaminas y suplementos,nec-vitaminas,65900,33000,32900,39000,9,1.69,con,si,,active
+2364617,BIO038,Biotina 900mcg Biopronat x60 Cáps,Vitaminas y suplementos,nec-vitaminas,62900,30000,32900,36000,1,1.75,sin_verificar,si,,active
+2363885,BOT067,Biotina 900mcg Botanitas x30 Softgel,Vitaminas y suplementos,nec-vitaminas,56900,24200,32700,25240,4,2.25,sin_verificar,si,,active
+2363893,FUN010,Biotina 900mcg Funat x60 Softgels,Vitaminas y suplementos,nec-vitaminas,80900,48000,32900,43100,7,1.88,con,si,,active
+2364904,SIS008,Biotina 900mcg MNS x100 Softgels,Vitaminas y suplementos,nec-vitaminas,69900,37000,32900,35000,7,2.0,sin_verificar,si,,active
+2365138,FRE204,Biotina Blister X30sof Freshly,Vitaminas y suplementos,nec-vitaminas,49900,17000,32900,,,,con,si,,active
+2365273,JQN103,Biotina Compuesta x50 Sof Jaquin,Vitaminas y suplementos,nec-vitaminas,62900,30000,32900,,,,sin_verificar,si,,active
+2365360,NLB053,Biotina X90sof NT Labs,Vitaminas y suplementos,nec-vitaminas,66900,34000,32900,,,,sin_verificar,si,,active
+2365407,NTF005,Biotina+zinc X60sof Naturfar,Vitaminas y suplementos,nec-vitaminas,72900,40000,32900,49000,4,1.49,sin_verificar,si,,active
+2363818,HTY127,Bioxin Healthy America x 60 Sof,Vitaminas y suplementos,nec-vitaminas,78900,46000,32900,47000,4,1.68,sin_verificar,si,,active
+2365197,FUN080,Bisglicinato Magnesio Funat,Vitaminas y suplementos,nec-vitaminas,88900,56400,32500,65000,2,1.37,sin_verificar,si,,draft
+2365349,NLB041,Bisglicinato Magnesio X100sof NT Labs,Vitaminas y suplementos,nec-vitaminas,67900,35000,32900,,,,sin_verificar,si,,draft
+2363629,HTY010,Bon Nuit Healthy America x 100 Cap,Vitaminas y suplementos,nec-sueno,86900,54000,32900,64362,7,1.35,con,si,,active
+2364731,FRE209,Bon Sleep Natural Freshly x 30 cápsulas,Vitaminas y suplementos,nec-sueno,56900,24000,32900,23600,2,2.41,sin_verificar,si,,active
+2363913,HTY011,Brainy Healthy America x60 Softgels,Vitaminas y suplementos,,94900,62000,32900,69000,8,1.38,con,si,,active
+2364620,BOT007,Cafetab Botanitas x 120 Tab,Vitaminas y suplementos,,53900,21400,32500,,,,con,si,,active
+2364018,SIS012,Cal Mag Zinc + Vit D MNS x60 Softgels,Vitaminas y suplementos,nec-vitaminas,61900,29700,32200,29000,2,2.13,sin_verificar,si,,active
+2363630,HTY012,Cal-Mag-Zinc D3 H.America x 90 Sof,Vitaminas y suplementos,nec-vitaminas,73900,41000,32900,48450,9,1.53,sin_verificar,si,,active
+2365200,HTY013,Calcitrate x120 Tab H.America,Vitaminas y suplementos,nec-vitaminas,77900,45000,32900,,,,sin_verificar,si,,active
+2363726,HTY014,Calcium 1200 D3 H.America x 100 Sof,Vitaminas y suplementos,nec-vitaminas,68900,36000,32900,43962,4,1.57,con,si,,active
+2363768,SIS013,Calcium 600 Vit D N.Systems x 60 Sof,Vitaminas y suplementos,nec-vitaminas,52900,20000,32900,27600,3,1.92,con,si,,active
+2363751,HTY113,Calcium Liquid D3 H.America x 60 Sof,Vitaminas y suplementos,nec-vitaminas,60900,28000,32900,34170,3,1.78,con,si,,active
+2365861,LED018,Calendula Oficinalis x 30 Cap Ledmar,Vitaminas y suplementos,nec-plantas,48900,16000,32900,,,,sin_verificar,si,,draft
+2364630,BOT056,Caléndula Botanitas x 100 cápsulas,Vitaminas y suplementos,nec-plantas,54900,22600,32300,18200,7,3.02,con,si,,active
+2364884,NTF006,Caléndula Naturfar x 100 Tabletas,Vitaminas y suplementos,nec-plantas,52900,20200,32700,,,,con,si,,active
+2363868,BOT002,Canela + Magnesio Botanitas x100 Tab,Vitaminas y suplementos,nec-vitaminas,48900,16500,32400,21300,2,2.3,sin_verificar,si,,active
+2363788,HTY015,Capell Healthy America x 60 Cap,Vitaminas y suplementos,nec-vitaminas,80900,48000,32900,58000,8,1.39,sin_verificar,si,,active
+2365408,NTF009,Carbon Activo X60tab Naturfar,Vitaminas y suplementos,,51900,19800,32100,,,,sin_verificar,si,,active
+2365161,FRE246,Cardo Mariano Caja X30cap Freshly,Vitaminas y suplementos,nec-plantas,62900,30000,32900,,,,sin_verificar,si,,draft
+2364783,JQN012,Cardomarin Jaquin 300mg x30 Cápsulas,Vitaminas y suplementos,nec-plantas,67900,35000,32900,37000,3,1.84,sin_verificar,si,,active
+2365278,MRL006,Cartilago 3d x60 Cap Mineralin,Vitaminas y suplementos,,53900,21200,32700,,,,sin_verificar,si,,draft
+2365162,FRE249,Cartilago Tiburon X100cap Freshly,Vitaminas y suplementos,,74900,42000,32900,,,,con,si,,active
+2365403,NMD052,Cascabel x30 Cap N.Medy,Vitaminas y suplementos,,65900,33000,32900,,,,sin_verificar,si,,draft
+2365173,FUN014,Cascara Sagrada X100tab Funat,Vitaminas y suplementos,nec-plantas,56900,24000,32900,,,,sin_verificar,si,,draft
+2365252,JQN073,Castano de Indias x60 Cap Jaquin,Vitaminas y suplementos,nec-plantas,57900,25500,32400,,,,sin_verificar,si,,active
+2365294,MRL031,Castaño de Indias 3d X100cap Mineralin,Vitaminas y suplementos,nec-plantas,60900,28000,32900,,,,sin_verificar,si,,active
+2364633,BOT077,Castaño de Indias Botanitas x100 Cáps,Vitaminas y suplementos,nec-plantas,52900,20000,32900,,,,sin_verificar,si,,active
+2365175,FUN017,Castaño de Indias X80tab Funat,Vitaminas y suplementos,nec-plantas,73900,41400,32500,33000,9,2.24,sin_verificar,si,,active
+2364905,SIS015,Castaño Indias 500mg MNS x60 Cápsulas,Vitaminas y suplementos,nec-plantas,68900,36000,32900,34200,4,2.01,sin_verificar,si,,active
+2364030,BOT053,Castaño Indias Botanitas 250mg x30 cáps,Vitaminas y suplementos,nec-plantas,64900,32500,32400,29000,2,2.24,sin_verificar,si,,active
+2365257,JQN078,Centella Asiatica x60 Cap Jaquin,Vitaminas y suplementos,nec-plantas,57900,25500,32400,,,,sin_verificar,si,,draft
+2363769,SIS016,Centella Asiática N.Systems x 60 Cap,Vitaminas y suplementos,nec-plantas,60900,28800,32100,22500,7,2.71,con,si,,active
+2365806,HRB031,Chanc Herbeats,Vitaminas y suplementos,,44900,12800,32100,,,,sin_verificar,si,,draft
+2365253,JQN074,Chancapiedra CH5 Jaquin 60 cápsulas,Vitaminas y suplementos,nec-plantas,57900,25500,32400,39000,1,1.48,sin_verificar,si,,active
+2363890,FIT021,Chancapiedra Fitocol x60 Cápsulas,Vitaminas y suplementos,nec-plantas,59900,27000,32900,39800,2,1.51,sin_verificar,si,si,active
+2363727,HTY016,Chlophyll 100 mg H.America x 100 Sof,Vitaminas y suplementos,,74900,42000,32900,65000,1,1.15,con,si,,active
+2363815,HTY119,Chromium 200 mcg H.America x 100 Sof,Vitaminas y suplementos,nec-vitaminas,58900,26000,32900,42000,4,1.4,con,si,,active
+2365157,FRE237,Ciruelfort Max Forte Frasco x50Cap,Vitaminas y suplementos,,60900,28000,32900,,,,con,si,,active
+2365142,FRE211,Ciruelfort Max Forte x20 Cap Freshly,Vitaminas y suplementos,,50900,18000,32900,,,,sin_verificar,si,,active
+2363586,HTY048,Cistixin H.America x 100 Sof,Vitaminas y suplementos,nec-plantas,74900,42000,32900,,,,con,si,,active
+2363731,HTY049,Cistixin H.America x 60 Sof,Vitaminas y suplementos,nec-plantas,66900,34000,32900,,,,con,si,,active
+2363820,MRL008,Citrato de Magnesio Mineralin x 90 Cap,Vitaminas y suplementos,nec-vitaminas,76900,44000,32900,42500,8,1.81,sin_verificar,si,,active
+2363869,BOT005,Citrato Magnesio Botanitas x90 Cáps,Vitaminas y suplementos,nec-vitaminas,74900,42800,32100,46900,12,1.6,con,si,,active
+2365042,FIT016,Citrato Magnesio x60 Cap Fitocol,Vitaminas y suplementos,nec-vitaminas,62900,30500,32400,44800,1,1.4,sin_verificar,si,,draft
+2365256,JQN077,Citrato Magnesio x60 Cap Jaquin,Vitaminas y suplementos,nec-vitaminas,57900,25500,32400,,,,sin_verificar,si,,draft
+2365153,FRE233,Citrato Magnesio X60sof Freshly,Vitaminas y suplementos,nec-vitaminas,93900,61000,32900,79990,1,1.17,sin_verificar,si,,active
+2364843,MRL055,Citrato Potasio Mineralin x 60 Cáps,Vitaminas y suplementos,nec-vitaminas,62900,30500,32400,37200,1,1.69,sin_verificar,si,,active
+2364635,BOT087,Citrato Potasio+B6 Botanitas x60 Cáps,Vitaminas y suplementos,nec-vitaminas,63900,31000,32900,35000,4,1.83,con,si,,active
+2363616,SIS092,Citrulina Arginina N.Systems x 60 Sof,Vitaminas y suplementos,nec-gym,75900,43700,32200,41700,5,1.82,con,si,,active
+2364017,SIS017,CLA 1000mg MNS x90 Softgels,Vitaminas y suplementos,,88900,56000,32900,63470,3,1.4,sin_verificar,si,,active
+2363914,HTY017,Climaterix Healthy America x60 Sg,Vitaminas y suplementos,nec-ellas,92900,60000,32900,58000,8,1.6,con,si,,active
+2365409,NTF012,Cloruro de Magenesio X90cap Naturfar,Vitaminas y suplementos,nec-vitaminas,66900,34000,32900,36800,7,1.82,con,si,,active
+2365127,FRE186,Cloruro de Magnesio Blister x30,Vitaminas y suplementos,nec-vitaminas,49900,17500,32400,19629,2,2.54,con,si,,active
+2363704,FRE032,Cloruro de Magnesio Freshly x 50 Cap,Vitaminas y suplementos,nec-vitaminas,56900,24500,32400,22600,8,2.52,con,si,,active
+2365857,LED014,Cloruro Magnesio Vit D Ledmar x 30 cap,Vitaminas y suplementos,nec-vitaminas,53900,21000,32900,24760,2,2.18,sin_verificar,si,,active
+2363753,HTY121,Coconut Oil 3000 H.America x 90 Sof,Vitaminas y suplementos,,77900,45000,32900,63000,3,1.24,con,si,,active
+2365166,FRE253,Colagen Plusvit Medicine X60cap Freshly,Vitaminas y suplementos,nec-colageno,89900,57000,32900,,,,sin_verificar,si,,draft
+2365066,FRE034,Colageno x 60 Cap Freshly,Vitaminas y suplementos,nec-colageno,62900,30000,32900,31150,5,2.02,con,si,,active
+2365196,FUN076,Colagmin Blister X10tab Funat,Vitaminas y suplementos,nec-colageno,40900,8800,32100,,,,sin_verificar,si,,draft
+2365069,FRE037,Colicort Blister X12cap 500mg Freshly,Vitaminas y suplementos,,46900,14000,32900,14450,3,3.25,con,si,,active
+2363789,HTY020,Collagen Biotin H.America x 60 Sof,Vitaminas y suplementos,nec-colageno|nec-vitaminas,82900,50000,32900,60900,7,1.36,sin_verificar,si,,active
+2364906,SIS021,Collagen Plus Vit C MNS x100 Softgels,Vitaminas y suplementos,nec-colageno|nec-vitaminas,87900,55000,32900,64158,4,1.37,sin_verificar,si,,active
+2363821,SIS022,Collagen Vitamin C N.Systems x 60 Sof,Vitaminas y suplementos,nec-colageno|nec-vitaminas,68900,36700,32200,48671,4,1.42,sin_verificar,si,,active
+2363828,SIS084,Colostrum 1000 N.Systems x 90 Sof,Vitaminas y suplementos,,101900,69000,32900,71700,4,1.42,sin_verificar,si,,active
+2364768,HTY021,Colostrum 650mg Healthy America x60,Vitaminas y suplementos,,76900,44000,32900,74220,1,1.04,sin_verificar,si,,active
+2363873,BOT016,Colágeno + Biotina Botanitas x60 Cáps,Vitaminas y suplementos,nec-colageno|nec-vitaminas,59900,27500,32400,23000,6,2.6,con,si,,active
+2364886,NTF013,Colágeno + Vit C Naturfar 60 cáps,Vitaminas y suplementos,nec-colageno|nec-vitaminas,63900,31000,32900,34000,4,1.88,con,si,,active
+2364616,BIO037,Colágeno Biopronat x60 Cáps Blandas,Vitaminas y suplementos,nec-colageno,59900,27000,32900,36000,1,1.66,sin_verificar,si,,active
+2364765,HTY018,Colágeno Juvenal H.America x100 cáps,Vitaminas y suplementos,nec-colageno,81900,49000,32900,68000,1,1.2,sin_verificar,si,,active
+2364766,HTY019,Colágeno Juvenal H.America x60 cáps,Vitaminas y suplementos,nec-colageno,65900,33000,32900,43000,1,1.53,sin_verificar,si,,active
+2364778,HTY109,Colágeno Pept 1500mg H.America x60 Sg,Vitaminas y suplementos,nec-colageno,83900,51000,32900,57000,6,1.47,sin_verificar,si,si,active
+2363928,BIO035,Complejo B + Zinc Biopronat x60 Softgel,Vitaminas y suplementos,nec-vitaminas,60900,28000,32900,36000,2,1.69,sin_verificar,si,,active
+2364622,BOT009,Complejo B Botanitas x80 Tabletas,Vitaminas y suplementos,nec-vitaminas,52900,20500,32400,,,,sin_verificar,si,,active
+2364623,BOT010,Complejo B+C+Ca+Zinc Botanitas x60,Vitaminas y suplementos,nec-vitaminas,52900,20500,32400,21720,2,2.44,con,si,,active
+2365419,SIS018,CoQ10 100mg+Red Yeast x30 N.Systems Sof,Vitaminas y suplementos,,80900,48400,32500,,,,sin_verificar,si,,draft
+2363605,SIS019,CoQ10 200 mg N.Systems x 30 Sof,Vitaminas y suplementos,,89900,57500,32400,71000,3,1.27,con,si,,active
+2364777,HTY106,CoQ10 200mg H.America x30 softgels,Vitaminas y suplementos,,90900,58000,32900,76000,1,1.2,con,si,,active
+2363619,SIS102,Coral Calcium 1000 N.Systems x 60 Sof,Vitaminas y suplementos,nec-vitaminas,61900,29500,32400,42200,4,1.47,con,si,,active
+2365858,LED015,Corcentem x60 Cap Ledmar,Vitaminas y suplementos,,56900,24000,32900,,,,sin_verificar,si,,draft
+2365071,FRE040,Cortilip Blister X60sof Freshly,Vitaminas y suplementos,,58900,26000,32900,32300,3,1.82,sin_verificar,si,,active
+2365147,FRE217,Cortilip Frasco X60cap Freshly,Vitaminas y suplementos,,58900,26000,32900,32300,3,1.82,sin_verificar,si,,active
+2365073,FRE044,Cre-c Gomas x 25 Sobres + Bomb Freshly,Vitaminas y suplementos,,63900,31000,32900,,,,sin_verificar,si,,draft
+2364662,FRE043,Cre-C Gomitas N. Freshly x12 Sobres,Vitaminas y suplementos,nec-ninos,49900,17000,32900,,,,sin_verificar,si,,active
+2364661,FRE041,CRE-C Gomitas Natural Freshly x60,Vitaminas y suplementos,nec-vitaminas,58900,26000,32900,29000,3,2.03,sin_verificar,si,,active
+2364621,BOT008,Cáscara Sagrada Botanitas x30 Tab,Vitaminas y suplementos,nec-plantas,47900,15300,32600,17800,3,2.69,con,si,,active
+2363891,FIT024,Cúrcuma Fitocol x60 Cápsulas,Vitaminas y suplementos,nec-plantas,66900,34000,32900,49300,2,1.36,sin_verificar,si,,active
+2363915,HTY023,Defense Healthy America x60 Cápsulas,Vitaminas y suplementos,,98900,66000,32900,81900,7,1.21,sin_verificar,si,,active
+2365201,HTY024,Demzenil 80mg x60 Sof H.America,Vitaminas y suplementos,,67900,35000,32900,60000,1,1.13,sin_verificar,si,,active
+2365219,HTY123,Devagrass x30 Cap H.America,Vitaminas y suplementos,,73900,41000,32900,,,,sin_verificar,si,,draft
+2365420,SIS024,Dhea 50mg x60 Sof N.Systems,Vitaminas y suplementos,,79900,47000,32900,,,,sin_verificar,si,,draft
+2364582,BOT085,Diente de León Botanitas x80 Tabletas,Vitaminas y suplementos,nec-plantas,49900,17200,32700,22400,2,2.23,con,si,,active
+2365159,FRE244,Diente de León N. Freshly 400mg x100,Vitaminas y suplementos,nec-plantas,59900,27000,32900,26100,2,2.3,con,si,,active
+2364887,NTF014,Diente de León Naturfar x100 Tabletas,Vitaminas y suplementos,nec-plantas,50900,18800,32100,,,,sin_verificar,si,,active
+2364670,FRE061,Digestar Max Forte Freshly 50 Cáps,Vitaminas y suplementos,nec-digestion,66900,34000,32900,34100,7,1.96,con,si,,active
+2364669,FRE060,Digestar Max Forte NF x20 Cápsulas,Vitaminas y suplementos,nec-digestion,49900,17000,32900,19548,2,2.55,sin_verificar,si,,active
+2363957,FRE065,Diuremax Freshly 500mg 50 Cápsulas,Vitaminas y suplementos,nec-plantas,55900,23000,32900,40000,1,1.4,con,si,,active
+2364673,FRE064,Diuremax N. Freshly 500mg x30 Cáps,Vitaminas y suplementos,,50900,18000,32900,21800,2,2.33,con,si,,active
+2364675,FRE066,Diuremax Nat. Freshly x 50 cápsulas,Vitaminas y suplementos,nec-plantas,53900,21000,32900,24600,4,2.19,con,si,,active
+2365034,FIT004,Dretox Vita Fitocol x3,Vitaminas y suplementos,,90900,58000,32900,,,,sin_verificar,si,,draft
+2363752,HTY116,Duovit D3 K2 H.America x 100 Sof,Vitaminas y suplementos,nec-vitaminas,83900,51000,32900,63400,14,1.32,con,si,,active
+2364769,HTY025,Dyphlamin 480mg Healthy America x30,Vitaminas y suplementos,nec-plantas,75900,43000,32900,50350,2,1.51,sin_verificar,si,,active
+2363791,HTY026,Dyroid Healthy America x 60 Cap,Vitaminas y suplementos,,85900,53000,32900,,,,sin_verificar,si,,active
+2365202,HTY027,Echinacea 250mg H.America x100 Cap,Vitaminas y suplementos,nec-plantas,68900,36000,32900,46200,4,1.49,sin_verificar,si,,active
+2365421,SIS025,Echinacea 250mg MNS x60 Softgels,Vitaminas y suplementos,nec-plantas,61900,29000,32900,28800,6,2.15,sin_verificar,si,,active
+2364838,MRL047,Echinacea Mineralin x 100 Cápsulas,Vitaminas y suplementos,nec-plantas,63900,31000,32900,32000,1,2.0,sin_verificar,si,,active
+2365255,JQN076,Echinacea x60 Cap Jaquin,Vitaminas y suplementos,nec-plantas,57900,25500,32400,,,,sin_verificar,si,,draft
+2365215,HTY111,Ener H.America,Vitaminas y suplementos,,50900,18000,32900,,,,sin_verificar,si,,draft
+2363792,HTY028,EnerC Vit C Zinc H.America x 10 Eferv,Vitaminas y suplementos,nec-vitaminas,48900,16000,32900,16900,1,2.89,sin_verificar,si,,active
+2363793,HTY029,Energyton Healthy America x 100 Sof,Vitaminas y suplementos,,90900,58000,32900,75000,6,1.21,sin_verificar,si,,active
+2363794,HTY030,Energyton Healthy America x 30 Sof,Vitaminas y suplementos,,70900,38000,32900,40000,5,1.77,sin_verificar,si,si,active
+2363795,HTY031,Energyton Healthy America x 60 Sof,Vitaminas y suplementos,,87900,55000,32900,57000,5,1.54,sin_verificar,si,,active
+2363584,HTY032,Enterophylus H.America x 30 Cap,Vitaminas y suplementos,nec-digestion,77900,45000,32900,55500,2,1.4,con,si,,active
+2363796,HTY033,Enterophylus H.America x 60 Cap,Vitaminas y suplementos,nec-digestion,100900,68000,32900,85800,2,1.18,con,si,,active
+2364790,JQN021,Enzydophilus 50 Cápsulas Jaquin,Vitaminas y suplementos,nec-digestion,77900,45500,32400,49800,5,1.56,sin_verificar,si,,active
+2363813,HTY105,Enzymax Healthy America x 60 Cap,Vitaminas y suplementos,nec-digestion,88900,56000,32900,56000,9,1.59,sin_verificar,si,,active
+2364770,HTY034,Epo Plus Isoflavones H.America x 60 Sof,Vitaminas y suplementos,,72900,40000,32900,,,,sin_verificar,si,,active
+2365191,FUN065,Estevia Funat x250 Tabletas,Vitaminas y suplementos,,52900,20000,32900,,,,sin_verificar,si,,draft
+2363822,SIS026,Evening Primrose N.Systems x 100 Sof,Vitaminas y suplementos,nec-plantas,68900,36000,32900,43000,4,1.6,sin_verificar,si,,active
+2363614,SIS078,Face Lift Hialurónico N.Systems x60 Cap,Vitaminas y suplementos,nec-piel,101900,69000,32900,86500,2,1.18,con,si,si,active
+2365254,JQN075,Femin Harmony Kit Jaquin,Vitaminas y suplementos,nec-ellas,75900,43000,32900,,,,sin_verificar,si,,draft
+2363730,HTY035,Fibaxil Healthy America x 120 Cap,Vitaminas y suplementos,nec-digestion,80900,48000,32900,62400,5,1.3,con,si,,active
+2363755,HTY124,Fish Omega 3 1360 H.America x 60 Sof,Vitaminas y suplementos,nec-vitaminas,80900,48000,32900,59160,7,1.37,con,si,,active
+2365757,EDV007,Fitoartril x 30cap Edervit,Vitaminas y suplementos,,53900,21000,32900,,,,sin_verificar,si,,draft
+2364686,FRE088,Flex Artrit N. Freshly 500 mg x30 cáps,Vitaminas y suplementos,,59900,27000,32900,34200,1,1.75,con,si,,active
+2365445,SIS096,Flex Bon x60 Sof N.Systems,Vitaminas y suplementos,,68900,36200,32700,,,,sin_verificar,si,,active
+2365083,FRE089,Flexartrit 500 mg x 50 Cap Freshly,Vitaminas y suplementos,,72900,40000,32900,,,,con,si,,active
+2364771,HTY036,Floraphilus 10mg H.America x100 Sg,Vitaminas y suplementos,nec-digestion,71900,39000,32900,45000,1,1.6,sin_verificar,si,,active
+2364036,HTY037,Floraphilus 10mg Healthy America x60,Vitaminas y suplementos,nec-digestion,64900,32000,32900,38000,1,1.71,sin_verificar,si,,active
+2365433,SIS070,Formula x60 Sof N.Systems,Vitaminas y suplementos,,64900,32000,32900,,,,sin_verificar,si,,draft
+2363705,FRE090,Freshlypausia Complex Freshly x 60 Cap,Vitaminas y suplementos,nec-ellas,73900,41000,32900,40520,3,1.82,con,si,,active
+2363922,FRE091,FreshlyPausia Max Forte 50 Cáps,Vitaminas y suplementos,nec-ellas,71900,39000,32900,38200,4,1.88,con,si,,active
+2363916,HTY038,Garcinia Mangostana H.America x60 Sg,Vitaminas y suplementos,nec-plantas,66900,34000,32900,55000,3,1.22,sin_verificar,si,,active
+2363823,SIS028,Garlic 1500 mg N.Systems x 100 Sof,Vitaminas y suplementos,nec-plantas,55900,23500,32400,25000,3,2.24,sin_verificar,si,,active
+2365203,HTY039,Garlic 1500mg H.America x100 Sof,Vitaminas y suplementos,nec-plantas,54900,22000,32900,18840,7,2.91,sin_verificar,si,,active
+2363958,FRE095,Gax Off Freshly x30 Cápsulas,Vitaminas y suplementos,,54900,22000,32900,22900,4,2.4,sin_verificar,si,,active
+2365220,HTY129,Geriavital 50+ x60 Sof H.America,Vitaminas y suplementos,nec-vitaminas,82900,50000,32900,78000,1,1.06,con,si,,active
+2363917,HTY040,Geriavital H.America x100 Softgels,Vitaminas y suplementos,nec-vitaminas,101900,69000,32900,,,,con,si,,active
+2365866,LED023,Gingo Biloba x 30 Cap Ledmar,Vitaminas y suplementos,nec-plantas,43900,11500,32400,,,,sin_verificar,si,,draft
+2365179,FUN022,Gingo Biloba X60sof Funat,Vitaminas y suplementos,nec-plantas,63900,31000,32900,,,,sin_verificar,si,,draft
+2365456,SIS121,Ginkgo Biloba 120mg MNS x100 Sof,Vitaminas y suplementos,nec-plantas,78900,46000,32900,57400,2,1.37,con,si,,active
+2365204,HTY041,Ginkgo Biloba 60mg H.America x100 Sg,Vitaminas y suplementos,nec-plantas,69900,37000,32900,53900,2,1.3,sin_verificar,si,,active
+2365205,HTY042,Ginkgo Biloba 60mg H.America x60 Sg,Vitaminas y suplementos,nec-plantas,61900,29000,32900,32040,6,1.93,sin_verificar,si,,active
+2365422,SIS029,Ginkgo Biloba 60mg MNS x60 Softgels,Vitaminas y suplementos,nec-plantas,61900,29300,32600,24100,5,2.57,con,si,,active
+2365439,SIS081,Ginkgo Biloba 60mg x100 Sof N.Systems,Vitaminas y suplementos,nec-plantas,67900,35500,32400,33200,4,2.05,con,si,,active
+2365207,HTY044,Ginkgo Biloba 80mg H.America x90 Sg,Vitaminas y suplementos,nec-plantas,76900,44000,32900,63000,2,1.22,con,si,,active
+2365206,HTY043,Ginkgo Biloba 80mg x60 Sof H.America,Vitaminas y suplementos,nec-plantas,66900,34000,32900,38400,5,1.74,con,si,,active
+2365260,JQN084,Ginkgo Biloba D3 Jaquin 60 cápsulas,Vitaminas y suplementos,nec-plantas,57900,25500,32400,38000,1,1.52,sin_verificar,si,,active
+2363585,HTY045,Ginseng 420 mg H.America x 60 Sof,Vitaminas y suplementos,nec-plantas,77900,45000,32900,65000,2,1.2,con,si,,active
+2364045,SIS083,Ginseng+Ginkgo Natural Systems x60,Vitaminas y suplementos,nec-plantas,61900,29000,32900,54900,1,1.13,sin_verificar,si,,active
+2365423,SIS030,Glucosamina Fusion x60 Sof N.Systems,Vitaminas y suplementos,,77900,45000,32900,,,,sin_verificar,si,,draft
+2365436,SIS077,Glucosamina+Condroitina MNS x100 Cap,Vitaminas y suplementos,,92900,60000,32900,,,,sin_verificar,si,,active
+2365424,SIS031,Glucosamina+Condroitina MNS x60 Cap,Vitaminas y suplementos,,68900,36500,32400,,,,sin_verificar,si,,active
+2363881,BOT058,Goce 100 Botanitas x60 Cápsulas,Vitaminas y suplementos,,64900,32500,32400,42000,2,1.55,sin_verificar,si,,active
+2364601,3QS048,Gomas Toronjil y Cidrón 3Q 150 g,Vitaminas y suplementos,nec-plantas,59900,27000,32900,,,,sin_verificar,si,,active
+2365363,NLB055,Gomitas Aceite Oregano x90 NT Labs,Vitaminas y suplementos,nec-plantas,72900,40000,32900,,,,sin_verificar,si,,draft
+2365354,NLB046,Gomitas Ashawanda x90 NT Labs,Vitaminas y suplementos,nec-plantas,75900,43000,32900,,,,sin_verificar,si,,active
+2364600,3QS047,Gomitas Colágeno 3Q x60 Uva,Vitaminas y suplementos,nec-colageno,59900,27000,32900,,,,sin_verificar,si,,active
+2363901,FUN045,Gomitas Colágeno Biotina Funat x45,Vitaminas y suplementos,nec-colageno|nec-vitaminas,57900,25000,32900,33600,2,1.72,sin_verificar,si,,active
+2365353,NLB045,Gomitas Creatina x150 Unid NT Labs,Vitaminas y suplementos,nec-gym,89900,57000,32900,,,,sin_verificar,si,,active
+2364957,3QS046,Gomitas de Vinagre 3Q x60,Vitaminas y suplementos,,59900,27000,32900,,,,sin_verificar,si,,active
+2365364,NLB057,Gomitas Melatonina x90 NT Labs,Vitaminas y suplementos,nec-sueno,75900,43000,32900,,,,sin_verificar,si,,active
+2363905,FUN053,Gomitas Probióticos Funat x45,Vitaminas y suplementos,nec-digestion,62900,30000,32900,36600,2,1.72,sin_verificar,si,si,active
+2364955,3QS043,Gomitas Resveratrol 3q x 3Q,Vitaminas y suplementos,,59900,27000,32900,,,,sin_verificar,si,,active
+2363902,FUN046,Gomitas Vit C + Zinc Funat x45,Vitaminas y suplementos,nec-vitaminas,59900,27500,32400,33600,2,1.78,sin_verificar,si,,active
+2365218,HTY120,Got K 400mg x60 Cap H.America,Vitaminas y suplementos,,63900,31000,32900,,,,sin_verificar,si,,draft
+2364772,HTY046,Gotu Kola 400mg H.America x90 Sg,Vitaminas y suplementos,nec-plantas,78900,46000,32900,52900,4,1.49,sin_verificar,si,,active
+2364794,JQN027,Grifatopatique Jaquin x20 cápsulas,Vitaminas y suplementos,,63900,31800,32100,36800,1,1.74,sin_verificar,si,,active
+2363790,HTY022,GTF Chromium 500 mcg H.America x 100,Vitaminas y suplementos,nec-vitaminas,67900,35000,32900,49000,2,1.39,sin_verificar,si,,active
+2363889,FIT017,Harpagofito Fitocol x30 Cápsulas,Vitaminas y suplementos,nec-plantas,54900,22000,32900,31100,2,1.77,sin_verificar,si,,active
+2364753,FUN023,Hepanat Silimarina Funat x30 Cápsulas,Vitaminas y suplementos,nec-plantas,67900,35200,32700,36890,7,1.84,sin_verificar,si,,active
+2365185,FUN042,Hepanat x60 Cap Funat,Vitaminas y suplementos,,73900,41700,32200,,,,con,si,,draft
+2363940,FRE101,Hepatodren Freshly x60 Cápsulas,Vitaminas y suplementos,,70900,38000,32900,36200,9,1.96,con,si,,active
+2363882,BOT059,Hierro AB-Fortis Botanitas x30 Cáps,Vitaminas y suplementos,nec-vitaminas,69900,37000,32900,49000,2,1.43,sin_verificar,si,,active
+2364726,FRE196,Hierro Forte Freshly x 50 Cap,Vitaminas y suplementos,nec-vitaminas,56900,24000,32900,21700,8,2.62,con,si,,active
+2364780,HTY128,High T H.America x30 Cápsulas Blíster,Vitaminas y suplementos,,68900,36000,32900,50900,2,1.35,con,si,,active
+2365231,JQN031,Homeocoksinum Pag1 Llev2 Jaquin,Vitaminas y suplementos,,63900,31000,32900,,,,sin_verificar,si,,active
+2365232,JQN034,Inmuno Proterquin x50 Cap Jaquin,Vitaminas y suplementos,,74900,42000,32900,,,,sin_verificar,si,,active
+2364889,NTF018,Kadein Naturfar 30 cápsulas,Vitaminas y suplementos,nec-plantas,51900,19400,32500,25140,3,2.06,sin_verificar,si,,active
+2364011,NTF019,Kadein Naturfar 60 cápsulas,Vitaminas y suplementos,nec-plantas,55900,23000,32900,32000,5,1.75,sin_verificar,si,,active
+2363587,HTY050,Kamadeva H.America x 30 Cap,Vitaminas y suplementos,,81900,49000,32900,64000,4,1.28,con,si,si,active
+2365444,SIS094,Klb6 Vinagre Manzana x100 Sof N.Systems,Vitaminas y suplementos,,85900,53000,32900,,,,sin_verificar,si,,draft
+2363835,SIS128,Korean Ginseng 820 N.Systems x 60 Sof,Vitaminas y suplementos,nec-plantas,69900,37000,32900,50200,2,1.39,sin_verificar,si,,active
+2363827,SIS072,Krill Oil 1000 mg N.Systems x 30 Sof,Vitaminas y suplementos,nec-vitaminas,89900,57200,32700,60300,5,1.49,sin_verificar,si,,active
+2363832,SIS109,Krill Oil 1000 mg N.Systems x 60 Sof,Vitaminas y suplementos,nec-vitaminas,116900,84000,32900,94600,5,1.24,sin_verificar,si,,active
+2364907,SIS032,L-Arginina 1000mg MNS x60 Softgels,Vitaminas y suplementos,nec-gym,77900,45000,32900,48000,6,1.62,sin_verificar,si,,active
+2364641,FIT012,L-Carchite Fitocol x 60 cápsulas,Vitaminas y suplementos,nec-gym,77900,45000,32900,70400,1,1.11,sin_verificar,si,,active
+2363829,SIS086,L-Glutamina 1000 N.Systems x 60 Sof,Vitaminas y suplementos,nec-gym,78900,46000,32900,39800,6,1.98,sin_verificar,si,,active
+2364044,SIS080,L-Glutathione 175mg+Vit C MNS x90,Vitaminas y suplementos,nec-vitaminas,114900,82000,32900,85000,6,1.35,sin_verificar,si,,active
+2363588,HTY051,L-Tryptophan Plus H.America x 60 Cap,Vitaminas y suplementos,,80900,48000,32900,59000,5,1.37,con,si,,active
+2364891,NTF021,Laxplux Naturfar 8 tabletas,Vitaminas y suplementos,nec-digestion,43900,11500,32400,13035,2,3.37,con,si,,active
+2363834,SIS126,Lecitina 1200 mg N.Systems x 100 Sof,Vitaminas y suplementos,,64900,32200,32700,,,,sin_verificar,si,,active
+2365093,FRE124,Lecitina de Soya (2x1) x 50 Sof Freshly,Vitaminas y suplementos,,65900,33000,32900,,,,sin_verificar,si,,active
+2363870,BOT012,Lecitina Soya 1200mg Botanitas x100,Vitaminas y suplementos,,69900,37600,32300,43900,5,1.59,con,si,,active
+2364977,BOT006,Levadura Cerveza x100 Cap Botanitas,Vitaminas y suplementos,,47900,15700,32200,10000,6,4.79,sin_verificar,si,,active
+2363897,FUN027,Levadura de Cerveza Funat x100 Tabletas,Vitaminas y suplementos,,51900,19500,32400,20000,11,2.6,sin_verificar,si,,active
+2364046,SIS124,Lion's Mane 1000mg Nat. Systems x60,Vitaminas y suplementos,nec-plantas,79900,47500,32400,73000,1,1.09,sin_verificar,si,,active
+2363607,SIS033,Liv-C Natural Systems x 60 Cap,Vitaminas y suplementos,nec-vitaminas,75900,43800,32100,42700,7,1.78,con,si,,active
+2363620,SIS104,Lsina N.Systems x 60 Sof,Vitaminas y suplementos,,76900,44500,32400,46100,4,1.67,con,si,,active
+2363824,SIS034,Maca Vitamina C N.Systems x 60 Cap,Vitaminas y suplementos,nec-vitaminas|nec-plantas,73900,41000,32900,40000,5,1.85,sin_verificar,si,,active
+2363906,FUN058,MacaSource Maca Funat x60 Cápsulas,Vitaminas y suplementos,nec-plantas,72900,40500,32400,50000,3,1.46,con,si,,active
+2363770,SIS035,Magnesium 400 mg N.Systems x 100 Sof,Vitaminas y suplementos,nec-vitaminas,72900,40000,32900,44000,5,1.66,con,si,,active
+2365802,HRB027,Mastrant Muerdago Jrb x360ml Herbeats,Vitaminas y suplementos,nec-plantas,46900,14000,32900,,,,sin_verificar,si,,draft
+2365840,HRB067,Mastrant Muerdago Jrb x500ml Herbeats,Vitaminas y suplementos,nec-plantas,50900,18000,32900,,,,sin_verificar,si,,draft
+2363797,HTY052,Max For Men H.America x 60 Tab,Vitaminas y suplementos,nec-ellos|nec-vitaminas,89900,57000,32900,66500,8,1.35,sin_verificar,si,si,active
+2365432,SIS069,Maxi Female x60 Cap N.Systems,Vitaminas y suplementos,nec-ellas,72900,40000,32900,,,,sin_verificar,si,,draft
+2365431,SIS068,Maxi Male x60 Cap N.Systems,Vitaminas y suplementos,nec-ellos,83900,51300,32600,,,,sin_verificar,si,,draft
+2363589,HTY053,Mega Cranberry 850 H.America x 60 Sof,Vitaminas y suplementos,nec-plantas,83900,51000,32900,60000,7,1.4,con,si,,active
+2363732,HTY054,Mega Lecithin 1200 H.America x 100 Sof,Vitaminas y suplementos,,66900,34000,32900,38400,5,1.74,con,si,,active
+2363590,HTY055,Mega Power Women H.America x 60 Tab,Vitaminas y suplementos,nec-ellas|nec-vitaminas,83900,51000,32900,58900,5,1.42,con,si,,active
+2365012,BOT073,Mei Botanitas,Vitaminas y suplementos,,77900,45000,32900,,,,sin_verificar,si,,draft
+2365425,SIS038,Melatonin 5mg x100 Sof N.Systems,Vitaminas y suplementos,nec-sueno,71900,39000,32900,,,,sin_verificar,si,,active
+2364043,SIS036,Melatonina 10mg+B6 Nat. Systems x100,Vitaminas y suplementos,nec-sueno,79900,47000,32900,63000,1,1.27,sin_verificar,si,si,active
+2363798,HTY056,Melatonina 3 mg H.America x 120 Sof,Vitaminas y suplementos,nec-sueno,67900,35000,32900,41600,10,1.63,con,si,,active
+2359297,,Melatonina 3 mg Healthy America,Vitaminas y suplementos,nec-sueno,83900,42800,41100,,,,sin_dato,si,,draft
+2365435,SIS073,Melatonina 3mg x60 Sof N.Systems,Vitaminas y suplementos,nec-sueno,59900,27500,32400,22100,3,2.71,con,si,,active
+2365258,JQN080,Melatonina D3 Jaquin 60 cápsulas,Vitaminas y suplementos,nec-sueno,57900,25500,32400,41000,1,1.41,sin_verificar,si,,active
+2365350,NLB042,Melatonina Ultrateck X100sof NT Labs,Vitaminas y suplementos,nec-sueno,61900,29000,32900,,,,sin_verificar,si,,draft
+2365046,FIT020,Melatonina x60 Cap Fitocol,Vitaminas y suplementos,nec-sueno,59900,27000,32900,39800,1,1.51,sin_verificar,si,,draft
+2363608,SIS040,Menop Formula N.Systems x 60 Cap,Vitaminas y suplementos,nec-ellas,82900,50700,32200,51200,3,1.62,con,si,,active
+2363799,HTY057,Methyl B12 2000 H.America x 100 Mast,Vitaminas y suplementos,nec-vitaminas,95900,63000,32900,80000,2,1.2,sin_verificar,si,,active
+2365095,FRE129,Mieltertos Masticable Bombonera x25Sob,Vitaminas y suplementos,nec-infusiones,79900,47000,32900,,,,sin_verificar,si,,active
+2364693,FRE130,Mieltertos Masticables NF x12 sobres,Vitaminas y suplementos,nec-infusiones,57900,25000,32900,28500,1,2.03,sin_verificar,si,,active
+2364733,FRE219,Milivit Calcio + Vit D3 x50 gomas,Vitaminas y suplementos,nec-vitaminas,62900,30000,32900,33900,1,1.86,sin_verificar,si,si,active
+2365146,FRE215,Milivit Gomitas Colageno-Biotina x50,Vitaminas y suplementos,nec-colageno|nec-vitaminas,64900,32000,32900,34900,2,1.86,sin_verificar,si,,active
+2365148,FRE225,Milivit Gomitas Vit C+Zinc x50 Freshly,Vitaminas y suplementos,nec-vitaminas,62900,30000,32900,34900,1,1.8,sin_verificar,si,,active
+2364734,FRE220,Milivit Multivitamínico x50 gomas,Vitaminas y suplementos,nec-vitaminas,62900,30000,32900,34900,1,1.8,sin_verificar,si,,active
+2363950,FRE216,Milivit Vinagre Manzana x50 gomas,Vitaminas y suplementos,,62900,30000,32900,35100,1,1.79,sin_verificar,si,,active
+2364774,HTY058,Milk Thistle 300mg H.America x60 Sg,Vitaminas y suplementos,nec-plantas,71900,39000,32900,49878,5,1.44,sin_verificar,si,,active
+2364775,HTY059,Milk Thistle 300mg H.America x90 Sg,Vitaminas y suplementos,nec-plantas,83900,51000,32900,57834,4,1.45,sin_verificar,si,,active
+2364908,SIS041,Mitrum Vit MNS x120 Softgels,Vitaminas y suplementos,nec-vitaminas,83900,51000,32900,65000,3,1.29,sin_verificar,si,,active
+2365823,HRB049,Moringa Herbeats,Vitaminas y suplementos,nec-plantas,44900,12800,32100,,,,sin_verificar,si,,draft
+2365167,FRE254,Multivitaminico Medicine X50sof Freshly,Vitaminas y suplementos,nec-vitaminas,69900,37000,32900,,,,con,si,,draft
+2364625,BOT013,Multivitamínico Botanitas x 30 Cap,Vitaminas y suplementos,nec-vitaminas,64900,32700,32200,33312,2,1.95,sin_verificar,si,,active
+2365455,SIS120,NAC N-Acetilcisteina N.Systems x60 Sof,Vitaminas y suplementos,,77900,45000,32900,,,,sin_verificar,si,,active
+2365348,NLB039,Nad+resveratrol X100sof NT Labs,Vitaminas y suplementos,,68900,36000,32900,,,,sin_verificar,si,,draft
+2365217,HTY114,Nastrogen H.America x60 Sof,Vitaminas y suplementos,,74900,42000,32900,,,,sin_verificar,si,,active
+2363591,HTY060,Natsulin H.America x 60 Cap,Vitaminas y suplementos,,88900,56000,32900,68900,7,1.29,con,si,,active
+2363760,NTF023,Naturflora Naturfar x 60 Cap,Vitaminas y suplementos,nec-digestion,67900,35200,32700,41400,4,1.64,con,si,,active
+2363800,HTY061,Neo Veins H.America x 30 Sof,Vitaminas y suplementos,,61900,29300,32600,39990,2,1.55,con,si,,active
+2363831,SIS105,Neur Formula N.Systems x 60 Sof,Vitaminas y suplementos,,75900,43500,32400,46700,3,1.63,sin_verificar,si,,active
+2363592,HTY062,Neuro Serine Elite H.America x 30 Sof,Vitaminas y suplementos,,84900,52000,32900,66890,4,1.27,con,si,,active
+2365869,LED026,Neurolife 30 cápsulas Ledmar,Vitaminas y suplementos,,51900,19500,32400,,,,sin_verificar,si,,active
+2365886,LED043,New Tabs Vitamina C X30tab Ledmar,Vitaminas y suplementos,nec-vitaminas,44900,12000,32900,,,,sin_verificar,si,,draft
+2365208,HTY064,Nova Bela x60 Cap H.America,Vitaminas y suplementos,,60900,28000,32900,,,,sin_verificar,si,,active
+2363594,HTY063,Noxterol H.America x 60 Cap,Vitaminas y suplementos,,94900,62000,32900,76700,6,1.24,con,si,,active
+2364776,HTY065,Nutralax Healthy America x30 Softgels,Vitaminas y suplementos,nec-digestion,59900,27000,32900,34000,5,1.76,con,si,,active
+2364800,JQN043,Nutricerboquin 50 Cápsulas Jaquin,Vitaminas y suplementos,,77900,45500,32400,50700,8,1.54,sin_verificar,si,,active
+2363733,HTY066,Occus Luteína H.America x 60 Sof,Vitaminas y suplementos,,80900,48000,32900,65000,4,1.24,con,si,,active
+2363872,BOT015,Omega 3 + Vit E Botanitas x100 Cáps,Vitaminas y suplementos,nec-vitaminas,75900,43200,32700,50000,8,1.52,sin_verificar,si,,active
+2363871,BOT014,Omega 3 + Vit E Botanitas x50 Cáps,Vitaminas y suplementos,nec-vitaminas,58900,26500,32400,30362,4,1.94,sin_verificar,si,,active
+2363595,HTY067,Omega 3 1200 mg H.America x 100 Sof,Vitaminas y suplementos,nec-vitaminas,77900,45000,32900,51500,12,1.51,con,si,,active
+2363596,HTY068,Omega 3 1200 mg H.America x 60 Sof,Vitaminas y suplementos,nec-vitaminas,65900,33000,32900,42000,6,1.57,con,si,,active
+2364012,SIS042,Omega 3 1300mg Natural Sys x100,Vitaminas y suplementos,nec-vitaminas,76900,44500,32400,52000,5,1.48,sin_verificar,si,,active
+2365098,FRE141,Omega 3 6 9 N.Medy x50 Sof Freshly,Vitaminas y suplementos,nec-vitaminas,65900,33000,32900,,,,con,si,,draft
+2364764,FUN083,Omega 3 Funat x60 Cápsulas Blandas,Vitaminas y suplementos,nec-vitaminas,72900,40000,32900,41985,3,1.74,sin_verificar,si,,active
+2365099,FRE142,Omega 3 N. Medicine x 50 Sof Freshly,Vitaminas y suplementos,nec-vitaminas,60900,28000,32900,44990,3,1.35,con,si,,draft
+2365361,NLB054,Omega 3 X90sof NT Labs,Vitaminas y suplementos,nec-vitaminas,66900,34000,32900,,,,sin_verificar,si,,active
+2363826,SIS065,Omega 3-6-9 N.Systems x 90 Sof,Vitaminas y suplementos,nec-vitaminas,81900,49500,32400,41800,4,1.96,con,si,,active
+2365274,JQN104,Omega Fish Oil x50 Sof Jaquin,Vitaminas y suplementos,nec-vitaminas,64900,32500,32400,,,,sin_verificar,si,,draft
+2365100,FRE143,Omega x 50 Oferta (2x1) Freshly,Vitaminas y suplementos,nec-vitaminas,83900,51000,32900,75550,2,1.11,con,si,,draft
+2365352,NLB044,Origen X15tab NT Labs,Vitaminas y suplementos,,51900,19000,32900,,,,sin_verificar,si,,draft
+2365345,NLB036,Origen X30tab NT Labs,Vitaminas y suplementos,,55900,23000,32900,,,,sin_verificar,si,,draft
+2364624,BOT011,Ortiga Botanitas x80 Tabletas,Vitaminas y suplementos,nec-plantas,48900,16400,32500,14200,4,3.44,sin_verificar,si,,active
+2364893,NTF024,Ortiga Naturfar x 100 Tabletas,Vitaminas y suplementos,nec-plantas,50900,18600,32300,,,,con,si,,active
+2365135,FRE200,Ortiga x100 Cap Freshly,Vitaminas y suplementos,nec-plantas,57900,25000,32900,22700,3,2.55,sin_verificar,si,,active
+2365181,FUN028,Ortiga X100tab Funat,Vitaminas y suplementos,nec-plantas,54900,22000,32900,33000,1,1.66,sin_verificar,si,,active
+2364627,BOT025,Osteocalcio Mg D3 Botanitas x90 Cáps,Vitaminas y suplementos,nec-vitaminas,60900,28000,32900,39200,1,1.55,con,si,,active
+2363801,HTY069,P-Natal DHA H.America x 60 Sof,Vitaminas y suplementos,nec-ellas|nec-vitaminas,83900,51000,32900,69000,3,1.22,con,si,,active
+2364909,SIS043,Papayenz Natural Sys x100 Softgels,Vitaminas y suplementos,nec-digestion,78900,46300,32600,,,,sin_verificar,si,,active
+2365101,FRE144,Paratos Blister x 50 Caps Freshly,Vitaminas y suplementos,,57900,25000,32900,,,,sin_verificar,si,,draft
+2365188,FUN059,Pas. Funat,Vitaminas y suplementos,,48900,16000,32900,,,,sin_verificar,si,,draft
+2363754,HTY122,Peptidrol H.America x 30 Cap,Vitaminas y suplementos,,74900,42000,32900,49400,4,1.52,con,si,,active
+2365123,FRE181,Peristop Blister x 10cap Freshly,Vitaminas y suplementos,,48900,16500,32400,,,,sin_verificar,si,,draft
+2364717,FRE146,Peristop Natural Freshly x 30 cápsulas,Vitaminas y suplementos,,62900,30000,32900,40000,1,1.57,sin_verificar,si,,active
+2363833,SIS119,Picolinato Cromo N.Systems x 100 Sof,Vitaminas y suplementos,nec-vitaminas,69900,37000,32900,37900,2,1.84,sin_verificar,si,,active
+2364748,FRE250,Pilopront For Woman Freshly x60 Cáps,Vitaminas y suplementos,nec-ellas,57900,25000,32900,,,,sin_verificar,si,,active
+2365209,HTY070,Polypep Colostrum 100mg H.A x60 Sof,Vitaminas y suplementos,,81900,49000,32900,,,,sin_verificar,si,,draft
+2364917,SIS075,Potassium 120mg Natural Sys x100,Vitaminas y suplementos,nec-vitaminas,64900,32500,32400,37800,3,1.72,sin_verificar,si,,active
+2363737,HTY072,Potassium 99 mg H.America x 100 Tab,Vitaminas y suplementos,nec-vitaminas,65900,33000,32900,38000,4,1.73,con,si,,active
+2363734,HTY071,Potassium Vitaminas H.America x 60 Sof,Vitaminas y suplementos,nec-vitaminas,66900,34000,32900,38400,4,1.74,con,si,,active
+2365267,JQN094,Proactiv@ Slim Kit Jaquin,Vitaminas y suplementos,,77900,45000,32900,,,,sin_verificar,si,,active
+2363771,SIS044,Probiotics N.Systems x 60 Cap,Vitaminas y suplementos,nec-digestion,71900,39700,32200,,,,con,si,,active
+2365211,HTY088,Promove UC-II H.America x30 cápsulas,Vitaminas y suplementos,,94900,62000,32900,,,,sin_verificar,si,,active
+2363609,SIS045,Pros Formula N.Systems x 60 Cap,Vitaminas y suplementos,nec-ellos|nec-plantas,77900,45000,32900,44500,6,1.75,con,si,,active
+2364071,FRE232,Prostafort Forte X50cap 160mg Freshly,Vitaminas y suplementos,nec-ellos,83900,51000,32900,52000,2,1.61,sin,si,,active
+2363802,HTY073,Prover Healthy America x 60 Cap,Vitaminas y suplementos,,86900,54000,32900,69990,3,1.24,sin_verificar,si,,active
+2363738,HTY074,PSA Healthy America x 60 Sof,Vitaminas y suplementos,nec-ellos,94900,62000,32900,78154,7,1.21,con,si,,active
+2363953,FRE248,Purante Natural Freshly x8 cápsulas,Vitaminas y suplementos,,53900,21500,32400,20320,7,2.65,con,si,,active
+2365266,JQN093,Quilostasin x60 Tab Jaquin,Vitaminas y suplementos,,77900,45000,32900,,,,sin_verificar,si,,draft
+2365239,JQN052,Quismioquin x50 Cap Jaquin,Vitaminas y suplementos,,77900,45500,32400,,,,sin_verificar,si,,draft
+2364910,SIS046,Radiant Skin Vit C MNS x30 Caps,Vitaminas y suplementos,nec-piel,77900,45500,32400,62000,1,1.26,con,si,si,active
+2365240,JQN053,Recutique x60 Cap Jaquin,Vitaminas y suplementos,,82900,50000,32900,55700,2,1.49,sin_verificar,si,,active
+2363597,HTY075,Red Krill 1000 mg H.America x 30 Sof,Vitaminas y suplementos,nec-vitaminas,88900,56000,32900,70900,7,1.25,con,si,,active
+2364053,HTY118,Rejuvitale x60 Sof H.America,Vitaminas y suplementos,,80900,48000,32900,,,,sin,si,,draft
+2363611,SIS049,Renew Hair Argan N.Systems x 60 Cap,Vitaminas y suplementos,nec-cabello,80900,48500,32400,69377,1,1.17,con,si,,active
+2364015,SIS107,Renewh Hair MNS x100 Softgels,Vitaminas y suplementos,nec-cabello,79900,47800,32100,57700,2,1.38,sin_verificar,si,,active
+2364845,MRL062,Rescate Mineralin x 60 Cápsulas,Vitaminas y suplementos,,60900,28500,32400,26200,2,2.32,sin_verificar,si,si,active
+2364054,SIS099,Resveratrol Complex 325mg x100Cap,Vitaminas y suplementos,,90900,58800,32100,63000,4,1.44,sin,si,,draft
+2365355,NLB047,Resveratrol Nicotinamida X90sof NT Labs,Vitaminas y suplementos,,67900,35000,32900,,,,sin_verificar,si,,active
+2365048,FIT025,Resveratrol X60cap Fitocol,Vitaminas y suplementos,,67900,35000,32900,,,,sin_verificar,si,,draft
+2363804,HTY078,Reswine 260 mg H.America x 60 Cap,Vitaminas y suplementos,,77900,45000,32900,65800,1,1.18,sin_verificar,si,,active
+2363772,SIS050,Retinol y Q10 N.Systems x 60 Cap,Vitaminas y suplementos,nec-piel,81900,49500,32400,55495,3,1.48,con,si,,active
+2365414,NTF031,Sagrax X100tab Naturfar,Vitaminas y suplementos,,58900,26000,32900,,,,sin_verificar,si,,draft
+2364825,MRL021,Sales de Schussler Mineralin 60 cáps,Vitaminas y suplementos,,57900,25300,32600,,,,sin_verificar,si,,active
+2365293,MRL030,Saw Palmeto 3d x100 Cap Mrl Mineralin,Vitaminas y suplementos,nec-plantas,63900,31000,32900,,,,sin_verificar,si,,draft
+2365045,FIT019,Saw Palmeto x60 Cap Fitocol,Vitaminas y suplementos,nec-plantas,59900,27000,32900,39800,1,1.51,sin_verificar,si,,draft
+2365434,SIS071,Saw Palmetto 320mg MNS x100 Softgels,Vitaminas y suplementos,nec-plantas,82900,50000,32900,50000,5,1.66,sin_verificar,si,,active
+2365427,SIS051,Saw Palmetto 320mg MNS x60 Softgels,Vitaminas y suplementos,nec-plantas,70900,38500,32400,52000,3,1.36,sin_verificar,si,,active
+2364050,HTY079,Saw Palmetto 320mg x60 Sof H.America,Vitaminas y suplementos,nec-plantas,77900,45000,32900,54600,5,1.43,sin,si,,active
+2365236,JQN044,Saw Palmetto D3 Jaquin x60 cápsulas,Vitaminas y suplementos,nec-plantas,57900,25500,32400,29790,2,1.94,sin_verificar,si,,draft
+2363749,HTY108,Selenium 200 mcg H.America x 100 Tab,Vitaminas y suplementos,nec-vitaminas,68900,36000,32900,42800,5,1.61,con,si,,active
+2363830,SIS097,Selenium 250 mcg N.Systems x 100 Sof,Vitaminas y suplementos,nec-vitaminas,69900,37700,32200,43000,2,1.63,con,si,,active
+2363876,BOT026,Sen Boldo Botanitas x30 Tabletas,Vitaminas y suplementos,nec-plantas,47900,15000,32900,23000,2,2.08,sin_verificar,si,,active
+2363618,SIS101,Shark Cartilage 750 N.Systems x 90 Cap,Vitaminas y suplementos,,84900,52000,32900,59900,2,1.42,con,si,,active
+2363740,HTY080,Shark Cartilage H.America x 100 Cap,Vitaminas y suplementos,,87900,55000,32900,62730,7,1.4,con,si,si,active
+2364922,SIS125,Shilajit 1000mg Natural Sys x60,Vitaminas y suplementos,,74900,42200,32700,56900,2,1.32,sin_verificar,si,,active
+2365449,SIS108,Sil N.Systems,Vitaminas y suplementos,,69900,37800,32100,43400,2,1.61,sin_verificar,si,,draft
+2365318,MRL068,Silimarina Blister X30cap Mineralin,Vitaminas y suplementos,nec-plantas,47900,15800,32100,,,,sin_verificar,si,,draft
+2364826,MRL023,Silimarina Mineralin 100 cápsulas,Vitaminas y suplementos,nec-plantas,59900,27500,32400,27560,4,2.17,sin_verificar,si,,active
+2363825,SIS052,Soy Isoflavones 80 N.Systems x 60 Sof,Vitaminas y suplementos,,62900,30700,32200,40900,3,1.54,sin_verificar,si,,active
+2363741,HTY081,Spirulina 400 mg H.America x 90 Sof,Vitaminas y suplementos,nec-plantas,74900,42000,32900,52900,3,1.42,con,si,,active
+2364915,SIS066,Spirulina 800mg Natural Sys x100 Tab,Vitaminas y suplementos,nec-plantas,73900,41200,32700,39300,7,1.88,sin_verificar,si,,active
+2363599,HTY126,Sporogenex H.America x 30 Sof,Vitaminas y suplementos,nec-digestion,88900,56000,32900,68900,3,1.29,con,si,,active
+2365451,SIS110,St John's Wort 300mg MNS x60 Caps,Vitaminas y suplementos,nec-plantas,63900,31800,32100,28200,3,2.27,sin_verificar,si,,active
+2365210,HTY082,St Johns Wort 300mg H.America x100 Cap,Vitaminas y suplementos,nec-plantas,65900,33000,32900,47300,2,1.39,sin_verificar,si,,active
+2365224,JQN008,Stomatique + Gastropatique Prom Jaquin,Vitaminas y suplementos,nec-digestion,67900,35000,32900,,,,sin_verificar,si,,draft
+2363819,HTY131,Sucanon Healthy America x 60 Sof,Vitaminas y suplementos,,88900,56000,32900,68900,5,1.29,sin_verificar,si,,active
+2365301,MRL041,Sueño X60cap Mineral Mineralin,Vitaminas y suplementos,nec-sueno,60900,28500,32400,,,,sin_verificar,no,,draft
+2363625,SIS129,Sun Blockers SPF 70 N.Systems x 60 Cap,Vitaminas y suplementos,nec-piel,94900,62000,32900,85323,2,1.11,con,si,,active
+2363805,HTY083,Super Magnesium 400 H.America x 100 Sof,Vitaminas y suplementos,nec-vitaminas,86900,54000,32900,69900,2,1.24,sin_verificar,si,,active
+2364051,HTY084,Suppress x30 Sof H.America,Vitaminas y suplementos,,76900,44000,32900,,,,sin,si,,draft
+2363806,HTY085,Sylbin+ Healthy America x 60 Cap,Vitaminas y suplementos,,98900,66000,32900,81900,6,1.21,sin_verificar,si,,active
+2363610,SIS047,Sérum Vitamina C N.Systems x 60 Cap,Vitaminas y suplementos,nec-piel,88900,56000,32900,94200,3,0.94,con,si,,active
+2365437,SIS079,Tribulus Terrestris x60 Cap N.Systems,Vitaminas y suplementos,nec-plantas,74900,42500,32400,,,,sin_verificar,si,,active
+2365772,EDV024,Trigosamina x 90cap Edervit,Vitaminas y suplementos,,62900,30000,32900,,,,sin_verificar,si,,draft
+2363748,HTY107,Triple Omega 369 H.America x 120 Sof,Vitaminas y suplementos,nec-vitaminas,93900,61000,32900,78000,5,1.2,con,si,,active
+2363743,HTY086,Triple Omega 369 H.America x 60 Sof,Vitaminas y suplementos,nec-vitaminas,73900,41000,32900,48000,6,1.54,con,si,,active
+2364918,SIS082,Trypto Essen MNS x60 Cápsulas,Vitaminas y suplementos,,80900,48000,32900,47700,4,1.7,con,si,,active
+2363807,HTY087,Turbo Healthy America x 60 Tab,Vitaminas y suplementos,,92900,60000,32900,72000,4,1.29,sin_verificar,si,,active
+2363718,FUN067,Turmeric Cúrcuma 1100 Funat x 60 Cap,Vitaminas y suplementos,nec-plantas,65900,33700,32200,38700,5,1.7,con,si,,active
+2365428,SIS054,Urine Flow 450mg x60 Cap N.Systems,Vitaminas y suplementos,,66900,34700,32200,,,,sin_verificar,si,,draft
+2363578,FRE154,Urovital Cranberry Freshly x 60 Cap,Vitaminas y suplementos,nec-plantas,73900,41000,32900,39700,9,1.86,con,si,,active
+2364052,HTY089,Vascusur x60 Sof H.America,Vitaminas y suplementos,,83900,51000,32900,,,,sin,si,,draft
+2365246,JQN066,Veinoquin x50 Cap Jaquin,Vitaminas y suplementos,,80900,48000,32900,54300,3,1.49,sin_verificar,si,,active
+2365108,FRE157,Venasfull Caja Blister x30 Cap,Vitaminas y suplementos,,68900,36000,32900,49200,1,1.4,sin_verificar,si,,active
+2364921,SIS116,VI Formula Lutein MNS x60 Softgels,Vitaminas y suplementos,nec-vitaminas,82900,50000,32900,53600,4,1.55,con,si,,active
+2365155,FRE235,Vinagre Manzana Sofgel x60 Freshly,Vitaminas y suplementos,,85900,53000,32900,,,,sin_verificar,si,,active
+2363809,HTY092,Vit C 1000 Bioflavonoides H.America 100,Vitaminas y suplementos,nec-vitaminas,75900,43000,32900,49100,7,1.55,sin_verificar,si,,active
+2364912,SIS057,Vit C 1000mg Rose Hips MNS x100,Vitaminas y suplementos,nec-vitaminas,78900,46500,32400,49200,4,1.6,sin_verificar,si,,active
+2364829,MRL033,Vit D3 2000 UI + Mg Mineralin 60 cáps,Vitaminas y suplementos,nec-vitaminas,53900,21500,32400,27000,4,2.0,sin_verificar,si,,active
+2363750,HTY110,Vit E 1000 Selenio H.America Blíster 60,Vitaminas y suplementos,nec-vitaminas,87900,55000,32900,69600,4,1.26,con,si,,active
+2363811,HTY097,Vit E 1000 Selenio H.America x 100 Sof,Vitaminas y suplementos,nec-vitaminas,108900,76000,32900,92000,4,1.18,sin_verificar,si,,active
+2363812,HTY098,Vit E 1000 Selenio H.America x 50 Sof,Vitaminas y suplementos,nec-vitaminas,80900,48000,32900,65000,6,1.24,sin_verificar,si,,active
+2364618,BIO039,Vit E 1000IU+Selenio Biopronat x60,Vitaminas y suplementos,nec-vitaminas,64900,32400,32500,48000,1,1.35,sin_verificar,si,,active
+2363746,HTY099,Vit E 400 Selenio H.America x 100 Sof,Vitaminas y suplementos,nec-vitaminas,72900,40000,32900,48600,7,1.5,con,si,,active
+2363747,HTY100,Vit E 400 Selenio H.America x 60 Sof,Vitaminas y suplementos,nec-vitaminas,62900,30000,32900,48000,2,1.31,con,si,si,active
+2364013,SIS062,Vit E 400UI + Zinc MNS x100 Softgels,Vitaminas y suplementos,nec-vitaminas,74900,42500,32400,59381,1,1.26,sin_verificar,si,,active
+2364014,SIS063,Vit E 400UI + Zinc MNS x60 Softgels,Vitaminas y suplementos,nec-vitaminas,63900,31800,32100,40579,1,1.57,sin_verificar,si,,active
+2365759,EDV009,Vita Francesa Estuche x 4 Edervit,Vitaminas y suplementos,,71900,39000,32900,,,,sin_verificar,si,,draft
+2363744,HTY090,Vitaday Multivitamínico H.America x 60,Vitaminas y suplementos,nec-vitaminas,77900,45000,32900,53295,2,1.46,con,si,,active
+2365430,SIS059,Vitamin C 500 x100 Sof N.Systems,Vitaminas y suplementos,nec-vitaminas,59900,27000,32900,44030,1,1.36,sin_verificar,si,,active
+2365429,SIS056,Vitamin E 1000 x60 Sof N.Systems,Vitaminas y suplementos,nec-vitaminas,85900,53500,32400,68300,3,1.26,sin_verificar,si,,active
+2364020,SIS088,Vitamina A + E Natural Sys x100,Vitaminas y suplementos,nec-vitaminas,66900,34000,32900,29000,2,2.31,sin_verificar,si,,active
+2365112,FRE163,Vitamina A Pague50 Lleve100 Cap,Vitaminas y suplementos,nec-vitaminas,59900,27000,32900,,,,sin_verificar,si,,draft
+2363808,HTY091,Vitamina A y D Bilberry H.America x 100,Vitaminas y suplementos,nec-vitaminas,63900,31000,32900,45000,1,1.42,sin_verificar,si,,active
+2364920,SIS095,Vitamina B12 + B6 MNS x100 Softgels,Vitaminas y suplementos,nec-vitaminas,81900,49500,32400,44500,4,1.84,sin_verificar,si,,active
+2364019,SIS058,Vitamina C 1000 mg N.Systems x 60 Sof,Vitaminas y suplementos,nec-vitaminas,66900,34500,32400,33500,4,2.0,sin_verificar,si,,active
+2363745,HTY093,Vitamina C 1000 Zinc H.America x 100,Vitaminas y suplementos,nec-vitaminas,74900,42000,32900,50700,8,1.48,con,si,,active
+2363699,BOT029,Vitamina D3 2000 UI Botanitas x 90 Tab,Vitaminas y suplementos,nec-vitaminas,51900,19800,32100,19548,9,2.66,con,si,,active
+2363816,HTY125,Vitamina D3 5000 H.America x 100 Sof,Vitaminas y suplementos,nec-vitaminas,67900,35000,32900,42200,3,1.61,con,si,,active
+2364913,SIS061,Vitamina D3 5000IU Natural Sys x100,Vitaminas y suplementos,nec-vitaminas,69900,37300,32600,51000,2,1.37,sin_verificar,si,,active
+2365113,FRE164,Vitamina E 1000 UI N.Medicine x50 Sof,Vitaminas y suplementos,nec-vitaminas,62900,30000,32900,,,,sin_verificar,si,,draft
+2365359,NLB052,Vitamina E1000 X90sof NT Labs,Vitaminas y suplementos,nec-vitaminas,66900,34000,32900,,,,sin_verificar,si,,draft
+2365275,JQN105,Vitamina E400 Jaquin x50 Sof,Vitaminas y suplementos,nec-vitaminas,70900,38000,32900,,,,sin_verificar,si,,active
+2365212,HTY101,Vitaton Kids x60 Gomas H.America,Vitaminas y suplementos,nec-ninos|nec-vitaminas,66900,34000,32900,45000,4,1.49,con,si,si,active
+2365213,HTY102,Wellflex x120 Caplets H.America,Vitaminas y suplementos,,121900,89000,32900,121900,2,1.0,con,si,,active
+2365214,HTY103,Wellflex x60 Caplets H.America,Vitaminas y suplementos,,93900,61000,32900,71900,3,1.31,con,si,,active
+2364779,HTY117,Whitone L-Glutation 500mg H.A. x30,Vitaminas y suplementos,,95900,63000,32900,77000,3,1.25,con,si,,active
+2363622,SIS114,Wrinkle Out N.Systems x 60 Cap,Vitaminas y suplementos,nec-piel,86900,54400,32500,77350,1,1.12,con,si,,active
+2365114,FRE166,Zin Cal Mag Max Forte Blister x30Sof,Vitaminas y suplementos,nec-vitaminas,62900,30000,32900,,,,sin_verificar,si,,draft
+2365168,FRE255,Zin Cal Mag Max Forte Frasco x50,Vitaminas y suplementos,nec-vitaminas,72900,40000,32900,,,,sin_verificar,si,,active
+2365156,FRE236,Zinc + Hierro X60sof Freshly,Vitaminas y suplementos,nec-vitaminas,85900,53000,32900,64990,1,1.32,sin_verificar,si,,active
+2364914,SIS064,Zinc Gluconate 120mg MNS x100,Vitaminas y suplementos,nec-vitaminas,70900,38500,32400,36500,5,1.94,con,si,,active
+2364034,FUN041,Zinc Plus Funat x 30 tabletas,Vitaminas y suplementos,nec-vitaminas,51900,19700,32200,24000,2,2.16,sin_verificar,si,,active
+2363598,HTY104,Zinc Quelado 40 mg H.America x 100 Tab,Vitaminas y suplementos,nec-vitaminas,66900,34000,32900,40300,9,1.66,con,si,,active
+2364899,SIS002,Ácido Fólico 400mcg N.Systems x100 sg,Vitaminas y suplementos,nec-vitaminas,62900,30500,32400,,,,sin_verificar,si,,active

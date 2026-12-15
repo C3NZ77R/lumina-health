@@ -4,6 +4,8 @@
     <nav aria-label="Principal">
       <a href="{{ routes.root_url }}"{% if template.name == 'index' %} aria-current="page"{% endif %}>Inicio</a>
       <a href="{{ routes.all_products_collection_url }}"{% if template.name == 'collection' or template.name == 'product' or template.name == 'search' or template.name == 'list-collections' %} aria-current="page"{% endif %}>Catálogo</a>
+      {%- assign pag_vende = pages['vende-con-lumina'] -%}
+      {%- if pag_vende.template_suffix == 'vende' -%}<a href="{{ pag_vende.url }}"{% if page.handle == pag_vende.handle %} aria-current="page"{% endif %}>Vende con Lumina</a>{%- endif -%}
       <a class="carro" href="{{ routes.cart_url }}" aria-label="Carrito"{% if template.name == 'cart' %} aria-current="page"{% endif %}>
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1.2 12H4.8L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
         <b data-carro data-n="{{ cart.item_count }}">{{ cart.item_count }}</b>

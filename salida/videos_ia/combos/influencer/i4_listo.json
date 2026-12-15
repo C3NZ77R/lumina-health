@@ -1,0 +1,25 @@
+{
+ "entrada": "influencer/crudos/i4_listo.mp4",
+ "salida": "influencer/final/lumina_i4_listo.mp4",
+ "subs": [
+  [
+   0,
+   3.5,
+   "El regalo para él\nque sí va a usar"
+  ],
+  [
+   3.5,
+   11,
+   "Shampoo, jabón de carbón,\ndesodorante y cera"
+  ],
+  [
+   11,
+   15,
+   "Combo Listo para salir\n129.900"
+  ]
+ ],
+ "cierre": "Combo Listo para salir\n129.900\nPagas cuando te llega\nEscríbenos al WhatsApp\nque está en el perfil",
+ "leyenda": "Cosméticos de uso externo.",
+ "cola": 3,
+ "etiqueta_ia": false
+}

@@ -1,0 +1,25 @@
+{
+ "entrada": "influencer/crudos/i3_primer.mp4",
+ "salida": "influencer/final/lumina_i3_primer.mp4",
+ "subs": [
+  [
+   0,
+   3.5,
+   "¿Está empezando\ncon el skincare?"
+  ],
+  [
+   3.5,
+   11,
+   "Jabón, micelar,\ntea tree y protector"
+  ],
+  [
+   11,
+   15,
+   "Combo Mi primer skincare\n129.900"
+  ]
+ ],
+ "cierre": "Combo Mi primer skincare\n129.900\nPagas cuando te llega\nEscríbenos al WhatsApp\nque está en el perfil",
+ "leyenda": "Cosméticos de uso externo.",
+ "cola": 3,
+ "etiqueta_ia": false
+}

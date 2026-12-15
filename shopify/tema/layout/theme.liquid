@@ -20,6 +20,9 @@
 <meta property="product:price:amount" content="{{ product.price | divided_by: 100 }}">
 <meta property="product:price:currency" content="{{ cart.currency.iso_code }}">
 {%- endif -%}
+{%- if template.name == 'index' -%}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":{{ shop.name | json }},"url":{{ shop.url | json }}}</script>
+{%- endif -%}
 <link rel="preload" href="{{ 'anton-0.woff2' | asset_url }}" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url({{ 'anton-0.woff2' | asset_url }}) format('woff2')}
@@ -38,6 +41,9 @@
 {{ content_for_layout }}
 </main>
 {% section 'footer' %}
+{%- if settings.whatsapp != blank -%}
+<a class="wa" href="{% render 'wa-url', texto: settings.whatsapp_mensaje %}" target="_blank" rel="noopener">WhatsApp</a>
+{%- endif -%}
 <script>window.luminaListo = true; window.lumina = { carrito: {{ routes.cart_url | json }}, agregar: {{ routes.cart_add_url | append: '.js' | json }} };</script>
 <script defer src="{{ 'gsap.min.js' | asset_url }}"></script>
 <script defer src="{{ 'ScrollTrigger.min.js' | asset_url }}"></script>

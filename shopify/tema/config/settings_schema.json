@@ -2,9 +2,70 @@
   {
     "name": "theme_info",
     "theme_name": "Lumina Health",
-    "theme_version": "1.0.0",
+    "theme_version": "1.2.0",
     "theme_author": "Lumina Health",
     "theme_documentation_url": "https://help.shopify.com/es/manual/online-store/themes",
     "theme_support_url": "https://help.shopify.com/es"
+  },
+  {
+    "name": "Contacto y empresa",
+    "settings": [
+      {
+        "type": "paragraph",
+        "content": "Lo que quede vacío no se muestra en la tienda."
+      },
+      {
+        "type": "text",
+        "id": "whatsapp",
+        "label": "WhatsApp",
+        "info": "Con indicativo del país y sin espacios. Ejemplo: 573001234567"
+      },
+      {
+        "type": "text",
+        "id": "whatsapp_mensaje",
+        "label": "Mensaje inicial de WhatsApp",
+        "default": "Hola, tengo una pregunta sobre un producto."
+      },
+      {
+        "type": "text",
+        "id": "correo",
+        "label": "Correo de atención"
+      },
+      {
+        "type": "text",
+        "id": "horario",
+        "label": "Horario de atención"
+      },
+      {
+        "type": "text",
+        "id": "razon_social",
+        "label": "Razón social"
+      },
+      {
+        "type": "text",
+        "id": "nit",
+        "label": "NIT"
+      },
+      {
+        "type": "text",
+        "id": "ciudad",
+        "label": "Ciudad"
+      },
+      {
+        "type": "url",
+        "id": "instagram",
+        "label": "Instagram"
+      },
+      {
+        "type": "url",
+        "id": "tiktok",
+        "label": "TikTok"
+      },
+      {
+        "type": "url",
+        "id": "facebook",
+        "label": "Facebook"
+      }
+    ]
   }
 ]

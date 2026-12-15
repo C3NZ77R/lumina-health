@@ -7,7 +7,7 @@
     {%- if p == blank or p.title == blank -%}{%- continue -%}{%- endif -%}
     {%- capture estilo -%}--bg:{{ block.settings.bg }};--fg:{{ block.settings.fg }};--ac:{{ block.settings.ac }};--acfg:{{ block.settings.acfg }}{%- endcapture -%}
     {%- assign primera = false -%}{%- if n == 0 -%}{%- assign primera = true -%}{%- endif -%}
-    {%- render 'hero-escena', p: p, titulo: block.settings.titulo, estilo: estilo, primera: primera, attrs: block.shopify_attributes -%}
+    {%- render 'hero-escena', p: p, titulo: block.settings.titulo, recorte: block.settings.recorte, estilo: estilo, primera: primera, attrs: block.shopify_attributes -%}
     {%- assign n = n | plus: 1 -%}
   {%- endfor -%}
 {%- endcapture -%}
@@ -22,7 +22,7 @@
 {%- endif -%}
 {%- if n > 0 -%}
 <section class="hero-pin" data-section="hero-scroll" aria-label="Productos en portada">
-  <h1 class="solo-lector">{{ section.settings.titulo }}</h1>
+  <div class="lema"><div class="wrap"><h1>{{ section.settings.titulo }}</h1></div></div>
   {{ escenas }}
   <div class="hud" aria-hidden="true">
     <div class="wrap">
@@ -41,7 +41,7 @@
 {
   "name": "Hero con scroll",
   "settings": [
-    { "type": "text", "id": "titulo", "label": "Título para buscadores", "default": "Lumina Health: productos naturales con pago contra entrega" }
+    { "type": "text", "id": "titulo", "label": "Frase de la tienda (se ve sobre la portada)", "default": "Lumina Health: productos naturales con pago contra entrega" }
   ],
   "blocks": [
     {
@@ -50,6 +50,7 @@
       "settings": [
         { "type": "product", "id": "producto", "label": "Producto" },
         { "type": "text", "id": "titulo", "label": "Título corto" },
+        { "type": "text", "id": "recorte", "label": "Foto sin fondo (archivo en assets)", "info": "Ejemplo: giro-omega-3.webp. Vacío: usa la foto del producto." },
         { "type": "color", "id": "bg", "label": "Fondo", "default": "#0b3d2e" },
         { "type": "color", "id": "fg", "label": "Texto", "default": "#ffffff" },
         { "type": "color", "id": "ac", "label": "Acento", "default": "#ffd23f" },

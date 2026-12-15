@@ -1,0 +1,34 @@
+dropi_id,sku,titulo,busquedas,urls_encontradas,urls_muestra,precio_min,precio_mediana,marketplaces,senales_pauta,tiktok,demanda,veredicto,motivo
+2365895,LIS011,Crema Embrión de Pato Lissia x 410 ml,0,0,,,,,no,no,sin_evidencia,RED,dato de búsqueda de marca; sin evidencia Lissia
+2366008,LIS127,Crema Perfumada Pantenol Lissia 410 ml,0,0,,,,,no,no,sin_evidencia,RED,dato de búsqueda de marca; sin evidencia Lissia
+2365984,LIS103,Crema Piernas Cansadas 410 ml,0,0,,,,,no,no,sin_evidencia,RED,dato de búsqueda de marca; sin evidencia Lissia
+2365898,LIS016,Crema Q10 Dior x410ml Lissia,0,0,,,,,no,no,sin_evidencia,RED,dato de búsqueda de marca; sin evidencia Lissia
+2366005,LIS124,Crema Ácido Hialurónico Lissia x 410 ml,0,0,,,,,no,no,sin_evidencia,RED,dato de búsqueda de marca; sin evidencia Lissia
+2363920,FRE051,Crema Caléndula Natural Freshly 60g,0,1,https://www.farmatodo.com.co/producto/1037918-crema-calendula-natural-freshly-frasco-x-60-gr,21200,21200,Farmatodo,no,no,baja,RED,"dato de búsqueda de marca; Farmatodo 21.200, nuestro precio 2,5 veces"
+2363964,FRE052,Crema Castaño de Indias Freshly 60g,0,0,,,21000,Farmatodo (línea Freshly),no,no,baja,RED,"dato de búsqueda de marca; mercado 21.000, nuestro precio 2,7 veces"
+2363933,FRE053,Crema Colágeno Elastina Freshly 60g,0,1,https://www.farmatodo.com.co/producto/104265281-solo-online-colageno-y-elastina-cre,21000,21000,Farmatodo,no,no,baja,RED,"dato de búsqueda de marca; listado Farmatodo, mercado 21.000 muy por debajo"
+2363921,FRE054,Crema Concha de Nácar Freshly 60g,0,1,https://www.farmatodo.com.co/producto/1037919-concha-de-nacar-coenzima-natural-freshly-crema-tubo-60-gr,21000,21000,Farmatodo,no,no,baja,RED,dato de búsqueda de marca; Farmatodo vende mucho más barato
+2364666,FRE055,Crema de Ortiga Natural Freshly 60g,0,0,,,,Farmatodo (línea Freshly),no,no,baja,RED,dato de búsqueda de marca; sin listado de ortiga
+2364665,FRE049,Crema de Árnica Natural Freshly 60g,0,2,https://www.farmatodo.com.co/producto/1037453-crema-de-arnica-natural-freshly-tubo-x-80-gr | https://www.falabella.com.co/falabella-co/product/139696792/Crema-de-arnica-x-60-g/139696795,32950,32950,Farmatodo | Falabella,no,no,baja,RED,"dato de búsqueda de marca; árnica 80g a 32.950, nuestro 55.900 (1,7 veces)"
+2364667,FRE056,Crema Sangre de Drago NF 60 g,0,0,,,21100,Farmatodo (línea Freshly),no,no,baja,RED,"dato de búsqueda de marca; mercado 21.100, nuestro precio 2,6 veces"
+2364991,BOT040,Crema Urea Caja x24 Sachet Botanitas,0,0,,,,,no,no,sin_evidencia,RED,dato de búsqueda de marca; sin listado Botanitas urea
+2364992,BOT041,Crema Urea Sachet x10gr Botanitas,0,0,,,,,no,no,sin_evidencia,RED,dato de búsqueda de marca; sin listado Botanitas urea
+2365010,BOT072,Desodorante Antitranspirante x60ml Bot,0,0,,,,,no,no,sin_evidencia,RED,dato de búsqueda de marca; sin evidencia Botanitas
+2365004,BOT069,Desodorante Natural Azul x60ml Botanit,0,0,,,,,no,no,sin_evidencia,RED,dato de búsqueda de marca; sin evidencia Botanitas
+2364985,BOT034,Desodorante x60ml Botanitas,0,0,,,,,no,no,sin_evidencia,RED,dato de búsqueda de marca; sin evidencia Botanitas
+2365900,LIS018,Desodorante Roll-on Hm x70ml Lissia,0,0,,,,,no,no,sin_evidencia,RED,dato de búsqueda de marca; sin evidencia Lissia
+2365884,LED041,Sundark Adultos Pote x 60gr,0,1,https://www.farmatodo.com.co/producto/211700314-bloaqueador-arawak,38150,48950,"Farmatodo | Rappi (Colsubsidio, Cafam)",no,no,media,DUDA,"dato de búsqueda de marca; gel 60g a 38.150, nuestro precio 1,57 veces"
+2365874,LED031,Sundark Adultos Pote x120 gr,0,1,https://www.farmatodo.com.co/producto/211700314-bloaqueador-arawak,48950,70900,"Farmatodo | Rappi (Colsubsidio, Cafam)",no,no,media,DUDA,"dato de búsqueda de marca; 120g 48.950 a 74.450, nuestro 77.900 en el límite"
+2365873,LED030,Sundark Adultos x12 Sachet,0,0,,,,Rappi (Colsubsidio),no,no,media,DUDA,dato de búsqueda de marca; sachets 12x10g sin precio visible
+2365875,LED032,Sundark Niños Pote x120 gr,0,1,https://www.farmatodo.com.co/producto/211700314-bloaqueador-arawak,48950,48950,Farmatodo | Rappi,no,no,media,DUDA,dato de búsqueda de marca; versión niños no confirmada; 120g adultos 48.950
+2365885,LED042,Sundark Niños Pote x60ml,0,0,,,38150,Rappi (Colsubsidio),no,no,media,DUDA,"dato de búsqueda de marca; referencia 60g a 38.150, nuestro 1,5 veces"
+2365876,LED033,Sundark Niños x12 Sachet,0,0,,,,,no,no,baja,RED,dato de búsqueda de marca; sachets niños sin evidencia
+2365881,LED038,Sundark Protec+repelente,0,0,,,,,no,no,sin_evidencia,RED,dato de búsqueda de marca; combo repelente sin listados
+2365183,FUN031,Promocion Castaño+gel Indias Funat,0,2,https://www.falabella.com.co/falabella-co/brand/FUNAT,49900,54900,Falabella,no,no,media,DUDA,dato de búsqueda de marca; combos castaño + gel 49.900 a 59.900 en Falabella
+2364842,MRL052,Gel Árnica y Apitoxina Mineralin 60g,0,1,https://www.exito.com/t/cremas-de-arnica,18500,18500,Éxito,no,no,baja,RED,"dato de búsqueda de marca; mercado 18.500, nuestro precio 3 veces"
+2365176,FUN018,Desodorante Antibac x60gr Funat,0,0,,,,,no,no,sin_evidencia,RED,dato de búsqueda de marca; sin evidencia del desodorante Funat
+2365410,NTF017,Kadein Gel x60gr Naturfar,0,0,,,,Falabella,no,no,baja,RED,dato de búsqueda de marca; sin listado del gel Kadein
+2363762,NTF027,Pielcalen Crema Naturfar x 180 g,0,1,https://www.falabella.com.co/falabella-co/product/129805743/PIEL-CALEN-180-GR-LABORATORIOS-NATURFAR/129805744,28200,28200,Falabella,no,no,baja,RED,dato de búsqueda de marca; Falabella lista Piel Calen 180g; mercado 28.200 vs 60.900
+2364894,NTF028,Pomada Caléndula Naturfar 10 g,0,0,,,,,no,no,baja,RED,dato de búsqueda de marca; pomada caléndula del mercado a 13.000-15.000
+2365413,NTF029,Pomada Calendula x25gr Naturfar,0,0,,,,,no,no,baja,RED,dato de búsqueda de marca; pomada caléndula del mercado a 13.000-15.000
+2365229,JQN022,Feminswiss x30gr Gel Jaquin,0,0,,,,,no,no,sin_evidencia,RED,dato de búsqueda de marca; Feminswiss sin evidencia

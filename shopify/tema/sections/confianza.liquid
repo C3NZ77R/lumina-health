@@ -1,0 +1,22 @@
+{%- comment -%} Franja de compra: un dato por bloque (cómo se paga, envío, contacto). {%- endcomment -%}
+{%- if section.blocks.size > 0 -%}
+<section class="confia" data-section="confianza" aria-label="Cómo comprar">
+  <div class="wrap">
+    <ul>
+      {%- for block in section.blocks -%}
+        <li {{ block.shopify_attributes }}><b>{{ block.settings.titulo }}</b>{%- if block.settings.texto != blank -%}<span>{{ block.settings.texto }}</span>{%- endif -%}</li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+{%- endif -%}
+{% schema %}
+{
+  "name": "Franja de compra",
+  "blocks": [ { "type": "dato", "name": "Dato", "settings": [
+    { "type": "text", "id": "titulo", "label": "Título" },
+    { "type": "text", "id": "texto", "label": "Texto" } ] } ],
+  "max_blocks": 4,
+  "presets": [ { "name": "Franja de compra" } ]
+}
+{% endschema %}

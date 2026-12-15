@@ -10,10 +10,11 @@
         {%- if p.featured_image -%}{%- assign foto = p.featured_image -%}{%- break -%}{%- endif -%}
       {%- endfor -%}
     {%- endunless -%}
+    {%- unless foto -%}{%- continue -%}{%- endunless -%}
     {%- assign i = total | modulo: 4 -%}
     <a class="cat" style="{{ tonos[i] }}" href="{{ c.url }}">
       <span class="cat-n">{{ c.products_count }} productos</span><h3>{{ c.title }}</h3>
-      <span class="cat-img">{%- if foto -%}<img src="{{ foto | image_url: width: 320 }}" srcset="{{ foto | image_url: width: 320 }} 320w, {{ foto | image_url: width: 640 }} 640w" sizes="(max-width: 820px) 45vw, 230px" alt="" loading="lazy" width="320" height="320">{%- endif -%}</span></a>
+      <span class="cat-img"><img src="{{ foto | image_url: width: 320 }}" srcset="{{ foto | image_url: width: 320 }} 320w, {{ foto | image_url: width: 640 }} 640w" sizes="(max-width: 820px) 45vw, 230px" alt="" loading="lazy" width="320" height="320"></span></a>
     {%- assign total = total | plus: 1 -%}
   {%- endfor -%}
 {%- endcapture -%}

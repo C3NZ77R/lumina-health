@@ -1,9 +1,11 @@
 /* Lumina Health — animación con GSAP + ScrollTrigger.
-   Contrato con el HTML (se conserva igual en las secciones de Shopify):
-     data-anim            entra con fade y 20 px al aparecer en pantalla
-     data-batch           sus hijos entran por tandas
+   El movimiento vive en el hero y en la marquesina de marcas; el resto de la página no se anima.
    Sin movimiento si el usuario pide prefers-reduced-motion. */
 const iniciar = () => {
+  // La frase y el contador van encima de las escenas: toman el color de texto de la que se ve
+  const sobre = document.querySelectorAll('.hud, .lema');
+  const tono = e => e && sobre.forEach(x => { x.style.color = getComputedStyle(e).getPropertyValue('--fg'); });
+  tono(document.querySelector('.hero-pin .esc'));
   if (!window.gsap || !window.ScrollTrigger) return document.documentElement.classList.remove('anim');
   gsap.registerPlugin(ScrollTrigger);
   ScrollTrigger.config({ ignoreMobileResize: true });   // iOS: la barra de direcciones cambia el alto y hacía saltar el anclaje
@@ -34,8 +36,10 @@ const iniciar = () => {
         trigger: pin, pin: true, start: 'top top', end: () => '+=' + (n - 1) * innerHeight * 0.75,   // 0,75 pantallas de scroll por escena
         invalidateOnRefresh: true,
         onUpdate: self => {
-          const i = Math.round(self.progress * (n - 1));
+          const t = self.progress * (n - 1) * (1 + H);   // tiempo en la línea de tiempo
+          const i = esc.filter((_, k) => k && t >= (k - 1) * (1 + H) + H + 0.6).length;
           if (num) num.textContent = String(i + 1).padStart(2, '0');
+          tono(esc[i]);
           if (!tactil || i === actual) return;
           actual = i;
           paso && paso.kill();
@@ -62,22 +66,7 @@ const iniciar = () => {
       tl.fromTo('.hud-barra i', { scaleX: 1 / n }, { scaleX: 1, ease: 'none', duration: D }, 0)
         .to('.hud-baja', { autoAlpha: 0, duration: 0.2 }, 0.05);
 
-      if (tactil) ScrollTrigger.create(anclaje);   // después de armar la línea de tiempo y antes de la galería
-    }
-
-    // Galería: la sección se ancla y el scroll vertical mueve la pista de lado (solo escritorio)
-    const pista = document.querySelector('.gal-pista');
-    if (pista && ancho) {
-      const largo = () => Math.max(0, pista.scrollWidth - innerWidth);
-      const tw = gsap.to(pista, { x: () => -largo(), ease: 'none',
-        scrollTrigger: { trigger: '.galeria', pin: true, start: 'top top', end: () => '+=' + largo() * 0.7, scrub: 0.8, invalidateOnRefresh: true } });
-      // Teclado: al enfocar una tarjeta, el scroll va a donde esa tarjeta queda a la vista
-      pista.addEventListener('focusin', e => {
-        const item = e.target.closest('.gal-pista > *'), st = tw.scrollTrigger;
-        if (!item || !largo()) return;
-        const p = gsap.utils.clamp(0, 1, (item.offsetLeft - innerWidth * 0.2) / largo());
-        scrollTo({ top: st.start + (st.end - st.start) * p, behavior: 'instant' });
-      });
+      if (tactil) ScrollTrigger.create(anclaje);   // después de armar la línea de tiempo
     }
 
     // Marquesina automática: el contenido va repetido 3 veces, así que mover un tercio hace el bucle sin corte.
@@ -87,20 +76,6 @@ const iniciar = () => {
     if (marq.length) ScrollTrigger.create({ trigger: '.marcas', start: 'top bottom', end: 'bottom top',
       onToggle: s => marq.forEach(t => (s.isActive ? t.play() : t.pause())) });
 
-    // Entradas sueltas
-    gsap.utils.toArray('[data-anim]').forEach(el =>
-      gsap.from(el, { y: 20, autoAlpha: 0, scrollTrigger: { trigger: el, start: 'top 88%', once: true } }));
-
-    // Entradas por tandas (rejillas de producto)
-    gsap.utils.toArray('[data-batch]').forEach(caja => {
-      const hijos = [...caja.children];
-      if (!hijos.length) return;
-      gsap.set(hijos, { autoAlpha: 0, y: 24 });
-      ScrollTrigger.batch(hijos, { start: 'top 92%', once: true,
-        onEnter: b => gsap.to(b, { autoAlpha: 1, y: 0, stagger: 0.06, duration: 0.6, clearProps: 'transform,opacity,visibility' }) });
-      // Si se filtra o reordena, las tarjetas nuevas se ven de una vez
-      new MutationObserver(() => ScrollTrigger.refresh()).observe(caja, { childList: true });
-    });
   });
 };
 // Si los datos llegaron antes de que este archivo cargara, arranca de una

@@ -1,0 +1,25 @@
+{
+ "entrada": "crudos/c3_primer.mp4",
+ "salida": "final/lumina_c3_primer.mp4",
+ "subs": [
+  [
+   0,
+   3,
+   "Su primer skincare,\nde regalo"
+  ],
+  [
+   3,
+   8.5,
+   "Jabón, agua micelar,\nloción Tea Tree y protector solar"
+  ],
+  [
+   8.5,
+   12,
+   "Combo Mi primer skincare\n129.900"
+  ]
+ ],
+ "cierre": "Combo Mi primer skincare\n129.900\nPagas cuando te llega\nEscríbenos al WhatsApp\nque está en el perfil",
+ "leyenda": "Cosméticos de uso externo.",
+ "cola": 3,
+ "etiqueta_ia": false
+}

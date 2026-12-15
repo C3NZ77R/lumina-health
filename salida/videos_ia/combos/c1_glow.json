@@ -1,0 +1,25 @@
+{
+ "entrada": "crudos/c1_glow.mp4",
+ "salida": "final/lumina_c1_glow.mp4",
+ "subs": [
+  [
+   0,
+   3,
+   "¿No sabes qué\nregalarle a ella?"
+  ],
+  [
+   3,
+   8.5,
+   "Contorno de ojos, agua de rosas,\ncrema y protector solar"
+  ],
+  [
+   8.5,
+   12,
+   "Combo Rutina Glow\n159.900"
+  ]
+ ],
+ "cierre": "Combo Rutina Glow\n159.900\nPagas cuando te llega\nEscríbenos al WhatsApp\nque está en el perfil",
+ "leyenda": "Cosméticos de uso externo.",
+ "cola": 3,
+ "etiqueta_ia": false
+}

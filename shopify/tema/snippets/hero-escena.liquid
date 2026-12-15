@@ -1,4 +1,4 @@
-{%- comment -%} Una escena del hero. Uso: {% render 'hero-escena', p: product, titulo: '', estilo: '--bg:..', primera: true, attrs: block.shopify_attributes %} {%- endcomment -%}
+{%- comment -%} Una escena del hero. Uso: {% render 'hero-escena', p: product, titulo: '', recorte: '', estilo: '--bg:..', primera: true, attrs: block.shopify_attributes %} {%- endcomment -%}
 {%- capture invima -%}{%- for t in p.tags -%}{%- if t contains 'INVIMA ' -%}{{ t | remove_first: 'INVIMA ' }}{%- break -%}{%- endif -%}{%- endfor -%}{%- endcapture -%}
 <article class="esc" style="{{ estilo }}" {{ attrs }}>
   <div class="wrap esc-in">
@@ -11,7 +11,9 @@
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
     <a class="esc-prod" href="{{ p.url }}" tabindex="-1" aria-hidden="true"><span class="disco"></span>
-      {%- if p.featured_image -%}
+      {%- if recorte != blank -%}
+      <img src="{{ recorte | asset_url }}" alt="" width="640" height="640" fetchpriority="{% if primera %}high{% else %}low{% endif %}">
+      {%- elsif p.featured_image -%}
       <img src="{{ p.featured_image | image_url: width: 900 }}" alt="" width="640" height="640" fetchpriority="{% if primera %}high{% else %}low{% endif %}">
       {%- endif -%}
     </a>

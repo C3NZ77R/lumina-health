@@ -1,0 +1,25 @@
+{
+ "entrada": "influencer/crudos/i2_melena.mp4",
+ "salida": "influencer/final/lumina_i2_melena.mp4",
+ "subs": [
+  [
+   0,
+   3.5,
+   "El regalo para la que\nvive pendiente de su pelo"
+  ],
+  [
+   3.5,
+   11,
+   "Ajo y biotina\n+ aceite de romero"
+  ],
+  [
+   11,
+   15,
+   "Combo Melena de Navidad\n129.900"
+  ]
+ ],
+ "cierre": "Combo Melena de Navidad\n129.900\nPagas cuando te llega\nEscríbenos al WhatsApp\nque está en el perfil",
+ "leyenda": "Cosméticos de uso externo.",
+ "cola": 3,
+ "etiqueta_ia": false
+}

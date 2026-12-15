@@ -1,0 +1,152 @@
+dropi_id,sku,titulo,busquedas,urls_encontradas,urls_muestra,precio_min,precio_mediana,marketplaces,senales_pauta,tiktok,demanda,veredicto,motivo
+2364782,JQN007,Brontostique Jarabe Jaquin 120ml,2,0,,,,,no,no,sin_evidencia,RED,Sin resultados web del producto ni de la marca; solo aparecen jarabes para tos de farmacia.
+2365373,NMD010,Calendula Jrb x360ml N.Medy,1,1,https://listado.mercadolibre.com.co/natural-medy,42000,42000,Mercado Libre,no,no,baja,RED,Solo una publicación en Mercado Libre a 42.000; competidores de caléndula (Antax Funat) en Farmatodo.
+2363886,BOT083,Caléndula Solución Botanitas 360 ml,2,0,https://www.falabella.com.co/falabella-co/product/145729225/calendula-x-100-capsulas-botanitas/145729226 | https://inthepinkroom.com/products/calendula-pills,,,Falabella (solo cápsulas Botanitas),no,no,baja,RED,"No aparece la solución 360 ml; caléndulas líquidas similares entre 29.850 y 46.950, más baratas."
+2365440,SIS085,Cardo Mariano 2d x250 ml N.Systems,2,1,https://colombiamove.com/anuncio/cardo-mariano-boldo-esencia-floral-250-ml-86fde1dc,50000,50000,Colombia Move,no,no,baja,RED,Solo un anuncio de cardo mariano + boldo 250 ml Natural Systems a 50.000; poca presencia.
+2365788,HRB010,Ceb Jrb x360 ml Herbeats,2,0,,,,,no,no,sin_evidencia,RED,Marca Herbeats y producto Ceb sin ninguna presencia web.
+2365790,HRB013,Cebrina x500ml Herbeats,1,0,,,,,no,no,sin_evidencia,RED,Cebrina Herbeats no aparece en internet; marca sin rastro web.
+2365833,HRB059,Chancapiedra Jrb x500ml Herbeats,1,0,,,,,no,no,sin_evidencia,RED,No aparece el jarabe de chancapiedra Herbeats; solo cápsulas de otras marcas.
+2363612,SIS074,Chlo Green Drink N.Systems x 960 ml,2,3,https://www.mercadolibre.com.co/shorts/clips/xPluJZ/clorofila-liquido-chlo-green-960ml-menta | https://www.mercadolibre.com.co/shorts/clips/yn8SDz/clorofila-liquida-natural-systems-960ml-sabor-menta-bebida | https://www.mercadolibre.com.co/shorts/clips/HQfeBC/clorofila-liquida-natural-systems-960ml-sabor-menta-bebida,,,Mercado Libre,clips de video en Mercado Libre,no,media,DUDA,"Varias publicaciones con video en Mercado Libre, sin precio visible; referencia interna 1,55x del mínimo."
+2365828,HRB054,Cholagok Depurcim x 500ml Herbeats,1,0,,,,,no,no,sin_evidencia,RED,Cholagok Depurcim no aparece en internet; solo depurativos europeos de otras marcas.
+2365791,HRB014,Cholagok Jrb x360 ml Herbeats,1,0,,,,,no,no,sin_evidencia,RED,Cholagok jarabe 360 ml sin ninguna publicación en Colombia.
+2365374,NMD011,Cinray Jrb x360ml N.Medy,2,0,,,,,no,no,sin_evidencia,RED,Cinray no aparece; Natural Medy solo vende otros jarabes en Mercado Libre.
+2365375,NMD012,Cinrran Jrb x360ml N.Medy,2,0,,,,,no,no,sin_evidencia,RED,Cinrran no aparece en ninguna tienda ni marketplace.
+2364659,FRE031,Ciruelfort Jalea Natural Freshly 180g,2,0,,,,,no,no,sin_evidencia,RED,"Ciruelfort no aparece; el líder es Ciruelax Forte, que ya vende Farmatodo."
+2364953,3QS037,Citrato Magnesio Jrb x1000ml 3q 3Q,2,0,https://www.exito.com/citrato-de-magnesio-liquido-con-colageno-y-curcuma-1000-ml-invima-105010657-mp/p | https://www.farmatodo.com.co/producto/500030197-citramag-frutos-verdes--1000-ml--natural-health-liquido-x-1000ml,,,Éxito | Farmatodo | Falabella (categoría),no,no,media,EXCLUSIVO,"3Q no aparece, pero citrato de magnesio líquido 1000 ml se vende a 59.900-79.900; nuestro precio es menor."
+2365405,NMD055,Clg-100 Colageno x360ml N.Medy,1,0,,,,,no,no,sin_evidencia,RED,CLG-100 de Natural Medy no aparece en ninguna tienda.
+2364956,3QS045,Clo3q Jrb X1000m 3Q,1,0,,,,,no,no,sin_evidencia,RED,Clo 3Q no aparece; hay clorofilas 1000 ml de otras marcas en Éxito y Mercado Libre.
+2365131,FRE193,Ciruelfort Jalea x 300gr Freshly,1,0,,,,,no,no,sin_evidencia,RED,Ciruelfort Freshly no aparece; solo Ciruelax Forte de otra marca en Farmatodo.
+2364865,NLB029,Clorofila 100 Plant NT Labs 500 ml,1,1,https://www.falabella.com.co/falabella-co/shop/clorofila-liquida,24300,24300,Falabella,no,no,media,RED,Falabella la vende a 24.300; nuestro precio es 2 veces mayor.
+2363908,FUN069,Clorofila Clorofixa Plus Funat 500 ml,1,0,,,,Falabella | Farmatodo,no,no,media,RED,"Funat Clorofixa no aparece; clorofilas 500 ml rivales en Falabella y Farmatodo, sin precio comparable."
+2364604,BIO005,Clorofila Líquida Biopronat 500ml,1,1,https://www.mercadolibre.com.co (Clorofila Liquida De Biopronat X 500 Ml),,,Mercado Libre,no,no,media,RED,"Listada en Mercado Libre sin precio; mercado_min del lote 23.500, nuestro precio 2,2 veces más."
+2365376,NMD013,Cloromed Jrb x360ml N.Medy,1,1,https://listado.mercadolibre.com.co/natural-medy,,,Mercado Libre,no,no,baja,RED,"Natural Medy tiene listado en Mercado Libre, pero este producto no aparece ni con precio."
+2365792,HRB016,Colageno Bnp Jrb x360 ml Herbeats,1,0,,,,,no,no,sin_evidencia,RED,Herbeats no aparece indexada en Colombia.
+2365862,LED019,Emulsión Ledmar Tropical x 250 ml,1,0,,,,,no,no,sin_evidencia,RED,Ledmar no aparece indexada en Colombia.
+2365753,EDV003,Fucol Jrb x500ml Edervit,1,1,https://listado.mercadolibre.com.co/edervit,,,Mercado Libre,no,no,baja,RED,Edervit solo con otras presentaciones en Mercado Libre; este no aparece.
+2365228,JQN017,Depresion y Duelos x30ml Jaquin,1,0,,,,,no,no,sin_evidencia,RED,Jaquin no aparece indexada en Colombia.
+2364837,MRL044,Espino Albar Crataegus Mineralin 30ml,1,1,https://www.falabella.com.co/falabella-co/brand/MINERALIN,30900,33900,Falabella,no,no,media,RED,"Mineralin 30 ml en Falabella a 30.900-36.900; nuestro precio 1,7 veces el mínimo."
+2363888,FIT003,P-Full Multivitamínico Fitocol 360 ml,1,0,,,,,no,no,sin_evidencia,RED,Fitocol no aparece en Colombia; Totumo de otra marca vale 6.930 en Farmatodo.
+2364954,3QS040,Colageno Liquido Jrbe x1000ml 3q 3Q,1,1,https://www.farmatodo.com.co/producto/500028456-colageno-hidrolizado-liquido---piel-y-articulaciones-x1000ml-natural-health-polvo-x-1,59900,59900,Farmatodo | Mercado Libre | Falabella,no,no,media,EXCLUSIVO,"3Q líquido no aparece, pero colágeno 1000 ml rival vale 59.900; nuestro 54.900 es menor."
+2363739,HTY076,Collagener Líquido H.America x 473 ml,1,0,,,,Mercado Libre,no,no,baja,DUDA,"Collagener líquido no aparece; Healthy America solo cápsulas a 41.999-55.000; nuestro 92.900 es alto, precio sin comparable."
+2364851,NLB005,Colágeno Hidrolizado NT Labs 500 ml,1,1,https://www.mercadolibre.com.co/shorts/clips/LofXdf/bio-gel-jarabe-nt-labs,21900,21900,Mercado Libre | Farmatodo,no,no,media,RED,Jarabe NT Labs con colágeno a 21.900 en Mercado Libre; nuestro 50.900 es más del doble.
+2363925,BIO007,Colágeno Líquido Biopronat 500ml,1,1,https://listado.mercadolibre.com.co/biopro,,,Mercado Libre,no,no,baja,RED,Biopronat solo con otras presentaciones en Mercado Libre; este no aparece; mercado_min del lote 2 veces menor.
+2365074,FRE046,Cre-c Jalea x 300 g Freshly,1,1,https://www.farmatodo.com.co/producto/1037450-digestar-fibra-natural-freshly-frasco-x-300-gr,61100,61100,Farmatodo | Rappi,no,no,baja,RED,Cre-C Freshly no aparece; Freshly vende más barato en Farmatodo (jarabes 24-34 mil).
+2365077,FRE058,Digestar Jalea Fco x 190g Freshly,1,2,https://www.rappi.com.co/p/digestar-jalea | https://www.farmatodo.com.co/producto/1037450-digestar-fibra-natural-freshly-frasco-x-300-gr,41700,42250,Rappi | Farmatodo,no,no,media,RED,"Jalea Digestar a 41.700-42.800 en Rappi; nuestro 67.900 es 1,6 veces."
+2364685,FRE085,Finacid Reflu Freshly 360ml,1,2,https://www.farmatodo.com.co/producto/206650076-finacid-reflujo,23950,24200,Farmatodo,no,no,media,RED,"Finacid en Farmatodo a 23.950-24.200; nuestro 62.900 es 2,6 veces."
+2363884,BOT066,Jarabe de Jengibre Botanitas 240 ml,1,3,https://www.falabella.com.co/falabella-co/product/145774683/suplemento-jarabe-de-jengibre-x-240-ml/145774684,31900,32400,Falabella | Éxito | Farmatodo,no,no,media,RED,"Jarabe jengibre 240 ml a 31.900 en Falabella; nuestro 50.900 es 1,6 veces."
+2364888,NTF016,Jarabe de Jengibre Naturfar 240 ml,1,3,https://www.falabella.com.co/falabella-co/product/145774683/suplemento-jarabe-de-jengibre-x-240-ml/145774684,31900,32400,Falabella | Éxito | Farmatodo,no,no,media,DUDA,"Naturfar no aparece; jengibre 240 ml a 31.900; nuestro 47.900 justo en el límite 1,5."
+2363709,FRE125,Mieltertos Jarabe Freshly x 240 ml,1,3,https://www.farmatodo.com.co/producto/1037451-mieltertos-jarabe-natural-freshly-frasco-x-240-ml,26400,31400,Farmatodo | Mercado Libre | Falabella,no,no,alta,RED,Mieltertos 240 ml vale 26.400-34.050 en Farmatodo y Mercado Libre; nuestro 61.900 es más del doble.
+2364911,SIS053,Top Collagen Plus Nat. Systems 960ml,1,0,https://www.falabella.com.co/falabella-co/product/147580030/colageno-plus-vitamina-c-x-100-softgels,69990,69990,Falabella | Farmatodo,no,no,media,DUDA,960 ml no aparece; Natural Systems vende colágeno softgels 54.000-75.000; hay demanda pero no hay precio comparable.
+2365144,FRE213,Clorofila Bebeda Funcional x500ml,1,0,,,,Farmatodo | Falabella | Mercado Libre,no,no,baja,RED,Ficha Freshly no aparece; clorofilas ajenas a 29.700-69.900. Sin evidencia propia del producto.
+2365195,FUN074,Clorofila Plus Funat 240 ml,1,1,"https://www.falabella.com.co/falabella-co/brand/FUNAT",31900,31900,Falabella,no,no,media,RED,"Solo Falabella a 31.900 contra nuestros 55.900; 1,75 veces el mercado."
+2364938,3QS020,Col x500ml 3Q,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados del producto; solo gaseosas y bebidas ajenas.
+2365337,NLB020,Colageno x 1000ml NT Labs,1,0,,,,Mercado Libre | Farmatodo,no,no,baja,RED,Sin ficha propia; solo Bio Gel NT Labs a 21.900 y colágenos ajenos.
+2365068,FRE036,Colageno+Biot+Zinc Liq x500ml Freshly,1,1,https://www.falabella.com.co/falabella-co/product/122811945/Of.-Bebida-Colageno-Pague-360ml-Lleve-500ml/122811948,26800,26800,Falabella,no,no,baja,RED,Solo colágeno líquido Freshly sin biotina ni zinc a 26.800 en Falabella; nuestro 55.900 doblaría el mercado.
+2365829,HRB055,Collen Apio Manzanilla 500ml Herbeats,1,0,,,,,no,no,sin_evidencia,RED,Sin ningún resultado de Herbeats ni del producto.
+2365325,NLB006,Colonax x500ml NT Labs,1,0,,,,,no,no,sin_evidencia,RED,Colonax no aparece indexado; solo otros productos NT Labs.
+2364611,BIO027,Colágeno Marino Biopronat Jbe 500 ml,1,0,,,,Mercado Libre | Falabella,no,no,baja,RED,Sin ficha del líquido 500ml; Biopronat 1L uva a 47.499 en Mercado Libre.
+2364596,3QS035,Colágeno Marino Líquido 3Q 1000ml,1,0,,,,Farmatodo | Mercado Libre,no,no,baja,RED,Sin ficha 3Q líquido; Natural Health 1000ml a 59.900 en Farmatodo como referencia.
+2363926,BIO009,Cranberry Líquido Biopronat 500ml,1,1,https://www.falabella.com.co/falabella-co/shop/cranberry,13900,13900,Falabella | Mercado Libre,no,no,baja,RED,"Biopronat no aparece; cranberry Freshly 500ml a 13.900 en Falabella, muy por debajo de 50.900."
+2364664,FRE047,Cre-C Jarabe Multivit. Freshly 240ml,1,0,,,,Mercado Libre,no,no,baja,RED,Solo gomitas Cre-C Freshly en Mercado Libre; jarabe 240ml sin resultados.
+2364852,NLB007,CRX NT Labs 500 ml,1,1,https://www.mercadolibre.com.co/crx-500-ml/up/MCOU3490395959,,,Mercado Libre,no,no,baja,DUDA,"Una publicación Mercado Libre de CRX NT Labs 500ml con Invima, sin precio visible."
+2365136,FRE201,de x50ml Freshly,1,0,,,,,no,no,sin_evidencia,RED,Título incompleto; la búsqueda solo trajo perfumes y cosméticos ajenos.
+2364668,FRE059,Digestar Jalea N. Freshly 300 g,1,1,https://www.farmatodo.com.co/producto/1037450-digestar-fibra-natural-freshly-frasco-x-300-gr,61100,61100,Farmatodo,no,no,baja,DUDA,"Digestar Fibra Freshly 300g a 61.100 en Farmatodo; jalea no aparece, nuestro 86.900 es 1,4 veces."
+2364671,FRE062,Digestar Max Forte Jarabe NF 240 ml,1,1,https://www.farmatodo.com.co/producto/206650105-digestar-max-forte,,,Farmatodo | Rappi,no,no,baja,RED,Solo cápsulas Digestar Max Forte en Farmatodo; el jarabe no aparece con precio propio.
+2365839,HRB066,Ebsan Higzam Jarabe x500ml Herbeats,1,0,,,,,no,no,sin_evidencia,RED,Herbeats no aparece indexado; sin resultados.
+2365797,HRB021,Emforms Jrb x360 ml Herbeats,1,0,,,,,no,no,sin_evidencia,RED,Herbeats no aparece indexado; sin resultados.
+2365795,HRB019,Emforms Kids Jrb x360 ml Herbeats,1,0,,,,,no,no,sin_evidencia,RED,Herbeats no aparece indexado; sin resultados.
+2363602,NMD014,Extralim Jarabe Natural Medy x 360 ml,1,1,https://listado.mercadolibre.com.co/natural-medy,26000,65000,Mercado Libre,no,no,baja,RED,"Extralim Zarzaparrilla 360ml desde 26.000 en Mercado Libre; nuestro 47.900 es 1,8 veces."
+2365291,MRL028,F g Mrl x30ml Mineralin,1,0,,,,,no,no,sin_evidencia,RED,Mineralin no aparece indexado; resultados de India sin relación.
+2365799,HRB024,Fems x500 ml Herbeats,1,0,,,,,no,no,sin_evidencia,RED,Herbeats no aparece indexado; sin resultados.
+2364873,NMD015,Ferrociton Jarabe 360 ml Natural Medy,1,1,https://listado.mercadolibre.com.co/natural-medy,,,Mercado Libre,no,no,baja,RED,Ferrociton no aparece; solo otros jarabes Natural Medy 360ml a 35.000-43.000 en Mercado Libre.
+2365800,HRB025,Ferrofosfan Jrb x360 ml Herbeats,1,0,,,,,no,no,sin_evidencia,RED,Herbeats no aparece indexado; sin resultados.
+2365863,LED020,Ferroviled Jrb x360 ml Ledmar,1,0,,,,,no,no,sin_evidencia,RED,Ledmar no aparece indexado; sin resultados.
+2364684,FRE084,Finacid Reflu Jarabe N. Freshly 180 ml,1,1,https://www.farmatodo.com.co/producto/206650076-finacid-reflujo,7260,7260,Farmatodo,no,no,media,RED,"Finacid 180ml a 7.260 en Farmatodo (tachado 24.200); nuestro 52.900 es muy superior. Reflujo, Meta frena claims."
+2364606,BIO011,Finicol Jarabe Biopronat 500 ml,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados del producto Finicol; Biopronat solo aparece en polvos multivitamínicos en Mercado Libre.
+2364962,BIO012,Flor de Jamaica Biopronat 500 ml,1,0,,,,Mercado Libre,no,no,baja,RED,No aparece Flor de Jamaica Biopronat; solo moringa Biopronat 43.500 en Mercado Libre y otros productos distintos.
+2365377,NMD016,Fosgen Jrb x360ml N.Medy,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Fosgen ni Natural Medy; solo jarabes de tos ajenos.
+2364857,NLB013,FRC Force NT Labs 500 ml,1,0,,,,Mercado Libre,no,no,baja,RED,No aparece FRC Force; solo CRX NT Labs 500ml en Mercado Libre sin precio.
+2365766,EDV018,Full 100 x 500ml Edervit,1,1,https://listado.mercadolibre.com.co/edervit,34990,36000,Mercado Libre,no,no,media,DUDA,"Varias publicaciones Full 100 en Mercado Libre desde 34.990; nuestro precio 1,6 veces el mínimo."
+2365754,EDV004,Full Mach Jarabe 500 ml Edervit,1,2,https://listado.mercadolibre.com.co/edervit | https://listado.mercadolibre.com.co/full-mach,34990,38000,Mercado Libre,no,no,media,DUDA,"Muchas publicaciones Full Mach en Mercado Libre desde 34.990; precio nuestro 1,6 veces el mínimo."
+2365128,FRE188,Fybofort Pyrus Jarabe x 360ml Freshly,1,0,,,,Farmatodo,no,no,sin_evidencia,RED,"Sin resultados de Fybofort; solo otros jarabes Freshly (Apetifort, Mieltertos) en Farmatodo."
+2364595,3QS034,Fósforo Omega 3 3Q Líq 1000 ml,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Fósforo Omega 3 3Q; solo omega 3 de otras marcas.
+2365865,LED022,Gastroled Jrb x360 ml Ledmar,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Gastroled ni Ledmar; solo antiácidos de otras marcas.
+2364069,FRE096,Gax Off Suspension x 180ml Freshly,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Gax Off; solo desodorantes y antiácidos ajenos.
+2364070,FRE097,Gax Off Suspension x 360 ml Freshly,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Gax Off 360 ml; solo desodorantes y antiácidos ajenos.
+2364858,NLB017,Ginkgo Biloba NT Labs 500 ml,1,0,,,,Mercado Libre | Farmatodo | Falabella,no,no,baja,RED,Sin Ginkgo NT Labs líquido; ginkgo en cápsulas 47.990 a 59.999 de otras marcas.
+2364850,NLB003,Grupo B NT Labs 500 ml,1,0,,,,Mercado Libre | Farmatodo,no,no,baja,RED,Sin Grupo B NT Labs; solo CRX y Propóleo NT Labs en Mercado Libre y Farmatodo.
+2365367,NLB059,H-globina Uva Mora Esp x500ml NT Labs,1,0,,,,Mercado Libre,no,no,sin_evidencia,RED,Sin resultados de H-globina Uva Mora NT Labs; solo otros productos NT Labs.
+2363603,NMD019,H-Pat Jarabe Natural Medy x 360 ml,1,0,,,,Farmatodo,no,no,sin_evidencia,RED,Sin resultados de H-Pat ni Natural Medy; solo jarabes de tos ajenos.
+2363959,FRE102,Hepatodren Jarabe Freshly 240 ml,1,2,https://www.farmatodo.com.co/producto/1051455-hepatodren-triple-accion | https://www.farmatodo.com.co/a/p/hepatodren.html,30600,38250,Farmatodo | Mercado Libre,no,no,media,RED,"Hepatodren 240 ml en Farmatodo desde 30.600; nuestro precio 1,9 veces el mínimo."
+2365379,NMD020,Hepatogen Jrb x360ml N.Medy,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Hepatogen Natural Medy; solo jarabes hepáticos de otras marcas.
+2365801,HRB026,Higzan Jarabe x360ml Herbeats,1,0,,,,Mercado Libre,no,no,sin_evidencia,RED,Sin resultados de Higzan ni Herbeats; solo jarabes ajenos.
+2364610,BIO026,Higzar Jarabe Biopronat 500 ml,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Higzar ni Biopronat; solo jarabes de propóleo ajenos.
+2364725,FRE191,Jarabe Totumo Natural Freshly 240 ml,1,0,,,,Farmatodo | Éxito,no,no,baja,RED,"Sin Totumo Freshly exacto; solo Mieltertos y Totumo Labfarve en Farmatodo, Éxito sin precio comparable."
+2364787,JQN018,Kit Desintoxaquin 90 ml Jaquin,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Desintoxaquin ni Jaquin; solo kits detox de otras marcas.
+2364797,JQN036,Kit Kardoproterquin 3x30 ml Jaquin,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Kardoproterquin ni Jaquin en la web.
+2364799,JQN042,Kit Neutraneuraquin 80 ml Jaquin,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Neutraneuraquin ni Jaquin en la web.
+2365380,NMD022,Lim Chin Fen Jrb x360ml N.Medy,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Lim Chin Fen Natural Medy; solo jarabes asiáticos ajenos.
+2365835,HRB061,Lipo Alcachofa Te Verde x500ml Herbeats,1,0,,,,Mercado Libre,no,no,sin_evidencia,RED,Sin resultados de Lipo Alcachofa Herbeats; solo tés de alcachofa de otras marcas.
+2365867,LED024,Liverbyl Jrb x240 ml Ledmar,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Liverbyl ni Ledmar; solo jarabes hepáticos ajenos.
+2365761,EDV013,Mega Fors x 20amp Edervit,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Mega Fors Edervit; solo ampollas energéticas europeas.
+2363948,FRE131,Mieltertos Niños Freshly 180 ml,1,3,https://www.farmatodo.com.co/producto/296600485-mieltertos-jarabe-ninos---natural-freshly-frasco-x-180-ml | https://www.falabella.com.co/falabella-co/product/122834700/Mieltertos-Jarabe-Tos-Ninos-X-180ml/122834701 | https://listado.mercadolibre.com.co/mieltertos,26300,28770,Farmatodo | Falabella | Mercado Libre,no,no,alta,RED,"Producto de farmacia con INVIMA a 26-34 mil; nuestro precio 2,2 veces el mínimo."
+2365381,NMD023,Moringa Jrb x360ml N.Medy,1,0,,22900,,Mercado Libre,no,no,sin_evidencia,RED,"Sin página de Natural Medy; solo moringa genérica en Mercado Libre a 22.900, la mitad de nuestro precio."
+2364963,BIO013,Moringa Líquida Biopronat 500ml,1,1,https://www.mercadolibre.com.co/shorts/clips/dGE59h/moringa-nutricional-combate-cansancio,43500,,Mercado Libre,no,no,media,DUDA,Moringa Biopronat litro a 43.500 en ML y clip de la marca; presentación de 500 ml sin precio directo.
+2365824,HRB050,Moringa x 500 ml Herbeats,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Moringa Herbeats; solo moringa de otras marcas y países.
+2365804,HRB029,Multibull x360 ml Herbeats,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Multibull Herbeats; solo jarabes genéricos de otros países.
+2365805,HRB030,Multibull x500 ml Herbeats,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Multibull Herbeats 500 ml; solo jarabes de otras marcas.
+2365025,BOT084,Multivitaminico Jarabe x240ml Botanitas,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Botanitas multivitamínico; solo jarabes mexicanos de otras marcas.
+2364875,NMD021,N-Fitin Kids Natural Medy 360 ml,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de N-Fitin Kids Natural Medy; solo multivitamínicos infantiles europeos.
+2365810,HRB035,Nervsan Flores Herbales x360ml Herbeats,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Nervsan Herbeats; solo jarabes calmantes de otras marcas.
+2365836,HRB063,Nervsan Flores Herbales x500ml Herbeats,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Nervsan 500 ml Herbeats; solo jarabes calmantes de otras marcas.
+2365868,LED025,Neurolife Jarabe 360 ml Ledmar,1,1,https://listado.mercadolibre.com.co/neuro,46650,,Mercado Libre | Farmatodo,no,no,baja,RED,"Solo Neurolife de 120 ml en ML a 46.650, sin marca Ledmar; sin evidencia del jarabe 360 ml."
+2365870,LED027,Norpress Jrb x360 ml Ledmar,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Norpress Ledmar; solo jarabes para tos de otras marcas.
+2365382,NMD024,Nutri Gin Gin Blanco x12 Amp N.Medy,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Nutri Gin Gin ampollas Natural Medy; solo ampollas de ginseng de otras marcas.
+2365383,NMD025,Nutri Gin Gin Jrb x360ml N.Medy,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Nutri Gin Gin jarabe; solo otros jarabes Natural Medy en Mercado Libre.
+2365384,NMD026,Nutri Gin Gin Rojo x12 Amp N.Medy,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Nutri Gin Gin Rojo; solo ampollas de ginseng rojo coreano y europeo.
+2364876,NMD027,Nutricer Natural Medy 360 ml,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Nutricer Natural Medy; solo suplementos nutricionales europeos.
+2365813,HRB039,Nutrox B x500 ml Herbeats,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Nutrox B Herbeats; solo tónicos de hierro europeos.
+2365269,JQN098,Omega 3 Jarabe x240ml Jaquin,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Omega 3 Jaquin; solo omega 3 líquido de Carlson y Lysi.
+2365365,NLB058,Osteo Flex Jrbe x400ml NT Labs,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Osteo Flex NT Labs; solo otros jarabes articulares y NT Labs ajenos.
+2363577,FRE145,Paratos Jarabe Freshly x 240 ml,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados de Paratos Freshly; solo Mieltertos de la misma marca a 26-34 mil, la mitad de nuestro precio."
+2365137,FRE202,Pilopront For Women x60 ml Freshly,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados de Pilopront For Women; solo Pilopeptan y Regaine, productos distintos."
+2365163,FRE251,Pilopront Herbal Tonico x150ml Freshly,1,1,https://www.mercadolibre.com.co/shorts/clips/4DaG6C/tonico-capilar-pilopront-150-ml-for-men,,,Mercado Libre,no,no,baja,RED,"Un clip de Pilopront For Men en ML sin precio; nuestro precio sería 1,8 veces el mercado."
+2365834,HRB060,Placenta Vision Azul x10ml Herbeats,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Placenta Vision Herbeats; solo ampollas de placenta europeas.
+2365814,HRB040,Placentafil Amp Herbeats,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Placentafil Herbeats; solo ampollas capilares de placenta de otras marcas.
+2365047,FIT023,Plata Coloidal x500ml Fitocol,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados de Fitocol; plata coloidal con alerta INVIMA por productos sin registro, Meta suele frenarla."
+2365416,NTF038,Propoleo + Miel Nfar x 240ml Naturfar,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Naturfar; solo Bqnat y propóleos con miel de otras marcas.
+2365815,HRB041,Propoleo Apithos Jalea x240 ml Herbeats,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Apithos Herbeats; solo propóleos con jalea real de otras marcas europeas.
+2365826,HRB052,Propoleo Apithos Kids x240 ml Herbeats,1,0,,,,,no,no,sin_evidencia,RED,Sin resultados de Apithos Kids Herbeats; solo propóleos infantiles de otras marcas.
+2365247,JQN067,Propoleo Jrb x120ml Jqn Jaquin,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2365406,NMD057,Propolizan Jalea x240ml N.Medy,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2364744,FRE241,Propóleo+Vit C Max Forte NF 50ml,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2364608,BIO015,Proslan Jarabe Biopronat 500 ml,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2365871,LED028,Prosmen Jrb x360 ml Ledmar,1,0,,,,,no,no,sin_evidencia,RED,Sin evidencia del producto y categoría próstata/vigorizante que Meta suele frenar.
+2365756,EDV006,Prostex Fort Plus Jrb x500ml Edervit,1,0,,,,,no,no,sin_evidencia,RED,Sin evidencia del producto y categoría próstata/vigorizante que Meta suele frenar.
+2365827,HRB053,Prostrinol Jbb x500 ml Herbeats,1,0,,,,,no,no,sin_evidencia,RED,Sin evidencia del producto y categoría próstata/vigorizante que Meta suele frenar.
+2365265,JQN090,Protec Al x360ml Jarabe Jaquin,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2365237,JQN050,Proxaquin Liq Jaquin,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2365340,NLB026,Proxtex T.Arbol Arandano Jbe 500ml NT,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2364940,3QS023,Psy 500ml 3Q,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2364598,3QS041,Psyllium Papaya Linaza 3Q 1000 ml,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2365872,LED029,Pyrus Jrb x360ml Ledmar,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2364853,NLB008,RD Berry Arándano NT Labs 500 ml,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2364934,3QS016,Reguf x360ml 3q 3Q,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2363880,BOT057,Reishi Jarabe Botanitas 240 ml,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2365241,JQN054,Rescate RQ7 Jaquin 30 ml,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2364024,3QS039,Resveratrol Vit C Regenew 3Q 1000 ml,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2365385,NMD029,Salfem Natural Medy 360 ml,1,1,https://listado.mercadolibre.com.co/natural-medy,41000,41000,Mercado Libre,no,no,baja,RED,"Un solo listado Mercado Libre (Salfem Ms 360ml, 41.000); sin tiendas ni landings, poca demanda visible."
+2365386,NMD030,Sangretor Jrb x360ml N.Medy,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2365387,NMD031,Sangretor x12 Amp N.Medy,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2363879,BOT043,Saúco Solución Oral Botanitas 240ml,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2365778,EDV030,Six Plus Citrato X10amp Edervit,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2364941,3QS024,Spir x 500ml 3Q,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2364025,3QS042,Spirulina Té Verde Regenew 3Q 1000 ml,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2365225,JQN009,Stomatique Jaquin 360 ml,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2365333,NLB015,Torovitae x500ml NT Labs,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2365877,LED034,Tosiled Forte Jrb x120 ml Ledmar,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2365878,LED035,Tosiled Jrb x120 ml Ledmar,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2365816,HRB042,Totum Prol Propoleo Jrb x360ml Herbeats,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2365391,NMD039,Totumel Jrb x240ml N.Medy,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2364642,FIT013,Totumo Fitocol 240 ml,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."
+2364806,JQN061,Tranquiloquin Jarabe Jaquin 120ml,1,0,,,,,no,no,sin_evidencia,RED,"Sin resultados del producto en la búsqueda; solo productos de categoría parecida, sin evidencia de demanda."

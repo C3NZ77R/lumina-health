@@ -11,7 +11,8 @@
             "bg": "#0b3d2e",
             "fg": "#ffffff",
             "ac": "#ffd23f",
-            "acfg": "#06140f"
+            "acfg": "#06140f",
+            "recorte": "giro-omega-3.webp"
           }
         },
         "escena2": {
@@ -22,7 +23,8 @@
             "bg": "#d9f2a6",
             "fg": "#0b3d2e",
             "ac": "#0b3d2e",
-            "acfg": "#ffffff"
+            "acfg": "#ffffff",
+            "recorte": "giro-alcachofa.webp"
           }
         },
         "escena3": {
@@ -33,7 +35,8 @@
             "bg": "#ffd23f",
             "fg": "#06140f",
             "ac": "#b01e15",
-            "acfg": "#ffffff"
+            "acfg": "#ffffff",
+            "recorte": "giro-sangre-de-drago.webp"
           }
         },
         "escena4": {
@@ -44,7 +47,8 @@
             "bg": "#b91c1c",
             "fg": "#ffffff",
             "ac": "#ffffff",
-            "acfg": "#b91c1c"
+            "acfg": "#b91c1c",
+            "recorte": "giro-red-krill.webp"
           }
         }
       },
@@ -141,10 +145,34 @@
         "texto": "Pagas en efectivo cuando recibes.",
         "boton": "Ver el catálogo"
       }
+    },
+    "confianza": {
+      "type": "confianza",
+      "blocks": {
+        "pago": {
+          "type": "dato",
+          "settings": {
+            "titulo": "Pagas cuando recibes",
+            "texto": "En efectivo, al momento de la entrega."
+          }
+        },
+        "envio": {
+          "type": "dato",
+          "settings": {
+            "titulo": "Envío a toda Colombia",
+            "texto": "El precio que ves ya incluye el envío."
+          }
+        }
+      },
+      "block_order": [
+        "pago",
+        "envio"
+      ]
     }
   },
   "order": [
     "hero",
+    "confianza",
     "marcas",
     "categorias",
     "galeria",

@@ -1,0 +1,5 @@
+dropi_id,sku,titulo,busquedas,urls_encontradas,urls_muestra,precio_min,precio_mediana,marketplaces,senales_pauta,tiktok,demanda,veredicto,motivo
+2365123,FRE181,Peristop Blister x 10cap Freshly,0,1,https://www.farmatodo.com.co/producto/1051457-peristop-x-30-capsulas,,,Farmatodo,no,no,baja,RED,dato de búsqueda de marca: solo Peristop x30 en Farmatodo; el blister x10 no aparece
+2363734,HTY071,Potassium Vitaminas H.America x 60 Sof,0,1,https://www.falabella.com.co/falabella-co/product/132462670/Potasio-99-mg-con-Vitaminas-y-Minerales-Healthy-America,48000,48000,Falabella | Éxito,no,no,baja,RED,"dato de búsqueda de marca: Falabella 48.000 (1,39x); potasio de poca demanda y muchos oferentes"
+2365434,SIS071,Saw Palmetto 320mg MNS x100 Softgels,0,0,,,,,no,no,baja,RED,"dato de búsqueda de marca: sin ficha MNS x100; nuestro precio 1,66 veces el mínimo del lote"
+2365427,SIS051,Saw Palmetto 320mg MNS x60 Softgels,0,0,,61400,61400,Farmatodo,no,no,baja,DUDA,"dato de búsqueda de marca: sin ficha MNS x60; referencia H.America 61.400 (1,15x), marca sin confirmar"

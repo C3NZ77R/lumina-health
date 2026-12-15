@@ -1,0 +1,25 @@
+{
+ "entrada": "influencer/crudos/i5_entreno.mp4",
+ "salida": "influencer/final/lumina_i5_entreno.mp4",
+ "subs": [
+  [
+   0,
+   3.5,
+   "¿En enero sí\narranca el gym?"
+  ],
+  [
+   3.5,
+   11,
+   "Creatina + proteína\n+ omega 3"
+  ],
+  [
+   11,
+   15,
+   "Combo Entreno de enero\n179.900"
+  ]
+ ],
+ "cierre": "Combo Entreno de enero\n179.900\nPagas cuando te llega\nEscríbenos al WhatsApp\nque está en el perfil",
+ "leyenda": "Suplemento dietario. No es un medicamento\ny no suple una alimentación equilibrada.",
+ "cola": 3,
+ "etiqueta_ia": false
+}

@@ -1,0 +1,198 @@
+{
+  "sections": {
+    "main": {
+      "type": "vende",
+      "blocks": {
+        "dato_1": {
+          "type": "dato",
+          "settings": {
+            "cifra": "1.300+",
+            "texto": "productos publicados en Dropi"
+          }
+        },
+        "dato_2": {
+          "type": "dato",
+          "settings": {
+            "cifra": "17",
+            "texto": "laboratorios en una sola bodega"
+          }
+        },
+        "dato_3": {
+          "type": "dato",
+          "settings": {
+            "cifra": "10",
+            "texto": "nichos, de vitaminas a cuidado capilar"
+          }
+        },
+        "dato_4": {
+          "type": "dato",
+          "settings": {
+            "cifra": "68",
+            "texto": "hojas de catálogo con foto e ID de Dropi"
+          }
+        },
+        "paso_1": {
+          "type": "paso",
+          "settings": {
+            "titulo": "Eliges productos en Dropi",
+            "texto": "Entra a tu cuenta de Dropi, busca al proveedor Lumina Health (bodega 106996) y escoge los productos que quieres vender."
+          }
+        },
+        "paso_2": {
+          "type": "paso",
+          "settings": {
+            "titulo": "Vendes",
+            "texto": "Los publicas en tu tienda o en tus redes, con tu marca y con el precio que tú decidas."
+          }
+        },
+        "paso_3": {
+          "type": "paso",
+          "settings": {
+            "titulo": "Lumina despacha",
+            "texto": "Cuando entra el pedido por Dropi, Lumina lo empaca en su bodega y lo entrega a la transportadora. Tú sigues la guía desde Dropi."
+          }
+        },
+        "nicho_1": {
+          "type": "nicho",
+          "settings": {
+            "nombre": "Vitaminas y suplementos",
+            "dato": "450 productos"
+          }
+        },
+        "nicho_2": {
+          "type": "nicho",
+          "settings": {
+            "nombre": "Polvos, fibras y alimentos",
+            "dato": "230 productos"
+          }
+        },
+        "nicho_3": {
+          "type": "nicho",
+          "settings": {
+            "nombre": "Jarabes y tónicos",
+            "dato": "224 productos"
+          }
+        },
+        "nicho_4": {
+          "type": "nicho",
+          "settings": {
+            "nombre": "Gotas y esencias",
+            "dato": "150 productos"
+          }
+        },
+        "nicho_5": {
+          "type": "nicho",
+          "settings": {
+            "nombre": "Cuidado personal",
+            "dato": "129 productos"
+          }
+        },
+        "nicho_6": {
+          "type": "nicho",
+          "settings": {
+            "nombre": "Skincare"
+          }
+        },
+        "nicho_7": {
+          "type": "nicho",
+          "settings": {
+            "nombre": "Cuidado capilar",
+            "dato": "104 productos"
+          }
+        },
+        "nicho_8": {
+          "type": "nicho",
+          "settings": {
+            "nombre": "Jabones",
+            "dato": "29 productos"
+          }
+        },
+        "nicho_9": {
+          "type": "nicho",
+          "settings": {
+            "nombre": "Proteínas y nutrición deportiva",
+            "dato": "27 productos"
+          }
+        },
+        "nicho_10": {
+          "type": "nicho",
+          "settings": {
+            "nombre": "Tés e infusiones",
+            "dato": "12 productos"
+          }
+        },
+        "pregunta_1": {
+          "type": "pregunta",
+          "settings": {
+            "pregunta": "¿Tengo que comprar inventario?",
+            "respuesta": "No. Publicas los productos y Lumina despacha cada pedido desde su bodega. No guardas mercancía ni haces envíos."
+          }
+        },
+        "pregunta_2": {
+          "type": "pregunta",
+          "settings": {
+            "pregunta": "¿Necesito una cuenta en Dropi?",
+            "respuesta": "Sí. Los pedidos, las guías y los pagos se manejan dentro de Dropi, con las condiciones de esa plataforma. Si todavía no tienes cuenta, la creas allá como dropshipper y luego buscas al proveedor Lumina Health."
+          }
+        },
+        "pregunta_3": {
+          "type": "pregunta",
+          "settings": {
+            "pregunta": "¿Cuánto cuesta cada producto y cuánto puedo ganar?",
+            "respuesta": "El precio de proveedor de cada producto aparece en Dropi. El precio de venta lo pones tú. Lo que te queda depende de ese precio, del flete y de lo que gastes en publicidad, así que aquí no prometemos ingresos."
+          }
+        },
+        "pregunta_4": {
+          "type": "pregunta",
+          "settings": {
+            "pregunta": "¿Me dan fotos y material para vender?",
+            "respuesta": "Hay un catálogo por nicho con la foto, el nombre y el ID de Dropi de cada producto. Pídelo por WhatsApp. Ojo: no todos los productos tienen foto real todavía, y los que no la tienen no salen en ese catálogo."
+          }
+        },
+        "pregunta_5": {
+          "type": "pregunta",
+          "settings": {
+            "pregunta": "¿Qué puedo decir en mis anuncios?",
+            "respuesta": "Los suplementos dietarios no son medicamentos. No prometas curas ni nombres enfermedades, y revisa la etiqueta y el registro sanitario de cada producto antes de publicarlo."
+          }
+        },
+        "pregunta_6": {
+          "type": "pregunta",
+          "settings": {
+            "pregunta": "¿Puedo comprar al por mayor sin usar Dropi?",
+            "respuesta": "Escríbenos por WhatsApp, cuéntanos qué productos y qué cantidades te interesan y lo revisamos contigo."
+          }
+        }
+      },
+      "block_order": [
+        "dato_1",
+        "dato_2",
+        "dato_3",
+        "dato_4",
+        "paso_1",
+        "paso_2",
+        "paso_3",
+        "nicho_1",
+        "nicho_2",
+        "nicho_3",
+        "nicho_4",
+        "nicho_5",
+        "nicho_6",
+        "nicho_7",
+        "nicho_8",
+        "nicho_9",
+        "nicho_10",
+        "pregunta_1",
+        "pregunta_2",
+        "pregunta_3",
+        "pregunta_4",
+        "pregunta_5",
+        "pregunta_6"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

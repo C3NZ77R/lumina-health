@@ -1,0 +1,207 @@
+{%- comment -%} Landing «Vende con Lumina» para dropshippers y revendedores. Todo el texto sale del schema. {%- endcomment -%}
+{%- liquid
+  assign s = section.settings
+  assign datos = section.blocks | where: 'type', 'dato'
+  assign pasos = section.blocks | where: 'type', 'paso'
+  assign nichos = section.blocks | where: 'type', 'nicho'
+  assign preguntas = section.blocks | where: 'type', 'pregunta'
+-%}
+{%- capture wa_vender -%}{% render 'wa-url', texto: s.wa_mensaje %}{%- endcapture -%}
+{%- capture wa_catalogo -%}{% render 'wa-url', texto: s.nichos_mensaje %}{%- endcapture -%}
+<style>
+.vd-hero{background:var(--ink);color:#fff;padding-block:clamp(120px,13vw,170px) clamp(56px,7vw,96px)}
+.vd-hero .wrap{display:grid;gap:22px;justify-items:start}
+.vd-sobre{font:400 clamp(26px,3vw,40px)/1 var(--script);color:var(--sun);rotate:-3deg;transform-origin:left}
+.vd-hero h1{font-size:clamp(44px,8.4vw,112px);line-height:.94;max-width:13ch}
+.vd-hero .lede{color:#fff;opacity:.88;max-width:54ch}
+.vd-acc{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:6px}
+.vd-datos{background:var(--sun);color:var(--deep);padding-block:clamp(32px,5vw,64px)}
+.vd-datos ul,.vd-nichos ul{list-style:none;margin:0;padding:0}
+.vd-datos ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px 40px}
+.vd-datos li{display:grid;gap:6px;align-content:start}
+.vd-datos b{font:400 clamp(48px,6vw,88px)/.9 var(--display);white-space:nowrap}
+.vd-datos span{font-weight:600;max-width:24ch}
+.vd-pasos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;counter-reset:paso}
+.vd-pasos li{counter-increment:paso;display:grid;gap:10px;align-content:start;padding:28px;border-radius:28px;background:var(--panel);border:1px solid var(--line)}
+.vd-pasos li::before{content:counter(paso);font:400 clamp(56px,6vw,88px)/.9 var(--display);color:var(--green)}
+.vd-pasos h3{font-size:clamp(24px,2.4vw,34px)}
+.vd-pasos p,.vd-faq p{color:var(--ink-2)}
+.vd-nichos{background:#d9f2a6}
+.vd-nichos ul{display:flex;flex-wrap:wrap;gap:10px}
+.vd-nichos li{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;padding:14px 22px;border-radius:28px;background:var(--ink);color:#fff;font:400 clamp(20px,2.4vw,32px)/1.1 var(--display);text-transform:uppercase}
+.vd-nichos li a{text-decoration:none}
+.vd-nichos li small{font:600 14px var(--body);text-transform:none;color:var(--sun);white-space:nowrap}
+.vd-nichos .vd-acc{margin-top:28px}
+.vd-faq{display:grid;max-width:820px}
+.vd-faq details{border-bottom:1px solid var(--line)}
+.vd-faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding-block:20px;font:600 clamp(17px,1.6vw,20px)/1.3 var(--body)}
+.vd-faq summary::-webkit-details-marker{display:none}
+.vd-faq summary::after{content:"+";flex:none;font:400 28px/1 var(--display);color:var(--green-t)}
+.vd-faq details[open] summary::after{content:"–"}
+.vd-faq p{padding-bottom:22px;max-width:68ch}
+.vd-fin{background:var(--ink);color:#fff}
+.vd-fin .wrap{display:grid;gap:20px;justify-items:start}
+.vd-fin .lede{color:#fff;opacity:.88}
+@media (max-width:480px){
+  .vd-datos ul{grid-template-columns:repeat(2,1fr);gap:24px 16px}
+  .vd-pasos li{padding:22px}
+  .vd-nichos li{padding:11px 16px;border-radius:20px}
+  .vd-acc .btn{width:100%;justify-content:center}
+}
+</style>
+
+<section class="vd-hero" data-section="vende">
+  <div class="wrap">
+    {%- if s.sobre != blank -%}<p class="vd-sobre">{{ s.sobre }}</p>{%- endif -%}
+    <h1>{{ s.titulo | default: page.title }}</h1>
+    {%- if s.texto != blank -%}<p class="lede">{{ s.texto }}</p>{%- endif -%}
+    <div class="vd-acc">
+      {%- if settings.whatsapp != blank and s.boton != blank -%}
+        <a class="btn claro" href="{{ wa_vender }}" target="_blank" rel="noopener">{{ s.boton }}</a>
+      {%- endif -%}
+      {%- if s.dropi_url != blank and s.dropi_texto != blank -%}
+        <a class="enlace" href="{{ s.dropi_url }}" target="_blank" rel="noopener">{{ s.dropi_texto }}</a>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+
+{%- if datos.size > 0 -%}
+<section class="vd-datos" aria-label="El catálogo en cifras">
+  <div class="wrap">
+    <ul>
+      {%- for block in datos -%}
+        <li {{ block.shopify_attributes }}><b>{{ block.settings.cifra }}</b><span>{{ block.settings.texto }}</span></li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+{%- endif -%}
+
+{%- if pasos.size > 0 -%}
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-cab"><div><h2>{{ s.pasos_titulo }}</h2></div></div>
+    <ol class="vd-pasos">
+      {%- for block in pasos -%}
+        <li {{ block.shopify_attributes }}><h3>{{ block.settings.titulo }}</h3><p>{{ block.settings.texto }}</p></li>
+      {%- endfor -%}
+    </ol>
+  </div>
+</section>
+{%- endif -%}
+
+{%- if nichos.size > 0 -%}
+<section class="sec vd-nichos">
+  <div class="wrap">
+    <div class="sec-cab"><div>
+      <h2>{{ s.nichos_titulo }}</h2>
+      {%- if s.nichos_texto != blank -%}<p class="lede">{{ s.nichos_texto }}</p>{%- endif -%}
+    </div></div>
+    <ul>
+      {%- for block in nichos -%}
+        <li {{ block.shopify_attributes }}>
+          {%- if block.settings.enlace != blank -%}<a href="{{ block.settings.enlace }}">{{ block.settings.nombre }}</a>{%- else -%}{{ block.settings.nombre }}{%- endif -%}
+          {%- if block.settings.dato != blank %} <small>{{ block.settings.dato }}</small>{%- endif -%}
+        </li>
+      {%- endfor -%}
+    </ul>
+    {%- if settings.whatsapp != blank and s.nichos_boton != blank -%}
+      <div class="vd-acc"><a class="btn" href="{{ wa_catalogo }}" target="_blank" rel="noopener">{{ s.nichos_boton }}</a></div>
+    {%- endif -%}
+  </div>
+</section>
+{%- endif -%}
+
+{%- if preguntas.size > 0 -%}
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-cab"><div><h2>{{ s.faq_titulo }}</h2></div></div>
+    <div class="vd-faq">
+      {%- for block in preguntas -%}
+        <details {{ block.shopify_attributes }}><summary>{{ block.settings.pregunta }}</summary><p>{{ block.settings.respuesta | newline_to_br }}</p></details>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+{%- endif -%}
+
+{%- if page.content != blank -%}
+<section class="sec"><div class="wrap angosto"><div class="rte">{{ page.content }}</div></div></section>
+{%- endif -%}
+
+<section class="sec vd-fin">
+  <div class="wrap">
+    <h2>{{ s.fin_titulo }}</h2>
+    {%- if s.fin_texto != blank -%}<p class="lede">{{ s.fin_texto }}</p>{%- endif -%}
+    {%- if settings.whatsapp != blank and s.boton != blank -%}
+      <a class="btn claro" href="{{ wa_vender }}" target="_blank" rel="noopener">{{ s.boton }}</a>
+    {%- endif -%}
+  </div>
+</section>
+{% schema %}
+{
+  "name": "Vende con Lumina",
+  "settings": [
+    { "type": "header", "content": "Encabezado" },
+    { "type": "text", "id": "sobre", "label": "Texto pequeño sobre el título", "default": "Para dropshippers y revendedores" },
+    { "type": "text", "id": "titulo", "label": "Título", "default": "Vende productos naturales sin comprar inventario" },
+    { "type": "textarea", "id": "texto", "label": "Texto", "default": "Lumina Health es una bodega colombiana de productos naturales, cuidado personal y suplementos, y es proveedor en Dropi. Tú eliges qué vender y a qué precio. Lumina guarda el producto y despacha cada pedido." },
+    { "type": "text", "id": "boton", "label": "Texto del botón de WhatsApp", "default": "Quiero vender con Lumina", "info": "El número se toma de Configuración del tema > Contacto y empresa. Si está vacío, el botón no sale." },
+    { "type": "text", "id": "wa_mensaje", "label": "Mensaje de WhatsApp", "default": "Hola, quiero vender productos de Lumina" },
+    { "type": "url", "id": "dropi_url", "label": "Enlace a la bodega en Dropi (opcional)" },
+    { "type": "text", "id": "dropi_texto", "label": "Texto del enlace a Dropi", "default": "Ver la bodega en Dropi" },
+    { "type": "header", "content": "Cómo funciona" },
+    { "type": "text", "id": "pasos_titulo", "label": "Título", "default": "Cómo funciona" },
+    { "type": "header", "content": "Nichos" },
+    { "type": "text", "id": "nichos_titulo", "label": "Título", "default": "Qué puedes vender" },
+    { "type": "textarea", "id": "nichos_texto", "label": "Texto", "default": "El catálogo está organizado por nicho. Hay hojas con la foto, el nombre y el ID de Dropi de cada producto, listas para compartir." },
+    { "type": "text", "id": "nichos_boton", "label": "Texto del botón", "default": "Pedir el catálogo por nicho" },
+    { "type": "text", "id": "nichos_mensaje", "label": "Mensaje de WhatsApp", "default": "Hola, quiero el catálogo por nicho de Lumina" },
+    { "type": "header", "content": "Preguntas y cierre" },
+    { "type": "text", "id": "faq_titulo", "label": "Título de las preguntas", "default": "Preguntas frecuentes" },
+    { "type": "text", "id": "fin_titulo", "label": "Título del cierre", "default": "Escríbenos y empieza" },
+    { "type": "textarea", "id": "fin_texto", "label": "Texto del cierre", "default": "Cuéntanos qué vendes y por dónde. Te pasamos el catálogo y te ayudamos a encontrar la bodega en Dropi." }
+  ],
+  "blocks": [
+    { "type": "dato", "name": "Dato", "limit": 4, "settings": [
+      { "type": "text", "id": "cifra", "label": "Cifra" },
+      { "type": "text", "id": "texto", "label": "Qué es" } ] },
+    { "type": "paso", "name": "Paso", "limit": 4, "settings": [
+      { "type": "text", "id": "titulo", "label": "Título" },
+      { "type": "textarea", "id": "texto", "label": "Texto" } ] },
+    { "type": "nicho", "name": "Nicho", "settings": [
+      { "type": "text", "id": "nombre", "label": "Nombre" },
+      { "type": "text", "id": "dato", "label": "Dato (opcional)" },
+      { "type": "url", "id": "enlace", "label": "Enlace a la colección (opcional)" } ] },
+    { "type": "pregunta", "name": "Pregunta", "settings": [
+      { "type": "text", "id": "pregunta", "label": "Pregunta" },
+      { "type": "textarea", "id": "respuesta", "label": "Respuesta" } ] }
+  ],
+  "presets": [ { "name": "Vende con Lumina", "blocks": [
+    { "type": "dato", "settings": { "cifra": "1.300+", "texto": "productos publicados en Dropi" } },
+    { "type": "dato", "settings": { "cifra": "17", "texto": "laboratorios en una sola bodega" } },
+    { "type": "dato", "settings": { "cifra": "10", "texto": "nichos, de vitaminas a cuidado capilar" } },
+    { "type": "dato", "settings": { "cifra": "68", "texto": "hojas de catálogo con foto e ID de Dropi" } },
+    { "type": "paso", "settings": { "titulo": "Eliges productos en Dropi", "texto": "Entra a tu cuenta de Dropi, busca al proveedor Lumina Health (bodega 106996) y escoge los productos que quieres vender." } },
+    { "type": "paso", "settings": { "titulo": "Vendes", "texto": "Los publicas en tu tienda o en tus redes, con tu marca y con el precio que tú decidas." } },
+    { "type": "paso", "settings": { "titulo": "Lumina despacha", "texto": "Cuando entra el pedido por Dropi, Lumina lo empaca en su bodega y lo entrega a la transportadora. Tú sigues la guía desde Dropi." } },
+    { "type": "nicho", "settings": { "nombre": "Vitaminas y suplementos", "dato": "450 productos" } },
+    { "type": "nicho", "settings": { "nombre": "Polvos, fibras y alimentos", "dato": "230 productos" } },
+    { "type": "nicho", "settings": { "nombre": "Jarabes y tónicos", "dato": "224 productos" } },
+    { "type": "nicho", "settings": { "nombre": "Gotas y esencias", "dato": "150 productos" } },
+    { "type": "nicho", "settings": { "nombre": "Cuidado personal", "dato": "129 productos" } },
+    { "type": "nicho", "settings": { "nombre": "Skincare" } },
+    { "type": "nicho", "settings": { "nombre": "Cuidado capilar", "dato": "104 productos" } },
+    { "type": "nicho", "settings": { "nombre": "Jabones", "dato": "29 productos" } },
+    { "type": "nicho", "settings": { "nombre": "Proteínas y nutrición deportiva", "dato": "27 productos" } },
+    { "type": "nicho", "settings": { "nombre": "Tés e infusiones", "dato": "12 productos" } },
+    { "type": "pregunta", "settings": { "pregunta": "¿Tengo que comprar inventario?", "respuesta": "No. Publicas los productos y Lumina despacha cada pedido desde su bodega. No guardas mercancía ni haces envíos." } },
+    { "type": "pregunta", "settings": { "pregunta": "¿Necesito una cuenta en Dropi?", "respuesta": "Sí. Los pedidos, las guías y los pagos se manejan dentro de Dropi, con las condiciones de esa plataforma. Si todavía no tienes cuenta, la creas allá como dropshipper y luego buscas al proveedor Lumina Health." } },
+    { "type": "pregunta", "settings": { "pregunta": "¿Cuánto cuesta cada producto y cuánto puedo ganar?", "respuesta": "El precio de proveedor de cada producto aparece en Dropi. El precio de venta lo pones tú. Lo que te queda depende de ese precio, del flete y de lo que gastes en publicidad, así que aquí no prometemos ingresos." } },
+    { "type": "pregunta", "settings": { "pregunta": "¿Me dan fotos y material para vender?", "respuesta": "Hay un catálogo por nicho con la foto, el nombre y el ID de Dropi de cada producto. Pídelo por WhatsApp. Ojo: no todos los productos tienen foto real todavía, y los que no la tienen no salen en ese catálogo." } },
+    { "type": "pregunta", "settings": { "pregunta": "¿Qué puedo decir en mis anuncios?", "respuesta": "Los suplementos dietarios no son medicamentos. No prometas curas ni nombres enfermedades, y revisa la etiqueta y el registro sanitario de cada producto antes de publicarlo." } },
+    { "type": "pregunta", "settings": { "pregunta": "¿Puedo comprar al por mayor sin usar Dropi?", "respuesta": "Escríbenos por WhatsApp, cuéntanos qué productos y qué cantidades te interesan y lo revisamos contigo." } }
+  ] } ]
+}
+{% endschema %}

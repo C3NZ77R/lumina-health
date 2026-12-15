@@ -1,0 +1,59 @@
+{%- comment -%} Combos: tarjetas de los productos de una colección elegida en el editor, con precio, precio tachado y ahorro. Sin colección o sin productos no pinta nada. {%- endcomment -%}
+{%- assign col = section.settings.coleccion -%}
+{%- if col != blank and col.products_count > 0 -%}
+<section class="sec combos" data-section="combos">
+  <div class="wrap">
+    <div class="sec-cab">
+      <div>
+        <h2>{{ section.settings.titulo }}</h2>
+        {%- if section.settings.texto != blank -%}<p class="lede">{{ section.settings.texto }}</p>{%- endif -%}
+      </div>
+      <a class="enlace" href="{{ col.url }}">Ver todos los combos</a>
+    </div>
+    <div class="combos-lista">
+      {%- for p in col.products limit: section.settings.limite -%}
+        {%- unless p.featured_image -%}{%- continue -%}{%- endunless -%}
+        {%- assign ahorro = p.compare_at_price | minus: p.price -%}
+        <a class="card" href="{{ p.url }}">
+          <div class="card-img">
+              <img src="{{ p.featured_image | image_url: width: 480 }}" srcset="{{ p.featured_image | image_url: width: 480 }} 480w, {{ p.featured_image | image_url: width: 960 }} 960w" sizes="(max-width: 820px) 90vw, 400px" alt="{{ p.featured_image.alt | default: p.title | escape }}" loading="lazy" width="480" height="480">
+          </div>
+          <div class="card-txt">
+            <span class="card-nom">{{ p.title }}</span>
+            <div class="precio-fila">
+              <span class="precio">{{ p.price | money_without_trailing_zeros }}</span>
+              {%- if ahorro > 0 -%}<s>{{ p.compare_at_price | money_without_trailing_zeros }}</s>{%- endif -%}
+            </div>
+            {%- if ahorro > 0 -%}<span class="combo-ahorro">Ahorras {{ ahorro | money_without_trailing_zeros }}</span>{%- endif -%}
+          </div>
+        </a>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+{%- endif -%}
+{% stylesheet %}
+.combos{background:#0b3d2e;color:#fff}
+.combos .lede{color:#fff;opacity:.85}
+.combos-lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.combos .card{color:var(--ink);border:0}
+.combos .card-img{padding:0}
+.combos .card-img img{object-fit:cover}
+.combos .card-txt{gap:8px}
+.combos .card-nom{font:400 clamp(22px,2vw,28px)/1.05 var(--display);text-transform:uppercase}
+.combos .precio-fila .precio{font-size:clamp(28px,2.6vw,36px)}
+.combo-ahorro{justify-self:start;padding:6px 12px;border-radius:999px;background:var(--sun);color:var(--deep);font-size:14px;font-weight:600}
+@media (max-width:820px){.combos-lista{grid-template-columns:1fr 1fr;gap:12px}.combos .precio-fila{flex-wrap:wrap;gap:4px 8px}}
+{% endstylesheet %}
+{% schema %}
+{
+  "name": "Combos",
+  "settings": [
+    { "type": "text", "id": "titulo", "label": "Título", "default": "Regalos de Navidad" },
+    { "type": "text", "id": "texto", "label": "Texto", "default": "Combos armados para regalar. Pagas cuando te llega." },
+    { "type": "collection", "id": "coleccion", "label": "Colección de combos" },
+    { "type": "range", "id": "limite", "label": "Máximo de combos", "min": 2, "max": 12, "step": 1, "default": 6 }
+  ],
+  "presets": [ { "name": "Combos" } ]
+}
+{% endschema %}

@@ -1,0 +1,152 @@
+dropi_id,sku,titulo,nicho,colecciones,precio_tienda,costo,margen_ecom,mercado_min,tiendas_mercado,precio_vs_mercado,invima,con_foto,lista_juan,estado_tienda
+2364885,NTF010,Cicalen Gel Oral Naturfar 240 ml,Cuidado personal,,57900,25000,32900,30300,3,1.91,con,si,,active
+2363758,NTF011,Cicalen Gel Oral Naturfar x 360 ml,Cuidado personal,,62900,30000,32900,33000,6,1.91,con,si,,active
+2365063,FRE029,Cicatrifort Crema x 80 gr Freshly,Cuidado personal,nec-piel,67900,35000,32900,28000,2,2.42,sin_verificar,si,,draft
+2365064,FRE030,Cicatrifort Solucion Topico x80gr,Cuidado personal,nec-piel,45900,13000,32900,,,,sin_verificar,si,,active
+2366001,LIS120,Colonia Baby Puchini x 250 ml,Cuidado personal,nec-higiene|nec-ninos,46900,14300,32600,,,,sin_verificar,si,,active
+2364660,FRE038,Contorno Ojos Día N. Freshly 30 g,Cuidado personal,nec-piel,61900,29000,32900,29040,2,2.13,con,si,,active
+2365070,FRE039,Contorno Ojos Noche x30g Freshly,Cuidado personal,nec-piel,61900,29000,32900,,,,sin_verificar,si,,draft
+2366004,LIS123,Crema Acido Hialuronico x850gr Lissia,Cuidado personal,nec-piel,53900,21000,32900,,,,sin_verificar,si,,draft
+2365859,LED016,Crema Anticelulitis Ledmar,Cuidado personal,nec-piel,52900,20000,32900,,,,sin_verificar,si,,draft
+2365985,LIS104,Crema Antiedad x 60gr Lissia,Cuidado personal,nec-piel,49900,17000,32900,,,,sin_verificar,si,,draft
+2365075,FRE048,Crema Antihemorroidal x 80g Freshly,Cuidado personal,,65900,33000,32900,42000,2,1.57,sin_verificar,si,,active
+2365894,LIS010,Crema Avena Lissia x 410 ml,Cuidado personal,nec-piel,46900,14000,32900,,,,sin_verificar,si,,active
+2363956,FRE050,Crema Azucena Q10 Natural Freshly 60g,Cuidado personal,nec-piel,55900,23000,32900,,,,sin_verificar,si,,active
+2365001,BOT061,Crema Azucena x30gr Botanitas,Cuidado personal,nec-piel,59900,27000,32900,,,,sin_verificar,si,,active
+2363920,FRE051,Crema Caléndula Natural Freshly 60g,Cuidado personal,nec-piel,52900,20500,32400,,,,con,si,,active
+2363964,FRE052,Crema Castaño de Indias Freshly 60g,Cuidado personal,nec-piel,55900,23000,32900,21000,4,2.66,con,si,,active
+2363606,SIS020,Crema Collagen Elastin N.Systems 8 oz,Cuidado personal,nec-piel,76900,44000,32900,65212,1,1.18,con,si,si,active
+2363933,FRE053,Crema Colágeno Elastina Freshly 60g,Cuidado personal,nec-piel,55900,23000,32900,21000,4,2.66,sin_verificar,si,,active
+2363921,FRE054,Crema Concha de Nácar Freshly 60g,Cuidado personal,nec-piel,55900,23000,32900,21000,4,2.66,con,si,,active
+2366002,LIS121,Crema Corporal Baby Puchini x 750 ml,Cuidado personal,nec-piel|nec-ninos,49900,17000,32900,,,,sin_verificar,si,,active
+2364631,BOT064,Crema de Caléndula Botanitas 60 g,Cuidado personal,nec-piel,49900,17700,32200,17274,5,2.89,sin_verificar,si,,active
+2364666,FRE055,Crema de Ortiga Natural Freshly 60g,Cuidado personal,nec-piel,52900,20500,32400,,,,con,si,,active
+2364665,FRE049,Crema de Árnica Natural Freshly 60g,Cuidado personal,nec-piel,55900,23000,32900,,,,sin_verificar,si,,active
+2363877,BOT027,Crema Dental Dentifresh Botanitas 85g,Cuidado personal,nec-higiene,48900,16000,32900,14878,2,3.29,con,si,,active
+2365895,LIS011,Crema Embrión de Pato Lissia x 410 ml,Cuidado personal,nec-piel,46900,14000,32900,,,,sin_verificar,si,,active
+2366008,LIS127,Crema Perfumada Pantenol Lissia 410 ml,Cuidado personal,nec-piel,46900,14000,32900,,,,sin_verificar,si,,draft
+2365984,LIS103,Crema Piernas Cansadas 410 ml,Cuidado personal,nec-piel,47900,15800,32100,,,,sin_verificar,si,,active
+2365898,LIS016,Crema Q10 Dior x410ml Lissia,Cuidado personal,nec-piel,46900,14500,32400,,,,sin_verificar,si,,active
+2364667,FRE056,Crema Sangre de Drago NF 60 g,Cuidado personal,nec-piel,55900,23000,32900,21100,2,2.65,con,si,,active
+2364998,BOT052,Crema Sin Varic C.Asiatica x60g Botanit,Cuidado personal,nec-piel,67900,35000,32900,,,,sin_verificar,si,,draft
+2364991,BOT040,Crema Urea Caja x24 Sachet Botanitas,Cuidado personal,nec-piel,99900,67700,32200,,,,sin_verificar,si,,draft
+2364990,BOT039,Crema Urea Pote x120gr Botanitas,Cuidado personal,nec-piel,64900,32500,32400,,,,sin_verificar,si,,draft
+2364992,BOT041,Crema Urea Sachet x10gr Botanitas,Cuidado personal,nec-piel,38900,6000,32900,,,,sin_verificar,si,,draft
+2366005,LIS124,Crema Ácido Hialurónico Lissia x 410 ml,Cuidado personal,nec-piel,46900,14000,32900,,,,sin_verificar,si,si,active
+2364995,BOT049,Desidrol Sol Antisudoral x60ml Botanit,Cuidado personal,nec-higiene,54900,22500,32400,27000,1,2.03,sin_verificar,si,,active
+2365176,FUN018,Desodorante Antibac x60gr Funat,Cuidado personal,nec-higiene,53900,21700,32200,,,,sin_verificar,si,,draft
+2365010,BOT072,Desodorante Antitranspirante x60ml Bot,Cuidado personal,nec-higiene,55900,23000,32900,,,,sin_verificar,si,,draft
+2365004,BOT069,Desodorante Natural Azul x60ml Botanit,Cuidado personal,nec-higiene,52900,20200,32700,,,,sin_verificar,si,,active
+2365899,LIS017,Desodorante Roll-on Dm x70ml Lissia,Cuidado personal,nec-higiene|nec-ellas,40900,8500,32400,,,,sin_verificar,si,,active
+2365900,LIS018,Desodorante Roll-on Hm x70ml Lissia,Cuidado personal,nec-higiene|nec-ellos,39900,7800,32100,,,,sin_verificar,si,,active
+2364985,BOT034,Desodorante x60ml Botanitas,Cuidado personal,nec-higiene,49900,17500,32400,,,,sin_verificar,si,,active
+2365860,LED017,Dologel x60 gr Ledmar,Cuidado personal,,48900,16000,32900,,,,sin_verificar,si,,draft
+2365160,FRE245,Electrofort Hidratante x12 sobres,Cuidado personal,,72900,40000,32900,,,,sin_verificar,si,,draft
+2364580,BOT028,Enjuague Bucal Salvia Botanitas 240 ml,Cuidado personal,nec-higiene,48900,16000,32900,,,,sin_verificar,si,,active
+2365141,FRE207,Esbelt Alfa Crema Reductora x250gr,Cuidado personal,nec-piel,65900,33000,32900,,,,sin_verificar,si,,draft
+2365996,LIS115,Espuma Facial Limpiadora x160 ml Lissia,Cuidado personal,nec-piel,52900,20000,32900,,,,con,si,,draft
+2365229,JQN022,Feminswiss x30gr Gel Jaquin,Cuidado personal,nec-ellas,71900,39000,32900,,,,sin_verificar,si,,active
+2365760,EDV012,Ft Artrl Rol On Edervit,Cuidado personal,,45900,13000,32900,,,,sin_verificar,si,,draft
+2364040,MRL054,Gel Aloe Vera Compuesto Mineralin 120 g,Cuidado personal,nec-piel,54900,22000,32900,24000,2,2.29,con,si,,active
+2363909,FUN071,Gel Aloe Vera Verafresh Funat 250 g,Cuidado personal,nec-piel,69900,37400,32500,39900,1,1.75,con,si,,active
+2365084,FRE098,Gel Anti Acne Tubo x 30g Freshly,Cuidado personal,nec-piel,58900,26500,32400,,,,sin_verificar,no,,draft
+2364999,BOT054,Gel Humectante New Ass x15gr Botanitas,Cuidado personal,nec-piel,63900,31000,32900,,,,con,si,,draft
+2365178,FUN021,Gel Indias x250gr Funat,Cuidado personal,,70900,38000,32900,36000,3,1.97,con,si,,active
+2364039,MRL053,Gel Árnica y Apitoxina Mineralin 120g,Cuidado personal,nec-piel,61900,29000,32900,23000,3,2.69,con,si,,active
+2364842,MRL052,Gel Árnica y Apitoxina Mineralin 60g,Cuidado personal,nec-piel,55900,23000,32900,18500,2,3.02,con,si,,active
+2363939,FRE093,Gel Íntimo FreshlyPausia Freshly 30g,Cuidado personal,nec-ellas,59900,27500,32400,36150,4,1.66,sin_verificar,si,,active
+2365417,NTF039,Kadein Gel x120gr Naturfar,Cuidado personal,,62900,30800,32100,42669,1,1.47,sin_verificar,si,,active
+2365410,NTF017,Kadein Gel x60gr Naturfar,Cuidado personal,,51900,19700,32200,,,,sin_verificar,si,,draft
+2365002,BOT062,Locion Facial Tea Tree x30ml Botanitas,Cuidado personal,nec-piel,52900,20400,32500,,,,sin_verificar,si,,active
+2364055,SIS122,Marigold Plant Calendula Gel x100ml,Cuidado personal,,71900,39000,32900,47301,1,1.52,sin,si,,draft
+2363762,NTF027,Pielcalen Crema Naturfar x 180 g,Cuidado personal,nec-piel,60900,28200,32700,28200,5,2.16,con,si,,active
+2364811,JQN081,Plenax Íntimo Gel 120 g Jaquin,Cuidado personal,,57900,25000,32900,25600,1,2.26,sin_verificar,si,,active
+2365413,NTF029,Pomada Calendula x25gr Naturfar,Cuidado personal,nec-piel,44900,12200,32700,,,,sin_verificar,si,,active
+2364894,NTF028,Pomada Caléndula Naturfar 10 g,Cuidado personal,nec-piel,43900,11000,32900,,,,sin_verificar,si,,active
+2364895,NTF030,Pomada Caléndula Naturfar 50 g,Cuidado personal,nec-piel,51900,19000,32900,24509,2,2.12,sin_verificar,si,,active
+2365183,FUN031,Promocion Castaño+gel Indias Funat,Cuidado personal,,74900,42000,32900,48000,3,1.56,sin_verificar,si,,draft
+2365008,BOT071,Protector Solar Spf+50 x50g Botanitas,Cuidado personal,nec-piel,77900,45000,32900,,,,sin_verificar,si,,draft
+2364983,BOT031,Protector Solar Spf61 x50gr Botanitas,Cuidado personal,nec-piel,70900,38500,32400,,,,sin_verificar,si,,active
+2365962,LIS081,Repolarizante en Frío 260 ml,Cuidado personal,nec-cabello,42900,10000,32900,,,,sin_verificar,si,,draft
+2365145,FRE214,Serum Facial Biopronabis AntiAge x50gr,Cuidado personal,nec-piel,77900,45000,32900,,,,sin_verificar,si,,draft
+2365882,LED039,Sobre Sundark Adultos,Cuidado personal,nec-piel,37900,5500,32400,,,,sin_verificar,si,,draft
+2365963,LIS082,Sobre Tratam Biosil x 90gr Lissia,Cuidado personal,nec-cabello,40900,8200,32700,,,,sin_verificar,si,,draft
+2365452,SIS112,Softy y Young x60 Aplic N.Systems,Cuidado personal,,79900,47700,32200,,,,sin_verificar,si,,active
+2365884,LED041,Sundark Adultos Pote x 60gr,Cuidado personal,nec-piel,59900,27000,32900,,,,sin_verificar,si,,draft
+2365874,LED031,Sundark Adultos Pote x120 gr,Cuidado personal,nec-piel,77900,45000,32900,,,,sin_verificar,si,,draft
+2365873,LED030,Sundark Adultos x12 Sachet,Cuidado personal,nec-piel,63900,31000,32900,,,,sin_verificar,si,,draft
+2365875,LED032,Sundark Niños Pote x120 gr,Cuidado personal,nec-piel|nec-ninos,68900,36000,32900,,,,sin_verificar,si,,draft
+2365885,LED042,Sundark Niños Pote x60ml,Cuidado personal,nec-piel|nec-ninos,57900,25500,32400,,,,sin_verificar,si,,draft
+2365876,LED033,Sundark Niños x12 Sachet,Cuidado personal,nec-piel|nec-ninos,59900,27000,32900,,,,sin_verificar,si,,draft
+2365881,LED038,Sundark Protec+repelente,Cuidado personal,nec-piel,70900,38000,32900,,,,sin_verificar,si,,draft
+2364728,FRE198,Sweat Clinical Roll-On N.F. 50 ml,Cuidado personal,nec-higiene,56900,24000,32900,23193,2,2.45,sin_verificar,si,,active
+2365109,FRE158,Venasfull Crema x420g Freshly,Cuidado personal,nec-piel,64900,32000,32900,37300,1,1.74,sin_verificar,si,,active
+2365297,MRL038,Actea Gotas x30ml Mineralin,Gotas y esencias,,58900,26000,32900,24000,5,2.45,sin_verificar,si,,active
+2364978,BOT020,Adicciones Gotas x20ml Botanitas,Gotas y esencias,,48900,16200,32700,,,,sin_verificar,si,,active
+2365295,MRL037,Adicciones Gotas x30ml Mineralin,Gotas y esencias,,48900,16000,32900,18400,2,2.66,sin_verificar,si,,active
+2365222,JQN001,Adicciones x30ml Spray Jaquin,Gotas y esencias,,54900,22600,32300,26500,1,2.07,sin_verificar,si,,active
+2364064,MRL001,Agnus Gotas x30 ml Mineralin,Gotas y esencias,,58900,26000,32900,36000,1,1.64,sin,si,,draft
+2365223,JQN002,Agresividad x20ml Spray Jaquin,Gotas y esencias,,47900,15500,32400,,,,sin_verificar,si,si,active
+2363757,NTF002,Alcachofa Boldo Gotas Naturfar x 60 ml,Gotas y esencias,nec-digestion|nec-plantas,47900,15100,32800,17000,5,2.82,con,si,,active
+2363878,BOT038,Alcachofa Gotas Botanitas 60ml,Gotas y esencias,nec-plantas,44900,12000,32900,16181,3,2.77,con,si,,active
+2364749,FUN002,Alcachofa Gotas Funat 60 ml,Gotas y esencias,nec-plantas,42900,10000,32900,18200,8,2.36,con,si,,active
+2364056,JQN003,Alerhome x30ml Spray Jaquin,Gotas y esencias,,54900,22600,32300,25600,6,2.14,sin,si,,draft
+2365248,JQN068,Alerovita Spray Nasal 30ml Jaquin,Gotas y esencias,,62900,30000,32900,,,,sin_verificar,si,,active
+2364979,BOT021,Ansias Gotas x20ml Botanitas,Gotas y esencias,nec-sueno,48900,16200,32700,,,,sin_verificar,si,si,active
+2364831,MRL035,Ansiedad Angustia Mineralin Gotas 30 ml,Gotas y esencias,nec-sueno,48900,16000,32900,,,,sin_verificar,si,,active
+2364057,JQN004,Ansiohome x30ml Spray Jaquin,Gotas y esencias,nec-sueno,54900,22600,32300,25600,6,2.14,sin,si,,draft
+2364809,JQN069,Apetique Control Spray Jaquin 30 ml,Gotas y esencias,,54900,22600,32300,25600,2,2.14,sin_verificar,si,,active
+2365276,MRL002,Apitoxina Gotas x30ml Mineralin,Gotas y esencias,,58900,26000,32900,,,,sin_verificar,si,,draft
+2365292,MRL029,Apium Gotas Mrl x30 ml Mineralin,Gotas y esencias,,58900,26000,32900,,,,sin_verificar,si,,draft
+2364058,JQN006,Artrihome x30ml Spray Jaquin,Gotas y esencias,,54900,22600,32300,25600,2,2.14,sin,si,,draft
+2364980,BOT022,Autoestima Gotas x60ml Botanitas,Gotas y esencias,,47900,15000,32900,,,,sin_verificar,si,,draft
+2365189,FUN061,Autoestima x25 ml Gotas Funat,Gotas y esencias,,48900,16200,32700,,,,sin_verificar,si,,draft
+2365277,MRL004,Belladona Gotas x30 ml Mineralin,Gotas y esencias,nec-plantas,58900,26000,32900,24000,3,2.45,sin_verificar,si,,active
+2363875,BOT018,Boldo Ruib Cáscara Gotas Botanitas 60ml,Gotas y esencias,nec-plantas,47900,15800,32100,12000,5,3.99,sin_verificar,si,,active
+2364028,BOT047,Caléndula Gotas Botanitas 60 ml,Gotas y esencias,nec-plantas,45900,13400,32500,14722,2,3.12,sin_verificar,si,,active
+2364751,FUN013,Caléndula Gotas Funat 60 ml,Gotas y esencias,nec-plantas,48900,16000,32900,11000,7,4.45,con,si,,active
+2364010,NTF007,Caléndula Gotas Naturfar 60 ml,Gotas y esencias,nec-plantas,47900,15000,32900,17800,3,2.69,sin_verificar,si,,active
+2365174,FUN015,Cascara Sagrada Got x60ml Funat,Gotas y esencias,nec-plantas,44900,12500,32400,,,,sin_verificar,si,,draft
+2363874,BOT017,Castaño de Indias Gotas Botanitas 60ml,Gotas y esencias,nec-plantas,49900,17900,32000,19542,1,2.55,con,si,,active
+2364752,FUN016,Castaño de Indias Gotas Funat 60 ml,Gotas y esencias,nec-plantas,46900,14000,32900,,,,sin_verificar,si,,active
+2365227,JQN013,Celos x30ml Spray Jaquin,Gotas y esencias,,47900,15500,32400,,,,sin_verificar,si,,draft
+2364786,JQN016,Damianax Spray 30 ml Jaquin,Gotas y esencias,,54900,22600,32300,25600,3,2.14,sin_verificar,si,,active
+2363759,NTF015,Diente de León Gotas Naturfar x 60 ml,Gotas y esencias,nec-plantas,46900,14300,32600,17394,5,2.7,con,si,,active
+2365177,FUN019,Diente Leon Gotas x60ml Fun Funat,Gotas y esencias,,42900,10000,32900,,,,sin_verificar,si,,draft
+2364788,JQN019,Disnehome Spray 30 ml Jaquin,Gotas y esencias,,54900,22600,32300,25600,5,2.14,sin_verificar,si,si,active
+2365281,MRL011,Drosera Mineralin Gotas 30 ml,Gotas y esencias,nec-plantas,58900,26000,32900,24000,1,2.45,sin_verificar,si,,active
+2364981,BOT023,Duelos Gotas x20ml Botanitas,Gotas y esencias,,48900,16200,32700,,,,sin_verificar,si,,active
+2365282,MRL012,Echinacea Gotas x30 ml Mineralin,Gotas y esencias,nec-plantas,58900,26000,32900,25480,9,2.31,sin_verificar,si,,active
+2365251,JQN072,Emotive Kit x3 Got Jaquin,Gotas y esencias,,75900,43000,32900,54000,2,1.41,sin_verificar,si,,active
+2364755,FUN048,Endulnat Estevia Funat Gotas 25 ml,Gotas y esencias,,50900,18000,32900,25000,1,2.04,sin_verificar,si,,active
+2364639,FIT008,Equinácea Fitocol gotas 60 ml,Gotas y esencias,nec-plantas,50900,18000,32900,,,,con,si,,active
+2364830,MRL034,Equisetum Mineralin Gotas 30 ml,Gotas y esencias,nec-plantas,58900,26000,32900,,,,sin_verificar,si,,active
+2363934,FRE068,Esencia Ansiepaz Freshly 25ml,Gotas y esencias,nec-sueno,48900,16500,32400,14200,6,3.44,sin_verificar,si,,active
+2364676,FRE070,Esencia Bon Feliz Freshly 25ml,Gotas y esencias,,48900,16500,32400,26000,1,1.88,sin_verificar,si,,active
+2364677,FRE071,Esencia Bon Memorix NF 25 ml,Gotas y esencias,,48900,16500,32400,14200,1,3.44,sin_verificar,si,,active
+2364679,FRE072,Esencia Bon Nervin Freshly 25ml,Gotas y esencias,nec-sueno,48900,16500,32400,26000,1,1.88,sin_verificar,si,,active
+2363935,FRE073,Esencia Bon Relax Freshly 25ml,Gotas y esencias,nec-sueno,48900,16500,32400,14200,3,3.44,sin_verificar,si,,active
+2363936,FRE074,Esencia Bon Rescate Freshly 25ml,Gotas y esencias,,48900,16500,32400,16700,6,2.93,sin_verificar,si,,active
+2363937,FRE075,Esencia Bon Sleep Freshly 25ml,Gotas y esencias,nec-sueno,48900,16500,32400,14200,2,3.44,sin_verificar,si,,active
+2363938,FRE076,Esencia Bon Sleep Relax Freshly 25ml,Gotas y esencias,nec-sueno,48900,16500,32400,14200,1,3.44,sin_verificar,si,,active
+2364758,FUN056,Esencia Dulces Sueños Funat 25 ml,Gotas y esencias,nec-sueno,48900,16200,32700,16700,7,2.93,sin_verificar,si,,active
+2364681,FRE079,Esencia Estrella de Belén Freshly 25ml,Gotas y esencias,,48900,16500,32400,20700,2,2.36,sin_verificar,si,,active
+2365078,FRE067,Esencia Floral Adicciones 25ml Freshly,Gotas y esencias,,48900,16500,32400,,,,sin_verificar,si,,active
+2364723,FRE187,Esencia Floral Alergias NF 25 ml,Gotas y esencias,,48900,16500,32400,26000,2,1.88,sin_verificar,si,,active
+2365079,FRE069,Esencia Floral Apetit Control 25ml,Gotas y esencias,,48900,16500,32400,14200,2,3.44,sin_verificar,si,,active
+2365143,FRE212,Esencia Floral Bon-Star 25ml Freshly,Gotas y esencias,,48900,16500,32400,,,,sin_verificar,si,,active
+2365080,FRE077,Esencia Floral Buen Genio 25ml Freshly,Gotas y esencias,,48900,16500,32400,25000,1,1.96,sin_verificar,si,,active
+2364762,FUN078,Esencia Floral Echinacea Funat 25 ml,Gotas y esencias,nec-plantas,48900,16200,32700,18200,2,2.69,sin_verificar,si,si,active
+2364680,FRE078,Esencia Floral Echinacea NF 25 ml,Gotas y esencias,nec-plantas,48900,16500,32400,14200,4,3.44,sin_verificar,si,,active
+2364682,FRE080,Esencia floral Estress Freshly x 25 ml,Gotas y esencias,nec-sueno,48900,16500,32400,18200,2,2.69,sin_verificar,si,,active
+2365081,FRE081,Esencia Floral Examen Estudiante 25ml,Gotas y esencias,,48900,16500,32400,,,,sin_verificar,no,,draft
+2364683,FRE082,Esencia Floral Freshlypausia 25 ml,Gotas y esencias,nec-ellas,48900,16500,32400,14200,2,3.44,sin_verificar,si,,active
+2365082,FRE083,Esencia Floral Grip Out 25ml Freshly,Gotas y esencias,,48900,16500,32400,,,,sin_verificar,si,,active
+2364759,FUN062,Esencia Floral Libido Funat 25 ml,Gotas y esencias,,48900,16200,32700,17415,2,2.81,sin_verificar,si,,active
+2365122,FRE180,Esencia Floral Prodefens x 25ml Freshly,Gotas y esencias,,48900,16500,32400,,,,sin_verificar,si,,draft
+2363907,FUN060,Esencia Floral Rescate Funat 25 ml,Gotas y esencias,,48900,16200,32700,16700,7,2.93,sin_verificar,si,si,active
+2364740,FRE230,Esencia Floral Sangre Drago NF 25ml,Gotas y esencias,nec-plantas,48900,16500,32400,14200,1,3.44,sin_verificar,si,,active
+2363904,FUN052,Esencia Floral Sin Vértigo Funat 25 ml,Gotas y esencias,,48900,16200,32700,,,,sin_verificar,si,,active
+2364745,FRE242,Esencia Floral Valeriana NF 25 ml,Gotas y esencias,nec-plantas,48900,16500,32400,14200,2,3.44,sin_verificar,si,,active
+2364832,MRL036,Esencia Rescate Mineralin Gotas 30 ml,Gotas y esencias,,48900,16000,32900,25100,3,1.95,sin_verificar,si,,active
+2364033,FRE175,Esencia St John's Wort Freshly 25 ml,Gotas y esencias,nec-plantas,48900,16500,32400,17800,3,2.75,sin_verificar,si,,active
