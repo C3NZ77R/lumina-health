@@ -41,14 +41,43 @@ assert nuevo_precio(10000, 30000, 50000)[0] == 15000
 assert nuevo_precio(10000, 17000, None)[0] == 14000
 assert nuevo_precio(10000, 30000, 30000)[0] == 13000   # la tienda a 30.000 no deja espacio al dropshipper
 
-if __name__ == '__main__':
-    os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
-    D = productos_dropi('catalogo/auditoria/listado_20261204_final.jsonl')
-    P = {r['codigo']: r for r in csv.DictReader(open('catalogo/productos.csv', encoding='utf-8'), delimiter=';')}
+
+def datos_mercado():
+    """-> (DR, M): otras bodegas en Dropi {codigo: [(precio, proveedor)]} y tiendas al público (mercado.json). Rutas desde la raíz."""
     M = json.load(open('catalogo/auditoria/mercado.json', encoding='utf-8'))
     DR = collections.defaultdict(list)
     for x in csv.DictReader(open('dropi_precios.csv', encoding='utf-8'), delimiter=';'):
         if x['codigo_bodega'].strip(): DR[x['codigo_bodega'].strip()].append((float(x['precio_proveedor']), x['proveedor_dropi'].title()))
+    return DR, M
+
+
+def precio_regla(sku, costo, DR, M, sug_antes=None):
+    """Regla vigente para un código -> (nuevo, motivo, sugerido, comp, fuente, quien, m, dudoso).
+    sug_antes None = producto nuevo: el sugerido parte del factor del laboratorio."""
+    d = min(DR[sku]) if DR.get(sku) else None
+    m, dudoso = M.get(sku), None
+    # cruce dudoso: una tienda al público a menos de 0,8× o más de 4× nuestro costo casi seguro es otra presentación; no se usa para decidir
+    if m and not 0.8 <= m['min'] / costo <= 4: dudoso, m = m, None
+    if d: comp, fuente, quien = int(d[0]), 'Bodega en Dropi (real)', d[1]
+    elif m: comp, fuente, quien = abajo(m['min'] * MAYORISTA_DE_TIENDA), 'Estimado desde tienda', m['ofertas'][0]['tienda']
+    else: comp, fuente, quien = None, 'Sin dato', ''
+    nuevo, motivo = nuevo_precio(costo, comp, m and m['min'])
+    # sugerido: deja al dropshipper flete + su margen, sin pasar el más barato al público si se puede
+    minimo, lab = c900(nuevo + FLETE), c900(costo * LABS[sku[:3]][1] * 0.95)
+    sug = max(minimo, min(lab, max(lab if sug_antes is None else sug_antes, minimo)))  # no sube el sugerido que ya había, salvo para cubrir el flete
+    if m and c900(m['min'] - 1100) >= minimo: sug = min(sug, c900(m['min'] - 1100))
+    return nuevo, motivo, sug, comp, fuente, quien, m, dudoso
+
+
+assert precio_regla('HTY001', 10000, {}, {})[:3] == (13000, 'sin dato de mercado: mínimo 3.000', 28900)  # sin mercado: sugerido = precio + flete
+assert precio_regla('HTY001', 60000, {}, {})[2] == 82900                                            # factor HTY 1,45 × 0,95 supera precio + flete
+assert precio_regla('HTY001', 10000, {'HTY001': [(30000, 'X')]}, {})[0] == 15000
+
+if __name__ == '__main__':
+    os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+    D = productos_dropi('catalogo/auditoria/listado_20261204_final.jsonl')
+    P = {r['codigo']: r for r in csv.DictReader(open('catalogo/productos.csv', encoding='utf-8'), delimiter=';')}
+    DR, M = datos_mercado()
     hoy = datetime.date.today()
     dest = f'salida/precios_final_{hoy}'
     os.makedirs(dest, exist_ok=True)
@@ -58,18 +87,8 @@ if __name__ == '__main__':
         costo = int(r['precio_bodega'] or 0) if r else 0
         if not costo: sin_costo.append(p); continue
         antes, sug_antes = int(float(p['sale_price'])), int(float(p['suggested_price']))
-        d = min(DR[p['sku']]) if p['sku'] in DR else None
-        m = M.get(p['sku'])
-        # cruce dudoso: una tienda al público a menos de 0,8× o más de 4× nuestro costo casi seguro es otra presentación; no se usa para decidir
-        if m and not 0.8 <= m['min'] / costo <= 4: dudosos.append((p['sku'], p['name'], costo, m['min'], m['ofertas'][0]['titulo'], m['ofertas'][0]['url'])); m = None
-        if d: comp, fuente, quien = int(d[0]), 'Bodega en Dropi (real)', d[1]
-        elif m: comp, fuente, quien = abajo(m['min'] * MAYORISTA_DE_TIENDA), 'Estimado desde tienda', m['ofertas'][0]['tienda']
-        else: comp, fuente, quien = None, 'Sin dato', ''
-        nuevo, motivo = nuevo_precio(costo, comp, m and m['min'])
-        # sugerido: deja al dropshipper flete + su margen, sin pasar el más barato al público si se puede
-        minimo = c900(nuevo + FLETE)
-        sug = max(minimo, min(c900(costo * LABS[p['sku'][:3]][1] * 0.95), max(sug_antes, minimo)))  # no sube el sugerido que ya había, salvo para cubrir el flete
-        if m and c900(m['min'] - 1100) >= minimo: sug = min(sug, c900(m['min'] - 1100))
+        nuevo, motivo, sug, comp, fuente, quien, m, dudoso = precio_regla(p['sku'], costo, DR, M, sug_antes)
+        if dudoso: dudosos.append((p['sku'], p['name'], costo, dudoso['min'], dudoso['ofertas'][0]['titulo'], dudoso['ofertas'][0]['url']))
         filas.append([p['sku'], int(p['id']), p['name'], LABS[p['sku'][:3]][0], 'Público' if p['is_private'] == 'false' else 'Privado', costo,
                       antes, antes - costo, sug_antes, nuevo, nuevo - costo, sug, comp, fuente, quien, m and m['min'], motivo, int(p['stock'] or 0)])
     assert all(MIN <= f[10] < MAX + 100 and f[11] >= f[9] + FLETE for f in filas)

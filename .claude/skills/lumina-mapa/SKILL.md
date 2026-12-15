@@ -12,7 +12,7 @@ Lumina Health es una bodega proveedora en Dropi Colombia (ID de bodega **106996*
 | Dato | Archivo | Lo escribe |
 |---|---|---|
 | Lista de la bodega (código, descripción, costo) | `productos_bodega.csv` (`;`) | `scripts/nuevos.py integrar` |
-| Precio, sugerido, estado, id Dropi por código | `catalogo/productos.csv` (`;`) | `scripts/precios.py` |
+| Precio, sugerido, estado, id Dropi por código | `catalogo/productos.csv` (`;`) | `scripts/precios.py` (regla vieja) y `scripts/precios_nuevos.py --aplicar` (regla vigente, solo códigos nuevos) |
 | Registro INVIMA por código | `catalogo/invima.csv` (`;`, BOM) | `scripts/invima.py` |
 | Ficha (descripción, fotos, medidas) | `catalogo/fichas/<CODIGO>.json` + `catalogo/imagenes/<CODIGO>/` | agentes, ver `lumina-ficha-producto` |
 | Ya subidos a Dropi (no repetir) | `catalogo/subidos.txt` | a mano tras cada carga |

@@ -22,7 +22,8 @@ Objetivo: ser la bodega de naturales más barata de Dropi para maximizar despach
 2. Competencia al día (opcional): `python3 scripts/mercado.py bajar` y `python3 scripts/mercado.py cruzar` (una petición cada 0,8 s; Mercado Libre, Farmatodo y Cruz Verde bloquean).
 3. `python3 scripts/precios_mayorista.py` → `salida/precios_final_<fecha>/Lumina_Health_Precios_FINAL_<fecha>.xlsx` y `.pdf` (hojas Resumen, Precios por producto, Proyección y deuda, Alertas) + `dropi/SUBIR_*.xlsx` y `dropi/REVERTIR_*.xlsx`.
 4. **Entregar el Excel y esperar aprobación** antes de tocar Dropi. Luego subir con Actualización Masiva.
-5. Productos sin costo de bodega: `python3 scripts/precio_estimado.py <precios_competencia.json>` → `salida/PRECIOS_ESTIMADOS.csv` (importa `PISO` y `EMBALAJE` de `precios.py`: regla vieja).
+5. Productos **nuevos** (aún no en Dropi): `python3 scripts/precios_nuevos.py <codigos.txt|CODIGOS> [--aplicar]` usa la misma regla (`precio_regla` de `precios_mayorista.py`). Sin `--aplicar` solo deja `salida/precios_nuevos_<fecha>/revision.csv`; con `--aplicar` respalda `catalogo/productos.csv` y cambia solo esos códigos, para que `excel_dropi.py` suba con la regla vigente. Para un producto nuevo el sugerido parte del factor del laboratorio (no hay sugerido anterior). Va después de `precios.py`, que lo pisa.
+6. Productos sin costo de bodega: `python3 scripts/precio_estimado.py <precios_competencia.json>` → `salida/PRECIOS_ESTIMADOS.csv` (importa `PISO` y `EMBALAJE` de `precios.py`: regla vieja).
 
 Notas: `precios_mayorista.py` siempre procesa el catálogo entero (`TANDAS = 4`, ~342 filas c/u); para cambiar solo algunos, filtrar sus Excel de salida. El costo lo lee de `catalogo/productos.csv`, así que tras una lista nueva de bodega hay que correr antes `precios.py` (solo para refrescar costos). `MAYORISTA_DE_TIENDA = 0.55` es un estimado marcado como shortcut: decirlo si pesa en la decisión.
 
