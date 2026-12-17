@@ -1,0 +1,16 @@
+{%- comment -%} Preguntas frecuentes: una por bloque. {%- endcomment -%}
+<section class="sec faq" data-section="preguntas">
+  <div class="wrap faq-in">
+    <h2>{{ section.settings.titulo }}</h2>
+    <div class="faq-lista">
+      {%- for block in section.blocks -%}
+      <details{% if forloop.first %} open{% endif %} {{ block.shopify_attributes }}><summary>{{ block.settings.pregunta }}</summary><p>{{ block.settings.respuesta }}</p></details>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+{% schema %}
+{ "name": "Preguntas", "settings": [ { "type": "text", "id": "titulo", "label": "Título", "default": "Preguntas de siempre" } ],
+  "blocks": [ { "type": "pregunta", "name": "Pregunta", "settings": [ { "type": "text", "id": "pregunta", "label": "Pregunta" }, { "type": "textarea", "id": "respuesta", "label": "Respuesta" } ] } ],
+  "max_blocks": 8, "presets": [ { "name": "Preguntas" } ] }
+{% endschema %}

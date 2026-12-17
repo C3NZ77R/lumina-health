@@ -18,7 +18,7 @@ export const prompt = (it) => `Premium vertical product poster photograph, photo
 HERO PRODUCT: reproduce EXACTLY the container from @{${it.ref}}: same shape, cap, colors, logo and every label text letter by letter, no changes, no translation, no invented text. One single unit, upright, facing camera, label fully visible and razor sharp, centered horizontally, its base resting at about 76% of the image height, occupying about 40% of the image height.
 SCENE: ${it.escena}
 COMPOSITION: keep the top 28% of the image as clean, softly lit empty background with no objects (space for a headline), and keep the bottom 20% as a simple plain surface with nothing important on it.
-LIGHT: soft diffused key light on the label, subtle rim light, gentle realistic shadow, airy and luminous, high-end wellness catalog look, crisp fine detail.
+LIGHT: ${it.luz || "soft diffused key light on the label, subtle rim light, gentle realistic shadow, airy and luminous, high-end wellness catalog look, crisp fine detail."}
 RULES: no added text, no logos, no watermark, no people, no duplicate product, no distorted label.`;
 
 // 2K y una sola vez: generateImages no toca la resolución, así que queda puesta.

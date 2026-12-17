@@ -3,12 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0b3d2e">
+<meta name="theme-color" content="#c8f3ab">
 <link rel="canonical" href="{{ canonical_url }}">
+<meta name="google-site-verification" content="y06zROPLyWwrWfPumEX2H15cyCYLV6qkjekGH3ZszDE">
+{%- assign page_title = page_title | remove: ' | Lumina Health' -%}
 <title>{{ page_title }}{% if current_page != 1 %} – Página {{ current_page }}{% endif %}{% unless page_title contains shop.name %} — {{ shop.name }}{% endunless %}</title>
 {%- assign descripcion = page_description | default: shop.description | default: 'Suplementos, fitoterapéuticos y cosméticos naturales. Pago contra entrega en toda Colombia.' -%}
+{%- comment -%} Las fichas traen texto mínimo: sin descripción SEO propia se arma una neutra, sin promesas de salud. {%- endcomment -%}
+{%- if template.name == 'product' and product.metafields.global.description_tag == blank -%}
+  {%- capture descripcion -%}{{ product.title }}{% if product.vendor != blank %} de {{ product.vendor }}{% endif %}. Compra en línea en {{ shop.name }} con pago contra entrega y envío a toda Colombia.{%- endcapture -%}
+{%- elsif template.name == 'collection' and collection.description == blank -%}
+  {%- capture descripcion -%}{{ collection.title }}: {{ collection.all_products_count }} productos naturales en {{ shop.name }}. Pago contra entrega y envío a toda Colombia.{%- endcapture -%}
+{%- endif -%}
+{%- if template.name == 'search' or current_tags or request.path contains '/collections/vendors' or request.path contains '/collections/types' -%}
+<meta name="robots" content="noindex,follow">
+{%- endif -%}
 <meta name="description" content="{{ descripcion | escape }}">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b3d2e'/%3E%3Cpath d='M16 6c6 4 8 9 8 12a8 8 0 0 1-16 0c0-3 2-8 8-12z' fill='%231fa971'/%3E%3C/svg%3E">
+<link rel="icon" href="{{ 'zenda-sello.png' | asset_url }}">
 <meta property="og:type" content="{% if template.name == 'product' %}product{% else %}website{% endif %}">
 <meta property="og:site_name" content="{{ shop.name }}">
 <meta property="og:title" content="{{ page_title | escape }}">
@@ -16,21 +27,30 @@
 <meta property="og:url" content="{{ canonical_url }}">
 <meta property="og:locale" content="es_CO">
 {%- if template.name == 'product' and product.featured_image -%}
-<meta property="og:image" content="https:{{ product.featured_image | image_url: width: 1200 }}">
+  {%- assign og_img = product.featured_image | image_url: width: 1200 | prepend: 'https:' -%}
+{%- elsif template.name == 'collection' and collection.image -%}
+  {%- assign og_img = collection.image | image_url: width: 1200 | prepend: 'https:' -%}
+{%- else -%}
+  {%- assign og_img = 'zenda-logo.png' | asset_url | prepend: 'https:' -%}
+{%- endif -%}
+<meta property="og:image" content="{{ og_img }}">
+<meta name="twitter:card" content="summary_large_image">
+{%- if template.name == 'product' -%}
 <meta property="product:price:amount" content="{{ product.price | divided_by: 100 }}">
 <meta property="product:price:currency" content="{{ cart.currency.iso_code }}">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":{{ shop.url | json }}}{% if product.collections.first %},{"@type":"ListItem","position":2,"name":{{ product.collections.first.title | json }},"item":{{ shop.url | append: product.collections.first.url | json }}}{% endif %},{"@type":"ListItem","position":{% if product.collections.first %}3{% else %}2{% endif %},"name":{{ product.title | json }}}]}</script>
 {%- endif -%}
 {%- if template.name == 'index' -%}
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":{{ shop.name | json }},"url":{{ shop.url | json }}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":{{ shop.name | json }},"url":{{ shop.url | json }},"logo":{{ 'zenda-logo.png' | asset_url | prepend: 'https:' | json }}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":{{ shop.name | json }},"url":{{ shop.url | json }},"potentialAction":{"@type":"SearchAction","target":"{{ shop.url }}{{ routes.search_url }}?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
 {%- endif -%}
-<link rel="preload" href="{{ 'anton-0.woff2' | asset_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ 'inter-1.woff2' | asset_url }}" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url({{ 'anton-0.woff2' | asset_url }}) format('woff2')}
-@font-face{font-family:'Inter';font-style:normal;font-weight:400 600;font-display:swap;src:url({{ 'inter-1.woff2' | asset_url }}) format('woff2')}
-@font-face{font-family:'Yellowtail';font-style:normal;font-weight:400;font-display:swap;src:url({{ 'yellowtail-2.woff2' | asset_url }}) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 900;font-display:swap;src:url({{ 'inter-1.woff2' | asset_url }}) format('woff2')}
 </style>
 {{ 'lumina.css' | asset_url | stylesheet_tag }}
 {{ 'lumina-tienda.css' | asset_url | stylesheet_tag }}
+{{ 'zenda.css' | asset_url | stylesheet_tag }}
 <script>if(matchMedia("(prefers-reduced-motion: no-preference)").matches)document.documentElement.classList.add("anim")</script>
 {{ content_for_header }}
 </head>
@@ -48,6 +68,7 @@
 <script defer src="{{ 'gsap.min.js' | asset_url }}"></script>
 <script defer src="{{ 'ScrollTrigger.min.js' | asset_url }}"></script>
 <script defer src="{{ 'lumina-tienda.js' | asset_url }}"></script>
+<script defer src="{{ 'zenda-hero.js' | asset_url }}"></script>
 <script defer src="{{ 'lumina-motion.js' | asset_url }}"></script>
 </body>
 </html>

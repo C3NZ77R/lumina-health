@@ -1,13 +1,13 @@
 {%- comment -%} Hero anclado: una escena por bloque (producto, título corto y colores). Si no hay productos elegidos, usa los primeros del catálogo. {%- endcomment -%}
-{%- assign tonos = '--bg:#0b3d2e;--fg:#fff;--ac:#ffd23f;--acfg:#06140f|--bg:#d9f2a6;--fg:#0b3d2e;--ac:#0b3d2e;--acfg:#fff|--bg:#ffd23f;--fg:#06140f;--ac:#b01e15;--acfg:#fff|--bg:#b91c1c;--fg:#fff;--ac:#fff;--acfg:#b91c1c' | split: '|' -%}
+{%- assign tonos = '--bg:#c8f3ab;--fg:#0b1a3f;--ac:#0b1a3f;--acfg:#fff;--tar:#fff|--bg:#0b1a3f;--fg:#fff;--ac:#8fe36a;--acfg:#0b1a3f;--tar:#fff|--bg:#f3f6ea;--fg:#0b1a3f;--ac:#0b1a3f;--acfg:#fff;--tar:#fff|--bg:#c8f3ab;--fg:#0b1a3f;--ac:#0b1a3f;--acfg:#fff;--tar:#fff' | split: '|' -%}
 {%- assign n = 0 -%}
 {%- capture escenas -%}
   {%- for block in section.blocks -%}
     {%- assign p = block.settings.producto -%}
     {%- if p == blank or p.title == blank -%}{%- continue -%}{%- endif -%}
-    {%- capture estilo -%}--bg:{{ block.settings.bg }};--fg:{{ block.settings.fg }};--ac:{{ block.settings.ac }};--acfg:{{ block.settings.acfg }}{%- endcapture -%}
+    {%- capture estilo -%}--bg:{{ block.settings.bg }};--fg:{{ block.settings.fg }};--ac:{{ block.settings.ac }};--acfg:{{ block.settings.acfg }};--tar:#fff{%- endcapture -%}
     {%- assign primera = false -%}{%- if n == 0 -%}{%- assign primera = true -%}{%- endif -%}
-    {%- render 'hero-escena', p: p, titulo: block.settings.titulo, recorte: block.settings.recorte, estilo: estilo, primera: primera, attrs: block.shopify_attributes -%}
+    {%- render 'hero-escena', p: p, titulo: block.settings.titulo, recorte: block.settings.recorte, estilo: estilo, video: block.settings.video, primera: primera, attrs: block.shopify_attributes -%}
     {%- assign n = n | plus: 1 -%}
   {%- endfor -%}
 {%- endcapture -%}
@@ -41,7 +41,7 @@
 {
   "name": "Hero con scroll",
   "settings": [
-    { "type": "text", "id": "titulo", "label": "Frase de la tienda (se ve sobre la portada)", "default": "Lumina Health: productos naturales con pago contra entrega" }
+    { "type": "text", "id": "titulo", "label": "Frase de la tienda (se ve sobre la portada)", "default": "Zenda: productos naturales con pago contra entrega" }
   ],
   "blocks": [
     {
@@ -51,9 +51,10 @@
         { "type": "product", "id": "producto", "label": "Producto" },
         { "type": "text", "id": "titulo", "label": "Título corto" },
         { "type": "text", "id": "recorte", "label": "Foto sin fondo (archivo en assets)", "info": "Ejemplo: giro-omega-3.webp. Vacío: usa la foto del producto." },
-        { "type": "color", "id": "bg", "label": "Fondo", "default": "#0b3d2e" },
+        { "type": "text", "id": "video", "label": "Video con scroll (código)", "info": "Ejemplo: HTY067. Usa los cuadros hero-HTY067-01.webp a -61.webp de assets. Vacío: foto fija." },
+        { "type": "color", "id": "bg", "label": "Fondo", "default": "#c8f3ab" },
         { "type": "color", "id": "fg", "label": "Texto", "default": "#ffffff" },
-        { "type": "color", "id": "ac", "label": "Acento", "default": "#ffd23f" },
+        { "type": "color", "id": "ac", "label": "Acento", "default": "#0b1a3f" },
         { "type": "color", "id": "acfg", "label": "Texto del botón", "default": "#06140f" }
       ]
     }

@@ -61,5 +61,6 @@ El código de bodega (ej. `HTY067`) es la llave entre todo: prefijo = laboratori
 | Estáticos y pósters con IA (Flow, Higgsfield) | `lumina-estaticos-ia` |
 | Tienda Shopify, tema, importar CSV | `lumina-shopify` |
 | Enviar o leer cosas por WhatsApp Web | `lumina-whatsapp-web` |
+| Logo, colores y tipografía de la bodega (avisos, correos a Dropi) | `lumina-identidad` |
 | Videos (UGC, bodega, IA) | `lumina-videos` |
 | PDFs e informes (catálogos, costos, tablero) | `lumina-informes` |

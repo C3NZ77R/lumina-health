@@ -21,6 +21,8 @@ Mandar un mensaje es actuar en nombre del usuario: confirmar destinatario y cont
 4. **Tandas de 5 fotos** (~6 MB; salen como álbum) y esperar el «Entregado» de cada tanda antes de la siguiente. 14 de una vez coincidió con que el equipo se colgara.
 5. Contar lo entregado recorriendo el chat con scroll desde JS (las filas fuera de pantalla quedan vacías).
 
+**16/12/2026:** el paso 2–3 ya no sirve. «Fotos y videos» no deja ningún input capturable y el único `input[type=file]` con `accept="image/*"` es el de **stickers** (la foto llega como sticker diminuto). Lo que funciona: con el chat abierto, `focus()` en `#main footer [contenteditable=true]` y despachar un `ClipboardEvent('paste')` con un `DataTransfer` que lleve los archivos del input propio; abre el editor de fotos con «Añade un comentario». No usar Escape para cerrar menús: cierra el chat.
+
 ## Mandar un PDF / documento
 
 Parchar antes `HTMLInputElement.prototype.click` para que en inputs `type=file` guarde el input en vez de abrir el selector; clic en «Documento»; buscar el input `accept="*"` con `find` y usar `file_upload`; **restaurar** el `click` original.

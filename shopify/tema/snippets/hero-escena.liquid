@@ -1,11 +1,13 @@
 {%- comment -%} Una escena del hero. Uso: {% render 'hero-escena', p: product, titulo: '', recorte: '', estilo: '--bg:..', primera: true, attrs: block.shopify_attributes %} {%- endcomment -%}
 {%- capture invima -%}{%- for t in p.tags -%}{%- if t contains 'INVIMA ' -%}{{ t | remove_first: 'INVIMA ' }}{%- break -%}{%- endif -%}{%- endfor -%}{%- endcapture -%}
-<article class="esc" style="{{ estilo }}" {{ attrs }}>
+<article class="esc" style="{{ estilo }}"{% if video != blank %} data-frames="61" data-base="{{ 'hero-' | append: video | append: '-01.webp' | asset_url }}"{% endif %} {{ attrs }}>
+  <span class="esc-fantasma" aria-hidden="true">{{ titulo | default: p.title }}</span>
   <div class="wrap esc-in">
     <div class="esc-txt">
       <span class="esc-lab">{{ p.vendor }}</span>
       <h2 class="esc-tit">{{ titulo | default: p.title }}</h2>
       <p class="esc-nom"><b>{{ p.title }}</b><br>{{ p.type }}{% if invima != blank %} · Registro INVIMA {{ invima }}{% endif %}</p>
+      <ul class="esc-ticks"><li>Pago contra entrega</li><li>Envío a toda Colombia</li>{% if invima != blank %}<li>Registro INVIMA</li>{% endif %}</ul>
       <div class="esc-pie"><span class="esc-precio">{{ p.price | money_without_trailing_zeros }}</span>
         <a class="btn" href="{{ p.url }}">Ver producto
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>

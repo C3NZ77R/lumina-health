@@ -1,0 +1,10 @@
+{%- comment -%} Cinta que corre: una frase por bloque. {%- endcomment -%}
+{%- if section.blocks.size > 0 -%}
+{%- capture frases -%}{%- for block in section.blocks -%}<li>{{ block.settings.texto }}</li>{%- endfor -%}{%- endcapture -%}
+<section class="cinta" data-section="cinta" aria-label="Cómo comprar">
+  <div class="cinta-fila"><ul>{{ frases }}{{ frases }}</ul><ul aria-hidden="true">{{ frases }}{{ frases }}</ul></div>
+</section>
+{%- endif -%}
+{% schema %}
+{ "name": "Cinta", "blocks": [ { "type": "frase", "name": "Frase", "settings": [ { "type": "text", "id": "texto", "label": "Texto" } ] } ], "max_blocks": 6, "presets": [ { "name": "Cinta" } ] }
+{% endschema %}

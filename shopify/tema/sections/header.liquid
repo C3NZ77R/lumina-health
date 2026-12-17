@@ -1,6 +1,6 @@
 <header class="cab" data-section="header">
   <div class="wrap">
-    <a class="logo" href="{{ routes.root_url }}"><i></i><span class="logo-txt"><span>Lumina</span> Health</span></a>
+    <a class="logo" href="{{ routes.root_url }}"><img src="{{ 'zenda-logo.png' | asset_url }}" alt="Zenda" width="1046" height="304"></a>
     <nav aria-label="Principal">
       <a href="{{ routes.root_url }}"{% if template.name == 'index' %} aria-current="page"{% endif %}>Inicio</a>
       <a href="{{ routes.all_products_collection_url }}"{% if template.name == 'collection' or template.name == 'product' or template.name == 'search' or template.name == 'list-collections' %} aria-current="page"{% endif %}>Catálogo</a>

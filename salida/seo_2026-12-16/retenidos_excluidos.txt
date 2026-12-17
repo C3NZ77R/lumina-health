@@ -1,0 +1,38 @@
+FRE182;BHSN Forte N.Freshly x100 Cap;venta con fórmula;bhsn-forte-n-freshly-x100-cap-fre182
+FRE232;Prostafort Forte X50cap 160mg Freshly;registro vencido;prostafort-forte-x50cap-160mg-freshly-fre232
+FUN032;Purveg Polvo Funat Sobre x 13 g;advertencias erradas;purveg-polvo-funat-sobre-x-13-g-fun032
+FUN037;Urifin Vira Vira Got x60ml Funat;registro vencido;urifin-vira-vira-got-x60ml-funat-fun037
+FUN068;Hierba San Juan Gotas x25ml Funat;venta con fórmula;hierba-san-juan-gotas-x25ml-funat-fun068
+HTY001;Alive H.America x60 Sof;venta con fórmula;alive-h-america-x60-sof-hty001
+HTY027;Echinacea 250mg H.America x100 Cap;venta con fórmula;echinacea-250mg-h-america-x100-cap-hty027
+HTY039;Garlic 1500mg H.America x100 Sof;venta con fórmula;garlic-1500mg-h-america-x100-sof-hty039
+HTY041;Ginkgo Biloba 60mg H.America x100 Sg;venta con fórmula;ginkgo-biloba-60mg-h-america-x100-sg-hty041
+HTY042;Ginkgo Biloba 60mg H.America x60 Sg;venta con fórmula;ginkgo-biloba-60mg-h-america-x60-sg-hty042
+HTY043;Ginkgo Biloba 80mg x60 Sof H.America;venta con fórmula;ginkgo-biloba-80mg-x60-sof-h-america-hty043
+HTY044;Ginkgo Biloba 80mg H.America x90 Sg;venta con fórmula;ginkgo-biloba-80mg-h-america-x90-sg-hty044
+HTY045;Ginseng 420 mg H.America x 60 Sof;advertencias erradas;ginseng-420-mg-h-america-x-60-sof-hty045
+HTY056;Melatonina 3 mg H.America x 120 Sof;medicamento;melatonina-3-mg-h-america-x-120-sof-hty056
+HTY061;Neo Veins H.America x 30 Sof;medicamento;neo-veins-h-america-x-30-sof-hty061
+HTY069;P-Natal DHA H.America x 60 Sof;medicamento;p-natal-dha-h-america-x-60-sof-hty069
+HTY079;Saw Palmetto 320mg x60 Sof H.America;registro vencido;saw-palmetto-320mg-x60-sof-h-america-hty079
+HTY082;St Johns Wort 300mg H.America x100 Cap;venta con fórmula;st-johns-wort-300mg-h-america-x100-cap-hty082
+HTY102;Wellflex x120 Caplets H.America;venta con fórmula;wellflex-x120-caplets-h-america-hty102
+HTY103;Wellflex x60 Caplets H.America;venta con fórmula;wellflex-x60-caplets-h-america-hty103
+HTY114;Nastrogen H.America x60 Sof;venta con fórmula;nastrogen-h-america-x60-sof-hty114
+HTY125;Vitamina D3 5000 H.America x 100 Sof;medicamento;vitamina-d3-5000-h-america-x-100-sof-hty125
+JQN035;Kardiohome x30ml Spray Jaquin;registro vencido;kardiohome-x30ml-spray-jaquin-jqn035
+JQN041;Mujer Plena x30ml Spray Jaquin;registro vencido;mujer-plena-x30ml-spray-jaquin-jqn041
+MRL011;Drosera Mineralin Gotas 30 ml;venta con fórmula;drosera-mineralin-gotas-30-ml-mrl011
+MRL013;Echinacea Polvo Mineralin 130 g;venta con fórmula;echinacea-polvo-mineralin-130-g-mrl013
+MRL014;Hamamelis Gotas x30 ml Mineralin;registro vencido;hamamelis-gotas-x30-ml-mineralin-mrl014
+NTF021;Laxplux Naturfar 8 tabletas;venta con fórmula;laxplux-naturfar-8-tabletas-ntf021
+SIS025;Echinacea 250mg MNS x60 Softgels;venta con fórmula;echinacea-250mg-mns-x60-softgels-sis025
+SIS029;Ginkgo Biloba 60mg MNS x60 Softgels;venta con fórmula;ginkgo-biloba-60mg-mns-x60-softgels-sis029
+SIS031;Glucosamina+Condroitina MNS x60 Cap;venta con fórmula;glucosamina-condroitina-mns-x60-cap-sis031
+SIS051;Saw Palmetto 320mg MNS x60 Softgels;venta con fórmula;saw-palmetto-320mg-mns-x60-softgels-sis051
+SIS071;Saw Palmetto 320mg MNS x100 Softgels;venta con fórmula;saw-palmetto-320mg-mns-x100-softgels-sis071
+SIS073;Melatonina 3mg x60 Sof N.Systems;venta con fórmula;melatonina-3mg-x60-sof-n-systems-sis073
+SIS077;Glucosamina+Condroitina MNS x100 Cap;venta con fórmula;glucosamina-condroitina-mns-x100-cap-sis077
+SIS081;Ginkgo Biloba 60mg x100 Sof N.Systems;venta con fórmula;ginkgo-biloba-60mg-x100-sof-n-systems-sis081
+SIS110;St John's Wort 300mg MNS x60 Caps;venta con fórmula;st-john-s-wort-300mg-mns-x60-caps-sis110
+SIS121;Ginkgo Biloba 120mg MNS x100 Sof;venta con fórmula;ginkgo-biloba-120mg-mns-x100-sof-sis121

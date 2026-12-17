@@ -8,11 +8,11 @@
           "settings": {
             "producto": "omega-3-1200-mg-h-america-x-100-sof-hty067",
             "titulo": "Omega 3",
-            "bg": "#0b3d2e",
-            "fg": "#ffffff",
-            "ac": "#ffd23f",
-            "acfg": "#06140f",
-            "recorte": "giro-omega-3.webp"
+            "bg": "#c8f3ab",
+            "fg": "#0b1a3f",
+            "ac": "#0b1a3f",
+            "acfg": "#ffffff",
+            "video": "HTY067"
           }
         },
         "escena2": {
@@ -20,11 +20,11 @@
           "settings": {
             "producto": "alcachofa-naturfar-x-100-tab-ntf001",
             "titulo": "Alcachofa",
-            "bg": "#d9f2a6",
-            "fg": "#0b3d2e",
-            "ac": "#0b3d2e",
-            "acfg": "#ffffff",
-            "recorte": "giro-alcachofa.webp"
+            "bg": "#0b1a3f",
+            "fg": "#ffffff",
+            "ac": "#8fe36a",
+            "acfg": "#0b1a3f",
+            "video": "NTF001"
           }
         },
         "escena3": {
@@ -32,11 +32,11 @@
           "settings": {
             "producto": "sangre-de-drago-gotas-funat-x-60-ml-fun034",
             "titulo": "Sangre de Drago",
-            "bg": "#ffd23f",
-            "fg": "#06140f",
-            "ac": "#b01e15",
+            "bg": "#f3f6ea",
+            "fg": "#0b1a3f",
+            "ac": "#0b1a3f",
             "acfg": "#ffffff",
-            "recorte": "giro-sangre-de-drago.webp"
+            "video": "FUN034"
           }
         },
         "escena4": {
@@ -44,11 +44,11 @@
           "settings": {
             "producto": "red-krill-1000-mg-h-america-x-30-sof-hty075",
             "titulo": "Red Krill",
-            "bg": "#b91c1c",
-            "fg": "#ffffff",
-            "ac": "#ffffff",
-            "acfg": "#b91c1c",
-            "recorte": "giro-red-krill.webp"
+            "bg": "#c8f3ab",
+            "fg": "#0b1a3f",
+            "ac": "#0b1a3f",
+            "acfg": "#ffffff",
+            "video": "HTY075"
           }
         }
       },
@@ -59,7 +59,7 @@
         "escena4"
       ],
       "settings": {
-        "titulo": "Lumina Health: productos naturales con pago contra entrega"
+        "titulo": "Zenda: productos naturales con pago contra entrega"
       }
     },
     "marcas": {
@@ -146,36 +146,116 @@
         "boton": "Ver el catálogo"
       }
     },
-    "confianza": {
-      "type": "confianza",
+    "cinta": {
+      "type": "cinta",
       "blocks": {
-        "pago": {
-          "type": "dato",
+        "frase1": {
+          "type": "frase",
           "settings": {
-            "titulo": "Pagas cuando recibes",
-            "texto": "En efectivo, al momento de la entrega."
+            "texto": "Pagas cuando recibes"
           }
         },
-        "envio": {
-          "type": "dato",
+        "frase2": {
+          "type": "frase",
           "settings": {
-            "titulo": "Envío a toda Colombia",
-            "texto": "El precio que ves ya incluye el envío."
+            "texto": "Envío incluido en el precio"
+          }
+        },
+        "frase3": {
+          "type": "frase",
+          "settings": {
+            "texto": "Entrega en toda Colombia"
           }
         }
       },
       "block_order": [
-        "pago",
-        "envio"
+        "frase1",
+        "frase2",
+        "frase3"
       ]
+    },
+    "pasos": {
+      "type": "pasos",
+      "blocks": {
+        "paso1": {
+          "type": "paso",
+          "settings": {
+            "titulo": "Eliges",
+            "texto": "Busca por nombre, laboratorio o ingrediente y abre la ficha."
+          }
+        },
+        "paso2": {
+          "type": "paso",
+          "settings": {
+            "titulo": "Te llega",
+            "texto": "Lo enviamos a tu dirección en cualquier ciudad de Colombia."
+          }
+        },
+        "paso3": {
+          "type": "paso",
+          "settings": {
+            "titulo": "Pagas",
+            "texto": "En efectivo, cuando tienes el pedido en la mano."
+          }
+        }
+      },
+      "block_order": [
+        "paso1",
+        "paso2",
+        "paso3"
+      ],
+      "settings": {
+        "titulo": "Así se compra"
+      }
+    },
+    "ingredientes": {
+      "type": "ingredientes",
+      "settings": {}
+    },
+    "preguntas": {
+      "type": "preguntas",
+      "blocks": {
+        "pregunta1": {
+          "type": "pregunta",
+          "settings": {
+            "pregunta": "¿Cómo pago?",
+            "respuesta": "En efectivo, cuando recibes el pedido. No necesitas tarjeta ni pagar por adelantado."
+          }
+        },
+        "pregunta2": {
+          "type": "pregunta",
+          "settings": {
+            "pregunta": "¿Cuánto cuesta el envío?",
+            "respuesta": "Nada aparte. El precio que ves ya incluye el envío a toda Colombia."
+          }
+        },
+        "pregunta3": {
+          "type": "pregunta",
+          "settings": {
+            "pregunta": "¿Un suplemento reemplaza un medicamento?",
+            "respuesta": "No. Los suplementos dietarios no son medicamentos y no suplen una alimentación equilibrada."
+          }
+        }
+      },
+      "block_order": [
+        "pregunta1",
+        "pregunta2",
+        "pregunta3"
+      ],
+      "settings": {
+        "titulo": "Preguntas de siempre"
+      }
     }
   },
   "order": [
     "hero",
-    "confianza",
+    "cinta",
+    "pasos",
     "marcas",
     "categorias",
+    "ingredientes",
     "galeria",
+    "preguntas",
     "cierre"
   ]
 }

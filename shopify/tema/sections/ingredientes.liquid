@@ -1,0 +1,34 @@
+{%- comment -%} Búsqueda por ingrediente: cada uno abre el buscador de la tienda. {%- endcomment -%}
+{%- assign lista = section.settings.lista | split: ',' -%}
+<section class="sec ingr" data-section="ingredientes">
+  <div class="wrap">
+    <div class="sec-cab"><div><h2>{{ section.settings.titulo }}</h2></div></div>
+    <div class="ingr-nube">
+      {%- for i in lista -%}{%- assign nombre = i | strip -%}
+      {%- assign clave = nombre | handleize -%}
+      {%- case clave -%}
+        {%- when 'omega' -%}{%- assign tono = '#ffc94d' -%}
+        {%- when 'magnesio' -%}{%- assign tono = '#9ad7ff' -%}
+        {%- when 'colageno' -%}{%- assign tono = '#ffb3c7' -%}
+        {%- when 'biotina' -%}{%- assign tono = '#ffd9a0' -%}
+        {%- when 'alcachofa' -%}{%- assign tono = '#9fe08a' -%}
+        {%- when 'vitamina-c' -%}{%- assign tono = '#ffa24d' -%}
+        {%- when 'zinc' -%}{%- assign tono = '#c9d3df' -%}
+        {%- when 'curcuma' -%}{%- assign tono = '#f6b21a' -%}
+        {%- when 'ginseng' -%}{%- assign tono = '#e0b98a' -%}
+        {%- when 'melatonina' -%}{%- assign tono = '#8fa8ff' -%}
+        {%- when 'aloe' -%}{%- assign tono = '#7fe3b0' -%}
+        {%- when 'calcio' -%}{%- assign tono = '#ffffff' -%}
+        {%- else -%}{%- assign tono = '#8fe36a' -%}
+      {%- endcase -%}
+      <a class="ingr" style="--c:{{ tono }}" href="{{ routes.search_url }}?type=product&q={{ nombre | url_encode }}">{{ nombre }}</a>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+{% schema %}
+{ "name": "Ingredientes", "settings": [
+  { "type": "text", "id": "titulo", "label": "Título", "default": "Busca por ingrediente" },
+  { "type": "text", "id": "lista", "label": "Ingredientes, separados por coma", "default": "omega, magnesio, colágeno, biotina, alcachofa, vitamina c, zinc, cúrcuma, ginseng, melatonina, aloe, calcio" } ],
+  "presets": [ { "name": "Ingredientes" } ] }
+{% endschema %}

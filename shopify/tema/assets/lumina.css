@@ -1,8 +1,8 @@
-/* Lumina Health — estilos compartidos (portada y catálogo).
+/* Zenda — estilos compartidos (portada y catálogo).
    En Shopify este archivo va tal cual a assets/. */
 :root{
-  --bg:#f5f8f3; --panel:#fff; --ink:#0b3d2e; --ink-2:#48655a; --line:#dbe6de;
-  --green:#1fa971; --green-t:#14774f; --mint:#bfebd8; --sun:#ffd23f; --deep:#06140f;
+  --bg:#c8f3ab; --panel:#fff; --ink:#0b1a3f; --ink-2:#10244d; --line:rgba(11,26,63,.16);
+  --green:#8fe36a; --green-t:#3b6b00; --mint:#f3f6ea; --sun:#f3f6ea; --deep:#071230;
   --r:20px; --max:1200px; --pad:max(5vw,18px);
   --display:"Anton","Arial Narrow",Impact,sans-serif; --script:"Yellowtail","Brush Script MT",cursive; --body:"Inter",system-ui,sans-serif;
 }
@@ -18,19 +18,19 @@ h2{font-size:clamp(30px,4vw,48px)}
 p{margin:0}
 .wrap{max-width:var(--max);margin:0 auto;padding-inline:var(--pad)}
 .lede{font-size:clamp(17px,1.5vw,20px);color:var(--ink-2);max-width:46ch}
-:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;box-shadow:0 0 0 6px var(--ink)}
 
 .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;border:0;background:var(--ink);color:#fff;font:600 16px var(--body);text-decoration:none;cursor:pointer;transition:translate .2s,background .2s}
-@media (hover:hover) and (pointer:fine){.btn:hover{background:var(--green);translate:0 -2px}}
+@media (hover:hover) and (pointer:fine){.btn:hover{background:#1d3a7a;translate:0 -2px}}
 .btn svg{transition:transform .2s}@media (hover:hover) and (pointer:fine){.btn:hover svg{transform:translateX(4px)}}
 .btn.claro{background:var(--sun);color:var(--deep)}@media (hover:hover) and (pointer:fine){.btn.claro:hover{background:#fff}}
 
 /* Cabecera: píldora flotante de fondo sólido */
 .cab{position:fixed;top:14px;left:0;right:0;z-index:30;pointer-events:none}
 .cab .wrap{pointer-events:auto;display:flex;align-items:center;justify-content:space-between;height:60px;max-width:min(980px,calc(100% - 28px));padding-inline:22px 8px;border-radius:999px;
-  background:#fff;border:1px solid var(--line);box-shadow:0 10px 30px -16px rgba(6,20,15,.4)}
+  background:#fff;border:1px solid var(--line);box-shadow:0 10px 30px -16px rgba(7,18,48,.4)}
 .logo{padding-block:14px;display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);white-space:nowrap}
-.logo i{flex:none;width:13px;height:13px;border-radius:50% 50% 50% 0;background:var(--green);transform:rotate(-45deg)}
+.logo img{height:24px;width:auto}
 .logo-txt{display:block;font:400 clamp(17px,4.4vw,21px)/1 var(--display);letter-spacing:.04em;text-transform:uppercase;padding-top:.12em}
 .logo-txt span{font:400 1.5em/0 var(--script);text-transform:none;letter-spacing:0;vertical-align:baseline;margin-right:.08em}
 .cab nav{display:flex;gap:4px}
@@ -98,8 +98,8 @@ p{margin:0}
 /* Tarjeta de producto (snippet product-card en Shopify) */
 .rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
 .card{display:flex;flex-direction:column;background:var(--panel);border-radius:var(--r);border:1px solid var(--line);text-decoration:none;overflow:hidden;transition:translate .2s,box-shadow .2s,border-color .2s}
-.card:focus-visible{translate:0 -6px;box-shadow:0 22px 40px -22px rgba(11,61,46,.4);border-color:var(--mint)}
-@media (hover:hover) and (pointer:fine){.card:hover{translate:0 -6px;box-shadow:0 22px 40px -22px rgba(11,61,46,.4);border-color:var(--mint)}}
+.card:focus-visible{translate:0 -6px;box-shadow:0 22px 40px -22px rgba(11,26,63,.4);border-color:var(--mint)}
+@media (hover:hover) and (pointer:fine){.card:hover{translate:0 -6px;box-shadow:0 22px 40px -22px rgba(11,26,63,.4);border-color:var(--mint)}}
 .card-img{padding:18px;background:#fff;overflow:hidden}
 .card-img img{width:100%;aspect-ratio:1;object-fit:contain;transition:transform .4s}
 @media (hover:hover) and (pointer:fine){.card:hover .card-img img{transform:scale(1.06)}}
@@ -116,7 +116,7 @@ p{margin:0}
 .gal-pista{display:flex;gap:20px;padding-inline:var(--pad);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--pad);scrollbar-width:none}
 .gal-pista > *{flex:none;scroll-snap-align:start}
 .gal-intro{margin-bottom:clamp(20px,3vw,36px)}
-.gal-pista .card{width:min(64vw,300px);border:0;box-shadow:0 24px 50px -30px rgba(11,61,46,.5)}
+.gal-pista .card{width:min(64vw,300px);border:0;box-shadow:0 24px 50px -30px rgba(11,26,63,.5)}
 .gal-fin{width:min(64vw,300px);border-radius:var(--r);background:var(--ink);color:#fff;display:grid;place-content:center;text-align:center;font:400 34px/1.15 var(--display);text-transform:uppercase;text-underline-offset:6px;padding:24px;transition:background .25s}
 @media (hover:hover) and (pointer:fine){.gal-fin:hover{background:var(--green)}}
 @media (min-width:821px){
@@ -126,13 +126,13 @@ p{margin:0}
 }
 
 /* Cierre */
-.cierre{position:relative;background:var(--sun);color:var(--deep);text-align:center;overflow:hidden;padding-block:clamp(110px,16vw,230px)}
+.cierre{position:relative;background:var(--ink);color:#fff;text-align:center;overflow:hidden;padding-block:clamp(110px,16vw,230px)}
 .cierre .wrap{position:relative;z-index:1;display:grid;gap:18px;justify-items:center}
 .cierre h2{font-size:clamp(60px,12vw,190px);line-height:.9}
-.cierre .lede{color:var(--deep);opacity:.8}
+.cierre .lede{color:#fff;opacity:.85}
 
 /* Pie: claro, del mismo menta de las tarjetas (el verde casi negro se veía pesado en celular) */
-.pie{background:var(--mint);color:var(--ink);padding-block:clamp(40px,6vw,72px) calc(24px + env(safe-area-inset-bottom,0px));font-size:15px}
+.pie{background:var(--bg);color:var(--ink);padding-block:clamp(40px,6vw,72px) calc(24px + env(safe-area-inset-bottom,0px));font-size:15px}
 .pie-cols{display:flex;flex-wrap:wrap;gap:28px 48px}
 .pie-cols > *{flex:1 1 150px}
 .pie-marca{flex:2 1 260px;display:grid;gap:0;align-content:start;justify-items:start}
@@ -141,7 +141,7 @@ p{margin:0}
 .pie-tit{font:400 20px/1.1 var(--display);text-transform:uppercase;letter-spacing:.02em;margin-bottom:6px}
 .pie a{display:block;color:inherit;text-decoration:none;padding-block:6px}
 @media (hover:hover) and (pointer:fine){.pie a:not(.logo):hover{text-decoration:underline;text-underline-offset:4px}}
-.pie-base{margin-top:28px;padding-top:18px;border-top:1px solid rgba(11,61,46,.18);display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;font-size:13px;color:var(--ink-2)}
+.pie-base{margin-top:28px;padding-top:18px;border-top:1px solid rgba(11,26,63,.18);display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;font-size:13px;color:var(--ink-2)}
 .pie-base p{max-width:70ch}
 
 /* Frase de la tienda sobre el hero (es el h1). El color lo pone el JS según la escena */
@@ -157,7 +157,7 @@ p{margin:0}
 .confia span{color:var(--ink-2);font-size:15px}
 
 /* WhatsApp: solo existe si el número está puesto en los ajustes del tema */
-.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:35;display:inline-flex;align-items:center;padding:14px 20px;border-radius:999px;background:#25d366;color:var(--deep);font:600 15px var(--body);text-decoration:none;box-shadow:0 14px 30px -12px rgba(6,20,15,.5);transition:translate .2s}
+.wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:35;display:inline-flex;align-items:center;padding:14px 20px;border-radius:999px;background:#25d366;color:var(--deep);font:600 15px var(--body);text-decoration:none;box-shadow:0 14px 30px -12px rgba(7,18,48,.5);transition:translate .2s}
 @media (hover:hover) and (pointer:fine){.wa:hover{translate:0 -2px}}
 html:has(.wa) .hud-baja{display:none}   /* el botón ocupa esa esquina */
 html:has(.wa) .aviso{bottom:84px}
@@ -166,7 +166,7 @@ html:has(.wa) .aviso{bottom:84px}
 .cat-cab{padding-block:clamp(110px,12vw,150px) 86px}   /* 64 px de más: la barra de filtros sube ese tanto */
 .cat-cab .wrap{display:grid;gap:12px}
 .cat-cab h1{font-size:clamp(38px,5vw,64px)}
-.filtros{position:sticky;top:0;z-index:10;margin-top:-64px;background:rgba(245,248,243,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding-block:86px 12px;border-bottom:1px solid var(--line)}
+.filtros{position:sticky;top:0;z-index:10;margin-top:-64px;background:rgba(200,243,171,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding-block:86px 12px;border-bottom:1px solid var(--line)}
 .filtros .wrap{display:grid;gap:10px}
 .fila{display:flex;gap:10px;flex-wrap:wrap}
 .campo{flex:1 1 240px;padding:12px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;font:inherit;color:inherit}
@@ -179,7 +179,7 @@ select.campo{flex:0 1 220px}
 
 /* Ficha */
 dialog.ficha{border:0;border-radius:24px;padding:0;width:min(880px,94vw);max-height:90vh;max-height:90dvh;overscroll-behavior:contain;color:var(--ink);background:var(--panel)}
-dialog.ficha::backdrop{background:rgba(6,20,15,.55);backdrop-filter:blur(3px)}
+dialog.ficha::backdrop{background:rgba(7,18,48,.55);backdrop-filter:blur(3px)}
 .ficha-in{display:grid;grid-template-columns:1fr 1.15fr}
 .ficha-img{background:#fff;padding:28px;display:grid;place-items:center;border-right:1px solid var(--line)}
 .ficha-img img{width:100%;aspect-ratio:1;object-fit:contain}
@@ -248,3 +248,4 @@ dialog.ficha::backdrop{background:rgba(6,20,15,.55);backdrop-filter:blur(3px)}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{transition:none!important}
 }
+
