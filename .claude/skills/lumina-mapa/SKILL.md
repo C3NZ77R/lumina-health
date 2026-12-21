@@ -45,7 +45,8 @@ El código de bodega (ej. `HTY067`) es la llave entre todo: prefijo = laboratori
 ## Cómo trabaja el dueño
 
 - Decide tú lo operativo, dilo en una línea y sigue. No terminar cada turno en pregunta.
-- Sí se valida antes: precios (Excel de revisión antes de tocar Dropi), estilo de video (una muestra) y publicar sin INVIMA verificado (nunca).
+- Sí se valida antes: precios (Excel de revisión antes de tocar Dropi), estilo de video (una muestra).
+- INVIMA: hay productos que se venden sin él. Se menciona solo en el producto que lo tiene verificado y nunca de forma general.
 - Dicta por voz: «giro» = hero, «GCApp» = GSAP, «Scroll Tiger» = ScrollTrigger, «Anthropic» a veces = Dropi, «Highfield/Haiku» = Higgsfield.
 
 ## Skills del proyecto

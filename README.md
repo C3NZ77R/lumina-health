@@ -46,7 +46,7 @@ La tabla completa, con qué script escribe cada archivo, está en `lumina-mapa`.
 
 - Los scripts de análisis **solo leen** y escriben en `salida/`. Nunca tocan Dropi ni Shopify; subir es un paso aparte.
 - Antes de pisar un CSV maestro: `python3 scripts/nuevos.py respaldar <archivo>`.
-- Nada se publica ni se pauta sin INVIMA verificado (`lumina-invima-legal`).
+- Hay productos que se venden sin INVIMA. El registro se menciona solo en el producto que lo tiene verificado, con su número, y nunca se afirma de forma general (`lumina-invima-legal`).
 - Los precios se validan con el dueño en un Excel de revisión antes de cambiarlos en Dropi (`lumina-precios`).
 - Sin secretos en el repo: `.env` y logs están en `.gitignore`.
 

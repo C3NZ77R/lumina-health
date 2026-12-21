@@ -5,7 +5,7 @@ description: Usar cuando hay que verificar o actualizar el registro sanitario IN
 
 # INVIMA y textos legales
 
-El riesgo principal del negocio es legal: prometer algo que la etiqueta no dice o publicar sin registro. Ante la duda se omite; nunca se inventa.
+El riesgo principal del negocio es legal: prometer algo que la etiqueta no dice o afirmar un registro que el producto no tiene. Hay productos que se venden sin INVIMA: el registro se menciona solo en el producto que lo tiene verificado y nunca de forma general («todos con INVIMA»). Ante la duda se omite; nunca se inventa.
 
 ## La tabla `catalogo/invima.csv`
 
@@ -30,8 +30,8 @@ Nunca editar el maestro a mano sin `check` después.
 | estado | Dropi | Shopify / anuncios |
 |---|---|---|
 | `con` | público | sí, citando el registro |
-| `sin_verificar` | **privado** y sin mencionar registro | leer el número en el frasco antes; si no aparece, quitar la frase |
-| `sin` | no entra | no |
+| `sin_verificar` | **privado** y sin mencionar registro | sí, sin mencionar registro ni beneficios de salud |
+| `sin` | no entra | sí, sin mencionar registro ni beneficios de salud (salvo alerta INVIMA, como `NLB040`: no) |
 | medicamento (`INVIMA 20xxM`) | privado (suelen exigir fórmula) | **no pautar con dinero** (Decreto 677/1995, Res. 4320/2004; Meta y TikTok restringen) |
 | fitoterapéutico (`PFM`, `PFT`; `tipo` = fitoterapeutico) | público si `con` | mismo cuidado que medicamento: leyenda de medicamento, **no pautar con dinero** |
 
