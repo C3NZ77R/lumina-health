@@ -24,3 +24,19 @@ Varias sesiones de Claude pueden trabajar a la vez en este proyecto. Para que no
    mucho, cada uno con su parte clara y sin repartirse los mismos archivos.
 7. **No borres nada de otros.** No elimines ramas, worktrees ni archivos que no creaste tú en
    esta sesión sin que Miguel lo pida.
+
+## Reglas de marca (Zenda / Lumina Health)
+
+Directriz de Miguel (21 dic 2026): ser versátiles. Cada pieza, ficha o página muestra solo lo
+que ese producto realmente tiene.
+
+1. **INVIMA no es general.** No todos los productos tienen registro INVIMA; hay productos que se
+   venden sin él. Nunca digas «todos nuestros productos tienen INVIMA» ni pongas el sello, la
+   palabra o un número de registro en la tienda, la bio, los anuncios o los textos de forma
+   general. Menciona un registro solo en el producto que lo tiene verificado en
+   `catalogo/invima.csv` (estado `con`), con su número exacto.
+2. **La tabla de ingredientes o de suplemento no es obligatoria.** No todos los productos la
+   tienen. Muéstrala solo cuando exista una real del producto exacto (etiqueta o fuente del
+   fabricante). Si no hay, no la pongas, no la inventes y no dejes el espacio vacío.
+3. **Nada fijo para todos.** Plantillas, secciones y sellos se adaptan a cada producto: si un dato
+   no aplica (registro, tabla, leyenda, beneficios), se quita en esa pieza en vez de forzarlo.
